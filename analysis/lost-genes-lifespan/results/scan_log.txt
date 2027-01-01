@@ -1,0 +1,57 @@
+status matrix genes x species (19464, 565)
+trait species 359 not in the DNA-only tree (dropped): 1 ['Pteropus pselaphon']
+BASE log10MLS ~ log10mass: n=358 lambda=0.9773 slope=0.1470 se=0.0119
+COVARIATE log10N50: beta=0.003198 t=0.598 P=0.55; Spearman with residual rho=0.089 P=0.0933
+COVARIATE fracL: beta=-0.869 t=-2.022 P=0.0439; Spearman with residual rho=-0.350 P=9.49e-12
+PRIMARY BASE log10MLS ~ log10mass + log10N50 + fracL: lambda=0.9772 betas=[0.8614, 0.1444, 0.0021, -0.8517] P=[0.0164, 0.0, 0.6964, 0.0498]
+SCAN primary: eligible genes 9363
+  [primary] null FPR P<0.05 0.0503, P<0.001 0.00099; observed P<0.05 0.0792, P<0.001 0.00513
+  [primary] pos: q<=0.05 0, q<=0.10 0, q<=0.25 0, min q 0.402; top DHRS1 P 0.00011 q 0.402; ETF1 P 0.00021 q 0.402; POLR3D P 0.00028 q 0.402; PRMT2 P 0.00054 q 0.402; BTN2A2 P 0.00058 q 0.402
+  [primary] neg: q<=0.05 18, q<=0.10 37, q<=0.25 76, min q 0.000; top ZNF157 P 3.8e-09 q 0.000; ZNF584 P 7.7e-07 q 0.001; IRAG2 P 6.3e-06 q 0.011; ZNF732 P 3.3e-05 q 0.041; TNFRSF6B P 4.5e-05 q 0.041
+U1 (ancestral placental, not chrY): 8379 genes; chrY 39, non-ancestral 969
+  [u1] null FPR P<0.05 0.0503, P<0.001 0.00099; observed P<0.05 0.0782, P<0.001 0.00501
+  [u1] pos: q<=0.05 0, q<=0.10 0, q<=0.25 0, min q 0.368; top DHRS1 P 0.00011 q 0.368; ETF1 P 0.00021 q 0.368; POLR3D P 0.00028 q 0.368; BTN2A2 P 0.00058 q 0.432; ALAS1 P 0.00069 q 0.432
+  [u1] neg: q<=0.05 16, q<=0.10 33, q<=0.25 65, min q 0.000; top ZNF157 P 3.8e-09 q 0.000; ZNF584 P 7.7e-07 q 0.001; IRAG2 P 6.3e-06 q 0.010; TNFRSF6B P 4.5e-05 q 0.047; GYG2 P 5.8e-05 q 0.047
+SCAN nofracl: eligible genes 9363
+  [nofracl] null FPR P<0.05 0.0501, P<0.001 0.00098; observed P<0.05 0.0774, P<0.001 0.00577
+  [nofracl] pos: q<=0.05 0, q<=0.10 0, q<=0.25 0, min q 1.000; top ETF1 P 0.00044 q 1.000; IL40 P 0.0012 q 1.000; DHRS1 P 0.0015 q 1.000; LILRB5 P 0.002 q 1.000; PRMT2 P 0.0021 q 1.000
+  [nofracl] neg: q<=0.05 27, q<=0.10 65, q<=0.25 212, min q 0.000; top ZNF157 P 9e-10 q 0.000; ZNF584 P 8e-07 q 0.001; IRAG2 P 3.9e-06 q 0.006; ZNF227 P 2.1e-05 q 0.019; SYT15 P 2.2e-05 q 0.019
+SCAN massonly: eligible genes 9363
+  [massonly] null FPR P<0.05 0.0496, P<0.001 0.00100; observed P<0.05 0.0806, P<0.001 0.00641
+  [massonly] pos: q<=0.05 0, q<=0.10 0, q<=0.25 0, min q 1.000; top ETF1 P 0.0004 q 1.000; IL40 P 0.0013 q 1.000; DHRS1 P 0.0017 q 1.000; TMPRSS12 P 0.0019 q 1.000; PRMT2 P 0.002 q 1.000
+  [massonly] neg: q<=0.05 27, q<=0.10 73, q<=0.25 262, min q 0.000; top ZNF157 P 4.2e-09 q 0.000; ZNF584 P 6.4e-07 q 0.004; IRAG2 P 3.3e-06 q 0.006; ZNF227 P 1.6e-05 q 0.017; ZNF732 P 1.8e-05 q 0.017
+SCAN ul_as_lost: eligible genes 18619
+  [ul] null FPR P<0.05 0.0499, P<0.001 0.00100; observed P<0.05 0.0812, P<0.001 0.00247
+  [ul] pos: q<=0.05 2, q<=0.10 5, q<=0.25 107, min q 0.045; top SERTM1 P 7.6e-06 q 0.045; RBM7 P 1e-05 q 0.045; IDH3A P 2.5e-05 q 0.081; SLC30A1 P 3.6e-05 q 0.081; IL2RG P 5.2e-05 q 0.091
+  [ul] neg: q<=0.05 2, q<=0.10 2, q<=0.25 3, min q 0.005; top ZNF157 P 5.2e-07 q 0.005; ZNF732 P 7.1e-06 q 0.042; ARL2BP P 3.4e-05 q 0.128; PLGLB2 P 0.00021 q 0.446; ETDC P 0.00023 q 0.446
+UL-MATCHED BASE log10MLS ~ log10mass + log10N50 + share of L or UL: lambda=0.9781 betas=[0.7657, 0.147, 0.0033, 0.0015] P=[0.0338, 0.0, 0.5347, 0.9908]
+SCAN ul_as_lost_matched_share: eligible genes 18619
+  [ul_matched] null FPR P<0.05 0.0497, P<0.001 0.00100; observed P<0.05 0.0572, P<0.001 0.00166
+  [ul_matched] pos: q<=0.05 0, q<=0.10 0, q<=0.25 4, min q 0.216; top RBM7 P 3.2e-05 q 0.216; SERTM1 P 6e-05 q 0.216; SLC30A1 P 8.6e-05 q 0.216; WIPF1 P 0.0001 q 0.216; C10orf67 P 0.00043 q 0.530
+  [ul_matched] neg: q<=0.05 3, q<=0.10 3, q<=0.25 9, min q 0.004; top ZNF157 P 4.7e-07 q 0.004; ZNF732 P 4.7e-06 q 0.020; ARL2BP P 5.2e-06 q 0.020; PLGLB2 P 4.1e-05 q 0.111; LRRC53 P 0.00014 q 0.229
+POWER detection threshold for one added true positive-direction gene at q<=0.25: P<=5.37e-05
+POWER MDE80 (fold): {'pstar': 5.3703179637025325e-05, 'mde_fold_median': 1.856503796187328, 'mde_fold_q25': 1.563563305207649, 'mde_fold_q75': 2.20701520525316, 'frac_mde_le_1.25': 0.02306952899711631, 'frac_mde_le_1.5': 0.20175157534978105, 'frac_mde_le_2.0': 0.610167681298729}
+POWER spike-in fold 1.1: 12/6000 = 0.002
+POWER spike-in fold 1.25: 512/6000 = 0.085
+POWER spike-in fold 1.5: 2179/6000 = 0.363
+POWER spike-in fold 1.75: 3591/6000 = 0.599
+POWER spike-in fold 2.0: 4472/6000 = 0.745
+POWER spike-in fold 2.5: 5360/6000 = 0.893
+POWER spike-in fold 3.0: 5687/6000 = 0.948
+                        control     gene  n_called  n_lost  frac_lost
+0                TAS1R2 in cats   TAS1R2        13      13   1.000000
+1     ancestral cetacean losses      F12        36      36   1.000000
+2     ancestral cetacean losses    KLKB1        32      32   1.000000
+3     ancestral cetacean losses     POLM        14      10   0.714286
+4     ancestral cetacean losses  MAP3K19        17       6   0.352941
+5     ancestral cetacean losses  SLC6A18        37      37   1.000000
+6     ancestral cetacean losses  SEC14L3        36      36   1.000000
+7     ancestral cetacean losses   SLC4A9        10      10   1.000000
+8     ancestral cetacean losses    AANAT        31      31   1.000000
+9     ancestral cetacean losses   MTNR1B        20      19   0.950000
+10    ancestral cetacean losses     KLK8        14      13   0.928571
+11    ancestral cetacean losses    MMP12        36      36   1.000000
+12  UCP1 in cetaceans (L or UL)     UCP1        38      38   1.000000
+SCAN marine: eligible genes 11653
+MARINE: {'n_species': 497, 'n_marine': 54, 'lam': np.float64(0.9999940391449743), 'n_genes': 11653, 'n_nan_t': 6, 'pon1_rank': 9, 'pon1_t': np.float64(6.484619312754133), 'pon1_p': np.float64(2.2768212296891422e-10), 'pon1_lost': 44, 'pon1_orders': 'Carnivora,Cetacea,Chiroptera,Prototheria,Rodentia,Sirenia', 'pon1_called': 467}
+DONE

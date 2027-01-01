@@ -1,0 +1,16 @@
+number	field	source	note
+70	all	[3]	lower age of the Cao et al. 2019 design (ages 70 to 99)
+99	all	[3]	upper age of the Cao et al. 2019 design; also the label of the 99.9th percentile
+0.5	all	parameter	absolute log2 fold-change threshold of the Cao-style count
+0.05	all	parameter	P-value threshold of the Cao-style count, the moderated t-tests, and significance of the interaction
+4	evidence[0].method	parameter	minimum two-means separation (pooled within-group SDs) for keeping an XIST or Y probe set
+1.5	evidence[0].method	parameter	confidence margin in within-group SDs
+60	evidence[1].method	parameter	fingerprint probe sets drawn from the upper 60% by mean expression
+3,668	against[0].body	[3]	reannotated lncRNA probe sets analyzed by Cao et al. 2019
+7,904	against[0].body	[4]	differentially expressed genes, women, Onisiforou et al. 2024
+2,644	against[0].body	[4]	differentially expressed genes, men, Onisiforou et al. 2024
+2.99	all	[4]	ratio 7,904/2,644 from Onisiforou et al. 2024
+14	evidence[3].limitations	[4]	male controls in the hippocampus design of Onisiforou et al. 2024
+13	against[3].body; prior_art	[5]	GSE11882 samples excluded by Yuan et al. 2012 for possible sex mislabeling or technical problems (Methods, Dataset preprocessing)
+10	against[3].body; prior_art	[5]	of those, samples excluded for atypical XIST and Y-linked expression (Yuan et al. 2012, Methods); the ten GSMs are listed in 01_calls.py (numbers.json yuan_n_excluded_xist_y)
+7	against[3].body; prior_art	[6]	misannotated samples listed for GSE11882 by Toker et al. 2016 (Supplementary Table S2); distinct from the 7 control mismatches of this analysis (numbers.json n_mismatch_ctrl)

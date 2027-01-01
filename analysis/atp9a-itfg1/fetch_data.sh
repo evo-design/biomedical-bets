@@ -1,0 +1,134 @@
+#!/usr/bin/env bash
+# Download every public input used by analysis/atp9a-itfg1.
+#
+# Destination follows shared/paths.py:  DL = ${BB_DATA:-data}/atp9a-itfg1/dl
+# Run from the repository root. Files that already exist and are non-empty are skipped, so a second run downloads
+# nothing. All inputs are open access; none needs a login or a data access agreement. About 5.7 GB in all, 4.9 GB of
+# it the CPTAC RNA archive (only its gene TPM table and sample sheet are read).
+#
+#   bash analysis/atp9a-itfg1/fetch_data.sh               # download what is missing
+#   CHECK_ONLY=1 bash analysis/atp9a-itfg1/fetch_data.sh  # only check that the sources answer
+#
+# Optional local copies, linked instead of downloaded when the file is there (the analysis used copies downloaded
+# between December 22 and 29, 2026):
+#   CPTAC_CACHE    directory holding the PDC pan-cancer archives Proteome_BCM_GENCODE_v34_harmonized_v1.zip and
+#                  RNA_Broad_v1.zip
+#   TC_CACHE       directory holding depmap_24Q4/raw/, ccle_proteomics_nusinow2020/raw/, procan_depmapsanger_2022/raw/,
+#                  hgnc_20261218/, mane_v1.5/, and proteomehd_v1_1/raw/
+#   EGTEX_CACHE    directory holding the eGTEx pQTL_Input.* tables and the GTEx v8 gene_tpm_* files
+set -euo pipefail
+
+DATA="${BB_DATA:-data}"
+DL="$DATA/atp9a-itfg1/dl"
+CHECK_ONLY="${CHECK_ONLY:-0}"
+CPTAC_CACHE="${CPTAC_CACHE:-}"
+TC_CACHE="${TC_CACHE:-}"
+EGTEX_CACHE="${EGTEX_CACHE:-}"
+FAILED=0
+
+check() {  # check URL: ask for the first byte
+  local code
+  code=$(curl -sL --retry 3 --retry-delay 5 -r 0-0 -o /dev/null -w '%{http_code}' --max-time 120 "$1" || true)
+  case "$code" in 200|206) echo "ok   $code  $1" ;; *) echo "FAIL $code  $1" >&2; FAILED=$((FAILED + 1)) ;; esac
+}
+
+get() {  # get URL DEST [CACHED_COPY]: link the cached copy if present, else download
+  local url="$1" dest="$2" cache="${3:-}"
+  if [ "$CHECK_ONLY" = "1" ]; then check "$url"; return 0; fi
+  if [ -s "$dest" ]; then echo "have $dest"; return 0; fi
+  mkdir -p "$(dirname "$dest")"
+  if [ -n "$cache" ] && [ -s "$cache" ]; then ln -sfn "$cache" "$dest"; echo "link $cache -> $dest"; return 0; fi
+  echo "get  $url -> $dest"
+  curl -fsSL --retry 10 --retry-delay 20 --retry-connrefused --retry-all-errors -o "$dest.part" "$url"
+  mv "$dest.part" "$dest"
+  sleep 0.5
+}
+
+pdc() {  # pdc FILE_UUID DEST [CACHED_COPY]: Proteomic Data Commons public file (signed URL fetched first)
+  local uuid="$1" dest="$2" cache="${3:-}" api="https://pdc.cancer.gov/pdcapi/file/signedURLFromUuid/$1"
+  if [ "$CHECK_ONLY" = "1" ]; then check "$api"; return 0; fi
+  if [ -s "$dest" ]; then echo "have $dest"; return 0; fi
+  mkdir -p "$(dirname "$dest")"
+  if [ -n "$cache" ] && [ -s "$cache" ]; then ln -sfn "$cache" "$dest"; echo "link $cache -> $dest"; return 0; fi
+  local url
+  url=$(curl -fsSL --retry 5 --max-time 120 "$api" | python3 -c 'import json,sys; print(json.load(sys.stdin)["data"])')
+  echo "get  PDC $uuid -> $dest"
+  curl -fsSL --retry 10 --retry-delay 20 --retry-connrefused --retry-all-errors -o "$dest.part" "$url"
+  mv "$dest.part" "$dest"
+}
+
+# ---------------------------------------------- CPTAC pan-cancer data (Proteomic Data Commons, PDC pan-cancer files)
+# Harmonized BCM proteome (GENCODE v34 gene-level log2 abundance; ten tumor cohorts and eight adjacent normal sets),
+# and Broad RNA-seq (RSEM gene TPM and sample descriptions).
+pdc 06d29d79-6b87-41ab-9e7c-6e3da1ba9ca9 "$DL/pdc/Proteome_BCM_GENCODE_v34_harmonized_v1.zip" \
+    "$CPTAC_CACHE/Proteome_BCM_GENCODE_v34_harmonized_v1.zip"
+pdc 27c810b4-3654-4bb3-97aa-19b14577601a "$DL/pdc/RNA_Broad_v1.zip" "$CPTAC_CACHE/RNA_Broad_v1.zip"
+
+# ---------------------------------------------- Gene references
+# MANE Select v1.5 summary (NCBI RefSeq / EMBL-EBI): Ensembl gene to symbol for the RNA table
+get "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.5/MANE.GRCh38.v1.5.summary.txt.gz" \
+    "$DL/ref/MANE.GRCh38.v1.5.summary.txt.gz" "$TC_CACHE/mane_v1.5/MANE.GRCh38.v1.5.summary.txt.gz"
+# HGNC complete set (snapshot of December 18, 2026; the live file is uncompressed and changes over time)
+if [ "$CHECK_ONLY" = "1" ]; then
+  check "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt"
+elif [ ! -s "$DL/ref/hgnc_complete_set.txt.gz" ]; then
+  mkdir -p "$DL/ref"
+  if [ -s "$TC_CACHE/hgnc_20261218/hgnc_complete_set.txt.gz" ]; then
+    ln -sfn "$TC_CACHE/hgnc_20261218/hgnc_complete_set.txt.gz" "$DL/ref/hgnc_complete_set.txt.gz"
+  else
+    curl -fsSL --retry 10 "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt" \
+      | gzip -n > "$DL/ref/hgnc_complete_set.txt.gz"
+  fi
+fi
+
+# ---------------------------------------------- DepMap 24Q4 (figshare 27993248)
+FS=https://ndownloader.figshare.com/files
+get "$FS/51065297" "$DL/depmap/Model.csv" "$TC_CACHE/depmap_24Q4/raw/Model.csv"
+get "$FS/51065489" "$DL/depmap/OmicsExpressionProteinCodingGenesTPMLogp1.csv" \
+    "$TC_CACHE/depmap_24Q4/raw/OmicsExpressionProteinCodingGenesTPMLogp1.csv"
+get "$FS/51065324" "$DL/depmap/OmicsCNGene.csv" "$TC_CACHE/depmap_24Q4/raw/OmicsCNGene.csv"
+
+# ---------------------------------------------- Cell-line proteomes
+# CCLE TMT proteome (Nusinow et al. 2020, Gygi lab), 378 samples in 42 ten-plexes
+get "https://gygi.hms.harvard.edu/data/ccle/protein_quant_current_normalized.csv.gz" \
+    "$DL/ccle/protein_quant_current_normalized.csv.gz" \
+    "$TC_CACHE/ccle_proteomics_nusinow2020/raw/protein_quant_current_normalized.csv.gz"
+# ProCan-DepMapSanger DIA proteome (Goncalves et al. 2022; figshare 19345397), 949 cell lines
+get "$FS/34411172" "$DL/procan/ProCan-DepMapSanger_protein_matrix_8498_averaged.txt" \
+    "$TC_CACHE/procan_depmapsanger_2022/raw/ProCan-DepMapSanger_protein_matrix_8498_averaged.txt"
+
+# ---------------------------------------------- Normal tissue: eGTEx proteomes with matched GTEx v8 RNA
+# eGTEx proteomics (public bucket gs://egtex, folder proteomics/fang-paper): normalized protein tables and the
+# covariates supplied for protein QTL mapping, for colon, liver, lung, and thyroid. GTEx v8 gene TPM by tissue.
+EG=https://storage.googleapis.com/egtex/proteomics/fang-paper
+GT=https://storage.googleapis.com/adult-gtex/bulk-gex/v8/rna-seq/tpms-by-tissue
+for t in Colon Liver Lung Thyroid; do
+  for kind in protein_normalized covarariates; do
+    get "$EG/pQTL_Input.${t}_20250215.$kind.tsv.gz" "$DL/egtex/pQTL_Input.${t}_20250215.$kind.tsv.gz" \
+        "$EGTEX_CACHE/pQTL_Input.${t}_20250215.$kind.tsv.gz"
+  done
+done
+for t in colon_sigmoid liver lung thyroid; do
+  get "$GT/gene_tpm_2017-06-05_v8_$t.gct.gz" "$DL/egtex/gene_tpm_2017-06-05_v8_$t.gct.gz" \
+      "$EGTEX_CACHE/gene_tpm_2017-06-05_v8_$t.gct.gz"
+done
+
+# ---------------------------------------------- ProteomeHD v1.1 (Kustatscher et al. 2019), authors' repository
+# 10,323 proteins x 294 SILAC ratio experiments (7-Zip archive; the CSV inside is read)
+get "https://raw.githubusercontent.com/Rappsilber-Laboratory/ProteomeHD/master/Data/ProteomeHD_v1_1.7z" \
+    "$DL/proteomehd/ProteomeHD_v1_1.7z" "$TC_CACHE/proteomehd_v1_1/raw/ProteomeHD_v1_1.7z"
+if [ "$CHECK_ONLY" != "1" ] && [ ! -s "$DL/proteomehd/ProteomeHD_v1_1.csv" ]; then
+  if [ -s "$TC_CACHE/proteomehd_v1_1/raw/ProteomeHD_v1_1.csv" ]; then
+    ln -sfn "$TC_CACHE/proteomehd_v1_1/raw/ProteomeHD_v1_1.csv" "$DL/proteomehd/ProteomeHD_v1_1.csv"
+  elif command -v 7z >/dev/null 2>&1; then
+    7z e -o"$DL/proteomehd" "$DL/proteomehd/ProteomeHD_v1_1.7z" ProteomeHD_v1_1.csv
+  else  # needs the py7zr package
+    python3 -c "import py7zr,sys; py7zr.SevenZipFile(sys.argv[1]).extractall(sys.argv[2])" \
+      "$DL/proteomehd/ProteomeHD_v1_1.7z" "$DL/proteomehd"
+  fi
+fi
+
+if [ "$CHECK_ONLY" = "1" ]; then
+  [ "$FAILED" = "0" ] || { echo "$FAILED sources did not answer" >&2; exit 1; }
+  echo "all sources answered"
+fi

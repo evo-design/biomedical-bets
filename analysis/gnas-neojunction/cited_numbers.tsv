@@ -1,0 +1,67 @@
+number	field	source	note
+9,166	summary	[1]	Kwok et al. 2025: GTEx normal samples used for the cancer-specificity cutoff (PSR GTEx < 1%; Results and Methods)
+10	summary; evidence[1].body; figures[1].caption; terms	[1]	Kwok et al. 2025: public junction when PSR TCGA >= 10% (Results); also the per-sample minimum of 10 NJ reads in the released code [2] (step 07)
+1	summary; evidence; figures; terms; prior_art	[1]	Kwok et al. 2025: read frequency of at least 1% of the canonical junction; GTEx PSR cutoff of 1%
+20	summary; evidence[1].body; figures[1].caption	[2]	SSNIP step 07: depth >= 20 for TCGA samples
+2	summary; evidence[1].body	[2]	SSNIP step 09: count >= 2 for GTEx samples
+10	summary; evidence[1].body	[2]	SSNIP step 09: depth >= 10 for GTEx samples
+12	summary; evidence[1]; figures[1].caption	[1]	Kwok et al. 2025: 12 TCGA cancer types (COAD, GBM, KICH, KIRP, LGG, LIHC, LUAD, LUSC, MESO, PRAD, SKCM, STAD)
+0.6	evidence[1]; figures[1].caption	[2]	SSNIP step 01: ABSOLUTE purity threshold 0.60 for gliomas (Kwok et al. 2025: TCGA purity >= 60%)
+20	summary	[1]	Kwok et al. 2025 Methods: STAR --outFilterMultimapNmax 20
+1	summary; followups	[1]	Kwok et al. 2025 Methods: STAR --alignSJDBoverhangMin 1
+0.04	evidence[1].limitations	[1]	Kwok et al. 2025 Extended Data Fig. 6c: GNAS NJ bars about 0.044-0.047 in GBM115, SF10417, SF10602 (axis 'Read Frequency %'), read from the published figure
+0.15	evidence[1].limitations	[1]	Kwok et al. 2025 Extended Data Fig. 6c: GNAS NJ bar about 0.148 in GBM118
+4	evidence[1].limitations	[1]	Kwok et al. 2025 Extended Data Fig. 6c: four glioma cell lines
+6	evidence[1].limitations	identifier	Extended Data Fig. 6c of Kwok et al. 2025
+69	prior_art	[10]	Aygunes-Jafari 2026 (Results, follow-up GNAS check): carried at two or more reads by 69 of 374 tumours
+374	prior_art	[10]	Aygunes-Jafari 2026: 374 tumours
+3	prior_art	[10]	Aygunes-Jafari 2026: 3 of 50 matched normal samples
+50	prior_art	[10]	Aygunes-Jafari 2026: 50 matched normal samples
+27	prior_art	[10]	Aygunes-Jafari 2026: 27 of 251 GTEx liver samples (our recount3 count is also 27 of 251, numbers.json card.GTEx_Liver)
+251	prior_art	[10]	Aygunes-Jafari 2026: 251 GTEx liver samples
+2021	prior_art; evidence[4].heading	[9]	UniProt A0A590UJS2 sequence version 2 first released 29-Sep-2021 (numbers.json uniprot.v10)
+29	summary; evidence[4].body	identifier	date: 29 September 2021, first release of UniProt A0A590UJS2 sequence version 2 (numbers.json uniprot.v10.first_release_date)
+13	evidence[4].body	identifier	date: 13 November 2019, first release of UniProt A0A590UJS2 (numbers.json uniprot.v1.first_release_date)
+25	data	identifier	date the UniProt records were read (25 December 2026)
+33	summary; evidence[4]; data	identifier	GENCODE release 33 (used by Kwok et al. to define non-annotated junctions)
+44	summary; evidence[4]; data	identifier	GENCODE release 44
+48	summary; evidence[4]; data	identifier	GENCODE release 48
+12	summary; evidence; figures; terms; data	identifier	GNAS exon 12 (MANE transcript ENST00000371085, GENCODE v48)
+13	summary; evidence; figures; terms; data	identifier	GNAS exon 13, the last exon of the MANE transcript
+1	evidence[2]; data	identifier	EGFR exon 1
+8	evidence[2]	identifier	EGFR exon 8 (EGFRvIII joins exon 1 to exon 8)
+2	evidence[2]; data	identifier	EGFR exon 2; RPL22 exon 2
+07	evidence[1].method	identifier	SSNIP step 07 (07_count_depth_freq_judge.R)
+09	evidence[1].method	identifier	SSNIP step 09 (09_count_depth_freq_judge_psr_gtex.R)
+01	evidence[1].method	identifier	SSNIP step 01 (01_tumor_purity.R)
+1137698	references	identifier	SSNIP commit 113769802a789b14774cea057d6279d166f44510
+58,910,402	evidence[0].method	identifier	Snaptron intron start of the NJ and canonical junction (GRCh38, chr20, +)
+58,910,684	evidence[0].method	identifier	Snaptron intron end of the NJ
+58,910,682	evidence[0].method	identifier	Snaptron intron end of the canonical junction
+58,910,712	evidence[4].body	identifier	start of the 27 nt encoding SLLLPSFHL (numbers.json peptide.locus)
+58,910,738	evidence[4].body	identifier	end of the 27 nt encoding SLLLPSFHL (numbers.json peptide.locus)
+27	evidence[4].body	identifier	9 codons x 3 nt encoding SLLLPSFHL
+55,019,366	evidence[2].method	identifier	EGFR exon 1 donor, intron start (chr7, +)
+55,155,829	evidence[2].method	identifier	EGFRvIII intron end (exon 8 acceptor)
+55,142,285	evidence[2].method	identifier	EGFR exon 1 to exon 2 intron end
+6,193,049	evidence[2].method	identifier	RPL22 NJ intron start (chr1, -), as in analysis/rpl22-neojunction
+6,193,055	evidence[2].method	identifier	RPL22 canonical exon 2 to 3 intron start
+6,197,651	evidence[2].method	identifier	RPL22 exon 2 donor, intron end
+38	evidence[2].method	identifier	GRCh38
+37	summary; evidence[1]	identifier	GRCh37
+02	data	identifier	HLA-A*02:01
+356	evidence[4].body	identifier	position of SLLLPSFHL in A0A590UJS2 (numbers.json uniprot.entry.peptide_start)
+3	evidence[4].body	identifier	GENCODE transcript support level 3 of GNAS-226 (numbers.json gencode.48.tsl)
+1,000	summary; evidence; figures	parameter	minimum NJ + canonical reads for usage medians (gnas.MIN_LOCAL)
+95	evidence; figures	parameter	confidence level of Wilson and bootstrap intervals
+2,000	evidence[0].method	parameter	bootstrap resamples of donors (03_usage.py)
+15	evidence[3].body	parameter	minimum pairs per project for the paired test (04_paired_controls.py)
+0.05	evidence[3].body; figures[1].caption	parameter	q threshold for a tumour-biased project
+80	evidence[3].limitations	parameter	power bar for the doubled-read control
+30	evidence[3].limitations	parameter	pair-count cutoff used to describe small projects
+0.1	evidence[0].body	parameter	usage threshold for the share of libraries at or above 0.1%
+12	evidence[4]	parameter	largest acceptor or donor shift scanned (nt)
+50	summary; terms	parameter	proposed number of libraries per group for the re-alignment experiment
+90	terms.levels[0].outcomes	parameter	threshold in the win condition
+0.04	card; significance	parameter	approximate recount3 usage (numbers.json pan medians 0.036% and 0.040%)
+6	followups	parameter	range of acceptor shifts proposed for the class-wide check (2 to 6 nt)

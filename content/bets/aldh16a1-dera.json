@@ -1,0 +1,281 @@
+{
+  "slug": "aldh16a1-dera",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "Pseudoenzymes",
+    "Protein complexes",
+    "Proteogenomics"
+  ],
+  "title": "The pseudoenzyme ALDH16A1 may set DERA protein levels, which follow it more than DERA RNA or gene dosage",
+  "short": "ALDH16A1 holds DERA",
+  "card": "In tumors and cancer cell lines, *ALDH16A1* RNA predicts DERA protein better than almost any other transcript. The pattern suggests a role for ALDH16A1, an inactive enzyme linked to gout.",
+  "significance": "An inactive member of the aldehyde dehydrogenase family, ALDH16A1, may control how much of a working enzyme, DERA, a cell keeps. DERA breaks down the sugar phosphate left when DNA building blocks are degraded. In tumors and cancer cell lines, DERA protein rises and falls with ALDH16A1 far more than with its own RNA. DERA protein also changes little with its own gene's copy number, as expected for a protein that is stable only with its partner. In stem cell lines, a common variant that lowers ALDH16A1 nominally lowers DERA protein too. This would give a function to a protein linked to gout. It would also be a case of an inactive enzyme setting the amount of an active one, a form of control missed by RNA measurements.",
+  "summary": "ALDH16A1, a member of the aldehyde dehydrogenase family that lacks the catalytic cysteine, may set the amount of DERA protein in human cells, possibly by binding and stabilizing it (Fig. 1A). A missense variant in *ALDH16A1* raises serum urate and the risk of gout in Icelanders [1], and modeling suggested that the human protein has no catalytic activity and might bind HPRT1, an enzyme of purine recycling [2]. DERA, deoxyribose-phosphate aldolase, converts 2-deoxyribose 5-phosphate, which comes from the breakdown of deoxynucleosides, into glyceraldehyde 3-phosphate and acetaldehyde [3]. The two proteins are known to associate. A predicted interaction was noted in a study of the frog homolog [4], DERA is by far the main partner pulled down with tagged ALDH16A1 in OpenCell [5], and hu.MAP 3.0 lists the pair as a two-member complex at its highest confidence [6]. ALDH16A1 also binds thioredoxin and promotes its degradation in lysosomes [7]. With that partner, it has the opposite effect, lowering the partner's level. No study has reported whether ALDH16A1 controls how much DERA a cell has.\n\nThe pan-cancer proteogenomic data of the Clinical Proteomic Tumor Analysis Consortium (CPTAC) cover 951 tumors of ten types [8]. In these tumors, the RNAs of the two genes barely track each other (median partial rank correlation −0.020 after adjusting for three RNA and three protein components, which capture broad variation across tumors). Their proteins, however, track at a median of 0.764 after adjusting for both RNAs, and the correlation is positive in all ten tumor types (Fig. 1B). Of 12,875 transcripts, *ALDH16A1* RNA best predicts DERA protein once *DERA* RNA is accounted for (median 0.371), and it stays first when any one tumor type is left out (Fig. 1C). In the reverse direction, *DERA* RNA ranks 2,304th for ALDH16A1 protein (Fig. 1D). The asymmetry recurs in cancer cell lines. In the proteome of 363 lines of the Cancer Cell Line Encyclopedia (CCLE) [9], *ALDH16A1* ranks first of 13,259 transcripts for DERA protein (0.476) and *DERA* seventh for ALDH16A1 protein (0.203). In the ProCan proteome [10], *ALDH16A1* ranks second of 13,017 (0.220) and *DERA* 1,836th (Fig. 1E). The two proteins also track in CCLE lines after adjusting for both RNAs (0.546; Fig. 1F) and in normal kidney, head and neck, and lung tissue next to tumors (0.518 to 0.751).\n\nTwo further results address the direction of the effect. A protein that is stable only in a complex shows little of its own gene's copy-number changes, because unpaired copies are degraded [11][12]. Across CCLE lines, *DERA* copy number moves its RNA (0.541) much more than its protein (0.177). This attenuation of 0.364 is at percentile 87.7 of 7,371 genes, whereas ALDH16A1 is attenuated by 0.120, at percentile 41.0 (Fig. 2A). In CPTAC tumors the medians are 0.292 and 0.009 (Fig. 2B). In 202 induced pluripotent stem cell lines from 151 donors [13], rs13394-T is the lead variant for *ALDH16A1* expression (16.2% less ALDH16A1 protein per allele). Each copy went with 5.8% less DERA protein after adjusting for *DERA* RNA (95% interval −10.0% to −1.5%; P 0.0094). *DERA* RNA did not change (P 0.59), and the effect disappeared once ALDH16A1 protein entered the model (Fig. 2C, D). This genetic result is nominal. No experiment has yet measured DERA protein after removing ALDH16A1. A cell line without *DERA* also has low ALDH16A1 (Fig. 2E), so the two proteins may stabilize each other. Measuring DERA protein, RNA, and turnover in *ALDH16A1*-knockout cells, with the reciprocal *DERA* knockout, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of ALDH16A1 protein binding and setting DERA protein; per-cohort dot plots in which the two proteins correlate strongly and the two RNAs barely; histograms of all transcripts in which ALDH16A1 RNA ranks first for DERA protein while DERA RNA lies in the middle for ALDH16A1 protein; bars showing the same asymmetry in two cell-line collections; and a scatter of the two protein residuals in CCLE lines.",
+      "caption": "DERA protein follows ALDH16A1 more than its own RNA. (A) The proposal. ALDH16A1 protein binds DERA and sets its level, so *ALDH16A1* RNA predicts DERA protein, while *DERA* RNA has a weak effect. (B) Partial rank correlation of ALDH16A1 and DERA proteins after adjusting for both RNAs (magenta) and of the two RNAs (gray) in ten CPTAC tumor types (filled; 56 to 119 tumors each, adjusted for three RNA and three protein components) and four sets of adjacent normal tissue (open; 46 to 97 samples, no components). (C) Median across the ten tumor types of each transcript's partial correlation with DERA protein after adjusting for *DERA* RNA (12,875 transcripts, log scale); *ALDH16A1* ranks first (0.371). (D) The same for ALDH16A1 protein after adjusting for *ALDH16A1* RNA; *DERA* ranks 2,304th (0.072). (E) The two cross correlations in CCLE and ProCan cell lines, with each RNA's rank among all transcripts above its bar (forward models on 13,259 and 13,017 transcripts; the ProCan reverse model on 13,130 transcripts in 393 lines). (F) Residuals of DERA and ALDH16A1 proteins after both RNAs and covariates in 363 CCLE lines (partial rank correlation 0.546). Tumor types are glioblastoma (GBM), clear cell renal cell carcinoma (CCRCC), lung squamous cell carcinoma (LSCC), head and neck squamous cell carcinoma (HNSCC), lung adenocarcinoma (LUAD), ovarian cancer (OV), breast cancer (BRCA), colon adenocarcinoma (COAD), uterine endometrial carcinoma (UCEC), and pancreatic ductal adenocarcinoma (PDAC); adjacent normal sets are named for the tumors they were taken next to.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five-panel figure: a scatter of copy-number effects on RNA against protein for all CCLE genes, with DERA far below the diagonal and ALDH16A1 near it; per-tumor-type attenuation, higher for DERA than ALDH16A1 in most types; DERA protein in stem cell lines falling slightly with the number of ALDH16A1-lowering alleles; a forest plot of per-allele effects; and a scatter in which the line without DERA has low ALDH16A1.",
+      "caption": "DERA is buffered against its own gene dosage, and a variant that lowers ALDH16A1 nominally lowers DERA protein. (A) Spearman correlation of copy number with RNA against copy number with protein for 7,371 genes in 363 CCLE lines; distance below the diagonal is attenuation. *DERA*, 0.541 and 0.177 (attenuation 0.364, percentile 87.7); *ALDH16A1*, 0.484 and 0.364 (0.120, percentile 41.0). (B) Attenuation of DERA and ALDH16A1 in each CPTAC tumor type (abbreviations as in Fig. 1) after adjusting for the six components (medians 0.292 and 0.009). (C) DERA protein in 202 HipSci stem cell lines after adjusting for *DERA* RNA and covariates, by the number of rs13394-T alleles, which lower ALDH16A1 (bars, means; 12, 74, and 116 lines from 9, 53, and 89 donors). (D) Change per rs13394-T allele with 95% intervals (donor-clustered standard errors): ALDH16A1 protein −16.2%; DERA protein −6.6% (P 0.010); DERA protein given *DERA* RNA −5.8% (P 0.0094); DERA protein given both RNAs +0.5% (P 0.89); HPRT1 protein −1.8% (P 0.64). (E) ALDH16A1 protein given its RNA and covariates against DERA protein (z scores) in 363 CCLE lines. LMSU, which has no copy of *DERA*, has the lowest DERA protein and the third-lowest ALDH16A1 residual (z −2.55)."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "DERA and ALDH16A1 proteins track each other closely in ten tumor types although their RNAs do not.",
+      "body": "Across 951 CPTAC tumors [8], the partial rank correlation of the two proteins after adjusting for both RNAs and six components had a median of 0.764 over ten tumor types, from 0.534 in pancreatic cancer to 0.812, and it was positive in all ten. Without the components the median was 0.771. The two RNAs, adjusted for the components, had a median of −0.020 (−0.271 to 0.158). Before any adjustment, the median correlations of DERA protein were 0.169 with its own RNA, 0.337 with *ALDH16A1* RNA, and 0.805 with ALDH16A1 protein. HPRT1, the partner proposed for ALDH16A1 from modeling [2], gave a median of 0.008 in the same model as DERA. In adjacent normal tissue, without components, the protein correlation was 0.730 in kidney (72 samples), 0.751 in head and neck (46), 0.610 next to lung squamous cell carcinomas (94), and 0.518 next to lung adenocarcinomas (97) (Fig. 1B). HPRT1 protein gave −0.067 to 0.349 with ALDH16A1 protein in the same model. In cancer cell lines, after adjusting for both RNAs and covariates, the two proteins tracked at 0.546 in 363 CCLE lines (Fig. 1F) and 0.356 in 306 ProCan lines.",
+      "limitations": "Co-abundance can come from shared control of synthesis or decay, and six components cannot capture every source of shared variation. Tumors mix cell types, and the adjacent tissue sets are small.",
+      "data": "CPTAC pan-cancer proteome (BCM harmonized), RNA (Broad), and gene copy number (BCM), Proteomic Data Commons; ten tumor cohorts and four adjacent normal sets. CCLE and ProCan proteomes with DepMap 24Q4 RNA.",
+      "method": "Partial Spearman correlations by rank residualization within each cohort, adjusted for three RNA and three protein components (leading eigenvectors of percentile-ranked, column-normalized matrices of genes with TPM above 0.1 in at least 60% of tumors or proteins quantified in at least 70%). Values are medians across the ten tumor cohorts; adjacent normal sets with at least 25 cases were analyzed without components. Cell-line covariates were as in the next item."
+    },
+    {
+      "heading": "Among all transcripts, *ALDH16A1* RNA best predicts DERA protein, while *DERA* RNA hardly predicts ALDH16A1 protein.",
+      "body": "For each of 12,875 transcripts measured in all ten tumor types, we computed its partial correlation with DERA protein after adjusting for *DERA* RNA. *ALDH16A1* ranked first (median 0.371), was positive in all ten types, and stayed first whichever type was left out. The next were *VRK3* (0.290), *NOSIP*, and *PIH1D1*. Of 5,118 proteins, DERA was the one most tied to *ALDH16A1* RNA, while HPRT1 ranked 2,705th (−0.003). In the reverse direction, *DERA* RNA ranked 2,304th for ALDH16A1 protein (0.072) (Fig. 1C, D). Cell lines repeated the asymmetry, with forward and reverse ranks of 1 and 7 in CCLE [9] and 2 and 1,836 in ProCan [10], whose lines exclude patients already in CCLE (Fig. 1E). In CCLE, *ALDH16A1* copy number predicted DERA protein beyond *DERA* RNA and copy number (0.293), more than *DERA* copy number predicted ALDH16A1 protein (0.135), and it did not predict *DERA* RNA (−0.089). In ProCan the values were 0.137, 0.098, and −0.066.",
+      "limitations": "The ten highest-ranked transcripts for DERA protein, *ALDH16A1* included, all lie on 19q13, so regional copy number may carry part of the signal. An asymmetry in which RNA predicts which protein fits ALDH16A1 setting DERA but does not prove it.",
+      "data": "CPTAC pan-cancer data; CCLE TMT proteome (Nusinow et al. 2020); ProCan DIA proteome (Gonçalves et al. 2022); DepMap 24Q4 RNA and gene copy number.",
+      "method": "Each transcript's partial Spearman correlation with the protein after adjusting for that protein's own RNA and the components, summarized as the median across cohorts and ranked. In cell lines, covariates were lineage, CCLE ten-plex, and ten protein components, RNA was DepMap 24Q4 log2(TPM + 1) for genes above log2(1.1) in at least 60% of lines, and one line was kept per patient."
+    },
+    {
+      "heading": "DERA protein is buffered against its own gene dosage and ALDH16A1 is not, the pattern expected for a subunit held by a limiting partner.",
+      "body": "Attenuation, the correlation of a gene's copy number with its RNA minus that with its protein, is high for subunits of complexes whose excess copies are degraded [11][12]. Across 7,371 genes in 363 CCLE lines, the median attenuation was 0.152 and the upper quartile began at 0.264. *DERA* copy number correlated 0.541 with its RNA and 0.177 with its protein, an attenuation of 0.364 (percentile 87.7); *ALDH16A1* gave 0.484 and 0.364, an attenuation of 0.120 (percentile 41.0) (Fig. 2A). In CPTAC tumors the median attenuation over ten types was 0.292 for DERA and 0.009 for ALDH16A1 after adjusting for the components, and 0.328 and −0.016 without them. Among 5,122 genes without component adjustment, DERA ranked at percentile 95.1 and ALDH16A1 at percentile 13.7 (Fig. 2B). If ALDH16A1 limits DERA, surplus DERA without a partner should be degraded, while ALDH16A1 should follow its gene.",
+      "limitations": "Buffering marks proteins that depend on some partner without naming it. DERA could be held by another protein, and ALDH16A1 could be in excess in these cells while still being stabilized by DERA.",
+      "data": "DepMap 24Q4 gene copy number and RNA; CCLE proteome; CPTAC BCM gene-level copy number with matched RNA and protein.",
+      "method": "Spearman correlations across CCLE lines for proteins quantified in at least 70% of lines, with at least 50 lines per pair of values, or within each CPTAC cohort, and the percentile of each gene among all genes passing the same filters."
+    },
+    {
+      "heading": "In stem cell lines, the allele that lowers ALDH16A1 nominally lowers DERA protein without changing *DERA* RNA.",
+      "body": "In the proteomes of 202 induced pluripotent stem cell lines from 151 donors of the Human Induced Pluripotent Stem Cell Initiative (HipSci) [13], rs13394-T, the lead variant for *ALDH16A1* RNA and protein, lowered ALDH16A1 protein by 16.2% per allele (95% interval −19.9% to −12.3%; P 1.9 × 10⁻¹²). Each T allele went with 6.6% less DERA protein (P 0.010) and 5.8% less after adjusting for *DERA* RNA (P 0.0094). *DERA* RNA, on another chromosome, did not change (P 0.59), and neither did HPRT1 protein (−1.8%, P 0.64). Adjusting for *ALDH16A1* RNA as well (+0.5%, P 0.89) or for ALDH16A1 protein (+3.0%, P 0.29) removed the DERA effect, as expected if the effect runs through ALDH16A1. The DERA effect held with one line per donor (−5.9%, P 0.022), with donor age and labeling channel as extra covariates (−4.9%, P 0.046), and when any one donor was left out (largest P 0.028) (Fig. 2C, D).",
+      "limitations": "The result is nominal. DERA ranked 83rd of 6,304 proteins for association with this allele, and without the 9 donors carrying no T allele the estimate was similar but no longer nominally significant (−6.7%, P 0.059). The same variant is a missense change in the neighboring gene *PIH1D1*, which ranked fourth for DERA protein in the tumor scan. A route through PIH1D1 is therefore not excluded, although adjusting for ALDH16A1 removed the effect.",
+      "data": "HipSci proteome, RNA, and lead-variant source data (Mirauta et al. 2020) with the authors' public genotype subset.",
+      "method": "Linear regression of log2 protein or RNA on allele dosage, each donor given equal total weight, with donor-clustered standard errors and two-sided t tests; covariates were proteomic batch, sex, feeder-free culture, protein loading, and five genotype components computed outside chromosomes 12, 19, and X. Percent change per allele is 2 raised to the coefficient, minus 1."
+    },
+    {
+      "heading": "In interaction maps, DERA is the dominant partner of ALDH16A1, and the two form a complex of their own.",
+      "body": "In OpenCell, endogenously tagged ALDH16A1 in HEK293T cells pulled down DERA at an interaction stoichiometry of 0.696, percentile 89.7 among all 29,922 interactions in the resource [5]. The next of its five partners, DCTN2, reached 0.0041. hu.MAP 3.0 places the two proteins in a two-member complex (huMAP3_01605.1) at the highest of its six confidence levels, and lists 10 complexes that contain both [6].",
+      "limitations": "The physical association was already known, and binding alone does not show that either protein sets the other's level.",
+      "data": "OpenCell protein interaction table; hu.MAP 3.0 complexes with confidence scores (September 22, 2024 release).",
+      "method": "Percentile of the ALDH16A1 to DERA interaction stoichiometry among all rows of the OpenCell interaction table; hu.MAP 3.0 complexes whose member lists include both genes."
+    }
+  ],
+  "against": [
+    {
+      "heading": "No experiment has removed ALDH16A1 and measured DERA, so the direction rests on correlations and one nominal genetic test",
+      "body": "No knockout or knockdown proteome of *ALDH16A1* is public. The asymmetries in RNA prediction and in dosage buffering fit ALDH16A1 setting DERA, but each could arise in other ways, for example if DERA turnover depended on cell states that also raise *ALDH16A1* RNA. The stem cell result would not pass a proteome-wide threshold (DERA ranked 83rd of 6,304 proteins). It also depends partly on 9 donors without a T allele (P 0.059 without them). The data also cannot separate effects on DERA synthesis from effects on its decay."
+    },
+    {
+      "heading": "The two proteins may stabilize each other, since the one cell line without DERA also has very low ALDH16A1",
+      "body": "LMSU, the only CCLE line with no copy of *DERA*, has the lowest DERA protein of 363 lines and the third-lowest ALDH16A1 protein after adjusting for its RNA (z −2.55) (Fig. 2E). In CCLE, *DERA* RNA also ranks seventh of 13,259 transcripts for ALDH16A1 protein (0.203), and the CPTAC reverse median is above zero (0.072). Mutual stabilization would keep the pair coupled but would weaken the claim that ALDH16A1 is the limiting partner."
+    },
+    {
+      "heading": "The transcripts that best predict DERA protein all lie near ALDH16A1 on chromosome 19, so regional copy number may carry part of the signal",
+      "body": "All ten of the highest-ranked transcripts for DERA protein, *ALDH16A1* included, are on 19q13, and the first four, among them *VRK3* (0.290), *NOSIP*, and *PIH1D1*, share band 19q13.33. Genes in a region gain and lose copies together in tumors, so these neighbors share the dosage of *ALDH16A1*. *ALDH16A1* still ranks first, and in CCLE its RNA still predicts DERA protein after both copy numbers are added (0.399). But a regional change could also act through another 19q13 gene."
+    },
+    {
+      "heading": "The coupling weakens in normal lung, and the two genes share almost no fitness effects in knockout screens",
+      "body": "In normal lung next to squamous cell carcinomas (94 samples), *ALDH16A1* RNA did not predict DERA protein (−0.038), although the two proteins still tracked each other (0.610). Across 1,178 DepMap cell lines [15], CRISPR knockout effects of *ALDH16A1* and *DERA* correlated at 0.050, and *ALDH16A1* ranked 3,458th of 17,915 genes by correlation with *DERA*. A partner that limits DERA might be expected to share some of its fitness effects."
+    },
+    {
+      "heading": "A plasma mass-spectrometry study that measures DERA saw no effect of the ALDH16A1-lowering allele",
+      "body": "In a mass-spectrometry genome-wide association study (GWAS) of plasma proteins in 1,153 people [14], rs13394-T changed DERA by −0.033 standard deviations (SE 0.050; P 0.51). This null is weak evidence either way. No variant within about 500 kb of *DERA* reached P < 10⁻⁵ (smallest P 0.0072 among 1,570 variants), so the plasma measurement may be too noisy to detect a modest effect."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Knock out ALDH16A1 and measure DERA",
+        "plan": "In two human cell lines that express both genes, delete *ALDH16A1* and, separately, *DERA*, with rescue by the wild-type cDNA. Measure both proteins by targeted mass spectrometry or immunoblot, both RNAs by qPCR, and DERA turnover by cycloheximide chase or pulsed SILAC.",
+        "outcomes": "Lower DERA protein with unchanged *DERA* RNA, a shorter DERA half-life, and rescue by ALDH16A1 would support the claim. A similar loss of ALDH16A1 after *DERA* deletion would point to mutual stabilization, and unchanged DERA would argue against ALDH16A1 setting its level in these cells."
+      },
+      {
+        "title": "Use cells with low ALDH16A1",
+        "plan": "SMARCA4 drives *ALDH16A1* expression in lung cancer cells [7]. Compare DERA protein and RNA in SMARCA4-deficient lung cancer cells, the same cells with SMARCA4 restored, and the same cells with ALDH16A1 restored alone.",
+        "outcomes": "DERA protein rising with ALDH16A1 restoration alone, without a change in *DERA* RNA, would extend the claim to a disease-relevant setting. A rise only with SMARCA4 restoration would implicate other SMARCA4 targets, and no change would weaken the claim."
+      },
+      {
+        "title": "Replicate in held-out proteomes",
+        "plan": "Compute the same protein coupling and transcript ranking in proteogenomic cohorts outside these data, such as other tumor types or normal tissues with matched RNA and protein, and test rs13394 on DERA in larger tissue or plasma proteomic GWAS that also show a *DERA* cis signal.",
+        "outcomes": "Coupling above 0.4 with *ALDH16A1* in the top 1% of transcripts would show that the pattern holds beyond these data. Coupling without the asymmetry would favor a mutual complex, and coupling below 0.2 in large cohorts would narrow the claim."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could this link ALDH16A1 to gout?",
+      "a": "A missense variant in *ALDH16A1* raises serum urate and gout risk [1], and modeling proposed that ALDH16A1 acts through HPRT1, an enzyme of purine recycling [2]. In tumors, HPRT1 protein showed no coupling with ALDH16A1 (median 0.008), while DERA showed strong coupling. Whether the gout variant weakens binding to DERA or lowers DERA protein is untested, and a route from DERA to urate would still need to be shown."
+    },
+    {
+      "q": "What would cells lose if DERA protein fell?",
+      "a": "DERA lets cells draw energy from deoxyinosine when mitochondrial ATP production is blocked, and cells with less DERA form fewer stress granules and are more prone to apoptosis after clotrimazole stress [3]. If ALDH16A1 sets DERA protein, cells without ALDH16A1 should lose these capacities, which would give a functional readout beyond protein levels."
+    },
+    {
+      "q": "Does the coupling hold outside tumors?",
+      "a": "In normal tissue next to tumors, the two proteins tracked at 0.518 to 0.751 after adjusting for both RNAs, and the genetic result comes from noncancerous stem cell lines. Normal lung next to squamous cell carcinomas lacked the RNA asymmetry (−0.038), so healthy tissue proteomes with matched RNA would show how far the pattern extends."
+    }
+  ],
+  "prior_art": "Pantouris et al. noted that human ALDH16A1 had been predicted to interact with DERA [4], and the association appears in OpenCell [5] and hu.MAP 3.0 [6]. None of these reports DERA abundance. Bi et al. showed that ALDH16A1 binds thioredoxin and promotes its lysosomal degradation [7], and their interaction data list DERA without discussing it. Using copy-number attenuation and partner coupling to find proteins whose level is set by a complex partner follows Gonçalves et al. [11] and Sousa et al. [12], neither of which discusses this pair. Testing a variant that changes one protein for effects on its binding partner follows Mirauta et al. [13]. In the same stem cell lines, they found that such partner effects run in the same direction as the effect on the variant's own protein, consistent with stabilization by binding. This pair is not among the effects they report. We add the RNA-independent coupling of the two proteins across tumors and cell lines, its asymmetry, the dosage buffering of DERA alone, and the germline test in stem cells.",
+  "data": [
+    {
+      "name": "CPTAC pan-cancer proteogenomics (Proteomic Data Commons)",
+      "detail": "BCM harmonized proteome, Broad RNA (TPM), and BCM gene-level copy number for 951 tumors of ten types and adjacent normal tissue.",
+      "links": [
+        {
+          "label": "pdc.cancer.gov",
+          "url": "https://pdc.cancer.gov/pdc/cptac-pancancer"
+        }
+      ]
+    },
+    {
+      "name": "CCLE proteome (Nusinow et al. 2020)",
+      "detail": "TMT protein quantification of cancer cell lines; 363 lines after keeping one per patient.",
+      "links": [
+        {
+          "label": "gygi.hms.harvard.edu",
+          "url": "https://gygi.hms.harvard.edu/publications/ccle.html"
+        }
+      ]
+    },
+    {
+      "name": "ProCan pan-cancer proteome (Gonçalves et al. 2022)",
+      "detail": "DIA protein matrix of cancer cell lines, excluding patients already in CCLE.",
+      "links": [
+        {
+          "label": "figshare 19345397",
+          "url": "https://doi.org/10.6084/m9.figshare.19345397"
+        }
+      ]
+    },
+    {
+      "name": "DepMap 24Q4",
+      "detail": "Cell line annotations, RNA (log2 TPM + 1), relative and absolute gene copy number, and CRISPR (Chronos) gene effects for 1,178 lines.",
+      "links": [
+        {
+          "label": "depmap.org",
+          "url": "https://depmap.org/portal/"
+        }
+      ]
+    },
+    {
+      "name": "HipSci proteome and genotypes (Mirauta et al. 2020)",
+      "detail": "eLife source data for 202 induced pluripotent stem cell lines from 151 donors and the authors' public genotype subset.",
+      "links": [
+        {
+          "label": "eLife 57390",
+          "url": "https://elifesciences.org/articles/57390"
+        },
+        {
+          "label": "github.com/hipsci/Elife2020",
+          "url": "https://github.com/hipsci/Elife2020"
+        }
+      ]
+    },
+    {
+      "name": "Plasma protein GWAS (Suhre et al. 2025)",
+      "detail": "Harmonized summary statistics for plasma DERA, GWAS Catalog GCST90571175, read for the ALDH16A1 and DERA regions.",
+      "links": [
+        {
+          "label": "GCST90571175",
+          "url": "https://www.ebi.ac.uk/gwas/studies/GCST90571175"
+        }
+      ]
+    },
+    {
+      "name": "OpenCell and hu.MAP 3.0",
+      "detail": "OpenCell protein interaction table and hu.MAP 3.0 complexes with confidence scores.",
+      "links": [
+        {
+          "label": "opencell.czbiohub.org",
+          "url": "https://opencell.czbiohub.org/"
+        },
+        {
+          "label": "humap3.proteincomplexes.org",
+          "url": "https://humap3.proteincomplexes.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Sulem et al. 2011, Nature Genetics. “Identification of low-frequency variants associated with gout and serum uric acid levels.”",
+      "url": "https://doi.org/10.1038/ng.972"
+    },
+    {
+      "n": 2,
+      "text": "Vasiliou et al. 2013, Chemico-Biological Interactions. “ALDH16A1 is a novel non-catalytic enzyme that may be involved in the etiology of gout via protein–protein interactions with HPRT1.”",
+      "url": "https://doi.org/10.1016/j.cbi.2012.12.018"
+    },
+    {
+      "n": 3,
+      "text": "Salleron et al. 2014, Biochimica et Biophysica Acta, Molecular Cell Research. “DERA is the human deoxyribose phosphate aldolase and is involved in stress response.”",
+      "url": "https://doi.org/10.1016/j.bbamcr.2014.09.007"
+    },
+    {
+      "n": 4,
+      "text": "Pantouris et al. 2019, Chemico-Biological Interactions. “Expression, purification and crystallization of the novel Xenopus tropicalis ALDH16B1, a homologue of human ALDH16A1.”",
+      "url": "https://doi.org/10.1016/j.cbi.2019.03.009"
+    },
+    {
+      "n": 5,
+      "text": "Cho et al. 2022, Science. “OpenCell: Endogenous tagging for the cartography of human cellular organization.”",
+      "url": "https://doi.org/10.1126/science.abi6983"
+    },
+    {
+      "n": 6,
+      "text": "Fischer et al. 2025, Molecular Systems Biology. “hu.MAP3.0: atlas of human protein complexes by integration of >25,000 proteomic experiments.”",
+      "url": "https://doi.org/10.1038/s44320-025-00121-5"
+    },
+    {
+      "n": 7,
+      "text": "Bi et al. 2025, Nature Communications. “Targeting ALDH16A1 mediated thioredoxin lysosomal degradation to enhance ferroptosis susceptibility in SMARCA4-deficient NSCLC.”",
+      "url": "https://doi.org/10.1038/s41467-025-63687-6"
+    },
+    {
+      "n": 8,
+      "text": "Li et al. 2023, Cancer Cell. “Proteogenomic data and resources for pan-cancer analysis.”",
+      "url": "https://doi.org/10.1016/j.ccell.2023.06.009"
+    },
+    {
+      "n": 9,
+      "text": "Nusinow et al. 2020, Cell. “Quantitative proteomics of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.12.023"
+    },
+    {
+      "n": 10,
+      "text": "Gonçalves et al. 2022, Cancer Cell. “Pan-cancer proteomic map of 949 human cell lines.”",
+      "url": "https://doi.org/10.1016/j.ccell.2022.06.010"
+    },
+    {
+      "n": 11,
+      "text": "Gonçalves et al. 2017, Cell Systems. “Widespread post-transcriptional attenuation of genomic copy-number variation in cancer.”",
+      "url": "https://doi.org/10.1016/j.cels.2017.08.013"
+    },
+    {
+      "n": 12,
+      "text": "Sousa et al. 2019, Molecular & Cellular Proteomics. “Multi-omics characterization of interaction-mediated control of human protein abundance levels.”",
+      "url": "https://doi.org/10.1074/mcp.RA118.001280"
+    },
+    {
+      "n": 13,
+      "text": "Mirauta et al. 2020, eLife. “Population-scale proteome variation in human induced pluripotent stem cells.”",
+      "url": "https://doi.org/10.7554/eLife.57390"
+    },
+    {
+      "n": 14,
+      "text": "Suhre et al. 2025, Nature Genetics. “A genome-wide association study of mass spectrometry proteomics using a nanoparticle enrichment platform.”",
+      "url": "https://doi.org/10.1038/s41588-025-02413-w"
+    },
+    {
+      "n": 15,
+      "text": "Tsherniak et al. 2017, Cell. “Defining a cancer dependency map.”",
+      "url": "https://doi.org/10.1016/j.cell.2017.06.010"
+    }
+  ],
+  "sketch": "sketches/aldh16a1-dera.svg"
+}

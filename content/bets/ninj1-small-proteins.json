@@ -1,0 +1,205 @@
+{
+  "slug": "ninj1-small-proteins",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Protein QTLs",
+    "Mass spectrometry",
+    "Measurement artifacts"
+  ],
+  "title": "Proteins tied to the *NINJ1* locus by mass spectrometry may be unusually small and lack affinity-assay support",
+  "short": "A size-skewed protein hotspot",
+  "card": "Blood proteins tied to the *NINJ1* locus by one mass-spectrometry study are unusually small and unconfirmed by affinity assays, suggesting an artifact. Genetic studies of disease should then set them aside.",
+  "significance": "The largest cluster of genetic effects on blood proteins in a mass-spectrometry study may be an artifact of sample handling or measurement. Variants near the gene *NINJ1* were linked to 60 proteins, as if *NINJ1* controlled them all, and the study's authors noted that this might be technical. The proteins are less than half the typical length, a skew no other large cluster shows. None of the links holds when the same donors are tested with antibody- or aptamer-based assays, which confirm about three in ten of the study's other such links. If it is an artifact, the cluster should be kept out of maps of protein regulation and of studies that use these variants to find causes of disease. Protein size also offers a check for similar clusters.",
+  "summary": "We propose that the associations of 60 plasma proteins with variants near *NINJ1*, reported by a nanoparticle-enriched mass-spectrometry study, may be an artifact of the method or of sample handling. The proteins are unusually small, and none of the associations is confirmed by affinity assays in the same donors. A protein quantitative trait locus (pQTL) is a genetic variant associated with the level of a protein in blood. A trans pQTL acts on a protein encoded elsewhere in the genome, and a variant with many trans targets is usually interpreted as a regulator. In plasma from British South Asians of the Genes & Health cohort (1,413 donors in these analyses), Pietzner and colleagues measured proteins by mass spectrometry after enrichment on nanoparticles. Their most pleiotropic trans pQTL, near *NINJ1*, was associated with 60 protein groups [1]. The targets were not enriched for any pathway, which the authors said left “the possibility of a platform-specific analytical effect” [1], and an earlier version of the study pointed to *NINJ1*'s role in cell death and to blood cell death during sample handling [2]. NINJ1 mediates rupture of the plasma membrane in lytic cell death [3].\n\nThe 60 targets are small proteins. Their median canonical length is 187 amino acids, compared with 450 for the 5,672 other measured proteins (P = 2.7 × 10⁻²⁰) and 532 for the 223 targets of other trans pQTLs. Of the 59 with a UniProt entry, 45 are 250 residues or shorter (Fig. 1A). Control sets matched on missingness, abundance, the number of peptide precursors, and a soluble-cytoplasmic flag have a median length of 315, and none of 10,000 such sets reaches 187 (Fig. 1B). The six other trans clusters in the study with at least seven targets have medians of 459 to 893 residues, and the 23 proteins tied by Olink to the same region in the UK Biobank Pharma Proteomics Project (UKB-PPP) have a median of 465 (Fig. 1C). Bead-based enrichment is known to favor small proteins [4], so a size skew confined to one locus and one platform is what a method-specific effect could produce.\n\nThe associations also fail an independent test. Many of the same donors were measured with Olink and SomaLogic, which detect proteins with antibodies or aptamers, and the study's look-up table holds 79 such measurements for 52 of the 60 targets. None replicates at a Bonferroni threshold of P < 0.05/391 (best P = 0.011), whereas 92 of 312 look-ups for other trans associations do (Fig. 2B). Poor agreement between platforms does not explain this. Among look-ups whose two measurements of the protein correlate across donors (ρ > 0.3), none of 42 *NINJ1*-locus associations replicates, compared with 88 of 139 others. Most affinity effects (59 of 79) point the same way as the mass-spectrometry effects, which leaves room for a small real effect. But they are far weaker, with a median of 0.034 SD per allele, compared with 0.45 SD (Fig. 2A). In UKB-PPP [5], where a median of 33,527 donors were analyzed per protein, none of the 17 targets that Olink measures has an association at the locus [6].\n\nIf the hypothesis is right, the 60 associations say little about what *NINJ1* does to these proteins and should be left out of trans-pQTL networks and of Mendelian randomization, which uses such variants to test whether a protein causes disease. Protein size then offers a quick check for trans hotspots in other nanoparticle mass-spectrometry studies. The locus may still have real effects. In UKB-PPP it is tied to 23 other proteins, most often (7 of them) through rs12342201, a variant associated with lower serum lactate dehydrogenase [7]. That variant has r² below 0.05 with each of the three mass-spectrometry lead variants that carry 59 of the 60 targets, so it appears to be a separate signal. Two explanations fit the 60 associations: capture on the nanoparticles, as bead-based enrichment favors small proteins [4], or a genotype effect on the release of cytosolic proteins from blood cells after sampling [2][3]. Measuring genotyped samples without nanoparticle enrichment, or after controlled delays before processing, would separate them.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure: cumulative length distributions in which the NINJ1-locus targets are shifted to much shorter proteins than other measured proteins and other trans targets; a histogram of matched control-set medians lying well above the targets' median; and median target lengths of seven trans clusters plus the Olink view of the same locus, in which only the NINJ1 cluster is small.",
+      "caption": "Only the proteins tied to the *NINJ1* locus by mass spectrometry are small. (A) Cumulative distribution of UniProt canonical length for the 59 *NINJ1*-locus trans targets with a Swiss-Prot entry, the 223 targets of other trans pQTLs, and the 5,672 other measured protein groups with at most 30% missing values (medians 187, 532, and 450 amino acids; P = 2.7 × 10⁻²⁰ for the *NINJ1*-locus targets against other proteins, Mann-Whitney test). (B) Median lengths of 10,000 control sets, each drawing one non-target protein from the stratum of every target (quintiles of mean abundance and of missingness, tertiles of precursor count, and a soluble-cytoplasmic flag); their median is 315, and none reaches the targets' 187 (magenta line). (C) Median target length of every trans cluster (lead variants binned per 1 Mb) with at least seven targets, labeled by the gene the study assigns to the lead variant, with the number of targets (*NINJ1* in magenta); dotted line, median of the other measured proteins (450). Bottom row (exploratory), the 23 proteins tied to chr9:92.9–93.4 Mb by Olink in UKB-PPP (violet, median 465) and all 2,933 UKB-PPP proteins with pQTL studies in Open Targets (open circle, median 406). Mass-spectrometry data from Pietzner et al. [1]; UKB-PPP credible sets from Open Targets [6].",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: a scatter of mass-spectrometry against affinity effects in which the NINJ1-locus look-ups sit near zero affinity effect while many other trans associations replicate; bars showing that no NINJ1-locus look-up replicates against 29% and 63% of others; and strips showing that the two platforms agree at least as well on the NINJ1-locus targets as on other proteins.",
+      "caption": "None of the *NINJ1*-locus associations replicates on affinity platforms in the same donors. (A) For each trans pQTL with an Olink or SomaLogic look-up, the mass-spectrometry effect (absolute, SD per allele) against the affinity effect in the same direction; blue, the 92 other trans look-ups that replicate (same sign and P < 0.05/391); gray, the 220 that do not; magenta, the 79 *NINJ1*-locus look-ups for 52 proteins, none of which replicates; dashed line, equal effects. (B) Share of look-ups that replicate: 0 of 79 *NINJ1*-locus look-ups against 92 of 312 others (Fisher P = 4.6 × 10⁻¹¹; an exploratory comparison), and 0 of 42 against 88 of 139 among look-ups whose two measurements of the protein correlate across donors (Spearman ρ > 0.3). (C) That correlation for every look-up; black lines, medians (0.33 and 0.21); gray line, ρ = 0.3. Data from Supplementary Table 11 of Pietzner et al. [1].",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The 60 proteins tied to the *NINJ1* locus are less than half the length of other measured proteins.",
+      "body": "Supplementary Table 9 of the source study lists 60 protein groups with a trans pQTL whose lead variant lies within 1 Mb of chr9:93,122,219, the *NINJ1* 3′-UTR variant the authors named as proxy. Four lead variants carry 32, 21, 6, and 1 of them, all annotated to *NINJ1*. All 60 effects run in the same direction, with the minor allele (10% in the donors, 3.4% in Europeans) lowering every protein [1]. Of the 59 with a Swiss-Prot entry [8], the median canonical length is 187 amino acids (interquartile range 138.5 to 245), compared with 450 for the 5,672 other protein groups measured with at most 30% missing values (P = 2.7 × 10⁻²⁰) and 532 for the 223 targets of other trans pQTLs (P = 1.4 × 10⁻¹⁷). Of the targets, 45 (76%) are 250 residues or shorter, compared with 21% of other proteins (Fig. 1A).",
+      "limitations": "Canonical length is a proxy for the size of what circulates, which may be a fragment or a complex. This is one cohort measured on one platform.",
+      "data": "Pietzner et al. 2026, Supplementary Tables 1 and 9; UniProt release 2026_04 (Swiss-Prot, human)",
+      "method": "Trans rows of Supplementary Table 9 within 1 Mb of chr9:93,122,219 define the targets; the background is every protein group in Supplementary Table 1 with at most 30% missing values. Lengths are UniProt canonical lengths of each group's Swiss-Prot accession. Two-sided Mann-Whitney tests."
+    },
+    {
+      "heading": "Matching on technical features of the measurements does not remove the size difference.",
+      "body": "Small proteins might be measured differently, so the targets were compared with controls matched on the study's own quality measures. In 10,000 control sets drawn within strata of mean abundance, missingness, number of peptide precursors, and a soluble-cytoplasmic flag, the median length is 315 (95% of sets between 248 and 377), and no set reaches 187 (Fig. 1B). Twenty nearest neighbors per target on missingness, abundance, variability, and precursor count, within the same cytoplasmic class, give a pooled median of 298.5, again with none of 20,000 resampled sets at or below 187 (370 to 390 without the precursor count). In a logistic regression of target status on log length, these measures, and the soluble-cytoplasmic flag, length keeps a coefficient of −1.85 per standard deviation (SE 0.25, P = 2.9 × 10⁻¹³). In an exploratory check, five of the 59 targets are blood-cell contamination markers defined by Korff and colleagues [4] (odds ratio 8.2, P = 6.2 × 10⁻⁴). Without them, the medians are 178.5 and 452 (P = 1.6 × 10⁻¹⁹).",
+      "limitations": "The matching analysis is exploratory, and unmeasured properties of small proteins, such as how their peptides ionize, could still differ.",
+      "data": "Pietzner et al. 2026, Supplementary Table 1; UniProt release 2026_04; Korff et al. 2025, Dataset EV3",
+      "method": "Strata are quintiles of mean log2 abundance and of missingness, tertiles of log precursor count, and a flag for UniProt cytoplasmic location without transmembrane segment or signal peptide; each control set draws one non-target from the stratum of every target (seed fixed). The nearest-neighbor matching uses standardized square-root missingness, mean, SD, and log mean precursors within the same cytoplasmic class (here UniProt location Cytoplasm or Cytosol), with controls drawn from all 7,670 measured non-targets that have these features, without the missingness cutoff. Regression covariates are standardized."
+    },
+    {
+      "heading": "The size skew is confined to the *NINJ1* cluster and is absent from Olink data for the same region.",
+      "body": "The study's six other trans clusters with at least seven targets, near *ABO*, *TRIM58*, *ARHGEF3*, *F12*, *CFH*, and *ERI1*, have median target lengths of 459 to 893 residues (Fig. 1C). In UKB-PPP, an Olink study [5], 23 of the 2,933 proteins with pQTL studies in Open Targets have a credible set led from chr9:92.9–93.4 Mb [6], and their median length is 465, compared with 406 for the others (P = 0.81, an exploratory test). None of the 17 *NINJ1*-locus targets that Olink measures in UKB-PPP has a credible set there, and none of the 20 measured in any pQTL study in Open Targets does.",
+      "limitations": "The UKB-PPP credible sets in the region have 21 different lead variants, most often rs12342201 (8 proteins). This variant has r² below 0.05 with each of the three main mass-spectrometry leads (59 of the 60 targets) in European and South Asian 1000 Genomes samples, so at least those Olink proteins may reflect a different signal. Linkage between the other 20 lead variants and the mass-spectrometry leads was not checked. The mass-spectrometry minor allele is rarer in Europeans (3.4%) than in the study's donors (10%).",
+      "data": "Pietzner et al. 2026, Supplementary Tables 1 and 9; Open Targets Platform 26.12 (UKB-PPP credible sets); HGNC; Ensembl linkage disequilibrium (1000 Genomes phase 3)",
+      "method": "Clusters bin trans lead variants by chromosome and 1 Mb. UKB-PPP proteins are mapped to UniProt through HGNC; the background is every UKB-PPP protein except the 23 targets. Linkage between rs12342201 and the leads rs4744177, rs3750555, and rs7875586 is from Ensembl, which reports pairs only at r² of 0.05 or more: none of the leads is among the 375 partners of rs12342201 within 500 kb in Europeans or the 295 in South Asians (rs3750555 with rs4744177 gives 0.91 in Europeans as a check)."
+    },
+    {
+      "heading": "None of 79 affinity look-ups of the *NINJ1*-locus associations replicates, against 92 of 312 for other trans associations.",
+      "body": "Supplementary Table 11 of the source study looks up its pQTLs in Olink or SomaLogic measurements of the same protein in the same donors (1,009 SomaLogic and 510 Olink look-ups), 391 of them for trans pQTLs [1]. For the *NINJ1* locus it holds 79 look-ups (60 SomaLogic, 19 Olink) for 52 of the 60 targets. Of these, 59 (75%) have the same sign as the mass-spectrometry effect. But none passes a Bonferroni threshold of P < 0.05/391 (best P = 0.011, for TAGLN2 on SomaLogic), and only 6 reach P < 0.05. Of the other 312 trans look-ups, 92 (29%) replicate (Fisher P = 4.6 × 10⁻¹¹). The difference is not one of assay agreement: the median correlation between the two measurements across donors is 0.33 for the *NINJ1*-locus look-ups and 0.21 for the others, and among look-ups with ρ > 0.3, 0 of 42 replicate, compared with 88 of 139 (63%) (Fig. 2B and C). The median mass-spectrometry effect is 0.45 SD per allele, and the median affinity effect in the same direction is 0.034 SD, with none above 0.15 (Fig. 2A).",
+      "limitations": "Both P values treat look-ups as independent, although several share a protein and all *NINJ1*-locus look-ups share one locus. Counted per protein, 0 of 52 targets replicate, compared with 57 of 163 other proteins (Fisher P = 1.0 × 10⁻⁸). The excess of same-sign look-ups (sign test P = 1.3 × 10⁻⁵) leaves room for a small real effect. Affinity reagents bind epitopes and may miss forms that mass spectrometry counts.",
+      "data": "Pietzner et al. 2026, Supplementary Tables 9 and 11",
+      "method": "A look-up replicates when the affinity effect has the same sign as the mass-spectrometry effect and P < 0.05/391, a Bonferroni correction for the 391 trans look-ups. *NINJ1*-locus look-ups are trans rows within 1 Mb of chr9:93,122,219 for the 60 targets. Fisher's exact test and a two-sided binomial sign test."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Most affinity effects point the same way as the mass-spectrometry effects, so a small real effect of the locus remains possible.",
+      "body": "Of the 79 affinity look-ups, 59 have the same sign as the mass-spectrometry effect, an excess unlikely by chance (sign test P = 1.3 × 10⁻⁵), although several look-ups share a protein. Affinity reagents bind epitopes and may miss fragments or released forms that mass spectrometry counts. If the affinity values are right, only a small part of the reported effects could be real (median 0.034 SD against 0.45 SD). If the affinity assays miss the forms counted, more could be real, so the associations need not all be spurious."
+    },
+    {
+      "heading": "Neither proposed mechanism yet explains why one haplotype would lower so many small proteins together.",
+      "body": "Bead-based enrichment favors small proteins [4], but that explains only which proteins are measured. It does not explain why a *NINJ1* haplotype would lower all 60, which would require the haplotype to change something in plasma that alters capture. Release from blood cells after sampling fits the excess of soluble cytoplasmic proteins (41 of 59), yet in dying mouse macrophages the proteins whose release needed NINJ1 were larger, not smaller [9]. Until a mechanism is shown, the artifact is an inference from the failed replication and the size skew."
+    },
+    {
+      "heading": "The size analysis rests on one cohort and one platform, and the matching analysis is exploratory.",
+      "body": "Canonical length is a proxy for what circulates, which may be a fragment or a complex, and unmeasured properties of small proteins, such as how their peptides ionize, could still differ after matching. The UK Biobank comparison involves a population in which the minor allele is rarer (3.4% against 10%), and the lead variants may tag the causal variant differently there. The absence of Olink support in that cohort is therefore a weaker test than the look-ups in the same donors."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Look for handling signals in existing data",
+        "plan": "In the Genes & Health mass-spectrometry data, test whether the genotype effect on the 60 proteins varies with recorded processing time, batch, or plate, and whether these proteins move with markers of blood-cell lysis in the same samples. Repeat the size and affinity checks for the *NINJ1* locus in any other genotyped cohort measured by nanoparticle-enriched mass spectrometry.",
+        "outcomes": "A genotype effect that grows with processing time or tracks lysis markers would favor release from blood cells. An effect that is steady across handling but absent in another nanoparticle cohort would point to this study's workflow. A steady effect replicated elsewhere would make the capture explanation, or a real effect, more likely, and would guide the experiment."
+      },
+      {
+        "title": "Re-measure genotyped plasma two ways",
+        "plan": "Re-measure plasma from Genes & Health donors with 0, 1, or 2 minor alleles at rs4744177 by mass spectrometry with and without nanoparticle enrichment, using paired tubes processed at once or held before centrifugation. Measure the 60 targets in the same samples by a targeted assay, with other trans pQTLs as controls.",
+        "outcomes": "If other trans pQTLs hold while the genotype effect falls below 0.1 SD without nanoparticle enrichment or with prompt processing, or grows with processing delay, the cluster would be an artifact, and the pattern would show which kind. Effects that shrink without vanishing would leave a small real component. Effects near 0.45 SD in promptly processed plasma without enrichment would count against the claim."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Is it capture by the nanoparticles or release from blood cells?",
+      "a": "Both remain possible. Bead-based workflows enrich small proteins [4], while release from cells fits the excess of soluble cytoplasmic proteins among the targets (41 of 59, or 69%, against 42% of other measured proteins), although length stays significant after allowing for this in the regression. Release is harder to reconcile with the size skew: NINJ1 mediates membrane rupture in dying cells [3], and in dying mouse macrophages the proteins that still left cells lacking NINJ1 were smaller than those whose release needed it [9]. Measuring the same genotyped samples with and without enrichment, and after different processing delays, would separate the two."
+    },
+    {
+      "q": "Does the *NINJ1* region change any blood proteins for real?",
+      "a": "Possibly. In UKB-PPP it is tied to 23 proteins of typical size, and rs12342201, a common *NINJ1* intron variant, is associated with lower serum lactate dehydrogenase [7]. That variant leads the credible sets of 7 of the 23 proteins (and of NINJ1 itself) but has r² below 0.05 with each of the three main mass-spectrometry leads, so it is likely a separate signal. The hypothesis concerns the 60 mass-spectrometry associations of the minor haplotype, whose effects affinity assays do not detect."
+    },
+    {
+      "q": "Should other mass-spectrometry pQTL hotspots be checked the same way?",
+      "a": "The check needs only a target list, UniProt lengths, and the study's own quality measures, and in this study it flagged only the *NINJ1* cluster among seven. Run across other nanoparticle-enriched studies, it would show whether size-skewed hotspots recur, and an affinity look-up in the same donors gives a second test where one exists."
+    }
+  ],
+  "prior_art": "Pietzner and colleagues reported the *NINJ1*-locus hotspot and its 60 targets, found them enriched for no pathway, and wrote that this left “the possibility of a platform-specific analytical effect” [1]. The preprint of the study suggested that the unspecific associations might be attributed to *NINJ1*'s role in programmed cell death and to blood cell death during sample handling [2]. Korff and colleagues showed that bead-based plasma enrichment favors smaller, shorter proteins [4]. We add the small size of the hotspot's targets, the persistence of this skew after technical matching, its absence at other trans clusters and in Olink data, and the locus-specific absence of affinity replication. The look-up values are in the study's supplementary tables, but the pattern was not reported.",
+  "data": [
+    {
+      "name": "Pietzner et al. 2026, Supplementary Tables",
+      "detail": "Tables 1 (8,079 protein groups with quality measures), 9 (1,217 variant–protein associations), and 11 (1,519 Olink and SomaLogic look-ups in the same donors) of the nanoparticle-enriched mass-spectrometry pQTL study, from the supplementary workbook as downloaded on December 25, 2026.",
+      "links": [
+        {
+          "label": "doi.org/10.1038/s41588-026-02697-6",
+          "url": "https://doi.org/10.1038/s41588-026-02697-6"
+        }
+      ]
+    },
+    {
+      "name": "UniProt release 2026_04",
+      "detail": "Canonical length, subcellular location, transmembrane segments, and signal peptides of 20,429 reviewed human entries.",
+      "links": [
+        {
+          "label": "rest.uniprot.org",
+          "url": "https://rest.uniprot.org/"
+        }
+      ]
+    },
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "UKB-PPP pQTL credible sets and study table, with HGNC gene identifiers.",
+      "links": [
+        {
+          "label": "platform.opentargets.org/downloads",
+          "url": "https://platform.opentargets.org/downloads"
+        }
+      ]
+    },
+    {
+      "name": "Korff et al. 2025, Dataset EV3",
+      "detail": "Platelet, erythrocyte, and PBMC contamination marker panels for bead-enriched plasma proteomics.",
+      "links": [
+        {
+          "label": "doi.org/10.1038/s44321-025-00309-0",
+          "url": "https://doi.org/10.1038/s44321-025-00309-0"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl REST linkage disequilibrium",
+      "detail": "Pairwise r² in 1000 Genomes phase 3 European and South Asian samples.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Pietzner et al. 2026, Nature Genetics. “Nanoparticle-enriched mass spectrometry proteomics in British South Asians identifies links between genetic variants, plasma protein levels and disease risk.”",
+      "url": "https://doi.org/10.1038/s41588-026-02697-6"
+    },
+    {
+      "n": 2,
+      "text": "Pietzner et al. 2025, medRxiv (preprint). “Nanoparticle enriched mass spectrometry proteomics in British South Asians identifies novel variant-protein-disease mechanisms.”",
+      "url": "https://doi.org/10.1101/2025.08.12.25333522"
+    },
+    {
+      "n": 3,
+      "text": "Kayagaki et al. 2021, Nature. “NINJ1 mediates plasma membrane rupture during lytic cell death.”",
+      "url": "https://doi.org/10.1038/s41586-021-03218-7"
+    },
+    {
+      "n": 4,
+      "text": "Korff et al. 2025, EMBO Molecular Medicine. “Pre-analytical drivers of bias in bead-enriched plasma proteomics.”",
+      "url": "https://doi.org/10.1038/s44321-025-00309-0"
+    },
+    {
+      "n": 5,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 6,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 7,
+      "text": "Kristjansson et al. 2016, Nature Communications. “Common and rare variants associating with serum levels of creatine kinase and lactate dehydrogenase.”",
+      "url": "https://doi.org/10.1038/ncomms10572"
+    },
+    {
+      "n": 8,
+      "text": "The UniProt Consortium 2025, Nucleic Acids Research. “UniProt: the Universal Protein Knowledgebase in 2025.”",
+      "url": "https://doi.org/10.1093/nar/gkae1010"
+    },
+    {
+      "n": 9,
+      "text": "Ramos et al. 2024, The EMBO Journal. “NINJ1 induces plasma membrane rupture and release of damage-associated molecular pattern molecules during ferroptosis.”",
+      "url": "https://doi.org/10.1038/s44318-024-00055-y"
+    }
+  ],
+  "sketch": "sketches/ninj1-small-proteins.svg"
+}

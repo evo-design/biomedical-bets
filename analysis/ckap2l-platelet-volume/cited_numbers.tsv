@@ -1,0 +1,17 @@
+number	field	source	note
+6.7e-7	figures[0].caption; evidence[0].body; evidence[0].method; summary	[8]	Karczewski et al. 2022 (Genebass), Methods: experiment-wise threshold of 6.7 x 10^-7 for burden tests
+394,841	data	[8]	Karczewski et al. 2022: 394,841 individuals of European ancestry
+191	evidence[1].body	[2]	Hussain et al. 2014 abstract: homozygous frameshift c.571dupA (p.Ile191Asnfs*6) in the first Filippi family; the UK Biobank variant is p.Ile191LeufsTer5 (results/variants_30100.tsv)
+1	summary; figures[0].caption; evidence	identifier	Fig. 1; "1 in 1,400" phrase uses the rounded people-per-allele value
+30080	evidence[0].data	identifier	UK Biobank field for platelet count
+30090	evidence[0].data	identifier	UK Biobank field for plateletcrit
+30100	evidence[1].data; evidence[2].data	identifier	UK Biobank field for mean platelet volume
+30110	evidence[1].data; evidence[2].data	identifier	UK Biobank field for platelet distribution width
+95	summary; figures; evidence	parameter	95% confidence intervals (beta +/- 1.96 SE)
+0.05	evidence[1].body	parameter	nominal significance threshold for single variants
+1e-6	evidence[2].method	parameter	MPV P-value cutoff for selecting rare missense variants (03_missense.py)
+20	evidence[2].method	parameter	minimum allele count for rare missense variants (03_missense.py)
+1	evidence[1].method; evidence[2].method	parameter	allele frequency cap of 1% (Genebass pLoF mask; rare missense rule)
+-10	figures[0].caption	parameter	axis limit at which the missense MPV bar is cut in Fig. 1B
+0.3	terms.levels[1].outcomes	parameter	threshold for an MPV decrease in heterozygous parents (SD)
+10	evidence[1].method; evidence[1].body	parameter	maximum distance in bases between records pooled as one split event (gb_common.collapse_split_records)

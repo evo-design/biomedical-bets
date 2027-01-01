@@ -1,0 +1,315 @@
+{
+  "slug": "ramp1-human-leukocytes",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Drug targets",
+  "topics": [
+    "Species differences",
+    "CGRP receptor",
+    "Neuroimmunology"
+  ],
+  "title": "Unlike in mice, human blood neutrophils and most T cells may lack *RAMP1*, so CGRP results may not transfer",
+  "short": "RAMP1 in human leukocytes",
+  "card": "Unlike mouse cells, most human blood neutrophils and T cells may lack RNA for RAMP1, a CGRP receptor subunit. CGRP-blocking migraine drugs, proposed for infection and cancer, may act differently in patients.",
+  "significance": "The neutrophils and most T cells circulating in human blood may lack a complete receptor for CGRP, a peptide released by pain-sensing nerves, although the matching mouse cells carry one. In mice, CGRP acting on these cells weakens the killing of bacteria and pushes tumor-fighting T cells toward exhaustion, and CGRP-blocking migraine drugs have been proposed for severe infections, with one now in cancer immunotherapy trials. In public RNA data, human blood neutrophils and naive and regulatory T cells make almost none of its subunit RAMP1, and effector and γδ T cells make little. Standard mouse experiments cannot reveal this gap, so these drugs may act through other cells in patients, or less strongly than mouse work predicts. Measuring receptor signaling in fresh human blood cells would test this directly.",
+  "summary": "We propose that human blood neutrophils and most T cells make almost no RNA for RAMP1, the subunit that turns the receptor CALCRL into the receptor for calcitonin gene-related peptide (CGRP) [1], whereas the matching mouse cells make it together with CALCRL. If so, mouse findings on CGRP acting on these leukocytes may not transfer to patients. CGRP is released by pain-sensing nerves, and a series of mouse studies traced its effects on immunity to leukocytes. Nerve CGRP suppressed neutrophil killing of *Streptococcus pyogenes* in soft tissue [2] and neutrophil and γδ T-cell defense in the lung [3], pushed tumor-infiltrating CD8 T cells toward exhaustion through RAMP1 [4], and restrained CD4 T-cell responses [5]. Rimegepant, a CGRP receptor blocker used for migraine, is now in trials together with PD-1 antibodies against cancer [6][7]. On the human side, RAMP1 and CALCRL RNA were not detectable in blood granulocytes, which did not respond to CGRP with cyclic AMP [8]. Two cell atlases that compared mouse lemurs with mice and humans noted that *RAMP1* is highest in mouse myeloid cells, such as monocytes and dendritic cells, and sparse in the human lung [9][10]. No study has examined across datasets whether human blood neutrophils and T cells, the cells behind the infection and tumor results, carry the receptor.\n\nWe compared three mouse datasets of sorted immune cells from blood and spleen with eight human datasets of sorted or single blood cells. In mouse immune cells profiled by ImmGen [11], *Ramp1* reached 69.6 counts per million (CPM) in neutrophils, 148.6 in classical monocytes, 110.5 in naive CD8 T cells, and 77.4 in regulatory T cells, each with *Calcrl*, while NK cells had 3.8. In the human blood atlas of the Human Protein Atlas (release 26) [12], the pattern reversed: NK cells had 70.4 normalized transcripts per million (nTPM), neutrophils 0.4, naive CD4 T cells 0.5, and classical monocytes and regulatory T cells 0.0 (Fig. 1B, C). Within each dataset, these mouse cell types ranked *Ramp1* at the 61st percentile or above, and the human ones at the 43rd or below. Marker genes of each cell type ranked at the 88th percentile or above in both species (Fig. 1D). In every human dataset, neutrophils, monocytes, and T cells carried at most 0.0722 of the *RAMP1* level of NK cells from the same study, and at most 0.0242 in three single-cell cohorts with 1,497 donors (Fig. 1E). These T cells were naive and regulatory T cells, or all CD4 and CD8 T cells where a study did not sort subsets. In the single-cell cohorts, γδ T cells, cytotoxic CD4 T cells, and effector CD8 T cells carried more, up to 0.111 of the NK level for γδ T cells in OneK1K. Human NK cells carried *RAMP1* with no *CALCR* and, in most datasets, little *CALCRL*. Monocytes and most dendritic cells carried *CALCRL* with little *RAMP1*. Among the mature cell types compared in the single-cell cohorts, only the rare type 1 conventional dendritic cells (cDC1) and a minor NK subset in one cohort carried both (Fig. 1F). Some rare groups outside the comparison, chiefly circulating stem and progenitor cells, also carried both.\n\nThese data are RNA only, and human blood does respond to CGRP. Human CGRP reduced the killing of *S. pyogenes* by human whole blood [2] and lowered the activation marker CD11b on blood neutrophils and monocytes [13], and CGRP has been reported to act on human T cells [14]. About 1.5% of CD8 T cells in human melanomas carry *RAMP1* [4]. RAMP1 can be induced in human macrophages [15] and appears on circulating skin-homing regulatory T cells of patients with active vitiligo [16]. The effects seen in human blood may therefore run through dendritic cells, which respond to CGRP [17], through receptors made of other subunits, or through RAMP1 induced outside the circulation. If the receptor is absent from resting human neutrophils and T cells, mouse results that depend on CGRP acting on those cells may not predict what CGRP blockers do in patients. Measuring CGRP signaling, and its reversal by rimegepant, in fresh human and mouse neutrophils, T cells, NK cells, and dendritic cells would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of the CGRP receptor made of CALCRL and RAMP1 on mouse leukocytes and the open question for human ones; bars of Ramp1 and Calcrl in mouse immune cells and of RAMP1 and CALCRL in human blood cells; percentile ranks of RAMP1 in three mouse and eight human datasets; human RAMP1 levels as fractions of the NK level; and RAMP1 against CALCRL in human single-cell data and mouse cells.",
+      "caption": "Mouse leukocytes from blood and spleen make RNA for both CGRP receptor subunits, and the matching human blood cells make almost no *RAMP1*. (A) The CGRP receptor is CALCRL paired with RAMP1. (B) *Ramp1* and *Calcrl* in sorted mouse immune cells (ImmGen RNA-seq, CPM, mean of replicates); NK cells are the mean of two subsets, and dendritic cells are splenic CD4+ dendritic cells. (C) *RAMP1* and *CALCRL* in sorted human blood cells (Human Protein Atlas blood atlas, nTPM); dendritic cells are myeloid dendritic cells. (D) Percentile rank of *RAMP1* within each cell type among one-to-one human-mouse orthologs expressed in the dataset, in three mouse datasets (blue) and eight human datasets (magenta); CD4 and CD8 T cells are naive cells where a dataset sorted them and all cells otherwise. (E) *RAMP1* in human cell types as a fraction of NK cells of the same dataset, log scale, with rows as in D; open symbols mark values of zero, drawn at the left edge, and the dashed line marks the NK level. (F) *RAMP1* against *CALCRL* in human NK cells (CD56dim and CD56bright), cDC1, cDC2, plasmacytoid dendritic cells, classical and non-classical monocytes, naive CD4 and CD8 T cells, regulatory T cells, and naive B cells of three single-cell cohorts (AIDA, OneK1K, and Hao et al., pooled CPM, filled circles) and in mouse ImmGen neutrophils, classical monocytes, naive T cells, regulatory T cells, and dendritic cells (open squares); values below 0.05 are drawn at 0.05.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Mouse neutrophils, monocytes, and T cells make *Ramp1* together with *Calcrl* in three independent datasets.",
+      "body": "In ImmGen RNA-seq of sorted cells [11], *Ramp1* was 69.6 CPM in splenic neutrophils, 148.6 in blood classical monocytes, 100.7 and 110.5 in naive CD4 and CD8 T cells, 77.4 in regulatory T cells, and 121.1 in CD8+ dendritic cells, compared with 1.35 and 6.18 in two NK-cell subsets. The same cell types carried *Calcrl* at 52.3, 10.8, 99.9, 76.0, 41.2, and 14.8 CPM. Across ImmGen RNA-seq, the earlier ImmGen microarrays [18], and Haemopedia [19], *Ramp1* ranked at the 61st to 92nd percentile in mouse neutrophils, classical monocytes, CD4 and CD8 T cells, and regulatory T cells (Fig. 1D). Inflammation did not remove it: neutrophils elicited into the peritoneum kept 24.6 CPM (77th percentile), and Haemopedia's inflammatory monocytes ranked at the 90th percentile. These data agree with the receptor-dependent effects reported in mouse neutrophils and T cells [3][4][5].",
+      "limitations": "Bulk profiles of sorted cells average over each population and cannot show whether every cell carries both subunits. No mouse single-cell data were analyzed here, so the mouse co-expression rests on bulk profiles. Mouse T cells in all three datasets, and the ImmGen RNA-seq neutrophils, were sorted from spleen or lymph nodes, whereas all human cells come from blood. Mouse blood neutrophils in the other two datasets ranked within the same percentile range.",
+      "data": "ImmGen ultra-low-input RNA-seq (GEO GSE109125); ImmGen microarrays (GEO GSE15907); Haemopedia mouse RNA-seq (GEO GSE116177)",
+      "method": "RNA-seq counts were scaled to counts per million per sample and averaged over replicates; microarray intensities are the deposited RMA values, highest probe set per gene. Percentile ranks are within each cell type among MGI one-to-one human-mouse orthologs with a nonzero value in the dataset."
+    },
+    {
+      "heading": "Human blood neutrophils, monocytes, and naive and regulatory T cells carry less than a tenth of the NK-cell level of *RAMP1* in all eight datasets.",
+      "body": "In the Human Protein Atlas blood atlas (release 26) [12], NK cells had 70.4 nTPM of *RAMP1*, neutrophils 0.4, naive CD4 and CD8 T cells 0.5 and 0.2, and classical monocytes and regulatory T cells 0.0. Neutrophils were sorted in four studies, and their *RAMP1* was 0.006 of the NK level in the atlas, 0.035 in Monaco et al. [20], 0.004 in Haemopedia [19], and 0 against 8.6 CPM in NK cells in a study of sorted blood cells from four healthy donors [21]. Over all eight datasets, including the sorted-cell data of Schmiedel et al. [22] and the single-cell cohorts AIDA [23], OneK1K [24], and Hao et al. [25], no neutrophil, monocyte, naive or regulatory T-cell, or total CD4 or CD8 T-cell population exceeded 0.0722 of the NK level, the highest being total CD4 T cells in one sorted-cell study. In the three single-cell cohorts (1,058,909 and 1,248,980 cells from 508 and 981 donors in the CELLxGENE Discover releases of AIDA and OneK1K, and 161,764 cells from 8 donors in Hao et al.), the fractions ranged from 0.002 to 0.024. T cells outside this comparison carried more: in the same cohorts, γδ T cells had 0.051 to 0.111 of the NK level, cytotoxic CD4 T cells 0.038 to 0.095, and effector CD8 T cells 0.042 to 0.065, while memory CD4 and CD8 T cells in the Human Protein Atlas had 0.6 and 0.1 nTPM. Activation in culture did not induce it: naive CD4 and CD8 T cells activated before sequencing had 0.0 TPM, compared with 9.9 in NK cells [22].",
+      "limitations": "RNA levels do not give receptor numbers, and CGRP is potent, so a small amount of receptor could matter. The datasets sample resting blood (two of the three Hao et al. samplings followed vaccination), and RAMP1 may be induced in tissues or tumors. γδ and cytotoxic T cells, the T cells with the most *RAMP1*, share programs with NK cells, and the mouse comparison covered only naive and regulatory T cells.",
+      "data": "Human Protein Atlas release 26 blood atlas, Monaco, and Schmiedel tables; Haemopedia human RNA-seq (GEO GSE115736); GEO GSE60424; AIDA and OneK1K (CELLxGENE Discover); Hao et al. 2021 (GEO GSE164378)",
+      "method": "Each cell type was divided by the NK cells of the same dataset (CD56dim NK cells where subsets were given). The comparison covers neutrophils, classical and non-classical monocytes, naive CD4 and CD8 T cells, and regulatory T cells, with all CD4 and CD8 T cells in Haemopedia and GSE60424, which did not sort naive cells; γδ, cytotoxic CD4, and effector CD8 T cells (CD8 TEM, or GZMB+ CD8 T cells in AIDA) are reported separately, and basophils, eosinophils, and other T-cell subsets were not compared. Single-cell values are the mean over donors of each donor's counts per million, using donor groups with at least 10 cells; bulk values are the units published or counts per million."
+    },
+    {
+      "heading": "The ranks separate the species while marker genes rank alike, so the contrast is not a scale artifact.",
+      "body": "Because the eleven datasets use different units, we compared within-dataset percentile ranks. In mouse neutrophils, classical monocytes, CD4 and CD8 T cells, and regulatory T cells, *Ramp1* ranked from the 61st to the 92nd percentile; in the same human cell types it ranked from the 5th to the 43rd, the range of genes with few or no reads (Fig. 1D). Each cell type's own marker (*CSF3R* in neutrophils, *CSF1R* in classical monocytes, *CCR7* in naive T cells, *FOXP3* in regulatory T cells, and *NKG7* in NK cells) ranked at the 88th percentile or above in every dataset of both species, so the cell labels and the rank scale behave alike across species. Human NK cells, which carry *RAMP1* RNA, ranked it from the 38th to the 92nd percentile, which shows that each human dataset can detect the transcript.",
+      "limitations": "Ranks of genes with no reads depend on how many genes a dataset detects, which raises the ranks of absent genes in neutrophils; this makes the human values conservative but compresses the difference.",
+      "data": "All eleven datasets above; MGI human-mouse homology report",
+      "method": "Ranks used one-to-one orthologs from the MGI homology report (17,177 pairs) with a nonzero value in at least one cell type of the dataset, ties averaged. Marker controls used the same ranks."
+    },
+    {
+      "heading": "Human blood neutrophils, monocytes, and T cells lack a complete receptor, while cDC1, some NK cells, and rare progenitor cells carry both subunits.",
+      "body": "Human NK cells mostly carried *RAMP1* without a partner: *CALCRL* was 0.17 to 0.72 CPM in NK cells of the four datasets measured in CPM and at most 1.0 TPM or nTPM in the Human Protein Atlas, Monaco, and Schmiedel data, and *CALCR* was 0.0 in all eight. There were two exceptions. Sorted NK cells in Haemopedia had 6.6 RPKM of *CALCRL*, close to the 7.2 of classical monocytes, and the minor CD56bright NK subset in AIDA had 3.5 CPM, about half the 7.2 CPM of classical monocytes measured the same way, with a count in 1.7% of its cells. Most NK cells therefore lack a complete CGRP receptor, but some may carry one. Classical monocytes (6.9 CPM of *CALCRL* in AIDA), type 2 conventional dendritic cells (34.7), and plasmacytoid dendritic cells (34.8) carried *CALCRL* with 0.09, 1.6, and 0.5 CPM of *RAMP1*. Of the other mature types compared, only cDC1 carried both: in AIDA, 21.4% of 679 cDC1 had a *RAMP1* count and 41.2% a *CALCRL* count, and in Hao et al., 26.5% and 14.6% of 151 cells (Fig. 1F). Several rare groups outside the comparison also carried both, including circulating hematopoietic stem and progenitor cells (in Hao et al., 26.4% of 329 cells had a *RAMP1* count and 14.9% a *CALCRL* count; in OneK1K, 17.8% and 4.0% of 1,812 cells), innate lymphoid cells, and small dendritic-cell groups outside the cDC1, cDC2, and plasmacytoid classes. *RAMP2* and *RAMP3*, which pair with CALCRL to form adrenomedullin receptors that CGRP can also activate, stayed at about 0.5 CPM or less in the monocyte and T-cell populations compared in the single-cell cohorts. Mouse cell types, by contrast, were high on both axes.",
+      "limitations": "cDC1 are rare and few cells were measured, so their values are uncertain. The amylin receptors formed by CALCR with RAMP1 also bind CGRP, but *CALCR* was nearly absent from all human blood cells examined.",
+      "data": "AIDA, OneK1K, and Hao et al. single-cell cohorts; GEO GSE60424; Human Protein Atlas blood atlas",
+      "method": "Values quoted for monocytes and dendritic cells are pooled over all cells of each type (summed counts per million of summed library size), which keeps rare types such as cDC1 on the same scale; for the common types, classical monocytes and cDC2, donor means give nearly the same values. Values for NK cells, *RAMP2*, and *RAMP3* are means over donors. Detection is the fraction of cells with at least one count."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Human whole blood responds to CGRP, so some route from the peptide to human leukocytes exists",
+      "body": "Human CGRP reduced the killing of *S. pyogenes* by human whole blood in the study that established the mouse neutrophil result [2], and CGRP lowered CD11b on human neutrophils and monocytes stimulated in whole blood [13]. Neither experiment used a receptor blocker, so the route is unknown, but the functional effect transfers to human blood ex vivo. If it runs through dendritic cells or another receptor, CGRP blockers could still change human leukocyte behavior, and the claim would concern the mechanism rather than the outcome."
+    },
+    {
+      "heading": "RAMP1 appears on some human T cells and macrophages outside resting blood",
+      "body": "About 1.5% of tumor-infiltrating CD8 T cells in human melanomas carry *RAMP1*, and these cells look exhausted [4]. In patients with active vitiligo, a larger share of circulating skin-homing regulatory T cells carried RAMP1 protein by flow cytometry than in stable disease [16], human macrophages induce it after IL-4 [15], and human T cells have been reported to respond to CGRP [14]. The tumor, tissue, and disease states that matter for immunotherapy were not sampled by the blood datasets of healthy donors used here."
+    },
+    {
+      "heading": "The evidence is RNA, and a few receptors per cell could be enough for a potent peptide",
+      "body": "None of the datasets used here measured RAMP1 protein or CGRP binding on blood leukocytes of healthy donors, and the large single-cell panels with antibodies did not include RAMP1. A transcript at a few percent of the NK level could still yield functional receptors on some cells. The ratios also depend on the NK level of each study, which varied from 8.5 to 70.4 units between datasets."
+    },
+    {
+      "heading": "Parts of the species contrast were already visible in cell atlases and in human granulocytes",
+      "body": "Two cell atlases that compared mouse lemurs with mice and humans noted that *RAMP1* is highest in mouse myeloid cells and sparse in the human lung [9][10], and human blood granulocytes were reported to lack RAMP1 and CALCRL RNA and a cyclic AMP response [8]. The monocyte part of the contrast is therefore not new, and the values used here are in public tables. We add the blood neutrophil and T-cell comparison across datasets and what it implies for mouse CGRP results."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure CGRP signaling in sorted human cells",
+        "plan": "Sort neutrophils, classical monocytes, naive and memory T cells, regulatory T cells, NK cells, and cDC1 from fresh human blood and the matching mouse cells, then measure cyclic AMP after CGRP at 1 to 100 nM with and without rimegepant, using CGRP-responsive cells as a positive control.",
+        "outcomes": "Responses in mouse but not human neutrophils and T cells would support the claim at the level of function. Weak human responses blocked by rimegepant would mean low receptor numbers still signal. Equal responses in both species would argue that the RNA understates the receptor."
+      },
+      {
+        "title": "Locate the whole-blood effect",
+        "plan": "Repeat the human whole-blood bacterial killing assay with rimegepant, with an antagonist of adrenomedullin receptors, and after depleting dendritic cells, NK cells, or monocytes, measuring killing and CD11b on neutrophils.",
+        "outcomes": "Loss of the CGRP effect after dendritic-cell depletion would place it in those cells. Reversal by rimegepant with neutrophils alone would argue for a neutrophil receptor below RNA detection. No reversal by either blocker would point to a route outside the classical receptor."
+      },
+      {
+        "title": "Check RAMP1 in trial tissue",
+        "plan": "In tumors and blood from patients receiving rimegepant with PD-1 antibodies, stain RAMP1 together with CD8, FOXP3, and dendritic-cell markers, and relate RAMP1-positive cells to response.",
+        "outcomes": "RAMP1 on many tumor CD8 T cells would show induction that blood data miss. RAMP1 confined to dendritic or tumor cells would redirect the rationale toward those cells. Few RAMP1-positive immune cells would suggest that benefit, if any, comes from elsewhere."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which human blood cell could carry CGRP's effects?",
+      "a": "Among the mature blood leukocyte types compared, only cDC1 and a minor NK subset carried both *RAMP1* and *CALCRL*, and human dendritic cells respond to CGRP by lowering HLA-DR and CD86 [17]. cDC1 are rare in blood, as are the progenitor cells that also carry both, so an effect on whole blood would need amplification through cytokines or contact with other cells. Depleting them from whole blood would test this directly."
+    },
+    {
+      "q": "Would CGRP blockers in migraine reveal immune effects?",
+      "a": "Many people take antibodies or small molecules against CGRP or its receptor for migraine. If CGRP restrains human neutrophils and T cells as it does mouse ones, blocking it could change infection rates or immune markers in these patients. Comparing leukocyte function before and during treatment in such patients would be a practical human test that does not require new drug exposure."
+    },
+    {
+      "q": "Is any other animal a better model?",
+      "a": "In the mouse lemur lung, *RAMP1* is found mainly in endothelial cells, unlike both mouse and human [9], so primates are not automatically closer to humans for this gene. Blood leukocyte data from macaques would show whether nonhuman primates share the human pattern before they are used to test CGRP blockers for immune effects."
+    }
+  ],
+  "prior_art": "Human blood granulocytes were reported to lack RAMP1 and CALCRL RNA and a cyclic AMP response to CGRP [8], and two cell atlases that compared mouse lemurs with mice and humans noted that *RAMP1* is highest in mouse myeloid cells and sparse in the human lung [9][10], which anticipates the monocyte part of the contrast. The values themselves are in public tables of the Human Protein Atlas, ImmGen, AIDA, and OneK1K. Human whole blood and human dendritic cells respond to CGRP [2][13][17], and rare RAMP1-positive CD8 T cells occur in melanoma [4]. We add the blood neutrophil and T-cell contrast across three mouse and eight human datasets and the finding that human blood neutrophils, monocytes, and T cells lack one of the two receptor subunits. We also note what this means for carrying mouse CGRP results on leukocytes into trials of CGRP blockers.",
+  "data": [
+    {
+      "name": "Human Protein Atlas release 26 immune-cell tables",
+      "detail": "HPA blood atlas (sorted cell types, nTPM) with the Monaco et al. (nTPM) and Schmiedel et al. (TPM) datasets it redistributes.",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/about/download"
+        }
+      ]
+    },
+    {
+      "name": "ImmGen RNA-seq and microarrays (GEO GSE109125, GSE15907)",
+      "detail": "Raw counts of sorted mouse immune populations and RMA intensities of the earlier microarrays.",
+      "links": [
+        {
+          "label": "GSE109125",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109125"
+        },
+        {
+          "label": "GSE15907",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE15907"
+        }
+      ]
+    },
+    {
+      "name": "Haemopedia RNA-seq (GEO GSE115736, GSE116177)",
+      "detail": "Sorted human blood cells (RPKM) and mouse immune cells (TPM).",
+      "links": [
+        {
+          "label": "GSE115736",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115736"
+        },
+        {
+          "label": "GSE116177",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116177"
+        }
+      ]
+    },
+    {
+      "name": "Sorted human blood cells (GEO GSE60424)",
+      "detail": "Normalized counts of neutrophils, monocytes, B cells, CD4 and CD8 T cells, and NK cells from four healthy donors.",
+      "links": [
+        {
+          "label": "GSE60424",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60424"
+        }
+      ]
+    },
+    {
+      "name": "AIDA and OneK1K (CELLxGENE Discover)",
+      "detail": "Raw counts of 1,058,909 and 1,248,980 blood mononuclear cells from 508 and 981 donors, summed by donor and cell type (author labels in AIDA, the deposited Azimuth level-2 labels in OneK1K).",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "Hao et al. 2021 PBMC (GEO GSE164378)",
+      "detail": "RNA counts of 161,764 cells from 8 donors (3' kit) with the authors' cell labels.",
+      "links": [
+        {
+          "label": "GSE164378",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164378"
+        }
+      ]
+    },
+    {
+      "name": "MGI homology and Ensembl tables",
+      "detail": "One-to-one human-mouse orthologs for the rank universe and Ensembl-to-symbol mapping of mouse genes.",
+      "links": [
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/ramp1-human-leukocytes.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "McLatchie et al. 1998, Nature. “RAMPs regulate the transport and ligand specificity of the calcitonin-receptor-like receptor.”",
+      "url": "https://doi.org/10.1038/30666"
+    },
+    {
+      "n": 2,
+      "text": "Pinho-Ribeiro et al. 2018, Cell. “Blocking neuronal signaling to immune cells treats streptococcal invasive infection.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.04.006"
+    },
+    {
+      "n": 3,
+      "text": "Baral et al. 2018, Nature Medicine. “Nociceptor sensory neurons suppress neutrophil and γδ T cell responses in bacterial lung infections and lethal pneumonia.”",
+      "url": "https://doi.org/10.1038/nm.4501"
+    },
+    {
+      "n": 4,
+      "text": "Balood et al. 2022, Nature. “Nociceptor neurons affect cancer immunosurveillance.”",
+      "url": "https://doi.org/10.1038/s41586-022-05374-w"
+    },
+    {
+      "n": 5,
+      "text": "Li et al. 2025, Frontiers in Immunology. “CGRP restrains CD4+ T cell responses and allergic sensitization.”",
+      "url": "https://doi.org/10.3389/fimmu.2025.1671269"
+    },
+    {
+      "n": 6,
+      "text": "ClinicalTrials.gov record NCT06999252, phase 2 trial of rimegepant combined with a PD-1 antibody in colorectal cancer with liver metastases.",
+      "url": "https://clinicaltrials.gov/study/NCT06999252"
+    },
+    {
+      "n": 7,
+      "text": "ClinicalTrials.gov record NCT07835035, phase 1 trial of rimegepant plus toripalimab in advanced urothelial carcinoma.",
+      "url": "https://clinicaltrials.gov/study/NCT07835035"
+    },
+    {
+      "n": 8,
+      "text": "Harzenetter et al. 2002, Experimental Hematology. “Regulation and function of the CGRP receptor complex in human granulopoiesis.”",
+      "url": "https://doi.org/10.1016/s0301-472x(02)00772-5"
+    },
+    {
+      "n": 9,
+      "text": "Ezran et al. 2025, Nature. “Mouse lemur cell atlas informs primate genes, physiology and disease.”",
+      "url": "https://doi.org/10.1038/s41586-025-09114-8"
+    },
+    {
+      "n": 10,
+      "text": "Liu et al. 2024, Nature Communications. “An organism-wide atlas of hormonal signaling based on the mouse lemur single-cell transcriptome.”",
+      "url": "https://doi.org/10.1038/s41467-024-46070-9"
+    },
+    {
+      "n": 11,
+      "text": "Yoshida et al. 2019, Cell. “The cis-regulatory atlas of the mouse immune system.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.036"
+    },
+    {
+      "n": 12,
+      "text": "Uhlen et al. 2019, Science. “A genome-wide transcriptomic analysis of protein-coding genes in human blood cells.”",
+      "url": "https://doi.org/10.1126/science.aax9198"
+    },
+    {
+      "n": 13,
+      "text": "Monneret et al. 2003, Intensive Care Medicine. “Calcitonin gene related peptide and N-procalcitonin modulate CD11b upregulation in lipopolysaccharide activated monocytes and neutrophils.”",
+      "url": "https://doi.org/10.1007/s00134-003-1759-2"
+    },
+    {
+      "n": 14,
+      "text": "Levite et al. 2021, Neuropeptides. “Neurotransmitters and neuropeptides decrease PD-1 in T cells of healthy subjects and patients with hepatocellular carcinoma (HCC), and increase their proliferation and eradication of HCC cells.”",
+      "url": "https://doi.org/10.1016/j.npep.2021.102159"
+    },
+    {
+      "n": 15,
+      "text": "Callejas et al. 2025, American Journal of Physiology–Gastrointestinal and Liver Physiology. “Calcitonin gene-related peptide promotes epithelial reparative and anticolitic functions of IL-4 educated human macrophages.”",
+      "url": "https://doi.org/10.1152/ajpgi.00159.2024"
+    },
+    {
+      "n": 16,
+      "text": "Zhang et al. 2026, Free Radical Biology and Medicine. “Oxidative stress impairs the expansion of regulatory T cells in active vitiligo via dysregulated CGRP-RAMP1-Gαi3 signaling.”",
+      "url": "https://doi.org/10.1016/j.freeradbiomed.2025.12.041"
+    },
+    {
+      "n": 17,
+      "text": "Carucci et al. 2000, Journal of Immunology. “Calcitonin gene-related peptide decreases expression of HLA-DR and CD86 by human dendritic cells and dampens dendritic cell-driven T cell-proliferative responses via the type I calcitonin gene-related peptide receptor.”",
+      "url": "https://doi.org/10.4049/jimmunol.164.7.3494"
+    },
+    {
+      "n": 18,
+      "text": "Heng et al. (Immunological Genome Project Consortium) 2008, Nature Immunology. “The Immunological Genome Project: networks of gene expression in immune cells.”",
+      "url": "https://doi.org/10.1038/ni1008-1091"
+    },
+    {
+      "n": 19,
+      "text": "Choi et al. 2019, Nucleic Acids Research. “Haemopedia RNA-seq: a database of gene expression during haematopoiesis in mice and humans.”",
+      "url": "https://doi.org/10.1093/nar/gky1020"
+    },
+    {
+      "n": 20,
+      "text": "Monaco et al. 2019, Cell Reports. “RNA-Seq signatures normalized by mRNA abundance allow absolute deconvolution of human immune cell types.”",
+      "url": "https://doi.org/10.1016/j.celrep.2019.01.041"
+    },
+    {
+      "n": 21,
+      "text": "Linsley et al. 2014, PLoS ONE. “Copy number loss of the interferon gene cluster in melanomas is linked to reduced T cell infiltrate and poor patient prognosis.”",
+      "url": "https://doi.org/10.1371/journal.pone.0109760"
+    },
+    {
+      "n": 22,
+      "text": "Schmiedel et al. 2018, Cell. “Impact of genetic polymorphisms on human immune cell gene expression.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.10.022"
+    },
+    {
+      "n": 23,
+      "text": "Kock et al. 2025, Cell. “Asian diversity in human immune cells.”",
+      "url": "https://doi.org/10.1016/j.cell.2025.02.017"
+    },
+    {
+      "n": 24,
+      "text": "Yazar et al. 2022, Science. “Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease.”",
+      "url": "https://doi.org/10.1126/science.abf3041"
+    },
+    {
+      "n": 25,
+      "text": "Hao et al. 2021, Cell. “Integrated analysis of multimodal single-cell data.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.04.048"
+    }
+  ]
+}

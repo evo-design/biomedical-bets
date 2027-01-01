@@ -1,0 +1,264 @@
+{
+  "slug": "myeloid-cytidine-deaminase",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Hematology",
+  "modality": "Drug action",
+  "topics": [
+    "Species differences",
+    "Drug metabolism",
+    "Neutrophils"
+  ],
+  "title": "Mouse neutrophils and monocytes may lack the cytidine deaminase that human ones carry at very high levels",
+  "short": "Cytidine deaminase in myeloid cells",
+  "card": "Human neutrophils and monocytes rank cytidine deaminase RNA near the top of their genes, while mouse ones carry almost none. Mouse models may miss marrow breakdown of leukemia drugs such as decitabine.",
+  "significance": "Cytidine deaminase, the enzyme that inactivates the leukemia drugs decitabine, azacitidine, and cytarabine, may be abundant in human neutrophils and monocytes but nearly absent from the same cells in mice. In people these cells are plentiful in marrow and blood, so they could break down these drugs where myelodysplasia and leukemia grow. They may also supply the serum enzyme, whose activity tracks the neutrophil count. Mouse models, including those carrying human tumor grafts, would lack this local breakdown while keeping the gut and liver enzyme that sets how much oral drug reaches the blood. This would matter beyond leukemia. Mice could then match human drug levels in plasma yet miss drug breakdown in the tissue where the drug acts, a gap that plasma measurements cannot reveal.",
+  "summary": "We propose that mouse neutrophils and monocytes lack the cytidine deaminase (encoded by *CDA*) that human ones carry at very high levels. The human side is long established: the enzyme was purified from human granulocytes in 1974 [1], its mRNA is highly expressed in granulocytes [2], neutrophils carry particularly high concentrations [3], and serum enzyme activity tracks the neutrophil count in patients [4]. Cytidine deaminase inactivates cytidine analogs such as decitabine, and enzyme in the gut and liver limits how much oral decitabine reaches the blood [5]. Mice reproduce this poor oral bioavailability, and deleting the mouse gene raises oral decitabine exposure about sevenfold [6]. Mouse liver carries more of the enzyme than spleen [7], but to our knowledge no one has compared its level in mouse blood cells with that in human cells.\n\nGenes were ranked among the one-to-one human-mouse orthologs that each dataset measured (16,108 genes in all). In four sorted-cell datasets [8][9][10][11], *CDA* ranked between the 93rd and 99th percentile of genes in human neutrophils and between the 86th and 97th in monocytes (classical monocytes in three of the datasets) (Fig. 1C). In 12 mouse neutrophil and monocyte populations from three sequencing datasets it ranked between the 8th and 44th percentile. It was at 0 counts per million (CPM) in ImmGen neutrophils [12] and 0 transcripts per million (TPM) in every Haemopedia neutrophil and monocyte population [10], and fewer than 0.4% of marrow granulocytes and monocytes had even one read [13] (Fig. 1A, C). On two mouse microarrays the signal in these cells stayed at the probe's background, at the level of B and T cells in ImmGen. Lymphatic endothelium, kidney, small intestine, and liver showed that the mouse gene is measurable [14][15] (Fig. 1B, C). The contrast is in RNA, and it does not extend to oral drug exposure, which mice reproduce. Whether the missing myeloid enzyme changes how much drug survives in the marrow is untested. Measuring enzyme activity in sorted human and mouse neutrophils, and decitabine levels in the marrow of mice that carry human blood cells, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure: CDA percentile ranks in five matched human and mouse cell types, high in human neutrophils and monocytes and low in all mouse ones; Cda microarray signal across 217 mouse immune and stromal populations, with neutrophils and monocytes at the level of B and T cells and lymphatic endothelium far above; and CDA ranks in neutrophils and monocytes across human and mouse datasets, with mouse tissues that express Cda as controls.",
+      "caption": "Human neutrophils and monocytes carry *CDA* RNA near the top of their genes, whereas mouse ones carry background levels. (A) Haemopedia RNA-seq, processed with one pipeline in both species: percentile rank of *CDA* among one-to-one orthologs within each of five matched cell types (human classical monocytes; mouse neutrophils and all monocytes from blood). (B) ImmGen microarray signal of the *Cda* probe in all 217 populations (light gray; line marks their median), in neutrophil and monocyte populations (magenta), B and T cell populations (dark gray), and lymph node lymphatic endothelium (green). (C) *CDA* rank in neutrophils and monocytes (classical, except in Linsley et al.) of four human datasets (HPA, Monaco et al., Haemopedia, and healthy donors of Linsley et al.) and of mouse populations in three sequencing datasets (ImmGen, Haemopedia, and Tabula Muris marrow) and two microarray datasets (open circles: marrow, blood, and peritoneal neutrophils and two blood monocyte populations in ImmGen, and marrow granulocytes in GNF; all 14 ImmGen neutrophil and monocyte populations are in B), with mouse lymphatic endothelium (ImmGen) and kidney, small intestine, and liver (GNF) as cells and tissues where mice express the gene. The horizontal line marks the median gene.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Human neutrophils and monocytes rank *CDA* near the top of their genes in four sorted-cell datasets.",
+      "body": "In neutrophils, *CDA* reached 1240.3 nTPM in the Human Protein Atlas v26 blood atlas [8] (percentile rank 0.995), 989.4 nTPM in the low-density neutrophils that Monaco et al. sorted from blood mononuclear cells [9], as released in HPA v26 (0.984), 132.8 RPKM in Haemopedia [10] (0.927), and 327.2 normalized counts in the four healthy donors of Linsley et al. [11] (0.939; 0.951 over all 20 donors). Classical monocytes carried 207.8 nTPM (0.969), 159.0 nTPM (0.935), and 81.1 RPKM (0.869), and the monocytes of Linsley et al., which were not split into classical and other subsets, 85.8 normalized counts (0.858). *CSF3R* ranked at least 0.997 in the neutrophils and *CSF1R* at least 0.902 in the monocytes, confirming the cell identities. T, B, and NK cells carried at most 0.9 nTPM in the blood atlas and ranked at most 0.51 there and in Haemopedia. These values agree with the enzyme's purification from human granulocytes [1] and the high granulocyte mRNA found when the gene was cloned [2].",
+      "limitations": "These are RNA measurements of blood cells; marrow neutrophil precursors and tissue monocytes were not measured.",
+      "data": "HPA v26 blood atlas and Monaco et al. (via HPA v26); Haemopedia human RNA-seq (GEO GSE115736); Linsley et al. 2014 (GSE60424).",
+      "method": "Within each population, genes were ranked among those of the 16,108 one-to-one orthologs on which Ensembl and MGI agree that the dataset measured, with ties (including zeros) given their mean rank; replicates were averaged first."
+    },
+    {
+      "heading": "Mouse neutrophils and monocytes carry little or no *Cda* RNA in three sequencing datasets, although the same data detect it in other cells.",
+      "body": "In ImmGen low-input RNA-seq [12], marrow, spleen, and peritoneal neutrophils had 0 CPM of *Cda* (ranks 0.078 to 0.116) and the two blood monocyte populations 1.38 and 2.75 CPM (0.404 and 0.437), while lymph node lymphatic endothelium carried 18.7 CPM. In Haemopedia [10], marrow and blood neutrophils, monocytes, and inflammatory monocytes all had 0 TPM (ranks 0.103 to 0.130), 34 populations of mature or cultured immune cells had at most 0.14 TPM, and the highest levels were in megakaryocytes and erythroid progenitors (up to 3.1 TPM). In Tabula Muris marrow single cells [13], 0.39% of 761 granulocytes and 0.38% of 266 monocytes had a *Cda* read (ranks 0.247 and 0.246). *Csf3r* in each neutrophil population and *Csf1r* in each monocyte population ranked at least 0.99.",
+      "limitations": "All mouse cells were resting or briefly elicited; no dataset measured the enzyme's activity in mouse leukocytes. CPM values (ImmGen, Tabula Muris) and the normalized counts of Linsley et al. are not scaled for gene length, so their ranks are not strictly comparable with those from TPM, nTPM, or RPKM, although a gene with no reads ranks near the bottom on any of these scales.",
+      "data": "ImmGen ULI RNA-seq (GEO GSE109125); Haemopedia mouse RNA-seq (GSE116177); Tabula Muris FACS Smart-seq2 marrow (figshare).",
+      "method": "RNA-seq counts were scaled to CPM per sample and averaged over replicates. Tabula Muris: mean CPM over cells of each annotated cell type with at least 30 cells, and the fraction of cells with at least one read. Haemopedia immune populations are all those outside its progenitor, erythroid, and megakaryocyte lineages, without the eosinophil progenitor. Ranks as above."
+    },
+    {
+      "heading": "Two mouse microarray compendia agree once the probe's background is taken into account.",
+      "body": "In the ImmGen microarray compendium [14], the 14 neutrophil and monocyte populations from blood, marrow, lymph node, peritoneum, and inflamed joints gave 60 to 93 units for the *Cda* probe (ranks 0.298 to 0.486), similar to follicular B cells and naive T cells (54 to 87) and near the median of all 217 populations (69). Lymph node lymphatic endothelium gave 268 (rank 0.693) (Fig. 1B). In the GNF mouse atlas [15], marrow granulocytes ranked 0.030 and seven macrophage samples, with or without LPS, at most 0.057, while kidney ranked 0.958, small intestine 0.859, and liver 0.603.",
+      "limitations": "Microarray ranks near 0.4 reflect the probe's floor rather than expression, so these data cannot exclude low levels below that floor.",
+      "data": "ImmGen microarray (GEO GSE15907, GPL6246); GNF mouse atlas (GSE10246, GPL1261).",
+      "method": "Each gene took its highest probe mean over replicates; ranks among one-to-one orthologs measured on each platform."
+    },
+    {
+      "heading": "Mice model the gut and liver enzyme that sets oral decitabine exposure but would lack a myeloid pool in marrow and blood.",
+      "body": "The INQOVI label states that high levels of the enzyme in the gastrointestinal tract and liver degrade decitabine and limit its oral bioavailability [5]. In mice, oral decitabine bioavailability was about 15%, exposure rose about sevenfold when the gene was deleted and about fivefold with cedazuridine [6], and mouse liver expresses more of the enzyme than spleen [7]. In humans, neutrophils carry high concentrations, plasma levels rise sharply in meningococcal sepsis [3], and serum activity tracks the neutrophil count [4]. Adding the enzyme to mouse blood-forming cells by gene transfer protected their myelopoiesis from cytarabine and gemcitabine [16], so the enzyme inside marrow cells can change these drugs' effect there.",
+      "limitations": "No study has compared cytidine analog levels or demethylation in the marrow of mice and humans, so the local consequence is a hypothesis.",
+      "data": "Published studies [3][4][6][7][16] and the INQOVI label [5].",
+      "method": "Statements and values are taken from the cited reports and the openFDA label record, read December 27, 2026."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Mice reproduce human oral decitabine exposure, so the missing myeloid enzyme does not change drug levels in plasma",
+      "body": "The label places the enzyme that limits oral decitabine in the gut and liver [5], which mice have. Wild-type mice reproduce the poor oral bioavailability of decitabine seen in patients, and deleting the gene or adding cedazuridine raises exposure several-fold [6]. Mouse studies of oral cytidine analogs and of cedazuridine therefore capture the main determinant of plasma levels. Any consequence of the species difference would be confined to drug breakdown inside the marrow and blood, which has not been measured in either species."
+    },
+    {
+      "heading": "RNA may not reflect enzyme activity, and mouse myeloid cells could express the enzyme under conditions the datasets did not sample",
+      "body": "No dataset measured cytidine deaminase activity in mouse neutrophils or monocytes. Thioglycollate-elicited mouse neutrophils carried 0 CPM and LPS-stimulated macrophages ranked at most 0.057, but infected or leukemic mice were not sampled, and the enzyme's RNA in human monocytes rises with differentiation [2]. A modest activity in mouse cells, or induction during disease, would narrow the gap."
+    },
+    {
+      "heading": "An early study found the RNA very low in human monocytes, so the monocyte half of the contrast rests on newer data",
+      "body": "The study that cloned human *CDA* reported high mRNA in granulocytes but very low levels in monocytes, inducible by calcitriol [2]. All four RNA-seq datasets here rank it at 0.858 or higher among monocyte genes, but monocytes carried less than neutrophils in each, by 1.6- to 6.2-fold. The neutrophil contrast is the stronger part of the claim."
+    },
+    {
+      "heading": "Patients given these drugs often have few neutrophils, which would shrink the human myeloid pool",
+      "body": "Myelodysplastic syndromes and acute leukemia, the main uses of decitabine and azacitidine, often reduce mature neutrophils, and decreased neutrophil count is among the most common severe laboratory abnormalities with oral decitabine and cedazuridine [5]. In such patients the human myeloid enzyme pool could be small, and the difference from mice would matter most in patients with preserved counts or in non-cancer uses."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check more species and conditions in public data",
+        "plan": "Score *Cda* in neutrophils and monocytes from single-cell atlases of infected, inflamed, or leukemic mice, and *CDA* in the same cells of rat, macaque, and other mammals, with *CSF3R* and kidney or intestine as controls.",
+        "outcomes": "Background levels in activated mouse cells and high levels across primates would extend the contrast and indicate when it arose. Induction in diseased mice would narrow it to healthy animals, and low levels in other rodents would mark it as a rodent rather than a mouse trait."
+      },
+      {
+        "title": "Measure enzyme activity in sorted cells and plasma",
+        "plan": "Measure cytidine deaminase activity in sorted neutrophils, monocytes, and lymphocytes from human and mouse blood and marrow, and plasma activity in mice before and after neutrophil depletion, with kidney and liver extracts as positive controls.",
+        "outcomes": "Activity in human but not mouse myeloid cells, and plasma activity that falls with neutrophils only in humans, would confirm the gap at the level that acts on drugs. Detectable mouse activity would shrink it, and equal activity would remove it."
+      },
+      {
+        "title": "Compare marrow drug levels across models",
+        "plan": "Give decitabine or azacitidine, with and without cedazuridine, to wild-type mice and to mice reconstituted with human blood cells, and measure drug and deoxycytidine levels and DNA demethylation in marrow and blood.",
+        "outcomes": "Lower marrow drug levels or demethylation in mice with human myeloid cells, reversed by cedazuridine, would show a local sink that standard mice lack. No difference would leave the gap without consequence for dosing."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does this affect cedazuridine, the enzyme inhibitor combined with oral decitabine?",
+      "a": "Not for plasma levels, which mice reproduce [6]. If human neutrophils and monocytes break down decitabine in the marrow, cedazuridine may also block that local breakdown in patients. Wild-type mice could not show this effect if their myeloid cells carry as little of the enzyme as their RNA suggests."
+    },
+    {
+      "q": "Could the difference change how toxic these drugs look in mice?",
+      "a": "Possibly. Adding the enzyme to mouse blood-forming cells protected them from cytarabine and gemcitabine [16]. Human marrow, full of enzyme-rich myeloid cells, might be partly shielded in the same way, so marrow toxicity seen in mice may not translate directly to the dose that harms human marrow."
+    }
+  ],
+  "prior_art": "Abundant cytidine deaminase in human granulocytes is well established: Chabner et al. purified the enzyme from human granulocytes [1], Kühn et al. found its mRNA high in granulocytes [2], Bøyum et al. noted particularly high concentrations in neutrophils [3], and Cohen et al. linked serum activity to the neutrophil count [4]. The enzyme in gut and liver limits oral decitabine exposure [5], a mechanism studied in mice [6], and in mice liver carries more than spleen [7]. The mouse blood cell values are public in ImmGen, Haemopedia, Tabula Muris, and the GNF atlas [10][12][13][14][15]. We add the species contrast for neutrophils and monocytes across these datasets and its possible consequence for modeling drug breakdown in the marrow.",
+  "data": [
+    {
+      "name": "Human Protein Atlas v26",
+      "detail": "Blood atlas of 18 immune cell types and the Monaco et al. sorted-cell dataset (nTPM).",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/about/download"
+        }
+      ]
+    },
+    {
+      "name": "Haemopedia RNA-seq (GEO GSE116177, GSE115736)",
+      "detail": "Mouse (57 cell types, TPM) and human (12 cell types, RPKM) blood and marrow cell types.",
+      "links": [
+        {
+          "label": "GSE116177",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116177"
+        },
+        {
+          "label": "GSE115736",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115736"
+        }
+      ]
+    },
+    {
+      "name": "Linsley et al. 2014 (GEO GSE60424)",
+      "detail": "RNA-seq of sorted neutrophils, monocytes, lymphocytes, and whole blood from 20 donors.",
+      "links": [
+        {
+          "label": "GSE60424",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60424"
+        }
+      ]
+    },
+    {
+      "name": "ImmGen (GEO GSE109125, GSE15907)",
+      "detail": "Low-input RNA-seq of 127 mouse immune and stromal populations, and Affymetrix microarrays of 217 populations.",
+      "links": [
+        {
+          "label": "GSE109125",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109125"
+        },
+        {
+          "label": "GSE15907",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE15907"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Muris FACS and GNF mouse atlas (GEO GSE10246)",
+      "detail": "Smart-seq2 single cells of mouse marrow and spleen, and Affymetrix arrays of 91 mouse tissues and cell types.",
+      "links": [
+        {
+          "label": "figshare",
+          "url": "https://figshare.com/articles/dataset/Single-cell_RNA-seq_data_from_Smart-seq2_sequencing_of_FACS_sorted_cells_v2_/5829687"
+        },
+        {
+          "label": "GSE10246",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10246"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl BioMart and MGI homology",
+      "detail": "Human-mouse one-to-one orthologs (Ensembl release 116, confirmed by MGI homology classes).",
+      "links": [
+        {
+          "label": "ensembl.org",
+          "url": "https://www.ensembl.org/biomart"
+        },
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Chabner et al. 1974, Journal of Clinical Investigation. “Purification and properties of cytidine deaminase from normal and leukemic granulocytes.”",
+      "url": "https://doi.org/10.1172/jci107633"
+    },
+    {
+      "n": 2,
+      "text": "Kühn et al. 1993, Biochemical and Biophysical Research Communications. “Cloning of a functional cDNA for human cytidine deaminase (CDD) and its use as a marker of monocyte/macrophage differentiation.”",
+      "url": "https://doi.org/10.1006/bbrc.1993.1001"
+    },
+    {
+      "n": 3,
+      "text": "Bøyum et al. 2000, Journal of Infectious Diseases. “Bioactive cytidine deaminase, an inhibitor of granulocyte-macrophage colony-forming cells, is massively released in fulminant meningococcal sepsis.”",
+      "url": "https://doi.org/10.1086/317596"
+    },
+    {
+      "n": 4,
+      "text": "Cohen et al. 2019, British Journal of Clinical Pharmacology. “Determinants of the interindividual variability in serum cytidine deaminase activity of patients with solid tumours.”",
+      "url": "https://doi.org/10.1111/bcp.13849"
+    },
+    {
+      "n": 5,
+      "text": "INQOVI (decitabine and cedazuridine) prescribing information, openFDA label record (effective May 25, 2026), read December 27, 2026.",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:%2291a0f80b-f865-4d06-a40d-4d148d99ee71%22"
+    },
+    {
+      "n": 6,
+      "text": "Anabtawi et al. 2026, Cancer Research Communications. “Mechanisms underlying cedazuridine-mediated enhancement of oral decitabine bioavailability.”",
+      "url": "https://doi.org/10.1158/2767-9764.crc-25-0764"
+    },
+    {
+      "n": 7,
+      "text": "Ebrahem et al. 2012, Oncotarget. “High cytidine deaminase expression in the liver provides sanctuary for cancer cells from decitabine treatment effects.”",
+      "url": "https://doi.org/10.18632/oncotarget.597"
+    },
+    {
+      "n": 8,
+      "text": "Uhlen et al. 2019, Science. “A genome-wide transcriptomic analysis of protein-coding genes in human blood cells.”",
+      "url": "https://doi.org/10.1126/science.aax9198"
+    },
+    {
+      "n": 9,
+      "text": "Monaco et al. 2019, Cell Reports. “RNA-Seq signatures normalized by mRNA abundance allow absolute deconvolution of human immune cell types.”",
+      "url": "https://doi.org/10.1016/j.celrep.2019.01.041"
+    },
+    {
+      "n": 10,
+      "text": "Choi et al. 2019, Nucleic Acids Research. “Haemopedia RNA-seq: a database of gene expression during haematopoiesis in mice and humans.”",
+      "url": "https://doi.org/10.1093/nar/gky1020"
+    },
+    {
+      "n": 11,
+      "text": "Linsley et al. 2014, PLoS ONE. “Copy number loss of the interferon gene cluster in melanomas is linked to reduced T cell infiltrate and poor patient prognosis.”",
+      "url": "https://doi.org/10.1371/journal.pone.0109760"
+    },
+    {
+      "n": 12,
+      "text": "Yoshida et al. 2019, Cell. “The cis-regulatory atlas of the mouse immune system.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.036"
+    },
+    {
+      "n": 13,
+      "text": "The Tabula Muris Consortium 2018, Nature. “Single-cell transcriptomics of 20 mouse organs creates a Tabula Muris.”",
+      "url": "https://doi.org/10.1038/s41586-018-0590-4"
+    },
+    {
+      "n": 14,
+      "text": "Heng, Painter, and the Immunological Genome Project Consortium 2008, Nature Immunology. “The Immunological Genome Project: networks of gene expression in immune cells.”",
+      "url": "https://doi.org/10.1038/ni1008-1091"
+    },
+    {
+      "n": 15,
+      "text": "Lattin et al. 2008, Immunome Research. “Expression analysis of G protein-coupled receptors in mouse macrophages.”",
+      "url": "https://doi.org/10.1186/1745-7580-4-5"
+    },
+    {
+      "n": 16,
+      "text": "Rattmann et al. 2006, Blood. “Gene transfer of cytidine deaminase protects myelopoiesis from cytidine analogs in an in vivo murine transplant model.”",
+      "url": "https://doi.org/10.1182/blood-2006-03-011734"
+    }
+  ],
+  "sketch": "sketches/myeloid-cytidine-deaminase.svg"
+}

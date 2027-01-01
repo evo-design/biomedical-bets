@@ -1,0 +1,225 @@
+{
+  "slug": "fmo3-exon6-skip",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Metabolism",
+  "modality": "Gene function",
+  "topics": [
+    "Splicing",
+    "Drug metabolism",
+    "TMAO"
+  ],
+  "title": "Frameshifting *FMO3* exon 6 skipping may be common in lung and many other tissues but rare in liver",
+  "short": "FMO3 exon 6 skipping",
+  "card": "In 170 donors, a median 27% of lung *FMO3* reads spliced from exon 5 skipped exon 6, a frameshift, against 0.8% in liver. Outside the liver, RNA may overstate this drug-metabolizing enzyme.",
+  "significance": "Outside the liver, a large share of RNA for FMO3, an enzyme that oxidizes many drugs and makes the metabolite TMAO, may lack a 200-letter segment whose loss shifts the genetic reading frame and would cut the protein short. In public RNA data, this segment, exon 6, is dropped from roughly a quarter to two-fifths of local *FMO3* splicing in lung, nerve, prostate, and tibial and coronary arteries, but almost never in the liver, the enzyme's main site. RNA levels routinely stand in for enzyme amount, and this result suggests that the proxy may fail in some organs. If the skipped reads reflect whole messages, *FMO3* RNA measured outside the liver, including in studies of its rise with age, overstates the message able to make the full enzyme.",
+  "summary": "We propose that skipping of exon 6 of *FMO3*, which shifts the reading frame, is common in lung and in many other tissues outside the liver, at roughly a fifth to two-fifths of local splicing, but rare in the liver itself. FMO3 oxidizes trimethylamine to trimethylamine N-oxide (TMAO) [1] as well as many nitrogen- and sulfur-containing drugs [2], and its RNA is most abundant in adult liver [3]. Splice variants of *FMO3* that skip an exon and shift the frame were described two decades ago, at expression levels reported as always low in the tissues examined [4]. A later paper identifies these splice forms as skips of exons 3 and 7 and ties both to a common genetic variant [5]. Genetic variants that change *FMO3* splicing have been found in many tissues of the Genotype-Tissue Expression (GTEx) project, with exon 3 the example given [6]. How often exon 6 is skipped, and how that differs between organs, had not been measured.\n\nWe compared the number of RNA-sequencing reads that join exon 5 directly to exon 7 with the number that join exon 5 to exon 6 (Fig. 1A), using public junction counts from the recount3 resource [7], queried through Snaptron [8]. In 170 GTEx donors [9] who gave both organs, the median skip fraction was 27.45% in lung and 0.79% in liver, and lung was higher in 161 donors (Fig. 1B). The skip was as common or more common in tibial nerve (43%), tibial artery (41%), prostate (41%), and coronary artery (33%), and rare in pancreas (4%), kidney cortex (5%), and adrenal gland (6%), as well as liver (Fig. 1D). Within donors, tibial artery skipped exon 6 more often than aorta, and visceral fat more often than subcutaneous fat (Fig. 1C). The lung-liver contrast held in normal tissue beside lung and liver tumors of The Cancer Genome Atlas (TCGA) [10] and in 283 lung and 503 liver samples from 52 public studies outside GTEx and TCGA, with medians of 28.6% and 0.22% (Fig. 2A, B). Exon 6 is 200 nucleotides long, so the skipped message would encode 217 amino acids instead of 532. Its stop codon would lie 402 nucleotides upstream of the last exon junction, a position that usually marks messages for nonsense-mediated decay, the pathway that degrades messages with early stop codons [11]. GENCODE now includes one transcript model built from long reads that runs from the first to the last exon without exon 6, and classes it as a target of this pathway [12].\n\nIf the local junction reads represent whole messages, total *FMO3* RNA overstates the full-length message by at most about 1.4-fold in lung and 1.7-fold in tibial artery at the tissue medians, and by less in tissues that skip less. The skip fraction showed no trend with age in lung, so it does not explain the rise of *FMO3* RNA with age examined in [a separate bet on this site](https://bets.evodesign.org/bets/fmo3-age-rise/). The skip fraction fell slightly with age in tibial artery (Fig. 2C). How often whole messages skip exon 6 in each tissue is unknown, and no truncated protein or loss of enzyme activity has been shown. Full-length long reads together with FMO3 peptides from both sides of exon 6, measured in matched adult lung and liver, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a schematic of FMO3 exons 5, 6, and 7 with the inclusion and skip junctions; paired lung and liver skip fractions in 170 donors, high in lung and near zero in liver; paired tibial artery against aorta and visceral against subcutaneous fat; and median skip fractions in 32 GTEx tissues, highest in tibial nerve, prostate, and tibial artery and lowest in liver and skin.",
+      "caption": "*FMO3* exon 6 skipping is common in lung and many other tissues but rare in liver (GTEx v8, recount3 junctions). (A) The skip fraction is the number of reads joining exon 5 to exon 7 divided by the sum of those and the reads joining exon 5 to exon 6, which share the same donor site; samples need at least 5 such reads. Exon 6 is 200 nt long, so skipping it shifts the reading frame (532 amino acids for the full enzyme, a stop after 217 when exon 6 is skipped). (B) Lung and liver of the 170 donors with at least 5 local reads in both; lines join organs of one donor, and bars mark medians (27.45% and 0.79%). Lung was higher in 161 donors, lower in 5, and tied in 4 (sign test P = 2.2 × 10⁻⁴¹). (C) Tibial artery against aorta, on the same axis as B (239 donors; medians 40.0% and 11.1%) and visceral against subcutaneous fat (374 donors; 22.7% and 6.8%). (D) Median and interquartile range in each of the 32 GTEx tissues with at least 30 informative samples (number in parentheses); lung magenta, liver blue.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: skip fractions of lung and liver samples and study medians from independent public studies, high in lung and near zero in liver; skip fractions in TCGA normal lung, normal liver, lung tumors, and liver tumors; and median skip fraction by age bracket in GTEx lung, tibial artery, and liver.",
+      "caption": "The lung-liver contrast holds outside GTEx, and lung skipping shows no trend with age. (A) Non-tumor lung (283 samples, 12 studies, 167 of the samples from one COPD series) and liver (503 samples, 40 studies) from public RNA-seq in the recount3 SRA compilation, excluding GTEx, TCGA, the Human Protein Atlas tissue series, and three lung-fibrosis series; dots are samples with bars at the medians (28.6% and 0.22%; one-sided Mann-Whitney P = 5.3 × 10⁻⁹⁷), and open circles are the medians of studies with at least 3 samples, sized by sample number. (B) TCGA normal tissue beside tumors (lung 108, median 27.6%; liver 50, median 0.0%; two-sided Mann-Whitney P = 1.3 × 10⁻²¹) and primary tumors (lung 705, median 6.2%; liver 346, median 0.2%). (C) Median and interquartile range by GTEx age bracket in samples with at least 10 local reads. Spearman ρ = 0.05 in lung (P = 0.27; 560 samples), −0.18 in tibial artery (P = 4.2 × 10⁻⁴; 370 samples), and 0.17 in liver (P = 0.012; 224 samples), where medians stay near 1%.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In 170 GTEx donors who gave both organs, lung skipped *FMO3* exon 6 in a median 27.45% of local junction reads and liver in 0.79%.",
+      "body": "Lung was higher than liver in 161 donors, lower in 5, and tied in 4 (sign test P = 2.2 × 10⁻⁴¹), with a median difference within donors of 26.8 percentage points (bootstrap 95% interval 24.1 to 30.2) [7][8][9]. Requiring at least 10 local reads in each organ left 165 donors, of whom 159 had more skipping in lung. Pooled over all samples, lung had 9,540 skip reads among 30,737 local reads (31.0%) and liver 905 among 69,606 (1.3%). Liver carries far more local reads than lung, so its low fraction does not come from shallow coverage, and all 226 liver samples were informative.",
+      "limitations": "Junction reads measure splicing at one boundary and cannot show what the rest of each message looks like. All values come from one alignment pipeline, so a systematic alignment error would affect lung and liver alike, although the near-zero liver value argues against a general artifact.",
+      "data": "GTEx v8 junction counts from recount3 (Snaptron gtexv2): 16,704 samples from 948 donors.",
+      "method": "Skip fraction = reads joining exon 5 to exon 7 / (those reads + reads joining exon 5 to exon 6), in samples with at least 5 such reads. One run per GTEx sample in the RNA-seq analysis freeze, with cultured cells excluded. Donor differences were tested with a two-sided sign test and the median difference bootstrapped 2,000 times."
+    },
+    {
+      "heading": "Skipping is common in nerve, arteries, prostate, and lung, and rare in liver, pancreas, kidney cortex, and adrenal gland.",
+      "body": "Of the 32 GTEx tissues with at least 30 informative samples, 16 had a median skip fraction of 20% or more, led by tibial nerve (42.9%, 501 samples), prostate (41.4%, 68), and tibial artery (41.2%, 536), and including coronary artery and esophagus muscularis (both 33.3%) and lung (28.1%, 571) (Fig. 1D). Eight tissues had medians below 10%, among them subcutaneous fat (6.7%), adrenal gland (6.1%), kidney cortex (4.9%), pancreas (4.2%), and liver (0.8%), with the two skin sites lower still. Within donors, tibial artery skipped more than aorta (40.0% against 11.1%; higher in 200 of 239 donors, lower in 31; P = 1.9 × 10⁻³¹), and visceral fat more than subcutaneous fat (22.7% against 6.8%; higher in 300 of 374, lower in 69; P = 1.9 × 10⁻³⁵) (Fig. 1C).",
+      "limitations": "Tissues differ in their cell makeup, and which cells skip exon 6 is unknown. Brain and other tissues with little *FMO3* RNA have few informative samples.",
+      "data": "GTEx v8 junction counts from recount3 (Snaptron gtexv2).",
+      "method": "Tissue medians and interquartile ranges over samples with at least 5 local reads. Paired organ contrasts used donors with at least 5 local reads in both organs and a two-sided sign test."
+    },
+    {
+      "heading": "Independent public studies and normal tissue beside TCGA tumors reproduce the lung-liver contrast.",
+      "body": "In public RNA-seq outside GTEx and TCGA (the recount3 SRA compilation), 283 non-tumor lung samples from 12 studies had a median skip fraction of 28.6% (interquartile range 17.8% to 42.2%), compared with 0.22% in 503 non-tumor liver samples from 40 studies (one-sided Mann-Whitney P = 5.3 × 10⁻⁹⁷) (Fig. 2A). Among studies with at least 3 samples, all 9 lung study medians were 15.4% or more and all 34 liver study medians 2.4% or less (one-sided Mann-Whitney P = 2.3 × 10⁻⁶). In TCGA [10], normal lung beside tumors had a median of 27.6% (108 samples) and normal liver 0.0% (50 samples; 30 skip reads among 22,487, or 0.13%; two-sided Mann-Whitney P = 1.3 × 10⁻²¹). Lung tumors skipped much less than normal lung (median 6.2%, 705 tumors), and liver tumors stayed low (0.2%, 346) (Fig. 2B).",
+      "limitations": "All three cohorts were aligned by the same pipeline. Samples outside GTEx and TCGA were classified by text rules, which admitted a few mislabeled samples (for example one brain run in the lung set and one cultured liver-cell run in the liver set), so the study-level comparison is the safer summary. Both sets include diseased non-tumor tissue. A series of lung tissue from people with chronic obstructive pulmonary disease (COPD) supplied 167 of the 283 lung samples, and some liver series come from fatty liver disease. Without the COPD series, 116 lung samples from 11 studies had a median of 25.0% (P = 8.2 × 10⁻⁵⁴).",
+      "data": "recount3 SRA compilation (Snaptron srav3h) with run metadata; TCGA LUAD, LUSC, and LIHC junction counts from recount3 (Snaptron tcgav2).",
+      "method": "Runs carrying any exon 5 to 6 or 5 to 7 read were classified as non-tumor lung or liver tissue when the organ was named, the sample was described as normal, adjacent, non-tumor, non-malignant, healthy, control, uninfected, or COPD, and the text did not indicate cultured, sorted, microdissected, formalin-fixed, organoid, isolated-hepatocyte, fetal, tumor, or blood-derived material. The Human Protein Atlas tissue series (ERP003613) and three lung-fibrosis series (SRP095361, SRP108496, and SRP033095) were set aside. TCGA groups used the Solid Tissue Normal and Primary Tumor sample types."
+    },
+    {
+      "heading": "Skipping exon 6 shifts the reading frame and would shorten FMO3 from 532 to 217 amino acids.",
+      "body": "Exon 6 of the main *FMO3* transcript is 200 nucleotides long, which is not a multiple of three. Without it, the first 209 amino acids are unchanged, 8 frameshifted residues follow, and a stop codon ends the protein after 217 amino acids, so any product would lack the last 323 residues of the enzyme. The premature stop lies 402 nucleotides upstream of the last exon junction, well beyond the roughly 50 to 55 nucleotides that usually mark a message for nonsense-mediated decay [11]. GENCODE v44 lists no *FMO3* transcript containing the exon 5 to 7 junction, but release 50 includes one, ENST00000977783, a model built from long reads that runs from the first to the last exon and is classed as a target of nonsense-mediated decay [12].",
+      "limitations": "This is a prediction from the reference sequence. It assumes that skipped reads come from messages that are otherwise normal, and whether such messages are degraded or translated has not been measured.",
+      "data": "GENCODE v44 MANE Select transcript ENST00000367755; UCSC hg38 genome; GENCODE release 50 transcript ENST00000977783.",
+      "method": "The coding sequence was assembled from the transcript's coding exons and translated with and without exon 6. The distance from the premature stop to the last exon-exon junction was measured on the skipped coding sequence."
+    },
+    {
+      "heading": "Lung skipping shows no trend with age, whereas tibial artery skipping falls slightly.",
+      "body": "In GTEx lung samples with at least 10 local reads, the skip fraction showed no age trend (Spearman ρ = 0.05, P = 0.27; 560 samples; +0.5 percentage points per decade, P = 0.34, with sex adjusted) (Fig. 2C). Tibial artery declined (ρ = −0.18, P = 4.2 × 10⁻⁴; 370 samples; −2.4 points per decade, P = 0.0012), and liver rose slightly from near zero (ρ = 0.17, P = 0.012). Of 25 tissues tested, only tibial artery and liver had a Spearman P below 0.05, and only tibial artery stays below it after correction for 25 tests. In lung, the rise of *FMO3* RNA with adult age examined in [a separate bet on this site](https://bets.evodesign.org/bets/fmo3-age-rise/) therefore does not come from a change in how exon 6 is spliced.",
+      "limitations": "GTEx records age in 10-year brackets, the samples come from deceased donors, and the comparison is across people, so changes within a person cannot be seen.",
+      "data": "GTEx v8 junction counts from recount3 (Snaptron gtexv2) with donor age brackets and sex.",
+      "method": "Spearman correlation of the skip fraction with the midpoint of each age bracket, and least-squares regression with sex as a covariate, in tissues with at least 30 samples of at least 10 local reads."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Junction reads measure local splicing, and no truncated protein or loss of activity has been shown",
+      "body": "The skip fraction counts reads across one splice boundary. GENCODE includes one complete skipped model built from long reads [12]. It is unknown, however, whether most of the skip reads come from complete messages that start at the normal start codon, and whether such messages are translated or degraded. No protein or enzyme activity was measured. Even taken at face value, the effect on how much full-length message a tissue carries is modest, at most about 1.4-fold in lung, 1.7-fold in tibial artery, and 1.8-fold in tibial nerve at the tissue medians."
+    },
+    {
+      "heading": "Earlier work found *FMO3* splice variants only at low levels in the tissues examined",
+      "body": "Lattard and colleagues, using reverse-transcription PCR, found two to three *FMO3* splice variants whose expression was always low in the tissues they examined, and most of the FMO splice variants they found either shifted the frame or lacked essential functional sites [4]. Their abstract does not name the tissues, and a later paper describes the *FMO3* variants as skips of exons 3 and 7 [5], with no mention of exon 6. If lung was among their tissues and their assays spanned exon 6, missing a skip seen here in a median 27% of lung junction reads would be hard to explain. The methods differ, and RNA sequencing counts every junction read in many more samples."
+    },
+    {
+      "heading": "The tissue pattern may come from which cells make *FMO3* in each tissue",
+      "body": "The tissues that skip most, such as nerve, arteries, prostate, and esophagus muscularis, differ in cell makeup from liver, where hepatocytes make most *FMO3* RNA. Lung tumors skipped exon 6 far less than normal lung (median 6.2% against 27.6% in TCGA), consistent with a dependence on cell type. Which cells produce the skipped reads has not been measured."
+    },
+    {
+      "heading": "All cohorts share one alignment pipeline, and reads from related FMO genes were not ruled out",
+      "body": "GTEx, TCGA, and the public studies were all aligned by recount3. A pipeline-specific error at this junction, or reads from paralogous FMO genes placed on *FMO3*, would affect every cohort. The near-zero liver values from the same pipeline argue against a general artifact, but no independent aligner or long-read data were used here."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Full-length long reads",
+        "plan": "Count *FMO3* long reads that span exons 5 to 7 in adult lung, tibial artery, and liver (for example GTEx long-read RNA sequencing under controlled access), keeping reads that also contain the start codon.",
+        "outcomes": "Skipping in at least 10% of such lung reads and at most 2% of liver reads would show whole skipped messages. Skip reads that rarely reach the start codon would point to fragments. Finding no skip reads would indicate that the junction counts are misleading."
+      },
+      {
+        "title": "Peptides on both sides of exon 6",
+        "plan": "In matched lung and liver proteomes, compare the abundance of FMO3 peptides encoded downstream of exon 6 with peptides encoded upstream, and search for peptides spanning the frameshifted junction.",
+        "outcomes": "A lower downstream-to-upstream ratio in lung than in liver would show that skipping reduces full-length protein. Equal ratios would suggest that skipped messages are degraded without making protein, and a frameshift peptide would show that the truncated product exists."
+      },
+      {
+        "title": "The cells that skip",
+        "plan": "Measure exon 6 junctions by cell type, using sorted cells, single-nucleus data with junction coverage, or long-read single-cell sequencing of lung, artery, and nerve.",
+        "outcomes": "Skipping concentrated in one cell type, such as fibroblasts or smooth muscle, would explain the tissue pattern through cell makeup. Similar skipping across cell types would favor regulation that differs between organs."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Should *FMO3* RNA outside the liver be measured differently?",
+      "a": "If skipped messages cannot make enzyme, counts of exon 5 to 6 or exon 6 to 7 junctions, or probes inside exon 6, would track full-length message better than total *FMO3* RNA. Claims built on total RNA in lung, arteries, or fat, including its rise with age, could then be rechecked with these junctions alone."
+    },
+    {
+      "q": "Would skipping change drug oxidation in the lung?",
+      "a": "FMO3 oxidizes many drugs [2], so less full-length message in lung could mean less local oxidation than RNA levels suggest. The liver dominates whole-body clearance, and the related enzyme FMO2 is the main FMO form in lung [3], so any effect would be local. No such effect has been measured."
+    }
+  ],
+  "prior_art": "Lattard and colleagues found frameshifting *FMO3* splice variants that skip exons at low levels in the tissues they examined [4], and Teitelbaum and colleagues describe those variants as skips of exons 3 and 7, both tied to a common variant in liver and brain [5]. Tamayo and colleagues report genetic variants that change *FMO3* splicing in many GTEx tissues, giving exon 3 as the example [6]. GENCODE now includes one full-length *FMO3* transcript model that skips exon 6, built from long reads and classed as a target of nonsense-mediated decay [12]. The junction counts themselves are public in recount3 [7]. We add the extent of exon 6 skipping and its organ pattern, measured within the same donors and in independent studies. Skipping is common in lung, tibial and coronary arteries, nerve, and other tissues outside the liver, and rare in liver.",
+  "data": [
+    {
+      "name": "GTEx v8 junction counts (recount3, via Snaptron gtexv2)",
+      "detail": "Reads on the three FMO3 junctions around exon 6 in 16,704 samples from 948 donors, with tissue, donor, sex, and age bracket.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        },
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/"
+        }
+      ]
+    },
+    {
+      "name": "TCGA junction counts (recount3, via Snaptron tcgav2)",
+      "detail": "Lung adenocarcinoma, lung squamous cell carcinoma, and liver hepatocellular carcinoma projects: normal tissue beside tumors and primary tumors.",
+      "links": [
+        {
+          "label": "rna.recount.bio",
+          "url": "https://rna.recount.bio/"
+        }
+      ]
+    },
+    {
+      "name": "Public RNA-seq in the Sequence Read Archive (recount3 SRA compilation, via Snaptron srav3h)",
+      "detail": "Junction counts and run metadata for 283 non-tumor lung and 503 non-tumor liver samples from 52 studies.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44 and UCSC hg38",
+      "detail": "FMO3 MANE Select transcript ENST00000367755 and the genome sequence for the reading-frame check.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Lang et al. 1998, Biochemical Pharmacology. “Isoform specificity of trimethylamine N-oxygenation by human flavin-containing monooxygenase (FMO) and P450 enzymes: selective catalysis by FMO3.”",
+      "url": "https://doi.org/10.1016/s0006-2952(98)00218-4"
+    },
+    {
+      "n": 2,
+      "text": "Cashman and Zhang 2006, Annual Review of Pharmacology and Toxicology. “Human flavin-containing monooxygenases.”",
+      "url": "https://doi.org/10.1146/annurev.pharmtox.46.120604.141043"
+    },
+    {
+      "n": 3,
+      "text": "Zhang and Cashman 2006, Drug Metabolism and Disposition. “Quantitative analysis of FMO gene mRNA levels in human tissues.”",
+      "url": "https://doi.org/10.1124/dmd.105.006171"
+    },
+    {
+      "n": 4,
+      "text": "Lattard et al. 2004, Molecular Pharmacology. “Alternative processing events in human FMO genes.”",
+      "url": "https://doi.org/10.1124/mol.65.6.1517"
+    },
+    {
+      "n": 5,
+      "text": "Teitelbaum et al. 2018, The Pharmacogenomics Journal. “Nicotine dependence is associated with functional variation in FMO3, an enzyme that metabolizes nicotine in the brain.”",
+      "url": "https://doi.org/10.1038/tpj.2016.92"
+    },
+    {
+      "n": 6,
+      "text": "Tamayo et al. 2025, PLOS Genetics. “Genetic variation in the FMO and GSTO gene clusters impacts arsenic metabolism in humans.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1011826"
+    },
+    {
+      "n": 7,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 8,
+      "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 9,
+      "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 10,
+      "text": "The Cancer Genome Atlas Research Network 2013, Nature Genetics. “The Cancer Genome Atlas Pan-Cancer analysis project.”",
+      "url": "https://doi.org/10.1038/ng.2764"
+    },
+    {
+      "n": 11,
+      "text": "Nagy and Maquat 1998, Trends in Biochemical Sciences. “A rule for termination-codon position within intron-containing genes: when nonsense affects RNA abundance.”",
+      "url": "https://doi.org/10.1016/s0968-0004(98)01208-0"
+    },
+    {
+      "n": 12,
+      "text": "Mudge et al. 2025, Nucleic Acids Research. “GENCODE 2025: reference gene annotation for human and mouse.”",
+      "url": "https://doi.org/10.1093/nar/gkae1078"
+    }
+  ],
+  "sketch": "sketches/fmo3-exon6-skip.svg"
+}

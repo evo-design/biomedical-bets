@@ -1,0 +1,160 @@
+{
+  "slug": "somascan-legacy-names",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Proteomics",
+    "Mendelian randomization",
+    "Errors in public data"
+  ],
+  "title": "Eight proteomic studies may report DLK1, MFAP2, and SIGLEC5 signals under outdated protein names",
+  "short": "Outdated reagent names",
+  "card": "Three protein-assay reagents now annotated as DLK1, MFAP2, and SIGLEC5 are printed as SEMG2, SCGB1A1, and CTSL in eight studies. DLK1, a target of cancer antibody drugs, can thus pass as SEMG2.",
+  "significance": "Some genetic studies of blood proteins may credit results to a protein that was not measured, because three assay reagents are still printed under older names that current annotations, including the manufacturer's, no longer use. A reagent printed as semenogelin 2 (SEMG2), a semen protein with no registered drug trials, appears to measure DLK1, the target of two antibody drugs in early cancer trials. Another, printed as the lung protein CC16 (SCGB1A1), appears to measure MFAP2. Such studies now guide drug-target choices, and anyone who follows a printed name would pursue a protein the reagent may not measure. Reading these results under the current names merges apparent pairs of hits into one and turns a published SEMG2 nomination into a lead on a protein with clinical-stage antibodies.",
+  "summary": "We propose that results printed under the protein names SCGB1A1, SEMG2, and CTSL in at least eight published proteomic studies, among them a 2026 drug-target nomination study, come from three SomaScan reagents that measure MFAP2, DLK1, and SIGLEC5. SomaScan measures thousands of proteins in plasma, serum, or other body fluids with modified DNA binding reagents, each identified by a sequence ID and named for a target protein, and genetic studies of such measurements are now a common route to drug targets [1][2]. Wang et al. 2026 nominated 410 reagents in 3,874 protein–metabolite–disease rows of their Supplementary Data 38 [1]. Three of them are printed there and in Data 39 under names that none of the annotations we checked supports: reagent 10569-28 as SCGB1A1 (7 rows), 6373-54 as SEMG2 (3 rows), and 9275-2 as CTSL (1 row). The study's own reagent table (Data 36), an independent assay list [2], and the vendor's v4.0, v4.1, and v5.0 menus [3] all name MFAP2, DLK1, and SIGLEC5, and no reagent in any of these sources is annotated to SCGB1A1, SEMG2, or CTSL (Fig. 1A).\n\nThe reagents' genetics agree with the current names. A protein quantitative trait locus (pQTL) is a DNA variant whose alleles shift the measured level of a protein. When the variant lies in or near the gene that encodes the protein (a cis pQTL), it usually acts on that protein's own production or on the site the reagent binds, so a reagent's strongest cis signal points to the gene of the protein it measures [2]. Variants far from that gene (trans) act indirectly. In Icelandic SomaScan data [2], each reagent's strongest pQTL lies at the annotated gene (−log₁₀ P 760.8, 736.5, and 2,627.3; larger values mean stronger evidence), and none has any pQTL within 1 Mb of the printed gene. The same test finds a pQTL within 1 Mb of the printed gene for 403 of the 407 reagents whose names agree with every annotation (Fig. 1B, C). UK Biobank measurements made with a different technology (Olink antibody pairs) agree. The Olink assays for DLK1 and SIGLEC5 have their strongest cis signal at the same variants as the reagents, and the Olink assays for SCGB1A1 and CTSL have cis signals at their own genes that the reagents lack (Fig. 1D). Within the 2026 study the analyses appear to follow the annotated genes, so the discrepancy there is in the printed names only.\n\nThe same names recur elsewhere. In the documents as of December 24, 2026, we count five more papers as definite cases, because they print the reagent ID or a genetic instrument (the variant used as a proxy for the protein's level) at the annotated gene [4–8]. We count two more as probable cases, because they name the protein from Icelandic deCODE SomaScan data without showing either [9][10]. The names also title three GWAS Catalog records that distribute summary statistics from the AGES-Reykjavik cohort; the titles reproduce that study's own table [5], and the catalog maps the records only to the general trait \"blood protein amount\" [11] (Fig. 2A). In six of the eight papers DLK1 appears twice, once under each name, with estimates of the same direction and similar size where both are given (Fig. 2B). One study listed SEMG2 among its druggable candidates in Tier 3B, beside DLK1 in Tier 1 [8][12], and another counted a lung-function association of the MFAP2 reagent as a replication of a known CC16 biomarker association [7]. Plausible innocent causes include earlier annotations of these reagents that have since been revised (the 2026 study's reagent table marks all three \"annotation added\"), and labels carried over from older tables or file names. If the claim is right, these results belong to DLK1, MFAP2, and SIGLEC5. The most direct test would add each purified protein to a sample and read the three reagents.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure showing, for three SomaScan reagents, the printed protein name compared with six annotation and genetic sources; the strongest genetic signal near the printed gene for agreeing and conflicting reagents; the genome positions of each reagent's genetic signals; and cross-platform cis signals for the six genes.",
+      "caption": "Three reagents printed under legacy names measure the proteins their current annotation names. (A) For reagents 10569-28, 6373-54, and 9275-2, the gene printed in Wang et al. 2026 Supplementary Data 38 and 39 (blue) and the gene named by six other sources (magenta): the study's reagent table (Data 36), the Eldjarn et al. 2023 assay list (Supplementary Table 2), the vendor menus v4.0, v4.1, and v5.0 in SomaScan.db 0.99.10, the reagent's strongest Icelandic pQTL (Supplementary Table 19), and the UK Biobank Olink cis lead of the annotated gene's assay (Supplementary Table 21; there is no Olink MFAP2 assay). (B) Strongest Icelandic pQTL within 1 Mb of the transcription start site of the printed gene for the 407 reagents whose names agree with every annotation (gray; 403 have one) and for the 3 conflicting reagents (blue; none), and of the annotated gene for the conflicting reagents (magenta). (C) Every Icelandic pQTL of each conflicting reagent across the genome (magenta, cis at the annotated gene; gray, elsewhere). Triangles mark the printed gene (blue) and the annotated gene (magenta). (D) Strongest cis signal at each of the six genes for the SomaScan reagent (circles) and the UK Biobank Olink assay of that gene (squares), with printed genes in blue and annotated genes in magenta; none means no pQTL within 1 Mb. The reporting floor of the Icelandic table is −log₁₀ P 8.7.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure showing which published records print the legacy names for each reagent, paired effect estimates for the legacy-named reagent and the reagent named for the annotated protein within the same papers, and the number of registered trials of agents directed at SEMG2, DLK1, SCGB1A1, and MFAP2.",
+      "caption": "The legacy names recur across published records, one protein can appear twice, and the names change which protein looks actionable. (A) Records that print SCGB1A1, SEMG2, or CTSL for these reagents, checked on December 24, 2026: filled, with the reagent ID or an instrument within 1 Mb of the annotated gene; open, name only with deCODE data; gray, the current name DLK1 printed with the reagent ID. GWAS Catalog, study records GCST90086346, GCST90089376, and GCST90090599, which Gudjonsson et al. 2022 Supplementary Data 16 links to the three reagents. (B) Estimates for the reagent printed with the legacy name against the reagent named for the annotated protein within the same paper: Wang et al. 2026 step-3 betas (6 MFAP2 pairs, several identical, and 1 DLK1 pair), and log odds ratios from Considine et al. 2021 and Wei et al. 2025 (open, name only). Scales differ between papers; the dashed line marks equality. (C) Registered interventional trials of agents directed at each protein (magenta, annotated protein; blue, printed protein). The DLK1 and SCGB1A1 bars count the trial records named here, two phase 1 trials of DLK1 antibodies (NCT06636435, NCT06041516) and two completed trials of recombinant CC10 (NCT01473264, phase 1/2; NCT01941745, phase 2), not the result of a search; searches of trial interventions for SEMG2, semenogelin, MFAP2, and microfibrillar-associated protein 2 returned no records.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Three of 410 printed labels in the 2026 nomination tables conflict with the study's own reagent table, an independent assay list, and the vendor's menus.",
+      "body": "Supplementary Data 38 of Wang et al. 2026 lists 3,874 rows for 410 reagents, each labeled with the reagent ID, a gene, and a protein name, and Data 39 prints the same 410 labels [1]. We compared every printed gene with three sources: the study's reagent table (Data 36, 4,907 reagents), the Eldjarn et al. 2023 assay list [2], and the SomaLogic menus distributed in SomaScan.db [3], allowing for previous symbols and aliases in HGNC. Exactly three reagents conflict with all of them, covering 7, 3, and 1 rows (11 in all). Another 9 reagents differ only by an HGNC rename, and none of the 407 agreeing reagents disagrees with the vendor menus. Data 36 marks the three with the remark \"annotation added\" and gives UniProt P55001, P80370, and O15389 (MFAP2, DLK1, SIGLEC5); 7 of its 4,907 reagents carry this remark. No reagent in the vendor's menus, in Data 36, or in the assay list is annotated to SCGB1A1, SEMG2, or CTSL. A SomaScan v4-or-later result printed under these names should therefore come from these three reagents, unless another reagent carried one of these names in an earlier annotation that these sources no longer show.",
+      "limitations": "The meaning of \"annotation added\" may be documented in the supplement of the study's pQTL source [13], which we did not read. We do not know which file or table the printed strings were copied from.",
+      "data": "Wang et al. 2026 Supplementary Data 36–39 (PMC Open Access copy, version 1; Crossref listed no correction on December 24, 2026); Eldjarn et al. 2023 Supplementary Table 2; SomaScan.db 0.99.10; HGNC complete set (December 24, 2026)",
+      "method": "Each Data 38 label was split into reagent ID and gene. A printed gene was supported by a source if the label began with that source's symbol or if HGNC resolved it to that symbol; a conflict is a reagent supported by neither Data 36 nor the assay list. Vendor genes come from the package's probe-to-Entrez table and its v4.0, v4.1, and v5.0 menu flags."
+    },
+    {
+      "heading": "Each reagent's genetic signal lies at MFAP2, DLK1, or SIGLEC5, and the same test places almost every agreeing reagent at its printed gene.",
+      "body": "Eldjarn et al. note that a cis pQTL \"provides evidence that the assay is binding to the correct protein\" [2]. In their Icelandic SomaScan table (39,520 pQTLs), the strongest signal of 10569-28 is rs4920605 at the *MFAP2* locus (−log₁₀ P 760.8), that of 6373-54 is rs12881545 at *DLK1* (736.5), and that of 9275-2 is at *SIGLEC5* (2,627.3). None of the three has any pQTL within 1 Mb of *SCGB1A1*, *SEMG2*, or *CTSL*. As a calibration, 403 of the 407 agreeing reagents (99.0%) have a pQTL within 1 Mb of their printed gene. Of the four without one, three have only distant signals and one (*GSTT1*) has no coordinate on the primary assembly. On a second platform and cohort, the UK Biobank Olink cis leads for DLK1 (−log₁₀ P 1,160) and SIGLEC5 (3,487.1) are at the same positions as the reagents' leads. The Olink SCGB1A1 and CTSL assays have cis signals at their own genes (600.9 and 115.3) that the SomaScan reagents lack (Fig. 1D).",
+      "limitations": "The Icelandic table lists pQTLs down to −log₁₀ P of about 8.7, so a weak cis signal at a printed gene is not excluded. The 9275-2 lead lies at the *SIGLEC5* and *SIGLEC14* locus, so the reagent may also bind SIGLEC14. There is no Olink MFAP2 assay. A cis pQTL can reflect an epitope effect, a variant that alters the site the reagent binds, without a change in protein level [2]; such an effect would still place the reagent on the annotated protein.",
+      "data": "Eldjarn et al. 2023 Supplementary Tables 19 (Icelandic SomaScan pQTLs) and 21 (UK Biobank Olink pQTLs); GENCODE v44 gene coordinates (GRCh38)",
+      "method": "For every reagent, the strongest pQTL (by published −log₁₀ P) was taken within 1 Mb of the transcription start site of the printed gene and of the annotated gene, matched by Ensembl ID. Olink cis leads are the strongest cis rows per gene; distances are to the reagent's lead at the annotated locus."
+    },
+    {
+      "heading": "Within the 2026 study the analyses appear to follow the annotated genes, while the printed names add three apparent candidates.",
+      "body": "Several facts suggest that the study used the annotated genes. The druggability values printed for the three reagents in Data 39 equal those of the separate reagents for MFAP2, DLK1, and SIGLEC5 in the same table. For 6373-54 the value (Tier 1) is the one shared with the separate DLK1 reagent [1], whereas SEMG2 falls in Tier 3B of the druggable-genome classification [8][12]. The \"SCGB1A1\" reagent shares 6 of its 7 metabolite–disease pairs with the separate MFAP2 reagent, with the same signs at every step, and the \"SEMG2\" reagent shares its pair with lactate and essential hypertension with the separate DLK1 reagent (Fig. 2B). The three reagents have no pQTL near the printed genes, so cis instruments for those genes could not have come from them. The cost falls on anyone reading the tables. The 410 reagents measure 394 genes but appear as 397 by printed label. The eleven rows (8 disease endpoints and 3 of height or weight) present an MFAP2 association with varicose veins and vein disease (4 rows) under the name of a lung protein. None of the six gene names appears in the main text.",
+      "limitations": "We did not see the study's instrument lists, so the conclusion that its analyses used the annotated genes is an inference from its other tables and the pQTL positions.",
+      "data": "Wang et al. 2026 Supplementary Data 38 and 39 and main text",
+      "method": "Rows of each conflicting reagent were matched to rows of the separate reagent for the annotated protein by metabolic trait and disease; signs were compared for the three printed beta columns. Genes were counted by Data 36 symbol, with each conflicting label counted as a separate gene."
+    },
+    {
+      "heading": "The same names are printed in seven other papers and three GWAS Catalog records, with the reagent ID or an instrument at the annotated gene in five papers.",
+      "body": "We read each record in its current version. Considine et al. 2021 (Table 1) list SEMG2 with instrument rs12881760, marked trans, beside DLK1 with the same instrument and odds ratios of 1.10 (1.04 to 1.15) and 1.10 (1.04 to 1.16), P = 4.0 × 10⁻⁴. The same table maps the variant to *DLK1*, and it lies 123 bp from the 6373-54 lead [4]. The AGES-Reykjavik study prints 10569_28_3 as SCGB1A1, 6373_54_3 as SEMG2, and 9275_2_3 as CTSL with 2, 3, and 4 signals, all trans and none cis (Supplementary Data 3 and 6). It names *MFAP2* as the gene nearest a height variant that shares a signal with 10569_28_3 (Data 10) and links the three reagents to GWAS Catalog records titled \"Serum levels of protein SCGB1A1\", \"SEMG2\", and \"CTSL\" (Data 16) [5][11]. Its Data 3 also lists the three SEMG2 variants, with nearly identical effects, as cis signals of the study's separate DLK1 reagent [5]. Kaiser et al. 2023, working with cerebrospinal fluid, print \"SEMG2 6373_54 Q02383\" and the SEMG2 gene ID (Table 3) [6]. Axelsson et al. 2024 print \"CC16 SCGB1A1 10569_28\" (Additional file 6, Table S2) and report that a prior association of SCGB1A1 with lung function was reproduced (β = −0.034, p = 0.02) [7]. Wen et al. 2025 list instruments from the AGES-Reykjavik data for all three names at the annotated loci (Table S4; rs6682671, 3,543 bp from the MFAP2 lead; rs12881760; rs1106476, 489 bp from the SIGLEC5 lead) and report SEMG2 for trunk fat-free mass (Tables 2 and 3) [8]. In their Results, Qian et al. 2024 report cathepsin L (CTSL) and Wei et al. 2025 report DLK1 and SEMG2 separately, both from deCODE data [9][10][13]. A 2025 correction keeps SEMG2 [14]. A 2025 study prints the current name, \"DLK1 6373-54\" (Table 2) [15]. A plausible innocent cause for every record is that it follows the reagent annotation available when its data were produced, or the names in an upstream table.",
+      "limitations": "The two deCODE papers show no reagent ID or instrument, so their classification rests on their data source. The papers come from an earlier literature search run by a large language model (Claude Opus 5.5, Anthropic). The search was not exhaustive and can miss papers that give reagent IDs only in supplements. The INTERVAL source tables were read only through the citing papers.",
+      "data": "PMC Open Access copies (version 1 of each, accessed December 24, 2026) of the papers and their supplements; GWAS Catalog REST API v2; Crossref records for corrections; Ensembl GRCh38 variant positions",
+      "method": "Each document was searched with fixed patterns for the three reagent IDs, the six names, and the instruments, and every matching row or sentence was kept with its location. Definite: a legacy name with the reagent ID or with an instrument within 1 Mb of the annotated gene. Probable: a legacy name from SomaScan v4 data with neither."
+    },
+    {
+      "heading": "The printed names change which protein looks actionable.",
+      "body": "DLK1 is the target of two antibody drugs in phase 1 trials, the monoclonal antibody CBA-1205 [16] and the antibody–drug conjugate ADCT-701 [17], whereas searches of trial interventions returned no records for SEMG2 or semenogelin. Read at face value, the 2026 tables list two associations of reagent 6373-54, with skin cancer and conjunctivitis, only under SEMG2, because the separate DLK1 reagent does not carry them. Wen et al. 2025 list SEMG2 for trunk fat-free mass with Tier 3B druggability beside DLK1 in Tier 1 (Table 3) [8][12]. The protein with clinical-stage antibodies is therefore either missed or counted twice. For the SCGB1A1 and MFAP2 pair, the printed protein is the one with trials. Recombinant CC10 completed phase 1/2 and phase 2 trials in premature infants [18], and trial searches returned no records for MFAP2. In six papers DLK1 results appear under both names, which makes one protein look like two independent hits (Fig. 2B).",
+      "limitations": "The DLK1 antibodies are being tested in advanced cancers, which lie outside the endpoints of these studies. Registry status is a snapshot of December 24, 2026. We did not assess the CTSL and SIGLEC5 pair, whose single 2026 row concerns height.",
+      "data": "ClinicalTrials.gov API v2 records NCT06636435, NCT06041516, NCT01473264, and NCT01941745 and intervention searches; Wen et al. 2025 Table S28",
+      "method": "Trial records were read for phase, status, and the stated target of the intervention; intervention-field searches used the gene symbol and protein name. Paired estimates were taken from the papers' tables and text."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "No purified protein has been tested on these reagents, so what they bind rests on genetics and annotation.",
+      "body": "A cis pQTL places a reagent at a locus, and it can reflect an epitope effect rather than a change in protein level [2]. There is no Olink MFAP2 assay, so the MFAP2 reading has no second platform. The 9275-2 lead lies at the *SIGLEC5* and *SIGLEC14* locus, so that reagent may bind SIGLEC14 as well. Weak cis signals at the printed genes, below the Icelandic table's reporting floor, are not excluded. The sources we read do not say why the three annotations were revised. The current names could therefore be incomplete, although nothing we found supports the printed ones."
+    },
+    {
+      "heading": "The practical harm may be modest, because the analyses appear sound and only the labels are out of date.",
+      "body": "Within the 2026 study, druggability tiers and metabolite–disease pairs follow the annotated genes, so its results stand once relabeled, and anyone who works from reagent IDs is not misled. The DLK1 antibodies are being tested in advanced cancers, which lie outside the endpoints of these studies, so the relabeling does not point to a new use for them. The main costs are counting DLK1 twice and name-based searches that miss or misplace these results."
+    },
+    {
+      "heading": "Two of the eight papers are classed on their data source alone, and the search behind the count was not exhaustive.",
+      "body": "Qian et al. and Wei et al. name the proteins from Icelandic deCODE data without showing a reagent ID or instrument [9][10], so their classification is an inference. The papers came from an earlier literature search by a large language model that can miss reagent IDs printed only in supplements. The INTERVAL source tables were read only through the citing papers. The count of eight is therefore uncertain in both directions, although the five definite cases do not depend on these choices."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check full summary statistics and annotation history",
+        "plan": "Download full pQTL summary statistics for reagents 6373-54, 10569-28, and 9275-2 and look for any cis signal within 1 Mb of *SEMG2*, *SCGB1A1*, and *CTSL*, below the threshold of the published tables. Read the supplement of the study's pQTL source and the vendor's earlier menus to learn what \"annotation added\" means and which file carried the printed names.",
+        "outcomes": "No cis signal at the printed genes, and an earlier annotation that explains the old names, would support the claim and point to a copying error. A weak cis signal at a printed gene would call for the spike-in test. A cis signal at a printed gene comparable to that at the annotated gene would count against the claim."
+      },
+      {
+        "title": "Spike purified proteins into plasma",
+        "plan": "Spike recombinant SEMG2, SCGB1A1, and CTSL, and separately DLK1, MFAP2, and SIGLEC5, at a range of concentrations into buffer or depleted plasma and read reagents 6373-54, 10569-28, and 9275-2, adding SIGLEC14 for 9275-2. In stored samples already run on SomaScan, measure DLK1 with an independent immunoassay and correlate it with reagent 6373-54.",
+        "outcomes": "Each reagent responding to its annotated protein and not its printed one, with reagent 6373-54 tracking the independent DLK1 measurement at least as well as the separate DLK1 reagent, would confirm the current names. Cross-reactivity at high concentrations only would leave the names mostly right. A response to a printed protein at plasma concentrations would count against the claim."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Do other SomaScan reagents carry outdated names in published tables?",
+      "a": "Among the 410 nominated reagents only these three conflict, but the 2026 reagent table marks four more reagents \"annotation added\" (B2M, CCNH, CXCL12, and MCL1). Running the same three-source check on those reagents, and on other published nomination tables, would show how common the problem is."
+    },
+    {
+      "q": "Is the SEMG2 nomination for muscle mass a DLK1 result?",
+      "a": "Probably. In Wen et al. 2025 the SEMG2 instrument is the variant used for DLK1 in the same paper, 123 bp from the lead variant of reagent 6373-54, and the two estimates for trunk fat-free mass are nearly identical (Table S9) [8]. Re-read as DLK1, the SEMG2 nomination (Tier 3B) merges with the paper's DLK1 nomination, which is in Tier 1 (Table 3)."
+    },
+    {
+      "q": "Should public pQTL records show current reagent names?",
+      "a": "The three GWAS Catalog records of the AGES-Reykjavik reagents carry the legacy names in their titles, which reproduce the study's own table, while the Fenland SomaScan records for the same proteins use the current ones [11]. Showing the reagent ID and the vendor's current gene beside each record could keep the names from spreading into new studies that reuse the summary statistics."
+    }
+  ],
+  "prior_art": "The current reagent-to-gene mappings are public: the vendor menus [3], the 2026 study's own reagent table [1], and the Eldjarn et al. assay list [2] give MFAP2, DLK1, and SIGLEC5, and a 2025 Duchenne study prints \"DLK1 6373-54\" [15]. Two of the papers that print a legacy name also point to the current gene: Considine et al. map the SEMG2 instrument to *DLK1* [4], and the AGES-Reykjavik tables name *MFAP2* as the gene nearest a height variant that shares a signal with reagent 10569-28 [5]. Eldjarn et al. described cis pQTLs as evidence that an assay binds its intended protein [2]. A literature search for the reagent IDs and names, run by a large language model (Claude Opus 5.5, Anthropic), found no report of the discrepancy between these annotations and the printed names, or of its recurrence across studies. We add a check of all 410 nominated reagents, a calibrated genetic test, the eight papers and three catalog records that print the legacy names, and an account of how the names change target choice.",
+  "data": [
+    {
+      "name": "Wang et al. 2026 Supplementary Data (Nature Communications)",
+      "detail": "Data 36 (4,907 reagents and annotations), 38 (3,874 nomination rows for 410 reagents), and 39 (druggability), from the PMC Open Access copy.",
+      "links": [{"label": "doi.org/10.1038/s41467-026-74781-8", "url": "https://doi.org/10.1038/s41467-026-74781-8"}]
+    },
+    {
+      "name": "Eldjarn et al. 2023 Supplementary Tables (Nature)",
+      "detail": "Table 2 (SomaScan assay list), Table 19 (39,520 Icelandic SomaScan pQTLs), and Table 21 (UK Biobank Olink pQTLs).",
+      "links": [{"label": "doi.org/10.1038/s41586-023-06563-x", "url": "https://doi.org/10.1038/s41586-023-06563-x"}]
+    },
+    {
+      "name": "SomaScan.db 0.99.10 (Bioconductor)",
+      "detail": "SomaLogic v4.0, v4.1, and v5.0 menus mapping reagent IDs to Entrez genes.",
+      "links": [{"label": "bioconductor.org/packages/SomaScan.db", "url": "https://bioconductor.org/packages/SomaScan.db/"}]
+    },
+    {
+      "name": "Published papers and supplements (PMC Open Access)",
+      "detail": "Full texts and supplementary files of eight papers and one correction, with Crossref records checked for later corrections.",
+      "links": [{"label": "pmc.ncbi.nlm.nih.gov/tools/openftlist", "url": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist/"}]
+    },
+    {
+      "name": "GWAS Catalog, ClinicalTrials.gov, HGNC, and GENCODE v44",
+      "detail": "Six study records, four trial records with intervention searches, current gene symbols, and GRCh38 gene coordinates.",
+      "links": [{"label": "ebi.ac.uk/gwas", "url": "https://www.ebi.ac.uk/gwas/"}, {"label": "clinicaltrials.gov", "url": "https://clinicaltrials.gov/"}]
+    }
+  ],
+  "references": [
+    {"n": 1, "text": "Wang et al. 2026, Nature Communications. “Analysis of whole genome sequencing and plasma metabolomics unveil genetic determinants and clinical implications for human health.”", "url": "https://doi.org/10.1038/s41467-026-74781-8"},
+    {"n": 2, "text": "Eldjarn et al. 2023, Nature. “Large-scale plasma proteomics comparisons through genetics and disease associations.”", "url": "https://doi.org/10.1038/s41586-023-06563-x"},
+    {"n": 3, "text": "SomaLogic. SomaScan.db 0.99.10, Bioconductor annotation package with the SomaScan v4.0, v4.1 and v5.0 menus.", "url": "https://bioconductor.org/packages/SomaScan.db/"},
+    {"n": 4, "text": "Considine et al. 2021, Gynecologic Oncology. “Genetically predicted circulating protein biomarkers and ovarian cancer risk.”", "url": "https://doi.org/10.1016/j.ygyno.2020.11.016"},
+    {"n": 5, "text": "Gudjonsson et al. 2022, Nature Communications. “A genome-wide association study of serum proteins reveals shared loci with common diseases.”", "url": "https://doi.org/10.1038/s41467-021-27850-z"},
+    {"n": 6, "text": "Kaiser et al. 2023, npj Parkinson's Disease. “A proteogenomic view of Parkinson’s disease causality and heterogeneity.”", "url": "https://doi.org/10.1038/s41531-023-00461-9"},
+    {"n": 7, "text": "Axelsson et al. 2024, Respiratory Research. “Proteomic associations with forced expiratory volume: a Mendelian randomisation study.”", "url": "https://doi.org/10.1186/s12931-023-02587-z"},
+    {"n": 8, "text": "Wen et al. 2025, Journal of Cachexia, Sarcopenia and Muscle. “Association analysis of the circulating proteome with sarcopenia-related traits reveals potential drug targets for sarcopenia.”", "url": "https://doi.org/10.1002/jcsm.13720"},
+    {"n": 9, "text": "Qian et al. 2024, Journal of Prevention of Alzheimer's Disease. “Blood cathepsins on the risk of Alzheimer's disease and related pathological biomarkers: results from observational cohort and Mendelian randomization study.”", "url": "https://doi.org/10.14283/jpad.2024.107"},
+    {"n": 10, "text": "Wei et al. 2025, Frontiers in Neurology. “Exploring the causal relationship between plasma proteins and postherpetic neuralgia: a Mendelian randomization study.”", "url": "https://doi.org/10.3389/fneur.2025.1575941"},
+    {"n": 11, "text": "GWAS Catalog study records GCST90086346, GCST90089376 and GCST90090599 (AGES-Reykjavik serum protein GWAS) and GCST90248458, GCST90248914 and GCST90249549 (Fenland SomaScan), accessed 24 December 2026.", "url": "https://www.ebi.ac.uk/gwas/studies/GCST90089376"},
+    {"n": 12, "text": "Finan et al. 2017, Science Translational Medicine. “The druggable genome and support for target identification and validation in drug development.”", "url": "https://doi.org/10.1126/scitranslmed.aag1166"},
+    {"n": 13, "text": "Ferkingstad et al. 2021, Nature Genetics. “Large-scale integration of the plasma proteome with genetics and disease.”", "url": "https://doi.org/10.1038/s41588-021-00978-w"},
+    {"n": 14, "text": "Wei et al. 2025, Frontiers in Neurology. “Correction: Exploring the causal relationship between plasma proteins and postherpetic neuralgia: a Mendelian randomization study.”", "url": "https://doi.org/10.3389/fneur.2025.1726757"},
+    {"n": 15, "text": "Ikelaar et al. 2025, Nature Communications. “Large-scale serum protein biomarkers discovery associated with function and clinical milestones in Duchenne muscular dystrophy.”", "url": "https://doi.org/10.1038/s41467-025-64146-y"},
+    {"n": 16, "text": "ClinicalTrials.gov NCT06636435. “A Phase I, First in Human Study of CBA-1205, Anti-DLK1 Monoclonal Antibody in Patients With Advanced Solid Tumors, Hepatocellular Carcinoma (HCC), Melanoma, and Pediatric Cancer.”", "url": "https://clinicaltrials.gov/study/NCT06636435"},
+    {"n": 17, "text": "ClinicalTrials.gov NCT06041516. “A First-in-Human Phase I Trial With Antibody Drug Conjugate ADCT-701 in Neuroendocrine Tumors, Carcinomas and Malignant Peripheral Nerve Sheath Tumors.”", "url": "https://clinicaltrials.gov/study/NCT06041516"},
+    {"n": 18, "text": "ClinicalTrials.gov NCT01473264 (phase 1/2) and NCT01941745 (phase 2), recombinant human CC10 in premature infants with respiratory distress syndrome; both completed.", "url": "https://clinicaltrials.gov/study/NCT01941745"}
+  ],
+  "sketch": "sketches/somascan-legacy-names.svg"
+}

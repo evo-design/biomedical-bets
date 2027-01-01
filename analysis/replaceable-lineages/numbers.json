@@ -1,0 +1,246 @@
+{
+ "calibration": {
+  "CD19_bulk_vital": 31.2,
+  "CD19_sc_vital_stomach_repl": 3.9,
+  "CLDN18_sc_vital_stomach_repl": 898.3,
+  "ERBB2_sc_vital": 143.8,
+  "FOLH1_sc_vital": 509.3,
+  "GPRC5D_lineage": 39.3,
+  "GPRC5D_sc_vital": 10.7,
+  "KLK2_lineage": 7239.7,
+  "KLK2_sc_vital": 5.5,
+  "MS4A1_bulk_vital": 125.7,
+  "MS4A1_sc_vital_stomach_repl": 15.7,
+  "TNFRSF17_bulk_vital": 27.3,
+  "TNFRSF17_sc_vital": 28.7,
+  "TNFRSF17_sc_vital_stomach_repl": 13.9,
+  "TSHR_n_vital_cell_types_above_20": 7,
+  "TSHR_sc_vital": 98.7,
+  "T_chosen": 20,
+  "T_grid": [
+   1,
+   2,
+   5,
+   10,
+   20
+  ],
+  "all_settings_chosen_T": [
+   20
+  ],
+  "lineage_min": 10,
+  "lineage_ratio": 5,
+  "n_neg_controls": 7,
+  "n_pos_controls": 5,
+  "n_surface_genes": 2739,
+  "n_surface_genes_tcga": 2670,
+  "primary_n_neg_fail": 7,
+  "primary_n_pos": 1,
+  "sc_only_stomach_repl_n_neg_fail": 7,
+  "sc_only_stomach_repl_n_pos": 4,
+  "sc_only_stomach_vital_n_pos": 3
+ },
+ "census": {
+  "adjusted_n_rows": 36,
+  "adjusted_range_pct": [
+   10.349,
+   20.0248
+  ],
+  "calibrated_variant_by_group": {
+   "B and plasma cells": {
+    "covered": 32832,
+    "deaths": 34474,
+    "pct_of_group": 95.24
+   },
+   "Breast": {
+    "covered": 390,
+    "deaths": 42670,
+    "pct_of_group": 0.91
+   },
+   "Melanocytes": {
+    "covered": 7907,
+    "deaths": 9040,
+    "pct_of_group": 87.47
+   },
+   "Ovary": {
+    "covered": 164,
+    "deaths": 12450,
+    "pct_of_group": 1.32
+   },
+   "Pancreas": {
+    "covered": 593,
+    "deaths": 52740,
+    "pct_of_group": 1.12
+   },
+   "Prostate": {
+    "covered": 30146,
+    "deaths": 36320,
+    "pct_of_group": 83.0
+   },
+   "Stomach": {
+    "covered": 5156,
+    "deaths": 10740,
+    "pct_of_group": 48.01
+   },
+   "Testis": {
+    "covered": 371,
+    "deaths": 630,
+    "pct_of_group": 58.96
+   },
+   "Thyroid": {
+    "covered": 0,
+    "deaths": 2320,
+    "pct_of_group": 0.0
+   },
+   "Uterus and cervix": {
+    "covered": 1302,
+    "deaths": 18650,
+    "pct_of_group": 6.98
+   }
+  },
+  "calibrated_variant_ceiling_deaths": 220034,
+  "calibrated_variant_ceiling_pct": 35.1414,
+  "calibrated_variant_deaths": 78861,
+  "calibrated_variant_frac_by_site": {
+   "B-cell acute lymphocytic leukemia": 1.0,
+   "B-cell non-Hodgkin lymphoma": 1.0,
+   "Breast": 0.0091,
+   "Chronic lymphocytic leukemia": 1.0,
+   "Hodgkin lymphoma": 0.0,
+   "Melanoma of the skin": 0.8668,
+   "Myeloma": 0.95,
+   "Ovary": 0.0132,
+   "Pancreas": 0.0112,
+   "Prostate": 0.83,
+   "Stomach": 0.4801,
+   "Testis": 0.5896,
+   "Thyroid": 0.0,
+   "Uterine cervix": 0.0,
+   "Uterine corpus": 0.0901,
+   "Uveal melanoma": 1.0
+  },
+  "calibrated_variant_partly_measured": {
+   "Stomach": {
+    "gene": "MUCL3",
+    "n_measured": 377,
+    "n_tumours": 415,
+    "n_without_value": 38
+   },
+   "Uterine corpus": {
+    "gene": "CLDN22",
+    "n_measured": 233,
+    "n_tumours": 589,
+    "n_without_value": 356
+   }
+  },
+  "calibrated_variant_pct": 12.5947,
+  "claim_range_pct": [
+   10,
+   20
+  ],
+  "cldn18_bulk_pct": 19.7109,
+  "cldn18_high_deaths": 99575,
+  "cldn18_high_pct": 15.903,
+  "cldn18_ihc": [
+   0.267,
+   0.404
+  ],
+  "cldn18_low_pct": 14.749,
+  "covered_share_b_plasma_prostate_pct": 79.8593,
+  "grid_T20_n_settings": 24,
+  "grid_T20_range_pct": [
+   13.9044,
+   23.6274
+  ],
+  "lineage_over_covered_ratio": 2.79,
+  "minus_cuzd1_pct": 11.4945,
+  "nepc_factor": 0.83,
+  "pancreas_cldn18_high_covered": 21307,
+  "primary_deaths": 91823,
+  "primary_pct": 14.665,
+  "primary_pct_2025": 14.8029,
+  "prostate_x083_pct": 10.5084
+ },
+ "deaths": {
+  "acs2025_total": 618120,
+  "acs2026_total": 626140,
+  "b_share_nhl": 0.85,
+  "b_share_range": [
+   0.8,
+   0.9
+  ],
+  "breast_pct_all": 6.8148,
+  "breast_plus_pancreas": 95410,
+  "breast_plus_pancreas_pct_all": 15.2378,
+  "card_ceiling_deaths": 225320,
+  "card_ceiling_pct": 35.9856,
+  "card_ceiling_pct_2025": 36.336,
+  "map_ceiling_deaths": 209294,
+  "map_ceiling_pct": 33.4262,
+  "map_ceiling_pct_2025": 33.7024,
+  "map_ceiling_pct_range": [
+   33.2667,
+   35.6033
+  ],
+  "map_ceiling_stomach_repl_deaths": 220034,
+  "map_ceiling_stomach_repl_pct": 35.1414,
+  "site_2026": {
+   "Acute lymphocytic leukemia": 1600,
+   "Breast": 42670,
+   "Chronic lymphocytic leukemia": 4350,
+   "Eye & orbit": 530,
+   "Hodgkin lymphoma": 1100,
+   "Melanoma of the skin": 8510,
+   "Myeloma": 10850,
+   "Non-Hodgkin lymphoma": 19970,
+   "Ovary": 12450,
+   "Pancreas": 52740,
+   "Prostate": 36320,
+   "Stomach": 10740,
+   "Testis": 630,
+   "Thyroid": 2320,
+   "Uterine cervix": 4200,
+   "Uterine corpus": 14450
+  },
+  "stomach_points": 1.7153,
+  "thyroid_pct_all": 0.3705
+ },
+ "diagnostics": {
+  "brca_n": 1095,
+  "breast_best_rho_purity": [
+   -0.42,
+   -0.36,
+   -0.19
+  ],
+  "breast_btn1a1_frac": 0.0027,
+  "breast_klk2_frac": 0.0091,
+  "breast_p2rx2_frac": 0.011,
+  "cldn18_paad_frac": 0.7865,
+  "cldn18_paad_frac_purity_ge0_5": 0.7576,
+  "cldn18_rho_acinar_max": 0.234,
+  "cuzd1_frac_all": 0.3876,
+  "cuzd1_frac_purity_ge0_5": 0.2273,
+  "cuzd1_rho_cela3a": 0.91,
+  "cuzd1_rho_cpa1": 0.902,
+  "cuzd1_rho_prss1": 0.881,
+  "cuzd1_rho_purity": -0.19,
+  "dlbc_n": 48,
+  "kiss1r_frac": 0.0112,
+  "kiss1r_rho_acinar_max_abs": 0.025,
+  "klk2_prad_frac": 1.0,
+  "ov_n": 304,
+  "ov_slc38a8_frac": 0.0132,
+  "paad_n": 178,
+  "paad_n_purity_ge0_5": 66,
+  "paad_n_with_purity": 158,
+  "prad_n": 497,
+  "purity_cut": 0.5,
+  "skcm_met_n": 368,
+  "stad_mucl3_frac": 0.4801,
+  "tgct_s1pr2_frac": 0.5896,
+  "thca_n": 505,
+  "tshr_thca_frac": 0.998,
+  "tumour_threshold_log2": 8,
+  "tyr_skcm_met_frac": 0.8668,
+  "ucec_cldn22_frac": 0.1023
+ }
+}

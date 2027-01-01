@@ -1,0 +1,162 @@
+{
+  "slug": "dual-receptor-nuclei",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Neurology",
+  "modality": "Data quality",
+  "topics": [
+    "Single-nucleus RNA",
+    "Dopamine receptors",
+    "Cell-type annotation"
+  ],
+  "title": "Most human striatal nuclei with *DRD1* and *DRD2* RNA may lack *RXFP1* and fall outside the annotated hybrid class",
+  "short": "Dual-receptor nuclei are not hybrids",
+  "card": "Most human striatal nuclei with both dopamine receptor transcripts may not be hybrid neurons, lacking the hybrid marker *RXFP1*. Studies of dual-receptor neurons in disease may be describing other cells.",
+  "significance": "Picking out nuclei that carry transcripts of both dopamine receptors, *DRD1* and *DRD2*, may be a poor way to find the rare hybrid spiny neurons of the human striatum. In three public datasets, only 17% to 30% of such nuclei carried *RXFP1*, a marker of hybrid neurons. In the one dataset with hybrid labels, four in five of these nuclei carried another label, most often that of ordinary D1 neurons, and half of the labeled hybrids failed the test. This dual-receptor gate also becomes less specific as sequencing gets deeper. Studies that report the number, location, or disease changes of neurons with both receptor transcripts may therefore be describing a different population from the hybrid class, and equating the two requires checking what the gate catches.",
+  "summary": "We propose that in single-nucleus RNA sequencing of the human striatum, most nuclei carrying both *DRD1* and *DRD2* transcripts may lack *RXFP1* and fall outside the annotated D1/D2 hybrid class, carrying instead the labels of ordinary D1 or D2 spiny neurons. We also propose that about half of the hybrid class fails a gate that requires both transcripts. Hybrid spiny neurons, also called eccentric spiny neurons, are a small transcriptomic class of the primate striatum marked by the relaxin receptor gene *RXFP1* [1][2]. They have been described as co-expressing both dopamine receptor transcripts [3], which makes co-detection of *DRD1* and *DRD2* an obvious way to find them in single-nucleus data. The source paper of one human dataset noted that whether spiny neurons expressing both receptors can be characterized as eccentric neurons remains to be determined [4].\n\nIn GSE225158 [3], where the authors labeled hybrid nuclei, 527 of 548 hybrid-labeled nuclei (96.2%) carried *RXFP1*. Of 1,247 spiny nuclei with at least one *DRD1* and one *DRD2* count, only 258 (20.7%) carried the hybrid label, while 701 (56.2%) were labeled D1 matrix neurons (Fig. 1A). The highest share of hybrids among the dual nuclei of any donor was 39.1%. Conversely, only 258 of the 548 hybrids (47.1%) passed the gate, mainly because *DRD2* was detected in only 51.5% of them. In two datasets without hybrid labels, GSE293075 [4] and GSE161045 [5], only 17.1% and 30.4% of dual nuclei carried *RXFP1*, compared with 29.7% in GSE225158 (Fig. 1B).\n\nIn an exploratory analysis, the mismatch grew with sequencing depth. In the shallowest quarter of GSE225158 spiny nuclei, 41.8% of dual nuclei were hybrids, and in the deepest quarter, 10.9% (Fig. 1C). This pattern would arise if deeper libraries catch a stray second receptor transcript in ordinary neurons, or contain more doublets, while hybrids, which carry little *DRD2* [1], often escape the gate. The gate does enrich *RXFP1*, 1.8- to 18.3-fold over nuclei with one receptor, but most of the nuclei it catches are not hybrids. If the claim holds, results obtained on dual-receptor nuclei, such as their abundance or their changes in disease, cannot be taken as results about the hybrid class, and hybrid neurons should be selected by their own markers or labels. The evidence is transcriptomic. The labels come from clustering that may itself have drawn on *RXFP1*, no protein or spatial test has been done, and only one dataset, GSE293075, had been filtered for doublets.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: stacked bars showing that only a fifth of nuclei with both dopamine receptor transcripts carry the hybrid label, most being labeled D1 matrix, and that about half of hybrid-labeled nuclei have both transcripts; grouped bars of RXFP1 detection, near 96% in hybrids but 17% to 30% in dual-receptor nuclei of three datasets; bars falling from about 42% to 11% across depth quarters; and dot plots of the hybrid share per donor and the RXFP1 share per sample.",
+      "caption": "Most nuclei with both dopamine receptor transcripts lack the hybrid label and *RXFP1*. (A) Top, author labels of the 1,247 spiny nuclei in GSE225158 with at least one *DRD1* and one *DRD2* count (gray, unassigned spiny label). Bottom, receptor transcripts detected in the 548 hybrid-labeled nuclei (pale orange, *DRD2* only; gray, neither). (B) Share of nuclei with *RXFP1* among spiny nuclei with *DRD1* only, *DRD2* only, or both, in three datasets, and among hybrid-labeled nuclei of GSE225158. (C) Share of dual nuclei carrying the hybrid label in quarters of GSE225158 spiny nuclei ranked by UMI count (exploratory). (D) The same share in each of the 12 GSE225158 donors with dual nuclei; bar, median. (E) Share of dual spiny nuclei with *RXFP1* in each GSE293075 sample, by region; bars, medians (exploratory).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Only one in five spiny nuclei with both receptor transcripts carries the hybrid label in GSE225158.",
+      "body": "GSE225158 [3] labels 548 of 12,154 spiny nuclei as D1/D2 hybrids. Among the 1,247 spiny nuclei with at least one count of both *DRD1* and *DRD2*, 258 (20.7%) carried the hybrid label, 701 (56.2%) the D1 matrix label, 156 (12.5%) the D1 striosome label, and 109 (8.7%) a D2 label (Fig. 1A). Across the 12 donors with dual nuclei, the hybrid share ranged from 0% (in a donor with only 8 dual nuclei) to 39.1% (Fig. 1D). When nuclei of every type were counted, the hybrid share was 20.3% (258 of 1,269).",
+      "limitations": "Author labels come from clustering transcriptomes. Some dual nuclei labeled as D1 or D2 neurons could be hybrids misassigned by the clustering, and doublets of D1 and D2 nuclei would also pass the gate.",
+      "data": "GEO GSE225158 (h5ad with author labels celltype1 and celltype2)",
+      "method": "Spiny nuclei are those labeled MSNs (celltype1); hybrids are celltype2 D1/D2-Hybrid. Dual means at least one raw count of each receptor gene."
+    },
+    {
+      "heading": "About half of the hybrid-labeled nuclei fail the dual-receptor gate.",
+      "body": "Of the 548 hybrid nuclei, 258 (47.1%) had both receptor transcripts, 230 had *DRD1* alone, 24 had *DRD2* alone, and 36 had neither (Fig. 1A). *DRD1* was detected in 89.1% of hybrids and *DRD2* in 51.5%, in line with the low *DRD2* expression of hybrid neurons in macaque [1]. Hybrid nuclei were also shallower than dual nuclei (median 36,556 against 53,347 UMIs), which lowers the chance of catching a second receptor transcript.",
+      "limitations": "In situ hybridization detects more transcripts per cell than single-nucleus sequencing and may show both receptors in most hybrids, so the claim concerns co-detection in single-nucleus data.",
+      "data": "GEO GSE225158",
+      "method": "UMI counts are the authors' nCount_RNA."
+    },
+    {
+      "heading": "Most dual-receptor nuclei lack *RXFP1* in three datasets, although the gate enriches it.",
+      "body": "*RXFP1* was detected in 96.2% of hybrid-labeled nuclei in GSE225158 but in only 29.7% of its 1,247 dual nuclei, 17.1% of 2,130 dual spiny nuclei in GSE293075 [4], and 30.4% of 375 dual spiny-like nuclei in GSE161045 [5]. Nuclei with one receptor carried it less often (16.8% and 9.4% in GSE225158, 6.2% and 0.9% in GSE293075, and 9.3% and 2.8% in GSE161045, for *DRD1* only and *DRD2* only), so the gate enriches *RXFP1* 1.8- to 18.3-fold (Fig. 1B). In an exploratory check, a second hybrid marker, *CASZ1*, gave the same result, with 95.1% of hybrids carrying it, compared with 24.9%, 16.8%, and 32.3% of dual nuclei. In GSE293075, 23.3% of dual nuclei in caudate and 10.7% in putamen carried *RXFP1* when nuclei were pooled (per-sample medians 34.7% and 6.3%). The share ranged from 0% to 59.5% across samples, the highest from only 37 dual nuclei (Fig. 1E).",
+      "limitations": "*RXFP1* also marks a class of D1 neurons in the ventral striatum that lack *DRD2* [1]. Of the 3,610 *RXFP1*-positive nuclei in GSE225158, 1,871 are not spiny neurons. Hybrids are therefore 14.6% of all *RXFP1*-positive nuclei but 30.3% of *RXFP1*-positive spiny nuclei. GSE161045 and GSE293075 undercount hundreds of genes that lie inside readthrough gene models ([a separate bet on this site](https://bets.evodesign.org/bets/readthrough-undercount/)). The receptor, hybrid-marker, and spiny-neuron genes used here are not among them.",
+      "data": "GEO GSE225158, GSE293075 (author annotation and doublet calls), GSE161045 (per-sample matrices)",
+      "method": "GSE293075 spiny nuclei are author SPN singlets. GSE161045 has no labels; spiny-like nuclei had 300 to 6,500 detected genes, under 10% mitochondrial counts, and at least one count of *PPP1R1B*, *PDE10A*, or *RGS9* and of *GAD1*, *GAD2*, or *SLC32A1*."
+    },
+    {
+      "heading": "The gate's precision falls with sequencing depth.",
+      "body": "In an exploratory split of GSE225158 spiny nuclei into quarters by UMI count, the share passing the gate rose from 6.0% to 15.7%, while the share of dual nuclei carrying the hybrid label fell from 41.8% (76 of 182) to 27.5%, 18.1%, and 10.9% (52 of 477) (Fig. 1C). Deeper data thus add non-hybrid dual nuclei, whether ordinary neurons with a stray second receptor transcript or doublets, faster than they add hybrids. The gate therefore becomes less specific as sequencing gets deeper.",
+      "limitations": "Depth also varies with cell type, sample quality, and doublet status, which this split does not separate.",
+      "data": "GEO GSE225158",
+      "method": "Quarters of the authors' nCount_RNA over all spiny nuclei."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The hybrid labels and the hybrid marker may be partly circular, so the gate's precision could be understated.",
+      "body": "Author labels come from clustering, which may itself have drawn on *RXFP1* and *CASZ1*. If hybrids in which these markers dropped out were clustered with D1 neurons, the 96.2% marker rate among labeled hybrids would be inflated and some dual nuclei labeled as D1 neurons would be hybrids. Single-nucleus data capture only part of each cell's RNA, so a nucleus without an *RXFP1* count may still express the gene. Either effect would raise the gate's true precision by an unknown amount, and no test independent of the labels has measured it."
+    },
+    {
+      "heading": "Many dual nuclei may be doublets, which would leave the gate's failure intact but change what it catches.",
+      "body": "Doublet detection was not run here, and only GSE293075 had been filtered by its authors' doublet calls. Deeper libraries, where the hybrid share of dual nuclei fell from 41.8% to 10.9%, tend to contain more doublets as well as more stray transcripts. If most non-hybrid dual nuclei were doublets of D1 and D2 neurons, the practical conclusion would hold. The explanation that ordinary neurons carry a stray second receptor transcript would not, and doublet removal could make the gate considerably more precise. Depth also varies with cell type and sample quality, which the exploratory split does not separate. Dual nuclei were deeper than nuclei with one receptor transcript in all three datasets (medians 53,347 against 42,340 for *DRD2* only in GSE225158, 23,315 against 12,135 in GSE293075, and 18,467 against 17,141 in GSE161045), which also raises their chance of carrying *RXFP1*."
+    },
+    {
+      "heading": "The claim concerns co-detection in single-nucleus data, and its size varies widely between samples and regions.",
+      "body": "In situ hybridization detects more transcripts per cell and may show both receptors in most hybrids, so studies that find dual-receptor neurons in tissue, with reporters, or with antibodies are not covered. Within GSE293075, the share of dual nuclei carrying *RXFP1* ranged from 0% to 59.5% across samples and was 23.3% in caudate, compared with 10.7% in putamen. The problem may therefore be much smaller than the averages suggest in some datasets or regions, and larger in others."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Control for depth and doublets",
+        "plan": "In the three datasets, downsample spiny nuclei to a common depth, flag likely doublets with standard detectors, and call hybrids from *RXFP1* and *CASZ1* without relying on the clustering labels. Recompute what share of dual-receptor nuclei are hybrids and what share of hybrids pass the gate, and repeat in other public human striatum datasets.",
+        "outcomes": "A low share of hybrids among dual nuclei after depth matching and doublet removal would confirm that the gate mostly catches other neurons. A share that rises sharply once doublets are removed would point to doublets as the main cause. A share that rises to most dual nuclei at matched depth would point to depth alone and limit the claim to deeply sequenced data."
+      },
+      {
+        "title": "Count cells in tissue sections",
+        "plan": "In caudate and putamen sections from at least 4 donors, run multiplexed RNA in situ hybridization for *DRD1*, *DRD2*, *RXFP1*, and *CASZ1*, and count what share of cells with both receptor transcripts are hybrids (*RXFP1* and *CASZ1* positive) and what share of hybrids show both receptors. Repeat the count in single-nucleus data from the same donors.",
+        "outcomes": "Finding that fewer than half of dual-receptor nuclei are hybrids, and that at least a third of hybrids fail the gate, with the in situ counts confirming hybrid identity, would support the claim. Intermediate shares would show a mixed gate. Finding that at least 70% of dual-receptor nuclei are hybrids, or that at least 90% of hybrids pass, at comparable depth would count against it."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Are the dual nuclei that are not hybrids just doublets?",
+      "a": "Some may be. Doublets of a D1 and a D2 nucleus pass the gate by construction and carry more UMIs, so the depth trend cannot separate the two explanations, and no doublet detector was run here. GSE293075 nuclei had been filtered by the authors' doublet calls, yet only 17.1% of its dual nuclei carried *RXFP1*."
+    },
+    {
+      "q": "Does this mean neurons with both receptors do not exist?",
+      "a": "No. Hybrid neurons are a distinct class with their own markers [1][2], and the gate does enrich them. The point is narrower. In single-nucleus data, a nucleus with both receptor transcripts is more likely to carry the label of an ordinary spiny neuron, or to be a doublet, than to be a hybrid, and about half of the hybrids lack one of the two transcripts."
+    },
+    {
+      "q": "What should analyses do instead?",
+      "a": "Select hybrid neurons by author labels or by markers such as *RXFP1* and *CASZ1* together, and treat dual-receptor gating as a separate category whose make-up must be checked. Figures reported for dual-receptor nuclei, such as the 11.2% of nucleus accumbens spiny neurons in Tran et al. [6], should not be equated with the hybrid class without such a check."
+    }
+  ],
+  "prior_art": "*RXFP1* was identified as a specific marker of D1/D2 hybrid neurons in macaque, which express far less *DRD2* than D2 neurons [1], and a recent primate basal ganglia study treats *RXFP1* as the marker of eccentric spiny neurons [2]. Linville et al. reported that their D1 and D2 outlier spiny neurons, the D1 group marked by *RXFP1*, are defined by biased *DRD1* or *DRD2* expression rather than hybrid co-expression [7]. Tran et al. found that dual-receptor nuclei of the human nucleus accumbens did not form their own cluster and were most enriched in one D1 class, in which 43.4% of nuclei expressed both receptors [6]. Xu et al. reported that 13.5% of the nuclei in one spiny-neuron cluster co-expressed *DRD1* and *DRD2* but lacked spiny-neuron subtype markers [5]. In mouse, cells with both receptors formed one small cluster but were also scattered across others [8]. The source paper of GSE293075 noted that whether spiny neurons expressing both receptors can be characterized as eccentric neurons remains to be determined, and it annotated its own eccentric neurons by co-expression of D1 and D2 markers together with *CASZ1* [4]. These works describe the idea qualitatively. We add the human quantification across three datasets, which shows the low precision of the dual-receptor gate, its sensitivity of about one half for the hybrid class, and the fall in precision with depth.",
+  "data": [
+    {
+      "name": "GEO single-nucleus data of human striatum",
+      "detail": "GSE225158 (caudate and putamen, author labels including D1/D2-Hybrid), GSE293075 (human caudate and putamen, author annotation and doublet calls), and GSE161045 (12 putamen samples, per-sample matrices).",
+      "links": [
+        {
+          "label": "GSE225158",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225158"
+        },
+        {
+          "label": "GSE293075",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE293075"
+        },
+        {
+          "label": "GSE161045",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161045"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "He et al. 2021, Current Biology. “Transcriptional and anatomical diversity of medium spiny neurons in the primate striatum.”",
+      "url": "https://doi.org/10.1016/j.cub.2021.10.015"
+    },
+    {
+      "n": 2,
+      "text": "Johansen et al. 2026, Cell. “Cross-species multiomic atlas of the primate basal ganglia.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.10.012"
+    },
+    {
+      "n": 3,
+      "text": "Phan et al. 2024, Nature Communications. “Single nuclei transcriptomics in human and non-human primate striatum in opioid use disorder.”",
+      "url": "https://doi.org/10.1038/s41467-024-45165-7"
+    },
+    {
+      "n": 4,
+      "text": "Buyukkahraman et al. 2026, Nature Communications. “Comparative analysis of the cellular landscape in mammalian striatum.”",
+      "url": "https://doi.org/10.1038/s41467-026-73305-8"
+    },
+    {
+      "n": 5,
+      "text": "Xu et al. 2023, Nature Aging. “Human striatal glia differentially contribute to AD- and PD-specific neurodegeneration.”",
+      "url": "https://doi.org/10.1038/s43587-023-00363-8"
+    },
+    {
+      "n": 6,
+      "text": "Tran et al. 2021, Neuron. “Single-nucleus transcriptome analysis reveals cell-type-specific molecular signatures across reward circuitry in the human brain.”",
+      "url": "https://doi.org/10.1016/j.neuron.2021.09.001"
+    },
+    {
+      "n": 7,
+      "text": "Linville et al. 2026, Cell. “Cross-species single-cell atlas of the striatum defines cell-type and subregion disease vulnerabilities.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.08.006"
+    },
+    {
+      "n": 8,
+      "text": "Anderson et al. 2020, Cell Reports. “Single-cell analysis of Foxp1-driven mechanisms essential for striatal development.”",
+      "url": "https://doi.org/10.1016/j.celrep.2020.02.030"
+    }
+  ],
+  "sketch": "sketches/dual-receptor-nuclei.svg"
+}

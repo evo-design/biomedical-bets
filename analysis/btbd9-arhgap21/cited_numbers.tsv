@@ -1,0 +1,12 @@
+number	field	source	note
+9	evidence[1].method	parameter	minimum patients per lineage for the cell-line panel (common.py MIN_PATIENTS; 01_prepare.py); also the unadjusted rank of ARHGAP21 among partners of BTBD9 (numbers.json ranks.raw_all)
+98	evidence[1].method	parameter	DepMap partners must be measured in more than 98% of discovery lines (common.py MIN_COVERAGE = 0.98, compared with >)
+100	figures[0].caption; evidence[1].method; evidence[3].method	parameter	length of the joint-neighbor lists (02_partners.py co.head(100)); minimum lines measured together with BTBD9 for RNAi partners (04_rnai.py MIN_LINES)
+6	figures[0].caption; evidence[3].method	identifier	chromosome 6 (BTBD9), excluded from the joint-neighbor lists (02_partners.py, 03_reactome.py)
+10	figures[0].caption; evidence[3].method	identifier	chromosome 10 (ARHGAP21), excluded from the joint-neighbor lists (02_partners.py, 03_reactome.py)
+0	evidence[0].method	parameter	missing HAP1 genetic-interaction scores set to 0 before correlation (common.py hap1_profiles)
+0.05	evidence[3].method	parameter	Benjamini-Hochberg q-value threshold for calling a Reactome pathway enriched
+-0.5	against[1].body	parameter	gene-effect cutoff for counting lines with a strong BTBD9 dependency (02_partners.py below_minus_half)
+18	evidence[0].data; data[4]	identifier	HGNC download date (December 18, 2026; README inputs table)
+25	evidence[3].data; data[4]	identifier	Reactome download date (December 25, 2026; README inputs table)
+3.0	prior_art; followups[2].a; data[3]	identifier	resource versions (BioPlex 3.0 [12], hu.MAP 3.0 [13])

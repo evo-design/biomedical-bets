@@ -1,0 +1,21 @@
+number	field	source	note
+26.12	figures[0].caption; evidence; data[0]	identifier	Open Targets Platform release 26.12
+95	figures[0].caption; evidence[0].body; evidence[1].body	parameter	95% confidence intervals
+411.4	figures[0].caption; evidence[1].data; data[2]	identifier	Pan-UK Biobank phecode 411.4, coronary atherosclerosis
+15	evidence[1].body; evidence[1].limitations	identifier	chromosome 15
+78945802	evidence[1].body; evidence[1].limitations	identifier	GRCh38 position of the main Olink CTSH lead (15:78,945,802 C/G)
+1.02	against[0].body; prior_art	[5]	CTSH sex-specific MR hazard ratio in men, 1.02 (0.99-1.04) (Sier et al. 2026, Table 2)
+0.99	against[0].body; prior_art	[5]	lower 95% confidence limit of the CTSH sex-specific MR hazard ratio in men (Sier et al. 2026, Table 2)
+1.04	against[0].body; prior_art	[5]	upper 95% confidence limit of the CTSH sex-specific MR hazard ratio in men (Sier et al. 2026, Table 2)
+0.96	prior_art	[6]	CTSH cis-MR odds ratio for coronary heart disease, "Decreasing 0.96 (0.95; 0.97)" (de Ruiter et al. 2025)
+0.9991	prior_art	[7]	cathepsin H and myocardial infarction, OR 0.9991 (He et al. 2025, abstract)
+0.8	figures[0].caption; evidence[2].method	parameter	colocalization posterior threshold H4 = 0.8
+0.05	against[0].body	parameter	nominal two-sided P threshold for the allelic-series count
+1	evidence[0].method; against[0].body; data[0]	parameter	cis window, 1 Mb either side of CTSH
+1000	evidence[0].method	parameter	log Bayes factor threshold that defines the four main CTSH signals
+1000	evidence[0].data; data[4]	identifier	1000 Genomes Project
+3	evidence[0].data; data[4]	identifier	1000 Genomes phase 3
+12	figures[0].caption; evidence[0].data; data[1]	identifier	FinnGen release R12
+2	figures[0].caption	identifier	FinnGen coronary signal 2 (second credible set at 15q25)
+1	figures; summary	identifier	Figure 1
+0.05	evidence[1].method	parameter	maximum allele-frequency difference between a Pan-UK Biobank row and the Olink lead for the row to count as the same variant (02_lookups.py AF_TOL)

@@ -1,0 +1,25 @@
+number	field	source	note
+24	title; summary; caption; evidence[3]; terms	[3]	Tahoe-100M cells were profiled 24 hours after drug treatment
+379	summary	[3]	Tahoe-100M screens 379 drugs (PIE Tahoe-100M dataset card: 379 compounds at three doses across 50 cancer cell lines)
+50	summary; evidence; caption	[3]	50 cancer cell lines in Tahoe-100M; also the number of lines in the all-line median (numbers.json n_tahoe_lines)
+2,634	summary	[2]	Pabon et al. 2018, Results: known targets were among 2634 knockdown genes in the same LINCS cell lines
+29	summary	[2]	Pabon et al. 2018, Results: validation set of 29 FDA-approved drugs
+8	summary	[2]	Pabon et al. 2018, Results: direct correlation predicted known targets in the top 100 for 8/29 compounds (Table 1)
+100	summary; evidence[3]; caption	[2]	Pabon et al. 2018: top 100 potential targets; also the parameter of at least 100 genes at FDR < 0.05 for strong knockdowns
+95	evidence[0].body	parameter	bootstrap interval level (2,000 resamples, seed 0)
+18,151	data[0]	[8]	genes in the PIE Tahoe-100M release (dataset card: G = 18,151 genes)
+6,642	data[2]	[8]	genes in the PIE Replogle-Nadig essential-gene release (meta.json gene list)
+5119439	data[2]	identifier	commit of the PIE Replogle-Nadig Hugging Face release (5119439699a8)
+0.30	evidence[0].body	parameter	descriptive cutoff for a matching connectivity score
+50	evidence; caption	parameter	query size: top 50 up and top 50 down genes of each knockdown
+5	everywhere	parameter	top 5% retrieval cutoff; minimum of 5 query genes per direction
+1	everywhere	parameter	top 1% retrieval cutoff; Fig. 1 identifiers
+0.05	everywhere	parameter	FDR cutoff for query genes and the on-target check; Tahoe dose 0.05 µM (identifier)
+0.5	evidence[2].body	identifier	Tahoe dose 0.5 µM
+5	evidence[2].body	identifier	Tahoe dose 5 µM
+-0.5	evidence[0].method	parameter	on-target check: target's own log2 fold change at or below -0.5
+0.01	evidence[0].method	parameter	on-target check: target's control mean (log1p counts per 10,000) at least 0.01
+-1	evidence[0].body	parameter	range of the connectivity score, -1 to +1
+1	evidence[0].body	parameter	range of the connectivity score, -1 to +1
+0	caption	parameter	fractional rank 0 = best
+1,000	terms.levels[0].plan	parameter	proposed number of random-target draws for level 1

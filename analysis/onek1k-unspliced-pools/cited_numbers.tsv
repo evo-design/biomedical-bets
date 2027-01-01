@@ -1,0 +1,14 @@
+number	field	source	note
+23.4	summary; prior_art	[7]	Alipour 2026 arXiv: "pool assignment explains 23.4 percent of the variation in donor age (ANOVA R2 = 0.2343)" (all 981 annotated donors; the 943 joined donors analyzed here give 24.1%)
+82.8	summary	[7]	Alipour 2026 arXiv: "Pool adjustment removes 82.8 percent of Yazar et al. hits" (10,123 to 1,741 cell-type gene tests)
+3	significance; summary; evidence[0].limitations; against[3]	identifier	3' (three-prime) end of the transcript, as in "3' droplet data" and the chemistry name 10x 3' v2
+0.5	evidence[0].method; evidence[3].method	parameter	agreement window of 0.5 log2 units between recounted and published counts per cell; pseudocount 0.5 in the log ratio
+10	evidence[1].method; evidence[3].method; evidence[3].body	parameter	minimum cells per donor and cell type (10); minimum donor median unspliced counts per gene (10)
+50	summary; evidence; against; figures[0].caption; evidence[3]	parameter	age effects are expressed per 50 years; minimum donor median spliced counts per gene (50)
+0.05	summary; evidence; figures	parameter	false discovery rate threshold and two-sided significance level for the Bonferroni threshold
+95	evidence[2]; figures[0].caption	parameter	confidence level
+1	evidence[3].method	parameter	random seed of the permutations
+17	summary; evidence[1]; figures[0].caption	parameter	the 17 most common annotated cell types tested (also blood_n_lineages)
+15	evidence[2].method	parameter	number of cell-type proportions used as covariates (also blood_n_ct_props)
+20	terms.levels[1].plan	parameter	proposed number of donors in a split-pool experiment (20 to 30)
+30	terms.levels[1].plan	parameter	proposed number of donors in a split-pool experiment (20 to 30)

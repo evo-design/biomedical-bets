@@ -1,0 +1,406 @@
+{
+ "dlk1_phase1_agents": 2,
+ "dlk1_trial_phases": "1",
+ "druggability_tier": {
+  "10569_28": 3,
+  "16792_4": 2,
+  "6373_54": 1,
+  "6496_60": 1,
+  "9275_2": 2,
+  "9294_45": 3
+ },
+ "n_papers_with_dlk1_and_semg2": 6,
+ "nomination_tables": {
+  "agree": 407,
+  "agree_but_not_vendor": 0,
+  "agree_via_hgnc_rename": 9,
+  "annotation_added_among_410": 3,
+  "annotation_added_outside_410": [
+   "B2M",
+   "CCNH",
+   "CXCL12",
+   "MCL1"
+  ],
+  "conflict_rows": 11,
+  "conflicts": 3,
+  "data36_annotation_added": 7,
+  "data36_reagents": 4907,
+  "data37_pqtl_reagents": 7,
+  "data37_three_present": 0,
+  "data38_reagents": 410,
+  "data38_rows": 3874,
+  "data39_labels_identical": 410,
+  "data39_reagents": 410,
+  "eldjarn_st2_reagents": 4961,
+  "genes_by_printed_label": 397,
+  "genes_measured": 394,
+  "reagents_mapping_to_printed_genes": 0,
+  "vendor_reagents": 10717,
+  "wang_maintext_mentions_six_genes": 0
+ },
+ "olink": {
+  "CTSL": {
+   "distance_to_reagent_lead_bp": null,
+   "olink_assay": true,
+   "olink_cis_lead_log10p": 115.26
+  },
+  "DLK1": {
+   "distance_to_reagent_lead_bp": 0,
+   "olink_assay": true,
+   "olink_cis_lead_log10p": 1160.0
+  },
+  "MFAP2": {
+   "distance_to_reagent_lead_bp": null,
+   "olink_assay": false,
+   "olink_cis_lead_log10p": 0.0
+  },
+  "SCGB1A1": {
+   "distance_to_reagent_lead_bp": null,
+   "olink_assay": true,
+   "olink_cis_lead_log10p": 600.86
+  },
+  "SEMG2": {
+   "distance_to_reagent_lead_bp": null,
+   "olink_assay": false,
+   "olink_cis_lead_log10p": 0.0
+  },
+  "SIGLEC5": {
+   "distance_to_reagent_lead_bp": 0,
+   "olink_assay": true,
+   "olink_cis_lead_log10p": 3487.1
+  }
+ },
+ "pair_overlap": {
+  "10569_28": {
+   "pairs_shared": 6,
+   "rows": 7,
+   "same_signs": 6,
+   "separate_reagent": "9294_45"
+  },
+  "6373_54": {
+   "pairs_shared": 1,
+   "rows": 3,
+   "same_signs": 1,
+   "separate_reagent": "6496_60"
+  },
+  "9275_2": {
+   "pairs_shared": 0,
+   "rows": 1,
+   "same_signs": 0,
+   "separate_reagent": "16792_4"
+  }
+ },
+ "paired_estimates": {
+  "considine": [
+   {
+    "class": "definite",
+    "legacy_estimate": 0.09531017980432493,
+    "legacy_printed": "1.10 (1.04 to 1.15)",
+    "legacy_reagent": "6373_54",
+    "measured_estimate": 0.09531017980432493,
+    "measured_gene": "DLK1",
+    "measured_printed": "1.10 (1.04 to 1.16)",
+    "p_printed": "4.0x10\u22124",
+    "pair": "ovarian cancer (odds ratio)",
+    "paper": "Considine 2021",
+    "scale": "log odds ratio"
+   }
+  ],
+  "wang_10569_28": [
+   {
+    "class": "definite",
+    "legacy_estimate": 0.085856,
+    "legacy_printed": "",
+    "legacy_reagent": "10569_28",
+    "measured_estimate": 0.11699,
+    "measured_gene": "MFAP2",
+    "measured_printed": "",
+    "p_printed": "",
+    "pair": "ApoA1 -> C3_SKIN_EXALLC",
+    "paper": "Wang 2026",
+    "scale": "beta (step 3)"
+   },
+   {
+    "class": "definite",
+    "legacy_estimate": 0.076845,
+    "legacy_printed": "",
+    "legacy_reagent": "10569_28",
+    "measured_estimate": 0.096476,
+    "measured_gene": "MFAP2",
+    "measured_printed": "",
+    "p_printed": "",
+    "pair": "Total_PL -> HEIGHT_IRN",
+    "paper": "Wang 2026",
+    "scale": "beta (step 3)"
+   },
+   {
+    "class": "definite",
+    "legacy_estimate": 0.11718,
+    "legacy_printed": "",
+    "legacy_reagent": "10569_28",
+    "measured_estimate": 0.13906,
+    "measured_gene": "MFAP2",
+    "measured_printed": "",
+    "p_printed": "",
+    "pair": "LA -> I9_DISVEINLYMPH",
+    "paper": "Wang 2026",
+    "scale": "beta (step 3)"
+   },
+   {
+    "class": "definite",
+    "legacy_estimate": 0.11718,
+    "legacy_printed": "",
+    "legacy_reagent": "10569_28",
+    "measured_estimate": 0.13906,
+    "measured_gene": "MFAP2",
+    "measured_printed": "",
+    "p_printed": "",
+    "pair": "Sphingomyelins -> I9_DISVEINLYMPH",
+    "paper": "Wang 2026",
+    "scale": "beta (step 3)"
+   },
+   {
+    "class": "definite",
+    "legacy_estimate": 0.16536,
+    "legacy_printed": "",
+    "legacy_reagent": "10569_28",
+    "measured_estimate": 0.18954,
+    "measured_gene": "MFAP2",
+    "measured_printed": "",
+    "p_printed": "",
+    "pair": "LA -> I9_VARICVE",
+    "paper": "Wang 2026",
+    "scale": "beta (step 3)"
+   },
+   {
+    "class": "definite",
+    "legacy_estimate": 0.16536,
+    "legacy_printed": "",
+    "legacy_reagent": "10569_28",
+    "measured_estimate": 0.18954,
+    "measured_gene": "MFAP2",
+    "measured_printed": "",
+    "p_printed": "",
+    "pair": "Sphingomyelins -> I9_VARICVE",
+    "paper": "Wang 2026",
+    "scale": "beta (step 3)"
+   }
+  ],
+  "wang_6373_54": [
+   {
+    "class": "definite",
+    "legacy_estimate": 0.023781,
+    "legacy_printed": "",
+    "legacy_reagent": "6373_54",
+    "measured_estimate": 0.028626,
+    "measured_gene": "DLK1",
+    "measured_printed": "",
+    "p_printed": "",
+    "pair": "Lactate -> I9_HYPTENSESS",
+    "paper": "Wang 2026",
+    "scale": "beta (step 3)"
+   }
+  ],
+  "wei": [
+   {
+    "class": "probable",
+    "legacy_estimate": -0.342490308946776,
+    "legacy_printed": "0.710 (0.541 to 0.932), p 0.013",
+    "legacy_reagent": "6373_54",
+    "measured_estimate": -0.46840490788203853,
+    "measured_gene": "DLK1",
+    "measured_printed": "0.626 (0.411 to 0.953), p 0.029",
+    "p_printed": "",
+    "pair": "postherpetic neuralgia (odds ratio)",
+    "paper": "Wei 2025",
+    "scale": "log odds ratio"
+   }
+  ]
+ },
+ "papers_with_dlk1_and_semg2": [
+  "Considine 2021",
+  "Gudjonsson 2022",
+  "Kaiser 2023",
+  "Wang 2026",
+  "Wei 2025",
+  "Wen 2025"
+ ],
+ "pqtl": {
+  "calibration_agree_n": 407,
+  "calibration_near_printed": 403,
+  "calibration_no_coordinate": 1,
+  "calibration_pct": 99.0,
+  "conflict_near_measured": 3,
+  "conflict_near_printed": 0,
+  "st19_floor_log10p": 8.74,
+  "st19_reagents": 4809,
+  "st19_rows": 39520,
+  "window_mb": 1
+ },
+ "propagation": {
+  "ages_cis_signals": {
+   "CTSL": {
+    "cis": 0,
+    "signals": 4
+   },
+   "SCGB1A1": {
+    "cis": 0,
+    "signals": 2
+   },
+   "SEMG2": {
+    "cis": 0,
+    "signals": 3
+   }
+  },
+  "definite": [
+   "Considine 2021",
+   "Gudjonsson 2022",
+   "Kaiser 2023",
+   "Axelsson 2024",
+   "Wen 2025"
+  ],
+  "first_year": 2021,
+  "gwas_catalog_current_records": 3,
+  "gwas_catalog_legacy_records": 3,
+  "gwas_catalog_legacy_sample_sizes": [
+   5344,
+   5359,
+   5366
+  ],
+  "instruments": {
+   "rs1106476": {
+    "dist_to_measured_tss_bp": 18161,
+    "dist_to_reagent_lead_bp": 489,
+    "grch38": "chr19:51627384",
+    "reagent": "9275_2"
+   },
+   "rs12881760": {
+    "dist_to_measured_tss_bp": 15707,
+    "dist_to_reagent_lead_bp": 123,
+    "grch38": "chr14:100709998",
+    "reagent": "6373_54"
+   },
+   "rs6682671": {
+    "dist_to_measured_tss_bp": 4755,
+    "dist_to_reagent_lead_bp": 3543,
+    "grch38": "chr1:16985387",
+    "reagent": "10569_28"
+   },
+   "rs73050865": {
+    "dist_to_measured_tss_bp": 32854,
+    "dist_to_reagent_lead_bp": 14204,
+    "grch38": "chr19:51612691",
+    "reagent": "9275_2"
+   }
+  },
+  "papers_current_name": 1,
+  "papers_definite": 5,
+  "papers_legacy_total": 7,
+  "papers_probable": 2,
+  "probable": [
+   "Qian 2024",
+   "Wei 2025"
+  ],
+  "records_corrected": 2,
+  "records_legacy_incl_2026": 8,
+  "records_version_checked": 10,
+  "records_with_later_version": 0
+ },
+ "reagents": {
+  "10569_28": {
+   "data38_rows": 7,
+   "lead_chromosome": "chr1",
+   "lead_log10p": 760.8,
+   "lead_position_grch38": 16988930,
+   "lead_variant": "rs4920605",
+   "measured_gene": "MFAP2",
+   "measured_gene_tss_grch38": 16980632,
+   "menus_v4_0_v4_1_v5_0": [
+    1,
+    1,
+    1
+   ],
+   "n_pqtl": 20,
+   "pqtl_near_printed_gene": 0,
+   "printed_gene": "SCGB1A1",
+   "printed_gene_chr": "chr11",
+   "printed_gene_tss_grch38": 62405103,
+   "uniprot_data36": "P55001",
+   "vendor_entrez": 4237
+  },
+  "6373_54": {
+   "data38_rows": 3,
+   "lead_chromosome": "chr14",
+   "lead_log10p": 736.54,
+   "lead_position_grch38": 100709875,
+   "lead_variant": "rs12881545",
+   "measured_gene": "DLK1",
+   "measured_gene_tss_grch38": 100725705,
+   "menus_v4_0_v4_1_v5_0": [
+    1,
+    1,
+    1
+   ],
+   "n_pqtl": 13,
+   "pqtl_near_printed_gene": 0,
+   "printed_gene": "SEMG2",
+   "printed_gene_chr": "chr20",
+   "printed_gene_tss_grch38": 45221373,
+   "uniprot_data36": "P80370",
+   "vendor_entrez": 8788
+  },
+  "9275_2": {
+   "data38_rows": 1,
+   "lead_chromosome": "chr19",
+   "lead_log10p": 2627.3,
+   "lead_position_grch38": 51626895,
+   "lead_variant": "rs147859411,rs58875618",
+   "measured_gene": "SIGLEC5",
+   "measured_gene_tss_grch38": 51645545,
+   "menus_v4_0_v4_1_v5_0": [
+    1,
+    1,
+    1
+   ],
+   "n_pqtl": 38,
+   "pqtl_near_printed_gene": 0,
+   "printed_gene": "CTSL",
+   "printed_gene_chr": "chr9",
+   "printed_gene_tss_grch38": 87724051,
+   "uniprot_data36": "O15389",
+   "vendor_entrez": 8778
+  }
+ },
+ "rhcc10_completed_trials": 2,
+ "rhcc10_trial_phases": "1/2, 2",
+ "trial_searches_hits": {
+  "MFAP2": 0,
+  "SEMG2": 0,
+  "microfibrillar-associated protein 2": 0,
+  "semenogelin": 0
+ },
+ "trials": {
+  "NCT01473264": {
+   "phases": "PHASE1|PHASE2",
+   "status": "COMPLETED"
+  },
+  "NCT01941745": {
+   "phases": "PHASE2",
+   "status": "COMPLETED"
+  },
+  "NCT06041516": {
+   "phases": "PHASE1",
+   "status": "RECRUITING"
+  },
+  "NCT06636435": {
+   "phases": "PHASE1",
+   "status": "RECRUITING"
+  }
+ },
+ "wang_rows": {
+  "disease_endpoints": 8,
+  "mfap2_rows_vein_disease": 4,
+  "quantitative_endpoints": 3,
+  "total": 11
+ }
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "chembl-species-gaps",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Species differences",
+    "Bioactivity databases",
+    "Selection bias"
+  ],
+  "title": "Apparent human-rodent potency gaps in ChEMBL may largely track which species a paper tested on more compounds",
+  "short": "Species potency gaps in ChEMBL",
+  "card": "Compounds sent to a second species were preselected for potency, and mouse papers testing identical compounds showed no median gap. Mining such gaps for animal-model choice may mistake testing bias for biology.",
+  "significance": "Much of what a bioactivity database seems to say about drugs acting more strongly on human proteins than on their mouse or rat versions may come from how chemists choose what to test. In ChEMBL, a paper's human-rodent potency gap usually favors whichever species it tested on more compounds, and the compounds passed on to the second species had been preselected for potency. When both species received the same compounds, the typical gap was small or absent. This would interest anyone who mines public data to choose animal models or to predict species differences, because a routine way of reading the data builds in a bias that looks like biology.",
+  "summary": "We propose that the apparent differences in compound potency between human proteins and their mouse or rat counterparts, as mined from the ChEMBL database, may largely follow which species a paper tested on more compounds. This pattern is consistent with papers passing only their most potent compounds on to the second species. Such database comparisons can inform whether rodents are fair models for a human drug target [1]. Earlier analyses found that human-rodent potency gaps for the same compounds resemble the spread between assays of one target in different papers [1][2], and potency values combined across papers are known to be noisy [3][4][5]. Others have suggested that human-preferring gaps could reflect optimization of compounds against human proteins, and a doctoral thesis on the same database found human-rat potency differences overall no greater than background noise [6]. To our knowledge, no one has examined whether the sign of a gap depends on which species a paper tested on more compounds.\n\nIn ChEMBL 37 [7], we formed 739 mouse and 678 rat pairs of single-protein targets with their human orthologs and compared each compound's potency on the human and rodent target within the same paper. In an exploratory comparison by testing order, the median gap favored human by 0.27 log units (1.86-fold) in 1,641 papers that tested more compounds on the human targets. In 401 papers that tested more compounds on the rodent targets, it favored rodent by 0.11 (one-sided Mann-Whitney p = 9 × 10⁻²⁸), or by 0.04 when values reported only as a bound count as tests. In 322 papers with equal numbers, it was 0.10 toward human (Fig. 1B). Counting compounds for each target pair gave +0.26 and −0.085 log units (2,013 and 509 paper-target pairs). The pattern held in mouse and in rat, and in papers published up to 2010 and from 2011 on (Fig. 1C).\n\nWithin each paper and target pair, the compounds that went on to the second species had been more potent on the first species than those that did not. The median difference was 0.56 log units (3.6-fold) when human came first (848 of 1,066 paper-target pairs positive, 209 negative) and 0.50 when rodent came first (232 positive, 64 negative) (Fig. 1D). Choosing compounds by their potency on one protein makes them look weaker on the next through regression to the mean, even when the two proteins bind alike (Fig. 1A). In papers that tested exactly the same compounds on both species, the typical target showed no gap in mouse (median 0.00, with 26 targets favoring human and 26 favoring mouse, against +0.23 across all papers). In rat, however, the gap was nearly unchanged (+0.10 against +0.13; 32 against 18, p = 0.065) (Fig. 1E). Some gaps do reflect the proteins. Of the 18 target pairs with a consistent tenfold gap, 17 favor human, several of them at targets with published species selectivity [8][9]. Signed gaps of individual targets also agree between older and newer papers. Tenfold target-level gaps are about as frequent as tenfold gaps between two deliberately different assays of one human target in the same paper [3] (Fig. 1F), but more frequent than between two papers' values for one compound (7.1% against 1.2%). If the claim holds, species gaps mined from databases should be compared within balanced papers before they are read as differences between proteins. Testing compounds chosen at random from published series on both species, in one assay, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six panels showing that human-rodent potency gaps in ChEMBL favor whichever species a paper tested on more compounds, that compounds sent to the second species were preselected for potency, that balanced papers show little gap, and that tenfold species gaps are about as frequent as tenfold gaps between two human assays in one paper.",
+      "caption": "Same-paper human-rodent potency gaps in ChEMBL 37 follow which species a paper tested on more compounds. Gap = pChEMBL (negative log10 of a molar potency value such as an IC50 or Ki) at the human target minus pChEMBL at the mouse or rat ortholog for the same compound in the same paper (log units; positive = more potent at human). (A) Schematic of preselection. A paper tests many compounds on its main species and passes the most potent on; even with no species difference, their values on the second species regress toward the mean. (B) Median gap per paper by which species the paper tested on more compounds (exploratory; boxes, quartiles; lines, 10th to 90th percentiles; thick bar, median). (C) Median gap per paper-target pair, counting compounds for each target pair, in all papers, by species, and by period (exploratory); filled magenta, human tested more; filled blue, rodent tested more; open, equal. (D) For each paper-target pair, median potency at the main species of compounds also sent to the second species minus that of compounds not sent (1,066 pairs with human as the main species, 301 with rodent; at least two compounds in each group); magenta, human as the main species; blue, rodent; dashed lines, medians; values beyond ±3 drawn at ±3. (E) Median gap per target in all papers and in balanced papers, which tested the same compounds on both species (targets with at least three compounds; values beyond ±2 drawn at ±2); bars and labels, medians. (F) Target pairs with a consistent tenfold gap among eligible pairs (mouse and rat), against the same rule applied to two assays of one human target in the same paper (Human A, first two assays per compound; Human B, one random assay pair per paper; Human C, near-identical assay pairs; exploratory); Wilson 95% intervals.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Same-paper human-rodent gaps lean toward whichever species the paper tested on more compounds.",
+      "body": "Papers that tested more compounds on human targets had a median gap of +0.27 log units (1,641 papers), papers that tested more on rodent targets −0.11 (401 papers), and papers with equal numbers +0.10 (322 papers; one-sided Mann-Whitney p = 9 × 10⁻²⁸ for the first two). Counting compounds for each human-rodent target pair gave +0.26 against −0.085 (2,013 and 509 paper-target pairs, p = 9 × 10⁻³¹); +0.34 against −0.02 in mouse and +0.193 against −0.12 in rat; and +0.32 against −0.105 in papers up to 2010 (p = 8 × 10⁻¹⁶) and +0.236 against −0.08 from 2011 on (p = 8 × 10⁻¹⁸). When values reported only as a bound, such as an IC50 above the highest concentration tested, were counted as tests, the medians were +0.26 and −0.04 (p = 4 × 10⁻²⁰). Papers that tested more compounds on rodent targets thus show a gap near zero rather than a clearly rodent-favoring one.",
+      "limitations": "The comparison is exploratory and observational. Paper-target pairs from one paper share compounds, for example when a paper tested the mouse and rat orthologs of one human target, so the pair-level P values overstate the evidence; the per-paper test counts each paper once. Papers that focus on human targets may differ from rodent-focused papers in target classes, assay types, and aims, and the two periods share laboratories and series.",
+      "data": "ChEMBL 37 (SQLite release)",
+      "method": "Activities with relation '=', confidence score 9, binding or functional assays, no variant protein, no validity flag other than manual validation, no potential duplicate, and standard type other than 'Potency'. Orthologs share a ChEMBL gene symbol and have at least 50% global identity. A compound's gap is the human minus rodent median pChEMBL (negative log10 of molar potency) in one paper and standard type, such as IC50 or Ki. Values reported only as a bound ('>', '<') have no pChEMBL and enter only the check that counts them as tests. Papers are ChEMBL documents, of which 2,274 of 2,364 in this comparison are journal articles and the rest patents or deposited data sets."
+    },
+    {
+      "heading": "Compounds passed on to the second species had been preselected for potency on the first.",
+      "body": "In 1,066 paper-target pairs where the human target was tested on more compounds (with at least two compounds tested and two not tested on the rodent ortholog), the compounds also sent to the rodent were a median 0.56 log units more potent at the human target than those not sent. Of these pairs, 848 were positive and 209 negative (sign test p = 1 × 10⁻⁹¹). In 301 rodent-first pairs the mirror difference was 0.50 (232 positive, 64 negative, p = 2 × 10⁻²³). With one value per paper, 746 of 926 human-first papers were positive and 173 negative (p = 2 × 10⁻⁸⁵), and 213 of 273 rodent-first papers positive and 55 negative (p = 4 × 10⁻²³). Using exact values alone treats a compound reported only as a bound on the second species as untested. Counting such compounds as tested (4.4% of untested compounds) gave 0.53 (781 positive, 218 negative) and 0.45 (195 positive, 66 negative).",
+      "limitations": "This check shows that preselection is common and large. It does not by itself show how much of each gap it explains, because chemists also optimize compounds for the main species. The check uses the same database as the testing-order comparison, so it is not an independent replication. Within a paper, a compound's potency on the first species is pooled over standard types such as IC50 and Ki.",
+      "data": "ChEMBL 37",
+      "method": "For each paper-target pair, median first-species pChEMBL of compounds that also have a second-species value in the same paper minus the median of those that do not; sign test across pairs, and across papers using each paper's median difference."
+    },
+    {
+      "heading": "Papers that tested the same compounds on both species show little typical gap.",
+      "body": "Across all papers, the median target-level gap was +0.23 in mouse (176 targets favoring human, 78 mouse, of 261; sign test p = 7 × 10⁻¹⁰) and +0.13 in rat (146 against 76 of 233; p = 3 × 10⁻⁶). In balanced papers, which tested exactly the same compounds on the human and rodent target, the median was 0.00 in mouse (26 against 26 of 56 targets, 116 papers) and +0.10 in rat (32 against 18 of 51 targets, 131 papers; p = 0.065).",
+      "limitations": "Balanced papers are few and may be a particular kind of study, such as selectivity panels of known compounds. In rat the balanced median (+0.10) is close to the value across all papers (+0.13), so balanced papers remove the gap in mouse but not clearly in rat, and the higher P value there reflects fewer targets.",
+      "data": "ChEMBL 37",
+      "method": "Target-level gap = median of the same-paper gaps over all compound and paper combinations for that human target (a compound tested in several papers counts once per paper, and a human target matched to two or more rodent targets of one species pools them), for targets with at least three compounds; balanced = identical compound sets on the two targets in that paper, over all standard types; papers are counted if they contribute to a target that passes the three-compound rule."
+    },
+    {
+      "heading": "Tenfold target-level species gaps are about as frequent as tenfold gaps between two human assays of one target in the same paper.",
+      "body": "Under a strict rule (at least five compounds and two papers, median gap at least tenfold, false discovery rate below 5%, and agreement in at least two papers), 9 of 136 mouse and 9 of 117 rat target pairs had a tenfold gap (7.1% pooled). Applying the same rule to two assays of one human target in the same paper and format gave 24 of 444, 27 of 428, and 12 of 257 targets under three ways of choosing the assay pair (Fisher p = 0.41, 0.75, and 0.26 for pooled species against each).",
+      "limitations": "The human-human assay pairs are mostly deliberate changes of conditions [3], so equal rates compare two kinds of real difference. The same-paper null is exploratory, and the comparison depends on the choice of null. Pairing one compound's values on a human target from two different papers gave tenfold gaps at only 5 of 415 targets (1.2%; Fisher p = 9 × 10⁻⁵ against the pooled species rate). Odds ratios of 1.14 to 1.56 leave room for a modest species excess. Mouse and rat pairs of one human target count separately: the 18 tenfold pairs cover 17 human targets (*CYP11B2* in both species), 16 of which favor human (p = 0.015), and some human targets enter the period comparison twice.",
+      "data": "ChEMBL 37",
+      "method": "Same paper, standard type, assay type, and assay format. Human A, first two assays per compound by identifier with random orientation; Human B, one random assay pair for each combination of target, paper, standard type, assay type, and format; Human C, Human B restricted to pairs with the same cell type and near-identical descriptions, compared as word sets with digits removed, so descriptions that differ only in a concentration or time count as near-identical."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Some species gaps are real and reproducible, so preselection cannot explain every gap",
+      "body": "Of the 18 target pairs with a consistent tenfold gap, 17 favored human (one-sided p = 0.011 against the 68.9% of eligible pairs with a nonzero gap that lean toward human; 16 of 17 counting each human target once, p = 0.015). Several are targets with published species selectivity, such as the neurokinin-1 receptor [8] and the chemokine receptor CCR1 [9]. Signed target-level gaps agreed between papers up to 2010 and from 2011 on (Spearman 0.41 across 66 target pairs, p = 6 × 10⁻⁴), while the sizes of human-human assay gaps did not (0.03 across 138 targets). The claim concerns the typical gap and its sign, and these targets are exceptions to it."
+    },
+    {
+      "heading": "Optimization for each paper's main species could produce the same pattern as selection",
+      "body": "Chemists refine a series against their main target, so compounds that reach the second species are both preselected and optimized for the first. The selection check measures the first process directly, but both push gaps toward the main species, and their shares are not separated here. Balanced papers may also differ from the rest in purpose, which limits them as a control."
+    },
+    {
+      "heading": "Two human assays in one paper are deliberate condition changes and do not form a noise floor",
+      "body": "When a paper reports two assays of the same target, they usually differ on purpose, for example in substrate, agonist, construct, or tissue [3]. Equal rates of tenfold gaps in species pairs and in such assay pairs therefore show only that species gaps are no more frequent than gaps between deliberately different human assays. They do not show that species gaps are noise."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Test randomly chosen compounds on both species",
+        "plan": "Take published series where one species was the main target, choose compounds at random across the full potency range, weak ones included, and measure them on the human and rodent orthologs side by side in the same assay format.",
+        "outcomes": "A gap near zero for random compounds but present for the original top compounds would point to selection. A gap of the same size in both would point to differences between the proteins. A smaller but nonzero gap would split the effect between the two."
+      },
+      {
+        "title": "Rebuild database species comparisons with balanced or selection-aware designs",
+        "plan": "Recompute human-rodent gaps in ChEMBL and in other bioactivity resources from balanced papers only, or by modeling which compounds were passed on, and compare target-level calls with published reports of species selectivity.",
+        "outcomes": "Calls that shrink toward zero except at targets with known selectivity would support routine balancing. Calls that keep their size would mean the selection effect is minor for those resources."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which targets keep a large species gap?",
+      "a": "The 18 tenfold hits include *TACR1*, *TACR3*, *CCR1*, *ADRB3*, *BDKRB1*, *CYP11B1*, *CYP11B2*, *SCN10A*, *CTSK*, and *RIPK1*, many with published species selectivity, and their gaps recur in at least two papers each. They are the cases where a database gap is most likely to reflect the proteins."
+    },
+    {
+      "q": "Does the same bias affect other paired comparisons?",
+      "a": "Any comparison in which compounds are chosen by their value in one assay will show regression in the next, such as enzyme against cell assays, wild-type against mutant proteins, or off-target panels run only on potent compounds. Balanced subsets or explicit selection models would apply there as well."
+    }
+  ],
+  "prior_art": "Kruger and Overington compared human and rat ortholog potencies in ChEMBL with differences between assays of the same target and found the two distributions similar [1], and Mervin et al. found human-ortholog discordance comparable to that between laboratories [2]. Kruger's doctoral thesis also found human-rat potency differences overall no greater than background noise [6], and the idea that optimization against human proteins favors human targets has been raised qualitatively before. Potency values combined across papers are known to be noisy [3][4][5], and two assays of one target in one paper are known to reflect deliberate changes of conditions [3]. We found no report that the sign of database species gaps follows which species a paper tested on more compounds, or that compounds passed to the second species are preselected for potency.",
+  "data": [
+    {
+      "name": "ChEMBL release 37",
+      "detail": "SQLite database of bioactivities from the literature, patents, and deposited data sets (EMBL-EBI).",
+      "links": [
+        {
+          "label": "ChEMBL 37 download",
+          "url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Kruger and Overington 2012, PLoS Computational Biology. “Global analysis of small molecule binding to related protein targets.”",
+      "url": "https://doi.org/10.1371/journal.pcbi.1002333"
+    },
+    {
+      "n": 2,
+      "text": "Mervin et al. 2018, Bioinformatics. “Orthologue chemical space and its influence on target prediction.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx525"
+    },
+    {
+      "n": 3,
+      "text": "Landrum and Riniker 2024, Journal of Chemical Information and Modeling. “Combining IC50 or Ki values from different sources is a source of significant noise.”",
+      "url": "https://doi.org/10.1021/acs.jcim.4c00049"
+    },
+    {
+      "n": 4,
+      "text": "Kramer et al. 2012, Journal of Medicinal Chemistry. “The experimental uncertainty of heterogeneous public Ki data.”",
+      "url": "https://doi.org/10.1021/jm300131x"
+    },
+    {
+      "n": 5,
+      "text": "Kalliokoski et al. 2013, PLoS ONE. “Comparability of mixed IC50 data: a statistical analysis.”",
+      "url": "https://doi.org/10.1371/journal.pone.0061007"
+    },
+    {
+      "n": 6,
+      "text": "Krüger 2014, PhD thesis, University of Cambridge. “Integration and analysis of protein evolutionary relationships and small molecule bioactivity data.”",
+      "url": "https://doi.org/10.17863/CAM.15984"
+    },
+    {
+      "n": 7,
+      "text": "Zdrazil et al. 2024, Nucleic Acids Research. “The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods.”",
+      "url": "https://doi.org/10.1093/nar/gkad1004"
+    },
+    {
+      "n": 8,
+      "text": "Fong et al. 1992, Journal of Biological Chemistry. “Molecular basis for the species selectivity of the neurokinin-1 receptor antagonists CP-96,345 and RP67580.”",
+      "url": "https://doi.org/10.1016/S0021-9258(18)35658-8"
+    },
+    {
+      "n": 9,
+      "text": "Liang et al. 2000, European Journal of Pharmacology. “Species selectivity of a small molecule antagonist for the CCR1 chemokine receptor.”",
+      "url": "https://doi.org/10.1016/S0014-2999(99)00863-8"
+    }
+  ],
+  "sketch": "sketches/chembl-species-gaps.svg"
+}

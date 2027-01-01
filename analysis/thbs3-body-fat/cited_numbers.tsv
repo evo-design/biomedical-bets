@@ -1,0 +1,18 @@
+number	field	source	note
+6.7e-7	evidence, caption	parameter	Genebass exome-wide burden threshold (also in numbers.json as exome_wide_threshold)
+1%	evidence[0].method	parameter	Genebass burden tests use variants below 1% frequency
+50	terms.levels[1].plan	parameter	number of carriers to recall
+10	evidence[1].method	parameter	maximum distance (bp) between single-allele variants with identical results counted as one carrier's allele
+100	terms.levels[1].plan, evidence[2].method	parameter	number of matched non-carriers to recall; minimum expected pLoF allele count for reference genes
+1	terms.levels[1].outcomes, significance	parameter	1 percentage point of DXA body fat (outcome threshold); "1 in 660"
+0.5	terms.levels[1].outcomes	parameter	0.5 percentage point reduction excluded by the 95% CI (outcome threshold)
+95%	caption, terms.levels[1].outcomes	parameter	prediction band and confidence interval level
+0.05	summary, caption, evidence	parameter	single-variant significance level
+871	summary, evidence	identifier	p.Trp871Ter (residue)
+913	evidence	identifier	p.Arg913Ter (residue)
+250	summary, evidence	identifier	p.Arg250Ter (residue)
+956	figure	identifier	THBS3 protein length (residues; UniProt P49746 canonical sequence), used as the end of the Fig. 1C axis
+3	thrombospondin-3	identifier	protein name
+394,841	significance, summary, evidence[0], data	[1]	number of UK Biobank exomes in Genebass (Karczewski et al. 2022, title); also typed into numbers.json as genebass_exomes
+0.1%	evidence[3].method, README	[3]	Kosmicki et al. 2026 burden mask M3.01: alternate allele frequency below 0.1% (Regeneron mask naming; the supplement also lists M3.1, below 1%)
+5%	evidence[2].method	parameter	maximum cumulative pLoF allele frequency for reference genes

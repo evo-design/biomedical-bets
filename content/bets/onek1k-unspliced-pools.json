@@ -1,0 +1,158 @@
+{
+  "slug": "onek1k-unspliced-pools",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Data quality",
+  "topics": ["Single-cell RNA", "Batch effects", "RNA velocity"],
+
+  "title": "The 10x pool may explain most donor variation in unspliced RNA in OneK1K blood data, confounding age effects",
+  "short": "Unspliced RNA follows the pool",
+  "card": "In OneK1K, a standard blood single-cell resource for aging, the sequencing pool explains 74% of donor variation in unspliced RNA. Pools differ in donor age, and apparent age declines vanish within them.",
+
+  "significance": "How much unspliced RNA a donor's blood cells appear to carry in OneK1K, a widely reused single-cell cohort of 981 adults aged 19 to 97, may depend mostly on which sequencing pool the cells were run in. Unspliced reads feed RNA velocity and are taken as signs of transcription and splicing, so a change with age invites a biological explanation. Yet the pool explains 74% of donor variation in the unspliced share, pools differ in sequencing depth and in donor age, and declines with age in ten cell types disappear once donors are compared within a pool. This matters beyond one dataset because a standard aging resource can produce confident, cell-type-specific age signals in this readout from batch alone, and other cohorts that pool donors may do the same.",
+
+  "summary": "We propose that in OneK1K, a blood single-cell dataset, the 10x pool in which a donor's cells were sequenced sets most of the donor-to-donor variation in the unspliced share of RNA counts, and that age associations of this share follow the pool more than the donor. The public release of OneK1K covers 981 donors aged 19 to 97 [1]. Single-cell counts can be split into spliced and unspliced reads, and the unspliced share is the input to RNA velocity [2] and to measures that read aging as a loss of balance between the two [3]. A review of RNA velocity warns that current methods are not designed to give robust estimates across samples with batch effects [4]. In 3' droplet data, unspliced counts arise partly from oligo-dT priming inside long introns [5][6]. OneK1K multiplexed donors in 75 pools (9 to 14 donors in each pool analyzed here). A 2026 preprint showed that in this cohort pool membership explains 23.4% of the variation in donor age and that pool adjustment removes 82.8% of per-gene expression age effects [7]. No one had measured how strongly the pool governs the unspliced share or how that affects its age associations.\n\nUsing public recounts of spliced and unspliced reads per cell [9][10], joined to the published annotation by barcode within each pool, we analyzed 1,117,683 cells from 943 donors in 72 pools. The pool explained 74.2% of donor variation in the unspliced share, which ranged from 17.9% to 34.5% across donors (Fig. 1A). Pools differed in sequencing depth, deeper pools had lower unspliced shares, and pools with older donors had lower shares too (Fig. 1B, C). Without pool terms, the unspliced share fell with age in all 17 cell types tested, beyond a Bonferroni threshold in ten, among them naive CD4 T cells (t = −5.51) and central memory CD8 T cells (t = −5.33). Within pools, none of these declines held, and the five cell types past the threshold all rose with age, led by transitional B cells (t = 4.96) and effector memory CD4 T cells (t = 4.95; Fig. 1E). The donor-level age estimate ranged from −1.01 to 1.45 percentage points per 50 years depending on the covariates. With pool and cell-type terms, it was 0.34 (p = 0.0059), and 0.19 (p = 0.066) once depth was added (Fig. 1D). With pool and cell-type terms, 15 of 3,001 well-covered genes had an age association of their unspliced-to-spliced ratio at a false discovery rate below 0.05, compared with 1,504 without adjustment (Fig. 1F). The same model still found 164 genes whose spliced expression changed with age (Fig. 2C).\n\nIf this holds, age analyses of unspliced RNA in OneK1K, and in other cohorts that sequence donors in pools, need pool terms, or pools balanced for depth and age, before a trend is interpreted as biology. Intron retention with age would also be better measured with junction reads or full-length sequencing. Genes with long introns carried the most unspliced RNA and the strongest pool effects (Fig. 2A, B), as intronic priming predicts. Sequencing the same donors' cells in several pools would be the most direct test of how much of the unspliced share belongs to the pool.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: donor unspliced shares in 72 pools rising in steps from pool to pool; pool mean unspliced share falling with pool mean age; donor unspliced share falling with counts per cell; age estimates under six models spanning negative to positive values; per-cell-type age t statistics that are negative without pool terms and near zero or positive with them; and the number of genes with an age association falling from 1,504 to 15 as pool and cell-type terms are added.",
+      "caption": "In OneK1K, the 10x pool sets most of a donor's unspliced share, and age associations depend on whether the pool is modeled. (A) Unspliced share of all counts for each of 943 donors, grouped by pool and ordered by the pool median (bars); the pool explains 74.2% of the variation. (B) Pool mean unspliced share against pool mean donor age for 72 pools (r = −0.29); line, least-squares fit. (C) Donor unspliced share against mean counts per cell, log scale (Spearman ρ = −0.66). (D) Age effect on the donor unspliced share, in percentage points per 50 years, with 95% confidence intervals, for models adjusting for nothing, depth, cell-type proportions, pool, or combinations (sex in all). (E) Age t statistic for the unspliced share of each of 17 cell types, without (gray) and with (magenta) pool terms; dashed lines, Bonferroni threshold (|t| = 2.97); CM, central memory; EM, effector memory; NK, natural killer; MAIT, mucosal-associated invariant T; CTL, cytotoxic T lymphocyte. (F) Genes, of 3,001, whose unspliced-to-spliced ratio is associated with age at a false discovery rate below 0.05 under each model.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: genes with longer introns have higher unspliced-to-spliced ratios; pool F statistics rise with intron length across deciles; and bars showing that pool and cell-type adjustment leaves 15 genes with an age association of the unspliced share but 164 genes with an age association of spliced expression.",
+      "caption": "Long-intron genes carry the most unspliced RNA and the strongest pool effects, and the adjusted model still detects age in spliced RNA. (A) Ratio of unspliced to spliced counts, summed over all donors, against intron length for 2,996 genes (Spearman ρ = 0.68). (B) Per-gene pool F statistic by intron-length decile; points, medians; bars, interquartile ranges (Spearman ρ = 0.30 across genes). (C) Share of genes with an age association at a false discovery rate below 0.05, without adjustment and with pool and cell-type terms, for the unspliced-to-spliced ratio (3,001 genes) and for spliced expression (4,033 genes); numbers above bars are gene counts.",
+      "after": 3
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "In OneK1K, the 10x pool explains 74% of donor variation in the unspliced share of counts, and the pool almost fixes a donor's sequencing depth.",
+      "body": "Across 943 donors in 72 pools, the unspliced share of counts had a median of 24.3% (interquartile range 22.4% to 25.7%). Every donor belonged to one pool, and the pool explained 74.2% of the variation (F = 35.23 on 71 and 871 degrees of freedom). The standard deviation of pool means was 1.94 percentage points, compared with 1.19 within pools (Fig. 1A). The pool also explained 95.0% of the variation in log mean counts per cell, and donors with deeper sequencing had lower unspliced shares (Spearman ρ = −0.66; Fig. 1C). Gene by gene, 3,000 of 3,001 well-covered genes showed a pool effect on their unspliced-to-spliced ratio at a false discovery rate below 0.05, with pool terms explaining a median 42.6% of the donor variation left after age and sex. Genes with longer introns had higher ratios (ρ = 0.68) and stronger pool effects (ρ = 0.30; Fig. 2A, B), as expected if many unspliced counts come from oligo-dT priming inside introns [5][6].",
+      "limitations": "One cohort and one chemistry (10x 3' v2) were analyzed. Because the pool almost fixes the depth, these data cannot tell depth apart from other features of a pool, such as sample handling or the share of damaged cells, which also changes the nuclear RNA fraction [8].",
+      "data": "OneK1K reads (GEO GSE196830; SRA BioProject PRJNA807049) recounted with STARsolo in Velocyto mode by the scBaseCount pipeline [9][10]; CZ CELLxGENE Discover annotations of the OneK1K collection [11]; ENA read-run report of PRJNA807049; GENCODE v44",
+      "method": "The unspliced share is unspliced counts divided by spliced plus unspliced counts, summed over a donor's cells. Barcodes repeat across pools, so each recounted barcode was joined to the annotated cell with the same barcode in the pool of its sequencing experiment (pool numbers from the SRA sample titles); the join recovered 93.3% of the annotated cells in these pools. Recounted totals of joined cells agreed with the published counts within 0.5 log2 units in 94.8% of cells, against 37.9% when the same joined barcodes were paired with cells of another pool. Pool effects are one-way analyses of variance; intron length is the gene span minus its merged exons."
+    },
+    {
+      "heading": "Age declines of the unspliced share in ten cell types appear without pool terms and vanish within pools.",
+      "body": "Pools differed in donor age: pool membership explained 24.1% of the variation in age (p = 1.3 × 10⁻²¹), pool mean ages ran from 46.9 to 79.9 years, and pools with older donors had lower mean unspliced shares (r = −0.29, p = 0.015; Fig. 1B). Without pool terms, the unspliced share fell with age in all 17 cell types and passed the Bonferroni threshold (|t| > 2.97) in ten, among them naive CD4 T cells (t = −5.51, 941 donors), central memory CD8 T cells (−5.33), CD16 monocytes (−4.99), CD56-bright natural killer cells (−4.94), naive B cells (−4.82), and natural killer cells (−4.77). With pool terms, none of the ten passed the threshold (t from −1.51 to 2.60), 11 of 17 cell types had |t| < 2, and the five cell types past the threshold all rose with age: transitional B cells (t = 4.96), effector memory CD4 T cells (4.95), regulatory T cells (4.84), memory B cells (3.95), and γδ T cells (3.90; Fig. 1E). Replacing pool with depth left one of the ten past the threshold (CD16 monocytes, t = −3.47).",
+      "limitations": "Within pools, 11 of 17 cell types leaned positive and five passed the threshold, so the share may rise with age within some cell types. Cell-type labels are the published annotations, and some types have few donors per pool.",
+      "data": "OneK1K joined cells, 17 most common annotated cell types (232 to 943 donors each)",
+      "method": "For each cell type, donors with at least 10 cells were kept, and the unspliced share (percent) was regressed on age, sex, and the log number of cells, without and with pool indicators, or with the log of mean counts per cell instead of pool. The Bonferroni threshold covers 17 tests at a two-sided 0.05 and uses the normal quantile."
+    },
+    {
+      "heading": "The donor-level age estimate changes sign with the covariates, and pool plus cell-type terms leave little of it.",
+      "body": "For the unspliced share of all of a donor's cells, the age effect was 0.30 percentage points per 50 years without adjustment (95% interval −0.13 to 0.72), −1.01 with cell-type proportions (−1.56 to −0.46), 1.01 with depth (0.66 to 1.35), and 1.45 with pool (1.21 to 1.69, t = 11.81; Fig. 1D). Cell types differ in their unspliced share, from a median of 20.7% in naive CD4 T cells to 31.8% in natural killer cells, so changes in composition move the donor value. With pool and cell-type terms the estimate was 0.34 (0.10 to 0.58, p = 0.0059), 23% of the pool-only value, and adding depth reduced it to 0.19 (−0.01 to 0.39, p = 0.066).",
+      "limitations": "Which of these models is right depends on the question. Composition changes with age are themselves biology, and adjusting for them answers whether the share changes within cell types rather than whether a donor's blood carries more unspliced RNA.",
+      "data": "OneK1K joined cells, 943 donors",
+      "method": "Ordinary least squares of the donor unspliced share (percent) on age (per 50 years) and sex, plus, as stated, the log10 mean counts per cell, the proportions of the 15 most common cell types after the reference type (with the reference, on average 97.8% of a donor's cells), and 71 pool indicators. Intervals are 95% t intervals."
+    },
+    {
+      "heading": "With pool and cell-type terms, almost no gene shows an age association of its unspliced-to-spliced ratio, while spliced expression still does.",
+      "body": "For 3,001 genes with a donor median of at least 50 spliced and 10 unspliced counts, the log ratio of unspliced to spliced counts was associated with age at a false discovery rate below 0.05 for 1,504 genes without adjustment (822 falling, 682 rising), 975 with pool terms, 622 with pool terms and a donor-wide offset, and 15 with pool and cell-type terms (all rising; Fig. 1F). With the offset as well, none passed. The largest |t| was 4.15, exceeded in 17% of 100 permutations of age within pools (mean maximum 3.79). The same pool and cell-type model found 164 of 4,033 genes whose spliced expression changed with age, compared with 2,762 without adjustment (Fig. 2C).",
+      "limitations": "The adjusted model also removed 94% of the age associations of spliced expression, so its power is limited, and a real change in unspliced RNA that tracks composition would be adjusted away.",
+      "data": "OneK1K donor pseudobulk counts per gene (joined cells)",
+      "method": "Per gene, ordinary least squares of log((unspliced + 0.5)/(spliced + 0.5)) on age and sex with the stated covariates; the offset is the donor's overall log unspliced-to-spliced ratio. False discovery rates are Benjamini–Hochberg; permutations shuffle age among donors of the same pool (seed 1). The spliced control uses log2 counts per million of spliced counts for genes with a donor median of at least 50."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The within-pool null depends on adjusting for cell types, which may remove real biology along with the batch effect",
+      "body": "With pool terms alone, the donor unspliced share rose with age by 1.45 percentage points per 50 years (t = 11.81), and 975 genes had age associations. Cell-type proportions removed most of this, and cell types differ in their unspliced share from 20.7% to 31.8%, so the rise may reflect a real shift in blood composition with age. The adjusted model also lost 94% of the age associations of spliced expression. The claim concerns pool confounding and does not show that unspliced RNA in blood is unchanged by age."
+    },
+    {
+      "heading": "Pool and sequencing depth cannot be separated in these data, so a depth correction alone might suffice",
+      "body": "The pool explained 95.0% of the variation in mean counts per cell, and replacing pool terms with depth left one of the ten cell-type declines past the threshold. The batch effect may therefore be a depth effect that any analysis can correct without knowing the pool, or it may come from other pool-level factors, such as sample handling or damaged cells [8]. The remedy differs between these, and the data cannot say which applies."
+    },
+    {
+      "heading": "Some within-pool signals remain, and only one cohort and chemistry were examined",
+      "body": "Within pools, five cell types passed the Bonferroni threshold, all with a rise (t = 3.90 to 4.96), and the donor-level estimate with pool and cell-type terms was 0.34 percentage points per 50 years (p = 0.0059) before depth was added. Analyses here use 72 of 75 pools and a recount of the public reads rather than the original alignment. Whether other pooled cohorts, other chemistries, or single-nucleus data show the same pattern is untested."
+    },
+    {
+      "heading": "The unspliced share in 3' droplet data is not intron retention, and junction-based splicing analyses are not addressed",
+      "body": "Unspliced counts in 3' data come largely from priming inside introns [5][6], so they track captured pre-mRNA rather than introns retained in mature RNA. A study of splicing in OneK1K that used junction reads found cell clusters evenly distributed across pools and judged batch effects minimal [12]. Nothing here tests that analysis or full-length measurements of intron retention with age."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Repeat the analysis in other pooled cohorts",
+        "plan": "Apply the same donor-level and gene-level models to other public 3' single-cell blood cohorts that record pools or sequencing batches and span adult ages, with pool, depth, and cell-type terms. Recompute published aging measures based on the balance of spliced and unspliced reads with and without these terms.",
+        "outcomes": "Pools explaining most of the donor variation in several cohorts, with age effects shrinking within pools, would make pool terms a general requirement. A strong pool effect only in OneK1K would point to its processing. Age effects that survive within pools elsewhere would argue for a real but smaller signal."
+      },
+      {
+        "title": "Split the same donors across pools",
+        "plan": "Divide cryopreserved blood cells from 20 to 30 donors of different ages among three or more 10x pools, sequenced to deliberately different depths, and measure each donor's unspliced share in every pool. Estimate the shares of variance due to donor, pool, and depth.",
+        "outcomes": "Pool and depth explaining more than half of the variation, with donor ranks reshuffling between pools, would confirm the claim directly. A mainly depth-driven effect would favor depth correction, and a donor-dominated share would suggest that OneK1K's pool effect came from how its pools were processed."
+      },
+      {
+        "title": "Measure intron retention with full-length reads",
+        "plan": "Sequence sorted naive and memory T cells from young and old donors, balanced across batches, with long-read or full-length methods, and measure intron retention and the unspliced share from junctions rather than 3' counts.",
+        "outcomes": "No age change in balanced full-length data would support the view that 3' unspliced trends are technical. A change confined to particular cell types or introns would mark a real signal that 3' data blur. A broad change would show that batch control in 3' data had hidden it."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Would RNA velocity analyses of aging in such data be affected?",
+      "a": "Velocity estimates rest on each gene's ratio of unspliced to spliced counts [2], and 3,000 of 3,001 well-covered genes showed a pool effect on that ratio. Comparisons of velocity between donors in different pools would carry those differences, so fitting within pools, as recommended for batches in general [4], or balancing pools for age, would be needed."
+    },
+    {
+      "q": "Why would a pool change the unspliced share?",
+      "a": "The pool almost fixed the sequencing depth, and deeper pools had lower shares. Genes with long introns were the most affected, as expected if many unspliced counts come from priming inside introns [5][6]. Cell damage and ambient RNA also change the nuclear RNA fraction of droplets [8], and which of these dominates in OneK1K is not known."
+    },
+    {
+      "q": "Does this question published aging results from OneK1K?",
+      "a": "For gene expression, a 2026 preprint found that most per-gene age effects lose support after pool adjustment [7]. This analysis concerns the unspliced share, and it did not identify a published OneK1K result based on that readout. Methods that read aging from the balance of spliced and unspliced reads [3] would need designs in which pool and age are not entangled."
+    }
+  ],
+
+  "prior_art": "The general sensitivity of RNA velocity to batch effects is well known, and reviews advise fitting samples separately when batches cannot be ruled out [4]. The over-representation of unspliced counts from long genes in 3' data, attributed to priming inside introns, was described by Gorin and colleagues [5][6]. For OneK1K itself, a 2026 preprint reported that pool membership explains 23.4% of the variation in donor age and that pool adjustment removes most per-gene expression age effects [7], and a junction-based splicing study of the cohort judged batch effects minimal [12]. Measures that read aging from the balance of spliced and unspliced reads have been proposed [3]. We add a measure of how much of the donor variation in the unspliced share the pool explains, its link to depth, the cell-type age declines that vanish within pools, and the near absence of gene-level age effects after pool and cell-type adjustment.",
+
+  "data": [
+    {
+      "name": "OneK1K reads and velocyto recount",
+      "detail": "Reads of GEO GSE196830 (SRA BioProject PRJNA807049, one experiment per pool) recounted with STARsolo in Velocyto mode by the scBaseCount pipeline, from the public 2025 release of the scBaseCount Velocyto files, which holds 72 of the 75 experiments; 1,117,683 cells from 943 donors in 72 pools, joined to the CELLxGENE annotation by barcode within each pool.",
+      "links": [{"label": "GSE196830", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196830"}, {"label": "scBaseCount (Arc Virtual Cell Atlas)", "url": "https://github.com/ArcInstitute/arc-virtual-cell-atlas/tree/main/scBaseCount"}, {"label": "github.com/ArcInstitute/scRecounter", "url": "https://github.com/ArcInstitute/scRecounter"}]
+    },
+    {
+      "name": "CZ CELLxGENE Discover, OneK1K collection",
+      "detail": "Cell-type, pool, donor, age, and sex annotations, and published counts per cell, for collection dde06e0f-ab3b-46be-96a2-a8082383c4a1 (dataset version published in July 2025).",
+      "links": [{"label": "cellxgene.cziscience.com", "url": "https://cellxgene.cziscience.com/collections/dde06e0f-ab3b-46be-96a2-a8082383c4a1"}]
+    },
+    {
+      "name": "ENA read-run report of PRJNA807049",
+      "detail": "Experiment accessions and sample titles giving the pool number of each sequencing experiment.",
+      "links": [{"label": "ebi.ac.uk/ena (PRJNA807049)", "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA807049"}]
+    },
+    {
+      "name": "GENCODE v44",
+      "detail": "Gene spans and exons, used to compute intron length per gene.",
+      "links": [{"label": "gencodegenes.org", "url": "https://www.gencodegenes.org/human/release_44.html"}]
+    }
+  ],
+
+  "references": [
+    {"n": 1, "text": "Yazar et al. 2022, Science. “Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease.”", "url": "https://doi.org/10.1126/science.abf3041"},
+    {"n": 2, "text": "La Manno et al. 2018, Nature. “RNA velocity of single cells.”", "url": "https://doi.org/10.1038/s41586-018-0414-6"},
+    {"n": 3, "text": "Gupta et al. 2021, Journal of Molecular Biology. “Quantification of age-related decline in transcriptional homeostasis.”", "url": "https://doi.org/10.1016/j.jmb.2021.167179"},
+    {"n": 4, "text": "Bergen et al. 2021, Molecular Systems Biology. “RNA velocity—current challenges and future perspectives.”", "url": "https://doi.org/10.15252/msb.202110282"},
+    {"n": 5, "text": "Gorin et al. 2022, PLOS Computational Biology. “RNA velocity unraveled.”", "url": "https://doi.org/10.1371/journal.pcbi.1010492"},
+    {"n": 6, "text": "Gorin and Pachter 2023, Biophysical Reports. “Length biases in single-cell RNA sequencing of pre-mRNA.”", "url": "https://doi.org/10.1016/j.bpr.2022.100097"},
+    {"n": 7, "text": "Alipour 2026, arXiv 2612.19563. “Disjointed aging-associated transcriptomic changes and local cell-type fraction shifts across mammals and invertebrates.”", "url": "https://arxiv.org/abs/2612.19563"},
+    {"n": 8, "text": "Muskovic and Powell 2021, Genome Biology. “DropletQC: improved identification of empty droplets and damaged cells in single-cell RNA-seq data.”", "url": "https://doi.org/10.1186/s13059-021-02547-0"},
+    {"n": 9, "text": "Youngblut et al. 2025, bioRxiv. “scBaseCount: an AI agent-curated, uniformly processed, and autonomously updated single cell data repository.”", "url": "https://doi.org/10.1101/2025.02.27.640494"},
+    {"n": 10, "text": "Kaminow et al. 2021, bioRxiv. “STARsolo: accurate, fast and versatile mapping/quantification of single-cell and single-nucleus RNA-seq data.”", "url": "https://doi.org/10.1101/2021.05.05.442755"},
+    {"n": 11, "text": "CZI Cell Science Program et al. 2025, Nucleic Acids Research. “CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data.”", "url": "https://doi.org/10.1093/nar/gkae1142"},
+    {"n": 12, "text": "Liang et al. 2026, Nature Communications. “Single-cell resolution of splicing regulation in peripheral blood mononuclear cells uncovers heterogeneity-driven mechanisms underlying human complex traits.”", "url": "https://doi.org/10.1038/s41467-026-69325-z"}
+  ],
+
+  "sketch": "sketches/onek1k-unspliced-pools.svg"
+}

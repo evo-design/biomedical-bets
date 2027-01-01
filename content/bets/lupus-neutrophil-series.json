@@ -1,0 +1,259 @@
+{
+  "slug": "lupus-neutrophil-series",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Data quality",
+  "topics": [
+    "Lupus",
+    "Neutrophils",
+    "Data integrity",
+    "RNA-seq"
+  ],
+  "title": "Public lupus neutrophil data may hold fewer patients than labeled, which can reverse an interferon result",
+  "short": "Lupus neutrophil data records",
+  "card": "Three samples recorded as controls in a public lupus neutrophil dataset carry patient titles, so grouping by title makes patients look interferon-low. Two related datasets hold 49 lupus samples from 34 people.",
+  "significance": "Reanalyses of public neutrophil data from people with lupus may be comparing two countries and counting some patients twice without knowing it. In one dataset, three samples recorded as healthy UK adults are titled as patients. Sorting by title therefore places every UK adult among the patients and every Thai adult among the controls, and the interferon genes that mark lupus then look lower in patients. Another group later re-deposited 25 libraries from its own earlier dataset without naming it, so checking one against the other partly re-tests the same data. Neutrophil RNA-seq from lupus patients is scarce and is reused to propose and replicate disease mechanisms. Grouping by the recorded characteristics, keeping one copy of each library, and merging the series by person avoids these traps.",
+  "summary": "We propose that three public RNA-seq series of blood neutrophils from people with systemic lupus erythematosus (SLE) hold fewer independent people with SLE than their labels suggest, and that analyses that take the labels at face value can reverse or inflate their results. Blood cells of people with SLE carry a strong interferon signature [1], sorted-neutrophil RNA-seq from patients is scarce, and the few public series are reused to nominate and replicate findings. Hidden duplicates and mislabeled samples are known hazards of public expression data [2][3]. We checked each series' sample titles, characteristics, deposited counts, and sequencing reads as they stood on GEO and SRA on December 24, 2026.\n\nIn GSE293224 [4], the samples titled “adult SLE, replicate 6,” “7,” and “8” carry the characteristic “Adult healthy control,” the batch label UK, and library names UHC-09, UHC-16, and UHC-20 (Fig. 1A). The source paper's own RNA-seq comparison, “aSLE (n = 5) vs HA (n = 12)” [5], follows the characteristics and is not affected. The titles give 8 against 9. All three have interferon scores below the median of samples whose two fields agree on SLE (Fig. 1B). Genotypes called from the reads show three distinct people, none of them matching another sample in the series (Fig. 1C). Grouped by title, all 8 UK adults are in the SLE group and all 9 Thai adults are controls. Under those labels, the Reactome interferon-α/β genes come out lower in SLE (median Wald statistic −0.79). With the characteristics as labels and country as a covariate, they come out higher (+1.20) (Fig. 2A). A 2026 paper by the same group used the series as “HC n = 9, SLE n = 8” and reported predicted activation of interferon-α/β signaling in all 5 datasets it analyzed [6]. Our approximation of that analysis, with a different tool, does not give activation for this series under those labels, so the labels can change the answer here. Testing whether the paper's overall conclusion changes would need its own pipeline.\n\nIn GSE261866 [7], the runs deposited as sle_pmn5 and sle_pmn13 are one sequencing run: both hold 39,549,321 read pairs, and 0 of 79,098,642 records differ. A later series from the same institution, GSE326777 [8], deposits the reads of 25 GSE261866 libraries again (26 of the 27 GSE261866 samples, counting both copies of the duplicate), and its record does not mention the earlier series. Merged by person, the two series hold 34 people with SLE behind 49 deposited samples and 20 controls behind 32 (Fig. 1E). Genotypes also place two further pairs of samples in one person each. These are two GSE326777 control IDs and adult SLE replicates 3 and 4 of GSE293224, so the source paper's adult SLE group of 5 samples appears to come from 4 people. Plausible innocent causes include a title template copied across rows, a file uploaded under two names, and an expanded cohort deposited as a new series. The same-person pairs may be repeat visits. None of the records had been corrected as of December 25, 2026. Reusers can group by the characteristics field, keep one copy of each library, and merge the series by person. A note on the GEO records would protect later users. [A separate bet on this site](https://bets.evodesign.org/bets/gc-content-axis/) on GC content and lupus gene lists uses these series with these corrections.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a grid of title, characteristics, and country labels for the 17 adult samples of GSE293224; interferon scores by label group; genotype concordance by pair class; shared read names within and between series; and deposited samples against independent people for four groups.",
+      "caption": "The three samples titled SLE in GSE293224 appear to be healthy controls and are distinct people, and two related series hold fewer people than samples. (A) Labels of the 17 adult samples of GSE293224, one column each: sample title, characteristics field, and country (batch). The outlined columns are the samples titled “adult SLE, replicate 6–8” (libraries UHC-09, UHC-16, UHC-20). (B) Interferon score (mean z of log2 counts per million over ten interferon-stimulated genes) for all 35 samples, adult and pediatric: those whose title and characteristics agree on SLE (n = 14) or on control (n = 18), and the three conflicting samples; bars are medians. (C) Genotype concordance at 4,338 expressed coding sites for 7,021 pairs of 119 runs: pairs known to share reads (6), same-person pairs found without shared reads (2), each conflicting sample's best match within GSE293224 (3), and all other pairs within GSE293224, within GSE261866 and GSE326777 (one US center), and across cohorts. Dashed lines: 0.90 (same person) and 0.75 (line for distinct people). (D) Share of read names shared in the first 100,000 reads: each of the 27 GSE261866 columns against its best GSE326777 match, and every pair within each series. (E) Deposited samples (wide gray bars) and independent people (narrow blue bars) for adult SLE in GSE293224 as titled and as corrected, and for SLE and controls in GSE261866 and GSE326777 merged.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: Wald statistics of interferon alpha/beta genes under three labelings of GSE293224 adults; activation z for interferon alpha/beta and autophagy; numbers of genes at FDR below 0.05; and interferon alpha/beta activation z in GSE261866 with and without the duplicated library.",
+      "caption": "The labels change the interferon result in GSE293224, while the GSE261866 duplicate does not. (A) Wald statistics (pydeseq2, SLE against control) of the Reactome interferon-α/β genes (63–64 tested) for the adults of GSE293224 under title labels (8 against 9), characteristics labels (5 against 12), and characteristics labels with country as a covariate; bars are medians (−0.79, +0.05, +1.20). A country term cannot be fitted under title labels. (B) Activation z, (genes up − genes down)/√(up + down) among set genes at unadjusted p < 0.05, for interferon-α/β and autophagy under the same labelings. (C) Genes at FDR < 0.05 under each labeling (log scale); dashed line, the 7 genes reported by the source paper with edgeR and its own pipeline, which we did not reproduce. (D) Interferon-α/β activation z in GSE261866 as deposited (15 against 12), with one copy of the duplicated library removed (14 against 12), and for the 20 samples in GEO's own counts (13 against 7)."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In GSE293224, the three samples titled as adult SLE appear to be healthy controls by every other field and by their expression.",
+      "body": "Of the 35 samples, exactly 3 have a title that says SLE and a characteristics field that says healthy control, and none conflict the other way. All three carry the UK batch and library names beginning UHC, which are also the column names of the deposited count table. The source paper's RNA-seq figure compares “aSLE (n = 5) vs HA (n = 12)” [5], the split given by the characteristics (5 adults with SLE against 9 Thai and 3 UK controls). The titles give 8 against 9. Its methods list 3 UK healthy adult controls, and its text notes that UK and Thai healthy adults did not sub-cluster [5]. A ten-gene interferon score separated samples whose two fields agree on SLE (median 0.76, n = 14) from those that agree on control (median −0.36, n = 18; one-sided Mann–Whitney p = 0.016). All three conflicting samples scored below the SLE median (−1.39 to −0.71). By whole-transcriptome correlation they resemble the Thai adult controls (mean r 0.967–0.969) more than the UK adults with SLE (0.914–0.927).",
+      "limitations": "SLE with a low interferon signature exists, so the score is weak evidence on its own, and correlation can reflect site or batch. The records show the discrepancy, not how it arose.",
+      "data": "GEO GSE293224 series matrix and raw count table (downloaded December 24, 2026); source paper full text [5].",
+      "method": "Groups taken separately from the title and from the characteristics field. Interferon score: mean per-gene z of log2 counts per million over *IFI27*, *IFI44L*, *IFI44*, *ISG15*, *RSAD2*, *MX1*, *OAS1*, *IFIT1*, *SIGLEC1*, and *IFI6*, with samples whose fields agree as the positive control. Correlation: Pearson r of log2 counts per million over genes with mean CPM of at least 1."
+    },
+    {
+      "heading": "Genotypes called from the reads show that the three are distinct people and that none of them is a patient's second library.",
+      "body": "We aligned the first 4,000,000 reads of each of 119 runs (GSE293224 35, GSE261866 6, GSE326777 78) to protein-coding sequences [9][10] and called genotypes at 4,338 sites that vary within the panel. All 7,021 pairs shared at least 200 sites (median 854). Both controls passed: the 6 pairs known to share reads scored 1.000, and 97.8% of 2,940 pairs across cohorts, distinct people by design, scored 0.75 or less. The best match of UHC-09, UHC-16, and UHC-20 among all other GSE293224 samples was 0.662, 0.668, and 0.676, within the range of other pairs in the series (median 0.644, maximum 0.713) and far from the 0.90 expected for one person. Same-person pairs (0.959 or more) were separated from every other pair (0.842 or less). Two of them are not among the pairs known to share reads: adult SLE replicates 3 and 4 of GSE293224 (0.983 over 1,975 sites) and the GSE326777 controls NEU_HC_HC28 and NEU_HC_HC58N (0.959 over 853 sites). Neither pair shares reads, so each is most likely two samples from one person.",
+      "limitations": "The sites are chosen within these samples, so unrelated pairs from the single US center score higher (median 0.769) than those in GSE293224, and values between 0.75 and 0.90 cannot separate relatives from unrelated people. Two libraries from one person may come from repeat visits, and the data cannot tell. The two extra same-person pairs are exploratory findings.",
+      "data": "SRA runs of GSE293224, GSE261866, and GSE326777 (BioProjects PRJNA1243381, PRJNA1089226, PRJNA1446898); MANE Select v1.5 [10]; hg38.",
+      "method": "minimap2 short-read mode against autosomal MANE Select coding sequences; reads with mapping quality and bases with base quality of at least 20; genotype calls at depth 10 or more. Concordance is the fraction of sites called in both runs with the same genotype, as in sample-identity tools [11]. Only pairwise fractions were kept; per-run allele counts were deleted after use."
+    },
+    {
+      "heading": "One GSE261866 sequencing run is deposited under two SLE sample IDs, and GSE326777 deposits 25 GSE261866 libraries again.",
+      "body": "The deposited count vectors of sle_pmn5 and sle_pmn13 are identical across 62,750 genes (31,626,882 reads each), while the next most similar pair in the series correlates at r = 0.982. Both SRA files matched NCBI's md5 checksums. Compared record by record, they hold the same 39,549,321 read pairs: 0 of 79,098,642 records differ in sequence, quality, or original Illumina read name, which encodes flowcell, lane, and position. In the first 100,000 reads of every run, no other pair within any of the three series shares read names. Of the 27 GSE261866 columns, 26 (25 distinct libraries) share all of their first 100,000 read names with a GSE326777 run, in each case the run whose sample_id field carries that library's number (for sle_pmn13, the number of sle_pmn5). Their count profiles agree at r = 0.9997–0.9999, compared with at most 0.983 for any other pair. The exception, hc_pmn12, shares no reads and no genotype with any GSE326777 run (best concordance 0.840). GSE326777's 78 libraries therefore include 25 re-deposits (32%), and GSE261866 adds one control and no new person with SLE.",
+      "limitations": "Identity shows what was deposited. It does not show how this happened or whether the depositors' own analyses used the duplicated file. If 15 patients were sequenced for GSE261866, one patient's data are not in GEO or SRA.",
+      "data": "GEO GSE261866 and GSE326777 count tables and series matrices [7][8]; SRA files SRR28380586 and SRR28380578 (NCBI cloud copies) and the first 100,000 reads of all 140 runs.",
+      "method": "Element-wise comparison of count vectors; Pearson r of log2 counts per million. Whole runs decoded with fastq-dump and compared record by record, with a SHA-256 hash over each stream. Read identity from 64-bit hashes of read names and sequences; same library at 99% or more shared names. People: samples joined by shared reads or genotype concordance of 0.90 or more."
+    },
+    {
+      "heading": "Grouped by title, the adult comparison in GSE293224 becomes a comparison of two countries, and the interferon-α/β direction reverses.",
+      "body": "Under the titles, every UK adult is in the SLE group and every Thai adult is a control, so a country term cannot be fitted (design rank 2 of 3). The source paper noted a high interferon signature in four Thai healthy adults that was not seen in UK controls [5]. Title labels count this site difference against SLE. In pydeseq2 [12], the Reactome interferon-α/β genes [13] shifted down in SLE under title labels (median Wald statistic −0.79; set against all other genes p = 1.7 × 10⁻⁷; activation z −1.29), were near zero under the characteristics labels (+0.05, p = 0.34), and shifted up once country was added (+1.20, p = 0.019, z +3.33) (Fig. 2A, B). Keeping one of the two same-person SLE libraries gave +1.11 (z +2.96). The ten-gene interferon score also changed sign with the labels (Hedges g −0.53 under titles, +0.32 under characteristics). Autophagy, also reported as activated by the 2026 paper [6], went from z +1.41 under titles to −1.91 under characteristics with country. Genes at FDR < 0.05 rose from 774 to 5,313, and only 79 of the top 200 genes were shared.",
+      "limitations": "Our fits give 774 to 5,673 genes at FDR < 0.05, compared with 7 in the source paper with edgeR [5]. We did not find the reason for the gap and draw no conclusion from it about the paper. We therefore do not compare gene counts across pipelines and rely on the direction of set statistics. The activation z imitates, and does not reproduce, the commercial pathway tool used in [6]. Under the characteristics labels without country, the set's median is near zero and its activation z is −1.61, so the upward shift appears only once country is modeled.",
+      "data": "GEO GSE293224 raw counts; Reactome R-HSA-909733 and R-HSA-9612973 (release 99, downloaded December 24, 2026).",
+      "method": "pydeseq2 0.5.4 (median-of-ratios, Wald test, Benjamini–Hochberg), genes with at least 10 counts in as many samples as the smaller group. Set statistics on the Wald statistics: median, two-sided Mann–Whitney test of set genes against all other tested genes (which treats co-expressed genes as independent, so its p values are optimistic), and activation z = (up − down)/√(up + down) over set genes at unadjusted p < 0.05."
+    },
+    {
+      "heading": "Some published uses survive the corrections, and none of the records had been changed.",
+      "body": "The counts computed by GEO for GSE261866 and used by its GEO2R tool hold 20 samples and include sle_pmn5 but not sle_pmn13, so the 2026 paper's GEO2R analysis of that series (“HC n = 7, SLE n = 13”) [6] does not count the duplicate. In our reanalysis, these counts give interferon-α/β activation z +5.19. Removing one copy of the duplicate leaves GSE261866's interferon result unchanged (z 4.64 in both). A 2024 paper that used the series as “SLE n = 15; HC n = 12” named *RO60*, *MOV10*, *CGAS*, and *ZBP1* as higher in SLE [14]; all four stay significant with one copy removed (largest p 0.0014). A 2025 study states that “All 15 patients with SLE had at least one mis-spliced event” [15]. That count includes one library twice if the deposited data were analyzed, and gene counts cannot test this. A second 2025 paper from the depositing center describes neutrophil RNA-seq of an expanded cohort (SLE n = 35, rheumatoid arthritis n = 15, controls n = 20) and gives GSE261866 as its accession [16]. GSE261866 holds 15 SLE and 12 control samples, while GSE326777 holds 34 SLE, 15 rheumatoid arthritis, and 20 control libraries, which fits an expanded cohort deposited later as a new series. On December 24, 2026, GSE293224 (last updated January 27, 2026) still titled the three samples as adult SLE, GSE261866 and both duplicated samples were unchanged since June 5, 2024, and GSE326777 (last updated October 27, 2026) did not mention GSE261866. All were the same on December 25, 2026.",
+      "limitations": "The list of uses comes from full-text searches for the accession numbers. Reuse without citation, or in closed-access text, would be missed. Whether the 2026 Nature paper built on GSE326777 [17] pools it with GSE261866 could not be checked.",
+      "data": "NCBI-generated counts for GSE261866; GEO records in SOFT text form for GSE293224, GSE261866, GSE326777, and five affected samples (December 24, 2026, and December 25, 2026).",
+      "method": "The same pydeseq2 pipeline on each sample set; per-gene Wald p for the named genes. Record state read from the last-update fields and titles."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The interferon reversal depends on adding country to a small model, and our reanalysis does not match the source paper's.",
+      "body": "With the characteristics as labels but no country term, the interferon-α/β genes were near zero (median Wald statistic +0.05) and the activation z was −1.61. The upward shift appears only once country is modeled, and then rests on 5 UK samples from adults with SLE (4 people), compared with the 3 UK controls whose labels conflict. Our fits also gave 774 to 5,673 genes at FDR < 0.05, compared with 7 in the source paper, for reasons we did not find. Our activation z only imitates the tool used in [6]. The title labels clearly change the answer, but how much they change it is uncertain."
+    },
+    {
+      "heading": "Most published uses checked so far survive the corrections, so the practical damage may be small.",
+      "body": "The source paper grouped by the characteristics [5]. GEO's own counts for GSE261866 leave out the duplicate. Removing one copy left that series' interferon result unchanged (z 4.64 both ways), and the four genes named in a 2024 paper stay significant (largest p 0.0014) [14]. The one use we found that follows the titles reported interferon activation in all 5 datasets it analyzed [6]. Testing whether its overall conclusion changes would need its own pipeline."
+    },
+    {
+      "heading": "Repeat people and re-deposited libraries mislead only analyses that treat them as independent, and none is yet known to have done so.",
+      "body": "Two libraries from one person may be legitimate repeat visits, and depositing an expanded cohort as a new series is common practice. The 25 re-deposited libraries mislead only an analysis that pools GSE261866 with GSE326777 or uses one to replicate the other, and we found no published example. Our search covered full texts that cite the accessions, so uncited or closed-access reuse would be missed in either direction."
+    },
+    {
+      "heading": "Expression and genotypes show which field is more plausible, but only the depositors' records can show which label is right.",
+      "body": "The case that the three samples are controls rests on their library names, the source paper's group sizes, their low interferon scores, and genotypes that match no patient in the series. SLE with a low interferon signature exists, and their resemblance to Thai controls could reflect site or batch. The evidence favors the characteristics strongly, but a record from the depositors would be needed to close the question."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check the sample records",
+        "plan": "Look up the recorded clinical group of the libraries UHC-09, UHC-16, and UHC-20 in the study's own sample records, and ask the depositors of GSE261866 and GSE326777 which libraries were deposited twice. Rerun the 2026 pathway analysis of GSE293224 with groups from the characteristics field and country as a covariate.",
+        "outcomes": "Records naming the three as healthy volunteers, with an interferon-α/β call that changes direction or significance under corrected labels, would confirm both the error and its effect. Records naming them as patients would make them three patients missing from the paper's n = 5, and an unchanged call under both sets of labels would show the labels did not alter that result."
+      },
+      {
+        "title": "Map people and rerun published uses",
+        "plan": "Call genotypes from the reads of every sample in the three series together to build a person-level map, with possible repeat visits marked, and confirm it with the depositors. Rerun the published analyses that used these series, including the 2026 five-dataset pathway analysis with its own pipeline, with deposited and with corrected groups, then submit notes to the three GEO records.",
+        "outcomes": "Results that change direction or significance under corrected data would show the labels altered published conclusions, which would then need notes. Results that shift little would show the corrections matter mainly for future reuse, and a person-level map that differs from this one would revise the count of 34 people with SLE."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Do pooled analyses of lupus neutrophil RNA-seq count GSE261866 and GSE326777 as separate cohorts?",
+      "a": "Any analysis that does so counts 25 libraries twice and treats agreement between the two series as replication. The 2026 Nature paper whose GEO SuperSeries contains GSE326777 [17] could not be checked from its abstract. A merge by person, as in Fig. 1E, gives 34 people with SLE and 20 controls. [A separate bet on this site](https://bets.evodesign.org/bets/gc-content-axis/) examines what such double counting does to a meta-analysis of lupus gene lists."
+    },
+    {
+      "q": "Would identity checks at deposit have caught these errors?",
+      "a": "Yes. Hashing read names finds a run deposited twice in seconds, and genotype concordance at expressed variants, the approach of sample-identity tools such as NGSCheckMate [11], finds one person under two IDs. A repository could run both on every new series and flag pairs within and across a submitter's series."
+    },
+    {
+      "q": "Does the interferon result of GSE293224 hold once purity and country are both modeled?",
+      "a": "With corrected labels and country as a covariate, the interferon-α/β genes shift up in SLE. But the adult SLE group appears to be 4 people, all from the UK, compared with 3 UK controls. Deconvolution of neutrophil purity and a larger UK control group would show whether the shift is disease or sampling."
+    }
+  ],
+  "prior_art": "Hidden duplicates in expression databases [2], misannotated samples in transcriptomic studies [3], and tools that find redundant or mismatched samples from the data themselves [11][18] are well described. We found no report of these specific errors in searches of full-text literature and the web (December 2026), and none of the records or papers carries a correction. The source paper of GSE293224 used the correct groups for its own RNA-seq comparison [5]. We add a check of these three series against their reads and genotypes, a merged count of independent people, and a measure of how the title labels affect an interferon result that has been used in print.",
+  "data": [
+    {
+      "name": "GEO GSE293224",
+      "detail": "Series matrix, raw count table, and live sample records (downloaded December 24, 2026); 35 sorted blood neutrophil RNA-seq samples, adult and pediatric SLE and controls, UK and Thailand.",
+      "links": [
+        {
+          "label": "GSE293224",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE293224"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE261866 and GSE326777",
+      "detail": "Series matrices, deposited count tables, NCBI-generated counts (GSE261866), and live records; 27 and 78 neutrophil RNA-seq samples.",
+      "links": [
+        {
+          "label": "GSE261866",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261866"
+        },
+        {
+          "label": "GSE326777",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326777"
+        }
+      ]
+    },
+    {
+      "name": "NCBI Sequence Read Archive",
+      "detail": "Mate 1 of the first 4,000,000 read pairs of 119 runs and of the first 100,000 of 21 more (BioProjects PRJNA1243381, PRJNA1089226, PRJNA1446898); two whole runs, SRR28380586 and SRR28380578, from NCBI's cloud copies, md5-checked.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/sra",
+          "url": "https://www.ncbi.nlm.nih.gov/sra"
+        }
+      ]
+    },
+    {
+      "name": "Reactome and MANE Select",
+      "detail": "Reactome gene sets R-HSA-909733 (interferon alpha/beta signaling) and R-HSA-9612973 (autophagy) from the ContentService (release 99); MANE Select v1.5 coding sequences on hg38.",
+      "links": [
+        {
+          "label": "reactome.org",
+          "url": "https://reactome.org/"
+        },
+        {
+          "label": "MANE",
+          "url": "https://www.ncbi.nlm.nih.gov/refseq/MANE/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Bennett et al. 2003, Journal of Experimental Medicine. “Interferon and granulopoiesis signatures in systemic lupus erythematosus blood.”",
+      "url": "https://doi.org/10.1084/jem.20021553"
+    },
+    {
+      "n": 2,
+      "text": "Waldron et al. 2016, Journal of the National Cancer Institute. “The Doppelgänger effect: hidden duplicates in databases of transcriptome profiles.”",
+      "url": "https://doi.org/10.1093/jnci/djw146"
+    },
+    {
+      "n": 3,
+      "text": "Toker et al. 2016, F1000Research. “Whose sample is it anyway? Widespread misannotation of samples in transcriptomics studies.”",
+      "url": "https://doi.org/10.12688/f1000research.9471.2"
+    },
+    {
+      "n": 4,
+      "text": "NCBI GEO series GSE293224. “RNAseq analysis of human neutrophils from healthy controls and from people with systemic lupus eruthematosus” (record title as deposited; last updated 27 January 2026).",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE293224"
+    },
+    {
+      "n": 5,
+      "text": "Filbertine et al. 2025, Clinical and Experimental Immunology. “Multiomics analysis of neutrophils in SLE: insights from adult and paediatric disease.”",
+      "url": "https://doi.org/10.1093/cei/uxaf077"
+    },
+    {
+      "n": 6,
+      "text": "Filbertine et al. 2026, Journal of Leukocyte Biology. “A role for noncoding RNAs and alternative splicing in the regulation of neutrophil activation and gene expression in systemic lupus erythematosus.”",
+      "url": "https://doi.org/10.1093/jleuko/qiag100"
+    },
+    {
+      "n": 7,
+      "text": "NCBI GEO series GSE261866. “Lupus neutrophils transcriptome” (last updated 5 June 2024).",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261866"
+    },
+    {
+      "n": 8,
+      "text": "NCBI GEO series GSE326777. “Bulk RNA-seq of neutrophils from systemic lupus erythematosus, rheumatoid arthritis, Sjogren syndrome, and healthy control samples” (last updated 27 October 2026).",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326777"
+    },
+    {
+      "n": 9,
+      "text": "Li 2018, Bioinformatics. “Minimap2: pairwise alignment for nucleotide sequences.”",
+      "url": "https://doi.org/10.1093/bioinformatics/bty191"
+    },
+    {
+      "n": 10,
+      "text": "Morales et al. 2022, Nature. “A joint NCBI and EMBL-EBI transcript set for clinical genomics and research.”",
+      "url": "https://doi.org/10.1038/s41586-022-04558-8"
+    },
+    {
+      "n": 11,
+      "text": "Lee et al. 2017, Nucleic Acids Research. “NGSCheckMate: software for validating sample identity in next-generation sequencing studies within and across data types.”",
+      "url": "https://doi.org/10.1093/nar/gkx193"
+    },
+    {
+      "n": 12,
+      "text": "Muzellec et al. 2023, Bioinformatics. “PyDESeq2: a python package for bulk RNA-seq differential expression analysis.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btad547"
+    },
+    {
+      "n": 13,
+      "text": "Milacic et al. 2024, Nucleic Acids Research. “The Reactome Pathway Knowledgebase 2024.”",
+      "url": "https://doi.org/10.1093/nar/gkad1025"
+    },
+    {
+      "n": 14,
+      "text": "Moadab et al. 2024, Mobile DNA. “Subcellular location of L1 retrotransposon-encoded ORF1p, reverse transcription products, and DNA sensors in lupus granulocytes.”",
+      "url": "https://doi.org/10.1186/s13100-024-00324-x"
+    },
+    {
+      "n": 15,
+      "text": "Najjar et al. 2025, ACR Open Rheumatology. “Altered protein structures and neoepitopes in lupus neutrophils from dysregulated splicing of messenger RNA.”",
+      "url": "https://doi.org/10.1002/acr2.11770"
+    },
+    {
+      "n": 16,
+      "text": "Le et al. 2025, Mobile DNA. “Type I interferons increase expression of endogenous retrovirus K102 and envelope protein in myeloid cells from patients with autoimmune disease.”",
+      "url": "https://doi.org/10.1186/s13100-025-00371-y"
+    },
+    {
+      "n": 17,
+      "text": "Najjar et al. 2026, Nature. “T and B cells recognize splicing-derived neutrophil neoantigens in lupus.”",
+      "url": "https://doi.org/10.1038/s41586-026-11219-7"
+    },
+    {
+      "n": 18,
+      "text": "Sheng et al. 2014, BMC Bioinformatics. “DupChecker: a bioconductor package for checking high-throughput genomic data redundancy in meta-analysis.”",
+      "url": "https://doi.org/10.1186/1471-2105-15-323"
+    }
+  ],
+  "sketch": "sketches/lupus-neutrophil-series.svg"
+}

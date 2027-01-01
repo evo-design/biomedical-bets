@@ -1,0 +1,163 @@
+{
+ "slug": "alzheimer-array-sex-labels",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Neurology",
+ "modality": "Data quality",
+ "topics": [
+  "Alzheimer's disease",
+  "Sex differences",
+  "Errors in public data"
+ ],
+ "title": "Sex labels may be wrong for 16 of 80 Alzheimer's arrays in GSE48350, a brain dataset used for sex comparisons",
+ "short": "Alzheimer array sex labels",
+ "card": "Expression of *XIST* and Y-chromosome genes contradicts the recorded sex of 16 of 80 Alzheimer's arrays in GSE48350, including every called array of three donors. Two sex-stratified reanalyses used these labels.",
+ "significance": "One in five Alzheimer's disease samples in a widely reused public brain dataset may carry the wrong sex label. In GSE48350, expression of *XIST* and of Y-chromosome genes contradicts the recorded sex of 16 of 80 Alzheimer's arrays, and three donors recorded as women appear male in every array that could be called. The errors would matter beyond one dataset because sex differences in Alzheimer's disease are an active research question, many groups look for them in public data, and a wrong sex label leaves no trace in the usual quality metrics. Correcting the labels changes the female and male groups of two published sex-stratified designs, although their headline findings may hold. Anyone comparing the sexes in this series can use sex inferred from expression instead.",
+ "summary": "We propose that 16 of the 80 Alzheimer's disease arrays in GSE48350, a public series of brain expression profiles, carry the wrong sex label, and that for three of its 28 Alzheimer's donors the sex recorded for the donor is wrong. The series joins these 80 arrays to 173 arrays from 57 control donors, first deposited as GSE11882, and covers the hippocampus (HC), entorhinal cortex (EC), postcentral gyrus (PCG), and superior frontal gyrus (SFG) [1][2]. Each array's sex can be inferred, independently of its label, from expression of Y-chromosome genes and of *XIST*, which is made from the inactive X chromosome of female cells. We scored all 253 arrays with 7 *XIST* probe sets and 15 Y-gene probe sets that each split the arrays into two clear groups. Of these, 251 fell in a female or a male cluster with a wide margin, and 2 had both scores high (Fig. 1A). The calls disagree with the deposited sex for 23 of the 251. These are 16 of 80 Alzheimer's arrays from 8 of 28 donors (13 recorded female that read male and 3 recorded male that read female) and 7 of 173 control arrays.\n\nThe disagreements fall into two patterns. Two donors recorded as female read male in all 4 of their arrays, and a third reads male in 3 of 4, with both scores high in the fourth (Fig. 1B). In the 8 arrays of the first two donors, the median Y-gene score is 0.91, the same as in male arrays that match their labels. The *XIST* scores of the three donors' 11 called arrays are at the male level (median −0.80, against −0.98 for male and 1.02 for female arrays). We built an autosomal fingerprint from the 100 probe sets that best separate 46 donors with at least 3 arrays and no sex discrepancy. By this fingerprint, each donor's arrays resemble one another as closely as arrays from one person usually do (within-donor medians 0.82 to 0.93, against a same-donor median of 0.89 and a 99.9th percentile of 0.73 for pairs from different donors) (Fig. 1C). The error therefore appears to lie in the sex recorded for each donor rather than in individual arrays. The other 5 Alzheimer's and 7 control mismatches are single arrays. Where their labeled donor has other arrays, they match those arrays at r 0.56 or less, as expected if a sample or an array was exchanged.\n\nAt least two published sex-stratified analyses used the deposited labels. Cao and colleagues compared women and men aged 70 to 99 in the superior frontal gyrus and reported a sex-by-disease interaction for the long noncoding RNA *SLC25A25-AS1* [3]. In that design, 5 of the 43 arrays have sex-label problems. With deposited labels, 874 probe sets differ between female and male Alzheimer's arrays (absolute log2 fold change above 0.5 and Student's t-test P < 0.05). With corrected labels, 2,090 do, more than in 95.7% of 1,000 random relabelings of the same size (Fig. 1D). The *SLC25A25-AS1* interaction weakens from P = 0.013 to P = 0.035 and stays significant. Onisiforou and colleagues compared Alzheimer's and control hippocampus within each sex [4]. In their female Alzheimer's group, 3 of the 10 arrays read male, and 2 of the 9 in the male group read female. In a re-run of that design, the ratio of female to male differentially expressed probe sets falls from 7.5 with deposited labels to 2.7 with corrected labels (Fig. 1E, F). But leaving out a single array can move the ratio about as far, and the deposited-label run does not reproduce the paper's own ratio of 2.99. If the labels are wrong, sex-stratified results from this series need the corrected labels, and genotyping the donors' stored tissue would be the most direct test.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Six-panel figure: a scatter of XIST against Y-gene scores for 253 arrays with mismatched arrays highlighted, a grid of 28 Alzheimer's donors by four brain regions showing which arrays read as the opposite sex, autosomal fingerprint correlations, a histogram of random relabelings with the deposited and corrected counts, and bar charts of hippocampal counts and their female-to-male ratio.",
+   "caption": "Expression contradicts the deposited sex of 16 Alzheimer's arrays, three donors read male in every called array, and corrected labels change two published sex-stratified designs. (A) *XIST* and Y-gene scores (mean z score of 7 and 15 probe sets) of the 253 arrays; dashed lines, two-means thresholds. Gray, arrays whose call matches the deposited sex; filled magenta, Alzheimer's arrays, and open magenta, control arrays, whose call is the opposite sex; black circles, the 2 arrays with both scores high. (B) The 28 Alzheimer's donors (rows; deposited sex at left) by region: magenta, called sex opposite to the deposited sex; gray, matching; open box, both scores high; blank, no array. HC, hippocampus; EC, entorhinal cortex; PCG, postcentral gyrus; SFG, superior frontal gyrus. (C) Autosomal fingerprint r between arrays, for pairs from different donors and from the same donor among donors without sex discrepancies (histograms scaled to equal height), and the range (line) and median (dot) of pairs within each of the three donors at the top of B, in the same order; dashed line, 99.9th percentile of different-donor pairs (0.73). (D) Probe sets that differ between female and male Alzheimer's arrays in the superior frontal gyrus at ages 70 to 99 (absolute log2 fold change above 0.5, Student's t-test P < 0.05), with deposited (874) and corrected (2,090) labels and in 1,000 random relabelings that move 2 and drop 1 of the female Alzheimer's arrays (gray). (E) Probe sets that differ between Alzheimer's and control hippocampus in women and in men (moderated t-test, P < 0.05), with deposited and corrected labels. (F) Ratio of the women's to the men's count in E; vertical lines, range with any one array left out. Panels D to F are exploratory re-runs of the designs of Cao and colleagues (D) and Onisiforou and colleagues (E, F).",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Expression of *XIST* and Y-chromosome genes contradicts the deposited sex of 16 of 80 Alzheimer's arrays and 7 of 173 control arrays.",
+   "body": "Seven *XIST* probe sets and 15 probe sets for Y-chromosome genes split the 253 arrays into two groups each. The group means are 10.8 within-group standard deviations apart for the *XIST* score and 14.8 for the Y score. Every one of the 251 arrays with opposite *XIST* and Y calls lies clear of both thresholds, and the remaining 2 have both scores high. The calls agree with the deposited sex for 228 arrays and disagree for 23. Among the 80 Alzheimer's arrays, 13 recorded female read male and 3 recorded male read female, from 8 of the 28 donors (29%). Among the 173 control arrays, 7 disagree (Fig. 1A). The male calls rest on Y-gene expression, which a woman's tissue should lack, so age-related loss of the Y chromosome cannot produce them. The female calls also require high *XIST* expression, which loss of the Y chromosome does not cause.",
+   "limitations": "The calls use the deposited processed values; the raw array files were not reprocessed. Expression cannot tell a mislabeled sample from a rare sex-chromosome condition in the donor.",
+   "data": "GSE48350 series matrix (253 arrays, 54,675 probe sets; downloaded December 27, 2026; record last updated May 3, 2022) and the GPL570 platform annotation (GEO).",
+   "method": "Probe sets for *XIST* and ten Y genes were kept when a two-means split of their log2 values separated the groups by more than 4 pooled within-group standard deviations. Each score is the mean z score of its probe sets and was split by two-means. An array was called female or male when its *XIST* and Y scores fell on opposite sides of their thresholds, and confident when both lay more than 1.5 within-group standard deviations from them."
+  },
+  {
+   "heading": "Three Alzheimer's donors recorded as female read male in every array that could be called, and each donor's arrays share one autosomal fingerprint.",
+   "body": "Two donors read male in all 4 of their arrays, and a third in 3 of 4; its fourth array has both scores high, with a Y score of 0.37, compared with a male median of 0.91 (Fig. 1B). The median Y score of the 8 arrays of the first two donors is 0.91, equal to that of male arrays that match their labels. The *XIST* scores of the three donors' 11 called arrays (median −0.80) are at the male level (−0.98), far from the female level (1.02). To ask whether the arrays of each donor come from one person, we built an autosomal fingerprint from 100 probe sets that best separate the 46 donors with at least 3 arrays and no sex discrepancy. Among donors without a sex discrepancy, arrays from the same donor correlate at a median of 0.89, and pairs from different donors reach 0.73 at the 99.9th percentile. Within the three donors, the medians are 0.82 to 0.93 (range 0.65 to 0.96) (Fig. 1C). Each donor's arrays therefore belong together, and the error is in the sex recorded for the donor.",
+   "limitations": "The fingerprint is built from expression values without genotypes, and the third donor's arrays match one another less closely than the other two donors' do. Shared disease stage or processing batch could add to within-donor similarity. The probe sets were chosen on the donors whose pairs make up most of the reference distributions, which may make those distributions slightly tighter than they would be in new donors. The three donors in question were not used for the choice.",
+   "data": "GSE48350 series matrix and GPL570 annotation (GEO).",
+   "method": "Expression was centered within each region, and the 100 autosomal probe sets with the highest intraclass correlation across the 46 donors were taken from the upper 60% by mean expression. Each array's values were z-scored across these probe sets, and Pearson r was computed between arrays."
+  },
+  {
+   "heading": "The 12 other mismatched arrays look like exchanged samples, and the fingerprint points to swapped pairs, including one between two Alzheimer's donors of the same sex.",
+   "body": "The other 5 Alzheimer's and 7 control arrays that read as the opposite sex match the other arrays of their labeled donor at r 0.56 or less for Alzheimer's donors and 0.46 or less for controls (one control array is its donor's only array), compared with a same-donor median of 0.89. That pattern fits a sample or an array exchanged during processing better than a wrong donor record. Two control entorhinal arrays recorded with opposite sexes are each other's best-matching donor, at r 0.71 and 0.92, so they may have been swapped. Two control superior frontal gyrus arrays recorded with opposite sexes may likewise be exchanged. The one recorded male, its donor's only array, matches the other donor's remaining arrays at r 0.76 and 0.82, while the one recorded female matches them at 0.45 or less. Three arrays of one male control match those of another male control at r 0.86 to 0.92. These values exceed both their best match among their own donor's other arrays (0.70 to 0.81) and the 99.9th percentile of different-donor pairs (0.73), so the two records may describe one person or share exchanged arrays. The fingerprint also finds a same-sex swap that no sex check can detect. The hippocampus arrays of two Alzheimer's donors recorded as women aged 90 each match the other donor's arrays (r 0.91) far better than their own (0.42 to 0.51). Such a swap would exchange their Braak stages (VI and IV) and MMSE scores (12 and 17).",
+   "limitations": "One of the two r values of the possible entorhinal swap falls below the 99.9th percentile of different-donor pairs, so that swap is a possibility rather than a finding. All 4 control arrays of the two possible swaps were among those Yuan and colleagues excluded [5]. The fingerprint rests on expression, so genotypes would be needed to confirm any exchange.",
+   "data": "GSE48350 series matrix and GPL570 annotation (GEO).",
+   "method": "For each mismatched array, we took the highest fingerprint r with another array of its labeled donor and with any array of another donor. The possible entorhinal swap is a pair of mismatched control entorhinal arrays whose best-matching other donors are each other's donors. For every array, the best match among other donors' arrays was compared with its matches within its own donor, and the other pairs described here are arrays whose best match lies with another donor, above the 99.9th percentile of different-donor pairs."
+  },
+  {
+   "heading": "Correcting the labels changes the female and male groups of two published sex-stratified designs and the counts built on them.",
+   "body": "The design of Cao and colleagues uses 43 superior frontal gyrus arrays from people aged 70 to 99 [3]. Of these, 5 have sex-label problems, 3 of them among the 14 recorded female Alzheimer's arrays. The Alzheimer's groups change from 14 women and 7 men to 11 women and 9 men, and probe sets differing between them rise from 874 to 2,090, higher than the count in 95.7% of 1,000 random relabelings (median 669, 95th percentile 2,035) (Fig. 1D). Their *SLC25A25-AS1* sex-by-disease interaction moves from P = 0.013 (n = 43) to P = 0.035 (n = 40). In the hippocampus design of Onisiforou and colleagues [4], Alzheimer's groups change from 10 women and 9 men to 7 women and 10 men, and probe sets differing from controls change from 20,527 to 12,966 in women and from 2,734 to 4,768 in men (Fig. 1E, F).",
+   "limitations": "Both re-runs are exploratory re-implementations of the published designs. Neither paper reported these probe-set counts, which are our summary statistics. The deposited-label hippocampus run has one male control fewer than the paper (13 against 14) [4] and does not reproduce its counts. Its count in men is about what chance alone would give at P < 0.05 (5% of 54,675 probe sets, or 2,734). Leaving out any one hippocampus array moves the women-to-men ratio between 3.4 and 14.5 with deposited labels and between 1.3 and 8.1 with corrected labels, so the change in this ratio is within the range set by single arrays.",
+   "data": "GSE48350 series matrix and GPL570 annotation (GEO); group definitions from the two papers [3][4].",
+   "method": "Corrected labels give the three donors their called sex in their 11 called arrays and drop the other 12 mismatched arrays and the 2 arrays with both scores high. Female and male Alzheimer's arrays were compared by Student's t-test (P < 0.05, absolute log2 fold change above 0.5); random relabelings moved 2 and dropped 1 of the female Alzheimer's arrays. The interaction is a drop-one F test in a two-way linear model. Hippocampus groups were compared by moderated t-tests with empirical Bayes variance shrinkage (unadjusted P < 0.05); controls were limited to donors aged 60 to 99 (25 arrays with deposited labels), leaving out 18 control arrays from donors aged 20 to 52."
+  }
+ ],
+ "against": [
+  {
+   "heading": "Effects on the published findings are unclear, since the named interaction survives and the hippocampus re-run does not reproduce its paper",
+   "body": "The *SLC25A25-AS1* interaction reported by Cao and colleagues stays significant with corrected labels (P = 0.035) [3]. Their results concern 3,668 reannotated long noncoding RNA probe sets, so the all-probe-set count of 874 is our own statistic. Its rise to 2,090 exceeds 95.7% of random relabelings, a borderline shift. For the hippocampus design, the deposited-label run gives a female-to-male ratio of 7.5 where the paper reported 7,904 differentially expressed genes in women and 2,644 in men, a ratio of 2.99 [4]. The corrected ratio of 2.7 therefore cannot be taken as a change to the published result."
+  },
+  {
+   "heading": "No genotype check of the Alzheimer's arrays exists, and the calls rest on processed expression values",
+   "body": "All calls come from the deposited processed matrix. Expression alone cannot separate a labeling error from a rare sex-chromosome condition. A woman with an XY karyotype and complete androgen insensitivity, for example, would read male in every tissue. Such conditions are rare enough that three among 28 donors would be surprising, but genotyping the brain bank's stored tissue would be the most direct test."
+  },
+  {
+   "heading": "A 2026 study ran an *XIST* and Y-gene check on this series and kept all 80 Alzheimer's arrays",
+   "body": "Salihoglu and colleagues described “sex-marker consistency checks using X-inactive specific transcript (XIST) and Y-linked genes” and analyzed the full set of 80 Alzheimer's cases from GSE48350 [7]. They did not report thresholds, per-sample results, or a positive control, so their check cannot be compared with the calls here. It may have used different markers or tolerances, or it may not have been applied as a filter on this series."
+  },
+  {
+   "heading": "The control-array errors were reported before, so only the Alzheimer's arrays are new",
+   "body": "Yuan and colleagues checked the control arrays of GSE11882 with *XIST* and Y-gene expression and excluded 13 samples, 10 of them for atypical expression [5]. Toker and colleagues listed GSE11882 with 7 misannotated samples [6]. All 7 control mismatches found here are among the 10 arrays Yuan and colleagues named, and both arrays of the possible entorhinal swap were among Yuan's exclusions."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Reprocess the raw arrays",
+    "plan": "Download the raw CEL files of all 253 arrays, normalize them afresh, and repeat the *XIST* and Y-gene calls and the autosomal fingerprint. Add probe sets that track common deletion polymorphisms, such as those for *GSTM1* and *GSTT1*, as a genotype-like check of which arrays share a donor.",
+    "outcomes": "The same 23 discordant calls and three donor-level patterns would show that the finding does not depend on the deposited processing. Fewer discordant calls would point to processing artifacts in some arrays, and deletion-genotype mismatches within a donor would confirm the single-array exchanges as identity errors and identify their partners."
+   },
+   {
+    "title": "Check donor records and tissue",
+    "plan": "The depositors or the brain bank could compare the recorded sex of the three donors with autopsy and clinical records, and genotype stored tissue or DNA from the 8 affected Alzheimer's donors at the sex chromosomes and a panel of common variants.",
+    "outcomes": "Male genotypes for the three donors would confirm donor-level record errors. Female genotypes with Y-gene expression would point to tissue exchanged between donors, and an XY karyotype in a woman's records would point to a rare condition. Genotypes matching other donors would name the sources of the single-array mismatches."
+   },
+   {
+    "title": "Re-run sex-stratified uses of the series",
+    "plan": "For published analyses that split GSE48350 by sex, including meta-analyses that pool it with other cohorts, re-run each analysis with expression-inferred sex and report which named genes, pathways, or sex-by-disease effects change.",
+    "outcomes": "Named results that hold with corrected labels would show that the errors mainly add noise. Results that disappear or reverse would need revision, and a pattern in which female-specific signals shrink would show that the errors inflated apparent sex differences."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "How could donor-level sex errors arise?",
+   "a": "The simplest explanation is an ordinary record error, such as sex entered wrongly when the donor's details were transcribed at the brain bank, during array processing, or when the GEO sample records were written. The single-array mismatches fit exchanged tubes or arrays, which can happen in any large processing run. Brain-bank records and genotypes would be the most direct way to tell these causes apart."
+  },
+  {
+   "q": "What should users of GSE48350 do now?",
+   "a": "Anyone comparing the sexes in this series can infer sex from *XIST* and Y-gene expression and use those calls, or drop the 23 discordant arrays and the 2 with both scores high. The calls agree with the deposited sex for 228 of 251 arrays, so analyses that ignore sex are less affected. The per-array calls and fingerprint results are in the analysis files."
+  }
+ ],
+ "prior_art": "Yuan and colleagues checked the control arrays of this series, deposited as GSE11882, with *XIST* and Y-gene expression and excluded 13 samples, 10 of them for atypical expression [5]. Toker and colleagues listed GSE11882 with 7 misannotated samples [6]. Neither covered the 80 Alzheimer's arrays, which were added in 2013 [1]. Salihoglu and colleagues ran an *XIST* and Y-gene consistency check on GSE48350 and kept all 80 Alzheimer's arrays without reporting per-sample results [7]. We found no report of sex-label errors among the Alzheimer's arrays or of their effect on sex-stratified reanalyses.",
+ "data": [
+  {
+   "name": "GSE48350 (GEO)",
+   "detail": "Series matrix of 253 arrays (80 Alzheimer's, 173 control) with deposited sex, age, region, and donor, and the series record.",
+   "links": [
+    {
+     "label": "GEO GSE48350",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48350"
+    }
+   ]
+  },
+  {
+   "name": "GPL570 platform annotation (GEO)",
+   "detail": "Gene symbols and chromosome locations of the 54,675 probe sets.",
+   "links": [
+    {
+     "label": "GEO GPL570",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Berchtold et al. 2013, Neurobiology of Aging. “Synaptic genes are extensively downregulated across multiple brain regions in normal human aging and Alzheimer's disease.”",
+   "url": "https://doi.org/10.1016/j.neurobiolaging.2012.11.024"
+  },
+  {
+   "n": 2,
+   "text": "Berchtold et al. 2008, Proceedings of the National Academy of Sciences. “Gene expression changes in the course of normal brain aging are sexually dimorphic.”",
+   "url": "https://doi.org/10.1073/pnas.0806883105"
+  },
+  {
+   "n": 3,
+   "text": "Cao et al. 2019, Neurobiology of Aging. “Identification of age- and gender-associated long noncoding RNAs in the human brain with Alzheimer's disease.”",
+   "url": "https://doi.org/10.1016/j.neurobiolaging.2019.05.023"
+  },
+  {
+   "n": 4,
+   "text": "Onisiforou et al. 2024, Frontiers in Endocrinology. “Transcriptomic analysis reveals sex-specific patterns in the hippocampus in Alzheimer's disease.”",
+   "url": "https://doi.org/10.3389/fendo.2024.1345498"
+  },
+  {
+   "n": 5,
+   "text": "Yuan et al. 2012, Aging Cell. “Accelerated aging-related transcriptome changes in the female prefrontal cortex.”",
+   "url": "https://doi.org/10.1111/j.1474-9726.2012.00859.x"
+  },
+  {
+   "n": 6,
+   "text": "Toker et al. 2016, F1000Research. “Whose sample is it anyway? Widespread misannotation of samples in transcriptomics studies.”",
+   "url": "https://doi.org/10.12688/f1000research.9471.2"
+  },
+  {
+   "n": 7,
+   "text": "Salihoglu et al. 2026, Computational and Structural Biotechnology Journal. “Integrated multi-tissue transcriptomics reveals antagonistic pleiotropy in aging and Alzheimer's disease.”",
+   "url": "https://doi.org/10.34133/csbj.0134"
+  }
+ ],
+ "sketch": "sketches/alzheimer-array-sex-labels.svg"
+}

@@ -1,0 +1,17 @@
+number	field	source	note
+1	summary	[1]	MGUS progression to myeloma or a related disorder, about 1% per year (Kyle et al. 2002, abstract)
+1.56	summary; prior_art	[3]	log2 fold change of C2orf76, expanded clones vs non-expanded plasma cells (Bergiers et al. 2025, S2 File, plasma cells)
+439	prior_art	[3]	differentially expressed genes, expanded clones of MGUS, SMM, and MM patients vs non-expanded plasma cells of all subjects (Bergiers et al. 2025, Results and S2 File; p_adj < 0.05, |logFC| > 1, logCPM > 1; C2orf76 among them)
+95	summary; evidence; captions	parameter	confidence level of bootstrap and model intervals
+5	evidence[0]; figures[0].caption	parameter	at least 5 clonal and 5 normal plasma cells per marrow
+10	evidence[0].method; evidence[3]; figures[1].caption	parameter	seed 10; at least 10 normal plasma cells per marrow for the patient-vs-healthy comparison; genes averaging at least 10 counts per million
+30	evidence[0].method	parameter	patients whose light-chain clone covered under 30% of plasma cells were left out
+4,000	evidence[0].method	parameter	marrow bootstrap resamples
+20	evidence[1].method; followups[2]; figures[1].caption	parameter	at least 20 UMIs for genome-wide ranking; pools of 20 cells
+50	evidence[1].method; figures[0].caption	parameter	50 expressed chromosome 2 genes on each side of C2orf76
+0.15	evidence[1].body	parameter	log2 gain threshold for a copy-number change
+1,000	figures	parameter	per 1,000 housekeeping UMIs or counts
+1.5	terms.win	parameter	proposed fold-change threshold for the decisive experiment
+15	terms.win	parameter	proposed number of marrows (of 20)
+12	terms.lose	parameter	proposed number of marrows (of 20)
+2	followups[0]	[9]	two antibodies in the Human Protein Atlas (HPA044977, HPA055362)

@@ -1,0 +1,29 @@
+number	field	source	note
+5	summary	[1]	SNAF (Li et al. 2024), Results, SNAF-B section: "5 predicted to alter the extracellular region of the protein and result in stable transmembrane predictions (DCBLD2, NALCN, MET, SEMA6A, IGSF11)"
+12	summary	[1]	SNAF, same paragraph: "we identified 12 initial candidate long-read supported isoforms with high GTEx evidence of tumor-specificity"
+55	followups[2].a	[12]	Nejo et al. 2024, Results: "all 55 candidate events were positive in more than 1% of GTEx-brain samples" (retained-intron events in surfaceome genes)
+1	followups[2].a	[12]	Nejo et al. 2024: "more than 1% of GTEx-brain samples"
+95	summary; figures[0].caption; figures[1].caption; evidence[1].body; evidence[1].method; evidence[2].body; evidence[3].body	parameter	confidence level of bootstrap and Wilson intervals
+2000	figures[0].caption; evidence[1].method; evidence[3].method	parameter	bootstrap resamples (sema.py NBOOT)
+20	summary; figures[0].caption; figures[1].caption; evidence[1].body; evidence[1].method; evidence[4].body	parameter	minimum reads across J1 and S for an informative library (sema.py MIN_LOCAL); also lower bound of the first depth stratum and minimum informative libraries per group in Fig. 2C
+49	summary; evidence[2].body; evidence[2].method	parameter	upper bound of the first depth stratum (03_tcga_gtex.py)
+50	summary; evidence[1].body; evidence[2].method; evidence[2].limitations	parameter	minimum informative libraries for ranking GTEx tissues (05_numbers.py); lower bound of a depth stratum
+99	evidence[2].method; evidence[2].limitations	parameter	depth stratum bound
+100	figures[0].caption; evidence[2].body; evidence[2].method	parameter	depth stratum bound
+199	evidence[2].method	parameter	depth stratum bound
+200	evidence[2].method	parameter	depth stratum bound
+0.5	evidence[2].method	parameter	continuity correction added to each cell of the stratified 2x2 tables
+1.25	figures[0].caption	parameter	reference line in Fig. 1E (junction ratio within 1.25 times the gene's read as no wider window)
+2	summary; figures[0].caption; evidence[2].body	parameter	twofold margin for a wider window (junction's tumor-to-normal ratio at least twice the gene's); also the >=2-read threshold
+10	evidence[1].body; terms.levels[0].plan	parameter	usage threshold of 10% (03_tcga_gtex.py); proposed number of nerves and melanomas in the experiment
+40	figures[0].caption; figures[1].caption	parameter	y-axis cap for drawing usage values (06_fig1.py, 07_fig2.py)
+17	summary; figures[0].caption; evidence[0].body; figures[1].caption	identifier	exon number in MANE Select ENST00000343348 (GENCODE v44), also numbers.json structure.exon_up
+18	summary; figures[0].caption; evidence[0].body	identifier	exon number in MANE Select ENST00000343348
+2.2	summary; evidence[0].body; evidence[0].data; prior_art; data[2]	identifier	CHESS release 2.2
+3.1	evidence[0].body; evidence[0].data; data[2]	identifier	CHESS release 3.1.3
+246	references	identifier	line number in SNAF analysis_new.py at commit e0cce1b
+116468915	evidence[0].body	identifier	acceptor coordinate in the SNAF uid; GRCh38 upstream end of the cassette exon
+116468850	evidence[0].body	identifier	GRCh38 start of the cassette exon (chr5, minus strand)
+116468916	evidence[0].body	identifier	J1 intron start
+116467748	evidence[0].body	identifier	J2 and S intron start
+5	terms.levels[0].plan	parameter	proposed number of dorsal root ganglia in the experiment

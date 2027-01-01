@@ -1,0 +1,262 @@
+{
+  "slug": "synovium-visit-swap",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Data quality",
+  "topics": [
+    "Rheumatoid arthritis",
+    "TNF blockers",
+    "Errors in public data"
+  ],
+  "title": "Raw reads and GEO2R may swap the visits in a TNF-blocker biopsy series, reversing apparent drug effects",
+  "short": "Swapped TNF-blocker visits",
+  "card": "Raw reads and the submitters' count table of a rheumatoid arthritis biopsy study label each patient's two visits oppositely. Outside evidence favors the table, so GEO2R reanalyses may read TNF-blocker effects backward.",
+  "significance": "Researchers who use the raw reads or the online analysis tool of one public dataset to study what TNF blockers do to arthritic joints may be reading the drugs' effects backward. In GSE198520, joint-lining biopsies from 46 people with rheumatoid arthritis taken before and 12 weeks after treatment, the submitters' count table and the sequencing files give opposite visit labels to every patient's two samples. A treatment signature learned in five other biopsy cohorts, and the tissue scores recorded for each visit, support the count table. The files, the recount made by NCBI from them, and the GEO2R tool built on that recount would then be the swapped versions. Three published reanalyses used GEO2R to describe tissue after treatment and may have described tissue before it.",
+  "summary": "GEO series GSE198520 [1] holds synovial biopsies from 46 patients with rheumatoid arthritis taken before and 12 weeks after a TNF blocker. We propose that the sequencing reads in the Sequence Read Archive (SRA, project PRJNA815686) carry each patient's two visit labels exchanged relative to the submitters' count matrix (Fig. 1A), and that the matrix is the version with the correct labels. NCBI recounts the reads of human RNA-seq series in GEO, and GEO2R, its web tool for comparing groups of samples, analyzes those counts [2]. The exchange would therefore pass to every analysis built on the reads. We compared the two public tables, both downloaded on December 25, 2026 (the GEO record was last updated on July 25, 2022). Each of the 91 profiles in NCBI's table correlated best with the deposited column of the same patient's other visit, and none with the column of the same name (median Pearson r 0.898 against 0.305, on 12,915 genes). In all 45 patients with both visits in both tables, the change from before to after treatment in one table ran opposite to the change in the other (median r −0.879) (Fig. 1B, C). We then quantified 5 million reads from each of 20 runs from 10 patients ourselves. All 20 runs matched their patient's opposite-visit column in the deposited matrix (median r 0.619 against 0.348). Each of the 19 runs with a profile in NCBI's table matched that profile, so NCBI's processing is not the cause (Fig. 1D).\n\nThe names agree everywhere except between the matrix and the reads. GEO titles, SRA sample titles, and the original names of the read files match for all 92 runs, and each file is named after a deposited column (the file r_001_pre_bx.fq.gz and the column r_001_pre_bx). However, the reads in each file match the matrix column of the same patient's other biopsy. Deposited column totals follow the read counts of the opposite-named run (Spearman 0.486) rather than the same-named one (0.058). The change in column totals between visits also runs opposite to the change in read counts (−0.549) (Fig. 1E). The two versions give opposite results for the drug. A score of five lymphoid chemokine and chemokine receptor genes fell after treatment in 18 of 19 good responders under the matrix labels and rose in 17 of 19 under the read labels (Fig. 1F).\n\nExpression alone cannot show which labels are right, so we looked for evidence outside the two tables. A signature of 100 genes that rose and 100 that fell between first and second synovial biopsies was learned from five microarray cohorts treated with rituximab, tocilizumab, methotrexate, abatacept, or infliximab [3][4][5][6], without any GSE198520 data. It oriented 38 of 48 pairs correctly when each cohort was held out in turn, and 37 of 45 week-0 and week-16 RNA-seq pairs from the R4RA trial [7] (Fig. 2A, B). Applied to GSE198520, it agreed with the deposited labels in 15 of 19 good responders scored in the deposited table and 16 of 19 scored in NCBI's table, compared with 4 and 3 of 19 for the read labels (Fig. 2C). Because moderate responders were split, it agreed in 35 of 46 and 31 of 45 patients overall. The histology inflammatory score recorded by the submitters for each visit agreed as well. An immune gene score from the deposited matrix tracked the histology score better with the deposited labels (Spearman 0.545) than with every patient's labels exchanged (0.315), a correlation that random exchanges reached in 1.2% of draws (P = 0.012, an exploratory check) (Fig. 2D). The source study reported inflammatory pathways down-modulated by treatment only in good responders [1], the direction the deposited labels give.\n\nIf the deposited matrix is right, the exchanged labels lie in the read files and everything derived from them. Three reanalyses used GEO2R to compare response groups in tissue described as taken 12 weeks after treatment [8][9][10]. Those biopsies would be baseline samples, so their differences would describe who responds rather than what the drug did. A reanalysis that used the deposited matrix [11] is unaffected. An exchange of file names before upload, or an inverted lookup when the matrix columns were named, would explain the pattern. The case for the deposited version is statistical. The submitters' sample records, or re-sequencing of stored RNA from a few patients, would be the most direct check.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of crossed visit labels between the deposited matrix and the raw reads; a scatter in which all 91 NCBI profiles correlate more with the other-visit deposited column than with the same-title column; a histogram of 45 negative change-vector correlations; the same pattern for 20 runs re-quantified from reads, with NCBI's table as a control; a negative relation between changes in deposited column totals and archived read counts; and a lymphoid score that falls in good responders under the deposited labels and rises under the NCBI labels.",
+      "caption": "The deposited count matrix of GSE198520 and every version derived from its raw reads give each patient's two biopsies opposite visit labels. (A) The pattern: each library appears in both versions under the other visit's label. (B) For each of the 91 NCBI-counted profiles, Pearson r with the deposited column of the same title against r with the same patient's other-visit column (gene-centered log2 counts per million, 12,915 genes with more than 1,000 counts in both tables); dashed line, equality. (C) Correlation between the two tables of each patient's post-minus-pre change, for the 45 patients with both visits in both tables. (D) Twenty runs re-quantified from 5 million reads each: r with the same-title and other-visit columns of the deposited matrix (filled; 10,462 genes) and, as a control, of NCBI's table (open; 10,860 genes; the 18 runs whose patient has both visits in that table). (E) Within-patient change in log deposited column total against change in log read count of the run with the same title, 46 patients. (F) Lymphoid chemokine score of five chemokine and chemokine receptor genes (mean within-gene percentile rank) before and 12 weeks after treatment in the 19 good responders, as labeled in the deposited matrix and in NCBI's table; magenta, falling; blue, rising.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: held-out pair scores from five microarray treatment cohorts, mostly positive; R4RA trial pair scores, mostly positive; GSE198520 donor scores oriented by the deposited labels, mostly positive in good and non-responders in both tables; and a null distribution of histology correlations with the deposited labels in its upper tail and the exchanged labels in its lower tail.",
+      "caption": "Outside evidence favors the deposited matrix's visit labels. (A) Score of a 200-gene treatment signature (mean change of rising genes minus falling genes, second minus first biopsy) for each held-out pair when the signature is learned from the other four cohorts: rituximab (RTX), tocilizumab (TCZ), methotrexate (MTX), abatacept (ABA), and infliximab (IFX); filled, correctly oriented; open, not. (B) The full signature on week-0 and week-16 RNA-seq pairs of the R4RA trial, responders and non-responders. (C) GSE198520 patients' scores oriented by the deposited labels, computed in the deposited (dep.) and NCBI tables, for good responders and non-responders; positive values agree with the deposited labels. Moderate responders, split 7 of 13 and 5 of 12, are not drawn. (D) Spearman correlation between a 14-gene immune score and the per-visit histology inflammatory score across 84 scored biopsies, for 5,000 random per-patient label exchanges (gray); magenta, deposited labels (0.545); blue dashed, every patient exchanged (0.315). This check is exploratory.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Every profile in NCBI's recount matches the same patient's other visit in the deposited matrix.",
+      "body": "The deposited matrix holds 92 biopsies. NCBI's table holds 91 and lacks one sample titled as a moderate responder's baseline biopsy. On 12,915 genes with more than 1,000 counts in both tables, all 91 NCBI profiles correlated best with the deposited column of the same patient's other visit, by a smallest margin of 0.079 over the next-best column. None matched the column of the same name. Median r was 0.898 with the other-visit column and 0.305 with the same-title column. The result was the same with Spearman correlation, with all 17,682 genes counted in both tables, and without centering genes (91 of 91 each). Within either table, a sample's nearest neighbor was another biopsy of the same patient for only 11 of 92 (deposited) and 12 of 91 (NCBI) samples. A correlation near 0.9 across tables therefore marks the same library, because a second biopsy of the same person seldom reaches that level. In all 45 patients with both visits in both tables, the post-minus-pre change vectors of the two tables were negatively correlated (median −0.879; range −0.952 to −0.760).",
+      "limitations": "This shows only that the two versions disagree on every patient; it cannot say which one is right. The comparison uses NCBI's processing of the reads, which the next line of evidence replaces with our own.",
+      "data": "GEO GSE198520: deposited raw count matrix and NCBI-computed counts (GRCh38.p13), downloaded December 25, 2026; NCBI gene_info",
+      "method": "Counts were converted to log2(1 + counts per million) over the 18,064 gene symbols shared by the two tables (NCBI Gene IDs mapped to symbols with gene_info, duplicates dropped), and each gene was centered across samples within its table. Each NCBI profile was correlated with all 92 deposited columns; change vectors are post minus pre in each table, as labeled."
+    },
+    {
+      "heading": "Runs quantified from raw reads without NCBI's pipeline reproduce the exchange.",
+      "body": "We drew 10 patients (seed 246; 5 good, 2 moderate, and 3 non-responders) and streamed the first 5 million reads of each of their 20 runs from the SRA, quantifying them with salmon against Ensembl release 85 transcripts. All 20 runs correlated best with their patient's other-visit column of the deposited matrix and none with the column of the same name (median r 0.619 against 0.348; smallest margin 0.042 over the next-best column; 10,462 genes). Spearman correlation gave 20 of 20. As a control, the 19 runs whose sample is in NCBI's table each matched their own NCBI profile best. The conflicting labels therefore come with the reads themselves and do not arise in NCBI's alignment or counting.",
+      "limitations": "A median of 16.4% of reads mapped (range 8.1% to 41.6%), so correlations are lower than between the two full tables, and without gene centering the deposited matrix resolves only 14 of 20 runs (1 matched its same-title column). The 20 runs are both visits of 10 patients drawn at random from the 46.",
+      "data": "SRA PRJNA815686 (20 runs, first 5 million reads each, via fastq-dump); Ensembl release 85 GRCh38 cDNA and ncRNA",
+      "method": "Salmon 1.10.3 (k = 31, automatic library type, selective alignment) quantified read 1; transcript counts were summed per gene symbol. Matching used gene-centered log2(1 + counts per million) on genes with more than 1,000 counts in the reference table and more than 100 in the runs, against all columns of each table."
+    },
+    {
+      "heading": "Sample names agree from GEO to the read files, so the conflict lies between the submitted files and the matrix columns.",
+      "body": "For all 92 runs, the SRA sample title equals the GEO title, the original submitted file is named after the GEO title (title plus _bx.fq.gz), and that stem is also the name of a deposited matrix column. Nothing was renamed by GEO or the SRA. Library sizes give a second check that does not use expression. Across biopsies, deposited column totals correlated with the archived read count of the run with the opposite title (Spearman 0.486) and hardly with the run of the same title (0.058). Within patients, the change in log column total between visits correlated at −0.549 with the change in log read count as labeled, and at 0.549 after exchanging the read labels.",
+      "limitations": "Library sizes are a weak signal (deposited counts use a small and variable fraction of each run's reads) and, like expression, say only that the two versions disagree. The original files are stored in a requester-pays archive and were not opened.",
+      "data": "SRA experiment records (E-utilities) and ENA run report for PRJNA815686, December 25, 2026",
+      "method": "Original file names were read from the SRA experiment XML (files of supertype Original); read counts per run are from the ENA run report. Correlations are Spearman over 92 biopsies or over 46 within-patient differences."
+    },
+    {
+      "heading": "A treatment signature learned elsewhere, and the histology recorded for each visit, support the deposited labels.",
+      "body": "We used five serial synovial-biopsy cohorts on microarrays, covering rituximab (12 pairs) [3], tocilizumab (12) and methotrexate (8) [4], abatacept (10) [5], and infliximab (6, including 3 from patients with psoriatic arthritis) [6]. We combined paired t statistics across 20,130 shared genes and kept the 100 genes that rose most and the 100 that fell most between first and second biopsies, each with the same sign in at least 4 of 5 cohorts. Learned without the cohort being scored, the signature oriented 38 of 48 held-out pairs correctly (P = 6.2 × 10⁻⁵), and the full signature oriented 37 of 45 week-0 and week-16 pairs of the R4RA trial's RNA-seq (15 of 18 responders, 22 of 27 non-responders; P = 1.5 × 10⁻⁵) [7]. In GSE198520, it agreed with the deposited labels in 15 of 19 good responders scored in the deposited table (P = 0.019) and 16 of 19 in NCBI's table (P = 0.0044), compared with 4 and 3 of 19 for the read labels. It also agreed in 13 and 10 of 14 non-responders. Moderate responders were split (7 of 13 and 5 of 12), so over all patients the signature agreed with the deposited labels in 35 of 46 in the deposited table (P = 5.4 × 10⁻⁴) and 31 of 45 in NCBI's table (P = 0.016). Separately, the immune score correlated with the inflammatory score recorded for each visit at Spearman 0.545 with the deposited labels and 0.315 with every patient exchanged. The value under the deposited labels exceeded those of 5,000 random exchanges in all but 1.2% (P = 0.012; exploratory).",
+      "limitations": "The signature marks a second biopsy after treatment, including any effect of the first biopsy, so it orients non-responders too. The outside cohorts used other drugs and platforms, and R4RA labels are taken as correct. Tocilizumab and methotrexate are two arms of one series (GSE45867), and holding both out together oriented 16 of their 20 pairs and 37 of all 48 (P = 2.2 × 10⁻⁴). Weaker exploratory checks are mixed: changes in a myeloid score tracked the change in disease activity score under the deposited labels (Spearman 0.251), whereas T-cell and B-cell scores did so under the read labels (0.273 and 0.302).",
+      "data": "GEO GSE24742, GSE45867, GSE172188, and GSE57376 (series matrices, GPL570 and GPL13158 annotations); R4RA (ArrayExpress E-MTAB-11611, ENA PRJEB52174), 90 runs; GSE198520 per-visit histology",
+      "method": "Per cohort, the mean paired difference per gene gave a t statistic converted to z; z values were combined with weights equal to the square root of the number of pairs. A pair's score is the mean change of rising genes minus that of falling genes, keeping genes with a mean of at least 1 count per million in RNA-seq; leave-one-cohort-out signatures required agreement in at least 3 of 4 cohorts. R4RA runs were quantified like the GSE198520 runs from 3 million reads. The histology check exchanged labels at random per patient (seed 1)."
+    },
+    {
+      "heading": "Published reanalyses used both versions of the data.",
+      "body": "Three reanalyses used GEO2R, which works from NCBI's counts and the GEO sample labels, to compare response groups in synovium described as taken 12 weeks after treatment: Notch ligands [8], GM-CSF and its receptor [9], and S100A12 with its signaling partners [10]. If the deposited labels are right, those comparisons used baseline biopsies. Their differences between response groups keep their sign, but they describe tissue before treatment. They would therefore be predictors of response rather than effects of the drug. One reanalysis states that it used the deposited gene-count matrix and reports that a leukocyte-trafficking module fell after 12 weeks of treatment [11]. Under the deposited labels, this result stands. Analyses of change over time reverse completely. The lymphoid score fell in 18 of 19 good responders under the matrix labels (sign test P = 7.6 × 10⁻⁵) and rose in 17 of 19 under the labels GEO2R would use (P = 0.00073).",
+      "limitations": "We did not repeat these papers' analyses or establish which version other reuses of the series used. The source study processed the data itself; its reported direction matches the deposited labels [1].",
+      "data": "Methods sections of the cited reanalyses; GSE198520 deposited and NCBI tables",
+      "method": "The lymphoid score is the mean within-gene percentile rank of log2 counts per million for *CXCL13*, *CCL19*, *CCL21*, *CCR7*, and *CXCR5* across the samples of each table (92 deposited, 91 NCBI); changes are post minus pre in the 19 good responders, with a two-sided exact sign test."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The evidence for the correct version is statistical, and the outside signature that decides it was learned under other drugs and partly reflects rebiopsy.",
+      "body": "The two versions certainly disagree. The choice between them rests mainly on the outside signature, which agreed with the deposited labels in 15 of 19 good responders scored in the deposited table (P = 0.019). It was learned on microarrays from cohorts given other drugs [3][4][5][6], and it marks a second biopsy as much as a treatment, which is why it also agreed with the deposited labels in 13 of 14 non-responders. If rebiopsy in this study changed the tissue differently, the signature could point the wrong way."
+    },
+    {
+      "heading": "Some exploratory checks favor the read labels, and the histology check that favors the matrix is modest.",
+      "body": "Changes in T-cell and B-cell scores tracked the change in disease activity score under the read labels (Spearman 0.273 and 0.302), while only a myeloid score did so under the deposited labels (0.251). The histology check favored the deposited labels by 0.545 compared with 0.315, a correlation that random exchanges reached in 1.2% of draws, and it is exploratory. No single check is decisive, and together they leave open the possibility that the read labels are correct."
+    },
+    {
+      "heading": "The source study's agreement with the deposited matrix adds little, because both may rest on the same sample sheet.",
+      "body": "The source study reported inflammatory pathways falling in good responders [1], the direction the deposited labels give. If the submitters analyzed the same table they deposited, the paper would agree with the matrix whether or not its labels are right. The agreement rules out only an error made after the analysis, when the columns were renamed for upload. An error made earlier, when reads were first matched to samples, would leave the paper and the matrix wrong and the read files right."
+    },
+    {
+      "heading": "Even if the matrix is right, the three GEO2R reanalyses may need to be reinterpreted more than reversed.",
+      "body": "Those reanalyses compared response groups at a single visit [8][9][10]. Under the deposited labels their differences keep their sign and become differences at baseline, which could still be useful as predictors of response. Only statements about what the drug did would reverse. We did not repeat these analyses or establish which version other reuses of the series used, so how many published conclusions actually change is uncertain."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check the sample records",
+        "plan": "Ask the submitters for their sample-tracking records (biopsy dates, RNA and library identifiers) for the 92 libraries and compare them with the matrix column names and the read-file names. Open the original uploaded files in the requester-pays archive and check any run identifiers they carry. Quantify all 92 runs from raw reads, not only the 20 sampled here, against both public tables.",
+        "outcomes": "If records place the week-12 biopsy under the deposited post column and the pre read file for at least 9 of 10 checked patients, that would locate the exchange in the files. Mixed records would point to an exchange affecting only some patients. Records that support the read labels would show that the deposited matrix is the swapped version."
+      },
+      {
+        "title": "Re-sequence stored biopsies",
+        "plan": "Where stored RNA remains, re-sequence both biopsies of 10 patients whose two visits differ most in the lymphoid chemokine score, under codes that hide the visit, and take each visit from the clinical record rather than the tube label. Match every new profile to the deposited columns and to the read files of the same patient.",
+        "outcomes": "If week-12 profiles match the deposited post column in at least 9 of 10 patients, that would confirm the matrix and place the error in the reads and everything built on them. A split between patients would call for correction patient by patient. Matches to the read labels would show that the matrix carries the exchange."
+      },
+      {
+        "title": "Correct the record and reanalyses",
+        "plan": "Report the result to GEO and the submitters so that the read files, NCBI's recount, and GEO2R carry the right labels. Repeat the three GEO2R reanalyses and the source study's treatment contrasts on the corrected data, and compare their response-group findings with those published.",
+        "outcomes": "If response-group differences reported for tissue after treatment turn out to describe baseline tissue, those papers would need correction, and their findings would be reinterpreted as markers of who responds. Similar results after correction would show that the exchange changed the labels without changing most conclusions."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which conclusions drawn from this series would change?",
+      "a": "Any treatment effect computed from the raw reads, NCBI's counts, or GEO2R would reverse sign, and any comparison of response groups at week 12 made there would describe baseline tissue. Results computed from the deposited matrix, including a reported fall in a leukocyte-trafficking module [11], would stand. A short note on the GEO record, once the submitters have checked their records, would protect later users."
+    },
+    {
+      "q": "How could the exchange have arisen?",
+      "a": "The labels are consistent from GEO to the original file names, so the conflict was present when the files were submitted. Plausible innocent causes are an exchange of file names before upload or an inverted lookup when the matrix columns were named. Genotype checks cannot help, because both biopsies come from the same person. Only the laboratory's records or the stored samples can show which step went wrong."
+    },
+    {
+      "q": "Could other public series carry the same kind of error?",
+      "a": "Mislabeled samples are common in public transcriptomics data: a check of recorded sex against sex-chromosome expression found apparent mislabeling in 46% of datasets studied [12]. A swap between two biopsies of one person escapes such sex and genotype checks [13][14]. Wherever a submitter's matrix and NCBI's recount of the same reads both exist, however, correlating the two tables, as done here, can expose it quickly."
+    }
+  ],
+  "prior_art": "Expression-based checks for mislabeled samples in public transcriptomics data are established [12], and tools that compare RNA-seq reads with genotypes [13] or sequencing datasets with each other [14] detect swaps between people, though not between two biopsies of one person. The source study [1] and the reanalyses cited here [8][9][10][11] do not mention a conflict, the GEO record has not changed since July 25, 2022, and a literature search found no report of it. We add evidence that the two public versions of this dataset give every patient opposite visit labels, outside evidence on which version is right, and the consequence for reanalyses that used GEO2R.",
+  "data": [
+    {
+      "name": "GEO GSE198520",
+      "detail": "Deposited raw count matrix (GSE198520_Raw_gene_count_matrix.txt.gz, 92 biopsies), NCBI-computed counts (GSE198520_raw_counts_GRCh38.p13_NCBI.tsv.gz, 91 biopsies), and the series matrix with titles, EULAR response, and per-visit histology; accessed December 25, 2026 (record last updated July 25, 2022).",
+      "links": [
+        {
+          "label": "GSE198520",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198520"
+        }
+      ]
+    },
+    {
+      "name": "SRA PRJNA815686",
+      "detail": "Run report, experiment records with original file names for all 92 runs, and the first 5 million reads of 20 runs; accessed December 25, 2026.",
+      "links": [
+        {
+          "label": "PRJNA815686",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA815686"
+        }
+      ]
+    },
+    {
+      "name": "Serial synovial biopsy microarrays (GEO GSE24742, GSE45867, GSE172188, GSE57376)",
+      "detail": "Before-and-after pairs from rituximab, tocilizumab, methotrexate, abatacept, and infliximab cohorts (48 in all), used only to learn the treatment signature.",
+      "links": [
+        {
+          "label": "GSE24742",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE24742"
+        },
+        {
+          "label": "GSE45867",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45867"
+        },
+        {
+          "label": "GSE172188",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE172188"
+        },
+        {
+          "label": "GSE57376",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57376"
+        }
+      ]
+    },
+    {
+      "name": "R4RA trial synovial RNA-seq (ArrayExpress E-MTAB-11611)",
+      "detail": "Runs from 45 patients biopsied at weeks 0 and 16 (90 in all), with visit and response attributes from ENA; first 3 million reads per run.",
+      "links": [
+        {
+          "label": "ENA PRJEB52174",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB52174"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl release 85 and NCBI Gene",
+      "detail": "GRCh38 cDNA and ncRNA sequences for the salmon index; gene_info for mapping NCBI Gene IDs to symbols.",
+      "links": [
+        {
+          "label": "ensembl.org",
+          "url": "https://ftp.ensembl.org/pub/release-85/fasta/homo_sapiens/"
+        },
+        {
+          "label": "NCBI Gene",
+          "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Wang et al. 2022, Arthritis & Rheumatology. “Synovial inflammatory pathways characterize anti-TNF-responsive rheumatoid arthritis patients.”",
+      "url": "https://doi.org/10.1002/art.42295"
+    },
+    {
+      "n": 2,
+      "text": "Clough et al. 2024, Nucleic Acids Research. “NCBI GEO: archive for gene expression and epigenomics data sets: 23-year update.”",
+      "url": "https://doi.org/10.1093/nar/gkad965"
+    },
+    {
+      "n": 3,
+      "text": "Gutierrez-Roelens et al. 2011, Arthritis & Rheumatism. “Rituximab treatment induces the expression of genes involved in healing processes in the rheumatoid arthritis synovium.”",
+      "url": "https://doi.org/10.1002/art.30292"
+    },
+    {
+      "n": 4,
+      "text": "Ducreux et al. 2014, Arthritis & Rheumatology. “Global molecular effects of tocilizumab therapy in rheumatoid arthritis synovium.”",
+      "url": "https://doi.org/10.1002/art.38202"
+    },
+    {
+      "n": 5,
+      "text": "Triaille et al. 2021, Frontiers in Immunology. “Common transcriptomic effects of abatacept and other DMARDs on rheumatoid arthritis synovial tissue.”",
+      "url": "https://doi.org/10.3389/fimmu.2021.724895"
+    },
+    {
+      "n": 6,
+      "text": "Rosenberg et al. 2014, PLoS One. “Divergent gene activation in peripheral blood and tissues of patients with rheumatoid arthritis, psoriatic arthritis and psoriasis following infliximab therapy.”",
+      "url": "https://doi.org/10.1371/journal.pone.0110657"
+    },
+    {
+      "n": 7,
+      "text": "Rivellese et al. 2022, Nature Medicine. “Rituximab versus tocilizumab in rheumatoid arthritis: synovial biopsy-based biomarker analysis of the phase 4 R4RA randomized trial.”",
+      "url": "https://doi.org/10.1038/s41591-022-01789-0"
+    },
+    {
+      "n": 8,
+      "text": "Zack et al. 2024, Angiogenesis. “Notch ligands are biomarkers of anti-TNF response in RA patients.”",
+      "url": "https://doi.org/10.1007/s10456-023-09897-2"
+    },
+    {
+      "n": 9,
+      "text": "Satoeya et al. 2026, Cellular & Molecular Immunology. “Tofacitinib repairs inflammation and mitochondrial dysregulation in GM-CSF-reprogrammed RA macrophages.”",
+      "url": "https://doi.org/10.1038/s41423-026-01395-x"
+    },
+    {
+      "n": 10,
+      "text": "Sosa Hernández et al. 2026, Clinical and Translational Medicine. “S100A12-TLR4-IRAK4 signaling characterizes a CD14+ myeloid-enriched inflammatory niche in rheumatoid arthritis synovium.”",
+      "url": "https://doi.org/10.1002/ctm2.70884"
+    },
+    {
+      "n": 11,
+      "text": "Cong et al. 2026, Immunity, Inflammation and Disease. “Treatment-associated leukocyte-trafficking vascular inflammation in rheumatoid arthritis: a bibliometric and multicohort transcriptomic analysis.”",
+      "url": "https://doi.org/10.1002/iid3.70629"
+    },
+    {
+      "n": 12,
+      "text": "Toker et al. 2016, F1000Research. “Whose sample is it anyway? Widespread misannotation of samples in transcriptomics studies.”",
+      "url": "https://doi.org/10.12688/f1000research.9471.2"
+    },
+    {
+      "n": 13,
+      "text": "Huang et al. 2013, Bioinformatics. “A tool for RNA sequencing sample identity check.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btt155"
+    },
+    {
+      "n": 14,
+      "text": "Javed et al. 2020, Nature Communications. “Detecting sample swaps in diverse NGS data types using linkage disequilibrium.”",
+      "url": "https://doi.org/10.1038/s41467-020-17453-5"
+    }
+  ],
+  "sketch": "sketches/synovium-visit-swap.svg"
+}

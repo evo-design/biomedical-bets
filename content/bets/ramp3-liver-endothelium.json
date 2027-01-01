@@ -1,0 +1,141 @@
+{
+  "slug": "ramp3-liver-endothelium",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cardiovascular",
+  "modality": "Gene function",
+  "topics": ["Species differences", "Adrenomedullin receptors", "Liver endothelium"],
+
+  "title": "Human livers may carry over 20 times the *RAMP3* RNA of rodent livers, mostly in sinusoidal endothelial cells",
+  "short": "RAMP3 in human liver vessels",
+  "card": "Human and macaque livers may carry 25 to 127 times more RNA for RAMP3, an adrenomedullin receptor subunit, than rodent livers, mostly in vessel-lining cells. Rodent liver studies may miss this receptor.",
+
+  "significance": "Human livers may carry over 20 times as much RNA for the receptor subunit RAMP3 as mouse and rat livers, and most of it comes from the sinusoidal endothelial cells that line the liver's capillaries. RAMP3 joins the receptor CALCRL to form the AM2 receptor for adrenomedullin, a peptide hormone that acts on blood vessels. Mouse sinusoidal endothelial cells carry as much CALCRL as human ones but about 47 times more RAMP2 than RAMP3, so they may form mostly the related AM1 receptor instead. The same cell type thus appears to pair one receptor with different partners in the two species, and studies of adrenomedullin signaling in rodent livers could miss a receptor that human liver vessels may carry.",
+
+  "summary": "We propose that adult human and macaque livers carry far more *RAMP3* RNA than mouse and rat livers, 25 to 127 times more in ten comparisons across four datasets, and that in human livers it comes mostly from liver sinusoidal endothelial cells. Receptor activity-modifying proteins (RAMPs) pair with the calcitonin receptor-like receptor (CALCRL): with RAMP2 it forms the AM1 receptor for adrenomedullin, and with RAMP3 the AM2 receptor [1][2]. *RAMP3* is a known marker of human liver sinusoidal endothelial cells [3][4], and a comparison of human, mouse lemur, and mouse lungs found high endothelial *RAMP3* only in humans [5][6]. A review of earlier expression surveys noted a species difference in basal *RAMP3*, which is highest in human lung, thyroid, and heart but high in mice only in female reproductive tissues. The review did not discuss the liver [7]. No study had reported how large the difference is in the liver or which cells carry it.\n\nIn an atlas of organ development in six mammals [8], adult liver *RAMP3* was 15.7 and 12.8 RPKM in human and macaque after rescaling across species, compared with 0.17 in mouse and 0.14 in rat, a 92-fold gap between human and mouse (Fig. 1A). GTEx livers [9] carried 25 times the TPM of Tabula Muris Senis mouse livers [10] (47 times after rescaling), and rat BodyMap livers [11] carried almost none. In the survey of Brawand et al. [12], human and macaque livers carried 14 and 7 FPKM, compared with 0.2 in mouse. In the survey of Merkin et al. [13], as reprocessed by Bgee [14], macaque livers carried 62 and 127 times the mouse and rat levels (Fig. 1B). Across GTEx livers, *RAMP3* rose with the sinusoidal endothelial marker *CLEC4G* (Spearman rho 0.84) and barely with the hepatocyte marker *ALB* (0.15) (Fig. 1C). In Tabula Sapiens [15], liver sinusoidal endothelial cells had 3.85 *RAMP3* counts per 10,000 (CP10K), 26 times the next cell type (Fig. 1D). Two other human liver atlases [16][17] also found high levels in liver endothelial cells. In one of them, portal endothelial cells carried as much per cell as sinusoidal ones, but sinusoidal cells outnumbered them about 4 to 1 [16]. In Tabula Muris Senis single-cell data from adult mice [18], sinusoidal endothelial cells had 0.20 and 0.18 CP10K, 19 and 22 times less than in Tabula Sapiens. They carried as much *CALCRL* as the human cells and about 47 times more *RAMP2* than *RAMP3* (Fig. 1E).\n\nThe difference is much smaller in the heart. It is 4 to 19 times between human and mouse in three datasets and absent between macaque and mouse in the Merkin survey, and mouse cardiac *Ramp3* has measurable functions [19][20]. No one has tested whether the liver difference changes how liver vessels respond. It may not, because adrenomedullin activates both AM1 and AM2 receptors [2] and bulk *CALCRL* was higher in mouse than human liver. If the difference holds for the protein, studies of adrenomedullin or RAMP3 in rodent livers examine a receptor mix that human livers may not have. Mapping *RAMP3*, *RAMP2*, and *CALCRL* in sinusoidal endothelial cells of human, macaque, mouse, and rat liver sections would be the most direct test.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: adult liver RAMP3 in five mammals, high in human and macaque, intermediate in opossum, and low in rat and mouse; fold differences between primate and rodent livers in ten comparisons, all above twentyfold, with much smaller differences for the heart; RAMP3 against the sinusoidal endothelial marker CLEC4G across GTEx livers; human liver cell types ranked by RAMP3, with sinusoidal endothelial cells far above the rest; RAMP3, RAMP2, and CALCRL in human liver endothelial cells and mouse sinusoidal endothelial cells; and RAMP3 across liver development.",
+      "caption": "Adult primate livers carry far more *RAMP3* RNA than mouse and rat livers, and in human livers it comes mostly from sinusoidal endothelial cells. (A) Adult liver *RAMP3* in the organ development atlas, in RPKM rescaled so that 6,534 one-to-one orthologs expressed in every adult liver sample have the same median across species; dots are samples (human 7, macaque 12, opossum 7, rat 8, mouse 4), lines are medians, and values below 0.01 are drawn at 0.01. Rabbit is not shown because its *RAMP3* has no one-to-one ortholog in the annotation used. (B) Ratio of the primate median to the rodent median in ten liver comparisons from four datasets (magenta, mouse; peach, rat), and four heart comparisons with mouse (gray; human against mouse except Merkin, macaque against mouse); Atlas is the organ development atlas, and the dashed line marks tenfold. GTEx livers (226 samples) are compared with Tabula Muris Senis livers (TMS, 49 mice aged 3 months or more), in TPM and after rescaling each sample over a common set of one-to-one genes. (C) *RAMP3* against *CLEC4G* in 226 GTEx livers, with Spearman correlations; 0.1 TPM is added to each value for the log axes. (D) Mean *RAMP3* counts per 10,000 (CP10K) in the ten highest liver cell types with at least 30 cells in Tabula Sapiens. (E) *RAMP3*, *RAMP2*, and *CALCRL* in human liver endothelial cells (Tabula Sapiens, 421 sinusoidal cells; Andrews et al., 2,044 pericentral sinusoidal cells; Guilliams et al., 927 endothelial cells not divided into subtypes) and mouse sinusoidal endothelial cells from mice aged 3 months or more (TMS plate-based, 617 cells; droplet, 155 cells). (F) Median liver *RAMP3* in raw RPKM at each sampled stage of human, macaque, rat, and mouse (colors as in A; opossum not shown), with stages counted from birth (dashed line), so the axis is in sampled stages, not time; dots are adult stages; values below 0.01 are drawn at 0.01."
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "In an atlas of organ development, adult human and macaque livers carry 75 to 110 times the *RAMP3* of mouse and rat livers.",
+      "body": "Cardoso-Moreira et al. sequenced the organs of seven species from early development to adulthood [8]. After rescaling every adult liver sample so that 6,534 one-to-one orthologs expressed above 1 RPKM in all human, macaque, mouse, and rat samples have the same median, *RAMP3* was 15.7 RPKM in human (7 samples), 12.8 in macaque (12), 1.6 in opossum (7), 0.17 in mouse (4), and 0.14 in rat (8) (Fig. 1A). Human livers carried 92 and 110 times the mouse and rat levels, and macaque livers 75 and 90 times. The endothelial marker *CDH5* was not lower in rodent than in human livers (4.7 RPKM in human against 11.2 in mouse and 10.0 in rat). Relative to endothelial content, the human gap was therefore larger still, 220 and 234-fold compared with mouse and rat, while the macaque gap, 69 and 73-fold, was about the same.",
+      "limitations": "Rescaling assumes that most expressed genes do not differ between species, and the mouse value rests on four samples. Rabbit could not be scored because its *RAMP3* has no one-to-one ortholog in the annotation used.",
+      "data": "Cardoso-Moreira et al. 2019 RPKM tables (ArrayExpress E-MTAB-6814, 6813, 6798, 6811, 6833); Ensembl 75 one-to-one orthologs.",
+      "method": "Adult stages were teenager and older (human), 3 years and older (macaque), the two oldest stages (opossum), postnatal day 63 (mouse), and days 42 and 112 (rat). Each sample was scaled to the mean of the species medians of its normalization genes, and medians were taken over samples."
+    },
+    {
+      "heading": "Three independent datasets put primate liver *RAMP3* 25 to 127 times above rodent livers.",
+      "body": "GTEx livers had a median of 6.90 TPM of *RAMP3* [9], compared with 0.28 in Tabula Muris Senis bulk livers [10]. This is a 25-fold gap, or 47-fold after rescaling every sample over a common set of one-to-one genes (21.6 against 0.46 per million). Rat BodyMap livers [11] carried 0.011 per million on the same scale, almost none. Relative to *CDH5* within each sample, human livers carried 46 times the mouse ratio. In the survey of Brawand et al. [12], as processed by Expression Atlas [21], human and macaque livers had 14 and 7 FPKM, compared with 0.2 in mouse. In the survey of Merkin et al. [13], as processed by Bgee [14], macaque livers had 8.3 TPM, compared with 0.13 in mouse and 0.065 in rat. Cow livers in the same survey had 29.7 TPM.",
+      "limitations": "Cross-dataset comparisons mix laboratories, library methods, and annotations, and some rodent groups are small (two or three animals per species and organ in the Merkin survey). The near-zero rat BodyMap value may partly reflect its gene annotation, so we do not express it as a fold difference.",
+      "data": "GTEx v8 gene TPM; Tabula Muris Senis bulk counts (GEO GSE132040) with GENCODE vM19; rat BodyMap FPKM (GEO GSE53960); Expression Atlas E-GEOD-30352; Bgee 16.0 (GSE41637); MGI and Ensembl 116 orthologs.",
+      "method": "Mouse TPM used union-of-exon gene lengths excluding retained-intron and readthrough transcripts, over protein-coding, long intergenic noncoding, and antisense genes. Rescaled values set each sample's total over 11,131 human-mouse one-to-one genes (with rat matched by symbol) to one million. Folds are ratios of medians. The ratio to *CDH5* is the median over samples of (*RAMP3* + 0.1)/(*CDH5* + 0.1) in TPM."
+    },
+    {
+      "heading": "In human livers, *RAMP3* comes from endothelial cells, mostly sinusoidal ones, in three single-cell atlases and tracks sinusoidal markers in bulk.",
+      "body": "Across 226 GTEx livers, *RAMP3* correlated with the sinusoidal endothelial markers *CLEC4G* (Spearman rho 0.84) and *STAB2* (0.75) and with *CDH5* (0.80), but barely with *ALB* (0.15) (Fig. 1C). In Tabula Sapiens [15], 421 liver sinusoidal endothelial cells had 3.85 CP10K, 26 times the next cell type with at least 30 cells, and 71% of them carried at least one count. Hepatocytes had 0.010 (Fig. 1D). In the atlas of Andrews et al. [16], pericentral sinusoidal endothelial cells had 6.16 CP10K and their nuclei 5.25. Portal endothelial cells, that atlas's only other endothelial class, had as much (6.11 in cells and 4.50 in nuclei), but sinusoidal cells and nuclei outnumbered them 4.1 to 1. In the atlas of Guilliams et al. [17], liver endothelial cells had 7.73 CP10K and their nuclei 2.37.",
+      "limitations": "Only Tabula Sapiens shows sinusoidal cells far above other liver endothelium. Its liver comes from two donors, and the other endothelial cells come from one. Those cells also carry little *CDH5* or *RAMP2*, so their endothelial identity is uncertain. Portal endothelium matched sinusoidal cells in the Andrews et al. atlas, the Guilliams et al. endothelial cells are not divided into subtypes, and the fraction of cells with any count ranged from 35% to 80% across atlases and capture methods.",
+      "data": "GTEx v8 liver; CELLxGENE Discover datasets 53d208b0 (Tabula Sapiens), ddb22b3d (Andrews et al. 2022), and e84f2780 (Guilliams et al. 2022), raw counts.",
+      "method": "CP10K is each cell's *RAMP3* count divided by its total count times 10,000, averaged over the cells of a type; cell types are the authors' annotations, and cells and nuclei are summarized separately."
+    },
+    {
+      "heading": "Mouse sinusoidal endothelial cells carry as much *CALCRL* as human ones but pair it mostly with *RAMP2*.",
+      "body": "In Tabula Muris Senis single-cell data from mice aged 3 months or more [18], liver sinusoidal endothelial cells had 0.20 CP10K of *RAMP3* in plate-based data (617 cells) and 0.18 in droplet data (155 cells), 19 and 22 times less than in Tabula Sapiens, with 4.7% and 9.0% of cells carrying any count. Their *CALCRL* (4.93 and 4.21 CP10K) matched the human cells (4.62). Their *RAMP2* was about 47 times their *RAMP3*. In whole human liver endothelial cells, by contrast, *RAMP2* ranged from 0.17 to 0.85 times *RAMP3* across the three atlases, and nuclei carried less *RAMP2* still (Fig. 1E).",
+      "limitations": "Human and mouse cells come from different laboratories and capture methods, and the single-cell gap (19 to 22-fold) is smaller than the bulk gap. RNA ratios need not translate into receptor ratios at the cell surface.",
+      "data": "CELLxGENE Discover datasets 4546e757 (Tabula Muris Senis liver, plate-based) and 6202a243 (droplet), raw counts.",
+      "method": "As for the human atlases; mouse cell types are the Tabula Muris Senis annotations. Only mice aged 3 months or more are used, as in the bulk comparison, which leaves out the juvenile mice of the droplet data."
+    },
+    {
+      "heading": "Rat livers make *RAMP3* before birth and lose it afterward, while human and macaque livers make more after birth.",
+      "body": "In the development atlas [8], rat liver *RAMP3* reached 10.6 RPKM at embryonic day 14 and fell to 0.14 to 0.27 from two weeks after birth onward. Mouse livers stayed at or below 1.04 RPKM at every stage, below human and macaque livers in the last prenatal stages sampled. Human livers carried at most 6.0 RPKM before birth and 15.6 in a toddler, and macaque livers peaked at 29.6 RPKM five months after birth (Fig. 1F). The gap with rat livers therefore opens after birth, when rat livers lose *RAMP3* and primate livers gain more, while mouse livers carry little at every stage.",
+      "limitations": "Several human and macaque stages rest on one or two samples, and fetal livers are dominated by blood-forming cells, which changes cell composition.",
+      "data": "Cardoso-Moreira et al. 2019 RPKM tables.",
+      "method": "Raw RPKM medians per sampled stage; stages are aligned at birth (newborn in human, day 0 in the other species)."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Adrenomedullin acts through both RAMP2 and RAMP3 receptors, so the shift may change liver vessel responses little",
+      "body": "CALCRL paired with RAMP2 forms the AM1 receptor and with RAMP3 the AM2 receptor, and adrenomedullin activates both [2]. Mouse sinusoidal endothelial cells carry ample *RAMP2* and *CALCRL*, so they likely respond to adrenomedullin. In bulk, *CALCRL* was 7 times higher in mouse than human liver (10.2 against 1.45 TPM), so *RAMP3* alone cannot predict receptor numbers. *CALCR*, which RAMP3 would need to form an amylin receptor, was absent from human liver (median 0 TPM)."
+    },
+    {
+      "heading": "The species difference is much smaller in the heart, where mouse *Ramp3* has measurable functions",
+      "body": "Between human and mouse, heart *RAMP3* differed 13-fold in the development atlas, 18.5-fold in the Brawand survey, and only 4-fold between GTEx and Tabula Muris Senis in TPM. Between macaque and mouse in the Merkin survey, it differed 1.1-fold (Fig. 1B). Compared with rat, heart gaps were larger, 24 and 32 times in the development atlas and 12 times in the Merkin survey, but in each of the ten matched comparisons the liver gap was larger still. Lower basal *RAMP3* in mouse tissues had been noted before [7]. Mice lacking *Ramp3* develop worse heart failure under cardiac stress [19][20]. The deficit is therefore larger in the liver than in the heart, and the liver result should not be generalized to rodent endothelium as a whole."
+    },
+    {
+      "heading": "The human single-cell evidence rests on few donors and uneven capture methods, and one atlas finds as much *RAMP3* in portal endothelium",
+      "body": "The Tabula Sapiens liver has 421 sinusoidal endothelial cells from two donors. Only this atlas shows them far above other liver endothelium, and its other annotated endothelial cells also carry little of the endothelial markers *CDH5* and *RAMP2*. In the Andrews et al. atlas, portal endothelial cells carried as much *RAMP3* per cell as sinusoidal ones (6.11 against 6.16 CP10K) [16], and the Guilliams et al. endothelial cells are not divided into subtypes. Detection ranged from 35% to 80% of cells. Human and mouse cells were captured in different laboratories, and the cell-level gap of 19 to 22 times is smaller than the bulk gap, so part of the bulk difference may reflect cell composition or capture."
+    },
+    {
+      "heading": "All of the evidence comes from RNA, and it is unresolved which lineage changed",
+      "body": "No RAMP3 protein was measured in any species. Cow livers carried 29.7 TPM, more than macaque, while opossum livers carried 1.6 rescaled RPKM, so it is unclear whether rodents lost sinusoidal *RAMP3* or other mammals gained it, and other laboratory species may differ from both."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {"title": "Map RAMP3 in liver sections",
+       "plan": "Use in situ hybridization for *RAMP3*, *RAMP2*, and *CALCRL* together with the sinusoidal markers *CLEC4G* and *STAB2* on adult human, macaque, mouse, and rat liver sections, and stain RAMP3 protein with an antibody validated on knockout tissue.",
+       "outcomes": "*RAMP3* in most primate sinusoidal endothelial cells and few rodent ones would confirm the claim in tissue. *RAMP3* confined to a small endothelial subset would narrow it, and similar levels in all species would point to a technical cause of the bulk gap."},
+      {"title": "Compare receptor pharmacology in freshly isolated cells",
+       "plan": "Measure cAMP responses of freshly isolated human and mouse sinusoidal endothelial cells to adrenomedullin, adrenomedullin 2, and CGRP, with and without *RAMP3* knockdown in the human cells.",
+       "outcomes": "AM2-type responses in human cells that disappear with *RAMP3* knockdown and are absent in mouse cells would show a functional difference. Matching responses in both species would mean the RNA difference has little effect on signaling."},
+      {"title": "Test the consequence in mouse liver",
+       "plan": "Express *Ramp3* in mouse sinusoidal endothelial cells with an endothelium-targeted vector, then compare liver blood flow and endothelial responses to adrenomedullin and adrenomedullin 2, and outcomes in a liver injury model, with those of control mice.",
+       "outcomes": "Changed responses or injury outcomes would show that rodent livers lack a relevant receptor. No change would suggest the difference matters little for liver physiology."}
+    ]
+  },
+
+  "followups": [
+    {"q": "Why do rat livers switch *RAMP3* off after birth?",
+     "a": "Rat fetal livers carried 10.6 RPKM at embryonic day 14 and adult livers 0.14 to 0.27, while human and macaque livers gained *RAMP3* after birth. Comparing the regulatory regions of *RAMP3* in sinusoidal endothelial cells across species could show what silences it in rodents."},
+    {"q": "Does the same difference appear in other organs?",
+     "a": "In the lung, high endothelial *RAMP3* was found in humans but not in mouse or mouse lemur [5][6]. In the heart, the gap was smaller and absent between macaque and mouse in one survey, so the pattern varies by organ."},
+    {"q": "Are rodents unusual among mammals?",
+     "a": "Possibly. Cow livers carried 29.7 TPM of *RAMP3* in the Merkin survey, above macaque, while opossum livers were low. Liver data from more species, such as pig, dog, and rabbit with improved annotation, would show whether rodents or primates are the exception."}
+  ],
+
+  "prior_art": "*RAMP3* is a known marker of human liver sinusoidal endothelial cells. It was among the top genes of central venous sinusoidal cells, and also of non-sinusoidal endothelial cells, in a human liver atlas [3] and was reported as a marker in a study that generated sinusoidal endothelial cells from stem cells [4]. Human-specific endothelial *RAMP3* has been reported in the lung [5][6], and a review noted lower basal *RAMP3* in mice than humans in the heart and other tissues [7]. None of these compared the liver across species. We add the liver gap in four bulk datasets and three human single-cell atlases, its source mainly in sinusoidal endothelial cells, the dominance of *RAMP2* in mouse sinusoidal endothelial cells, and the loss of *RAMP3* from rat livers after birth.",
+
+  "data": [
+    {"name": "Cardoso-Moreira et al. 2019 organ development RNA-seq", "detail": "RPKM tables for human, rhesus macaque, opossum, mouse, and rat livers and hearts across development; Ensembl 75 one-to-one orthologs.", "links": [{"label": "ArrayExpress E-MTAB-6814", "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6814"}]},
+    {"name": "GTEx v8", "detail": "Gene TPM of 226 liver and 432 left ventricle samples.", "links": [{"label": "gtexportal.org", "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"}]},
+    {"name": "Tabula Muris Senis bulk RNA-seq (GEO GSE132040)", "detail": "Gene counts of 49 livers and 48 hearts from mice aged 3 months or more, with GENCODE vM19 gene models.", "links": [{"label": "GSE132040", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"}]},
+    {"name": "Rat BodyMap (GEO GSE53960)", "detail": "FPKM of 24 livers and 24 hearts from rats aged 6 weeks or more.", "links": [{"label": "GSE53960", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53960"}]},
+    {"name": "Brawand et al. 2011 and Merkin et al. 2012", "detail": "Liver and heart FPKM from Expression Atlas (E-GEOD-30352) and TPM from Bgee 16.0 (GSE41637, including cow), read with Ensembl 116 orthologs.", "links": [{"label": "Expression Atlas files (E-GEOD-30352)", "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-30352/"}, {"label": "GSE30352", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30352"}, {"label": "Bgee", "url": "https://www.bgee.org/"}]},
+    {"name": "CELLxGENE Discover", "detail": "Raw counts of Tabula Sapiens (53d208b0, liver cells), the human liver atlases of Andrews et al. (ddb22b3d) and Guilliams et al. (e84f2780), and the Tabula Muris Senis liver (4546e757, plate-based; 6202a243, droplet; mice aged 3 months or more).", "links": [{"label": "cellxgene.cziscience.com", "url": "https://cellxgene.cziscience.com/"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "McLatchie et al. 1998, Nature. “RAMPs regulate the transport and ligand specificity of the calcitonin-receptor-like receptor.”", "url": "https://doi.org/10.1038/30666"},
+    {"n": 2, "text": "Hay et al. 2018, British Journal of Pharmacology. “Update on the pharmacology of calcitonin/CGRP family of peptides: IUPHAR Review 25.”", "url": "https://doi.org/10.1111/bph.14075"},
+    {"n": 3, "text": "MacParland et al. 2018, Nature Communications. “Single cell RNA sequencing of human liver reveals distinct intrahepatic macrophage populations.”", "url": "https://doi.org/10.1038/s41467-018-06318-7"},
+    {"n": 4, "text": "Tian et al. 2024, Scientific Reports. “A novel efficient strategy to generate liver sinusoidal endothelial cells from human pluripotent stem cells.”", "url": "https://doi.org/10.1038/s41598-024-64195-1"},
+    {"n": 5, "text": "Liu et al. 2024, Nature Communications. “An organism-wide atlas of hormonal signaling based on the mouse lemur single-cell transcriptome.”", "url": "https://doi.org/10.1038/s41467-024-46070-9"},
+    {"n": 6, "text": "Ezran et al. 2025, Nature. “Mouse lemur cell atlas informs primate genes, physiology and disease.”", "url": "https://doi.org/10.1038/s41586-025-09114-8"},
+    {"n": 7, "text": "Gibbons et al. 2007, Molecular Endocrinology. “Receptor activity-modifying proteins: RAMPing up adrenomedullin signaling.”", "url": "https://doi.org/10.1210/me.2006-0156"},
+    {"n": 8, "text": "Cardoso-Moreira et al. 2019, Nature. “Gene expression across mammalian organ development.”", "url": "https://doi.org/10.1038/s41586-019-1338-5"},
+    {"n": 9, "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”", "url": "https://doi.org/10.1126/science.aaz1776"},
+    {"n": 10, "text": "Schaum et al. 2020, Nature. “Ageing hallmarks exhibit organ-specific temporal signatures.”", "url": "https://doi.org/10.1038/s41586-020-2499-y"},
+    {"n": 11, "text": "Yu et al. 2014, Nature Communications. “A rat RNA-Seq transcriptomic BodyMap across 11 organs and 4 developmental stages.”", "url": "https://doi.org/10.1038/ncomms4230"},
+    {"n": 12, "text": "Brawand et al. 2011, Nature. “The evolution of gene expression levels in mammalian organs.”", "url": "https://doi.org/10.1038/nature10532"},
+    {"n": 13, "text": "Merkin et al. 2012, Science. “Evolutionary dynamics of gene and isoform regulation in mammalian tissues.”", "url": "https://doi.org/10.1126/science.1228186"},
+    {"n": 14, "text": "Bastian et al. 2021, Nucleic Acids Research. “The Bgee suite: integrated curated expression atlas and comparative transcriptomics in animals.”", "url": "https://doi.org/10.1093/nar/gkaa793"},
+    {"n": 15, "text": "Tabula Sapiens Consortium 2022, Science. “The Tabula Sapiens: a multiple-organ, single-cell transcriptomic atlas of humans.”", "url": "https://doi.org/10.1126/science.abl4896"},
+    {"n": 16, "text": "Andrews et al. 2022, Hepatology Communications. “Single-cell, single-nucleus, and spatial RNA sequencing of the human liver identifies cholangiocyte and mesenchymal heterogeneity.”", "url": "https://doi.org/10.1002/hep4.1854"},
+    {"n": 17, "text": "Guilliams et al. 2022, Cell. “Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches.”", "url": "https://doi.org/10.1016/j.cell.2021.12.018"},
+    {"n": 18, "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”", "url": "https://doi.org/10.1038/s41586-020-2496-1"},
+    {"n": 19, "text": "Cui et al. 2021, Endocrinology. “Adrenomedullin-RAMP2 and -RAMP3 systems regulate cardiac homeostasis during cardiovascular stress.”", "url": "https://doi.org/10.1210/endocr/bqab001"},
+    {"n": 20, "text": "Barrick et al. 2012, Journal of Molecular and Cellular Cardiology. “Loss of receptor activity-modifying protein 3 exacerbates cardiac hypertrophy and transition to heart failure in a sex-dependent manner.”", "url": "https://doi.org/10.1016/j.yjmcc.2011.10.021"},
+    {"n": 21, "text": "Moreno et al. 2022, Nucleic Acids Research. “Expression Atlas update: gene and protein expression in multiple species.”", "url": "https://doi.org/10.1093/nar/gkab1030"}
+  ],
+
+  "sketch": "sketches/ramp3-liver-endothelium.svg"
+}

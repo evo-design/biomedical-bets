@@ -1,0 +1,12 @@
+check	n_match	n_rows_tested
+NeoplasiaPrevalence = NeoplasiaWithDenominators / RecordsWithDenominators (codebook)	327	327
+BenignPrevalence = Benign / RecordsWithDenominators (codebook)	327	327
+MalignancyPrevalence = MalignancyKnown / RecordsWithDenominators (codebook)	143	327
+MalignancyPrevalence = Malignant / RecordsWithDenominators	327	327
+PropMalignant = MalignancyKnown / NeoplasiaWithDenominators (codebook)	47	233
+PropBenign = Benign / NeoplasiaWithDenominators (codebook)	151	233
+PropMalignant = Malignant / NeoplasiaWithDenominators	151	233
+PropMalignant = Malignant / (Malignant + Benign)	178	233
+PropMalignant + PropBenign = 1	232	233
+PropMalignant x MalignancyKnown is a whole number	232	233
+PropMalignant + PropBenign = 1 and PropMalignant x MalignancyKnown is a whole number	232	233

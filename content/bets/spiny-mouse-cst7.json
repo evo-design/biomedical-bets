@@ -1,0 +1,178 @@
+{
+  "slug": "spiny-mouse-cst7",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Gene function",
+  "topics": [
+    "Regeneration",
+    "Gene duplication",
+    "Spiny mice"
+  ],
+  "title": "Spiny mice alone among sampled rodents may carry two intact cystatin F (*CST7*) genes, one at a breakpoint",
+  "short": "Two CST7 genes in spiny mice",
+  "card": "Spiny mice, which heal with little scarring, may be the only sampled rodents with two intact cystatin F genes. Cystatin F blocks cathepsin C, an immune enzyme already targeted by drugs.",
+  "significance": "Spiny mice, the rodents best known for healing skin wounds with little scarring, may be the only sampled rodents with two intact genes for cystatin F, an inhibitor of cathepsin C, the enzyme used by immune cells to switch on their proteases. One copy lies at the gene's usual site, and the second lies at a chromosome junction not seen in other rodents sampled. Mice, rats, gerbils, and dozens of other rodent species have one copy. This would matter for regeneration research because it is a concrete, testable genetic difference between spiny mice and the laboratory mice they are usually compared with, in a pathway that cathepsin C inhibitors already target in the clinic. Whether the extra copy changes protease activity or healing has not been tested.",
+  "summary": "We propose that spiny mice (*Acomys*), alone among the rodents sampled, carry two intact genes for cystatin F (*CST7*), one at the gene's ancestral site and one at a chromosome junction not seen in other rodents sampled. This placement suggests that the duplication arose with the rearrangement that created this junction. Cystatin F, a protease inhibitor made selectively by immune cells, blocks cathepsin C, the enzyme that activates the effector serine proteases of T cells, natural killer cells, and neutrophils [1]. Cathepsin C is also the target of the drug brensocatib [2]. Spiny mice are studied because they regenerate skin and other tissues with little scarring [3]. The spiny-mouse genome report does not mention *CST7* [4].\n\nIn the public TOGA tables, which project human genes onto 53 muroid genome assemblies [5], all 4 spiny-mouse assemblies (3 species) carried two intact *CST7* loci, and each of the other 49 assemblies (43 species) carried a single locus, intact in 45 (Fig. 1D). When we aligned the mouse protein to raw assemblies with miniprot [6], we found two intact copies (full length with no frameshift or stop codon) in 6 of 8 spiny-mouse assemblies from 5 of 6 species. We found one intact copy in 8 of 9 other muroids, and the ninth was a fragmented gerbil assembly (Fig. 1B). In 5 assemblies of 4 species, one copy lay 4 to 5 kb from *Apmap*, as *Cst7* does in mouse, and the other lay between *Acss1* and *Mapre1*. These two genes are 3.1 Mb apart in mouse but 138 to 151 kb apart in gap-free spiny-mouse assemblies (Fig. 1A, C). In *Acomys russatus*, the two RefSeq proteins (152 and 144 amino acids, four coding exons each) share 131 of 144 aligned residues (90.97%) and lie 84.8 Mb apart on one chromosome. In *Acomys minous* both copies are annotated with RNA-seq support, from 20 and 4 samples.\n\nNo one has measured whether the second copy is made in immune cells, or whether a double dose of cystatin F reduces cathepsin C activity. The most direct test would compare *CST7* RNA and protein, and cathepsin C activity, in neutrophils and wound tissue of spiny mice and laboratory mice. Mice lacking cathepsin C were not protected from bleomycin-induced lung fibrosis [7], so any link from the extra copy to scar-free healing remains speculative.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "after": 2,
+      "alt": "Four-panel figure: a gene-order schematic in which mouse has one Cst7 next to Apmap while the golden spiny mouse has a second Cst7 between Acss1 and Mapre1 at the other end of the chromosome; dots showing two intact Cst7 copies in six spiny-mouse assemblies and at most one in every other rodent; the Acss1 to Mapre1 distance, 138 to 151 kb in gap-free spiny-mouse assemblies and 2.2 to 3.2 Mb in other muroids; and TOGA counts of intact CST7 loci, two in all four spiny-mouse assemblies and at most one in the other 49.",
+      "caption": "Spiny mice carry two intact *CST7* genes, one at the ancestral site and one at a junction not seen in other rodents sampled. (A) Gene order around *Cst7* in mouse and in *Acomys russatus* (not to scale), with the *A. russatus* chromosome drawn from its end (left) to its start (right). In spiny mice, the block that holds *Cst7* in mouse is split between the two ends of one chromosome, and *Acss1* lies next to *Mapre1*. (B) *Cst7* copies found by aligning the mouse protein to 8 spiny-mouse and 9 other rodent assemblies; intact means full length with no frameshift or stop codon. The ancestral site is next to *Apmap*; the new site is between *Acss1* and *Mapre1*. In the newer *A. kempi* assembly the second copy lies on a separate scaffold beside *Vsx1*. (C) Distance between *Acss1* and *Mapre1* where both lie on one contig; diamonds mark intervals that contain assembly gaps. (D) Intact *CST7* loci per assembly in TOGA projections of human genes onto 53 muroid assemblies."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "TOGA finds two intact *CST7* loci in all 4 spiny-mouse assemblies and one locus in each of 49 other muroid assemblies.",
+      "body": "TOGA projects each human gene onto other genomes and lists the query loci it assigns as orthologs, with a status for each projection [5]. In all 4 spiny-mouse assemblies in the muroid set of its public tables (two of *Acomys cahirinus*, one each of *A. dimidiatus* and *A. russatus*), *CST7* had two orthologous loci, both with intact projections. Each of the other 49 muroid assemblies (43 species, among them mouse, rat, gerbils, hamsters, and voles) had one *CST7* locus, intact in 45 (Fig. 1D). Across 19,070 human genes with orthology calls, *CST7* was one of 5 with at least two loci in every spiny-mouse assembly and at most one in every other muroid assembly.",
+      "limitations": "TOGA projects human genes, so a copy that has diverged strongly could be missed, and the 4 spiny-mouse assemblies come from only 3 species.",
+      "data": "TOGA human hg38 reference: loss and orthology tables for 53 Muroidea assemblies",
+      "method": "Orthologous query loci of *CST7* (ENSG00000077984) from orthologsClassification; a locus counts as intact if any of its projections is called intact in loss_summ_data. The same locus counts were made for every human gene."
+    },
+    {
+      "heading": "In raw DNA, 6 of 8 spiny-mouse assemblies from 5 species carry two full-length *Cst7* copies, and other rodents carry one.",
+      "body": "We aligned mouse cystatin F and five neighboring proteins to 17 rodent assemblies with miniprot [6]. Two intact copies, covering the whole protein with no frameshift or stop codon, appeared in *A. russatus*, *A. minous*, two independent *A. cahirinus* assemblies (one built from long reads), *A. dimidiatus*, and the newer *A. kempi* assembly. Their identity to mouse cystatin F was 84.0 to 88.9%, compared with 88.9 to 92.4% for the single copy in the other rodents apart from mouse. One intact copy appeared in each of 8 other muroids (4 gerbils, mouse, rat, *Mastomys coucha*, and *Arvicanthis niloticus*), and the fragmented assembly of the gerbil *Pachyuromys duprasi* held only two partial pieces (Fig. 1B).",
+      "limitations": "Two older spiny-mouse assemblies, of *A. kempi* and *A. percivali*, show one copy. The evidence that this reflects assembly gaps is given below. Short-read assemblies can also merge or split near-identical copies.",
+      "data": "NCBI assemblies: spiny mice GCF_903995435.1, GCF_964271855.1, GCA_029890205.1, GCA_030555615.1, GCA_907164435.1, GCA_964186715.1, GCA_907164505.1, GCA_907169655.1; other rodents GCF_030254825.1, GCA_036365155.1, GCF_907164565.1, GCA_010120015.1, GCA_028658305.1, GCF_000001635.27, GCF_036323735.1, GCF_008632895.1, GCF_011762505.1",
+      "method": "miniprot 0.18 alignments of mouse Cst7 (UniProt O89098); alignments with at least 60% identity were grouped into loci, keeping the best per locus. Intact means at least 90% of the protein covered with no frameshift and no stop codon."
+    },
+    {
+      "heading": "One copy lies at the ancestral site beside *Apmap*, and the other at a junction between *Acss1* and *Mapre1* not seen in other rodents sampled.",
+      "body": "In mouse, *Cst7* lies beside *Apmap*, followed by *Acss1* and *Vsx1*, and *Mapre1* lies 3.1 Mb beyond *Acss1*. Across all 7 non-spiny-mouse assemblies in which both lie on one contig, *Acss1* and *Mapre1* are 2.2 to 3.2 Mb apart. In 5 spiny-mouse assemblies of 4 species, one intact copy lay 4 to 5 kb from *Apmap*, and the other lay between *Acss1* (21 to 33 kb away) and *Mapre1* (52 to 114 kb away). These flanking genes were only 138 to 151 kb apart in the 4 gap-free assemblies (Fig. 1A, C). In *A. russatus*, the ancestral block is split between the two ends of one chromosome, about 85 Mb apart. The simplest explanation is a single duplication that came with this rearrangement.",
+      "limitations": "Gene order was measured with six marker genes rather than full alignments of the region, and only in assemblies whose contigs hold both markers.",
+      "data": "The same 17 assemblies; mouse Syndig1, Apmap, Acss1, Mapre1, and Vsx1 from UniProt",
+      "method": "Best miniprot alignment of each marker protein per assembly; a marker within 500 kb on the same contig counts as a neighbor of a *Cst7* copy. The *Acss1* to *Mapre1* distance is the gap between their alignments; gap bases are N in that interval."
+    },
+    {
+      "heading": "RefSeq annotates both copies as complete four-exon genes, and in *A. minous* both carry RNA-seq support.",
+      "body": "NCBI's RefSeq annotation of *A. russatus* names the two genes cystatin-F and cystatin-F-like. Their proteins are 144 and 152 amino acids, each with four coding exons, and share 131 of 144 aligned residues (90.97%). The genes lie 84.8 Mb apart on one chromosome. In the newer *A. minous* annotation, both genes again have four coding exons, with proteins of 144 and 186 amino acids that share 133 of 144 aligned residues (92.36%), and lie 84.5 Mb apart. There, the copy at the ancestral site is supported by RNA-seq reads from 20 samples and the copy at the new site by reads from 4 samples, each with support for all annotated introns.",
+      "limitations": "The *A. russatus* models rest on protein similarity alone. RNA-seq support shows that the new-site copy is transcribed in some *A. minous* tissues. It does not show that the copy makes protein, or in which cells.",
+      "data": "RefSeq annotation and proteins of GCF_903995435.1 and GCF_964271855.1",
+      "method": "Genes annotated as cystatin-F or cystatin-F-like; for each, the isoform closest in length to mouse cystatin F (144 amino acids). Global alignment with BLOSUM62 (gap open 10, extend 0.5); identity is identical over aligned positions. RNA-seq sample counts from the model_evidence field."
+    }
+  ],
+  "against": [
+    {
+      "heading": "A second gene copy need not mean more cystatin F or less cathepsin C activity, and neither has been measured",
+      "body": "The new-site copy in *A. minous* is supported by RNA-seq from 4 samples compared with 20 for the ancestral copy, and the *A. russatus* models have no RNA evidence at all. The extra copy might be made in different cells, at low levels, or with changes that weaken inhibition. Its RefSeq models begin upstream of the start codon shared with mouse, so its start and signal peptide are uncertain. Cystatin F must also be processed before it inhibits cathepsin C [1], so the protein, its processing, and the enzyme's activity would all need to be measured in spiny-mouse immune cells."
+    },
+    {
+      "heading": "Blocking cathepsin C does not reliably reduce scarring, so the link to scar-free healing is speculative",
+      "body": "Mice lacking cathepsin C on a C57BL/6 background were not protected from bleomycin-induced lung fibrosis [7], although cathepsin C made by macrophages promoted lung fibrosis in silica-exposed mice in a 2025 study [8]. Even a confirmed rise in cystatin F would therefore not show that it contributes to the way spiny mice heal. The bet concerns the duplication, and its relevance to regeneration remains a hypothesis."
+    },
+    {
+      "heading": "Two older spiny-mouse assemblies show only one copy, so the duplication is not confirmed in every species",
+      "body": "The older *A. kempi* assembly lacks the region of the new site, while a newer assembly from the same animal carries a second intact copy beside *Vsx1* on a separate scaffold. In *A. percivali*, *Acss1* and *Mapre1* lie only 31.6 kb apart with 3,420 gap bases between them, so a second copy may lie in an unassembled stretch. Both cases fit assembly gaps, but in *A. percivali* the second copy has not been seen, and in *A. kempi* it has not yet been placed on a chromosome."
+    },
+    {
+      "heading": "No other member of the spiny-mouse subfamily was sampled, so the duplication may be older than the genus",
+      "body": "The other muroids sampled include mice, rats, gerbils, hamsters, and voles, but no other member of the spiny-mouse subfamily, such as brush-furred mice. The duplication could therefore have arisen before spiny mice split from these relatives. That would not change its absence from laboratory mice and rats, but it would weaken any link to traits specific to spiny mice."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Confirm the copies and where they are expressed",
+        "plan": "Check the new site in long-read assemblies of more spiny-mouse species and of brush-furred mice, and map RNA-seq from spiny-mouse blood, bone marrow, skin, and healing wounds to both copies, which differ enough to separate reads.",
+        "outcomes": "Both copies in every spiny-mouse species and neither in brush-furred mice would date the duplication to the genus. A new-site copy transcribed in neutrophils, natural killer cells, or wounds would make a functional role plausible, while expression confined to other tissues would suggest a different role."
+      },
+      {
+        "title": "Measure cystatin F and cathepsin C activity",
+        "plan": "Express each spiny-mouse copy, test how strongly the processed protein inhibits cathepsin C, and compare cystatin F protein, cathepsin C activity, and neutrophil elastase activity in neutrophils and natural killer cells from spiny mice and laboratory mice.",
+        "outcomes": "Both copies inhibiting cathepsin C, with more cystatin F and lower protease activity in spiny-mouse cells, would support a higher dose of inhibitor. Similar protease activity in the two species would suggest the extra copy is redundant or acts elsewhere."
+      },
+      {
+        "title": "Test whether the extra copy matters for healing",
+        "plan": "Raise cystatin F in mouse immune cells, or remove the new-site copy in spiny mice where genome editing allows, and measure wound closure, scarring, and protease activity in skin wounds.",
+        "outcomes": "Less scarring in mice with more cystatin F, or more scarring in spiny mice lacking the new copy, would tie the duplication to healing. No change in either would suggest that the duplication is simply a marker of the rearrangement."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Are other genes duplicated only in spiny mice?",
+      "a": "In the same TOGA tables, 5 genes had at least two loci in every spiny-mouse assembly and at most one in every other muroid: *CST7*, *CDC7*, *SLC16A7*, *WFDC2*, and *SPINT3*. *WFDC2* and *SPINT3* are neighboring genes for serine protease inhibitors, so three of the five encode protease inhibitors. No one knows whether this cluster reflects anything about spiny-mouse immunity or healing."
+    },
+    {
+      "q": "Does this matter for drugs that block cathepsin C?",
+      "a": "Brensocatib, an inhibitor of cathepsin C, reduced exacerbations in a phase 3 trial in bronchiectasis [2], and cathepsin C has been proposed as a target in lung fibrosis [8], although mice lacking it were not protected from bleomycin injury [7]. If spiny mice turn out to carry more active cystatin F, they would be a natural model of partial cathepsin C inhibition, which neither knockout mice nor short drug studies provide."
+    }
+  ],
+  "prior_art": "Cystatin F was identified as an inhibitor of cathepsin C made by immune cells [1], and cathepsin C has been studied as a target in neutrophil-driven lung disease [2] and fibrosis [8]. The spiny-mouse genome report counted thousands of gene duplications in spiny mice without naming the genes and does not mention *CST7* [4]. The two copies are visible as separate rows in TOGA's public tables [5] and as two RefSeq models named cystatin-F and cystatin-F-like. We add the finding that the duplication is confined to spiny mice among the rodents sampled, its confirmation across independent assemblies, and the placement of the second copy at a junction not seen in other rodents sampled.",
+  "data": [
+    {
+      "name": "TOGA orthology and loss tables (human hg38 reference)",
+      "detail": "loss_summ_data and orthologsClassification tables for 53 Muroidea assemblies, and the overview table.",
+      "links": [
+        {
+          "label": "genome.senckenberg.de",
+          "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"
+        }
+      ]
+    },
+    {
+      "name": "NCBI genome assemblies and RefSeq annotation",
+      "detail": "Raw sequence of 8 spiny-mouse assemblies from 6 species and 9 other rodents, and the RefSeq annotation and proteins of *A. russatus* and *A. minous*.",
+      "links": [
+        {
+          "label": "NCBI Datasets",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/"
+        }
+      ]
+    },
+    {
+      "name": "UniProt",
+      "detail": "Mouse protein sequences of Cst7 (O89098), Syndig1 (A2ANU3), Apmap (Q9D7N9), Acss1 (Q99NB1), Mapre1 (Q61166), and Vsx1 (Q91V10).",
+      "links": [
+        {
+          "label": "uniprot.org",
+          "url": "https://www.uniprot.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Hamilton et al. 2008, EMBO Journal. “Cystatin F is a cathepsin C-directed protease inhibitor regulated by proteolysis.”",
+      "url": "https://doi.org/10.1038/sj.emboj.7601979"
+    },
+    {
+      "n": 2,
+      "text": "Chalmers et al. 2025, New England Journal of Medicine. “Phase 3 trial of the DPP-1 inhibitor brensocatib in bronchiectasis.”",
+      "url": "https://doi.org/10.1056/NEJMoa2411664"
+    },
+    {
+      "n": 3,
+      "text": "Seifert et al. 2012, Nature. “Skin shedding and tissue regeneration in African spiny mice (Acomys).”",
+      "url": "https://doi.org/10.1038/nature11499"
+    },
+    {
+      "n": 4,
+      "text": "Nguyen et al. 2023, G3. “Genome report: chromosome-scale genome assembly of the African spiny mouse (Acomys cahirinus).”",
+      "url": "https://doi.org/10.1093/g3journal/jkad177"
+    },
+    {
+      "n": 5,
+      "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+      "url": "https://doi.org/10.1126/science.abn3107"
+    },
+    {
+      "n": 6,
+      "text": "Li 2023, Bioinformatics. “Protein-to-genome alignment with miniprot.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btad014"
+    },
+    {
+      "n": 7,
+      "text": "Pottier et al. 2007, American Journal of Respiratory and Critical Care Medicine. “Relationships between early inflammatory response to bleomycin and sensitivity to lung fibrosis: a role for dipeptidyl-peptidase I and tissue inhibitor of metalloproteinase-3?”",
+      "url": "https://doi.org/10.1164/rccm.200607-1051OC"
+    },
+    {
+      "n": 8,
+      "text": "Yang et al. 2025, Nature Communications. “Extracellular matrix anchored neutrophils drive pulmonary fibrosis in mice.”",
+      "url": "https://doi.org/10.1038/s41467-025-66633-8"
+    }
+  ],
+  "sketch": "sketches/spiny-mouse-cst7.svg"
+}

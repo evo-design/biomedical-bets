@@ -1,0 +1,29 @@
+number	field	source	note
+18	summary	[1]	day of 18 November 2024, when the results met the registry's quality-control criteria (resultsFirstSubmitQcDate in the record; numbers.json preserve1.results_qc_date)
+26	summary	[1]	day of 26 November 2024, results first posted and last update posted (numbers.json preserve1.results_first_posted)
+22	evidence[0].data; evidence[2].data; evidence[3].data; data[0]	identifier	day of the API data timestamp 2026-12-22T10:00:05 (numbers.json data_timestamp)
+24	evidence[0].data; references	identifier	day of 24 December 2026, when the PRESERVE 1 record was pulled (docs/NCT04607668_v2.json)
+215	prior_art	[5]	Dobbins et al. 2017 poster: "convenience sub-sample of 215 submissions with major issues"
+86	prior_art	[5]	Dobbins et al. 2017 poster, Table 1: "Invalid/inconsistent Unit of Measure 86 (40%)"
+40	prior_art	[5]	Dobbins et al. 2017 poster, Table 1
+79	evidence[1].body	[2]	Supplementary Table 2: confirmed partial response on placebo "79 (56.4)"; with 1 confirmed complete response gives the 80 confirmed responders in numbers.json
+1	evidence[1].body	[2]	Supplementary Table 2: confirmed complete response on placebo "1 (0.7)"
+95	evidence[2].body	parameter	confidence level of the Wilson interval for the share of flags confirmed
+100	summary; figures[0].caption; figures[1].caption; evidence[0].body; evidence[2].method	parameter	the sum expected of percentages over exclusive, exhaustive categories; flagged arms must have N different from 100
+2	figures[1].caption; evidence[2].method	parameter	tolerance of the flag rule and of the about-100 share: a sum within 2 of 100 is treated as percentages
+3	figures[1].caption; evidence[3].body; evidence[3].method	parameter	largest decoy offset (N - 3 to N + 3)
+20261224	evidence[2].method	parameter	random seed for the sample of flagged and unflagged measures (numbers.json scan.sample_seed)
+3	evidence[0].data	identifier	analysis plan version 3.0
+45	evidence[0].body; evidence[0].data	identifier	printed page of the analysis plan quoting mutually exclusive categories (numbers.json preserve1.sap_exclusive_printed_page)
+54	evidence[0].body; evidence[0].data	identifier	printed page of the analysis plan quoting the tabulation rule (numbers.json preserve1.sap_tabulation_printed_page)
+1.1	evidence[0].body	identifier	RECIST version 1.1, quoted from the analysis plan
+4	summary; evidence[1].data	identifier	CDK4/6 (cyclin-dependent kinases 4 and 6), a name
+6	summary	identifier	CDK4/6, a name
+1000	data[0]	parameter	page size of the API download (up to 1,000 studies per page)
+4	evidence[1].limitations	identifier	Figure 4C of Tian et al. 2026 [6]
+57	evidence[1].limitations	[6]	Tian et al. 2026, Figure 4C (forest plot of ORR): PRESERVE 1 (Lenz, 2025) entered as 57 of 137 against 80 of 140; also numbers.json preserve1.confirmed_crpr_trilaciclib
+3	summary	identifier	phase 3
+6	evidence[2].body	identifier	NCT01472081 has six arms (results/review_flagged.txt, measure 1); all six objective response rates equal (CR + PR)/N
+277	evidence[1].limitations	[2]	Supplementary Table 2 title: "Best overall response for the mITT population (N = 277)"
+296	evidence[1].limitations	[2]	main text (Results): "296 patients were included in the mITT population"; Table 1 "mITT population (N = 296)"
+5.5	figures[1].caption; evidence[2].body; evidence[2].limitations; evidence[2].method	identifier	model version in the name Claude Opus 5.5 (the language model that classified the flags)

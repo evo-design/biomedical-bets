@@ -1,0 +1,217 @@
+{
+  "slug": "timm21-atp-synthase",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Rare disease",
+  "modality": "Drug targets",
+  "topics": [
+    "Genetic interactions",
+    "Mitochondria",
+    "ATP synthase"
+  ],
+  "title": "Loss of *TIMM21* may ease ATP synthase and respiratory-chain defects in glucose-grown human cancer cells",
+  "short": "TIMM21 loss and ATP synthase",
+  "card": "Losing *TIMM21* may ease ATP synthase defects in glucose-grown cancer cells at almost no cost. Yet raising it rescued patient cells with NARP, an inherited ATP synthase disease without approved disease-modifying treatment.",
+  "significance": "Removing TIMM21, a protein that helps build the respiratory chain, may ease the growth defect of human cells that lack a working ATP synthase or face a respiratory poison, if they can run on glucose. In two public collections of CRISPR screens in cancer cells, its loss ranked second of 9,779 genes for easing these defects after allowing for each gene's own cost, and losing it costs the cells little. Inherited ATP synthase defects such as NARP have no approved disease-modifying treatment, and modifiers this cheap to lose are rare. The only study in patient cells points the other way. It rescued them by raising TIMM21, in a medium that forces respiration. If both results hold, the useful direction may depend on whether affected cells can fall back on glycolysis.",
+  "summary": "We propose that loss of *TIMM21* may ease the growth defect that human cancer cells suffer when they lose ATP synthase subunits or are exposed to respiratory-chain inhibitors, as long as they grow on glucose. TIMM21 is a subunit of the TIM23 protein import machinery of the inner mitochondrial membrane and is also part of MITRAC, the early assembly intermediates of the respiratory chain. It is dispensable for import but needed to integrate newly imported subunits into these intermediates [1] (Fig. 1A). There is precedent for such buffering within mitochondria. In K562 leukemia cells, losing complex I subunits eases the toxicity of the ATP synthase inhibitor oligomycin [2]. Whether losing TIMM21 eases ATP synthase defects had not been reported.\n\nBillmann and colleagues knocked out 222 query genes, one at a time, in the near-haploid human cell line HAP1 and screened each knockout line with a genome-wide CRISPR library. For each library gene, they scored whether the double mutant grew better or worse than expected (the quantitative genetic interaction score, qGI) [3]. The scores are public in the BioGRID ORCS database [4]. *TIMM21* knockout interacts significantly with 3 of 19 query genes with core mitochondrial functions, the discovery set for this pattern. It interacts strongly with the ATP synthase subunits *ATP5MG* (*ATP5L*; qGI +1.670) and *ATP5PF* (*ATP5J*; +1.335) and weakly with the complex I subunit *NDUFA2* (+0.455), and none of its interactions with the 19 is significantly negative (Fig. 1B). It ranks 17th and 27th of all library genes in the two ATP synthase screens (Fig. 1C). The estimated double mutants are fitter than the sicker single mutant (Fig. 1D). The authors' own suppression table lists *TIMM21* with *ATP5PF* at rank 97 of 41,881 positive pairs, but the paper does not discuss it [3].\n\nThe pattern recurs in a second, independent screen collection. In seven K562 screens with mitochondrial inhibitors [2], *TIMM21* loss scored positive in all seven but passed the authors' hit threshold in none (Fig. 2A). After matching each gene with genes of similar fitness cost, the mean *TIMM21* score ranks at the 99.98th percentile in HAP1 (Fig. 1E) and the 99.72nd in K562. Across both collections it ranks second of 9,779 genes, just behind *LIPT1* (Fig. 2B). The HAP1 percentile depends on the two ATP synthase queries. Without them it falls to the 97.8th. Buffering of this kind is common. In the *ATP5MG* screen, 98 genes alleviate strongly, 86 of them mitochondrial, and 20 of the 23 genes in the top percentile of both collections are mitochondrial, mostly complex I and citric acid cycle genes. *TIMM21* stands out for its low cost. It is the only one of those 20 with a median gene effect above zero across the cell lines of the Cancer Dependency Map (+0.045), whereas 18 of them cost HAP1 cells in minimal medium more than one log2 unit of fitness on their own (Fig. 2C). *ACSF3*, a mitochondrial enzyme that HAP1 cells also lose at little cost, eases the same two ATP synthase knockouts in these screens but does not buffer oligomycin in K562 ([a separate bet on this site](https://bets.evodesign.org/bets/acsf3-atp-synthase/)).\n\nBoth collections were screened in glucose-rich medium, and the gene was selected from public data in an exploratory analysis. In a galactose screen, where K562 cells must respire, *TIMM21* loss is neutral while its MITRAC partner *COX14* is required (Fig. 2D) [5]. The one study in patient cells points the other way. Overexpressing TIMM21 raised the survival of NARP cybrids, which carry an ATP synthase mutation in mitochondrial DNA, 2.4-fold in glucose-deprived medium [6]. The study had no loss-of-function arm. *TIMM21* loss may therefore help cells that can fall back on glycolysis, while more TIMM21 may help cells that must respire. The most direct test would be to knock *TIMM21* out and to overexpress it in *ATP5MG*-knockout cells and NARP cybrids, in glucose and in galactose, to see which direction helps under which condition.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of TIMM21 between protein import and respiratory-chain assembly; TIMM21 interaction scores with 19 mitochondrial query knockouts, three significant; interaction scores of all genes in the two ATP synthase subunit knockout screens with TIMM21 and COX14 marked; estimated single- and double-mutant fitness; the mean interaction score of every gene against its own fitness cost; and TIMM21's mean score over random sets of other queries.",
+      "caption": "In HAP1 genetic-interaction screens, *TIMM21* loss alleviates knockouts of two ATP synthase subunits. (A) TIMM21 is a subunit of the TIM23 import machinery that also joins MITRAC, early assembly intermediates of the respiratory chain; ATP synthase is complex V. Gray band, inner membrane. (B) qGI of *TIMM21* knockout in each of the 19 mitochondrial query knockout lines; magenta, FDR below 0.05 (3 of 19). *ATP5MG* and *ATP5PF* are named *ATP5L* and *ATP5J* in the screen files. (C) qGI of every library gene with an Entrez ID (17,687) in the *ATP5MG* and *ATP5PF* screens; blue, MitoCarta3.0 mitochondrial genes. *TIMM21* ranks 17th and 27th, and its MITRAC partner *COX14* 13th and 80th. (D) Fitness in rich medium (log2 fold change from wild-type screens) of the single knockouts, their sum (expected double mutant), and the estimated double mutant (sum plus qGI), as defined by Billmann and colleagues. (E) Mean qGI over the 19 mitochondrial queries against each gene's single-mutant fitness in minimal medium (17,683 genes); within 20 fitness bins, *TIMM21* ranks 5th. (F) *TIMM21*'s mean qGI over 10,000 random sets of 19 of the 203 other queries; none reaches its mean over the mitochondrial queries (+0.239).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: TIMM21 and COX14 buffering scores in seven K562 mitochondrial-inhibitor screens below the hit threshold, with complex I subunits as a reference; fitness-matched percentiles in HAP1 against K562 with TIMM21 and LIPT1 at the top; the fitness cost of knocking out each of the 23 joint top genes in DepMap and HAP1; and a galactose death screen in which TIMM21 is neutral and COX14 is required.",
+      "caption": "*TIMM21* loss scores positive with mitochondrial inhibitors in K562 but below the hit threshold, belongs to a class of mitochondrial buffers, and costs almost nothing. (A) Buffering score (dZ) of *TIMM21* and *COX14* knockout in seven K562 inhibitor screens; bars show the interquartile range and median of 37 complex I subunits, the published positive control. Dashed line, the authors' hit threshold (dZ above 4.8). (B) Percentile of each gene's mean score after matching on fitness cost, in HAP1 (19 mitochondrial queries) and K562 (seven screens), for genes at or above the 95th percentile in both (of 9,779 genes scored in both); dashed lines, 99th percentile. (C) Fitness effect of knocking out each of the 23 genes at or above the 99th percentile in both: median DepMap gene effect across 1,178 cell lines and HAP1 single-mutant fitness in minimal medium; *TIMM21* in magenta. (D) Galactose death screen in K562: rank and P value of each gene (19,632 ranked); blue, MitoCarta3.0 OXPHOS subunits; P values of 0 are drawn at 10⁻⁷. *TIMM21* ranks 9,838th (P = 0.53) and *COX14* 114th. Panels B and C are exploratory analyses.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In HAP1 screens, *TIMM21* loss strongly alleviates knockouts of two ATP synthase subunits but interacts significantly with only 3 of 19 mitochondrial queries.",
+      "body": "In the 222 HAP1 query screens deposited in BioGRID ORCS [3][4], *TIMM21* knockout has qGI +1.670 with *ATP5MG* (FDR 4.7 × 10⁻¹³), +1.335 with *ATP5PF* (FDR 1.8 × 10⁻¹¹), and +0.455 with *NDUFA2* (FDR 0.0035). It ranks 17th of 17,687 library genes in the *ATP5MG* screen, 27th in the *ATP5PF* screen, and 215th in the *NDUFA2* screen. The other 16 mitochondrial queries, including the complex I assembly genes *FOXRED1* (−0.085) and *TMEM126A* (+0.393, FDR 0.16) and the ATP synthase assembly factor *ATPAF2* (+0.181, FDR 0.54), show no significant interaction, and none is significantly negative. Across the 203 other queries, *TIMM21* has two significant positive interactions, with *ACTB* (+0.456) and *PDCD5* (+0.427), and two significant negative ones, with *SETDB1* (−0.533) and *NAA35* (−0.44).\n\nTo separate alleviation from masking, we estimated double-mutant fitness as the two single-mutant fitness values plus the qGI, using the wild-type screens in the same rich medium, as Billmann and colleagues define it [3]. The estimated double mutant exceeds the sicker single mutant by 1.45 log2 units for *ATP5MG*, 1.12 for *ATP5PF*, and 0.24 for *NDUFA2*. Our recomputed suppression scores match the authors' table, which scores *TIMM21* with *ATP5PF* at 1.095 (rank 97 of 41,881 positive pairs; 1,843 pairs score above 0.5) and with *NDUFA2* at 0.17. *TIMM21* with *ATP5MG* scores 0 only because *ATP5MG* knockout alone (−0.73) is milder than the table's cutoff for a sick query (−0.9). As a positive control, the same analysis places *ABHD18*, the suppressor of *TAFAZZIN* loss that was validated in cell and mouse models of Barth syndrome [7], first of 17,687 genes in the *TAFAZZIN* screen (qGI +1.928).",
+      "limitations": "Two of the three interactions involve subunits of one complex, and the 19 queries are the discovery set for the pattern, not an independent test set. HAP1 is a near-haploid cancer line, the three screens with significant interactions were run in rich medium (IMDM with 25 mM glucose and 1 mM pyruvate [3]), and the double-mutant fitness comes from an additive model; no double-mutant growth rate was measured directly.",
+      "data": "BioGRID ORCS 2.0.19: Billmann et al. 2026 HAP1 query screens (222) and wild-type screen; Billmann et al. 2026 File S17 (suppression scores)",
+      "method": "qGI and FDR were read per query screen and genes matched by Entrez ID. Significance was FDR below 0.05. Double-mutant fitness = library-gene fitness + query fitness + qGI, using the rich-medium wild-type values for these rich-medium screens; the suppression score is (double − sicker single) divided by the absolute sicker single when the sicker single is below −0.9, as in File S17. Rows without an Entrez gene ID were dropped, so gene counts are slightly below the deposited totals."
+    },
+    {
+      "heading": "The HAP1 signal is specific to mitochondrial queries and is not explained by the fitness cost of losing *TIMM21*.",
+      "body": "The mean *TIMM21* qGI over the 19 mitochondrial queries is +0.239, compared with −0.041 over the 203 other queries. Genes whose knockout slows growth can score differently in genetic-interaction screens, so we compared each gene with genes of similar single-mutant fitness. Within 20 fitness bins, *TIMM21*'s mean ranks 5th of 17,683 genes (99.98th percentile; Fig. 1E). It is at the 99.8th percentile among its 500 nearest neighbors in fitness and the 99.9th without matching (18th). Matching on rich-medium instead of minimal-medium fitness gives the 99.98th percentile. Its mitochondrial-minus-other difference (+0.28) ranks at the 99.93rd percentile. In 10,000 random sets of 19 of the 203 other queries, *TIMM21*'s mean never reached +0.239 (largest +0.134, median −0.04; Fig. 1F). Defining mitochondrial queries by MitoCarta3.0 [8] instead (32 queries, which include all 19) gives a mean of +0.138 at the 99.92nd percentile.",
+      "limitations": "The result depends on the two ATP synthase queries. Leaving out either one keeps the matched percentile at or above 99.88, but leaving out both lowers the mean to +0.09 and the percentile to 97.8.",
+      "data": "BioGRID ORCS 2.0.19 (Billmann et al. 2026 screens); MitoCarta3.0",
+      "method": "Fitness matching: genes were split into 20 equal bins of minimal-medium single-mutant fitness, the mean qGI was z-scored within each bin, and the percentile is of the z score; a second method ranked the gene within a window of itself and the 500 genes nearest in fitness. Random query sets were drawn without replacement (seed 0). For the MitoCarta3.0 query set, each query gene was matched by the Entrez ID in its screen record."
+    },
+    {
+      "heading": "In K562, *TIMM21* loss scores positive with all seven mitochondrial inhibitors, but below the source paper's hit threshold in each.",
+      "body": "In the screens of To and colleagues [2], *TIMM21* knockout scores dZ 3.536 with oligomycin, 3.14 with antimycin plus oligomycin, 2.569 with antimycin, 1.759 with piericidin A, 1.666 with metformin, 1.385 with chloramphenicol, and 1.266 with ethidium bromide (mean 2.189). The authors called buffering at dZ above 4.8, so *TIMM21* is a hit in none, and its oligomycin score alone ranks 227th of 11,097 genes. The positive control behaves as published. The 37 complex I subunits have a median oligomycin dZ of 6.11, compared with 0.18 for other genes (P = 6.4 × 10⁻¹⁸). After matching on median DepMap gene effect in 20 bins, the mean *TIMM21* score ranks at the 99.72nd percentile of 10,141 genes and 27th of 7,916 non-essential genes (97.73rd percentile without matching; 99.0th among the 500 genes nearest in K562 gene effect). *COX14* scores similarly (mean 2.214) and reaches the threshold in one screen (antimycin plus oligomycin, 4.819).",
+      "limitations": "No single *TIMM21* score passes the source paper's threshold. The high percentile comes from consistency across seven related screens and from matching. Joining genes to DepMap by symbol instead of Entrez ID gives the 99.81st percentile and rank 20 of 7,648.",
+      "data": "BioGRID ORCS 2.0.19: To et al. 2019 K562 screens (seven inhibitors); DepMap Public 24Q4 CRISPR gene effects",
+      "method": "dZ and hit calls were read per screen. Non-essential genes have a median DepMap gene effect above −0.3 and fall below −0.5 in fewer than 20% of lines. Complex I subunits are the MitoCarta3.0 complex I genes that are OXPHOS subunits; two-sided Mann–Whitney test. Rows without an Entrez gene ID were dropped."
+    },
+    {
+      "heading": "*TIMM21* is one of many mitochondrial buffers of ATP synthase loss, and the only mitochondrial gene at the top of both screen collections that is nearly free to lose.",
+      "body": "In the *ATP5MG* screen, 98 genes have qGI of at least 1 at FDR below 0.05. Of these, 86 (88%) are in MitoCarta3.0, compared with 6.0% of the library, consistent with the many positive interactions among mitochondrial genes reported by Billmann and colleagues [3]. They include *COX14* (+1.753), whose loss causes fatal neonatal complex IV deficiency in patients [9] and broad pathology in mice [10], and *SURF1* (+1.733), a cause of Leigh syndrome [11]. Combining the two collections, *TIMM21* ranks second of 9,779 genes by the lower of its two matched percentiles (99.72), after *LIPT1*. Of the 23 genes at or above the 99th percentile in both, 20 are mitochondrial, 12 of them complex I genes. *TIMM21* is the only one of the 20 with a median DepMap gene effect above zero (+0.045; the next is −0.101). Its effect falls below −0.5 in 0.08% of 1,178 cell lines, and its HAP1 single-mutant fitness in minimal medium (−0.398) is milder than that of 18 of the others, which fall below −1.",
+      "limitations": "The class analysis and the joint ranking are exploratory. Loss of disease genes such as *COX14* and *SURF1* also alleviates *ATP5MG* loss in these cells, so alleviation in glycolytic screens does not by itself predict benefit in patients.",
+      "data": "BioGRID ORCS 2.0.19 (Billmann et al. 2026; To et al. 2019); DepMap Public 24Q4; MitoCarta3.0 and MitoPathways3.0",
+      "method": "Joint ranking: genes scored in both collections, each with its fitness-matched percentile (HAP1, minimal-medium fitness bins; K562, DepMap median bins); genes are ordered by the lower of the two. Complex I membership from MitoPathways3.0."
+    },
+    {
+      "heading": "Respiring K562 cells do not need *TIMM21*, and the only patient-cell study points toward raising it.",
+      "body": "In the galactose death screen of Arroyo and colleagues [5], which selects dying K562 cells that must respire, *TIMM21* knockout ranks 9,838th of 19,632 ranked entries (P = 0.53), while *COX14* ranks 114th (P = 7.0 × 10⁻⁵) and is one of the 191 hits. Of 89 OXPHOS subunits, 37 are hits. Losing *TIMM21* is thus cheap even in respiring K562 cells, but these data do not show that it helps them. Aiyar and colleagues reported that overexpression of TIMM21 increased the survival of NARP patient-derived cybrids carrying the *MT-ATP6* T8993G mutation 2.4-fold (P < 0.05) in glucose-deprived medium, and that Tim21 overexpression restored respiratory growth of an ATP synthase assembly mutant in yeast [6]. A NALM-6 screen with the complex I inhibitor mubritinib [12] could not test the claim. *TIMM21* scored 0.0, but OXPHOS genes as a class showed no buffering either (median 0.0; 26.9% positive against 26.8% genome-wide).",
+      "limitations": "No data exist for *TIMM21* loss in ATP synthase-deficient cells that must respire, and the overexpression study has no loss-of-function arm, so it limits the claim to glycolytic cells without contradicting it.",
+      "data": "BioGRID ORCS 2.0.19: Arroyo et al. 2016 galactose screen; Baccelli et al. 2019 mubritinib screen; Aiyar et al. 2014 (full text)",
+      "method": "Ranks, P values, and hit calls were read as deposited. OXPHOS subunits and OXPHOS genes are the MitoCarta3.0 pathway sets; for the mubritinib screen, the fraction of genes with a positive score was compared between OXPHOS genes and all genes."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The only study in patient cells found the opposite direction helpful, and the affected tissues must respire.",
+      "body": "Overexpressing TIMM21 raised the survival of NARP cybrids 2.4-fold in glucose-deprived medium and restored respiratory growth of an ATP synthase assembly mutant in yeast [6]. Every loss-of-function result here comes from cancer cells grown on glucose, and in respiring K562 cells, losing *TIMM21* neither helped nor harmed [5]. NARP affects nerve, retina, and muscle, which depend on respiration. The glycolytic benefit may therefore not apply where the disease occurs, and lowering TIMM21 there could do harm."
+    },
+    {
+      "heading": "Buffering of ATP synthase loss in these screens is common among mitochondrial genes, including genes whose loss causes disease.",
+      "body": "Of 98 strong alleviators in the *ATP5MG* screen, 86 are mitochondrial, among them *COX14* and *SURF1*, whose loss causes fatal complex IV deficiency and Leigh syndrome [9][11]. In cells that can run on glucose, a smaller respiratory chain may simply ease the stress of a missing ATP synthase. *TIMM21* loss may be one more instance of this general effect rather than a specific route to treatment. The disease genes in this class also show that alleviation in glycolytic screens does not predict benefit in patients."
+    },
+    {
+      "heading": "The gene was selected from public data in an exploratory analysis, and its ranking depends on two related queries and on matching choices.",
+      "body": "The 19 mitochondrial queries are the discovery set for the pattern. Without the two ATP synthase queries, the HAP1 percentile falls to 97.8. In K562 no single *TIMM21* score passes the source paper's threshold, and the high percentile comes from consistency across seven related screens and from matching on fitness cost. Joining genes by a different identifier changes the rank. The double-mutant fitness is an additive estimate, and no double-mutant growth rate was measured, so the size of the rescue is uncertain even in these cells."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Compare glucose and galactose in cells",
+        "plan": "In HAP1 *ATP5MG*- and *ATP5PF*-knockout cells and in NARP cybrids, knock out *TIMM21* with two guides or overexpress it, and measure competitive growth in glucose and in galactose, together with oxygen consumption and ATP synthesis, using wild-type cells as the reference. Measure respiratory-chain assembly by blue native gels to see what *TIMM21* loss changes.",
+        "outcomes": "If *TIMM21* loss lets the deficient cells outgrow the same cells with a control guide in glucose, while barely affecting wild-type cells, the screen results would hold. If overexpression helps in galactose, that would show that the useful direction depends on metabolism. Benefit from loss in both media would widen the claim. No growth advantage in glucose would count against it."
+      },
+      {
+        "title": "Test patient cells and tissues",
+        "plan": "In fibroblasts from several patients with ATP synthase defects, and in neurons and muscle cells derived from patient stem cells, lower or raise TIMM21 and measure survival, growth, ATP levels, and lactate output under conditions matching each tissue's reliance on glycolysis. Use proteomics to measure how *TIMM21* loss changes the assembly of each respiratory complex.",
+        "outcomes": "Benefit from lowering TIMM21 in cells that can use glycolysis, with a clear assembly change, would support it as a candidate target for those tissues and guide which direction to pursue in animals. Benefit only from raising it would favor the cybrid study's direction. No effect in patient cells would leave the screen result specific to cancer lines."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does the useful direction flip when cells must respire?",
+      "a": "The screens favor loss in glucose, and the cybrid study favors overexpression without glucose [6]. Testing both directions in the same ATP synthase-deficient cells in glucose and in galactose would show whether the sign depends on the growth condition or whether one of the two observations does not hold."
+    },
+    {
+      "q": "Why is genetic ATP synthase loss buffered in HAP1 when complex I inhibitors did not buffer it in K562?",
+      "a": "To and colleagues found that loss of complex V components, with the possible exception of *ATP5A1*, was not alleviated by chemical inhibitors of complex I, and suggested that biallelic loss of a complex V subunit differs from oligomycin treatment [2]. In HAP1, loss of assembly genes such as *TIMM21* alleviates ATP synthase subunit knockouts directly. Whether the difference lies in the cell line, in genetic versus chemical inhibition, or in what each gene's loss does to assembly is untested."
+    },
+    {
+      "q": "Would lowering TIMM21 be safe in respiring tissue?",
+      "a": "TIMM21 is needed to integrate early-assembling subunits into respiratory-chain intermediates [1]. Loss of its MITRAC partner COX14 causes a fatal complex IV deficiency [9]. Lowering TIMM21 could therefore reduce respiration in muscle or brain. The screens here, in glycolytic cancer cells, cannot answer that."
+    }
+  ],
+  "prior_art": "The screen values are public but undiscussed: the HAP1 scores are in the BioGRID ORCS deposit and in the suppression table of Billmann and colleagues (*TIMM21* with *ATP5PF*, score 1.095), and the K562 scores are in the tables of To and colleagues, where *TIMM21* is not a hit in any screen. Neither paper's text mentions *TIMM21* [2][3]. The principle that losing one respiratory complex can buffer inhibition of another was published by To and colleagues [2], and Billmann and colleagues noted that mitochondrial genes share many positive interactions [3]. Aiyar and colleagues proposed TIM23-dependent sorting, and TIMM21 in particular, as a target for ATP synthase disorders in the opposite direction, rescuing NARP cybrids by overexpression [6]. We identify *TIMM21* loss as a strong, nearly cost-free alleviator of ATP synthase subunit loss in HAP1 that also buffers seven inhibitors in K562, and we propose that the effect is limited to glycolytic growth.",
+  "data": [
+    {
+      "name": "BioGRID ORCS release 2.0.19",
+      "detail": "Billmann et al. 2026 HAP1 screens (222 query knockout lines and the wild-type screen; qGI, FDR, single-mutant fitness in rich and minimal medium), To et al. 2019 K562 inhibitor screens (seven), Arroyo et al. 2016 K562 galactose screen, and Baccelli et al. 2019 NALM-6 mubritinib screen.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org",
+          "url": "https://orcs.thebiogrid.org/"
+        }
+      ]
+    },
+    {
+      "name": "Billmann et al. 2026, File S17",
+      "detail": "Suppression scores for 41,881 positive genetic interactions, from the authors' public repository.",
+      "links": [
+        {
+          "label": "github.com/csbio/GIN",
+          "url": "https://github.com/csbio/GIN"
+        }
+      ]
+    },
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos CRISPR gene effects for 1,178 cell lines (median effect and fraction of lines below −0.5 per gene; K562 values).",
+      "links": [
+        {
+          "label": "depmap.org/portal/data_page",
+          "url": "https://depmap.org/portal/data_page/"
+        }
+      ]
+    },
+    {
+      "name": "MitoCarta3.0 and MitoPathways3.0",
+      "detail": "Inventory of 1,136 human mitochondrial genes and their pathway assignments (complex I, OXPHOS subunits, OXPHOS).",
+      "links": [
+        {
+          "label": "broadinstitute.org/mitocarta",
+          "url": "https://www.broadinstitute.org/mitocarta"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Mick et al. 2012, Cell. “MITRAC links mitochondrial protein translocation to respiratory-chain assembly and translational regulation.”",
+      "url": "https://doi.org/10.1016/j.cell.2012.11.053"
+    },
+    {
+      "n": 2,
+      "text": "To et al. 2019, Cell. “A compendium of genetic modifiers of mitochondrial dysfunction reveals intra-organelle buffering.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.10.032"
+    },
+    {
+      "n": 3,
+      "text": "Billmann et al. 2026, Cell. “Global genetic interaction network of a human cell maps conserved principles and informs functional interpretation of gene co-essentiality profiles.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.03.044"
+    },
+    {
+      "n": 4,
+      "text": "Oughtred et al. 2021, Protein Science. “The BioGRID database: a comprehensive biomedical resource of curated protein, genetic, and chemical interactions.”",
+      "url": "https://doi.org/10.1002/pro.3978"
+    },
+    {
+      "n": 5,
+      "text": "Arroyo et al. 2016, Cell Metabolism. “A genome-wide CRISPR death screen identifies genes essential for oxidative phosphorylation.”",
+      "url": "https://doi.org/10.1016/j.cmet.2016.08.017"
+    },
+    {
+      "n": 6,
+      "text": "Aiyar et al. 2014, Nature Communications. “Mitochondrial protein sorting as a therapeutic target for ATP synthase disorders.”",
+      "url": "https://doi.org/10.1038/ncomms6585"
+    },
+    {
+      "n": 7,
+      "text": "Masud et al. 2025, Nature. “Genetic suppression features ABHD18 as a Barth syndrome therapeutic target.”",
+      "url": "https://doi.org/10.1038/s41586-025-09373-5"
+    },
+    {
+      "n": 8,
+      "text": "Rath et al. 2021, Nucleic Acids Research. “MitoCarta3.0: an updated mitochondrial proteome now with sub-organelle localization and pathway annotations.”",
+      "url": "https://doi.org/10.1093/nar/gkaa1011"
+    },
+    {
+      "n": 9,
+      "text": "Weraarpachai et al. 2012, American Journal of Human Genetics. “Mutations in C12orf62, a factor that couples COX I synthesis with cytochrome c oxidase assembly, cause fatal neonatal lactic acidosis.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2011.11.027"
+    },
+    {
+      "n": 10,
+      "text": "Aich et al. 2024, Nature Communications. “Defective mitochondrial COX1 translation due to loss of COX14 function triggers ROS-induced inflammation in mouse liver.”",
+      "url": "https://doi.org/10.1038/s41467-024-51109-y"
+    },
+    {
+      "n": 11,
+      "text": "Zhu et al. 1998, Nature Genetics. “SURF1, encoding a factor involved in the biogenesis of cytochrome c oxidase, is mutated in Leigh syndrome.”",
+      "url": "https://doi.org/10.1038/3804"
+    },
+    {
+      "n": 12,
+      "text": "Baccelli et al. 2019, Cancer Cell. “Mubritinib targets the electron transport chain complex I and reveals the landscape of OXPHOS dependency in acute myeloid leukemia.”",
+      "url": "https://doi.org/10.1016/j.ccell.2019.06.003"
+    }
+  ],
+  "sketch": "sketches/timm21-atp-synthase.svg"
+}

@@ -1,0 +1,13 @@
+number	field	source	note
+20	evidence[0].method; evidence[2].method; figures[1].caption; terms.levels[1].outcomes	parameter	minimum cells per pseudo-bulk (common.MIN_CELLS); 20% of the best brain region's capsid binding as the success threshold of the proposed overlay experiment
+2,000	evidence[0].method; evidence[1].method; evidence[2].method	parameter	bootstrap resamples (common.NBOOT)
+0.01	evidence[0].method; evidence[3].method	parameter	pseudocount in CP10K added to each median (common.PC)
+10,000	evidence[0].body	parameter	CP10K scaling (counts per 10,000 counts)
+95	figures[0].caption; figures[1].caption; evidence[0].body	parameter	95% bootstrap intervals
+3	figures[0].caption; evidence[1].body; evidence[1].method	parameter	minimum pseudo-bulks per class, collection or dataset to be shown or counted
+16	evidence[1].method	parameter	genes in the pan-endothelial normalizer (common.PANEC)
+0.1	evidence[1].method	parameter	genes with a brain-reference median below 0.1 CP10K are dropped from the pan-endothelial factor
+18	evidence[1].method	parameter	adult = 18 years or older (01_census_pb.py is_nonadult)
+500	evidence[2].method	parameter	minimum counts per brain cell in the Walchli samples (02_voigt_walchli.py)
+200	data[0]	parameter	maximum cells per donor group in the Census pull (00_census_pull.py CAP)
+7	evidence[2].body; figures[1].caption	identifier	author cluster 7 of Voigt et al. 2019 (the PLVAP-high cluster); 7 donors of the 2019 study are also in numbers.json voigt2019.n_donors

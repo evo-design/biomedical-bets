@@ -1,0 +1,297 @@
+{
+  "slug": "art1-human-heart",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cardiovascular",
+  "modality": "Drug targets",
+  "topics": [
+    "Species differences",
+    "Target safety",
+    "Proteomics"
+  ],
+  "title": "Human hearts may lack the ART1 found in mouse hearts, so mouse heart data on anti-ART1 drugs may not translate",
+  "short": "ART1 missing from human hearts",
+  "card": "Human hearts may make almost none of the surface enzyme ART1, which mouse hearts make in abundance. Heart findings in mice may not predict what anti-ART1 cancer antibodies do in patients.",
+  "significance": "The adult human heart may contain almost none of ART1, a muscle-surface enzyme that mouse hearts make in abundance, though papers and a patent call it a heart protein in both species. A drug's effects on the heart are usually first seen in mouse studies. If the target is missing from the human heart, those studies test something patients do not have. Male mice lacking the gene have weaker hearts, which has been taken as a warning that anti-ART1 cancer antibodies could weaken the heart. One program plans to test such an antibody as heart protection in mice. If human hearts lack the protein, neither the warning nor the hoped-for benefit would carry over. Skeletal muscle, which does make ART1 in people, would then be the tissue to watch.",
+  "summary": "We propose that the adult human heart makes little or no ART1 (also called ARTC1), whereas the mouse heart makes it in abundance, so that heart findings in mice may not predict what drugs aimed at ART1 do in people. ART1 is an enzyme anchored to the outer surface of muscle cells that attaches ADP-ribose to arginine residues of membrane and extracellular proteins. Mouse hearts and skeletal muscles carry its RNA and protein [1][2], and the literature describes the pattern as shared with humans. A 2002 survey of the gene family concluded that tissue specificity “is largely conserved in the human and mouse” and showed a band in human heart RNA on a Northern blot [3], and a 2023 study states that ARTC1 is “highly expressed in cardiac and skeletal muscles and conserved among different species, such as the human, rabbit, and mouse” [4]. ART1 has since become a drug target. Lung cancer cells that display it suppress CD8 T cells, and an antibody against it slowed tumor growth in mice [5]. Anti-ART1 antibodies for cancer are described in two patent applications, one of which states that “for both species, ARTC1 is expressed mainly in skeletal and heart muscles” [6][7]. Male mice lacking *Artc1* have weaker heart contraction, which led their authors to warn that anti-ARTC1 agents may decrease cardiac contractility [8]. A cardiology program plans to test a humanized antibody against heart injury in mouse ischemia-reperfusion models [9].\n\nIn an organ series profiled by one laboratory with one protocol across species [10], adult hearts carried 225.7 reads per kilobase per million (RPKM) of *ART1* RNA in mouse, 45.2 in rat, 31.6 in rabbit, and 3.3 in rhesus macaque, compared with 0 in both human adults, whose hearts carried 16.3 RPKM of the paralog *ART3* (Fig. 1A). Among 11,680 genes with one-to-one orthologs, *ART1* had the fifth-largest excess in mouse over human heart (Fig. 1C). None of 861 GTEx heart samples [11] reached 5 transcripts per million (TPM), compared with a median of 19.6 TPM in skeletal muscle (Fig. 1B). The protein data agree with the RNA. Among public heart proteomes that detected the paralog ART3, ART1 was found in 5 of 8 from mouse [12][13] and in none of 8 from human (Fig. 1D). The 3 mouse proteomes that missed it were the 3 smallest, and among proteomes larger than all 3, it was found in 5 of 5 mouse and 0 of 4 human hearts. One laboratory that profiled all three species with similar methods found it in every mouse heart chamber and in no human or pig chamber [14][23]. One of 3 human skeletal muscle proteomes detected ART1, at 5.23 parts per million (ppm). With the mouse ratio of ART1 to ART3, human heart ART1 would be near 1.2 to 2.7 ppm, and 4,411 to 5,320 proteins of a 13,500-protein human heart set are quantified above that level (Fig. 1E). The RNA values were public, and a 2024 preprint on divergent human-mouse heart genes lists *ART1* in its supplementary tables [15], but the protein comparison and its consequence for ART1-directed drugs have not been reported.\n\nThe low level is not limited to primates (Fig. 2A). Across 21 mammals in Bgee [16], adult hearts were high in mouse (99.5 TPM), rabbit, guinea pig, and platypus, intermediate in rat, dog, opossum, and three monkeys, and low in humans and other apes, marmoset, rhesus and cynomolgus macaques, pig (0.015 TPM), cow, horse, and naked mole-rat. Because opossum and platypus hearts express it, this pattern points to several independent losses. The species pattern also makes pig hearts, which lacked ART1 protein as well in all 5 pig proteomes, a closer model of human hearts than mouse hearts. Median *ART1* in human heart libraries was 0 to 0.072 TPM at every stage, from embryo to adult (Fig. 2B), and failing left ventricles did not regain *ART1* RNA (Fig. 2C) [17]. Two things remain open. The 2002 Northern band is unexplained, and no study has stained human myocardium with an anti-ART1 drug candidate. If the absence holds, cardiac contractility signals in *Artc1*-deficient mice say little about patients, mouse ischemia-reperfusion results would not support a cardiac indication, and the on-target tissue to monitor in people would be skeletal muscle. Targeted mass spectrometry of ART1 peptides in human left ventricle and skeletal muscle from the same donors, with mouse heart as a positive control, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: bars of adult heart ART1 and ART3 RNA in mouse, rat, rabbit, rhesus macaque, and human, with human ART1 at zero; GTEx ART1 RNA in every left ventricle, atrial appendage, and skeletal muscle sample; a histogram of mouse-over-human heart contrasts with ART1 near the far right; dots showing ART1 protein detected in most mouse heart proteomes and absent from all human and pig heart proteomes while ART3 is detected in all; and the abundance distribution of human heart proteins with the level expected for ART1 marked.",
+      "caption": "Adult mouse hearts make ART1 RNA and protein, and adult human hearts show neither. (A) Median *ART1* and *ART3* RNA in adult hearts of five species profiled with one protocol (mouse 4, rat 4, rabbit 4, rhesus macaque 11, and human 2 samples); human *ART1* was 0. (B) *ART1* RNA in every GTEx v8 left ventricle (432), atrial appendage (429), and skeletal muscle (803) sample; bars mark medians and the dashed line 5 TPM. (C) Contrast between mouse and human adult heart, log2((mouse + 1) / (human + 1)) RPKM, for 11,680 genes with one-to-one orthologs and at least 1 RPKM in either heart; *ART1* ranks fifth. (D) ART1 and ART3 protein in public proteomes that detected ART3, one column per study: 8 mouse heart, 8 human heart, and 5 pig heart studies, with 2 mouse and 3 human skeletal muscle studies as detection controls. Filled, detected; open, not detected. (E) Exploratory depth check: abundance of the 13,500 proteins of the integrated human heart set; the shaded band is the ART1 level expected at the mouse ART1/ART3 ratio (1.2 to 2.7 ppm), and the line marks ART3 (36.9 ppm).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: adult heart ART1 RNA in 21 mammals grouped by lineage, high in mouse, rabbit, guinea pig, and platypus and low in humans, apes, pig, cow, and horse; human heart ART1 RNA in prenatal, childhood, and adult samples, with medians near zero at every stage; and ART1 RNA in non-failing and failing human left ventricles, all low.",
+      "caption": "Low cardiac *ART1* is shared by humans and several other mammals, holds at every human age, and does not return in failing hearts. (A) Adult heart *ART1* RNA in 21 mammals from Bgee: the large dot is the median of experiment medians (magenta, at least 10 TPM; lavender, 2 to 10; dark gray, below 2) and small light gray dots are single experiments; dashed lines mark 2 and 10 TPM. (B) *ART1* in human heart libraries from Bgee, prenatal (41), postnatal under 18 years (11), and adult (42); bars mark medians. (C) *ART1* in left ventricles of 161 non-failing donors and of patients with dilated (161), hypertrophic (28), or peripartum (6) cardiomyopathy (MAGNet); dashed lines in B and C mark 1 TPM.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Adult human hearts carry almost no *ART1* RNA, while mouse, rat, and rabbit hearts carry tens to hundreds of RPKM.",
+      "body": "In the developmental series of Cardoso-Moreira and colleagues [10], which profiled organs of several species with one protocol, the median adult heart value was 225.7 RPKM in mouse, 45.2 in rat, 31.6 in rabbit, 3.3 in rhesus macaque, and 0 in human. All 44 human heart samples, from embryo to older middle age, were at or below 0.019 RPKM, while the paralog *ART3* reached 16.3 RPKM in adult human heart, so the absence is specific to *ART1*. Among 11,680 one-to-one orthologs expressed in either heart, *ART1* ranked fifth by the excess of mouse over human. GTEx [11] agrees. In 432 left ventricles the median was 0.054 TPM and in 429 atrial appendages 0, with no heart sample reaching 5 TPM (maximum 1.71), compared with 19.6 TPM in 803 skeletal muscle samples and 28.7 TPM of *ART3* in left ventricle.",
+      "limitations": "The developmental series has only two adult human hearts, and RPKM and TPM from different projects are not directly comparable. RNA levels do not measure protein, and a protein made at low RNA levels with a long life cannot be excluded from RNA alone.",
+      "data": "Cardoso-Moreira et al. 2019 RNA-seq (ArrayExpress E-MTAB-6798, -6811, -6782, -6813, -6814); GTEx v8 gene TPM; Ensembl 116 orthologs",
+      "method": "Adult hearts were mouse P63, rat P112, rabbit P186, macaque 3 years and older, and human young adult and older middle age, summarized by the median RPKM. The contrast was log2((mouse + 1) / (human + 1)) for genes with one-to-one orthologs and at least 1 RPKM in either adult heart. GTEx values are per-sample TPM from the consortium's gene matrix."
+    },
+    {
+      "heading": "ART1 protein appears in 5 of 8 mouse heart proteomes and in none of 8 human heart proteomes that detect its paralog ART3.",
+      "body": "Expression Atlas [12] and PaxDb [13] hold public heart proteomes, and those that detected ART3 were compared. Mouse Art1 was detected in 5 of 8 studies, including Huttlin and colleagues' tissue atlas [18], and the three that report abundance in ppm put it at 4.53 to 17.0 ppm. The 3 mouse studies that missed it were the 3 smallest, with 1,891 to 4,610 proteins. Human ART1 was absent from 8 of 8 heart proteomes, among them the region-resolved map of Doll and colleagues [19] and a 29-tissue atlas quantifying 9,406 heart proteins. Each of the 8 detected ART3, which human hearts make at lower RNA levels than mouse hearts make *Art1*. Among proteomes with more than 4,610 proteins, the size of the largest mouse proteome that missed it, ART1 was found in 5 of 5 mouse and 0 of 4 human hearts. Across all 16 the difference gives Fisher's exact P = 0.026, unchanged when the two mouse studies from one laboratory are counted once (4 of 7 mouse laboratories). It was also absent from the integrated human heart set of 13,500 proteins. Detection is possible in human tissue. One of 3 human skeletal muscle proteomes quantified ART1, at 5.23 ppm. One laboratory measured all four chambers of mouse and pig hearts [14] and, in a separate study with similar methods, three chambers of human hearts [23], finding ART1 in every mouse chamber and in none of the pig or human chambers. Pig ART1 was absent from all 5 pig heart proteomes, while ART3 was present. None of the 27 human or 50 mouse ART1 tryptic peptides is shared with another ART family member, so detections cannot come from a paralog.",
+      "limitations": "Absence from a proteome means the protein was not identified, not that it is zero. Smaller proteomes can miss ART1 where it is made: 3 of 8 mouse heart proteomes missed it, and it was absent from all 3 rat heart proteomes, which detected ART3, although rat hearts carry intermediate *ART1* RNA. No single human study measured heart and skeletal muscle deeply enough to compare them directly, so the depth argument rests on comparisons across studies.",
+      "data": "Expression Atlas baseline proteomics (E-PROT-1, -10, -11, -13, -15, -29, -45, -62, -79, -81, -85, -91, -92, -114, -115, -120, -126, -131, -141, -151); PaxDb 6.1 heart and muscle datasets; UniProt ART family sequences",
+      "method": "Every heart and skeletal muscle proteome of human, mouse, pig, and rat in the two resources was assigned to a study, and a study counted once, pooling its copies in both resources and all the chambers or conditions it measured. A study of any species entered the comparison only when ART3 was detected in it, which set aside 3 mouse and 1 human heart study. PaxDb's integrated sets that pool several studies, a PeptideAtlas compendium, fetal hearts, and muscle grown from stem cells were not counted as studies. The expected human level, an exploratory depth check, is human heart ART3 (36.9 ppm) multiplied by the mouse ART1/ART3 ratio (0.034 to 0.072). The ratio comes from three PaxDb mouse heart studies and from PaxDb's integrated mouse heart set, which combines PaxDb's mouse heart datasets. Tryptic peptides were 7 to 30 residues with up to one missed cleavage, isoleucine read as leucine."
+    },
+    {
+      "heading": "Human hearts carry almost no *ART1* RNA from embryo to adult, and failing left ventricles do not regain it.",
+      "body": "Bgee [16] holds human heart RNA-seq outside GTEx. In 41 prenatal libraries the median was 0 TPM (maximum 0.43), in 11 libraries from children and adolescents 0 (maximum 0.04), and in 42 adult libraries 0.072 (maximum 1.91), with left ventricle no different from whole heart. These libraries include the 44 developmental-series samples [10], every one near zero, and the libraries from other experiments are as low. Of the 366 MAGNet left ventricles deposited with [17], 356 have NCBI-computed values. In these, the median *ART1* was 0.14 TPM in 161 non-failing donors, 0.088 in 161 hearts with dilated cardiomyopathy, 0.081 in 28 with hypertrophic cardiomyopathy, and 0.16 in 6 with peripartum cardiomyopathy. No sample reached 5 TPM, while the heart failure marker *NPPA* rose from 169 to 1,413 TPM between non-failing and dilated hearts.",
+      "limitations": "Prenatal libraries come from 2 experiments, most prenatal and childhood libraries are the developmental-series samples, and the childhood group is small. Disease cohorts sample end-stage hearts at transplant or assist-device placement, not acute ischemic injury, which is the setting of the mouse studies.",
+      "data": "Bgee 16.0 processed RNA-seq (human heart libraries); MAGNet left ventricle RNA-seq (GEO GSE141910, NCBI-computed TPM)",
+      "method": "Bgee libraries listed twice under two project accessions were counted once and grouped by annotated stage (post-fertilization or Carnegie stages as prenatal, adult as 18 years or older). MAGNet groups follow the deposited etiology; 10 of 366 deposited samples lacked NCBI TPM values and were left out."
+    },
+    {
+      "heading": "Low cardiac *ART1* arose several times in mammals, so pig hearts resemble human hearts and mouse hearts are the outliers.",
+      "body": "Across 21 mammals with adult heart RNA-seq in Bgee [16], heart *ART1* was high (10 TPM or more) in mouse (99.5), rabbit (13.1), guinea pig (11.2), and platypus (22.9); intermediate in rat (3.1), dog (4.5), baboon (4.9), opossum (4.1), and two other monkeys; and low in human (0.056), chimpanzee, bonobo, gorilla, marmoset, rhesus (1.49) and cynomolgus (1.04) macaques, naked mole-rat, pig (0.015), cow (0.12), and horse (0.22). Pig heart stayed at or below 0.08 TPM in each of 7 experiments while pig skeletal muscle carried 25.0 TPM. Because the marsupial and monotreme hearts express *ART1*, the low state most likely arose independently in apes and marmoset, in hoofed mammals, and in the naked mole-rat. An older measurement of cardiac membrane ADP-ribosyltransferase activity found it lowest in pig and highest in mouse [20].",
+      "limitations": "Several species rest on one experiment and few libraries. Six species lacked adult heart libraries in Bgee (goat, mouse lemur, and green monkey) or matching ortholog identifiers (cat, sheep, and pangolin), and the parsimony argument assumes no gains of expression. Rat values vary widely between experiments.",
+      "data": "Bgee 16.0 processed RNA-seq for 27 mammals (21 with adult heart libraries and matching ortholog identifiers); Ensembl REST orthologs of human ART1",
+      "method": "Libraries listed twice by Bgee, under an ENA and an SRA project with identical values, were counted once. For each species, the median adult heart TPM in each experiment was taken, and the species value was the median over experiments, with ortholog copies summed. Classes were high at 10 TPM or more, intermediate at 2 to 10, and low below 2."
+    }
+  ],
+  "against": [
+    {
+      "heading": "A 2002 Northern blot showed an ART1 band in human heart RNA, and nothing in public data explains it",
+      "body": "The gene-family survey that called ART1 expression conserved showed a band in its human heart lane, near the size of the skeletal muscle band [3]. Its probe is described only as ART-specific, and the source of the heart RNA is not given. The closest paralog, *ART5*, is at most 70% identical to the *ART1* coding sequence over any 100 bases, which makes cross-hybridization unlikely, and *ART1* in GTEx hearts does not track skeletal muscle markers (Spearman ρ −0.05 in left ventricle). Hundreds of sequenced hearts disagree with this one blot, but the blot remains unexplained."
+    },
+    {
+      "heading": "Failing to detect ART1 does not show it is absent, and a small amount of surface ART1 could still matter for an antibody",
+      "body": "Proteomes miss low-abundance proteins, and ART1 lies on the cell surface, where an antibody that kills the cells it binds could act on a few molecules per cell. The Human Protein Atlas labels the little *ART1* RNA in heart muscle as enriched in cardiomyocytes [21], the cells a drug would reach, and one patent application reports very weak staining of human heart muscle, with the data not shown [7]. Whether anti-ART1 antibodies bind human myocardium has not been tested."
+    },
+    {
+      "heading": "The consequence rests on preclinical programs, and mouse studies of anti-ART1 antibodies found no muscle toxicity",
+      "body": "No anti-ART1 drug is in human trials. In wild-type mice, an antibody against mouse ARTC1 did not raise creatine kinase or liver enzymes [7], so the mouse heart has not yet produced a safety signal that could mislead. Human skeletal muscle does make ART1 (19.6 TPM in GTEx), so muscle remains an on-target tissue in people, and the claim does not imply that the drugs are free of on-target effects."
+    },
+    {
+      "heading": "Rat and macaque hearts carry some ART1, so the contrast is clearest for mouse, rabbit, and guinea pig",
+      "body": "Rat hearts carried 3.1 TPM in Bgee with wide variation between experiments, and rhesus and cynomolgus macaques, the usual species for antibody toxicology, carried 1.49 and 1.04 TPM. These species may carry enough cardiac ART1 to show effects. The claim therefore concerns mouse findings first, and toxicology in macaques would need its own check of cardiac ART1 protein."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure ART1 protein in human heart",
+        "plan": "Run targeted mass spectrometry for ART1-unique peptides in left ventricle, atrium, and skeletal muscle from the same human donors, with mouse heart and muscle as positive controls and heavy-labeled peptides for quantification.",
+        "outcomes": "ART1 in human left ventricle below a fiftieth of same-donor muscle, with mouse heart clearly positive, would confirm the claim at the protein level. Detectable but much lower heart levels would narrow it to a large quantitative gap, and heart levels near muscle levels would overturn it."
+      },
+      {
+        "title": "Stain human and mouse hearts with drug candidates",
+        "plan": "Stain human and mouse heart and skeletal muscle sections with anti-ART1 antibodies in development and with an independent antibody, including *Artc1*-deficient mouse tissue as a specificity control, and measure surface binding on isolated human cardiomyocytes by flow cytometry.",
+        "outcomes": "No binding to human myocardium with clear binding to mouse heart would mean mouse cardiac findings do not transfer for these drugs. Weak specific binding to human heart would keep cardiac monitoring in early trials, and strong binding would contradict the RNA and proteome data."
+      },
+      {
+        "title": "Test cardiac effects in a matched model",
+        "plan": "Repeat the contractility and ischemia-reperfusion experiments in mice whose *Artc1* is replaced by the human gene with its regulatory region, or in pigs, and compare antibody effects with wild-type mice.",
+        "outcomes": "Loss of the cardiac phenotype in the humanized mice or in pigs would show that the mouse heart result reflects mouse expression. A persisting phenotype would point to effects outside the heart, such as skeletal muscle or immune cells, that may still apply to people."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Are there other heart genes like ART1, and have they misled before?",
+      "a": "In the same ranking of 11,680 orthologs, *TRIM72*, which encodes MG53, ranks three places below *ART1*. MG53 was proposed as a cardioprotective factor and injury biomarker from rodent work, and human hearts were later found to lack it [22]. A systematic list of heart genes made in mice and not in humans, checked at the protein level, could flag targets whose mouse cardiac biology does not apply."
+    },
+    {
+      "q": "Which animal model fits human cardiac ART1?",
+      "a": "Pig hearts lacked ART1 at the RNA and protein level, and cow and horse hearts were low, while mouse, rabbit, and guinea pig hearts were high. For questions about the heart, pigs would mimic the human state, and for skeletal muscle, where every species tested expresses *ART1*, mice remain informative."
+    }
+  ],
+  "prior_art": "Mouse cardiac and skeletal muscle expression of *Art1* was described in 1998, in a paper that also noted that human *ART1* was absent from the public EST collection [1]. Cardiac membrane ADP-ribosyltransferase activity was found to differ between species, lowest in pig and highest in mouse, but without human data [20]. Later papers and a patent application describe cardiac expression as shared by humans and mice [3][4][7]. The RNA values are public in GTEx, the Human Protein Atlas, and the developmental series, and a 2024 preprint on divergently expressed human-mouse heart genes lists *ART1* in its supplementary tables without discussing it [15]. An earlier study showed that MG53 is absent from human hearts, as it is from pig and sheep hearts but not rodent hearts [22]. We add the protein-level comparison across mouse, human, and pig heart proteomes with a depth control, the species survey, and the consequence for ART1-directed drugs.",
+  "data": [
+    {
+      "name": "Cardoso-Moreira et al. 2019 organ development RNA-seq (ArrayExpress)",
+      "detail": "Processed RPKM tables for mouse, rat, rabbit, rhesus macaque, and human heart across development (E-MTAB-6798, -6811, -6782, -6813, -6814).",
+      "links": [
+        {
+          "label": "ebi.ac.uk/biostudies (E-MTAB-6814)",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6814"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8",
+      "detail": "Gene TPM for 432 left ventricle, 429 atrial appendage, and 803 skeletal muscle samples, with sample attributes.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    },
+    {
+      "name": "Expression Atlas baseline proteomics and PaxDb 6.1",
+      "detail": "Heart and skeletal muscle proteomes of human, mouse, pig, and rat (20 Expression Atlas experiments and 34 PaxDb datasets).",
+      "links": [
+        {
+          "label": "ebi.ac.uk/gxa",
+          "url": "https://www.ebi.ac.uk/gxa/"
+        },
+        {
+          "label": "pax-db.org",
+          "url": "https://pax-db.org/"
+        }
+      ]
+    },
+    {
+      "name": "Bgee 16.0 processed RNA-seq",
+      "detail": "Per-library TPM of ART1 orthologs in heart and skeletal muscle of 27 mammals, 21 of them with usable adult heart data.",
+      "links": [
+        {
+          "label": "bgee.org",
+          "url": "https://www.bgee.org/download/processed-expression-values"
+        }
+      ]
+    },
+    {
+      "name": "MAGNet left ventricle RNA-seq (GEO GSE141910)",
+      "detail": "NCBI-computed TPM for 356 non-failing and failing human left ventricles.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/geo (GSE141910)",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141910"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl and UniProt",
+      "detail": "Human-mouse orthologs (Ensembl 116), ART family transcript sequences, and ART family protein sequences of human and mouse.",
+      "links": [
+        {
+          "label": "ensembl.org",
+          "url": "https://www.ensembl.org/"
+        },
+        {
+          "label": "uniprot.org",
+          "url": "https://www.uniprot.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Braren et al. 1998, Biochemical Journal. “Molecular characterization and expression of the gene for mouse NAD+:arginine ecto-mono(ADP-ribosyl)transferase, Art1.”",
+      "url": "https://doi.org/10.1042/bj3360561"
+    },
+    {
+      "n": 2,
+      "text": "Leutert et al. 2018, Cell Reports. “Proteomic characterization of the heart and skeletal muscle reveals widespread arginine ADP-ribosylation by the ARTC1 ectoenzyme.”",
+      "url": "https://doi.org/10.1016/j.celrep.2018.07.048"
+    },
+    {
+      "n": 3,
+      "text": "Glowacki et al. 2002, Protein Science. “The family of toxin-related ecto-ADP-ribosyltransferases in humans and the mouse.”",
+      "url": "https://doi.org/10.1110/ps.0200602"
+    },
+    {
+      "n": 4,
+      "text": "Ma et al. 2023, Journal of Molecular Cell Biology. “ARTC1-mediated VAPB ADP-ribosylation regulates calcium homeostasis.”",
+      "url": "https://doi.org/10.1093/jmcb/mjad043"
+    },
+    {
+      "n": 5,
+      "text": "Wennerberg et al. 2022, Science Translational Medicine. “Expression of the mono-ADP-ribosyltransferase ART1 by tumor cells mediates immune resistance in non-small cell lung cancer.”",
+      "url": "https://doi.org/10.1126/scitranslmed.abe8195"
+    },
+    {
+      "n": 6,
+      "text": "PCT patent application WO2023150797A2, “Targeting ART1 for cancer immunotherapy,” published August 10, 2023.",
+      "url": "https://patents.google.com/patent/WO2023150797A2/en"
+    },
+    {
+      "n": 7,
+      "text": "Universität Zürich and Universitätsklinikum Hamburg-Eppendorf. US patent application US20230151118A1, “ARTC1 ligands for cancer treatment,” published May 18, 2023 (description and Example 3).",
+      "url": "https://patents.google.com/patent/US20230151118A1/en"
+    },
+    {
+      "n": 8,
+      "text": "Ishiwata-Endo et al. 2023, bioRxiv. “Mono-ADP-ribosyltransferase 1 (Artc1)-deficiency decreases tumorigenesis, increases inflammation, decreases cardiac contractility, and reduces survival.”",
+      "url": "https://doi.org/10.1101/2023.02.06.527366"
+    },
+    {
+      "n": 9,
+      "text": "Montefiore Einstein Cardiology. “Groundbreaking research illuminates role of ART1.” Program description, accessed December 27, 2026.",
+      "url": "https://highlights.montefioreeinstein.org/cardiology/groundbreaking-research-illuminates-role-of-ART1"
+    },
+    {
+      "n": 10,
+      "text": "Cardoso-Moreira et al. 2019, Nature. “Gene expression across mammalian organ development.”",
+      "url": "https://doi.org/10.1038/s41586-019-1338-5"
+    },
+    {
+      "n": 11,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 12,
+      "text": "Moreno et al. 2021, Nucleic Acids Research. “Expression Atlas update: gene and protein expression in multiple species.”",
+      "url": "https://doi.org/10.1093/nar/gkab1030"
+    },
+    {
+      "n": 13,
+      "text": "Huang et al. 2025, Nucleic Acids Research. “PaxDb v6.0: reprocessed, LLM-selected, curated protein abundance data across organisms.”",
+      "url": "https://doi.org/10.1093/nar/gkaf1066"
+    },
+    {
+      "n": 14,
+      "text": "Linscheid et al. 2021, PLOS Biology. “Quantitative proteome comparison of human hearts with those of model organisms.”",
+      "url": "https://doi.org/10.1371/journal.pbio.3001144"
+    },
+    {
+      "n": 15,
+      "text": "Cappa et al. 2024, bioRxiv. “Interpretation of murine models of cardiac disease is enhanced by consideration of divergently expressed human-mouse orthologous genes.”",
+      "url": "https://doi.org/10.1101/2024.06.15.599153"
+    },
+    {
+      "n": 16,
+      "text": "Bastian et al. 2024, Nucleic Acids Research. “Bgee in 2024: focus on curated single-cell RNA-seq datasets, and query tools.”",
+      "url": "https://doi.org/10.1093/nar/gkae1118"
+    },
+    {
+      "n": 17,
+      "text": "Flam et al. 2022, Nature Cardiovascular Research. “Integrated landscape of cardiac metabolism in end-stage human nonischemic dilated cardiomyopathy.”",
+      "url": "https://doi.org/10.1038/s44161-022-00117-6"
+    },
+    {
+      "n": 18,
+      "text": "Huttlin et al. 2010, Cell. “A tissue-specific atlas of mouse protein phosphorylation and expression.”",
+      "url": "https://doi.org/10.1016/j.cell.2010.12.001"
+    },
+    {
+      "n": 19,
+      "text": "Doll et al. 2017, Nature Communications. “Region and cell-type resolved quantitative proteomic map of the human heart.”",
+      "url": "https://doi.org/10.1038/s41467-017-01747-2"
+    },
+    {
+      "n": 20,
+      "text": "McMahon et al. 1993, Biochemical Journal. “Developmental and biochemical characteristics of the cardiac membrane-bound arginine-specific mono-ADP-ribosyltransferase.”",
+      "url": "https://doi.org/10.1042/bj2930789"
+    },
+    {
+      "n": 21,
+      "text": "Human Protein Atlas, version 26.0. ART1 (ENSG00000129744), tissue cell type section: RNA tissue cell type enrichment in heart muscle, cardiomyocytes. Accessed December 28, 2026.",
+      "url": "https://www.proteinatlas.org/ENSG00000129744-ART1/tissue+cell+type"
+    },
+    {
+      "n": 22,
+      "text": "Lemckert et al. 2016, Cardiovascular Research. “Lack of MG53 in human heart precludes utility as a biomarker of myocardial injury or endogenous cardioprotective factor.”",
+      "url": "https://doi.org/10.1093/cvr/cvw017"
+    },
+    {
+      "n": 23,
+      "text": "Linscheid et al. 2020, Molecular & Cellular Proteomics. “Quantitative proteomics of human heart samples collected in vivo reveal the remodeled protein landscape of dilated left atrium without atrial fibrillation.”",
+      "url": "https://doi.org/10.1074/mcp.RA119.001878"
+    }
+  ],
+  "sketch": "sketches/art1-human-heart.svg"
+}

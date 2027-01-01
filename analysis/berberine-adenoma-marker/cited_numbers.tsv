@@ -1,0 +1,35 @@
+number	field	source	note
+216	summary	[2]	placebo patients with recurrent adenoma, full analysis set (Chen et al. 2020 abstract; asserted by 06_documents.py)
+462	summary	[2]	placebo patients in the full analysis set (Chen et al. 2020 abstract)
+155	summary; evidence[4].body	[2]	berberine patients with recurrent adenoma, full analysis set (Chen et al. 2020 abstract)
+429	summary	[2]	berberine patients in the full analysis set (Chen et al. 2020 abstract)
+47	summary	[2]	recurrence in the placebo group, percent, as printed in Chen et al. 2020 and Wu et al. 2023 (216/462 = 46.8%, numbers.json record.trial_pct_placebo)
+36	summary	[2]	recurrence in the berberine group, percent, as printed (155/429 = 36.1%, numbers.json record.trial_pct_berberine)
+-0.4403	summary; figures[1].caption; evidence[0].body; evidence[2].body	[1]	Pearson r printed in Fig. S6M of Wu et al. (placebo, NNMT vs DNMT1)
+0.0103	summary; figures[1].caption; evidence[2].body	[1]	two-sided P printed in Fig. S6M; also numbers.json count.p_two_sided_at_33 rounded
+-0.5463	figures[1].caption; evidence[0].body; evidence[2].body	[1]	Pearson r printed in Fig. 6A (berberine)
+0.0018	figures[1].caption; evidence[2].body	[1]	two-sided P printed in Fig. 6A
+0.0498	summary; evidence[1].body	[1]	P printed in Fig. 6B (berberine NNMT, recurrent vs non-recurrent)
+0.0084	evidence[1].body	[1]	P printed in Fig. 6C (berberine DNMT1)
+0.1300	evidence[1].body	[1]	P printed in Fig. 6E (placebo NNMT)
+0.2630	evidence[1].body	[1]	P printed in Fig. 6F (placebo DNMT1)
+62	summary; evidence[2].body	[1]	"retrospective study of 62 tumor samples" in the abstract of Wu et al.; also numbers.json count.abstract_stated_total (30 + 32)
+22	evidence[3].body	[8]	protocol and statistical analysis plan "Final Version (Dec. 22, 2018)" (asserted by 06_documents.py)
+95	summary; figures[0].caption; figures[1].caption; evidence[0].body; evidence[1].method	parameter	confidence level of intervals and digitization bands
+0.05	figures[0].caption; evidence[1].limitations; evidence[4].method; terms	parameter	two-sided significance level
+80	summary; figures[0].caption	parameter	target power (percent); also the per-arm size reaching it (numbers.json power.n80_dnmt1)
+5	evidence[1].body	parameter	relative window around a printed P used to score random pairings
+3	evidence[2].body	parameter	smallest sample size searched for the implied n
+1000	evidence[2].body	parameter	largest sample size searched for the implied n; also the number of simulated studies per size (numbers.json power.nsim)
+1	evidence[2].method	parameter	the 1 in the (n+1)p quartile definition
+0.5	figures[0].caption; evidence[0].body; evidence[0].method	parameter	staining units per odds ratio step; also the continuity correction for the quadrant table
+20	evidence[4].method	parameter	smallest simulated size and step (adenomas per arm)
+200	evidence[4].method	parameter	largest simulated size (adenomas per arm)
+24	evidence[3].body; data	identifier	access date of the documents (24 December 2026)
+2026	evidence[3].body; data	identifier	year of access
+1	summary; evidence[2].body; evidence[2].data	identifier	page of Wu et al. 2023 (article PDF, page 1 of 16): abstract
+10	summary; evidence[2].body; evidence[2].data; evidence[3].body	identifier	page of Wu et al. 2023 (article PDF, page 10 of 16): main text on the adenoma study
+11	summary; evidence[1].body; evidence[1].data; evidence[2].body; evidence[2].data; evidence[3].body	identifier	page of Wu et al. 2023 (article PDF, page 11 of 16): Fig. 6 and its legend
+12	evidence[3].body	identifier	page of Wu et al. 2023 (article PDF, page 12 of 16): Methods, patient specimens
+14	summary; evidence[1].body; evidence[1].data; evidence[2].body; evidence[2].data	identifier	page of Wu et al. 2023 article PDF (Methods, statistics) and of its Supporting Information PDF (Fig. S6 legend)
+5.5	evidence[0].method	identifier	language model version (Claude Opus 5.5, Anthropic) that judged one Fig. 6A component to hold two marks

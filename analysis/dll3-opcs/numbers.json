@@ -1,0 +1,529 @@
+{
+ "cellxgene (02_cxg_summary.py)": {
+  "astrocyte_cp10k": 0.012477810129309397,
+  "astrocyte_frac": 0.004304388764567054,
+  "celltypes_ge1000": 38,
+  "collection_opc_frac_max": 0.2379809793959647,
+  "collection_opc_frac_min": 0.043674698795180725,
+  "collections_opc_above_neuron": 6,
+  "collections_opc_above_other": 7,
+  "collections_opc_cp10k_above_other": 7,
+  "collections_with_both": 6,
+  "collections_with_opc": 7,
+  "contexts_ge200": 61,
+  "contexts_top5": [
+   {
+    "cell_type": "differentiation-committed oligodendrocyte precursor",
+    "cns": "brain",
+    "cp10k_DLL3": 1.198587312544149,
+    "n_cells": 640.0,
+    "n_datasets": 2.0
+   },
+   {
+    "cell_type": "progenitor cell",
+    "cns": "brain",
+    "cp10k_DLL3": 0.9134414596296331,
+    "n_cells": 273.0,
+    "n_datasets": 1.0
+   },
+   {
+    "cell_type": "oligodendrocyte precursor cell",
+    "cns": "spinal cord",
+    "cp10k_DLL3": 0.7317737912539816,
+    "n_cells": 3191.0,
+    "n_datasets": 2.0
+   },
+   {
+    "cell_type": "oligodendrocyte precursor cell",
+    "cns": "brain",
+    "cp10k_DLL3": 0.49469852955839005,
+    "n_cells": 155047.0,
+    "n_datasets": 113.0
+   },
+   {
+    "cell_type": "GABAergic neuron",
+    "cns": "spinal cord",
+    "cp10k_DLL3": 0.08506801605560912,
+    "n_cells": 1790.0,
+    "n_datasets": 1.0
+   }
+  ],
+  "datasets_read": 124,
+  "first_neuronal_context": {
+   "cns": "spinal cord",
+   "cp10k": 0.08506801605560912,
+   "n_cells": 1790,
+   "name": "GABAergic neuron",
+   "rank": 5
+  },
+  "glioma": {
+   "56c4912d-2bae-4b64-98f2-af8a84389208": {
+    "malignant_cp10k": 1.327402591948406,
+    "malignant_n": 390761,
+    "opc_cp10k": 1.1117200929736573,
+    "opc_n": 21589,
+    "ratio": 1.194007916505166
+   },
+   "774c18c5-efa1-4dc5-9e5e-2c824bab2e34": {
+    "malignant_cp10k": 0.449078078639438,
+    "malignant_n": 1091,
+    "opc_cp10k": 4.1403301228782725,
+    "opc_n": 406,
+    "ratio": 0.10846431692921339
+   }
+  },
+  "hbca_opc_n": 102941,
+  "microglia_cp10k": 0.008751934907855367,
+  "microglia_frac": 0.0029495856103651697,
+  "neuron_cp10k": 0.04463349993333546,
+  "neuron_datasets": 118,
+  "neuron_frac": 0.07285329190502625,
+  "neuron_mean_total": 26778.196771790557,
+  "neuron_n": 4552121,
+  "neuron_pos": 331637,
+  "oligodendrocyte_cp10k": 0.006996763797355647,
+  "oligodendrocyte_frac": 0.0027347144739424184,
+  "opc_EGFR_cp10k": 1.8863648810657672,
+  "opc_EGFR_frac": 0.5451766238624417,
+  "opc_EGFR_over_DLL3_cp10k": 3.813160477250047,
+  "opc_GPR17_cp10k": 1.1593574699531344,
+  "opc_OLIG2_cp10k": 2.118652127136406,
+  "opc_PDGFRA_cp10k": 3.699674095951295,
+  "opc_PDGFRA_frac": 0.7612336904293536,
+  "opc_collections": 7,
+  "opc_cp10k": 0.49469852955839005,
+  "opc_datasets": 113,
+  "opc_frac": 0.22186175804755978,
+  "opc_mean_total": 7330.930305004289,
+  "opc_n": 155047,
+  "opc_neuron_frac_ratio": 3.0453223491504744,
+  "opc_neuron_ratio": 11.08357019497174,
+  "opc_neuron_ratio_boot_hi": 12.606219814633647,
+  "opc_neuron_ratio_boot_lo": 9.389780170183382,
+  "opc_over_second_celltype": 7.569923202202143,
+  "opc_pos": 34399,
+  "opc_rank_DLL3_celltypes_ge1000": 1,
+  "opc_rank_by_gene": {
+   "AQP4": 20,
+   "CLDN5": 26,
+   "DLL3": 1,
+   "EGFR": 13,
+   "GPR17": 1,
+   "MOG": 4,
+   "OLIG2": 1,
+   "P2RY12": 6,
+   "PDGFRA": 1,
+   "SNAP25": 20
+  },
+  "paired_datasets": 112,
+  "paired_median_ratio_neuron": 10.332211578273785,
+  "paired_opc_cp10k_above_neuron": 110,
+  "paired_opc_cp10k_above_other": 112,
+  "paired_opc_frac_above_other": 112,
+  "paired_with_neurons": 110,
+  "positive_controls": {
+   "AQP4": {
+    "expected": "CL:0000127",
+    "recovered": true,
+    "top": "CL:0000127",
+    "top_name": "astrocyte"
+   },
+   "CLDN5": {
+    "expected": "CL:0000115",
+    "recovered": true,
+    "top": "CL:0002144",
+    "top_name": "capillary endothelial cell"
+   },
+   "MOG": {
+    "expected": "CL:0000128",
+    "recovered": true,
+    "top": "CL:0000128",
+    "top_name": "oligodendrocyte"
+   },
+   "P2RY12": {
+    "expected": "CL:0000129",
+    "recovered": false,
+    "top": "CL:0000878",
+    "top_name": "central nervous system macrophage"
+   },
+   "PDGFRA": {
+    "expected": "CL:0002453",
+    "recovered": true,
+    "top": "CL:0002453",
+    "top_name": "oligodendrocyte precursor cell"
+   },
+   "SNAP25": {
+    "recovered": true,
+    "top": "CL:0000617",
+    "top_name": "GABAergic neuron"
+   }
+  },
+  "progenitor_context": {
+   "cp10k_DLL3": 0.9134414596296331,
+   "cp10k_GPR17": 3.166996284635164,
+   "cp10k_OLIG2": 4.948646479180586,
+   "cp10k_PDGFRA": 3.531638327478131,
+   "n_cells": 273,
+   "n_datasets": 1
+  },
+  "second_celltype": {
+   "cp10k": 0.06535053478673057,
+   "n_cells": 13642,
+   "n_datasets": 8,
+   "name": "caudal ganglionic eminence derived GABAergic cortical interneuron"
+  },
+  "skipped_datasets": [],
+  "stage": {
+   "adult_OPC": {
+    "cp10k": 0.49469852955839005,
+    "frac": 0.22186175804755978,
+    "n_cells": 155047,
+    "n_datasets": 113
+   },
+   "adult_neuron": {
+    "cp10k": 0.04463349993333546,
+    "frac": 0.07285329190502625,
+    "n_cells": 4552121,
+    "n_datasets": 118
+   },
+   "child_OPC": {
+    "cp10k": 0.3838585619408866,
+    "frac": 0.07434202320069852,
+    "n_cells": 24051,
+    "n_datasets": 4
+   },
+   "child_neuron": {
+    "cp10k": 0.10674182065538548,
+    "frac": 0.028278021289918596,
+    "n_cells": 39925,
+    "n_datasets": 3
+   },
+   "prenatal_OPC": {
+    "cp10k": 1.2361004250706218,
+    "frac": 0.19058679706601467,
+    "n_cells": 8180,
+    "n_datasets": 3
+   },
+   "prenatal_neuron": {
+    "cp10k": 0.26673813367220384,
+    "frac": 0.05407001840198105,
+    "n_cells": 88034,
+    "n_datasets": 3
+   }
+  }
+ },
+ "derived (05_numbers.py)": {
+  "astrocyte_pct": 0.43,
+  "child_opc_cp10k_2": 0.38,
+  "child_opc_neuron_ratio_1": 3.6,
+  "collection_max_pct": 23.8,
+  "collection_min_pct": 4.4,
+  "collection_opc_neuron_ratio": {
+   "Brain matters: Unveiling the Distinct Contributions of Region, Age, and Sex to Glia diversity and CNS Function": 18.95,
+   "Human Brain Cell Atlas v1.0": 9.68,
+   "Multi-omic profiling of the developing human cerebral cortex at the single cell level": 3.73,
+   "SEA-AD: Seattle Alzheimer\u2019s Disease Brain Cell Atlas": 13.71,
+   "Single nuclei RNA- sequencing from the white matter of individuals with progressive MS and non-neurological controls": 2.12,
+   "Transcriptomic cytoarchitecture reveals principles of human neocortex organization": 11.01
+  },
+  "collection_opc_neuron_ratio_max_1": 19.0,
+  "collection_opc_neuron_ratio_min_1": 2.1,
+  "collections": {
+   "Brain matters: Unveiling the Distinct Contributions of Region, Age, and Sex to Glia diversity and CNS Function": {
+    "neuron_pct": 1.3,
+    "opc_n": 1873,
+    "opc_over_other_frac_1": 45.3,
+    "opc_pct": 23.4,
+    "other_pct": 0.5
+   },
+   "Human Brain Cell Atlas v1.0": {
+    "neuron_pct": 8.9,
+    "opc_n": 102941,
+    "opc_over_other_frac_1": 3.5,
+    "opc_pct": 23.8,
+    "other_pct": 6.8
+   },
+   "Multi-omic profiling of the developing human cerebral cortex at the single cell level": {
+    "neuron_pct": 1.7,
+    "opc_n": 664,
+    "opc_over_other_frac_1": 5.3,
+    "opc_pct": 4.4,
+    "other_pct": 0.8
+   },
+   "SEA-AD: Seattle Alzheimer\u2019s Disease Brain Cell Atlas": {
+    "neuron_pct": 4.9,
+    "opc_n": 34808,
+    "opc_over_other_frac_1": 5.1,
+    "opc_pct": 20.5,
+    "other_pct": 4.0
+   },
+   "Single nuclei RNA- sequencing from the white matter of individuals with progressive MS and non-neurological controls": {
+    "neuron_pct": 5.1,
+    "opc_n": 153,
+    "opc_over_other_frac_1": 5.1,
+    "opc_pct": 10.5,
+    "other_pct": 2.1
+   },
+   "Single-cell analysis of prenatal and postnatal human cortical development": {
+    "neuron_pct": null,
+    "opc_n": 4217,
+    "opc_over_other_frac_1": 3.3,
+    "opc_pct": 7.5,
+    "other_pct": 2.3
+   },
+   "Transcriptomic cytoarchitecture reveals principles of human neocortex organization": {
+    "neuron_pct": 7.3,
+    "opc_n": 10391,
+    "opc_over_other_frac_1": 2.8,
+    "opc_pct": 19.0,
+    "other_pct": 6.7
+   }
+  },
+  "collections_with_neurons": 6,
+  "egfr_cp10k_2": 1.89,
+  "egfr_over_dll3_1": 3.8,
+  "egfr_pct": 54.5,
+  "garcia_deciles_opc_lead_from_top": 7,
+  "garcia_donor_max_pct": 24.2,
+  "garcia_donor_min_pct": 0.8,
+  "garcia_mh5_hi_2": 7.76,
+  "garcia_mh5_lo_2": 3.73,
+  "garcia_mh5_or_2": 5.24,
+  "garcia_mh_hi_2": 9.75,
+  "garcia_mh_lo_2": 5.41,
+  "garcia_mh_or_2": 7.23,
+  "garcia_opc_pct": 6.45,
+  "garcia_other_pct": 1.03,
+  "glioma": {
+   "56c4912d-2bae-4b64-98f2-af8a84389208": {
+    "malignant_cp10k_2": 1.33,
+    "opc_cp10k_2": 1.11,
+    "ratio_2": 1.19
+   },
+   "774c18c5-efa1-4dc5-9e5e-2c824bab2e34": {
+    "malignant_cp10k_2": 0.45,
+    "opc_cp10k_2": 4.14,
+    "ratio_2": 0.11
+   }
+  },
+  "glioma_groups": {
+   "56c4912d-2bae-4b64-98f2-af8a84389208 OPC": {
+    "cp10k_3": 1.112,
+    "frac_pct": 24.6,
+    "n_cells": 21589
+   },
+   "56c4912d-2bae-4b64-98f2-af8a84389208 malignant": {
+    "cp10k_3": 1.327,
+    "frac_pct": 18.1,
+    "n_cells": 390761
+   },
+   "56c4912d-2bae-4b64-98f2-af8a84389208 other": {
+    "cp10k_3": 0.026,
+    "frac_pct": 1.1,
+    "n_cells": 680439
+   },
+   "774c18c5-efa1-4dc5-9e5e-2c824bab2e34 OPC": {
+    "cp10k_3": 4.14,
+    "frac_pct": 59.1,
+    "n_cells": 406
+   },
+   "774c18c5-efa1-4dc5-9e5e-2c824bab2e34 malignant": {
+    "cp10k_3": 0.449,
+    "frac_pct": 8.0,
+    "n_cells": 1091
+   },
+   "774c18c5-efa1-4dc5-9e5e-2c824bab2e34 other": {
+    "cp10k_3": 0.005,
+    "frac_pct": 0.8,
+    "n_cells": 2092
+   },
+   "be884a28-0eac-4eca-9c23-1294a93cf56e OPC": {
+    "cp10k_3": 0.257,
+    "frac_pct": 2.7,
+    "n_cells": 3196
+   },
+   "be884a28-0eac-4eca-9c23-1294a93cf56e other": {
+    "cp10k_3": 0.226,
+    "frac_pct": 2.0,
+    "n_cells": 31095
+   }
+  },
+  "hbca_share_pct": 66.4,
+  "microglia_pct": 0.29,
+  "neuron_cp10k_3": 0.045,
+  "neuron_n_million_1": 4.6,
+  "neuron_pct": 7.3,
+  "oligodendrocyte_pct": 0.27,
+  "opc_cp10k_2": 0.49,
+  "opc_neuron_frac_ratio_1": 3.0,
+  "opc_neuron_ratio_1": 11.1,
+  "opc_neuron_ratio_hi_1": 12.6,
+  "opc_neuron_ratio_lo_1": 9.4,
+  "opc_over_second_1": 7.6,
+  "opc_pct": 22.2,
+  "opc_pct2": 22.19,
+  "paired_hbca_datasets": 101,
+  "pdgfra_cp10k_2": 3.7,
+  "pdgfra_pct": 76.1,
+  "prenatal_opc_cp10k_2": 1.24,
+  "prenatal_opc_neuron_ratio_1": 4.6,
+  "yang_cluster_mh_1": 36.9,
+  "yang_cluster_mh_hi_1": 61.3,
+  "yang_cluster_mh_lo_1": 22.3,
+  "yang_cluster_other_pct": 0.044,
+  "yang_cluster_pct": 2.48,
+  "yang_deciles_opc_lead_from_top": 8,
+  "yang_marker_mh_1": 50.2,
+  "yang_marker_mh_hi_1": 98.8,
+  "yang_marker_mh_lo_1": 25.6,
+  "yang_marker_other_pct": 0.036,
+  "yang_marker_pct": 2.77,
+  "yang_sample_ge50_max_pct": 6.1,
+  "yang_sample_ge50_min_pct": 0.0,
+  "yang_sample_max_pct": 6.1,
+  "yang_samples_ge50_opc": 8
+ },
+ "garcia (03_garcia.py)": {
+  "celltypes": {
+   "OPC": {
+    "frac": 0.0644526,
+    "median_total": 3552.5,
+    "n": 7618.0,
+    "pos": 491.0
+   },
+   "T_cell": {
+    "frac": 0.000769823,
+    "median_total": 1148.0,
+    "n": 1299.0,
+    "pos": 1.0
+   },
+   "astrocyte": {
+    "frac": 0.00584831,
+    "median_total": 1983.0,
+    "n": 16586.0,
+    "pos": 97.0
+   },
+   "endothelial": {
+    "frac": 0.0029035,
+    "median_total": 2585.0,
+    "n": 5855.0,
+    "pos": 17.0
+   },
+   "fibroblast": {
+    "frac": 0.00338066,
+    "median_total": 1697.0,
+    "n": 1479.0,
+    "pos": 5.0
+   },
+   "microglia": {
+    "frac": 0.00294372,
+    "median_total": 1890.0,
+    "n": 5775.0,
+    "pos": 17.0
+   },
+   "neuron": {
+    "frac": 0.0165826,
+    "median_total": 1349.0,
+    "n": 49389.0,
+    "pos": 819.0
+   },
+   "oligodendrocyte": {
+    "frac": 0.00660776,
+    "median_total": 1189.0,
+    "n": 51606.0,
+    "pos": 341.0
+   },
+   "pericyte": {
+    "frac": 0.000543478,
+    "median_total": 277.0,
+    "n": 1840.0,
+    "pos": 1.0
+   },
+   "smooth_muscle": {
+    "frac": 0.00431499,
+    "median_total": 646.0,
+    "n": 927.0,
+    "pos": 4.0
+   },
+   "unassigned": {
+    "frac": 0.00223015,
+    "median_total": 151.0,
+    "n": 29146.0,
+    "pos": 65.0
+   }
+  },
+  "deciles": {
+   "boot_hi": 9.74711,
+   "boot_lo": 5.40538,
+   "fisher_or": 6.60172,
+   "fisher_p": 1.56915e-193,
+   "mh_or": 7.22891,
+   "n_donors": 17.0,
+   "n_opc": 7618.0,
+   "opc_frac": 0.0644526,
+   "opc_median_total": 3552.5,
+   "opc_pos": 491.0,
+   "other_frac": 0.0103278,
+   "other_median_total": 1398.0,
+   "other_n": 123356.0,
+   "other_pos": 1274.0
+  },
+  "donor_opc_frac_max": 0.242236,
+  "donor_opc_frac_min": 0.00823045,
+  "donors": 17,
+  "quintiles": {
+   "boot_hi": 7.75745,
+   "boot_lo": 3.73016,
+   "fisher_or": 6.60172,
+   "fisher_p": 1.56915e-193,
+   "mh_or": 5.23956,
+   "n_donors": 17.0,
+   "n_opc": 7618.0,
+   "opc_frac": 0.0644526,
+   "opc_median_total": 3552.5,
+   "opc_pos": 491.0,
+   "other_frac": 0.0103278,
+   "other_median_total": 1398.0,
+   "other_n": 123356.0,
+   "other_pos": 1274.0
+  }
+ },
+ "yang (04_yang.py)": {
+  "cluster": {
+   "fisher_or": 57.3368,
+   "fisher_p": 2.36815e-60,
+   "mh_hi": 61.2693,
+   "mh_lo": 22.2633,
+   "mh_or": 36.9331,
+   "mh_p": 0.0,
+   "n_opc": 2375.0,
+   "opc_frac": 0.0248421,
+   "opc_median_total": 1503.0,
+   "opc_pos": 59.0,
+   "other_frac": 0.000444106,
+   "other_median_total": 1128.0,
+   "other_n": 47286.0,
+   "other_pos": 21.0
+  },
+  "marker": {
+   "fisher_or": 78.2392,
+   "fisher_p": 2.37144e-52,
+   "mh_hi": 98.7683,
+   "mh_lo": 25.5541,
+   "mh_or": 50.2388,
+   "mh_p": 0.0,
+   "n_opc": 1878.0,
+   "opc_frac": 0.027689,
+   "opc_median_total": 1550.0,
+   "opc_pos": 52.0,
+   "other_frac": 0.000363848,
+   "other_median_total": 1275.0,
+   "other_n": 27484.0,
+   "other_pos": 10.0
+  },
+  "sample_opc_frac_max": 0.0610687,
+  "sample_opc_frac_min": 0.0,
+  "samples": 12,
+  "samples_ge_5pct": 1
+ }
+}

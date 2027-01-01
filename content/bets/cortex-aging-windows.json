@@ -1,0 +1,197 @@
+{
+  "slug": "cortex-aging-windows",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Gene function",
+  "topics": [
+    "Brain aging",
+    "Cortical development",
+    "Single-cell RNA"
+  ],
+  "title": "In human cortex, aging may reverse perinatal but continue adolescent excitatory-neuron expression changes",
+  "short": "Aging and cortical development windows",
+  "card": "In excitatory neurons of the human cortex, prenatal-to-infant expression changes run opposite to adult cortical aging, while child-to-teen changes run with it. Cortical aging may thus partly undo and partly extend development.",
+  "significance": "Aging in the human cortex may undo the expression changes made by excitatory neurons around birth while carrying forward those made in adolescence. In public single-nucleus data from the developing cortex, genes that these neurons change between fetal life and infancy tend to change the opposite way in adult cortical aging. Genes they change between childhood and adolescence keep changing the same way, more so in upper layers. Astrocytes show no such reversal. This would be interesting beyond neuroscience because aging has been described both as a drift back toward an immature state and as development that runs on too long. Within one neuron type, each description may hold for a different developmental window. The correlations are modest, and the aging data come from bulk tissue.",
+  "summary": "We propose that adult aging of the human cortex may reverse the expression changes made by excitatory neurons from before birth to infancy and continue those made from childhood (3 to 12 years) to adolescence (13 to 20 years), more in upper and middle layers (L2/3 and L4) than in deep layers (L5/6). Bulk studies of prefrontal cortex found that many aging changes reverse or extend developmental ones [1][2]. The largest comparison, across 19 datasets, found that most genes that rise in development and fall in aging do not turn before adulthood [3]. These studies did not separate cell types or developmental windows. Single-nucleus data from the developing human cortex now cover donors from the fourth month of gestation to adulthood [4][5]. We summed expression per donor and cell class (709,372 nuclei from 106 donors), took the change between age bins, and correlated it across about 10,900 genes with an aging statistic from GTEx v8 frontal cortex (209 samples) and cortex (255 samples) of donors aged 20 to 79 [6].\n\nIn excitatory neurons, the prenatal-to-infant change correlated negatively with the aging statistic (partial ρ = −0.233; raw ρ = −0.192; 39 prenatal and 23 infant donors), the child-to-teen change correlated positively (partial ρ = 0.200; raw 0.267; 14 child and 15 teen donors), and the infant-to-child change was flat (0.017; Fig. 1A, B). The reversal held in both main cohorts (−0.252 and −0.173) and in every donor bootstrap resample, and inhibitory neurons showed it too (−0.196). Astrocytes did not. Their prenatal-to-infant change correlated positively with aging (0.164; 95% bootstrap interval 0.118 to 0.187), as did their later changes (Fig. 1B, C). The continuation was weaker and less certain in exploratory donor-level checks: removing any one donor left the correlation between 0.166 and 0.226, shuffling child and teen labels gave p = 0.027, and one cohort alone gave 0.128 (p = 0.14). The continuation was also not specific to excitatory neurons, since every cell class gave a positive child-to-teen correlation (0.124 to 0.200).\n\nBy layer group, the child-to-teen correlation was 0.207 in L2/3, 0.187 in L4, and 0.059 in L5/6 neurons. In donor bootstraps, the L2/3 correlation exceeded the L5/6 one by 0.109 on average (95% interval 0.042 to 0.173), and the deep-layer intervals included zero in every cohort (Fig. 1D). This fits the protracted maturation of upper-layer neurons [4][7] and the strong response of excitatory neurons, L2/3 neurons most of all, to aging [8][9]. The aging data come from bulk tissue, the child and teen groups are small, and in one cohort the raw laminar gap is smaller than the adjusted one, so the laminar part is the least certain. A single-nucleus aging reference from the same cortical areas, analyzed with the same windows, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: binned excitatory-neuron expression change against the adult aging statistic, falling for the prenatal-to-infant window and rising for the child-to-teen window; bars of partial correlations with aging by cell class and window, negative for prenatal to infant in excitatory and inhibitory neurons and positive in astrocytes; bootstrap intervals by cohort; and child-to-teen correlations by layer group, higher for L2/3 and L4 than for L5/6.",
+      "caption": "Developmental change in cortical excitatory neurons runs against aging across birth and with aging in adolescence, more in upper and middle layers. (A) Excitatory-neuron change (log2 counts per million, centered) for the prenatal-to-infant and child-to-teen windows, averaged within deciles of the adult cortex aging t for 10,786 genes; bands, 95% confidence intervals of the decile means. (B) Partial Spearman correlation between each window's change and the aging t, by cell class, all cohorts. (C) Partial correlations with 95% donor bootstrap intervals for excitatory neurons (magenta, prenatal to infant; blue, child to teen) and astrocytes (green, prenatal to infant) in all cohorts and in the Velmeshev and Herring cohorts. (D) Child-to-teen partial correlations by excitatory layer group, with 95% donor bootstrap intervals for L2/3 and L5/6. Donor bootstrap intervals (C, D) are exploratory robustness checks.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In excitatory neurons, expression change from before birth to infancy runs opposite to adult cortical aging change in both cohorts that span birth.",
+      "body": "Across 10,915 genes, the prenatal-to-infant change in excitatory-neuron pseudobulks (39 prenatal and 23 infant donors) correlated with the GTEx aging statistic at ρ = −0.192, and at −0.233 after adjustment for gene span and expression level. It was negative against frontal cortex and cortex separately (partial ρ = −0.267 and −0.159), in the Velmeshev cohort (−0.252; 21 and 13 donors) and the Herring cohort (−0.173; 3 and 8 donors), and in every donor bootstrap resample, with a 95% interval of −0.268 to −0.190 across cohorts (Fig. 1A to C). Inhibitory neurons showed the same reversal (−0.196).",
+      "limitations": "Expression changes so much across birth that random splits of these donors would differ in their mix of prenatal and infant donors and would give sizable correlations of either sign. A label permutation is therefore an uninformative test for this window. The evidence for reversal rests on its sign and its consistency across cohorts and aging references (the two GTEx tissues share many donors). In the all-cohort analysis, one study supplies many prenatal donors and no infant donors, so cohort and sequencing chemistry partly align with age bin. The within-cohort values do not have this problem.",
+      "data": "Developing human cortex single-nucleus RNA-seq, CZ CELLxGENE dataset 1a38e762 (709,372 nuclei, 106 donors) [4][5]; GTEx v8 frontal cortex (BA9, 209 samples) and cortex (255 samples) [6]",
+      "method": "Excitatory and inhibitory neurons were called by marker scores (for example *SATB2*, *SLC17A7*, *GAD1*, and *GAD2*) among nuclei labeled neural cells, and counts were summed per donor (at least 20 nuclei). The aging statistic is the mean, over the two GTEx tissues, of the age t from regressions of log2(TPM + 1) on age bracket, sex, death type, RNA integrity, and ischemic time. Correlations are Spearman; the partial version removes spline fits on log10 gene span, mean developmental expression, and mean adult expression from both ranks. All-cohort analyses leave out the one donor profiled by multiome (prenatal); the Herring cohort means that study’s 10x 3′ v3 donors, so the study’s three 10x v2 donors enter only the all-cohort analyses. Prenatal inhibitory pseudobulks include the dataset’s nuclei from the ganglionic eminences, where cortical interneurons are born. Exploratory bootstraps resample donors within age bins (200 resamples, of which those that drew fewer than two distinct donors in a bin are discarded)."
+    },
+    {
+      "heading": "Expression change from childhood to adolescence runs with aging, but this signal is weaker and less certain than the reversal.",
+      "body": "The child-to-teen change in excitatory neurons (14 child and 15 teen donors) correlated with the aging statistic at ρ = 0.267, or 0.200 after adjustment, and against frontal cortex and cortex separately at 0.187 and 0.182. Removing any one donor left the partial correlation between 0.166 and 0.226, shuffling child and teen labels among these donors gave p = 0.027 (0.023 when labels were shuffled only within each cohort and chemistry), and the donor bootstrap interval was 0.025 to 0.274. The Herring cohort gave 0.316 (p = 0.0065) and the Velmeshev cohort 0.128 (p = 0.14; interval −0.028 to 0.243). The infant-to-child change was flat (0.017), so the continuation appears after childhood.",
+      "limitations": "The child and teen groups are small, and one of the two cohorts alone does not reach significance. Both cohorts contribute to both groups, but in different proportions.",
+      "data": "Same data; child 3 to 12 years, teen 13 to 20 years",
+      "method": "Label permutations reassign the teen label among the child and teen donors (all 462 splits in the Herring cohort, 1,000 random splits otherwise); p is the share of permuted correlations at least as large as the observed one, with one added to the count and to the number of splits, which is slightly conservative when all splits are enumerated because the observed split is then among them. In the all-cohort analysis, a second permutation shuffles labels only within each of the three cohort and chemistry groups (1,000 splits), keeping each group's teen count. Leave-one-donor-out recomputes the correlation without each donor in turn. These donor-level checks are exploratory."
+    },
+    {
+      "heading": "The reversal is neuronal, because astrocyte change from before birth to infancy runs with aging.",
+      "body": "For astrocytes, the prenatal-to-infant change correlated positively with the aging statistic (partial ρ = 0.164; bootstrap interval 0.118 to 0.187), and so did the infant-to-child (0.157) and child-to-teen (0.174) changes. The Velmeshev and Herring cohorts gave 0.191 and 0.147 for the perinatal window (Fig. 1B, C). Microglia showed a slight negative correlation in that window (−0.071), and oligodendrocytes were too few before birth to test. In the child-to-teen window, every class ran with aging (inhibitory neurons 0.147, oligodendrocytes 0.144, and microglia 0.124), so the continuation is not specific to excitatory neurons. Both neuron classes reversed (−0.233 for excitatory and −0.196 for inhibitory neurons).",
+      "limitations": "Glial composition and maturation state change around birth, and the astrocyte label comes from the published annotation, so this contrast may mix cell states.",
+      "data": "Same data; astrocyte, oligodendrocyte, and microglia labels from the published annotation",
+      "method": "As for neurons; a class and window were tested only when each bin had at least two donors."
+    },
+    {
+      "heading": "Continuation is larger in upper- and middle-layer excitatory neurons than in deep-layer neurons.",
+      "body": "Among excitatory neurons assigned to layer groups, the child-to-teen partial correlation was 0.207 for L2/3, 0.187 for L4, and 0.059 for L5/6 across cohorts, 0.288, 0.294, and 0.104 in the Herring cohort, and 0.131, 0.122, and 0.049 in the Velmeshev cohort (Fig. 1D). In donor bootstraps, L2/3 exceeded L5/6 by 0.109 on average across cohorts (95% interval 0.042 to 0.173), by 0.108 in the Herring cohort (0.012 to 0.196), and by 0.070 in the Velmeshev cohort (0.002 to 0.156). The L2/3 correlation was significant by label permutation (p = 0.011, or 0.010 with labels shuffled within cohort and chemistry), and the L5/6 one was not (p = 0.21, or 0.091). All three layer groups reversed in the perinatal window (−0.227, −0.237, and −0.185).",
+      "limitations": "The laminar gap depends partly on the adjustment. In the Herring cohort, the raw correlations were 0.242 for L2/3 and 0.172 for L5/6, a difference of about 1.4-fold. The Velmeshev interval barely excludes zero, and layer calls from a few markers will misassign some nuclei. Deep-layer neurons were the fewest of the three groups, so their pseudobulks are noisier and fewer donors reach 20 nuclei. Noise alone lowers a correlation and could account for part of the gap. The bootstraps give rough intervals when a bin has few donors, as with the 3 teen donors of the Herring cohort here. Repeated donors in a resample also pull correlations toward zero, so the mean bootstrap gap is smaller than the gap between the observed correlations (0.207 and 0.059).",
+      "data": "Same data; layer groups called among excitatory neurons",
+      "method": "Layer groups use marker scores for L2/3 (*CUX2*, *LAMP5*, *LINC00507*, and *COL5A2*), L4 (*RORB* and *IL1RAPL2*), and L5/6 (*FEZF2*, *BCL11B*, *TLE4*, *SEMA3E*, and *HTR2C*), requiring a margin over the next-best group. The exploratory difference bootstrap resamples donors with both L2/3 and L5/6 pseudobulks within each age bin (200 resamples, of which those that drew fewer than two distinct donors in a bin are discarded)."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The aging statistic comes from bulk tissue, so age-related shifts in cell composition could produce part of each correlation",
+      "body": "The GTEx frontal cortex and cortex samples are bulk tissue from donors aged 20 to 79, most of them 50 to 69. Loss of neurons or gain of glia with age would lower neuron-enriched genes in bulk, and neuronal development changes many of the same genes, so part of the reversal or the continuation could reflect composition. The child-to-teen change ran with aging in all five cell classes (0.124 to 0.200), which a shared maturation or composition axis would also produce. A single-nucleus aging reference with age effects measured within cell types would remove this concern."
+    },
+    {
+      "heading": "The child and teen groups are small, and one cohort alone does not show a significant continuation",
+      "body": "The continuation rests on 14 child and 15 teen donors across cohorts. In the Velmeshev cohort alone, the excitatory correlation was 0.128 (label permutation p = 0.14), and the bootstrap interval of the L2/3 minus L5/6 difference reached down to 0.002. In the Herring cohort, the raw laminar gap (0.242 against 0.172) was smaller than the adjusted one. The laminar part of the claim is therefore the least certain."
+    },
+    {
+      "heading": "The largest bulk comparison argued that aging reversals do not continue processes that start in childhood",
+      "body": "Across 19 datasets, Dönertaş and colleagues found that \"most up-down patterns do not arise before adulthood, arguing against the possibility that reversals represent the continuation of developmental processes that initiate during childhood\" [3]. That analysis treated birth to age 20 as one developmental period and used bulk tissue, so it did not test a child-to-teen window within one cell type. Still, it limits how broadly continuation can be claimed."
+    },
+    {
+      "heading": "The correlations are modest, and what continued maturation would mean for treatment is untested",
+      "body": "Correlations near 0.2 across genes leave most aging change unexplained by either window, and the analysis does not identify which genes carry the continuation. Whether slowing programs that run late in development would slow cortical aging is untested in people. The closest evidence is from mice. C1q, which starts the complement cascade that prunes synapses during development, rises as much as 300-fold in the aging mouse and human brain, and mice lacking it showed less age-related memory decline, through an effect that did not involve synapse loss [10]."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Repeat with a single-nucleus aging reference",
+        "plan": "Compute age effects within excitatory-neuron subtypes and astrocytes from single-nucleus prefrontal cortex data spanning childhood to old age, and correlate them with the same developmental windows and layer groups.",
+        "outcomes": "Reversal and continuation persisting within cell types would argue against composition as their source. Weaker correlations would point to composition carrying part of the bulk signal, and no laminar gap would limit the claim to the difference between windows."
+      },
+      {
+        "title": "Add donors and finer windows",
+        "plan": "Pool further developing-cortex single-nucleus cohorts to reach 20 or more donors per age bin, balanced for chemistry and cohort, split childhood and adolescence into narrower windows, and find the age at which the correlation with aging turns positive.",
+        "outcomes": "A positive correlation that grows steadily through adolescence in every cohort would support continuation as a general feature. A turn confined to one cohort or chemistry would point to batch effects, and a turn only in early adulthood would align with the bulk result that reversals start after age 20."
+      },
+      {
+        "title": "Test late-maturation programs directly",
+        "plan": "Take the genes that carry the child-to-teen continuation in upper-layer neurons, test whether their adult levels track synapse loss or cognitive aging in aging cohorts, and perturb candidate regulators in human cortical organoids or aged mice.",
+        "outcomes": "Genes whose adult levels track decline, and whose perturbation shifts aging markers, would make late maturation a target for study. Tracking without a perturbation effect would leave them as markers, and no tracking would suggest the continuation is a bystander signal."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does this mean aging is development that never stops?",
+      "a": "Only in part. The changes made around birth run backward in aging, the continued part correlates at about 0.2, and astrocytes do not follow the neuronal pattern. A 2026 lifespan study of prefrontal cortex found that age-related expression changes, frequent during development and rare in midlife, return in late life, mostly in glia [11], so glia and neurons may age by different rules."
+    },
+    {
+      "q": "Why would upper-layer neurons show more continuation?",
+      "a": "Upper-layer neurons mature late. Their expression keeps changing through late gestation and after birth, whereas L5 neurons have mostly matured by the end of the second trimester [4]. Dendritic spines on layer III pyramidal neurons of prefrontal cortex keep being pruned through the third decade [7]. L2/3 neurons also have more age-related expression changes than any other cell type in adult prefrontal cortex [8], so a program that starts late and keeps running would appear strongest there."
+    },
+    {
+      "q": "What would this mean for rejuvenation approaches?",
+      "a": "If neuronal aging partly continues adolescent maturation, returning neurons toward an embryonic state would address the reversed perinatal part but not the continued part, and programs that switch on in adolescence would be candidates to study. This is an inference from correlations and has not been tested."
+    }
+  ],
+  "prior_art": "Bulk studies of prefrontal cortex found that many aging changes reverse or extend developmental patterns, including declines of neural genes that begin in early childhood [1], and that fetal changes reversed after birth are mirrored in aging [2]. A comparison of 19 datasets found that most reversals between development and aging arise only in adulthood [3]. Single-nucleus and anatomical work showed that upper-layer neurons have a protracted maturation [4][7], that L2/3 neurons have the most age-related expression changes of any prefrontal cell type [8], and that excitatory neurons change more with age than inhibitory ones [9]. A 2026 lifespan single-cell study of prefrontal cortex described maturation and aging gene modules, including upper-layer-specific ones, without comparing developmental windows [11]. The broader view that aging partly continues developmental programs has long been argued in theories of aging, such as the hyperfunction theory. C1q, which tags synapses for pruning during development, rises steeply in the aging brain [10]. We report that within excitatory neurons the sign of the correlation depends on the developmental window, that astrocytes lack this split, and that continuation is larger in upper and middle layers.",
+  "data": [
+    {
+      "name": "Developing human cortex, single-nucleus RNA-seq (CZ CELLxGENE Discover)",
+      "detail": "Dataset 1a38e762-2465-418f-b81c-6a4bce261c34, version of November 18, 2023: 709,372 nuclei from 106 donors from the fourth month of gestation to age 54, combining the Velmeshev, Herring, and other cohorts; raw counts and published cell-type labels.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/collections/bacccb91-066d-4453-b70e-59de0b4598cd"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8",
+      "detail": "Gene TPM and the public sample and subject annotations; 209 frontal cortex (BA9) and 255 cortex samples from donors aged 20 to 79, in 10-year brackets.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v46",
+      "detail": "Gene spans, used as a covariate in the partial correlations.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_46.html"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/cortex-aging-windows.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Somel et al. 2010, Genome Research. “MicroRNA, mRNA, and protein expression link development and aging in human and macaque brain.”",
+      "url": "https://doi.org/10.1101/gr.106849.110"
+    },
+    {
+      "n": 2,
+      "text": "Colantuoni et al. 2011, Nature. “Temporal dynamics and genetic control of transcription in the human prefrontal cortex.”",
+      "url": "https://doi.org/10.1038/nature10524"
+    },
+    {
+      "n": 3,
+      "text": "Dönertaş et al. 2017, Scientific Reports. “Gene expression reversal toward pre-adult levels in the aging human brain and age-related loss of cellular identity.”",
+      "url": "https://doi.org/10.1038/s41598-017-05927-4"
+    },
+    {
+      "n": 4,
+      "text": "Velmeshev et al. 2023, Science. “Single-cell analysis of prenatal and postnatal human cortical development.”",
+      "url": "https://doi.org/10.1126/science.adf0834"
+    },
+    {
+      "n": 5,
+      "text": "Herring et al. 2022, Cell. “Human prefrontal cortex gene regulatory dynamics from gestation to adulthood at single-cell resolution.”",
+      "url": "https://doi.org/10.1016/j.cell.2022.09.039"
+    },
+    {
+      "n": 6,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 7,
+      "text": "Petanjek et al. 2011, Proceedings of the National Academy of Sciences. “Extraordinary neoteny of synaptic spines in the human prefrontal cortex.”",
+      "url": "https://doi.org/10.1073/pnas.1105108108"
+    },
+    {
+      "n": 8,
+      "text": "Jeffries et al. 2025, Nature. “Single-cell transcriptomic and genomic changes in the ageing human brain.”",
+      "url": "https://doi.org/10.1038/s41586-025-09435-8"
+    },
+    {
+      "n": 9,
+      "text": "Chien et al. 2024, Neuron. “Cell-type-specific effects of age and sex on human cortical neurons.”",
+      "url": "https://doi.org/10.1016/j.neuron.2024.05.013"
+    },
+    {
+      "n": 10,
+      "text": "Stephan et al. 2013, Journal of Neuroscience. “A dramatic increase of C1q protein in the CNS during normal aging.”",
+      "url": "https://doi.org/10.1523/jneurosci.1333-13.2013"
+    },
+    {
+      "n": 11,
+      "text": "Yang et al. 2026, Nature. “Lifespan single-cell transcriptomic atlas of the human prefrontal cortex.”",
+      "url": "https://doi.org/10.1038/s41586-026-10271-7"
+    }
+  ]
+}

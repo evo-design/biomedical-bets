@@ -1,0 +1,13 @@
+number	field	source	note
+0.5	summary; evidence[2].body	parameter	colocalization posterior threshold used for the direction count (02_coloc.py; numbers.json coloc.n_pp4_05)
+87.70	figures[0].caption; evidence[1].data; data	parameter	window start in Mb, GRCh38 (common.REGION38)
+88.25	figures[0].caption; evidence[1].data; data	parameter	window end in Mb, GRCh38 (common.REGION38)
+87,853,188	evidence[1].method	identifier	rs1471401 position on GRCh38 chromosome 4 (common.KEY38)
+88,774,340	evidence[3].method	identifier	rs1471401 position on GRCh37 chromosome 4 (common.POS37)
+0.15	evidence[2].method	parameter	prior effect standard deviation for expression in the colocalization (02_coloc.py W_QTL)
+45	evidence[3].limitations	Roychowdhury et al. 2023 (AAAgen), Methods	MVP European-ancestry analysis contributed about 45% of all cases
+4,227	against[3].body	Golledge et al. 2007, abstract	subjects genotyped for five SPP1 variants
+0.8	evidence[0].method; evidence[2].limitations	parameter	H4 filter for Open Targets colocalization rows (08_numbers.py), and the usual colocalization threshold named in the limitations
+0.2	evidence[2].method	parameter	prior effect standard deviation for the log odds ratio in the colocalization (02_coloc.py W_GWAS)
+1e-4	evidence[1]; evidence[2].method; figures[0].caption; summary	parameter	written 10⁻⁴: per-trait p threshold for the eQTL Catalogue count (08_numbers.py), and the coloc prior p1 = p2 (02_coloc.py)
+1e-5	evidence[2].method	parameter	written 10⁻⁵: coloc prior p12 (02_coloc.py)

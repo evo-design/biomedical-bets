@@ -1,0 +1,270 @@
+{
+  "slug": "gc-content-axis",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Data quality",
+  "topics": [
+    "Lupus",
+    "Systemic sclerosis",
+    "Public data"
+  ],
+  "title": "GC content may pick the genes that look lowest in patients in two public lupus and scleroderma RNA-seq series",
+  "short": "GC content in patient lists",
+  "card": "Half or more of the 100 genes that look most reduced in patients in one public lupus and one scleroderma RNA-seq series come from the GC-richest fifth. This could mislead target searches.",
+  "significance": "In two public datasets open to reuse, many of the genes that appear switched down in blood cells from people with lupus or systemic sclerosis may simply be the genes richest in the DNA letters G and C. In these datasets, patient samples differ from control samples along an axis tied to gene GC content, so the more GC-rich a gene is, the lower it tends to look in patients. Whether the axis comes from how samples were handled or from the disease is still open. Either way, anyone choosing a drug target or blood marker from these data should check the candidate's GC content, adjust for the axis, and count each sequencing library once. The apparent agreement between two lupus datasets comes from libraries deposited in both.",
+  "summary": "We propose that in two public RNA-seq series of sorted blood cells, neutrophils from people with systemic lupus erythematosus (SLE) in Gene Expression Omnibus (GEO) series GSE326777 [1] and classical monocytes from people with systemic sclerosis (SSc) in GSE196070 [2], the genes ranked as most reduced in patients by an unadjusted comparison are picked largely by their GC content. Sample-specific GC-content effects are a known property of RNA-seq. The share of reads that GC-rich and GC-poor genes receive varies between libraries, and when that variation lines up with the groups being compared, gene lists fill with GC-rich or GC-poor genes [3][4]. Such patterns have been reported in case-control data from psoriatic skin [5] and from the cerebral cortex in amyotrophic lateral sclerosis [6]. Sorted neutrophil and monocyte series from these two diseases are few, and they are reused to nominate targets and to replicate findings across cohorts.\n\nWe scored every library by the mean expression of genes on five GC-rich chromosomes minus that of genes on four GC-poor ones. Patients scored lower than controls in GSE326777 (Hedges g, a standardized difference, −1.37; 34 patients, 20 controls) and GSE196070 (−1.22; 16 and 18), but not detectably in the independent lupus series GSE293224 [7] (−0.38) or the second SSc series GSE303431 [8] (−0.30) (Fig. 1C, D). Within each chromosome, the GC content of a gene's exons predicted its unadjusted patient-control difference (Spearman ρ −0.44 and −0.53). Of the 100 genes most reduced in patients, 51% and 70% came from the most GC-rich fifth of genes, compared with 17% of all tested genes. Among the 100 most increased, 2% and 0% did (Fig. 1B, F). Because libraries are the independent units and their GC content varies widely, the appropriate test shuffles patient and control labels. In this test, 28 and 3 of 1,000 shuffles gave a correlation at least as negative (one-sided P = 0.029 and 0.004), which is modest evidence for the lupus series and stronger evidence for the SSc one (Fig. 1E). A third lupus series, GSE261866 [9], shows the same pattern, but 25 of its 27 libraries carry sample IDs also listed in GSE326777, and [a separate bet on this site](https://bets.evodesign.org/bets/lupus-neutrophil-series/) shows from the reads that they are the same libraries. Its gene effects therefore track those of GSE326777 (ρ 0.94) far more closely than GSE293224's do (0.30) (Fig. 2C, D).\n\nThis matters for anyone mining these series. In a three-series lupus meta-analysis adjusted for sample quality, interferon score, and sex, 42% of the 100 most significant reduced genes lay on the five GC-rich chromosomes, compared with 22% of tested genes, and 188 genes passed a false discovery rate (FDR) of 0.05. Adding the per-library GC score cut the hits to 118 and the share to 21%. Counting each library once, without the GC score, left 5 (Fig. 2A, B). In SSc, 16 genes passed in both series and 4 did with the GC score added. The cause of the axis is not known. In lupus the score fell as the interferon score rose among patients (ρ −0.47 in GSE326777 and −0.66 in a further series, GSE149050 [10]) and differed between blocks of sample IDs that probably mark processing batches, across which patients and controls were unevenly spread (Fig. 2E, F). Interferon-linked changes in RNA processing [11] could lower GC-rich transcripts in active disease [12], so adjusting for the score may remove some biology. In SSc the score followed library size and was not explained by interferon, and the source paper reports low RNA integrity [2]. If the claim holds, a gene nominated as lower in patients from these series needs a GC check and an independent series. Re-quantifying the reads with fragment GC-bias correction [13] would show whether the axis is technical.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of a patient library tilted against gene GC content; mean patient-control differences falling with exon GC in three lupus and scleroderma series and flat in two others; per-library GC scores lower in patients in GSE326777, GSE261866, and GSE196070; Hedges g of the GC score in eight series and a rheumatoid arthritis control; within-chromosome correlations of gene effects with exon GC against label-permutation ranges; and the share of the top 100 reduced and increased genes that are among the GC-richest fifth.",
+      "caption": "A GC-content axis separates patients from controls in two public series and orders their unadjusted gene lists. (A) Schematic with illustrative points (not data). If patient libraries carry fewer reads from GC-rich genes than control libraries, GC-rich genes look lower in patients. (B) Mean unadjusted patient-control difference (gene expression standardized to standard deviation, SD, units) in 20 bins of exon GC content, autosomal genes, for five series; GSE261866 (dashed) shares 25 libraries with GSE326777. (C) Per-library GC score (genes on chromosomes 16, 17, 19, 20, and 22 minus genes on 4, 5, 13, and 18, mean log2 counts per million), in SD units of each series' controls; bars mark medians. (D) Hedges g of the GC score, patients against controls, with 95% intervals, for the five series, three further lupus series (GSE149050, GSE309422, GSE153781), and rheumatoid arthritis against the same controls in GSE326777 (negative control); filled points have Mann–Whitney P < 0.05. (E) Within-chromosome Spearman ρ between each gene's unadjusted effect and its exon GC content. Gray bars: middle 95% of 1,000 label permutations (run for three series). Open diamond: GSE293224 after planting the GSE326777 patient-control difference in GC slope into its patients. (F) Share of the 100 genes most reduced (filled) and most increased (open) in patients, among genes with a MANE Select exon GC value, that fall in the GC-richest fifth of genes; dashed lines mark the share among all tested genes. Exploratory: the open diamond in E and panel F.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Seven-panel figure: hit counts and the share of top reduced genes on GC-rich chromosomes in lupus and scleroderma meta-analyses before and after adding a GC score or counting each library once; scatter plots of gene effects showing near-identity between GSE261866 and GSE326777 and weak agreement between GSE293224 and GSE326777; and per-library GC scores plotted against interferon score, sequencing block, and library size.",
+      "caption": "The GC axis and shared libraries shape meta-analysis hit lists, and the axis follows interferon and sequencing block in lupus and library size in SSc. (A) Lupus: genes at false discovery rate (FDR) below 0.05 in a random-effects meta-analysis of GSE326777, GSE261866, and GSE293224 (as deposited; with one library of each within-series duplicate removed; with the GC score added; with full adjustment) and of GSE326777 and GSE293224 alone (each library once). SSc: genes at FDR below 0.05 with the same sign and P < 0.05 in both GSE303431 and GSE196070. The base model adjusts for sample median and interquartile range of expression, interferon score, and *XIST*. (B) Share of the 100 most significant reduced genes on the five GC-rich chromosomes; dashed lines mark the share among tested genes. (C, D) Unadjusted per-gene effects in GSE261866 and GSE293224 against GSE326777. (E) GC score against a 15-gene interferon score in GSE326777 (circles) and GSE149050 (squares); controls in gray. (F) GC score by sample ID block in GSE326777, read from the first four digits of each sample ID in the GEO record; controls left, patients right. (G) GC score against library size in GSE196070. Panels E–G are exploratory.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Patient libraries in GSE326777 and GSE196070 are shifted along a GC-content axis, while the independent lupus series and the second SSc series show little or no shift.",
+      "body": "The per-library GC score separated 34 SLE from 20 control neutrophil libraries in GSE326777 with Hedges g −1.37 (95% interval −1.98 to −0.76; Mann–Whitney P = 2.5 × 10⁻⁵) and 16 SSc from 18 control monocyte libraries in GSE196070 with g −1.22 (−1.96 to −0.49; P = 0.0044). A second score that does not use the chromosome groups, the per-library slope of expression on exon GC within chromosomes, gave g −1.23 (P = 0.00011) and −0.99 (P = 0.056). GSE261866, whose libraries largely reappear in GSE326777, gave −1.32. The independent lupus series GSE293224 (13 patients, 21 controls) gave −0.38 (P = 0.29) and a slope g of −0.06, and the larger SSc series GSE303431 (48 and 15) gave −0.30 (P = 0.19). Of three further lupus neutrophil series, one showed a shift (GSE149050, −0.81, P = 0.045; 24 patients, 11 controls) and two did not (GSE309422, +0.40; GSE153781, −0.48; Fig. 1D). Rheumatoid arthritis libraries in GSE326777 did not differ from the same controls (g +0.12, P = 0.83). As a positive control for the labels and the pipeline, a 15-gene interferon score was higher in SLE in GSE326777 (g 1.42) and GSE293224 (1.25), as expected [14].",
+      "limitations": "The chromosome score is a coarse summary, and the held-out series are small (6 to 24 patients) and differ in preparation, so they say little about how common the axis is. Two GSE326777 control libraries come from one person by genotype ([a separate bet on this site](https://bets.evodesign.org/bets/lupus-neutrophil-series/)); both are kept here.",
+      "data": "GEO GSE326777, GSE261866, GSE293224, GSE196070, GSE303431, GSE149050, GSE309422, and GSE153781 count or FPKM tables and series matrices",
+      "method": "Counts were mapped to HGNC symbols and converted to log2 counts per million (CPM). The GC score is the mean of genes with mean log2 CPM above 2 on chromosomes 16, 17, 19, 20, and 22 minus that on 4, 5, 13, and 18, computed over patients and controls of each series. One library was removed from each of two pairs: GSE261866 sle_pmn13, whose deposited counts are identical to sle_pmn5's, and GSE293224 aSLE-UOL-4, which genotypes place with aSLE-UOL-3 as one person ([a separate bet on this site](https://bets.evodesign.org/bets/lupus-neutrophil-series/)). GSE293224 groups follow its characteristics field, which for three adults differs from the sample titles (same bet). Hedges g with a normal-approximation 95% interval; two-sided Mann–Whitney P."
+    },
+    {
+      "heading": "A gene's exon GC content, more than its chromosome, predicts its patient-control difference, and random relabeling of the same libraries seldom produces a relation as strong.",
+      "body": "We used the GC fraction of each gene's MANE Select exons [15]. The within-chromosome Spearman correlation between a gene's unadjusted effect and this GC content was −0.44 in GSE326777 (9,573 genes) and −0.53 in GSE196070, compared with −0.03 in GSE293224 and −0.18 in GSE303431 (Fig. 1E). In the base-model meta-analyses the correlation was −0.42 for lupus and −0.46 for SSc. In a joint regression, exon GC was a much stronger predictor than the chromosome's GC content (t −46.5 against −4.7 in lupus; −49.9 against −1.2 in SSc), and exon length added t −19.2 in lupus (gene-level statistics that treat genes as independent, used here only to compare the predictors). GC-content variation between libraries is large in these series. When patient and control labels were shuffled 1,000 times, the middle 95% of correlations ran from −0.45 to 0.43 in GSE326777 and from −0.43 to 0.43 in GSE196070. Only 28 and 3 of the 1,000 shuffles gave a correlation as negative as the observed one (one-sided P = 0.029 and 0.004), and 50 and 5 gave one as strong in either direction (two-sided P = 0.051 and 0.006). Because libraries are the independent units, these permutation P values measure the strength of the evidence: modest for GSE326777, where the observed value lies just inside the middle 95% of the shuffled range, and stronger for GSE196070. As a positive control, planting GSE326777's patient-control difference in GC slope into GSE293224's patients moved its correlation from −0.03 to −0.34, beyond its own shuffled range (−0.30 to 0.31).",
+      "limitations": "Exon GC from the annotation stands in for the GC content of the sequenced fragments. The permutation test treats libraries as exchangeable, which unequal sequencing blocks may violate.",
+      "data": "MANE Select v1.5 exons on UCSC hg38; HGNC symbols and locations; the count tables above",
+      "method": "Per-gene least squares of standardized log2 CPM (genes with mean above 1) on group, with no covariates or with the base covariates. Within-chromosome correlation: Spearman ρ of effects and exon GC after subtracting each autosome's mean of both. The GC-richest fifth is the top 20% of exon GC among autosomal MANE Select genes; shares of the 100 most reduced or increased genes in it are taken over the 100 such genes with a MANE Select exon GC value. Joint regression of standardized meta-analysis effects on standardized exon GC, log exon length, and the GC fraction of all exons on the gene's chromosome."
+    },
+    {
+      "heading": "The apparent replication of the lupus pattern comes from libraries shared between two series.",
+      "body": "Of the 27 GSE261866 libraries [9], 25 (14 SLE, 11 control) carry a sample ID also listed in the GSE326777 record. Their log2 CPM profiles correlate with the matching GSE326777 library at r 0.9997 to 0.9999, compared with at most 0.984 for any other pair over the same genes. These 25 shared libraries are 32% of GSE326777's 78 libraries and 46% of the 54 SLE and control libraries analyzed here. Of the other two, sle_pmn13 has deposited counts identical to sle_pmn5's, and one control has no match. As a result, unadjusted gene effects in GSE261866 and GSE326777 agree at ρ 0.94, while those of the independent GSE293224 agree with GSE326777 at ρ 0.30 (Fig. 2C, D). A meta-analysis of the three series therefore counts 25 libraries twice. Its low heterogeneity (I² of 0 for 88% of hits) does not show independent agreement. With each library counted once, the same model yields 5 genes at FDR below 0.05, compared with 188, though 35% of the 100 most significant reduced genes still lie on GC-rich chromosomes. This remaining excess comes mainly from GSE326777.",
+      "limitations": "Matching here uses sample IDs and count profiles, and [a separate bet on this site](https://bets.evodesign.org/bets/lupus-neutrophil-series/) confirms from the reads that the 25 are the same libraries. The fall from 188 to 5 also reflects real heterogeneity between GSE326777 and GSE293224, which come from different centers and were processed separately.",
+      "data": "GEO GSE261866 and GSE326777 series matrices (sample_id field) and deposited count tables",
+      "method": "Sample IDs were read from the GSE326777 description field and the GSE261866 column names. Pearson r of log2 CPM over 10,661 genes expressed in both series. DerSimonian–Laird random-effects meta-analysis of per-gene effects with Benjamini–Hochberg FDR."
+    },
+    {
+      "heading": "A single per-library GC covariate removes the GC pattern in both diseases and shortens the main hit lists.",
+      "body": "In the three-series lupus meta-analysis with the base covariates, adding the GC score moved the within-chromosome correlation from −0.42 to 0.02, the GC-rich chromosome share of the top 100 reduced genes from 42% to 21%, and hits from 188 to 118. Adding steroid-response and granule-protein scores as well left 81 (Fig. 2A, B). As deposited, with the within-series duplicates kept, the base model gave 202. In SSc, the genes passing in both series fell from 16 to 4 with the GC score and to 2 with full adjustment, and the GC-rich share from 50% to 27%. By that same rule, with P < 0.05 and the same sign in every series, the lupus genes rose from 4 to 9 with the GC score. In GSE326777 alone, the GC-richest fifth's share of the 100 most reduced genes fell from 47% with the base covariates to 10% with the GC score added.",
+      "limitations": "A covariate built from the expression data uses up degrees of freedom and can absorb real biology that is GC-linked or interferon-linked. Read-level correction avoids this. In a single series it can also overshoot, moving the within-chromosome correlation in GSE196070 from −0.46 to +0.12. Hit counts depend on the gene set tested.",
+      "data": "As above",
+      "method": "Base covariates: per-library median and interquartile range of log2 CPM, interferon score, and *XIST* (with country and pediatric terms in GSE293224 and age in GSE196070). Full model: base plus steroid-response (8 genes), granule-protein (11 genes), and GC scores. SSc hits: meta-analysis FDR below 0.05, the same sign, and P < 0.05 in both series."
+    },
+    {
+      "heading": "In lupus the axis follows interferon activity and sample ID block, and in SSc it follows library size.",
+      "body": "Among SLE patients the GC score fell as the interferon score rose in GSE326777 (ρ −0.47, P = 0.0055), GSE261866 (−0.53, largely the same libraries), and GSE149050 (−0.66), but not among controls (−0.13 in GSE326777) or in GSE293224 (+0.37). It rose with the interferon score in GSE153781 (+0.94, 6 patients). In GSE149050 the shift came from interferon-positive patients (g −1.85 against controls, 12 patients) and not from interferon-negative ones (−0.07, 12) (Fig. 2E). Adjusting for the interferon score left a patient effect of −0.73 SD in GSE326777 (P = 0.0097). The GSE326777 sample IDs fall into 6 numeric blocks. The two earliest hold 10 controls and 3 patients, and the two latest hold 9 controls and 20 patients (Fig. 2F). Block explained part of the GC slope (F-test P = 0.028) and of the GC score (P = 0.013). With block in the model, the patient effect fell from −1.08 to −0.67 SD on the slope (P = 0.015) and from −1.16 to −0.76 SD on the score. Among controls alone, the blocks did not differ detectably in either measure (Kruskal–Wallis P = 0.51 and 0.57). In GSE196070, by contrast, the interferon score barely differed between groups (g 0.18), the GC score fell with library size (ρ −0.50, P = 0.0029; Fig. 2G), and the patient effect survived interferon adjustment (−1.07 SD, P = 0.0012). Library size did not track the score in GSE326777 (ρ 0.03), but it did in GSE293224 (−0.49, P = 0.003), where patients showed no shift, and it tracked the score in the opposite direction in GSE149050 (+0.35). The source paper reports RNA integrity numbers from 1.8 to 9.0, with a mean of 5.8 [2].",
+      "limitations": "These analyses are exploratory. Blocks are inferred from sample ID prefixes, not from processing records, and in lupus the interferon link and the block imbalance cannot be separated with these data. Interferon-linked intronic transposable-element reads [11] and speckle-dependent processing of GC-rich transcripts [12] are possible biological routes, so the lupus axis may be partly real.",
+      "data": "Per-library scores from the count tables above; sample IDs from the GSE326777 series matrix",
+      "method": "Spearman correlations within groups (interferon score) or across all libraries of a series (library size). Least squares of the GC score (scaled to unit SD) on group and interferon score, and of the score or slope on group with and without sample ID block (first four digits), compared by F-test; the Kruskal–Wallis test among controls used the blocks holding at least two controls."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "In lupus the axis may be part of active disease, so adjusting for it could remove real biology.",
+      "body": "Among patients, the GC score fell as the interferon score rose (ρ −0.47 in GSE326777 and −0.66 in GSE149050), and in GSE149050 the shift came only from interferon-positive patients. Interferon-linked changes in RNA processing [11] could lower GC-rich transcripts in active disease [12]. If so, GC-rich genes really do fall in patients' neutrophils, and adjusting for the axis would discard part of the disease signal. Read-level GC correction has not been run, so a technical cause is not established in lupus."
+    },
+    {
+      "heading": "The evidence in the lupus series is modest, and the axis does not reach the independent series of either disease.",
+      "body": "GC content varies so much between libraries that shuffled labels give correlations from −0.45 to 0.43 in GSE326777, and 28 of 1,000 shuffles matched the observed value (one-sided P = 0.029; two-sided P = 0.051). The independent lupus series GSE293224 and the larger SSc series GSE303431 show little or no shift, and of three further lupus series only one does. In the lupus series the axis is also tied to sample ID blocks that hold patients and controls unevenly, so it is unclear how much of it reflects the disease and how much reflects that series."
+    },
+    {
+      "heading": "The GC measures are proxies, and the per-library covariate can absorb more than GC bias.",
+      "body": "Exon GC from the annotation stands in for the GC content of sequenced fragments, and the chromosome score is a coarse summary. The covariate that removes the pattern is built from the same expression data, uses up degrees of freedom, and can absorb any variation correlated with it, so the fall in hits from 188 to 118 may overstate the role of GC. The permutation test assumes that libraries are exchangeable, which unequal sequencing blocks may violate."
+    },
+    {
+      "heading": "In the scleroderma series, poor RNA quality may drive the axis, and a GC check would then correct only part of the damage.",
+      "body": "In GSE196070 the GC score followed library size (ρ −0.50), and the source paper reports RNA integrity numbers from 1.8 to 9.0 [2]. Degraded RNA distorts other features of a library besides GC, such as coverage along transcripts, and RNA quality that tracks the outcome is a known confounder [17]. Genes nominated from this series could therefore be biased in ways that a GC check or a GC covariate would miss."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Re-quantify the reads with GC correction",
+        "plan": "Download the GSE326777 and GSE196070 reads from the Sequence Read Archive and quantify them twice with one standard pipeline, without and with fragment GC-bias correction, then test patients against controls with group as the only term. Compare the within-chromosome correlation of fold changes with exon GC, and the GC-richest fifth's share of the 100 most reduced genes, between runs and with GSE293224 processed the same way.",
+        "outcomes": "A correlation of −0.2 or lower without correction, with the GC-richest fifth again holding at least 40% of the top 100, and a pattern that fades with correction, would confirm a GC-ordered list that is largely technical. A pattern that survives correction would favor biology. A correlation between −0.1 and 0.1 without correction would point to how the deposited tables were made as the source of the axis."
+      },
+      {
+        "title": "Re-test genes nominated from these series",
+        "plan": "Collect the genes that published studies have nominated as lower in patients from GSE326777 or GSE196070, and re-test each with fragment GC-bias correction or the per-library GC score, with each library counted once and GSE293224 or GSE303431 as an independent series.",
+        "outcomes": "Nominations that vanish after correction and fail in the independent series should be flagged before further use, and those that survive gain support. A mix would sort the candidates rather than discount them all. If most nominations survive, the axis matters less for reuse than the gene ranks suggest."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Is the lupus axis a processing effect or a feature of active disease?",
+      "a": "Both fit the data. The axis tracks the interferon score among patients in GSE326777 and GSE149050 and is confined to interferon-positive patients in GSE149050, which points to biology. But it also tracks sample ID block in GSE326777, where patients cluster in the later blocks. Read-level GC-bias correction, processing records from the depositors, and a large independent neutrophil cohort with interferon-low patients would separate the two."
+    },
+    {
+      "q": "What should reusers of these series do?",
+      "a": "Plot each candidate's fold change against its GC content and check whether the top of the list is GC-rich, add a per-library GC score or correct GC bias at the read level, and merge GSE261866 with GSE326777 by sample ID so that each library counts once. A gene that survives these steps still needs a series from another center, because adjustment can remove the axis without making a hit independent."
+    },
+    {
+      "q": "How common is the axis in other public sorted-cell series?",
+      "a": "Of three further lupus neutrophil series checked here, one showed a shift and two did not. Under shuffled labels the middle 95% of gene-GC correlations in GSE293224 still spanned about −0.3 to 0.3, so GC variation between libraries is common even where it does not follow disease. A routine GC plot before analysis would catch the cases where it does."
+    }
+  ],
+  "prior_art": "Sample-specific GC-content effects that bias RNA-seq differential expression, and normalization methods to remove them, were described by Risso et al. [3] and Hansen et al. [4]. Case-control instances are known. Genes low in GC were biased toward decreased expression in psoriatic skin, where the authors suggested that part of the trend could be biological, through mRNA stability and ribonuclease activity in lesions [5]. A meta-analysis of cortex in amyotrophic lateral sclerosis found that data normalized without GC correction kept a GC-related bias [6], while one of spinal cord found such biases attenuated across studies [16]. RNA quality that tracks the outcome is a related, known confounder [17]. None concerns lupus, systemic sclerosis, or sorted blood cells, and we found no report of the axis in these series. We add this instance, its size at the top of the gene lists, and its links to interferon, sample ID block, and library size. We also show that the apparent lupus replication comes from libraries shared between GSE261866 and GSE326777, and [a separate bet on this site](https://bets.evodesign.org/bets/lupus-neutrophil-series/) documents the sharing from the reads.",
+  "data": [
+    {
+      "name": "GEO GSE326777, GSE261866, and GSE293224 (lupus neutrophils)",
+      "detail": "Series matrices and deposited gene count tables, downloaded December 25, 2026: 34 SLE and 20 control libraries (plus 15 rheumatoid arthritis and 9 Sjögren syndrome), 15 and 12, and 14 and 21, before removing within-series duplicates.",
+      "links": [
+        {
+          "label": "GSE326777",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326777"
+        },
+        {
+          "label": "GSE261866",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261866"
+        },
+        {
+          "label": "GSE293224",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE293224"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE196070 and GSE303431 (SSc monocytes)",
+      "detail": "Series matrices and raw count tables: 16 SSc and 18 control classical monocyte libraries, and 48 SSc and 15 control CD14+ monocyte libraries.",
+      "links": [
+        {
+          "label": "GSE196070",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196070"
+        },
+        {
+          "label": "GSE303431",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE303431"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE149050, GSE309422, and GSE153781 (further lupus neutrophil series)",
+      "detail": "Raw counts of sorted neutrophils (GSE149050, all 24 SLE and 11 control neutrophil libraries in the deposited table after removing one re-sequenced control, more than the source paper's network analysis used; GSE309422, 11 and 10) and gene FPKM values (GSE153781, 6 and 6).",
+      "links": [
+        {
+          "label": "GSE149050",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149050"
+        },
+        {
+          "label": "GSE309422",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309422"
+        },
+        {
+          "label": "GSE153781",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153781"
+        }
+      ]
+    },
+    {
+      "name": "MANE Select v1.5, UCSC hg38, and HGNC",
+      "detail": "Exon coordinates of 19,299 MANE Select transcripts, their hg38 sequence for exon GC content, and HGNC symbols and chromosome locations.",
+      "links": [
+        {
+          "label": "MANE",
+          "url": "https://www.ncbi.nlm.nih.gov/refseq/MANE/"
+        },
+        {
+          "label": "genenames.org",
+          "url": "https://www.genenames.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Najjar et al. 2026, Nature. “T and B cells recognize splicing-derived neutrophil neoantigens in lupus.” (Its GEO SuperSeries, GSE327018, contains GSE326777.)",
+      "url": "https://doi.org/10.1038/s41586-026-11219-7"
+    },
+    {
+      "n": 2,
+      "text": "Allen et al. 2023, Clinical Epigenetics. “Distinct genome-wide DNA methylation and gene expression signatures in classical monocytes from African American patients with systemic sclerosis.” (Source of GEO GSE196070; Methods, RNA sequencing.)",
+      "url": "https://doi.org/10.1186/s13148-023-01445-5"
+    },
+    {
+      "n": 3,
+      "text": "Risso et al. 2011, BMC Bioinformatics. “GC-content normalization for RNA-Seq data.”",
+      "url": "https://doi.org/10.1186/1471-2105-12-480"
+    },
+    {
+      "n": 4,
+      "text": "Hansen, Irizarry, and Wu 2012, Biostatistics. “Removing technical variability in RNA-seq data using conditional quantile normalization.”",
+      "url": "https://doi.org/10.1093/biostatistics/kxr054"
+    },
+    {
+      "n": 5,
+      "text": "Swindell et al. 2014, Physiological Genomics. “Integrative RNA-seq and microarray data analysis reveals GC content and gene length biases in the psoriasis transcriptome.”",
+      "url": "https://doi.org/10.1152/physiolgenomics.00022.2014"
+    },
+    {
+      "n": 6,
+      "text": "Swindell et al. 2026, Brain Sciences. “Meta-analysis of ALS post-mortem cerebral cortex transcriptome studies identifies robust shifts in gene expression despite significant between-study heterogeneity.”",
+      "url": "https://doi.org/10.3390/brainsci16101120"
+    },
+    {
+      "n": 7,
+      "text": "Filbertine et al. 2025, Clinical and Experimental Immunology. “Multiomics analysis of neutrophils in SLE: insights from adult and paediatric disease.” (Source of GEO GSE293224.)",
+      "url": "https://doi.org/10.1093/cei/uxaf077"
+    },
+    {
+      "n": 8,
+      "text": "Dinc et al. 2025, Journal of Scleroderma and Related Disorders. “Transcriptomic profiling of scleroderma monocytes reveals links with cardiovascular complications, implicating Notch and interferon pathways.” (Source of GEO GSE303431.)",
+      "url": "https://doi.org/10.1177/23971983251356123"
+    },
+    {
+      "n": 9,
+      "text": "Najjar et al. 2024, Lupus Science & Medicine. “Large overlap in neutrophil transcriptome between lupus and COVID-19 with limited lupus-specific gene expression.” (Same group and design as GEO GSE261866, 15 SLE and 12 controls; the GEO record names no paper.)",
+      "url": "https://doi.org/10.1136/lupus-2023-001059"
+    },
+    {
+      "n": 10,
+      "text": "Panwar et al. 2021, Genome Research. “Multi-cell type gene coexpression network analysis reveals coordinated interferon response and cross-cell type correlations in systemic lupus erythematosus.” (Source of GEO GSE149050.)",
+      "url": "https://doi.org/10.1101/gr.265249.120"
+    },
+    {
+      "n": 11,
+      "text": "Arteaga-Vazquez et al. 2025, Mobile DNA. “High interferon response signatures in SLE patient leukocytes are associated with increased transposable element expression in gene introns and intergenic regions.”",
+      "url": "https://doi.org/10.1186/s13100-025-00377-6"
+    },
+    {
+      "n": 12,
+      "text": "Małszycki et al. 2026, Cell. “Nuclear speckles enable processing of RNA from GC-rich isochores.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.01.011"
+    },
+    {
+      "n": 13,
+      "text": "Love, Hogenesch, and Irizarry 2016, Nature Biotechnology. “Modeling of RNA-seq fragment sequence bias reduces systematic errors in transcript abundance estimation.”",
+      "url": "https://doi.org/10.1038/nbt.3682"
+    },
+    {
+      "n": 14,
+      "text": "Bennett et al. 2003, Journal of Experimental Medicine. “Interferon and granulopoiesis signatures in systemic lupus erythematosus blood.”",
+      "url": "https://doi.org/10.1084/jem.20021553"
+    },
+    {
+      "n": 15,
+      "text": "Morales et al. 2022, Nature. “A joint NCBI and EMBL-EBI transcript set for clinical genomics and research.”",
+      "url": "https://doi.org/10.1038/s41586-022-04558-8"
+    },
+    {
+      "n": 16,
+      "text": "Swindell 2025, NeuroSci. “Meta-analysis of gene expression in bulk-processed post-mortem spinal cord from ALS patients and normal controls.”",
+      "url": "https://doi.org/10.3390/neurosci6030065"
+    },
+    {
+      "n": 17,
+      "text": "Jaffe et al. 2017, Proceedings of the National Academy of Sciences. “qSVA framework for RNA quality correction in differential expression analysis.”",
+      "url": "https://doi.org/10.1073/pnas.1617384114"
+    }
+  ],
+  "sketch": "sketches/gc-content-axis.svg"
+}

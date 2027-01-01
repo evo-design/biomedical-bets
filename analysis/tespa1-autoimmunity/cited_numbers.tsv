@@ -1,0 +1,25 @@
+number	field	source	note
+95	figures; evidence[0].body; evidence[0].method; evidence[3].body	parameter	95% confidence intervals (beta +/- 1.96 SE)
+1.96	figures[1].caption; evidence[0].method; evidence[2].method	parameter	normal quantile for 95% intervals and the |z| threshold of the conditional rule (02_conditional.py)
+0.05	figures[0].caption; evidence[0].method; evidence[4].method; terms.levels[0].outcomes	parameter	P threshold of the PheWeb listing; Bonferroni family-wise level; one-sided alpha for power; joint-model threshold in the proposed test
+0.5	summary; figures[1].caption; evidence[2].method	parameter	r2 threshold for linked partner variants (02_conditional.py)
+0.03	evidence[2].body	parameter	r2 shift of the sensitivity analysis (02_conditional.py)
+2.3	summary; evidence[2].body	parameter	window chr12:54.4-56.7 Mb used to find the top variant (02_conditional.py)
+5	evidence[0].data; evidence[2].data	parameter	5-Mb windows: summary-statistic extracts (R282C +/- 2.5 Mb) and the LD-server query (window 5,000,000)
+1e-4	evidence[2].method	parameter	coloc prior p1 = p2 = 1e-4 (03_coloc.py)
+5e-6	evidence[2].method	parameter	coloc prior p12 = 5e-6 (03_coloc.py)
+1	significance; summary; evidence; figures	parameter	constants in the conditional formula and the eczema bound (1 + 2 q1) / (1 + 2 q0); also the identifier in "type 1 diabetes"
+2	evidence[3].method	parameter	RR - 1 with the assumed threefold eczema effect on lymphoma (06_numbers.py, RR_ASSUMED = 3)
+0.001	terms.levels[0].outcomes	parameter	joint-model significance threshold proposed for R282C
+80	terms.levels[2].plan	parameter	power required of a pooled non-Finnish analysis in the proposed test
+12	summary; evidence; data	identifier	FinnGen release 12; chromosome 12
+116	evidence[0].data; evidence[1].data; data[2]	identifier	Ensembl release number
+282	evidence[0].body	identifier	residue 282 of TESPA1 (canonical transcript ENST00000449076)
+54974507	evidence[1].method	identifier	GRCh38 position of R19H (12:54974507:C:T)
+54963054	evidence[0].data	identifier	GRCh38 position of R282C (12:54963054:G:A)
+56340993	evidence[2].body	identifier	GRCh38 position of the linked variant near IL23A (12:56340993:C:T)
+55828338	evidence[2].body	identifier	GRCh38 position of the credible-set variant near DNAJC14 (12:55828338:G:C)
+4.2	evidence; data	identifier	SISu v4.2 LD reference panel
+44	figures[1].caption; evidence[2].data; data[2]	identifier	GENCODE release 44
+13.2	prior_art	identifier	cytoband 12q13.2
+5.5	evidence[0].method	identifier	language model version (Claude Opus 5.5) that assigned the disease groups of the passing endpoints

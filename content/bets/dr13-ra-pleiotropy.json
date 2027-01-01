@@ -1,0 +1,218 @@
+{
+  "slug": "dr13-ra-pleiotropy",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Drug targets",
+  "topics": [
+    "Autoantibodies",
+    "HLA genetics",
+    "Rheumatoid arthritis"
+  ],
+  "title": "Rheumatoid arthritis protection credited to an anti-IL-1α antibody gene score may be HLA-DRB1*13 pleiotropy",
+  "short": "DRB1*13 and arthritis",
+  "card": "A gene score for natural anti-IL-1α antibodies tracks strong protection from rheumatoid arthritis, but two HLA-DRB1*13 alleles that move the antibody in opposite directions protect equally overall in two biobanks (exploratory).",
+  "significance": "The strong protection from rheumatoid arthritis seen in people genetically inclined to make antibodies against the inflammatory messenger IL-1α may come from the immune genes involved, with the antibodies playing little part. The genetic score behind that finding is built only from the HLA region, where some versions of the *HLA-DRB1* gene have long been known to protect against arthritis. Two such versions move the antibody in opposite directions, yet in exploratory comparisons they protect equally overall in Finnish and British biobanks, and in Finnish seropositive arthritis the antibody-raising one protects less. This matters because an antibody effect would suggest that infusing or inducing anti-IL-1α could prevent arthritis. If we are right, that genetic support falls away, and a test in stored blood samples could tell the two explanations apart.",
+  "summary": "We propose that the strong protection from rheumatoid arthritis reported for a genetic score of natural anti-IL-1α antibodies may reflect pleiotropy of HLA-DRB1*13 alleles, meaning that these alleles protect against the disease whatever they do to the antibody. Healthy people often carry natural IgG that binds IL-1α with high affinity and neutralizes it [1]. A genome-wide study of Danish blood donors found every independent genetic signal for this antibody in the major histocompatibility complex (MHC), the gene region that holds the HLA genes. A score built from those signals, tested in about 300,000 people in the Copenhagen Hospital Biobank, was associated with a 96% lower risk of rheumatoid arthritis per standard deviation (hazard ratio 0.05). The authors took this as support for using the score as a proxy for the antibody's clinical associations, while describing their findings as associative [2]. A score built only from MHC variants cannot separate the antibody from the alleles that raise it. DRB1*13 alleles carrying the DERAA motif at positions 70 to 74 of the DRβ chain are among the best known protective alleles for the disease [3][4][5].\n\nAn exploratory contrast between two alleles tests this. In the Danish summary statistics, DRB1*13:02, which shares a haplotype with DQB1*06:04, was the main allele raising anti-IL-1α (0.50 standard deviations per allele), while DRB1*13:01, which carries the same DERAA motif, lowered it (0.14 standard deviations per allele). If the antibody protected against arthritis, DRB1*13:02 should protect more. In FinnGen [6], the log odds ratio for rheumatoid arthritis was −0.481 at a DRB1*13:02 tag and −0.495 at a DRB1*13:01 tag, and in UK Biobank [7] it was −0.316 and −0.303 (Fig. 1C). Split by serology in FinnGen, DRB1*13:01 protected more against seropositive arthritis (−0.838 against −0.650; difference 0.188, p = 0.008), the opposite of what an antibody effect predicts. DRB1*13:02 protected slightly more against seronegative arthritis (−0.397 against −0.310, p = 0.23). In a further exploratory comparison across 13 tags of HLA class II alleles, antibody level and arthritis risk showed no relation (Spearman ρ = 0.12; Fig. 1D).\n\nThe antibody-raising allele also lowered the risk of ulcerative colitis and psoriasis in both cohorts. It showed no consistent effect on gout, hidradenitis suppurativa, or pericarditis (three diseases in which IL-1 blockers are used or have been tested) and none on coronary disease (pooled odds ratio 1.014; Fig. 1E). That pattern fits the familiar autoimmune pleiotropy of class II alleles better than it fits neutralization of IL-1α. The competing hypothesis, that the antibody protects carriers from IL-1-driven disease, did not pass its primary checks in FinnGen. The allele contrast, the comparison across alleles, and the UK Biobank replication are exploratory, so the pleiotropy hypothesis needs a direct test. If it holds, the genetic score is not evidence that raising anti-IL-1α prevents arthritis. Mendelian randomization studies, which use gene variants as stand-ins for the antibody, would then need variants from outside the MHC.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of two HLA alleles with opposite effects on anti-IL-1α antibodies and the same lower arthritis risk; bars of the antibody effect of each allele; dots with intervals showing equal arthritis protection for both alleles in two biobanks; a scatter of 13 allele tags with no relation between antibody and arthritis risk; and a forest plot in which the antibody-raising allele lowers arthritis, colitis, and psoriasis but shows no consistent effect on gout, hidradenitis, pericarditis, or coronary disease.",
+      "caption": "Two DRB1*13 alleles move anti-IL-1α IgG in opposite directions yet protect equally against rheumatoid arthritis (RA) overall. (A) The test: if the antibody protected, the allele that raises it should protect more; equal protection with opposite antibody effects points to the HLA allele itself. (B) Effect of each allele on anti-IL-1α IgG in Danish blood donors, in standard deviations per allele. (C) RA log odds ratio (OR) with 95% confidence interval at the DRB1*13:02 tag (rs7451882) and the DRB1*13:01 tag (rs116067873) in FinnGen (filled) and UK Biobank (open). (D) Anti-IL-1α z against FinnGen RA log OR at the best tags of 14 HLA class II alleles (13 tags, since DRB1*03:01 and DQB1*02:01 share one); Spearman ρ = 0.12. (E) Log ORs with 95% confidence intervals at the DRB1*13:02 tag for autoimmune, IL-1-driven, and coronary diseases in FinnGen (filled) and UK Biobank (open); coronary disease is coronary heart disease in FinnGen and ischemic heart disease in UK Biobank. Exploratory analyses: the DRB1*13:01 values (B, C), the comparison across alleles (D), and all UK Biobank estimates (C, E).",
+      "after": 1
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "DRB1*13:02 raises anti-IL-1α IgG and DRB1*13:01 lowers it.",
+      "body": "In the Danish Blood Donor Study summary statistics [2], the G allele of rs7451882, which marks DRB1*13:02 with r = 1.00 in 503 European reference genomes (all 38 carriers) [8][9], raised anti-IL-1α IgG with z = 15.07 (p = 2.6 × 10⁻⁵¹, 7,763 donors), or 0.50 standard deviations per allele. DQB1*06:04, which shares a haplotype with DRB1*13:02, tags the signal almost as strongly (z = 14.73 at its best tag), and these data cannot separate the two. [A separate bet on this site](https://bets.evodesign.org/bets/anti-il1a-olink/) treats them as one haplotype and proposes that the antibodies it raises may lower IL-1α readings on one protein assay platform. The strongest antibody signal in the MHC (p = 9.8 × 10⁻⁶⁷) correlates with DRB1*13:02 at r = 0.54. The T allele of rs116067873, which marks DRB1*13:01 with r = 0.99, lowered the antibody (z = −4.58, p = 4.7 × 10⁻⁶), by about 0.14 standard deviations per allele (Fig. 1B). Other alleles contribute too: DRB1*16:01 (z = 7.02) and DRB1*08:01 (z = 5.99) raised the antibody, and DRB1*03:01 (z = −6.97) lowered it.",
+      "limitations": "The study measured IgG binding on beads and did not test neutralization. Allele effects are read through tag SNPs from a European reference panel, which assumes similar linkage in Danish, Finnish, and British people. The per-allele effect of DRB1*13:01 is read at a tag with r = 0.99 rather than at the allele itself.",
+      "data": "Danish Blood Donor Study anti-IL-1α IgG GWAS (Zenodo 10.5281/zenodo.19483219, GRCh38); 1000 Genomes phase 3 with HLA types (503 European samples, 396 typed at DQB1)",
+      "method": "SNPs with minor allele frequency of at least 0.5% were lifted to GRCh38 and matched to the antibody GWAS by position and alleles; palindromic SNPs were dropped. Effects are given for the allele that marks the HLA allele. The effect in standard deviations is the GWAS beta of each tag (rs7451882 and rs116067873)."
+    },
+    {
+      "heading": "Both alleles protect equally against rheumatoid arthritis overall in FinnGen and UK Biobank.",
+      "body": "In FinnGen release 12 [6] (16,314 cases, 315,115 controls), the log odds ratio for rheumatoid arthritis per allele was −0.481 (SE 0.036, p = 1.2 × 10⁻⁴¹) at the DRB1*13:02 tag and −0.495 (SE 0.023, p = 5.8 × 10⁻¹⁰³) at the DRB1*13:01 tag. Their difference is +0.014 (95% CI −0.069 to 0.097), while the alleles differ by 0.64 standard deviations in antibody. This result is compatible with no antibody effect and excludes, at 95% confidence, an antibody effect more protective than about −0.11 log odds ratio per standard deviation. In UK Biobank, analyzed by the Pan-UK Biobank project [7] (5,554 cases of European ancestry), the values were −0.316 (SE 0.052, p = 1.3 × 10⁻⁹) for DRB1*13:02 and −0.303 (SE 0.046, p = 3.2 × 10⁻¹¹) for DRB1*13:01 (Fig. 1C). Both alleles carry the DERAA motif long tied to protection [5], although a European meta-analysis traced that protection to DRB1*13 itself, mainly DRB1*13:01, rather than to the motif [3]. The alleles differ when FinnGen cases are split by serology. In seropositive arthritis (6,179 cases), DRB1*13:01 protected more (−0.838 against −0.650; difference 0.188, 95% CI 0.049 to 0.327, p = 0.008), the opposite of what an antibody effect predicts. In seronegative arthritis (5,002 cases), DRB1*13:02 protected slightly more (−0.397 against −0.310; p = 0.23).",
+      "limitations": "The DRB1*13:01 contrast and the UK Biobank lookups are exploratory. The overall arthritis endpoints mix seropositive and seronegative disease, and the two biobanks define cases differently; FinnGen effects are larger than UK Biobank effects at both tags (heterogeneity p = 0.009 and 2 × 10⁻⁴). Small antibody effects remain possible. The comparison assumes that the two alleles differ in nothing else that matters for arthritis, an assumption no two HLA alleles fully satisfy.",
+      "data": "FinnGen release 12 summary statistics (endpoints M13_RHEUMA, RHEUMA_SEROPOS_STRICT, and RHEUMA_SERONEG); Pan-UK Biobank summary statistics, European ancestry (phecode 714.1)",
+      "method": "Log odds ratios are read at rs7451882 (DRB1*13:02) and rs116067873 (DRB1*13:01) and oriented to the allele that marks each HLA allele. The interval for the difference combines the two standard errors as if the estimates were independent; the bound per standard deviation divides its lower limit by the antibody difference."
+    },
+    {
+      "heading": "Across HLA class II alleles, antibody level does not track arthritis risk.",
+      "body": "For every DRB1 and DQB1 allele with frequency of at least 1% whose best tag (r² ≥ 0.9) was present in both the antibody GWAS and FinnGen, we compared the antibody z of the tag with its rheumatoid arthritis log odds ratio. Over 13 tags covering 14 alleles, the correlation was ρ = 0.12 (Spearman, p = 0.69; Pearson r = −0.20, p = 0.52) (Fig. 1D). DQB1*06:04, which shares a haplotype with DRB1*13:02, raised the antibody most and was strongly protective (−0.484). DRB1*13:01 was as protective with less antibody, and DQB1*03:02, with almost no antibody effect (z = −1.29), raised risk most (+0.507).",
+      "limitations": "This comparison is exploratory. Thirteen points give little power, and the comparison covers only alleles whose tags pass in both files: 7 of the 22 alleles with a tag of r² ≥ 0.9 were left out because their first-ranked tag is missing from FinnGen. DRB1*13:02 enters only through DQB1*06:04, because its first-ranked tag, one of 31 SNPs in perfect linkage with it, is missing from FinnGen. Using rs7451882 for DRB1*13:02 in place of DQB1*06:04, which shares its haplotype, leaves ρ at 0.12. DRB1 and DQB1 alleles on the same haplotype, such as DRB1*08:01 and DQB1*04:02, enter as separate points, so the points are not independent. Adding DRB1*01:01, whose tag carries a different identifier in the two files, gives ρ = 0.09.",
+      "data": "Danish Blood Donor Study anti-IL-1α IgG GWAS; FinnGen release 12 (M13_RHEUMA); 1000 Genomes phase 3 with HLA types",
+      "method": "The best tag of each allele is the SNP with the largest r² among SNPs matched to the antibody GWAS, kept if r² ≥ 0.9 and if both files give it the same SNP identifier. Alleles that share a tag (DRB1*03:01 and DQB1*02:01) count once."
+    },
+    {
+      "heading": "The antibody-raising allele lowers other autoimmune diseases but has no consistent effect on IL-1-driven or coronary disease.",
+      "body": "At the DRB1*13:02 tag, FinnGen log odds ratios were −0.188 for ulcerative colitis (p = 9.3 × 10⁻⁵) and −0.176 for psoriasis (p = 1.1 × 10⁻⁶), and UK Biobank gave −0.210 (p = 7.5 × 10⁻⁴) and −0.156 (p = 0.024). For gout the values were −0.067 (p = 0.061) and −0.006 (p = 0.91). At the strongest antibody SNP, FinnGen gout was −0.083 (p = 0.0020) but UK Biobank gave +0.029 (p = 0.46), with heterogeneity p = 0.019. Hidradenitis suppurativa (+0.104 with 1,364 cases; +0.391 with 203 cases) and pericarditis (−0.045 and −0.012) showed no protection, and the allele had no effect on coronary disease (FinnGen +0.015, p = 0.42; UK Biobank ischemic heart disease +0.011, p = 0.62; pooled odds ratio 1.014, 95% CI 0.986 to 1.042) (Fig. 1E).",
+      "limitations": "Hidradenitis and pericarditis are rare in both biobanks, so their estimates are imprecise. Gout is driven mainly by IL-1β, and a phase 2 trial of an antibody against IL-1α in hidradenitis stopped for futility [10], so nulls for these diseases were only weakly predicted even if the natural antibody neutralizes IL-1α. The primary checks of the antibody hypothesis, tested in FinnGen at the DRB1*13:02 tag, required protection at one-sided p < 0.05 from at least two of the three IL-1 diseases, along with lower hidradenitis and coronary risk. Only gout passed (one-sided p = 0.030), so the checks were not met. The UK Biobank values are exploratory.",
+      "data": "FinnGen release 12 (11 endpoints, including asthma, myocardial infarction, and the serology split of rheumatoid arthritis); Pan-UK Biobank summary statistics, European ancestry (9 phecodes, including myocardial infarction and coronary atherosclerosis)",
+      "method": "Pooled estimates are fixed-effect inverse-variance averages of the two cohorts; heterogeneity is the z test of their difference. Coronary disease pairs FinnGen I9_CHD with UK Biobank phecode 411."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The two DRB1*13 alleles differ in more than their antibody effect, so equal protection could hide offsetting effects.",
+      "body": "DRB1*13:01 is the allele most strongly tied to protection in earlier work [3], and DRB1*13:02 travels with DQB1*06:04 on a different haplotype. If DRB1*13:01 protects through its own antigen presentation somewhat more than DRB1*13:02 does, an antibody benefit favoring DRB1*13:02 could be canceled in the comparison. In FinnGen seropositive arthritis, DRB1*13:01 does protect more (difference 0.188, p = 0.008), so the two alleles are not interchangeable controls. No two HLA alleles differ in only one property, so the contrast is a natural experiment with an imperfect control. It could understate a moderate antibody effect."
+    },
+    {
+      "heading": "A modest protective effect of the antibody fits the data, and older clinical studies disagree on whether carriers have milder arthritis.",
+      "body": "The allele contrast excludes a large antibody effect, but one up to about −0.11 log odds ratio per standard deviation of antibody remains compatible with the FinnGen data. One study found neutralizing anti-IL-1α antibodies more often in nondestructive chronic polyarthritis [11], while another found them of no prognostic value in early rheumatoid arthritis [12]. The claim argues that the antibody does not explain the score's strong protection, not that it plays no part."
+    },
+    {
+      "heading": "The case rests on exploratory comparisons that use few alleles and tag SNPs rather than typed HLA alleles.",
+      "body": "The allele contrast, the comparison across 13 tags, and the UK Biobank lookups are all exploratory. Thirteen points give little power, so a correlation of 0.12 (p = 0.69) is weak evidence of no relation. Alleles were read through tag SNPs from a European reference panel, and DRB1*13:02 enters the across-allele comparison only through DQB1*06:04. The tags for the two key alleles are near-perfect in that panel (r = 1.00 and 0.99), so the main contrast is less exposed to tagging error than the across-allele comparison."
+    },
+    {
+      "heading": "The antibody was measured as bead binding in healthy donors, not as neutralization, and never in the arthritis cohorts.",
+      "body": "The Danish study measured IgG binding to IL-1α on beads and did not test whether the antibodies neutralize it, and FinnGen and UK Biobank have no antibody measurements. Genetic effects on binding may not track neutralizing capacity, which is what any protection would need. If the alleles differ in the quality rather than the amount of antibody they raise, the contrast between them would test the wrong property. Measuring the antibody within DRB1 genotypes in people with and without arthritis would test this most directly."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Repeat with imputed HLA alleles",
+        "plan": "In UK Biobank and FinnGen individual-level data, impute classical HLA alleles rather than relying on tag SNPs. Estimate the effects of DRB1*13:01 and DRB1*13:02 on rheumatoid arthritis conditional on each other and on DQB1*06:04, separately for seropositive and seronegative disease. FinnGen tag SNPs already show DRB1*13:01 protecting more against seropositive disease. Fix the comparison and the allele list in advance.",
+        "outcomes": "Equal protection from the two alleles with imputed types, or more from DRB1*13:01 in seropositive disease as the tags suggest, would support pleiotropy and justify measuring the antibody. More protection from DRB1*13:02 would leave room for a small antibody effect. Clearly greater protection from DRB1*13:02, scaling with its antibody effect, would favor the antibody hypothesis."
+      },
+      {
+        "title": "Measure the antibody in stored serum",
+        "plan": "In a cohort with HLA types and stored serum followed for new disease, such as a blood donor cohort or a biobank, measure anti-IL-1α IgG and test whether titer predicts rheumatoid arthritis after adjusting for DRB1 alleles, and separately within DRB1*13:01 carriers, DRB1*13:02 carriers, and non-carriers. Measure IL-1α neutralization in a subset.",
+        "outcomes": "If titer no longer predicts arthritis once DRB1 alleles are accounted for, and DRB1*13:01 carriers have low titers yet the same protection, the antibody contributes little. A weak residual effect within genotype groups would suggest a small role. Protection near that implied by the published score, within genotypes, would support the antibody reading."
+      },
+      {
+        "title": "Find antibody variants outside the MHC",
+        "plan": "Run a larger genome-wide study of anti-IL-1α IgG and neutralizing activity across several donor cohorts to find genetic signals outside the MHC. Use any such variants in Mendelian randomization for rheumatoid arthritis, other autoimmune diseases, and IL-1-driven diseases, and compare the results with those of the MHC-based score.",
+        "outcomes": "Non-MHC variants that raise the antibody without lowering arthritis risk would confirm that the score's protection came from HLA pleiotropy. Protective non-MHC variants would revive the antibody as a candidate route to prevention. No signals outside the MHC would leave measured titers in prospective cohorts as the only test."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could the antibody still protect a little?",
+      "a": "Yes. The allele contrast excludes a large effect, but an effect up to about −0.11 log odds ratio per standard deviation of antibody fits the data. Older clinical studies disagree on whether people with these antibodies have milder arthritis [11][12]. Measuring anti-IL-1α in people with and without arthritis within each DRB1 genotype would separate the antibody from the allele directly."
+    },
+    {
+      "q": "What does this mean for coronary disease?",
+      "a": "A patent reports less ischemic heart disease in people with high anti-IL-1α titers [13]. If the antibody caused that difference and the allele's effect on titer carried over, the antibody-raising allele should lower coronary risk, yet the two biobanks give a pooled odds ratio of 1.014 per allele. Titers that vary for other reasons are not tested by this comparison."
+    },
+    {
+      "q": "Who should care?",
+      "a": "Programs that cite the genetic score as support for raising or supplying anti-IL-1α, and studies that use HLA variants as genetic instruments for anti-cytokine antibodies. In both cases the HLA alleles bring their own effects on autoimmune disease, which an instrument built from them cannot separate from the antibody."
+    }
+  ],
+  "prior_art": "Natural anti-IL-1α IgG has been described for decades [1]. The Danish study placed all anti-IL-1α signals in the MHC near *HLA-DQA1* and *HLA-DRB1* without naming an allele. It reported the arthritis association of its polygenic score in a hospital biobank and treated the score as a proxy for the antibody's clinical associations while calling its findings associative [2]. Protection by DRB1*13 alleles against rheumatoid arthritis, mainly by DRB1*13:01, and against other autoimmune diseases is well established [3][4], and a recent review names both DRB1*13:01 and DRB1*13:02 as protective [5]. An early study linked anti-IL-1α antibodies inversely with HLA-DR4 in arthritis [11], and the FinnGen and UK Biobank values are public. We identify DRB1*13:02 as the main antibody-raising allele, contrast it with antibody-lowering DRB1*13:01, find no correspondence between antibody and arthritis effects across alleles, and propose that the published score association may reflect HLA pleiotropy.",
+  "data": [
+    {
+      "name": "Danish Blood Donor Study anti-cytokine autoantibody GWAS",
+      "detail": "Whole-cohort summary statistics for IgG against IL-1α (7,763 donors), rows on chromosome 6 between 28.0 and 34.5 Mb (GRCh38).",
+      "links": [
+        {
+          "label": "zenodo.org/records/19483219",
+          "url": "https://zenodo.org/records/19483219"
+        }
+      ]
+    },
+    {
+      "name": "1000 Genomes phase 3 and HLA types",
+      "detail": "MHC genotypes (GRCh37) and two-field HLA types of 503 European samples.",
+      "links": [
+        {
+          "label": "ftp.1000genomes.ebi.ac.uk",
+          "url": "http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HLA_types/"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen release 12",
+      "detail": "Summary statistics for 11 endpoints between 32.40 and 32.72 Mb on chromosome 6 (GRCh38), and the release manifest with case counts.",
+      "links": [
+        {
+          "label": "finngen.fi",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Pan-UK Biobank",
+      "detail": "European-ancestry summary statistics for 9 phecodes at rs116067873, rs7451882, and rs13207893 (GRCh37), and the phenotype manifest with case counts.",
+      "links": [
+        {
+          "label": "pan.ukbb.broadinstitute.org",
+          "url": "https://pan.ukbb.broadinstitute.org"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Hansen et al. 1994, European Journal of Clinical Investigation. “Sex- and age-dependency of IgG auto-antibodies against IL-1α in healthy humans.”",
+      "url": "https://doi.org/10.1111/j.1365-2362.1994.tb00991.x"
+    },
+    {
+      "n": 2,
+      "text": "von Stemann et al. 2026, Nature Communications. “Genetic architecture of cytokine autoantibodies and associated risk of common diseases.”",
+      "url": "https://doi.org/10.1038/s41467-026-76394-7"
+    },
+    {
+      "n": 3,
+      "text": "van der Woude et al. 2010, Arthritis & Rheumatism. “Protection against anti-citrullinated protein antibody-positive rheumatoid arthritis is predominantly associated with HLA-DRB1*1301: a meta-analysis of HLA-DRB1 associations with anti-citrullinated protein antibody-positive and anti-citrullinated protein antibody-negative rheumatoid arthritis in four European populations.”",
+      "url": "https://doi.org/10.1002/art.27366"
+    },
+    {
+      "n": 4,
+      "text": "Furukawa et al. 2017, Genes & Immunity. “The role of common protective alleles HLA-DRB1*13 among systemic autoimmune diseases.”",
+      "url": "https://doi.org/10.1038/gene.2016.40"
+    },
+    {
+      "n": 5,
+      "text": "Yap and Viatte 2026, RMD Open. “HLA-DR risk variants in rheumatoid arthritis: what we know and still do not know.”",
+      "url": "https://doi.org/10.1136/rmdopen-2025-006045"
+    },
+    {
+      "n": 6,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 7,
+      "text": "Karczewski et al. 2024, medRxiv. “Pan-UK Biobank GWAS improves discovery, analysis of genetic architecture, and resolution into ancestry-enriched effects.”",
+      "url": "https://doi.org/10.1101/2024.03.13.24303864"
+    },
+    {
+      "n": 8,
+      "text": "1000 Genomes Project Consortium 2015, Nature. “A global reference for human genetic variation.”",
+      "url": "https://doi.org/10.1038/nature15393"
+    },
+    {
+      "n": 9,
+      "text": "Abi-Rached et al. 2018, PLOS ONE. “Immune diversity sheds light on missing variation in worldwide genetic diversity panels.”",
+      "url": "https://doi.org/10.1371/journal.pone.0206512"
+    },
+    {
+      "n": 10,
+      "text": "ClinicalTrials.gov NCT04988308 (LYRA). “A study of bermekimab for the treatment of participants with moderate to severe hidradenitis suppurativa,” terminated after an interim analysis met futility criteria.",
+      "url": "https://clinicaltrials.gov/study/NCT04988308"
+    },
+    {
+      "n": 11,
+      "text": "Jouvenne et al. 1996, Journal of Clinical Immunology. “Increased incidence of neutralizing autoantibodies against interleukin-1α (IL-1α) in nondestructive chronic polyarthritis.”",
+      "url": "https://doi.org/10.1007/BF01541394"
+    },
+    {
+      "n": 12,
+      "text": "Forslind et al. 2001, Scandinavian Journal of Rheumatology. “Anti-IL-1α autoantibodies in early rheumatoid arthritis.”",
+      "url": "https://doi.org/10.1080/030097401300162950"
+    },
+    {
+      "n": 13,
+      "text": "XBiotech Inc. 2010. European patent application EP2216653A1, “Diagnosis, treatment and prevention of vascular disorders using IL-1alpha autoantibodies,” paragraph [0004] and Table 1.",
+      "url": "https://patents.google.com/patent/EP2216653A1/en"
+    }
+  ],
+  "sketch": "sketches/dr13-ra-pleiotropy.svg"
+}

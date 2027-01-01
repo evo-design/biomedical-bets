@@ -1,0 +1,14 @@
+number	field	source	note
+512	card; summary; evidence[0].body; evidence[0].data; evidence[2].method; evidence[3].limitations; data[0]	parameter	Width of every atlas window (regions.tsv.gz: end - start = 512)
+2	summary; evidence; figures; followups	parameter	CPM threshold for an open window (groups.ON = 2.0); also the depth filter of 2 million insertions (groups.DEEP = 2e6)
+3	evidence[1].body; evidence[1].limitations	parameter	Floor of 3 raw insertions used in one liver statistic (05_numbers.py max_floored); also tissue x cell-type groups with at least three populations
+5	summary; evidence[4].body; followups[0].a; figures[1].caption	parameter	Stricter astrocyte threshold of the genome-wide scan (04_scan_summary.py)
+95	evidence[0].body; evidence[4].body; evidence[4].method	parameter	95th percentile over other healthy brain populations (03_scan.py brain_p95)
+99.5	evidence[1].body; evidence[4].body; evidence[4].method	parameter	99.5th percentile over well-sequenced peripheral populations
+0.1	figures[0].caption	parameter	Plot floor of Figure 1B
+0.5	figures[1].caption	parameter	Lower astrocyte median of at least 0.5 CPM for the Figure 2C histogram (04_scan_summary.py)
+300	figures[0].caption; evidence[4].body	parameter	Locus flank (groups.LOCUS_FLANK = 300,000 bp)
+25	summary	[4]	Mich et al.: "Overall 50% (25/50) of candidate astrocyte enhancers ... show the intended specificity after intravenous delivery of PHP.eB AAVs" (Figure 1 legend)
+50	summary	[4]	Same passage (25 of 50)
+40	summary; prior_art	[7]	Ben-Simon et al.: "with roughly 40% of them showing on-target specificity as determined by our manual scoring" (Results, enhancer AAV screen)
+138,320,802	report only	identifier	Element start, chr4 GRCh38 (atlas window chr4:138320802-138321314)

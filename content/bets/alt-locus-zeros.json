@@ -1,0 +1,202 @@
+{
+  "slug": "alt-locus-zeros",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Data quality",
+  "topics": [
+    "Rheumatoid arthritis",
+    "Reference genomes",
+    "Errors in public data"
+  ],
+  "title": "A public TNF-blocker biopsy table may read zero for *TNF*, *HLA-DRA*, and other genes copied on alternate loci",
+  "short": "Alternate-locus zeros",
+  "card": "A public rheumatoid arthritis biopsy table from a TNF-blocker study reads zero for *TNF* and *HLA-DRA*, apparently because reads from genes copied on alternate reference haplotypes went uncounted. NCBI's recount keeps them.",
+  "significance": "The count table deposited with a public study of TNF blockers in rheumatoid arthritis, since reanalyzed by others, may contain no reads for *TNF*, the drug's target, or for *HLA-DRA* and many other tissue-type genes, because of how the reads were aligned and counted. The human reference genome carries spare copies of some regions, many of them in the tissue-type gene cluster, and a read from a gene copied there matches two places and appears to have been discarded. Nine in ten such genes lost at least nine tenths of their counts, compared with two in a hundred other genes. Anyone who studies the drug target or antigen presentation with this table would be measuring a counting artifact. The recount made by NCBI from the same reads keeps these genes.",
+  "summary": "We propose that the count matrix deposited with GEO series GSE198520 [1] may hold no usable counts for genes that have a second copy on the alternate-locus scaffolds of the GRCh38 human reference, chiefly genes of the major histocompatibility complex (MHC), *TNF* among them. The series holds synovial biopsies from 46 patients with rheumatoid arthritis taken before and 12 weeks after a TNF blocker. The matrix reads zero for *TNF*, *HLA-DRA*, *LTB*, and *LTA* in all 92 biopsies, whereas the counts computed by NCBI from the same reads [2] detect *TNF* in 84 of 91 biopsies and *HLA-DRA* in all 91, with 72,772 reads (Fig. 1E). The GEO record states that the reads \"were aligned to the Ensembl release 76 top-level assembly with STAR\", a widely used aligner [3], and that gene counts came from \"uniquely aligned unambiguous reads\", counted with featureCounts [4]. The GRCh38 reference includes alternate-locus scaffolds, which repeat stretches of the primary chromosomes as alternative haplotypes [5]; Ensembl's top-level files contain them, whereas its primary-assembly files leave them out. A read from a gene copied on one of them aligns equally well twice, is not unique, and is not counted (Fig. 1A). The STAR manual advises that \"patches and alternative haplotypes should not be included in the genome\" [6], and unique-read counting is known to lose reads from HLA genes [7].\n\nWe tested this explanation across the whole table. Among 14,261 genes with at least 1,000 counts in NCBI's table, 676 had at least 10-fold fewer counts in the deposited matrix after scaling for depth. Of the 14,254 of them with an Ensembl match, those with a copy on one of the 211 alternate-locus scaffolds annotated in Ensembl release 76 were lost in 363 of 393 cases (92.4%), compared with 311 of 13,861 (2.2%) of other genes, a 41.2-fold difference (Fig. 1B, C). The excess held outside chromosome bands 6p21 and 6p22, which contain the MHC (243 of 272 against 305 of 13,682), and with genes on the alternate-locus and patch scaffolds of Ensembl release 85 (417 of 598 against 257 of 13,660). Within 6p21 the loss follows the duplicated region: 55 of 55 expressed genes in 6p21.33 and 39 of 41 in 6p21.32 were lost, compared with 3 of 111 in the rest of the band (Fig. 1D). Beyond the MHC, *B2M* (2,494 against 135,388 counts) and the chemokine genes *CCL18* and *CCL5* have alternate copies and are lost as well, while *CD74*, the MHC class II chaperone encoded on chromosome 5, keeps its counts (367,628 against 351,885).\n\nIf the explanation is right, any analysis of this matrix that touches the MHC, *TNF*, or the other affected genes measures the alignment rather than the tissue. One study merged this series' raw counts with two other synovial cohorts and reported that most HLA genes, including *HLA-DRA* and *HLA-DRB1*, differed between disease and control samples [8]. It does not name the table it used, but it lists 92 biopsies from this series, the number in the deposited matrix (NCBI's recount has 91), so its HLA comparison probably included the zeros. The reads themselves are intact, as NCBI's recount shows, so the problem lies in processing rather than in the biopsies. NCBI's recount keeps these genes, but its visit labels conflict with the deposited matrix's for every patient, a problem examined in [a separate bet on this site](https://bets.evodesign.org/bets/synovium-visit-swap/). Realigning a few biopsies with the submitters' settings, once to the top-level assembly and once to the primary assembly alone, would be the most direct test of the cause.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of a read aligning equally to HLA-DRA on chromosome 6 and on an alternate MHC haplotype; a scatter of deposited against NCBI gene totals in which genes with alternate-locus copies fall far below the diagonal; bars showing that about nine in ten alternate-locus genes are lost against about two in a hundred others; bars showing loss of all genes in 6p21.33 and nearly all in 6p21.32 but few in the rest of 6p21; and paired bars of NCBI and deposited totals for named genes, with zeros for TNF, LTA, LTB, and HLA-DRA and similar totals for CD74.",
+      "caption": "Genes with a copy on a GRCh38 alternate-locus scaffold are missing from the deposited GSE198520 count matrix. (A) A read from a gene copied on an alternate haplotype aligns to two places and is not counted as unique. (B) Total counts per gene (log10 of counts + 1) in the deposited matrix against NCBI's recount, over the 91 biopsies in both tables, for 14,254 genes with at least 1,000 NCBI counts and an Ensembl match; magenta, genes with a copy on an Ensembl release 76 alternate-locus scaffold; circled, named genes (*TNF*, below the count threshold, is added); dashed line, equality. (C) Share of genes lost at least 10-fold after scaling for depth, with and without an alternate-locus copy: genome-wide (363 of 393 against 311 of 13,861), outside band 6p21, and with the copies defined from the alternate-locus and patch scaffolds of Ensembl release 85. (D) Share lost within 6p21 by sub-band (exploratory); magenta, the sub-bands spanned by the alternate MHC haplotypes. (E) Total counts of named genes (log10 of counts + 1) in NCBI's recount (91 biopsies; magenta, genes with an alternate-locus copy; blue, *CD74*, which has none) and in the deposited matrix (92 biopsies; dark gray).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "*TNF*, *HLA-DRA*, *LTB*, and *LTA* read zero in all 92 deposited biopsies but are present in NCBI's recount of the same reads.",
+      "body": "In the deposited matrix, *TNF*, *HLA-DRA*, *LTB*, and *LTA* have no counts in any of the 92 biopsies. In NCBI's recount of the same runs, *TNF* has 484 reads and is detected in 84 of 91 biopsies, *HLA-DRA* has 72,772 reads in all 91, *LTB* 1,272 in 90, and *LTA* 1,129 in 91. Other MHC genes are nearly gone: *HLA-A* has 15 deposited counts against 33,101, *HLA-DPA1* 11 against 31,948, and *HLA-C* 291 against 28,659. Over the 18,064 genes in both tables, NCBI's table holds 1.09 times the deposited total, so the two have similar depth. *CD74*, the class II chaperone, has 367,628 counts in the deposited matrix, compared with 351,885 in NCBI's recount. The tissue does make these products. TNF-α and lymphotoxin-α protein have been seen in rheumatoid synovium by immunohistochemistry, falling in patients who responded to etanercept [9].",
+      "limitations": "*TNF* RNA is scarce even in NCBI's counts (5.3 reads per biopsy), so the practical loss is largest for the HLA genes. Some MHC genes are only partly lost: *HLA-B* keeps 4% and *HLA-DRB1* 35% of NCBI's total, presumably where the alternate haplotypes differ enough in sequence for some reads to align uniquely.",
+      "data": "GEO GSE198520: deposited raw count matrix and NCBI-computed counts (GRCh38.p13), downloaded December 25, 2026; NCBI gene_info",
+      "method": "NCBI Gene IDs were mapped to symbols with gene_info; IDs without a current symbol, and the one symbol shared by two IDs, were dropped. Totals are over all 92 deposited columns and all 91 NCBI columns; a biopsy counts as detected with at least one read."
+    },
+    {
+      "heading": "Genes with a copy on an alternate-locus scaffold are lost 41.2 times as often as other genes, inside and outside the MHC.",
+      "body": "The Ensembl release 76 annotation places genes on 211 alternate-locus scaffolds, 7 of them alternative MHC haplotypes. Among 14,254 expressed genes with an Ensembl match, those with a copy on any such scaffold were lost in 363 of 393 cases (92.4%), compared with 311 of 13,861 (2.2%) for the rest. Excluding band 6p21, the figures were 271 of 300 (90.3%) compared with 306 of 13,747 (2.2%), a 40.6-fold difference. The alternate-locus genes lost outside 6p21 cluster in 17q12 (29 genes, including the *CCL* chemokines), in 6p22.1 at the class I end of the MHC (28), and in the leukocyte receptor complex at 19q13.42 (27). With 6p22 also excluded, 243 of 272 (89.3%) were lost, compared with 305 of 13,682 (2.2%). The GEO record also names GRCh38.85 as the assembly, so we repeated the test with the genes on the alternate-locus and patch scaffolds of Ensembl release 85. The repeat gave 417 of 598 (69.7%) compared with 257 of 13,660 (1.9%), and 324 of 504 compared with 253 of 13,547 outside 6p21.",
+      "limitations": "This is an enrichment test; we did not realign reads with the submitters' settings. Of the 674 lost genes with an Ensembl match, 311 have no alternate-locus copy (for example *CD68*, 57 deposited counts against 40,689), so some other difference in annotation or counting also removes genes from the deposited matrix.",
+      "data": "Ensembl release 76 GRCh38 GTF (all sequences) and release 85 GTF of patches, haplotypes, and scaffolds; GSE198520 deposited and NCBI tables",
+      "method": "A primary-chromosome gene has an alternate-locus copy when a gene of the same name is annotated on a CHR_ scaffold (unplaced GL and KI contigs excluded); symbols were matched through gene_info Ensembl cross-references. A gene is lost when (NCBI + 1) / (deposited + 1), divided by the ratio of table totals, is at least 10, among genes with at least 1,000 NCBI counts over the 91 shared biopsies."
+    },
+    {
+      "heading": "Within 6p21, losses are confined to the sub-bands that the alternate MHC haplotypes duplicate.",
+      "body": "Expressed genes in band 6p21 were lost far more often than genes elsewhere (97 of 207 against 579 of 14,054; odds ratio 20.5, Fisher's exact P = 2.8 × 10⁻⁷³). The loss is not spread across the band. All 55 expressed genes in 6p21.33 and 39 of 41 in 6p21.32, which hold the class I, class III, and class II regions, were lost, compared with 3 of 111 in 6p21.1 to 6p21.31. Within 6p21, genes with an alternate-locus copy were lost in 92 of 93 cases and genes without one in 5 of 114.",
+      "limitations": "Cytogenetic sub-bands are coarse. Neighboring genes are lost together, and the test counts each gene as independent, so its P value overstates the evidence. The band result alone would fit any problem with the MHC region; the alternate-locus test above ties it to the reference scaffolds.",
+      "data": "NCBI gene_info map locations; GSE198520 deposited and NCBI tables",
+      "method": "Bands are NCBI gene_info map locations. Odds ratio and P are from a two-sided Fisher's exact test over the 14,261 genes with at least 1,000 NCBI counts."
+    },
+    {
+      "heading": "The submitters' stated pipeline predicts this pattern, and the pitfall is documented.",
+      "body": "The processing fields of the GEO record say that \"RNA-seq reads were aligned to the Ensembl release 76 top-level assembly with STAR version 2.0.4b\" and that \"Gene counts were derived from the number of uniquely aligned unambiguous reads by Subread:featureCount version 1.4.5\" (the aligner and the counting tool are described in [3] and [4]). Ensembl's documentation states that its top-level files include haplotype and patch regions, which its primary-assembly files leave out, and the STAR manual advises excluding them, naming Ensembl's primary-assembly files as acceptable [6]. Expression studies of HLA genes have reported that \"When using uniquely mapped reads there was a massive read loss for HLA-A, HLA-B and HLA-DPB1\" [7], and a laboratory quality bulletin warns that \"Naive use of existing pipelines without consideration for multiple potential mappings via 'alt-aware,' graph alignment, or strategic masking of GRCh38 will lead to analytical dropout of these regions\" [10]. NCBI's recount, made with its own uniform pipeline [2] against GRCh38.p13 (as its count file is named), keeps these genes.",
+      "limitations": "The processing description is the submitters' summary, and the source paper's methods were not checked beyond it. Whether the zeros arose at alignment or at counting cannot be told from the tables.",
+      "data": "GSE198520 series matrix (sample data processing fields); Ensembl release 76 FASTA README; STAR manual 2.7.11b",
+      "method": "Quotations are copied from the downloaded series matrix and the cited documents."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The cause is inferred from an enrichment, and nearly half of the lost genes have no alternate copy.",
+      "body": "We did not realign any reads, so the link to alternate-locus scaffolds rests on enrichment. Of the 674 lost genes with an Ensembl match, 311 have no alternate copy, *CD68* among them (57 deposited counts against 40,689), so some other difference in annotation or counting also strips genes from the matrix. With the genes on the alternate-locus and patch scaffolds of Ensembl release 85, which the record also names, the loss rate among them fell to 69.7%. The scaffolds account well for the MHC zeros, but not for every gap in the table."
+    },
+    {
+      "heading": "For *TNF* itself the practical loss is small, because the drug's target is barely detected even in NCBI's counts.",
+      "body": "NCBI's recount gives *TNF* 484 reads over 91 biopsies, 5.3 per biopsy, too few for most single-gene analyses in bulk tissue, so the zero for the drug's target matters less in practice than it might seem. The loss matters most for the HLA genes, *B2M*, and the chemokines. Even there some genes lose only part of their counts (*HLA-DRB1* keeps 35% of NCBI's total). Analyses of such genes would be distorted rather than blank, a failure that is harder to notice but less complete."
+    },
+    {
+      "heading": "Whether published reanalyses used the zeroed table is mostly inferred rather than documented.",
+      "body": "The one study whose HLA results we flag does not name the table it used [8]. It lists 92 biopsies, the number in the deposited matrix, so its comparison likely, but not certainly, included the zeros. We did not repeat its analysis, and other reuses of the series may have worked from the reads or from NCBI's recount, which keep these genes. How much published work is affected is therefore unknown and may be small."
+    },
+    {
+      "heading": "Switching to NCBI's recount restores the missing genes but brings in a conflict over which biopsy is which.",
+      "body": "NCBI's counts keep the MHC genes, but for every patient they label the two biopsies' visits the opposite way from the deposited matrix, a problem examined in [a separate bet on this site](https://bets.evodesign.org/bets/synovium-visit-swap/). An analyst who switches tables to recover *HLA-DRA* could reverse the direction of every before-and-after comparison. Until the submitters' records or a realignment resolve both problems, neither public table can be trusted to show how treatment changes the MHC genes."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Realign a few biopsies two ways",
+        "plan": "Realign the reads of a few biopsies with STAR and count unique reads with featureCounts, once against the Ensembl release 76 top-level assembly and once against its primary assembly alone. Compare both runs with the deposited matrix and NCBI's recount for *TNF*, *HLA-DRA*, *LTB*, *LTA*, and the other zeroed genes with alternate-locus copies.",
+        "outcomes": "If the top-level run reproduces the zeros and the primary-assembly run restores counts close to NCBI's for most zeroed genes with alternate-locus copies, the reference scaffolds are the cause. Partial restoration would point to a second factor in counting, and zeros in both runs, or counts kept in the top-level run, would point to another cause."
+      },
+      {
+        "title": "Rebuild the table and recheck its uses",
+        "plan": "Realign all 92 biopsies against the primary assembly with the submitters' other settings and compare the result gene by gene with the deposited matrix. Trace the 311 depleted genes without alternate-locus copies, such as *CD68*, to differences in annotation or counting. Repeat the published merged-cohort comparison of HLA genes between disease and control samples with the rebuilt table in place of the deposited one.",
+        "outcomes": "A rebuilt table that restores the MHC genes would give users a corrected version, and HLA differences that shrink or vanish would show that the published comparison measured the artifact. Differences that persist would show the zeros did not drive it, and a large second cause behind genes like *CD68* would widen the problem beyond alternate loci."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which uses of this series are affected?",
+      "a": "Any analysis of the deposited matrix that includes MHC genes, *TNF*, *LTA*, *LTB*, *B2M*, or the 17q12 chemokines is affected. Examples include analyses of antigen presentation or of the drug target, and a published HLA differential-expression result that appears to have used the zeroed matrix [8]. NCBI's recount keeps these genes, and anyone who uses it for treatment effects should first reconcile its visit labels with the deposited matrix's. A note on the GEO record would protect later users."
+    },
+    {
+      "q": "Could other public count tables carry the same zeros?",
+      "a": "Any table built by aligning to a reference that includes alternate haplotypes and counting only unique reads would be expected to lose the same genes [6][10]. Where GEO offers both a submitter's matrix and NCBI's recount of the same reads, comparing per-gene totals for alternate-locus genes, as done here, would flag such tables in minutes."
+    }
+  ],
+  "prior_art": "The mechanism is documented: the STAR manual advises against aligning to alternative haplotypes [6], unique-read counting is known to lose reads from HLA genes [7], methods have been built to align RNA-seq reads to the MHC alternative haplotypes [11], and comparison with qPCR has shown how hard HLA expression is to quantify from RNA-seq [12]. The source study [1] and later reuses of the series do not report the zeros, and the GEO record has not changed since July 25, 2022. We add this instance, in which the TNF blocker's target and most MHC genes read zero in a reused rheumatoid arthritis table, and the genome-wide test that ties the losses to alternate-locus copies.",
+  "data": [
+    {
+      "name": "GEO GSE198520",
+      "detail": "Deposited raw count matrix (92 biopsies), NCBI-computed counts (91 biopsies), and the series matrix with the submitters' processing description.",
+      "links": [
+        {
+          "label": "GSE198520",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198520"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl releases 76 and 85 (GRCh38 gene annotation)",
+      "detail": "Release 76 GTF including alternate-locus scaffolds, the release the submitters name; release 85 GTF of patches, haplotypes, and scaffolds as a second definition.",
+      "links": [
+        {
+          "label": "release 76",
+          "url": "https://ftp.ensembl.org/pub/release-76/gtf/homo_sapiens/"
+        },
+        {
+          "label": "release 85",
+          "url": "https://ftp.ensembl.org/pub/release-85/gtf/homo_sapiens/"
+        },
+        {
+          "label": "release 76 FASTA README",
+          "url": "https://ftp.ensembl.org/pub/release-76/fasta/homo_sapiens/dna/README"
+        }
+      ]
+    },
+    {
+      "name": "NCBI Gene",
+      "detail": "gene_info for mapping NCBI Gene IDs to symbols, Ensembl identifiers, and cytogenetic bands.",
+      "links": [
+        {
+          "label": "NCBI Gene",
+          "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Wang et al. 2022, Arthritis & Rheumatology. “Synovial inflammatory pathways characterize anti-TNF-responsive rheumatoid arthritis patients.”",
+      "url": "https://doi.org/10.1002/art.42295"
+    },
+    {
+      "n": 2,
+      "text": "Clough et al. 2024, Nucleic Acids Research. “NCBI GEO: archive for gene expression and epigenomics data sets: 23-year update.”",
+      "url": "https://doi.org/10.1093/nar/gkad965"
+    },
+    {
+      "n": 3,
+      "text": "Dobin et al. 2013, Bioinformatics. “STAR: ultrafast universal RNA-seq aligner.”",
+      "url": "https://doi.org/10.1093/bioinformatics/bts635"
+    },
+    {
+      "n": 4,
+      "text": "Liao et al. 2014, Bioinformatics. “featureCounts: an efficient general purpose program for assigning sequence reads to genomic features.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btt656"
+    },
+    {
+      "n": 5,
+      "text": "Schneider et al. 2017, Genome Research. “Evaluation of GRCh38 and de novo haploid genome assemblies demonstrates the enduring quality of the reference assembly.”",
+      "url": "https://doi.org/10.1101/gr.213611.116"
+    },
+    {
+      "n": 6,
+      "text": "Dobin 2024. STAR manual, version 2.7.11b, section 2.2.1, “Which chromosomes/scaffolds/patches to include?”",
+      "url": "https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf"
+    },
+    {
+      "n": 7,
+      "text": "Aguiar et al. 2019, PLoS Genetics. “Expression estimation and eQTL mapping for HLA genes with a personalized pipeline.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1008091"
+    },
+    {
+      "n": 8,
+      "text": "Zhao et al. 2023, Frontiers in Molecular Biosciences. “Identification of immunological characterization and anoikis-related molecular clusters in rheumatoid arthritis.”",
+      "url": "https://doi.org/10.3389/fmolb.2023.1202371"
+    },
+    {
+      "n": 9,
+      "text": "Neregård et al. 2014, Scandinavian Journal of Rheumatology. “Etanercept decreases synovial expression of tumour necrosis factor-α and lymphotoxin-α in rheumatoid arthritis.”",
+      "url": "https://doi.org/10.3109/03009742.2013.834964"
+    },
+    {
+      "n": 10,
+      "text": "Aggarwal et al. 2025, Genetics in Medicine Open. “Laboratory considerations for GRCh37 to GRCh38 reference genome transition: a laboratory quality assurance bulletin of the American College of Medical Genetics and Genomics (ACMG).”",
+      "url": "https://doi.org/10.1016/j.gimo.2025.103433"
+    },
+    {
+      "n": 11,
+      "text": "Lee et al. 2018, Bioinformatics. “AltHapAlignR: improved accuracy of RNA-seq analyses through the use of alternative haplotypes.”",
+      "url": "https://doi.org/10.1093/bioinformatics/bty125"
+    },
+    {
+      "n": 12,
+      "text": "Aguiar et al. 2023, Immunogenetics. “Comparison between qPCR and RNA-seq reveals challenges of quantifying HLA expression.”",
+      "url": "https://doi.org/10.1007/s00251-023-01296-7"
+    }
+  ],
+  "sketch": "sketches/alt-locus-zeros.svg"
+}

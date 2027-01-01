@@ -1,0 +1,210 @@
+{
+  "slug": "polecat-false-losses",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Comparative genomics",
+    "Gene loss",
+    "Genome assembly"
+  ],
+  "title": "About three-quarters of 3,402 TOGA gene losses in a European polecat genome may be false despite 5-Mb contigs",
+  "short": "False losses in a polecat genome",
+  "card": "About three-quarters of the gene losses listed by the TOGA catalog for a long-contig polecat genome may be false. Such catalogs of natural knockouts guide the choice of drug targets.",
+  "significance": "Most of the genes listed as lost by the TOGA catalog in the European polecat may be intact, although its genome assembly consists of long unbroken stretches of sequence. Such catalogs are used as lists of natural knockouts. A gene lost in a healthy species suggests that the body can do without it, which guides the choice of drug targets. A widely used resource would then list mostly nonexistent knockouts for one species, and contiguity, a standard quality measure, would not reveal the problem. The polecat assembly carries more than four times the loss calls of related species, and three checks against a long-read assembly of the same species find 67% to 75% of those genes intact. The same comparison flags 18 other highly contiguous assemblies.",
+  "summary": "We propose that about three-quarters of the 3,402 genes called lost by TOGA in the European polecat genome assembly HLmusPut1 are intact in the animal, and that most of these false losses come from single-base deletions in the assembly sequence (Fig. 1A). TOGA projects human genes onto mammal genome assemblies and classifies each gene as intact, lost, an uncertain loss, or one of a few classes for missing or partial sequence [1]. Its tables for 681 assemblies are a standard source of natural gene knockouts and feed resource-wide analyses such as GISMO, a 462-species study of gene essentiality [2].\n\nThe polecat assembly (GCA_902460205.1) was built from linked reads and long mate pairs [3] and has a contig N50 of 5.3 Mb, which places it among the more contiguous assemblies in TOGA. Yet TOGA calls only 30.7% of its genes intact, and its 3,402 loss calls are 4.51 times the median of the other mustelid species' assemblies, which range from 641 to 837 (Fig. 1B). The domestic ferret, a domesticated form of the polecat, has a long-read assembly in TOGA (GCA_011764305.1; contig N50 23.6 Mb) with 688 loss calls, so a polecat loss that is intact in the ferret points to an error. TOGA's own calls on that assembly mark 2,564 of the polecat's losses (75.4%) intact, whereas only 26 of the ferret's 688 losses (3.8%) are intact in the polecat. The ermine, a congener with a contig N50 of 36.3 Mb, gives 76.6% and 2.7% (Fig. 1C).\n\nTwo methods outside TOGA agree. When human proteins were aligned directly to the ferret genome with miniprot [4], 2,444 of 3,328 testable loss genes (73.4%) were intact. Of 300 control genes called intact in the polecat assembly, 84.7% to 89.3% were intact, depending on whether the controls must also pass the identity floor applied to the loss genes. The ferret's RefSeq annotation contains an intact protein-coding model for 2,294 of the 3,402 genes (67.4%), compared with 77.7% of the polecat's intact genes and 2.2% of the ferret's own loss calls (Fig. 1D).\n\nThe excess has a distinctive pattern. TOGA records 83,474 single-base frameshift deletions in the polecat assembly, 6.6 times the 12,604 in the ferret assembly. Two-base deletions, insertions, premature stop codons, and splice-site mutations occur at similar or lower counts than in the ferret and ermine assemblies (Fig. 2A). Such a pattern fits systematic errors in the assembly's consensus sequence [5]. The assembly's producers rated it among the most accurate of ten polecat assemblies [3], using a genome-wide read-mapping measure that does not single out indels in coding sequence.\n\nContig length does not reveal assemblies like this one, but comparing loss counts with relatives can flag them, as TOGA's authors showed for a gaur assembly with an elevated base error rate [1]. Across TOGA, 19 assemblies with a contig N50 of at least 1 Mb carry at least 1.5 times their family's median loss count (21 if each other species contributes one assembly), 12 of them from primates (Fig. 2B). Eight of the 19, including the polecat, are in GISMO's input. GISMO lists the polecat as a species separate from the domestic ferret, with 2,890 lost genes compared with 319 (Fig. 2C). The polecat was tested because its loss count stood out, so the three-quarters figure applies to this assembly alone. The other flagged assemblies remain to be checked. Mapping the polecat's own sequencing reads across the deletions in its loss genes would be the most direct test of the mechanism.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a schematic of a gene called lost in the polecat assembly because of a single-base deletion and intact in the ferret assembly; a scatter of TOGA loss calls against contig N50 for 15 mustelid assemblies, with the European polecat far above the rest; bars showing the share of polecat loss genes, polecat intact genes, and ferret or ermine loss genes called intact in the other assembly; and bars showing the share of polecat loss genes intact in the domestic ferret assembly by three methods, with control levels.",
+      "caption": "The European polecat assembly's loss calls are mostly intact in two contiguous Mustela assemblies. (A) Logic of the comparison. A single-base deletion in an assembly shifts the reading frame of the downstream exons, and TOGA calls the gene lost; the same gene is intact in a contiguous assembly of the same species. (B) TOGA loss calls (class L) against contig N50 for the 15 mustelid assemblies in TOGA. Magenta, European polecat; blue, domestic ferret; gray-blue, ermine. (C) Share of genes called intact by TOGA in the domestic ferret (blue) or ermine (gray-blue) assembly. Top, the polecat's 3,402 loss genes; middle, its 5,976 intact genes; bottom, the reverse comparison, the ferret's 688 and the ermine's 673 loss genes called intact in the polecat. (D) Share of the polecat's loss genes intact in the domestic ferret assembly by three methods: TOGA's calls on that assembly (3,402 genes), protein alignment with miniprot (3,328 genes with a MANE Select protein), and the RefSeq annotation (3,402 genes; symbols absent from the annotation count as not intact). Black lines, the same measure for genes called intact in the polecat assembly (all 5,976 for TOGA and RefSeq, 300 random controls for the alignment, without the identity floor); blue line, the ferret's own 688 loss genes in the RefSeq annotation.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: grouped bars of TOGA inactivating mutations by type in the polecat, ferret, and ermine assemblies, with a large polecat excess of single-base deletions; a scatter of family-relative loss counts against contig N50 for all TOGA assemblies, with 19 long-contig assemblies above the flag thresholds; and bars of lost genes for the three Mustela species in GISMO's input.",
+      "caption": "The polecat's excess consists of single-base deletions, and a loss count against relatives flags it along with other long-contig assemblies. (A) Inactivating mutations recorded by TOGA across all transcript projections of the polecat (magenta), domestic ferret (blue), and ermine (gray-blue) assemblies, by type. (B) Loss calls of each TOGA assembly divided by the median of the other species' assemblies in its family, against contig N50. Telomere-to-telomere assemblies without a listed N50, assemblies without another species in their family, and four RefSeq duplicates of GenBank assemblies are omitted. Dashed lines, 1 Mb and 1.5 times; violet, the assemblies above both thresholds (19 including the polecat, magenta). (C) Genes counted as lost in GISMO's input table for the three Mustela assemblies it includes; the polecat and the domestic ferret enter as separate species.",
+      "after": 4
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The polecat assembly carries more than four times the loss calls of other mustelid assemblies despite a 5.3-Mb contig N50.",
+      "body": "In the polecat assembly HLmusPut1, TOGA calls 5,976 genes intact, 3,402 lost, and 9,766 uncertain losses, an intact share of 30.7%. The 13 assemblies of other mustelid species in TOGA have 641 to 837 loss calls and intact shares of 60.7% to 92.1%. The polecat's loss count is 4.51 times their median of 754, and also 4.51 times if each species contributes only its most contiguous assembly. Among the mustelids, only the domestic ferret, ermine, and Eurasian river otter assemblies have longer contigs (Fig. 1B).",
+      "limitations": "Family medians mix species with different numbers of true losses, and the mustelid assemblies differ in sequencing technology. A high loss count marks an assembly for checking but does not show by itself which calls are false.",
+      "data": "TOGA human hg38 reference: overview table and gene-level loss summaries of 681 assemblies (downloaded December 27, 2026)",
+      "method": "Only class L (lost) was counted as a loss call. Families were taken from the TOGA taxonomic lineage, or from the genus for an assembly without one. Inflation is the assembly's loss count divided by the median loss count of all assemblies of other species in the same family (subspecies and domestic forms counting as their species, so the domestic ferret is not in the polecat's baseline), or of one assembly per species (the telomere-to-telomere assembly if available, otherwise the one with the highest contig N50)."
+    },
+    {
+      "heading": "TOGA's own calls on the domestic ferret and ermine assemblies mark three-quarters of the polecat's losses intact.",
+      "body": "Of the polecat's 3,402 loss genes, TOGA calls 2,564 (75.4%) intact in the domestic ferret assembly and 2,605 (76.6%) intact in the ermine assembly. Of the 3,402, 2,486 are intact in both, and 603 are also called lost in the ferret. In the reverse direction, 26 of the ferret's 688 loss genes (3.8%) and 18 of the ermine's 673 (2.7%) are intact in the polecat (Fig. 1C). Genes called intact in the polecat assembly are intact in the ferret and ermine assemblies at 98.5% and 98.2%. Between the two contiguous assemblies, discordance is low and nearly symmetric, with 12.8% of ferret losses intact in the ermine and 10.1% the other way.",
+      "limitations": "The ferret is a domesticated lineage and the ermine a separate species, so a few discordant genes may reflect real differences. All three sets of calls come from the same method and reference, so this comparison cannot detect errors that TOGA makes in every assembly alike.",
+      "data": "TOGA loss summaries of HLmusPut1, HLmusFur2 (domestic ferret, GCA_011764305.1), and HLmusErm1 (ermine)",
+      "method": "Forward discordance is the share of the polecat's L genes classified I (intact) in the other assembly, and reverse discordance the share of the other assembly's L genes classified I in the polecat, both over genes classified in both assemblies."
+    },
+    {
+      "heading": "Protein alignment to the ferret genome and the ferret's RefSeq annotation find 73.4% and 67.4% of the polecat's loss genes intact.",
+      "body": "For the 3,328 loss genes with a MANE Select human protein [6], miniprot alignment to the ferret assembly gave a full-length alignment without frameshift or stop for 82.3%, and 2,444 (73.4%) also passed the identity floor. Of 300 randomly drawn genes called intact in the polecat assembly, 89.3% passed the same rule (84.7% with the identity floor applied to them as well). The rule therefore misses about one intact gene in nine, which would lower the share of loss genes found intact rather than raise it. Of the alignment-intact loss genes, 93.1% are also intact in TOGA's ferret calls.\n\nThe RefSeq annotation of the same ferret assembly has an intact protein-coding model for 2,294 of the 3,402 loss genes (67.4%; 94.2% of the 2,435 whose symbol is annotated), compared with 4,644 of the polecat's 5,976 intact genes (77.7%) and 15 of the ferret's own 688 loss genes (2.2%) (Fig. 1D).",
+      "limitations": "The alignment rule fails about one intact control gene in nine. RefSeq models depend on an annotation pipeline that can omit genes, and absent symbols count here as not intact. The alignment was not run on the ferret's own loss genes, so we did not directly measure how often it calls a truly lost gene intact, for example by aligning to a paralog or a processed pseudogene. All three methods read the same ferret genome.",
+      "data": "NCBI assembly GCF_011764305.1 (FASTA and RefSeq feature table); MANE Select v1.5 human proteins",
+      "method": "miniprot 0.18 reported up to three alignments per protein. A gene was intact when its best-scoring alignment covered at least 90% of the human protein with no frameshift and no in-frame stop, and loss genes also had to reach the 5th percentile of identity among intact controls (0.6467). Controls were drawn with a fixed seed. In the RefSeq feature table, a symbol was intact when it had a protein-coding gene with at least one coding sequence that was neither partial nor flagged as low quality."
+    },
+    {
+      "heading": "The polecat assembly has 6.6 times as many single-base frameshift deletions as the ferret assembly and no excess of other mutation types.",
+      "body": "Across all transcript projections, TOGA records 89,270 frameshift deletions in the polecat assembly, 83,474 of them of a single base, compared with 12,604 single-base deletions in the ferret and 13,801 in the ermine assemblies, so the polecat count is 6.6 and 6.0 times higher. Two-base deletions (5,796 against 6,068 and 6,581), frameshift insertions (11,307 against 13,472 and 12,223), premature stop codons (6,598 against 7,932 and 7,975), and splice-site mutations (8,695 against 8,239 and 8,815) occur at similar or lower counts (Fig. 2A). A surplus of 70,870 single-base deletions over the ferret, with no comparable rise in other mutation types, is the pattern expected from consensus errors in the assembly sequence [5], since genes that decay in nature accumulate all kinds of mutations.",
+      "limitations": "Counts are per transcript projection, so genes with many projections weigh more. The deletions were not checked against the sequencing reads.",
+      "data": "TOGA inactivating-mutation tables of HLmusPut1, HLmusFur2, and HLmusErm1",
+      "method": "Mutation records were counted by type (frameshift deletion, frameshift insertion, stop, splice site), and frameshift deletions by length. TOGA scores frameshifting deletions codon by codon, as −1 or −2 bases, so a longer deletion that leaves one base missing from a codon also counts as a single-base deletion."
+    },
+    {
+      "heading": "A loss count against relatives flags 19 long-contig assemblies, 8 of them in GISMO's input.",
+      "body": "Of the TOGA assemblies with a contig N50 of at least 1 Mb, 19 have at least 1.5 times the median loss count of other species' assemblies in their family, or 21 when each other species contributes one assembly to the median. The polecat ranks second after a white-faced saki assembly, and 12 of the 19 come from primates (Fig. 2B). Eight of them, including the polecat, a dawn bat, a gorilla, and a Sumatran orangutan assembly, are among the 462 species in GISMO's input [2]. The gorilla and orangutan assemblies have only 224 and 229 loss calls, with over 93% of genes intact, and are flagged because their family's baseline against the human reference is small. GISMO keeps the assembly with the highest contig N50 for each species in its 2023 TOGA table [2], but it lists the polecat and the domestic ferret as separate species, so the polecat enters with 2,890 lost genes compared with the ferret's 319 (Fig. 2C).",
+      "limitations": "Apart from the polecat, the flagged assemblies have not been compared with a second assembly, and the count depends on the family baseline and the thresholds. Some lineages carry genuinely more losses than their relatives.",
+      "data": "TOGA overview table and loss summaries; GISMO v1.0.0 input table (Zenodo record 20547723)",
+      "method": "An assembly was flagged when its contig N50 was at least 1 Mb and its loss count at least 1.5 times the family median of other species' assemblies. Telomere-to-telomere assemblies have no listed N50 and were not flagged. TOGA lists four assemblies under both a GenBank and a RefSeq accession of the same version; each pair counted once, as the GenBank entry, in the baselines and the flag list. GISMO membership was matched by assembly name."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The polecat was tested because it stood out, so its rate says little about other flagged assemblies",
+      "body": "The polecat has the second-highest loss inflation among long-contig assemblies and by far the largest loss count among mustelids, and it was examined for that reason. The three-quarters figure therefore describes an extreme case. The other 18 flagged assemblies have not been compared with a second assembly of their species, and some may owe their high counts to real losses or to a family baseline drawn from distant relatives. Whether the polecat is a rare outlier or one of many remains open."
+    },
+    {
+      "heading": "The base-error explanation rests on mutation counts and has not been confirmed in the sequencing reads",
+      "body": "The single-base deletion excess fits consensus errors, but no read-level check was done. The assembly's producers found 85.35% of its bases error-free by a read-mapping measure, and their linked-read assemblies (84.65% to 85.9%) scored at the high end of the ten assemblies they compared [3]. That measure scores read-mapping errors across the genome and does not single out indels in coding sequence, so it does not contradict the claim, but direct evidence for the mechanism is still missing."
+    },
+    {
+      "heading": "All three checks read the same ferret genome, and each has its own error rate",
+      "body": "TOGA's ferret calls, the protein alignments, and the RefSeq models all depend on one ferret assembly, so an error there would affect all three. Their estimates span 67.4% to 75.4%, and the alignment rule passes only 89.3% of intact control genes (84.7% with the identity floor). The ermine assembly, a separate genome, gives 76.6%, which argues against an artifact of the ferret assembly. Even so, the exact share of false polecat losses is uncertain by several percentage points."
+    },
+    {
+      "heading": "The domestic ferret is a domesticated lineage, so some discordant genes could be real differences",
+      "body": "The polecat and ferret assemblies come from different animals of different lineages, and genes can be lost polymorphically within a species. The reverse comparison limits this effect, because only 3.8% of the ferret's losses are intact in the polecat, and the ermine, a separate species, gives 2.7%. Real differences plausibly account for a few percent of the polecat's discordant losses, far below the three-quarters observed."
+    },
+    {
+      "heading": "One assembly among 462 species is unlikely to change resource-wide results much",
+      "body": "The polecat contributes one of 462 species to GISMO, so its false losses probably move resource-wide gene scores only slightly. The errors matter most for analyses that focus on mustelids, on genes lost in only a few species, or on traits carried by a single lineage, where one assembly can drive a result."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check the deletions against the sequencing reads",
+        "plan": "Map the linked reads behind the polecat assembly back to it and inspect a random sample of the single-base deletions in loss genes that both the ferret and the ermine assemblies call intact.",
+        "outcomes": "If most deletions lack read support, they are assembly errors and the false-loss estimate stands. If many are supported, part of the discordance reflects real variation and the estimate falls by that share. Results split by sequence context would show which calls to distrust."
+      },
+      {
+        "title": "Polish the assembly and rerun the gene projection",
+        "plan": "Polish the polecat assembly with short reads from the same animal, or replace it with a long-read assembly, and rerun TOGA on the 3,402 loss genes.",
+        "outcomes": "Recovery of most of the 2,486 genes that both reference assemblies call intact would confirm base errors as the cause. Partial recovery would point to additional errors that polishing cannot fix, such as collapsed or missing sequence."
+      },
+      {
+        "title": "Test the other flagged assemblies",
+        "plan": "For each flagged assembly with a second contiguous assembly of the same species or a congener, in TOGA or in GenBank, repeat the TOGA, alignment, and annotation comparisons.",
+        "outcomes": "High discordance in most of them would make a loss count against relatives a routine filter for gene-loss catalogs. Low discordance would mark the polecat as an unusual case and suggest that most flagged assemblies carry real lineage-specific losses."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Should gene-loss catalogs flag or merge assemblies like this one?",
+      "a": "The TOGA documentation already notes that an excess of genes with inactivating mutations points to a higher base error rate [7]. A published per-assembly flag based on loss counts relative to the family, together with merged calls per species where a better assembly exists, would let users drop such calls without rerunning anything."
+    },
+    {
+      "q": "Which published results rest on the polecat's loss calls?",
+      "a": "Analyses that took the polecat's TOGA losses at face value, such as comparisons of gene loss across carnivores or essentiality scores that count it as a species, would gain from a rerun without it or with the domestic ferret's calls in its place."
+    }
+  ],
+  "prior_art": "TOGA's authors used the share of genes with inactivating mutations to flag assemblies with an elevated base error rate, reporting 14.2% in a gaur assembly compared with 4.3% in cattle, as well as excesses in the canFam5 dog assembly, in one of two spotted hyena assemblies, and in an Antarctic fur seal assembly [1]. The TOGA documentation [7] and the assembly statistics of its successor TOGA2 [8] apply the same logic, and relative pseudogene counts have been proposed as a proxy for assembly correctness in bacteria [9]. Indel errors in assembly consensus sequences are a known source of false frameshifts [5]. GISMO's own input table lists 2,890 lost genes for the polecat without comment [2]. We add the polecat case, with three-quarters of its loss calls intact in the same species by three methods, its excess of single-base deletions, and a flag list across the 681 TOGA assemblies.",
+  "data": [
+    {
+      "name": "TOGA, human hg38 reference (Kirilenko et al. 2023)",
+      "detail": "Overview table, gene-level loss summaries of 681 mammal assemblies, inactivating-mutation tables of three Mustela assemblies, and the polecat orthology table, downloaded December 27, 2026.",
+      "links": [
+        {
+          "label": "genome.senckenberg.de/download/TOGA",
+          "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"
+        }
+      ]
+    },
+    {
+      "name": "Domestic ferret assembly GCF_011764305.1 (NCBI)",
+      "detail": "Genome FASTA and RefSeq feature table.",
+      "links": [
+        {
+          "label": "ftp.ncbi.nlm.nih.gov/genomes",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/764/305/GCF_011764305.1_ASM1176430v1.1/"
+        }
+      ]
+    },
+    {
+      "name": "MANE Select v1.5",
+      "detail": "Human protein sequences used as alignment queries.",
+      "links": [
+        {
+          "label": "ftp.ncbi.nlm.nih.gov/refseq/MANE",
+          "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.5/"
+        }
+      ]
+    },
+    {
+      "name": "GISMO v1.0.0 (Liao et al. 2026)",
+      "detail": "Assembly table of the 462-species input, from the code archive.",
+      "links": [
+        {
+          "label": "doi.org/10.5281/zenodo.20547723",
+          "url": "https://doi.org/10.5281/zenodo.20547723"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+      "url": "https://doi.org/10.1126/science.abn3107"
+    },
+    {
+      "n": 2,
+      "text": "Liao et al. 2026, Nature Genetics. “The landscape of gene loss and missense variation across the mammalian tree informs on gene essentiality.”",
+      "url": "https://doi.org/10.1038/s41588-026-02783-9"
+    },
+    {
+      "n": 3,
+      "text": "Etherington et al. 2020, GigaScience. “Sequencing smart: de novo sequencing and assembly approaches for a non-model mammal.”",
+      "url": "https://doi.org/10.1093/gigascience/giaa045"
+    },
+    {
+      "n": 4,
+      "text": "Li 2023, Bioinformatics. “Protein-to-genome alignment with miniprot.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btad014"
+    },
+    {
+      "n": 5,
+      "text": "Rhie et al. 2021, Nature. “Towards complete and error-free genome assemblies of all vertebrate species.”",
+      "url": "https://doi.org/10.1038/s41586-021-03451-0"
+    },
+    {
+      "n": 6,
+      "text": "Morales et al. 2022, Nature. “A joint NCBI and EMBL-EBI transcript set for clinical genomics and research.”",
+      "url": "https://doi.org/10.1038/s41586-022-04558-8"
+    },
+    {
+      "n": 7,
+      "text": "Hiller lab. TOGA documentation, section “Getting assembly quality statistics.” GitHub repository hillerlab/TOGA, accessed December 27, 2026.",
+      "url": "https://github.com/hillerlab/TOGA"
+    },
+    {
+      "n": 8,
+      "text": "Malovichko et al. 2026, bioRxiv. “Accurate, comprehensive gene annotation and ortholog identification across thousands of vertebrate genomes with TOGA2.”",
+      "url": "https://doi.org/10.64898/2026.06.30.735536"
+    },
+    {
+      "n": 9,
+      "text": "Cooley and Wright 2024, BMC Genomics. “Many purported pseudogenes in bacterial genomes are bona fide genes.”",
+      "url": "https://doi.org/10.1186/s12864-024-10137-0"
+    }
+  ],
+  "sketch": "sketches/polecat-false-losses.svg"
+}

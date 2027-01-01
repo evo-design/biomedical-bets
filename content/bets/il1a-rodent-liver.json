@@ -1,0 +1,291 @@
+{
+  "slug": "il1a-rodent-liver",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Gastroenterology",
+  "modality": "Drug targets",
+  "topics": [
+    "Species differences",
+    "Interleukin-1",
+    "Liver disease"
+  ],
+  "title": "Healthy rodent liver may carry baseline IL-1α mRNA in sinusoidal endothelium that human liver largely lacks",
+  "short": "IL-1α in rodent liver",
+  "card": "Healthy rodent livers carry IL-1α mRNA, and about half of mouse sinusoidal endothelial cells make it. Matched human cells show almost none, so rodent studies may overstate IL-1α's role in liver disease.",
+  "significance": "Healthy mice and rats may keep IL-1α mRNA in the cells lining their liver's small blood vessels, while healthy people keep almost none there. IL-1α is an alarm signal released by stressed or dying cells to start inflammation [1], and rodent studies have made it a candidate driver of liver cancer and injury [2][3]. The result would matter beyond liver biology because drug programs often start from rodent models, and a signal already present in healthy rodent tissue but missing from human tissue could look more important in the model than in patients. Bulk RNA data from six species, separate human, mouse, and rat sets, and single-cell data from mice and two human studies all show the same split. The protein and the gap's effect on injury remain untested.",
+  "summary": "We propose that healthy mouse and rat livers carry baseline mRNA for IL-1α (*IL1A*), with sinusoidal endothelial cells (the cells lining the liver's small blood vessels) as one clear source in mice, while healthy human liver, including its matched sinusoidal endothelial cells, carries almost none. If so, rodent liver models may give IL-1α a larger role than it has in people. IL-1α is stored inside many cell types and released when they are stressed or die, and it starts inflammation through the IL-1 receptor [1]. In mice, IL-1α released by dying hepatocytes promotes liver cancer [2], and in aged rat and mouse livers IL-1α from sinusoidal endothelial cells worsens the injury that follows a temporary loss of blood flow (ischemia-reperfusion injury) [3]. Blocking the IL-1 receptor eased alcohol-induced liver injury in mice [4], and the receptor antagonist anakinra has been tested in people with severe alcoholic hepatitis [5][6].\n\nIn one RNA-seq design covering six mammals [7], adult liver *IL1A* had medians of 7.21 reads per kilobase per million (RPKM) in mouse and 13.18 in rat, compared with 0.03 in human, 0.05 in macaque, 0.19 in rabbit, and 0.00 in opossum. The lowest rodent sample (4.3) exceeded the highest sample from the other four species (0.4) (Fig. 1A). Independent sets agree (Fig. 1B). None of 226 GTEx human livers reached 1 transcript per million (TPM) [8], while 48 mouse livers from 3 to 27 months had a median of 5.7 TPM [9] and 24 rat livers a median of 5.4 per million [10]. In single-cell data from healthy mice [11], 50.2% and 48.5% of sinusoidal endothelial cells carried *Il1a* reads on two platforms (34.2% in 10x cells from mice 3 months or older). The shares were 33.6% to 74.6% for Kupffer cells (liver-resident macrophages) and at most 2.5% for hepatocytes (Fig. 2A). In two human liver studies [12][13], none of 9,210 liver endothelial cells and nuclei from 17 donors, most of them sinusoidal, carried an *IL1A* read. These cells did carry endothelial marker genes, at levels from 2.6 times higher to 14 times lower than in mouse cells (Fig. 2B, C).\n\nThe rodent half is partly known. Two single-cell studies noted endothelial *Il1a* in mouse liver [14][15], and IL-1-like activity and IL-1α protein were found in normal rat liver [16][17]. The baseline contrast with human liver had not been reported, and it rests on mRNA data. A 2026 study found IL-1α protein in sinusoidal endothelial cells of aged human livers and described the pathway as conserved across species [3]. Amplified staining also implies some IL-1α in control human liver [18]. In mouse liver, *Il1a* rises with *Il1b* (Spearman 0.45) and with Kupffer-cell genes (0.49 to 0.57) more than with acute-phase genes, which mark systemic inflammation (Fig. 1C). Part of the rodent signal could therefore reflect laboratory housing or low-grade inflammation. The rat cell source is unresolved, and whether the gap changes how rodent liver-injury models respond has not been tested.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure: dot plots of adult liver IL1A in six species, with mouse and rat samples near 10 and human, macaque, rabbit, and opossum samples below 0.5; per-sample dot plots for human GTEx, mouse Tabula Muris Senis, and rat BodyMap livers, with human near zero and rodents near 5; and horizontal bars of the correlation of mouse liver Il1a with inflammation, Kupffer-cell, and other genes, with Kupffer-cell genes highest.",
+      "caption": "Healthy rodent livers carry *IL1A* mRNA that the livers of four other mammals, including human, largely lack. (A) Adult liver *IL1A* in one RNA-seq design across six species [7] (human 7 samples, macaque 12, mouse 4, rat 8, rabbit 8, opossum 7); rodents in magenta, other species in blue. Bars mark medians (0.03, 0.05, 7.21, 13.18, 0.19, and 0.00 RPKM). (B) *IL1A* per sample in three independent sets: GTEx human liver in TPM [8], Tabula Muris Senis bulk mouse liver at 9 ages from 3 to 27 months in TPM [9], and rat BodyMap liver at 6, 21, and 104 weeks in parts per million [10]. Bars mark medians. In A and B the axis is linear below 0.01 and logarithmic above. (C) Spearman correlation of *Il1a* with inflammation genes (gray), Kupffer-cell genes (magenta; exploratory), and two other genes (blue) across the 48 mouse livers of B."
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: grouped bars of the share of mouse hepatocytes, Kupffer cells, and sinusoidal endothelial cells with Il1a reads, near zero for hepatocytes and 34 to 75 percent for the others; horizontal bars of the share of sinusoidal endothelial cells with IL1A reads, about 50 percent in two mouse sets and zero in four human sets; and dot plots of mean IL1A and three endothelial marker levels in the same groups, with marker levels overlapping across species and human IL1A at zero.",
+      "caption": "About half of mouse sinusoidal endothelial cells carry *Il1a* reads, and matched human cells carry none. (A) Share of mouse hepatocytes, Kupffer cells, and sinusoidal endothelial cells with at least one *Il1a* read in Tabula Muris Senis liver [11]: 10x data from all ages (filled magenta) and from mice 3 months or older (open), and Smart-seq2 data, all from mice 3 months or older (gray). (B) Share of sinusoidal endothelial cells with *IL1A* reads in the two mouse sets (10x from all ages; Smart-seq2 from mice 3 months or older) and in two human liver studies, labeled 1 (pericentral sinusoidal endothelial cells, single cells and nuclei, 4 donors) [12] and 2 (endothelial cells, most carrying sinusoidal markers, single cells and nuclei, 13 donors) [13]; mouse in magenta, human in blue. (C) Mean reads per 10,000 for *IL1A* (filled) and the endothelial markers *KDR*, *STAB2*, and *CLEC4G* (open) in the same groups, in the row order of B. *CLEC4G* is missing from the mouse Smart-seq2 gene list. The axis is linear below 0.01 and logarithmic above."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In one RNA-seq design across six mammals, every mouse and rat liver sample carried more *IL1A* than any human, macaque, rabbit, or opossum sample.",
+      "body": "Cardoso-Moreira and colleagues sequenced the organs of six species with one protocol [7]. In adult liver (human 7 samples, macaque 12, mouse 4, rat 8, rabbit 8, opossum 7), *IL1A* medians were 0.03, 0.05, 7.21, 13.18, 0.19, and 0.00 RPKM. Rodent samples ranged from 4.3 to 16.79 RPKM, and the highest sample from the other four species reached 0.4 (Fig. 1A). Rabbit, the closest relative of rodents in the set, and opossum were also low, so among these species the high level is confined to the rodent lineage.",
+      "limitations": "Few samples per rodent species, adult stages pooled within each species, and RPKM values from the original processing.",
+      "data": "ArrayExpress E-MTAB-6814, E-MTAB-6813, E-MTAB-6798, E-MTAB-6811, E-MTAB-6782, and E-MTAB-6833 RPKM tables.",
+      "method": "*IL1A* one-to-one orthologs from the Ensembl release used by the tables; median of the adult liver samples of each species (human teenager to senior; the adult stages of the other species)."
+    },
+    {
+      "heading": "Independent bulk data repeat the split, with human liver near zero and mouse and rat liver at several transcripts per million.",
+      "body": "Of 226 GTEx human livers, none reached 1 TPM, 53% had no *IL1A* reads, and the median was 0 (maximum 0.98) [8]. Tabula Muris Senis bulk RNA-seq of 48 mouse livers at 9 ages from 3 to 27 months gave a median of 5.7 TPM, with all of them at 2 TPM or more and a median of 8.3 TPM in the 6 livers from 3-month-old mice [9]. Rat BodyMap livers (24, at 6, 21, and 104 weeks) gave a median of 5.4 per million, ranging from 1.5 to 17.2 [10] (Fig. 1B).",
+      "limitations": "GTEx livers are postmortem, the three sets use different processing and units, and the rat values were rescaled because the submitted values do not sum to one million per sample.",
+      "data": "GTEx v8 liver (portal API); GEO GSE132040 counts and metadata; GEO GSE53960 per-sample tables.",
+      "method": "GTEx TPM per sample; mouse liver samples with at least 100,000 reads assigned to genes (one failed library excluded), counts converted to TPM with the median exon length of each gene's RefSeq transcripts (mm10); rat values rescaled to parts per million of each sample's total."
+    },
+    {
+      "heading": "In mouse liver, about half of sinusoidal endothelial cells carry *Il1a* reads, as do many Kupffer cells, while hepatocytes rarely do.",
+      "body": "In Tabula Muris Senis single-cell data [11], 339 of 675 sinusoidal endothelial cells (50.2%) carried at least one *Il1a* read on the 10x platform and 299 of 617 (48.5%) on Smart-seq2, at mean levels of 2.43 and 2.49 reads per 10,000. Kupffer cells reached 62.1% and 33.6%, and hepatocytes 0.8% and 2.5% (Fig. 2A). Most 10x sinusoidal cells (520) came from 4-week-old mice. In 10x data from mice 3 months or older, 34.2% of 155 sinusoidal cells carried reads, and all Smart-seq2 cells came from such adults.",
+      "limitations": "Detection depends on depth and platform, the 10x adult subset is small, and no rat single-cell data were analyzed, so the rat cell source is unresolved.",
+      "data": "CELLxGENE Tabula Muris Senis liver datasets (10x and Smart-seq2), raw counts.",
+      "method": "Reads per 10,000 per cell from raw counts; share of cells with at least one read and mean level for each annotated cell type with at least 20 cells."
+    },
+    {
+      "heading": "Matched human sinusoidal endothelial cells carry no *IL1A* reads in two studies, although their endothelial genes are well captured.",
+      "body": "In a human liver study of single cells and nuclei from 4 donors [12], 0 of 2,044 pericentral sinusoidal endothelial cells and 0 of 4,332 nuclei carried an *IL1A* read. In the human part of a liver cell atlas [13], 0 of 927 endothelial cells and 0 of 1,907 nuclei did, including 1,665 from 7 donors aged 64 to 77. The atlas does not subdivide its endothelial cells, which come from 13 donors, but most carry the sinusoidal markers *STAB2* and *CLEC4G*. The same cells carried *KDR*, *STAB2*, and *CLEC4G* at levels from 2.6 times higher to 14 times lower than mouse 10x sinusoidal cells (Fig. 2B, C). In an exploratory scaling to the endothelial markers measured in both species, human sinusoidal *IL1A* lies 4.9 to 7.1 log2 units below mouse, at least 30-fold lower. This is a bound set by the pseudocount, because no human read was seen. The mouse 10x group spans all ages, with most of its cells from 4-week-old mice. Compared with the Smart-seq2 cells, all from mice 3 months or older, the gap is 4.9 to 6.2 log2 units.",
+      "limitations": "Two studies and 17 donors, unevenly represented: one donor supplies 3,435 of the 4,332 nuclei of the first study (79.3%), and one supplies 1,420 of the 1,665 cells and nuclei from donors aged 64 to 77 (85.3%). *IL1B* reads appeared in 44.1% of atlas monocytes and 26.3% of macrophages, so the platform captures IL-1 family transcripts. But *IL1A* was rare even there (0.6% and 0.1%), and weak capture of *IL1A* in human droplet data cannot be excluded.",
+      "data": "CELLxGENE integrated healthy human liver map (caudate lobe) and the human liver dataset of the liver cell atlas, single cells and nuclei, raw counts.",
+      "method": "As for mouse. Marker scaling: log2 of the group mean reads per 10,000 plus 0.01 for *IL1A*, minus the mean of the same for endothelial markers present in both data sets of each human-mouse pair (*PECAM1*, *CDH5*, *KDR*, *STAB2*, *CLEC4G*, *FCGR2B*, and *EGFL7* where listed). Smart-seq2 read counts are not normalized for transcript length, which favors the long marker genes and makes those pairings conservative."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Human liver endothelium can make IL-1α, and the protein has been seen in sinusoidal cells of aged livers",
+      "body": "A 2026 study found IL-1α-positive sinusoidal endothelial cells in aged mouse, rat, and human livers, saw more of them in older human livers by staining, and concluded that the IL-1α pathway is conserved across species [3]. Protein can persist or be made from little mRNA, so RNA data cannot exclude a human store of IL-1α. In the atlas, 1,665 endothelial cells and nuclei from 7 donors aged 64 to 77 carried no *IL1A* reads, which favors a difference in mRNA but leaves protein open."
+    },
+    {
+      "heading": "Sensitive staining implies some IL-1α in control human livers, and an early blot found no rat liver IL-1α mRNA",
+      "body": "Amplified in situ hybridization and immunostaining found more IL-1α, mostly in hepatocytes, in chronic hepatitis C than in control biopsies, which implies some signal in control human liver [18]. Human liver may therefore carry *IL1A* below the reach of droplet sequencing. In the other direction, an early Northern blot study reported that rat IL-1α mRNA is not expressed in liver [19]. Both point to a difference whose size depends on the method, and the single-cell comparison rests on two human studies."
+    },
+    {
+      "heading": "Mouse liver *Il1a* rises with *Il1b* and Kupffer-cell genes, so part of the signal may reflect housing or low-grade inflammation",
+      "body": "Across 48 mouse livers, *Il1a* correlated with *Il1b* (Spearman 0.45 on TPM, 0.49 on counts per million) and with the Kupffer-cell genes *Clec4f*, *Vsig4*, *Cd5l*, and *Adgre1* (0.49 to 0.57), more than with *Tnf* (0.18) or with *Il6* and the acute-phase genes *Saa1* and *Saa2* (all slightly negative) (Fig. 1C). The level did not rise with age (median 8.3 TPM at 3 months, 6.7 TPM at 18 months or older). The exploratory Kupffer-cell correlations fit a baseline signal tied to Kupffer-cell content, but they cannot separate it from housing effects. Mouse *Il1a* also exceeds human *IL1A* in bulk lung, spleen, and skin (medians 7.0, 14.4, and 18.0 TPM, against 1.7, 0.5, and 0.8 to 1.1 TPM in GTEx)."
+    },
+    {
+      "heading": "The cell-level evidence is thinner than the bulk data, and Kupffer cells cannot be matched cleanly across species",
+      "body": "The sinusoidal comparison uses one mouse resource on two platforms and two human studies. In 10x data from mice 3 months or older, 34.2% of sinusoidal cells carried *Il1a* reads, compared with 50.2% across all ages. Rat liver was not examined cell by cell. Mouse Kupffer cells also carry *Il1a* (33.6% to 74.6% by platform and age), but matching them to human liver macrophages depends on annotation, platform, and normalization. The hypothesis is therefore limited to sinusoidal endothelium."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Look for *IL1A* mRNA in human sinusoids with targeted probes",
+        "plan": "Stain sections of healthy human liver from young and older donors, and of mouse and rat liver, with single-molecule RNA probes for *IL1A* together with a sinusoidal marker, using *Il1a*-knockout mouse liver as a negative control, and count transcripts per sinusoidal endothelial cell.",
+        "outcomes": "Rodent cells with several transcripts each and human cells with almost none would confirm the contrast at the RNA level. A human signal a few-fold below rodent would make it a difference of degree, and similar counts would point to weak capture of *IL1A* in human single-cell data."
+      },
+      {
+        "title": "Measure IL-1α protein side by side",
+        "plan": "Isolate sinusoidal endothelial cells from healthy mouse, rat, and human livers and measure IL-1α protein per cell by validated immunoassay or targeted mass spectrometry, with knockout mouse cells as a negative control.",
+        "outcomes": "A large rodent excess would extend the RNA difference to protein, the form that signals. Similar protein levels would suggest slower turnover in human cells and weaken the model caveat, and a human excess would reverse it."
+      },
+      {
+        "title": "Test whether endothelial IL-1α shapes rodent injury readouts",
+        "plan": "Delete *Il1a* in mouse sinusoidal endothelium and compare liver injury, inflammation, and the response to IL-1 receptor blockade with control mice in ischemia-reperfusion and alcohol injury models.",
+        "outcomes": "A clear change in injury or drug response would mean the rodent baseline store affects model readouts that human liver may not share. Little change would mean the species gap, though real, matters little for these models."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does this argue against IL-1 blockers for human liver disease?",
+      "a": "Not directly. Anakinra blocks the shared IL-1 receptor, so it acts on IL-1β as well as IL-1α, and human myeloid cells carried *IL1B* reads readily (44.1% of monocytes in the atlas). Human sinusoidal endothelium also carries IL-1α protein in aged livers [3]. The hypothesis concerns rodent experiments that single out IL-1α, where a store found only in rodents could inflate its share, and how such results are carried over to people."
+    },
+    {
+      "q": "Why would mice and rats differ from rabbits and people?",
+      "a": "Among the six species, only mouse and rat livers were high, while rabbit, the closest relative of rodents in the set, and opossum were as low as the primates (0.19 and 0.00 RPKM). That pattern suggests a change in *Il1a* regulation in the rodent lineage, although laboratory housing could add to it. Other rodents and wild animals have not been checked, and mouse *Il1a* is also higher than human *IL1A* in bulk lung, spleen, and skin, so part of the gap may be a broader mouse trait."
+    }
+  ],
+  "prior_art": "Two single-cell studies noted endothelial *Il1a* in mouse liver: one listed it among liver endothelial genes [14], and a human liver study mentioned endothelial *IL1A* in a passage on mouse data [15]. A 2019 review states that IL-1α precursor is constitutively present in the nuclei of endothelial and epithelial cells in organs including the liver, without naming a species [1]. Constitutive IL-1-like activity and hepatic IL-1α protein were reported in normal rat liver [16][17]. A 2026 study found IL-1α-positive sinusoidal endothelial cells in aged mouse, rat, and human livers and described the pathway as conserved [3], and amplified staining implies some IL-1α in control human livers [18]. None of these reports compared healthy rodent liver with healthy human liver, matched sinusoidal endothelial cells across species, or placed the high level in the rodent lineage.",
+  "data": [
+    {
+      "name": "Cardoso-Moreira et al. organ development RNA-seq (six species)",
+      "detail": "Adult liver RPKM tables of human, rhesus macaque, mouse, rat, rabbit, and opossum.",
+      "links": [
+        {
+          "label": "ArrayExpress E-MTAB-6814",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6814"
+        },
+        {
+          "label": "ArrayExpress E-MTAB-6813",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6813"
+        },
+        {
+          "label": "ArrayExpress E-MTAB-6798",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6798"
+        },
+        {
+          "label": "ArrayExpress E-MTAB-6811",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6811"
+        },
+        {
+          "label": "ArrayExpress E-MTAB-6782",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6782"
+        },
+        {
+          "label": "ArrayExpress E-MTAB-6833",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6833"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 liver",
+      "detail": "Per-sample *IL1A* TPM in 226 human livers.",
+      "links": [
+        {
+          "label": "GTEx portal, IL1A",
+          "url": "https://gtexportal.org/home/gene/IL1A"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Muris Senis bulk RNA-seq (GSE132040)",
+      "detail": "Counts and metadata of mouse liver samples at 9 ages.",
+      "links": [
+        {
+          "label": "GEO GSE132040",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"
+        }
+      ]
+    },
+    {
+      "name": "Rat BodyMap (GSE53960)",
+      "detail": "Per-sample tables of 24 rat livers at 6, 21, and 104 weeks.",
+      "links": [
+        {
+          "label": "GEO GSE53960",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53960"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Muris Senis liver single-cell data",
+      "detail": "10x and Smart-seq2 liver datasets, raw counts.",
+      "links": [
+        {
+          "label": "CELLxGENE collection",
+          "url": "https://cellxgene.cziscience.com/collections/0b9d8a04-bb9d-44da-aa27-705bb65b54eb"
+        }
+      ]
+    },
+    {
+      "name": "Human liver single-cell and single-nucleus data",
+      "detail": "Integrated healthy human liver map (caudate lobe) and the human liver dataset of the liver cell atlas.",
+      "links": [
+        {
+          "label": "CELLxGENE, healthy human liver",
+          "url": "https://cellxgene.cziscience.com/collections/44531dd9-1388-4416-a117-af0a99de2294"
+        },
+        {
+          "label": "CELLxGENE, liver cell atlas",
+          "url": "https://cellxgene.cziscience.com/collections/74e10dc4-cbb2-4605-a189-8a1cd8e44d8c"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/il1a-rodent-liver.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Barbier et al. 2019, Frontiers in Immunology. “Interleukin-1 family cytokines: keystones in liver inflammatory diseases.”",
+      "url": "https://doi.org/10.3389/fimmu.2019.02014"
+    },
+    {
+      "n": 2,
+      "text": "Sakurai et al. 2008, Cancer Cell. “Hepatocyte necrosis induced by oxidative stress and IL-1α release mediate carcinogen-induced compensatory proliferation and liver tumorigenesis.”",
+      "url": "https://doi.org/10.1016/j.ccr.2008.06.016"
+    },
+    {
+      "n": 3,
+      "text": "Liu et al. 2026, Gut. “Crosstalk between liver sinusoidal endothelial cells and hepatocytes via IL-1α–IL1R1 axis exacerbates ischaemia/reperfusion injury in aged livers.”",
+      "url": "https://doi.org/10.1136/gutjnl-2025-335964"
+    },
+    {
+      "n": 4,
+      "text": "Petrasek et al. 2012, Journal of Clinical Investigation. “IL-1 receptor antagonist ameliorates inflammasome-dependent alcoholic steatohepatitis in mice.”",
+      "url": "https://doi.org/10.1172/JCI60777"
+    },
+    {
+      "n": 5,
+      "text": "ClinicalTrials.gov NCT01809132. Efficacy study of anakinra, pentoxifylline, and zinc compared to methylprednisolone in severe acute alcoholic hepatitis; completed.",
+      "url": "https://clinicaltrials.gov/study/NCT01809132"
+    },
+    {
+      "n": 6,
+      "text": "ClinicalTrials.gov NCT04072822. Trial of anakinra (plus zinc) or prednisone in patients with severe alcoholic hepatitis; completed.",
+      "url": "https://clinicaltrials.gov/study/NCT04072822"
+    },
+    {
+      "n": 7,
+      "text": "Cardoso-Moreira et al. 2019, Nature. “Gene expression across mammalian organ development.”",
+      "url": "https://doi.org/10.1038/s41586-019-1338-5"
+    },
+    {
+      "n": 8,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 9,
+      "text": "Schaum et al. 2020, Nature. “Ageing hallmarks exhibit organ-specific temporal signatures.”",
+      "url": "https://doi.org/10.1038/s41586-020-2499-y"
+    },
+    {
+      "n": 10,
+      "text": "Yu et al. 2014, Nature Communications. “A rat RNA-Seq transcriptomic BodyMap across 11 organs and 4 developmental stages.”",
+      "url": "https://doi.org/10.1038/ncomms4230"
+    },
+    {
+      "n": 11,
+      "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”",
+      "url": "https://doi.org/10.1038/s41586-020-2496-1"
+    },
+    {
+      "n": 12,
+      "text": "Andrews et al. 2022, Hepatology Communications. “Single-cell, single-nucleus, and spatial RNA sequencing of the human liver identifies cholangiocyte and mesenchymal heterogeneity.”",
+      "url": "https://doi.org/10.1002/hep4.1854"
+    },
+    {
+      "n": 13,
+      "text": "Guilliams et al. 2022, Cell. “Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.12.018"
+    },
+    {
+      "n": 14,
+      "text": "Halpern et al. 2017, Nature. “Single-cell spatial reconstruction reveals global division of labour in the mammalian liver.”",
+      "url": "https://doi.org/10.1038/nature21065"
+    },
+    {
+      "n": 15,
+      "text": "MacParland et al. 2018, Nature Communications. “Single cell RNA sequencing of human liver reveals distinct intrahepatic macrophage populations.”",
+      "url": "https://doi.org/10.1038/s41467-018-06318-7"
+    },
+    {
+      "n": 16,
+      "text": "Granholm et al. 1991, Journal of Cellular Biochemistry. “Constitutive production of lymphocyte activating factors by normal tissues in the adult rat.”",
+      "url": "https://doi.org/10.1002/jcb.240460208"
+    },
+    {
+      "n": 17,
+      "text": "Kumagai et al. 2014, Biological and Pharmaceutical Bulletin. “Involvement of hepatic IL-1 in the strain-dependent sex differences in serum total cholesterol levels in rats.”",
+      "url": "https://doi.org/10.1248/bpb.b13-00982"
+    },
+    {
+      "n": 18,
+      "text": "Kasprzak et al. 2004, Journal of Histochemistry and Cytochemistry. “Expression of cytokines (TNF-α, IL-1α, and IL-2) in chronic hepatitis C: comparative hybridocytochemical and immunocytochemical study in children and adult patients.”",
+      "url": "https://doi.org/10.1177/002215540405200104"
+    },
+    {
+      "n": 19,
+      "text": "Nishida et al. 1989, Journal of Biochemistry. “Molecular cloning and expression of rat interleukin-1α cDNA.”",
+      "url": "https://doi.org/10.1093/oxfordjournals.jbchem.a122667"
+    }
+  ]
+}

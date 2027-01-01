@@ -1,0 +1,251 @@
+{
+  "slug": "mouse-heart-itgb6",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Rare disease",
+  "modality": "Drug delivery",
+  "topics": [
+    "Gene delivery",
+    "Species differences",
+    "Duchenne muscular dystrophy"
+  ],
+  "title": "Mouse hearts may express several-fold more *ITGB6* than human, rat, or macaque hearts, a caveat for αVβ6 capsids",
+  "short": "*ITGB6* in mouse hearts",
+  "card": "Relative to skeletal muscle, mouse hearts carry about six times more *ITGB6* RNA than human hearts. Mouse data may overstate heart delivery of αVβ6-binding gene therapy capsids for Duchenne muscular dystrophy.",
+  "significance": "Mice may be the outlier species for the integrin αVβ6, the receptor bound by the newest muscle-directed gene therapy capsids. Relative to skeletal muscle, mouse hearts carry about six times more RNA of *ITGB6*, the gene for the receptor's β6 chain, than human hearts, and more than rat or macaque hearts. These capsids display a short RGD peptide that binds αVβ6. A capsid with an RGD-based peptide is in trials for Duchenne muscular dystrophy, a disease in which heart failure often kills. Much of the evidence that such capsids reach the heart comes from mice. If the protein follows the RNA, mouse cardiac results may overstate how well they work, and rats offer a cheap check. Whether delivery itself differs has not been tested.",
+  "summary": "We propose that mouse hearts carry several-fold more *ITGB6* RNA, relative to skeletal muscle, than human, rat, or macaque hearts. Cardiac data from mice may therefore overstate how well capsids that bind the integrin αVβ6 reach the heart of other species. Directed evolution and design produced adeno-associated virus (AAV) capsids that display an RGD peptide and enter muscle through αVβ6 [1][2]. MyoAAV 2A transduced the mouse heart 17 times more efficiently than AAV9 [1]. SLB101, a capsid that carries an RGD-based peptide [3], delivers a microdystrophin gene therapy now in phase 1/2 and phase 3 trials for Duchenne muscular dystrophy [4]. The paper that introduced the αVβ6-targeted capsid LICA1 stated that cell-type enrichment profiles of human tissues “confirmed high expression and enrichment of both Itgav and Itgb6 in skeletal and cardiac muscles” [2], and a review repeats that αVβ6 is highly expressed in cardiac muscle [5].\n\nWe compared heart with skeletal muscle within each dataset, so that differences in depth and normalization between studies cancel, and then compared that ratio across species (Fig. 1A). In human GTEx tissue [6], heart carried 5.2 to 11.2 times less *ITGB6* than skeletal muscle, depending on whether the counts were processed by recount3 [7] or by Bgee [8]. In seven mouse datasets, six from Bgee and the bulk Tabula Muris Senis [10], the heart-to-muscle ratio ran from 0.23 to 1.75. Compared with GTEx processed by Bgee, the pipeline behind six of the mouse datasets, the mouse ratio was a median 6.3 times higher (range 2.1 to 15.9). For this species difference, *ITGB6* ranked at the 78th to 99th percentile of 9,008 to 10,346 orthologs (Fig. 1B, Fig. 2B). Bgee's rank-based expression scores, which do not depend on normalization, agree. Heart minus muscle was −40.1 in human and −5.8 in mouse, a gap at the 99.6th percentile of 15,261 orthologs (Fig. 1E). The difference lies in the heart. *ITGB6* ranks at the 41st to 81st percentile of genes in mouse hearts, compared with the 7th to 26th in human hearts, in GTEx processed three ways and in the Human Protein Atlas's own RNA-seq, while skeletal muscle ranks it similarly in every species (Fig. 2A).\n\nRats do not share the excess, and macaques share at most part of it. Rat hearts had lower ratios than human hearts (species ratio 0.11 to 0.26), and macaque values ranged from 0.29 to 4.9 (Fig. 1B). Within the same experiments, from the same laboratories, mouse heart *ITGB6* was 22 to 88 times rat heart *ITGB6* and 1.8 to 9.4 times macaque (Fig. 1D). The data recover a known species difference. The ventricular myosin ratio *MYH7*/*MYH6* separates human and cynomolgus hearts from mouse and rat hearts (Fig. 1F).\n\nThe human value depends on processing. The mouse excess is about 3-fold against recount3 but about 18-fold against the Human Protein Atlas's values for GTEx (Fig. 1C), so no fold change should be quoted without its pipeline. The effect on transduction is untested, and other evidence argues against a large one. MyoAAV capsids still gave about 4-fold more heart mRNA than AAV9 in cynomolgus macaques [1][11], a review cites 10- to 50-fold more than AAVrh74 in primates [12], antibody staining scores ITGB6 protein Medium in human cardiomyocytes [9], and an αVβ6 imaging agent showed similarly low uptake in human myocardium and skeletal muscle [13]. Human cardiomyocytes carry 0.8 to 4.3 normalized counts per million of *ITGB6*, compared with up to 254.5 in skeletal myonuclei [14]. They do carry plenty of RNA for other αV integrin subunits that some of these capsids also bind [1] (Fig. 2C, D). If the claim holds, cardiac efficacy and dose for αVβ6 capsids should be judged in rats, primates, or patients rather than in mice. Giving one capsid and AAV9 to mice and rats side by side would show whether the heart gain tracks receptor RNA.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure showing the heart-to-skeletal-muscle ratio of ITGB6 RNA in human, mouse, rat, and macaque datasets, the species ratio of ratios against human, the mouse ratio against three processings of the same human samples, heart ITGB6 within shared experiments, rank-based expression scores, and the MYH7 to MYH6 ratio as a calibration.",
+      "caption": "Relative to skeletal muscle, mouse hearts carry several-fold more *ITGB6* RNA than human, rat, or macaque hearts. (A) Heart-to-skeletal-muscle ratio of *ITGB6* (median TPM, CPM, or nTPM per tissue, 0.01 pseudocount) in each dataset. Human: GTEx v8 processed by recount3 (434 left ventricle and 805 skeletal muscle samples), by Bgee (111 and 227) and by the Human Protein Atlas (HPA), HPA's own tissue RNA-seq, and the single-donor Illumina BodyMap (open circle). Mouse: six Bgee experiments and Tabula Muris Senis bulk RNA-seq (52 heart and 54 limb muscle libraries). Rat, rhesus, and cynomolgus macaque: Bgee experiments. (B) Species ratio of ratios R, the animal heart-to-muscle ratio divided by the human one, against GTEx processed by Bgee, the pipeline used for every animal dataset except Tabula Muris Senis (0.1 pseudocount). Bar, mouse median (6.3). (C) Mouse R against three processings of GTEx v8 (Bgee uses a subset of the samples); gray lines join datasets, bars are medians. (D) Heart *ITGB6* in mouse, rat, and macaque libraries from the same Bgee experiment (labeled by accession). (E) Bgee rank-based expression score, heart minus skeletal muscle, integrating all data for each species. (F) Heart *MYH7*/*MYH6*, a known species switch in ventricular myosin, in every dataset with a one-to-one *MYH6* ortholog except the two Human Protein Atlas tables, whose heart values pool atrium with ventricle. Dashed lines mark equality.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure showing the percentile of ITGB6 among genes in heart and skeletal muscle by species, the genome-wide percentile of ITGB6's species ratio of ratios, ITGB6 in Human Protein Atlas cardiomyocyte and skeletal myonucleus clusters, and the highest cluster values of five alpha-V pathway integrin subunits in those two cell types.",
+      "caption": "The mouse excess lies in the heart and is unusual among genes, and human cardiomyocytes carry little *ITGB6* RNA but plenty of RNA for other αV integrin subunits. (A) Percentile of *ITGB6* among genes detected in each dataset, counting only genes with one-to-one human-mouse orthologs, in heart (filled) and skeletal muscle (open). Human references in large symbols are GTEx processed by Bgee and by the Human Protein Atlas and HPA's own RNA-seq; small symbols are GTEx processed by recount3 and the single-donor BodyMap. (B) Percentile of *ITGB6*'s ratio of ratios among 8,929 to 10,346 one-to-one orthologs expressed at 1 TPM (CPM for Tabula Muris Senis) or more in either tissue in both species, against GTEx processed by Bgee. The dashed line marks the genome median. (C) *ITGB6* in HPA v26 single-cell clusters: 7 cardiomyocyte clusters and 16 skeletal myonucleus clusters (normalized counts per million, nCPM). (D) Highest cardiomyocyte cluster (filled) and highest skeletal myonucleus cluster (open) for *ITGB6* and four other integrin subunits of the αV pathway.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Relative to skeletal muscle, mouse hearts carry a median 6.3 times more *ITGB6* RNA than human hearts in Bgee's processing of GTEx.",
+      "body": "Bgee reprocesses public RNA-seq from many species with one pipeline [8], including GTEx [6]. In GTEx processed this way, left ventricle carried 0.337 TPM of *ITGB6*, compared with 3.89 in gastrocnemius (ratio 0.089). Six Bgee mouse experiments gave heart-to-muscle ratios of 0.23 to 1.75, and Tabula Muris Senis bulk RNA-seq [10] gave 25.7 against 35.7 counts per million (ratio 0.72). Dividing each by the human ratio, with both ratios recomputed with a 0.1 pseudocount, gives a species ratio of ratios R of 6.3, 15.9, 2.1, 5.9, 5.5, and 10.7 for the Bgee experiments and 6.6 for Tabula Muris Senis. The median is 6.3, with 6 of 7 datasets at 5 or more.\n\nThe same calculation for every one-to-one ortholog expressed in heart or muscle on both sides placed *ITGB6* at the 78th to 99th percentile, and at the 95.6th or higher in 6 of 7 datasets (Fig. 2B). Bgee's expression scores rank each gene within all of a species' data, pooled across developmental stages and data types, so they need no normalization across studies. *ITGB6* scored 43.3 in human heart against 83.4 in skeletal muscle, and 69.4 against 75.2 in mouse. The mouse-minus-human difference in heart-minus-muscle score, 34.3 points, was at the 99.6th percentile of 15,261 orthologs (z = 2.9). *ITGB6* ranks at the 41st to 81st percentile of genes detected in mouse hearts and at the 7th to 20th in human hearts in the Bgee and Human Protein Atlas references (26th with recount3), over the same set of genes with one-to-one human-mouse orthologs (Fig. 2A).",
+      "limitations": "All of this is bulk RNA from healthy tissue, so the mouse excess could lie in cells other than cardiomyocytes, and this was not tested. The Bgee mouse experiments have 1 to 3 libraries per tissue. The choice of the same-pipeline reference is exploratory.",
+      "data": "Bgee 16.0 processed RNA-seq (mouse ERP104395, GSE41338, GSE41637, SRP020526, SRP410543, SRP266207; human GTEx SRP012682) and expression calls; Tabula Muris Senis bulk RNA-seq (GEO GSE132040); Ensembl release 116 orthologs",
+      "method": "For each dataset we took the median TPM (or counts per million) of each gene over heart and skeletal muscle libraries from postnatal animals, excluding Bgee libraries staged as embryonic, fetal, neonatal, or infant (some kept libraries come from juvenile animals, and Tabula Muris Senis includes every sampled age), and mapped animal genes to human through one-to-one orthologs. R is the animal heart-to-muscle ratio divided by the human one, each with a 0.1 pseudocount, for genes at 1 or more in heart or muscle on both sides. Percentiles are the share of such genes with a lower log ratio of ratios than *ITGB6*. Within-dataset percentiles rank *ITGB6* among genes detected in a tissue, counting only genes with one-to-one human-mouse orthologs in every dataset."
+    },
+    {
+      "heading": "Human hearts carry 5 to 11 times less *ITGB6* than skeletal muscle, but the size of that gap depends on how GTEx was processed.",
+      "body": "From recount3 gene counts [7] we computed TPM for 434 left ventricle, 431 atrial appendage, and 805 skeletal muscle samples from GTEx [6]. Left ventricle had a median of 0.574 TPM and skeletal muscle 3.04 (ratio 0.19). Heart was lower than muscle in 85.7% of random sample pairs, and the median ratio within 385 donors who gave both tissues was 0.186. Bgee's processing, which uses 111 and 227 of these samples, gave 0.089, and the Human Protein Atlas's processing of GTEx gave 0.6 against 17.8 nTPM (0.034) [9]. The Atlas's own tissue RNA-seq gave 0.3 against 74.9 nTPM, while the single-donor Illumina BodyMap ran the other way (2.18 against 1.41 TPM).\n\nBecause these processings of GTEx give different ratios, the mouse excess depends on the reference. Against recount3, mouse R had a median of 3.2 (1.1 to 8.1), and against the Human Protein Atlas values a median of 17.5 (6.0 to 44.5) (Fig. 1C). The Atlas and recount3 processings of GTEx differ by a factor of 0.18 in this ratio, as large a spread as the species difference itself. The Bgee comparison is the only one that uses the same pipeline on both sides (for the six Bgee mouse experiments; Tabula Muris Senis has its own counts), and the rank-based scores do not depend on normalization at all.",
+      "limitations": "GTEx is the only large human reference processed by the same pipeline as the Bgee animal data. The magnitude of the species difference ranges from about 3-fold to about 18-fold with the human reference, so only the direction is secure across pipelines.",
+      "data": "GTEx v8 gene counts from recount3 (GENCODE v26); GTEx v8 processed by Bgee 16.0; Human Protein Atlas v26 tissue RNA (GTEx and HPA); Illumina BodyMap 2.0 (GSE30611) processed by Bgee",
+      "method": "TPM was computed from recount3 coverage sums divided by union-exon length and scaled to a million per sample, and tissue medians include zeros. Random pairs drew 200,000 heart and muscle samples with a fixed seed. Ratios use a 0.01 pseudocount, and ratios of ratios a 0.1 pseudocount with the expression filter of the first evidence block."
+    },
+    {
+      "heading": "Rat and macaque hearts do not share the mouse excess, and in the same experiments mouse hearts carry 22 to 88 times more *ITGB6* than rat hearts.",
+      "body": "Compared with GTEx processed by Bgee, rat R was 0.25, 0.11, and 0.26, between the 1st and 4th percentile of orthologs, so rat hearts carry relatively less *ITGB6* than human hearts. Rhesus macaques gave 4.9, 4.1, and 0.29, and cynomolgus macaques 1.17 and 1.20. Bgee's heart-minus-muscle scores were −53.7 in rat, −28.1 in rhesus, and −37.1 in cynomolgus, compared with −40.1 in human and −5.8 in mouse (Fig. 1E). *ITGB6* ranked at the 11th to 18th percentile of genes in rat hearts and the 28th to 43rd in macaque hearts.\n\nSome Bgee experiments sequenced several species in one laboratory with one protocol, which removes differences between studies. Mouse heart *ITGB6* was 23 times rat heart *ITGB6* in GSE41637, 22 times in ERP104395, and 88 times in SRP410543. It was 4.1 times rhesus in GSE41637, 9.4 times cynomolgus in SRP410543, and 1.8 times rhesus in SRP266207 (Fig. 1D). As a check that these data detect real species differences, the ratio of ventricular myosins *MYH7*/*MYH6* in heart was 8.1 to 12.9 in human and 6.4 to 16.9 in cynomolgus datasets, compared with 0.008 to 0.19 in mouse and 0.017 to 0.21 in rat (Fig. 1F).",
+      "limitations": "Macaque data are few (1 to 6 heart libraries in each of 5 experiments), and two rhesus experiments give R near 4 to 5, so primates are intermediate rather than identical to human. The heart-to-muscle ratio against macaque in the same experiment is mixed (0.45, 9.3, and 1.4).",
+      "data": "Bgee 16.0 processed RNA-seq for rat (ERP104395, GSE41637, SRP410543), rhesus (GSE41637, SRP266207, SRP006913) and cynomolgus macaque (SRP051959, SRP410543), with expression calls; Ensembl release 116 Compara orthologs",
+      "method": "As in the first evidence block. Within-experiment comparisons divide the median heart TPM of *Itgb6* in mouse by that of its one-to-one ortholog in the other species. The *MYH7*/*MYH6* ratio uses a 0.1 pseudocount; rhesus has no one-to-one *MYH6* ortholog in this release and is omitted, as are the two Human Protein Atlas tables, whose heart muscle values pool atrium with ventricle."
+    },
+    {
+      "heading": "In human hearts, cardiomyocytes carry little *ITGB6* RNA but abundant RNA for other αV integrin subunits.",
+      "body": "In the Human Protein Atlas single-cell data [14], the highest skeletal myonucleus cluster had 254.5 nCPM of *ITGB6*, at the 98.8th percentile of 1,214 clusters. The 7 cardiomyocyte clusters had 0.8 to 4.3, a 59-fold gap between the highest cluster of each type. The body-wide maximum, 1,466.1 nCPM in kidney loop of Henle epithelium, shows that the measure detects high expression where it exists. The same cardiomyocyte clusters carry more *ITGAV* (738.5 against 238.7 nCPM at the highest cluster) and *ITGB1* (767.7 against 151.9) than skeletal myonuclei, and similar *ITGB5* (63.2 against 111.6) and *ITGB8* (5.4 against 7.5) (Fig. 2C, D). MyoAAV 2A binds several αV integrins, and the MyoAAV 3A, 4A, 4C, and 4E variants bind αVβ6 most strongly, then αVβ8 and αVβ3 [1].\n\nProtein does not follow the RNA here. Antibody staining in the Atlas, with a reliability score of Approved, scores ITGB6 Medium in cardiomyocytes and Low in skeletal myocytes [9]. The receptor is the αVβ6 heterodimer, so RNA for one chain is only a proxy for what a capsid can bind.",
+      "limitations": "These are human data only, and whether mouse cardiomyocytes themselves carry the mouse excess is untested. The staining reliability is Approved, below the Atlas's Enhanced and Supported scores, and cluster values depend on the Atlas's normalization.",
+      "data": "Human Protein Atlas v26 single-cell clusters and normal tissue immunohistochemistry",
+      "method": "Cardiomyocyte clusters are those annotated as cardiomyocytes; skeletal myonucleus clusters are skeletal muscle clusters annotated as myonuclei or skeletal myocytes. Percentiles are the share of all clusters with a lower value."
+    },
+    {
+      "heading": "Primate transduction, protein staining, and receptor imaging argue against a large effect on cardiac transduction, which remains untested.",
+      "body": "In mice, MyoAAV 2A transduced skeletal muscles 10 to 80 times and the heart 17 times more efficiently than AAV9 [1]. A 2025 study summarizes the results for MyoAAV capsids evolved in macaques as 5- to 9-fold more mRNA than AAV9 in macaque skeletal muscle and 4-fold in heart [11]. For this capsid family, the gain therefore shrinks in primates in muscle as well as in heart. A review cites 10- to 50-fold more mRNA than AAVrh74 in primates for skeletal muscle and heart together [12]. In 3 healthy volunteers, the αVβ6 imaging agent [68Ga]Ga-Trivehexin gave a mean standardized uptake of 1.69, 0.83, 0.52, and 0.50 in myocardium against 1.04, 1.04, 0.97, and 0.68 in skeletal muscle at 15, 30, 60, and 150 minutes [13]. Uptake was low in both and within about 2-fold. In the paper that introduced LICA1, transgene expression from a pool of capsids that included LICA1 was relatively low in macaque hearts, but the cassette used a skeletal muscle-specific promoter, so the result cannot separate entry from expression [2].",
+      "limitations": "The transduction comparisons use different capsid variants, doses, and readouts in each species, and none was designed to test *ITGB6*, so they narrow the claim rather than test it. The imaging study has 3 volunteers.",
+      "data": "Published values from the MyoAAV, liver-detargeted capsid, review, LICA1, and [68Ga]Ga-Trivehexin papers",
+      "method": "Values were read from the full texts (the imaging values from Table 4 of the Trivehexin paper)."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "In macaques the capsids lose about as much of their advantage in skeletal muscle as in heart, which a heart-only receptor excess in mice would not predict.",
+      "body": "MyoAAV 2A beat AAV9 by 17-fold in mouse heart and 10- to 80-fold in mouse skeletal muscle [1], and MyoAAV capsids evolved in macaques beat it by about 4-fold in heart and 5- to 9-fold in skeletal muscle there [11]. If extra receptor in mouse hearts drove the cardiac gain, the heart gain should shrink more than the muscle gain. It does not clearly do so, although capsids, doses, and readouts differ between species. Protein staining scores ITGB6 Medium in human cardiomyocytes [9], and an αVβ6 imaging agent showed similar low uptake in human myocardium and skeletal muscle [13]. Together these suggest the RNA gap may matter little for delivery."
+    },
+    {
+      "heading": "Only the direction of the species difference is secure, and its size swings from about 3-fold to about 18-fold with the human reference.",
+      "body": "Two processings of GTEx give heart-to-muscle ratios that differ by a factor of 0.18, as large a spread as the species difference itself, and the single-donor BodyMap ran the other way. The same-pipeline reference was not chosen blind to this dependence. The Bgee mouse experiments also have 1 to 3 libraries per tissue, and two of three rhesus experiments gave species ratios of 4.1 and 4.9, not far below the mouse median. The conclusion that mice alone are the outlier rests on few samples and one choice of reference, so no fold change here should be used to adjust a dose."
+    },
+    {
+      "heading": "Bulk RNA for one receptor chain may not measure what a capsid can bind on cardiomyocytes.",
+      "body": "The mouse data are bulk RNA from whole hearts, so the excess could lie in endothelial cells, fibroblasts, or other cells that matter little for transducing muscle, and this was not tested. αVβ6 is a heterodimer, and MyoAAV 2A binds several αV integrins [1]. Human cardiomyocytes carry more *ITGAV* and *ITGB1* RNA than skeletal myonuclei and similar *ITGB5* and *ITGB8* [14]. If capsids enter heart muscle partly through these other integrins, a difference in *ITGB6* alone could explain only a small part of any species difference in transduction."
+    },
+    {
+      "heading": "The comparison uses healthy hearts, while the patients these capsids are meant for have diseased ones.",
+      "body": "Integrin αVβ6 was implicated in cardiac fibrosis in arrhythmogenic cardiomyopathy, in mutant mice and in patient data [15], so hearts in Duchenne muscular dystrophy may carry more of the receptor than the healthy tissue profiled here. If disease raises cardiac αVβ6 in patients, the species gap could narrow or close in the setting that matters, and cardiac data from dystrophic mice might mislead less than healthy-tissue RNA suggests."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Compare capsid heart gains in mice and rats",
+        "plan": "Inject one αVβ6-binding capsid, for example MyoAAV 4A or LICA1, and AAV9 intravenously at a matched dose into adult mice and rats, four animals per arm, and measure vector genomes and transgene mRNA in heart and quadriceps. Map *Itgb6* RNA and αVβ6 protein in mouse and rat hearts by in situ hybridization and staining to see which cells carry it.",
+        "outcomes": "A heart gain over AAV9 more than 2-fold larger in mice than in rats, with skeletal muscle gains within 2-fold of each other and αVβ6 in mouse cardiomyocytes, would show that mouse hearts overstate how well these capsids reach the heart. Similar heart gains in both species would show receptor RNA does not set cardiac transduction, and an excess outside cardiomyocytes would point to vessels or fibroblasts."
+      },
+      {
+        "title": "Test primate and human heart",
+        "plan": "Compare the capsid with AAV9 at matched dose in cynomolgus macaques across heart and several skeletal muscles. In human stem-cell-derived cardiomyocytes and slices of human heart, alongside human myotubes, block αVβ6 and other αV integrins with antibodies to see which receptor carries cardiac entry.",
+        "outcomes": "A primate and human heart gain well below the mouse gain, tracking αVβ6, would mean cardiac doses for these capsids should be set outside mice. Similar gains carried by other αV integrins would show the capsids reach the heart by another route, and similar gains in every species would leave mouse cardiac data a fair guide."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which cells carry *Itgb6* in the mouse heart?",
+      "a": "Bulk RNA cannot say. If mouse cardiomyocytes carry the excess, mouse hearts offer these capsids more entry sites than human hearts, and the caveat stands. If the excess lies in endothelial cells or fibroblasts, it may not matter for transducing muscle. Single-nucleus data from mouse heart and limb muscle, which exist in public collections, would answer this before any animal work."
+    },
+    {
+      "q": "Do diseased hearts change the comparison?",
+      "a": "The profiles here come from healthy tissue. Integrin αVβ6 was implicated in fibrosis in arrhythmogenic cardiomyopathy in mutant mice and in patient data [15], so dystrophic hearts may carry more of the receptor than healthy ones. Measuring *ITGB6* and αVβ6 in hearts of *mdx* mice and of people with Duchenne muscular dystrophy would show whether disease narrows the species gap."
+    },
+    {
+      "q": "What would this change for αVβ6-capsid programs?",
+      "a": "Cardiac claims built on mouse data would need confirmation in species whose hearts resemble human ones in *ITGB6*, such as rats or macaques. Large animals are already used. SLB101 gave durable transgene expression in pig hearts when delivered during ex vivo perfusion before transplant [16]. A ratio of heart gain to skeletal-muscle gain, compared across mouse, rat, and primate studies of the same capsid, would show whether the mouse heart is the outlier for transduction as well as for RNA."
+    }
+  ],
+  "prior_art": "That αVβ6 is the receptor for these RGD capsids is published [1][2], and the paper that introduced LICA1 and a later review state that αVβ6 is highly expressed in cardiac muscle [2][5]. In that paper's peer review file, a reviewer noted that *ITGB6* shows low expression in the heart, and the authors replied that it is enriched in cardiomyocytes [2]. The paper's statement and the reply rest on cell-type enrichment scores computed from GTEx. These scores measure how specific a gene is to a cell type rather than how much RNA a tissue carries, so they need not conflict with the low heart levels reported here. Using values public in GTEx, the Human Protein Atlas, Bgee, and Tabula Muris Senis, we add the cross-species comparison showing that mouse hearts are the outlier for *ITGB6* relative to skeletal muscle while human, rat, and macaque hearts carry less. We also add what this means for how cardiac data for αVβ6 capsids from mice should be read.",
+  "data": [
+    {
+      "name": "Bgee 16.0 processed RNA-seq and expression calls",
+      "detail": "Heart and skeletal muscle TPM from 6 mouse, 3 rat, 3 rhesus, and 2 cynomolgus macaque experiments, Illumina BodyMap 2.0, and GTEx v8 (111 left ventricle and 227 gastrocnemius libraries); rank-based expression scores for 5 species.",
+      "links": [
+        {
+          "label": "bgee.org",
+          "url": "https://www.bgee.org/ftp/bgee_v16_0/download/"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 gene counts (recount3)",
+      "detail": "Gene coverage sums for 434 left ventricle, 431 atrial appendage, and 805 skeletal muscle samples, with GENCODE v26 gene lengths.",
+      "links": [
+        {
+          "label": "rna.recount.bio",
+          "url": "https://rna.recount.bio/"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Muris Senis bulk RNA-seq (GEO GSE132040)",
+      "detail": "Gene counts for 52 heart and 54 limb muscle libraries.",
+      "links": [
+        {
+          "label": "GEO GSE132040",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas v26",
+      "detail": "Tissue RNA (GTEx and HPA), 1,214 single-cell clusters, and normal tissue immunohistochemistry.",
+      "links": [
+        {
+          "label": "v26.proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/ENSG00000115221-ITGB6"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl release 116 orthologs",
+      "detail": "One-to-one human orthologs of mouse (BioMart), rat, rhesus, and cynomolgus macaque genes (Compara).",
+      "links": [
+        {
+          "label": "ensembl.org",
+          "url": "https://jun2026.archive.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Tabebordbar et al. 2021, Cell. “Directed evolution of a family of AAV capsid variants enabling potent muscle-directed gene delivery across species.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.08.028"
+    },
+    {
+      "n": 2,
+      "text": "Vu Hong et al. 2024, Nature Communications. “An engineered AAV targeting integrin alpha V beta 6 presents improved myotropism across species.” Main text and peer review file.",
+      "url": "https://doi.org/10.1038/s41467-024-52002-4"
+    },
+    {
+      "n": 3,
+      "text": "Abstracts of the 19th International Congress on Neuromuscular Diseases 2026, Journal of Neuromuscular Diseases, abstract PP01.68 (INSPIRE DUCHENNE).",
+      "url": "https://doi.org/10.1177/22143602261454016"
+    },
+    {
+      "n": 4,
+      "text": "ClinicalTrials.gov records NCT06138639 (phase 1/2) and NCT07160634 (phase 3), SGT-003 gene therapy in Duchenne muscular dystrophy.",
+      "url": "https://clinicaltrials.gov/study/NCT06138639"
+    },
+    {
+      "n": 5,
+      "text": "Wu et al. 2025, Biomedicines. “Engineering targeted gene delivery systems for primary hereditary skeletal myopathies: current strategies and future perspectives.”",
+      "url": "https://doi.org/10.3390/biomedicines13081994"
+    },
+    {
+      "n": 6,
+      "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 7,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 8,
+      "text": "Bastian et al. 2021, Nucleic Acids Research. “The Bgee suite: integrated curated expression atlas and comparative transcriptomics in animals.”",
+      "url": "https://doi.org/10.1093/nar/gkaa793"
+    },
+    {
+      "n": 9,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.” Human Protein Atlas v26, ITGB6.",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 10,
+      "text": "Schaum et al. 2020, Nature. “Ageing hallmarks exhibit organ-specific temporal signatures.”",
+      "url": "https://doi.org/10.1038/s41586-020-2499-y"
+    },
+    {
+      "n": 11,
+      "text": "Firnberg et al. 2025, Molecular Therapy Methods & Clinical Development. “Directed evolution of liver-detargeted AAV vectors for systemic gene delivery to skeletal muscle and heart.”",
+      "url": "https://doi.org/10.1016/j.omtm.2025.101571"
+    },
+    {
+      "n": 12,
+      "text": "Xu 2026, Frontiers in Molecular Biosciences. “Strategies of AAV capsid engineering for targeted delivery to brain, muscle, and retina.”",
+      "url": "https://doi.org/10.3389/fmolb.2025.1750807"
+    },
+    {
+      "n": 13,
+      "text": "Wang et al. 2024, Frontiers in Oncology. “Fully-automated production of [68Ga]Ga-Trivehexin for clinical application and its biodistribution in healthy volunteers.”",
+      "url": "https://doi.org/10.3389/fonc.2024.1445415"
+    },
+    {
+      "n": 14,
+      "text": "Karlsson et al. 2021, Science Advances. “A single–cell type transcriptomics map of human tissues.” Human Protein Atlas v26, single-cell cluster data.",
+      "url": "https://doi.org/10.1126/sciadv.abh2169"
+    },
+    {
+      "n": 15,
+      "text": "Schinner et al. 2022, Circulation. “Defective desmosomal adhesion causes arrhythmogenic cardiomyopathy by involving an integrin-αVβ6/TGF-β signaling cascade.”",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.121.057329"
+    },
+    {
+      "n": 16,
+      "text": "Dewan et al. 2025, Transplant International. “Delivery of a muscle-targeted adeno-associated vector via ex vivo normothermic perfusion is efficient, durable, and safe in a preclinical porcine heart transplant model.”",
+      "url": "https://doi.org/10.3389/ti.2025.13971"
+    }
+  ],
+  "sketch": "sketches/mouse-heart-itgb6.svg"
+}

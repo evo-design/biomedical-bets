@@ -1,0 +1,34 @@
+number	field	source	note
+95%	summary	[1]	Zhu et al. 2025 main text quotation: "high-confidence evidence of genetic colocalization (PP4 > 95%)"
+95	summary	[1]	same quotation
+0.95	evidence[4].body	[1]	Zhu et al. 2025 Methods: results with PPH4 > 0.95 were the focus
+1	evidence[4].body	[1]	Zhu et al. 2025 Methods: SNPs within +/-1 Mb of lead SNPs; also Figure 1 and Table identifiers
+95%	figures[0].caption; terms.levels[1].outcomes; evidence[3].body	parameter	confidence level of intervals; 95% credible set
+5e-8	figures[0].caption	parameter	genome-wide significance line
+5e-6	evidence[0].method	parameter	coloc prior p12
+10	evidence[0].method	parameter	coloc priors p1 = p2 = 10^-4 (base of the power)
+4	evidence[0].method	parameter	exponent of the priors p1 = p2 = 10^-4
+500	evidence[0].method	parameter	window of +/-500 kb around each credible-set lead
+0.2	evidence[0].method; evidence[3].method	parameter	Wakefield prior SD for IBD log odds
+0.15	evidence[3].method	parameter	Wakefield prior SD for marginal pQTL effects
+0.001	evidence[0].method	parameter	maximum change of PP4 when non-credible-set variants get a Bayes factor of 1 (both values in numbers.json: PP4 and PP4_lbf0)
+3	evidence[1].limitations; figures[0].caption	parameter	departure threshold |z| > 3; 1000 Genomes phase 3
+5	figures[1].caption; evidence[3].body	parameter	marginal pQTL |z| > 5 for the concordance analysis
+0.8	figures[1].caption	parameter	conventional PP4 threshold line
+0.01	figures[1].caption	parameter	marginal VWA1 PP4 is below 0.01 (value 1.4e-6 in numbers.json)
+0.05	terms.levels[1].outcomes	parameter	heterogeneity test threshold
+1.0	figures[1].caption; evidence[3].body	parameter	window chr1:1.0-1.8 Mb for marginal colocalisation
+1.8	figures[1].caption; evidence[3].body	parameter	window chr1:1.0-1.8 Mb for marginal colocalisation
+0.7	data	parameter	FinnGen extract chr1:0.7-2.1 Mb
+2.1	data	parameter	FinnGen extract chr1:0.7-2.1 Mb
+555	figures[0].caption; evidence[0].data; evidence[1].data; data	identifier	Pan-UK Biobank phecode 555
+24	evidence[4].body; evidence[4].data; data	identifier	Zhu et al. 2025 Supplementary Table 24
+25	summary; evidence[4].body; evidence[4].data; data; figures[1].caption	identifier	Zhu et al. 2025 Supplementary Table 25
+1000	evidence[3].body; evidence[3].data; data	identifier	1000 Genomes Project
+2	figures; summary	identifier	Figure 2; dataset 2 in the coloc output
+1	figures; summary	identifier	Figure 1; dataset 1 in the coloc output
+26.09	evidence[0].data; evidence[1].data; data	identifier	Open Targets Platform release 26.09 (also in numbers.json as ot_release)
+2026	evidence[4].body; data	identifier	access date 25 December 2026
+0.7	summary; followups	[13]	Bai et al. 2024: proteins with PPH3 > 0.7 for IBD include MXRA8
+0.5	evidence[4].body	parameter	threshold for counting Table 25 rows by their locus-level bound (35 of 40 below 0.5; count in numbers.json)
+5,671	evidence[1].limitations	[9]	Liu et al. 2023 Methods/Introduction: the European samples include 5,671 IBD cases and 303,191 controls from FinnGen (release R7)

@@ -1,0 +1,326 @@
+{
+  "slug": "ebf3-upstream-donor",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Rare disease",
+  "modality": "Diagnostics",
+  "topics": [
+    "Splicing",
+    "Variant interpretation",
+    "Neurodevelopmental disorders"
+  ],
+  "title": "*EBF3* c.781+1 donor variants may spare the dominant in-frame upstream donor, so they might not be null alleles",
+  "short": "EBF3 upstream donor",
+  "card": "*EBF3* c.781+1 splice-site changes, read as null when diagnosing a neurodevelopmental syndrome, may not be null. About 80% of *EBF3* RNA uses an in-frame site 27 bases upstream that these changes spare.",
+  "significance": "Changes at one splice site of *EBF3*, a gene whose loss causes a neurodevelopmental syndrome, may leave most RNA from the affected copy intact, although standard rules for reading genetic tests treat them as destroying that copy. In adult tissues and the developing brain and spinal cord, most *EBF3* RNA is spliced at a second site 27 letters upstream. That site keeps the reading frame, yields a protein nine amino acids shorter, and is untouched by these changes. If carriers keep making the shorter protein, the variants are not null alleles, which count most toward a diagnosis. That would show that a near-automatic rule equating a broken splice site with a lost gene copy can fail when the cell already prefers a neighboring site. No carrier has been tested.",
+  "summary": "We propose that variants at *EBF3* c.781+1 and c.781+2, which change the canonical splice donor of exon 8, may not be null alleles, because most *EBF3* transcripts are spliced at a different, in-frame donor 27 nucleotides upstream that these variants leave intact. Heterozygous loss-of-function variants in *EBF3*, a transcription factor gene of the early B-cell factor family, cause a neurodevelopmental syndrome with hypotonia, ataxia, and developmental delay [1][2][3], and the gene is highly intolerant of loss of function in population data (pLI 1.00). Variant guidelines treat a change at the +1 or +2 position of a canonical donor as a likely null allele unless an alternative site can rescue the reading frame [4][5], a check that depends on knowing how the gene is actually spliced [6]. The only ClinVar submission for NM_001375380.1:c.781+1G>A classifies it as of uncertain significance and cites the null-variant criterion [7]. Exon 8 has two donors. The MANE Select transcript, the standard reference, uses the downstream one at c.781. A GT donor at c.754 removes 27 nucleotides, or residues 252 to 260 (GTAPSYLEN), without shifting the frame, and an equivalent shorter isoform was described when the family was first cloned [8][9] (Fig. 1A). The c.781+1 base lies 28 nucleotides into the intron of that shorter product.\n\nIn the Genotype-Tissue Expression project (GTEx) [10], read through recount3 and Snaptron [11][12], the upstream donor took a median 78.6% of exon 8 junction reads across 1,352 donor-tissue samples with at least 20 such reads, and more than half in 1,339 of them (Fig. 1B, D). In 258 prenatal brain and spinal cord samples from the Human Developmental Biology Resource [13], it took more than half in every one (median 84.5%). Across all public sequencing runs in recount3, it was the majority donor in 6,853 of 6,972 informative runs (Fig. 1C, E). As controls, the same pipeline measured both in-frame exon 9 donors of *WT1*, whose +KTS and −KTS products coexist [14], and gave the +KTS donor a median 61.5%. It gave 100% to the constitutive *EBF3* exon 7 donor (Fig. 1F). Two splice models predict that all six c.781+1 and c.781+2 substitutions abolish the downstream donor and leave the upstream one intact [15][16] (Fig. 2A). If carriers' cells behave as these models and the non-carrier data suggest, a c.781+1 allele would lose only the long isoform and keep making the protein that lacks nine residues. AlphaFold predicts this segment to be disordered, and it is absent from a crystallized, DNA-bound construct of the related mouse protein Ebf1 [17][18] (Fig. 2D).\n\nThree results temper the claim. First, no carrier's RNA has been sequenced, so the behavior of the upstream donor on a mutant allele remains a prediction. Second, c.781+1G>T, another change at the same base, looked tolerated in population data, with 26 alleles in gnomAD exomes. The exon 8 MANE donor holds 27 of 46 canonical splice-site alleles across the gene's 32 MANE splice sites (Fig. 2B). Yet the variant is concentrated in UK Biobank, and All of Us carries 2 European alleles where 13.87 were expected [19] (Fig. 2C). Third, an *EBF3* loss-of-function burden test in UK Biobank exomes associates weakly with hereditary ataxia (P = 4.6 × 10⁻⁴) [20] (Fig. 2E). However, the test rests on 4 other variants and leaves out c.781+1G>T, so whether this variant's carriers share the signal is untested. RNA from a carrier's fibroblasts, a tissue where both donors are used (Fig. 1D), would be the most direct test. An upstream share midway between the non-carrier value and 100% (about 90% at the GTEx average), with no new skipping or cryptic junctions, would mean the variant allele makes only the short form. An unchanged share with lower total *EBF3* expression would support the null reading. Until such data exist, these results do not by themselves change how any variant should be classified.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of EBF3 exon 8 with an upstream in-frame donor and the downstream MANE donor beside the c.781+1 position; histograms showing the upstream donor share above one half in nearly all GTEx samples and public sequencing runs; per-tissue medians from 0.67 to 0.96; prenatal samples above one half at every stage; and control loci at 1.0 and 0.62.",
+      "caption": "The upstream in-frame donor carries most *EBF3* exon 8 splicing in adult and prenatal tissues. (A) Exon 8 has two donors that join exon 9. The upstream donor (blue) skips the last 27 nucleotides of the exon (pink), removing residues 252 to 260 in frame; the MANE donor (magenta) sits next to c.781+1. Percentages are pooled over 1,352 informative GTEx samples (78.2% and 21.8%). (B) Upstream donor share, upstream reads divided by reads on both junctions, in GTEx donor-tissue samples with at least 20 local junction reads (1,352 samples; median 0.786; 1,339 above 0.5). (C) The same in all 6,972 informative runs of the recount3 public sequencing compilation (6,853 above 0.5). (D) Median and interquartile range by GTEx tissue (blue, 17 tissues with at least 5 informative samples) and by part of the prenatal central nervous system in the Human Developmental Biology Resource (violet, 9 parts with at least 5 informative samples). (E) Prenatal samples (individual by part) by post-conception week, with Carnegie-staged samples in the first bin (172, 70, and 16 samples per bin; bars, medians). (F) Controls in GTEx: share of the main donor of constitutive *EBF3* exon 7 among its local junctions (1,673 samples, all 1.0) and share of the *WT1* +KTS donor (1,723 samples, median 0.615), beside the *EBF3* upstream donor. Dashed lines, 0.5.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five-panel figure: splice model predictions in which the c.781+1 and c.781+2 substitutions remove the MANE donor but not the upstream donor, with Frasier syndrome controls; canonical splice-site allele counts across 32 EBF3 splice sites with the exon 8 MANE donor far above the rest; c.781+1G>T frequency higher in UK Biobank than in other European cohorts; AlphaFold confidence dropping to about 42 over residues 252 to 260; and Genebass burden results with hereditary ataxia highest but below the phenome-wide threshold.",
+      "caption": "Model predictions, population records, and structure point to a spared upstream donor, while the population and phenotype records carry cautions. (A) Predicted change in donor or acceptor score for the six c.781+1 and c.781+2 substitutions (SpliceAI, blue; Pangolin brain splice probability, magenta). Both models lower the MANE donor (SpliceAI −0.84; Pangolin −0.24 in brain from a reference splice probability of 0.29, and as much as −0.35 across its four tissue models) and leave the upstream donor (+0.0065 to +0.0071; Pangolin +0.02 to +0.05) and the exon 8 acceptor nearly unchanged. Frasier syndrome variants at the *WT1* +KTS donor (+4C>T, +5G>A) lower that donor (SpliceAI −0.50 and −0.83) and spare the −KTS donor, as in patients. These are predictions. (B) Alleles at the ±1 and ±2 positions of the 32 MANE splice sites of *EBF3* (gnomAD v4.1 exomes and genomes, PASS; All of Us short-read genomes); ticks mark donors, labeled by exon. The exon 8 MANE donor holds 27 of 46, 3 of 6, and 7 of 11 alleles, and the upstream donor none. (C) c.781+1G>T alleles per 100,000 with exact Poisson 95% intervals: European gnomAD exomes from UK Biobank (25 of 761,902) and from other cohorts (1 of 305,574), and All of Us European (2 of 569,488) and African (5 of 189,220) genomes. (D) AlphaFold DB per-residue confidence (pLDDT) of EBF3 around the segment (pink; mean 42.0); dashed line, 70. (E) Genebass burden P for predicted loss-of-function (pLoF) variants in *EBF3* (4 variants, not including c.781+1G>T), for neurodevelopmental phenotypes in UK Biobank exomes; the asterisk marks a SKAT-O P where no burden P is served. Dashed line, Bonferroni threshold over 3,492 phenotypes (1.43 × 10⁻⁵).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Across adult GTEx tissues, the upstream donor takes most exon 8 junction reads in 1,339 of 1,352 donor-tissue samples.",
+      "body": "We counted reads on the two junctions that join exon 8 to exon 9, one from each donor, in every GTEx v8 sample [10][11][12] and summed them per donor and tissue. Among 1,352 donor-tissue samples with at least 20 reads on junctions sharing the exon 9 acceptor, the upstream donor's share had a median of 0.786 (interquartile range 0.720 to 0.852), and 1,339 samples (99.0%) were above one half. Pooled over these samples it took 78.2% of the reads. All 17 tissues with at least 5 informative samples had a median above one half, from 0.667 in cultured fibroblasts to 0.963 in substantia nigra (Fig. 1D). Adult brain makes little *EBF3* RNA. Of 2,824 GTEx brain samples (donor by region), 415 had any exon 8 junction read and only 13 reached 20 reads. These 13, from hypothalamus, cervical spinal cord, and substantia nigra, all favored the upstream donor (median 0.932).",
+      "limitations": "GTEx is post-mortem tissue from adults, and most adult brain regions carry too little *EBF3* RNA to measure. Reads measure junction use, and protein output was not measured.",
+      "data": "GTEx v8 junction counts (recount3, via Snaptron gtexv2); GTEx sample attributes",
+      "method": "Local junctions share the exon 9 acceptor (junction start chr10:129,867,913) and end within 30 nucleotides of the MANE donor; only the two annotated donor junctions occurred. The share is upstream reads divided by upstream plus MANE reads, per donor and tissue (SMTSD), in samples with at least 20 local reads."
+    },
+    {
+      "heading": "In the prenatal brain and spinal cord, and in nearly every public sequencing run, the upstream donor also dominates.",
+      "body": "In the Human Developmental Biology Resource series of prenatal central nervous system samples [13], all 258 informative samples (individual by part, from 145 individuals) favored the upstream donor, with a median share of 0.845 and a minimum of 0.586. This held in each of the 9 parts with at least 5 informative samples: brain fragments (53 of 53; median 0.816), midbrain (44 of 44), spinal cord (42 of 42; 0.828), cerebellum (34 of 34; 0.858; 7,893 of 9,214 local reads), hindbrain (26 of 26), medulla oblongata (23 of 23), diencephalon (12 of 12), forebrain (7 of 7), and cerebral cortex (5 of 5). The median rose from 0.825 in samples up to 8 post-conception weeks (172 samples) to 0.883 at 9 to 12 weeks (70) and 0.890 at 13 to 16 weeks (16) (Fig. 1E). Across the recount3 compilation of public human sequencing runs [11], 6,853 of 6,972 runs with at least 20 local reads (98.3%) were above one half, and so was the median of every one of 351 studies with at least 5 informative runs (lowest 0.533) (Fig. 1C).",
+      "limitations": "Runs within a study, and prenatal samples from one individual, are not independent. All of these are non-carrier samples, so they describe the reference allele only.",
+      "data": "recount3 human SRA compilation (Snaptron srav3h) and its sample table; Human Developmental Biology Resource (ERP016243)",
+      "method": "Same local-junction rule and 20-read threshold as in GTEx. Prenatal units sum runs by individual and organism part from the run attributes, leaving out the series' one stomach sample; Carnegie stages and the late 8-week label form the earliest bin. Study medians are over informative runs."
+    },
+    {
+      "heading": "The pipeline detects both donors of a known in-frame pair and gives a constitutive donor 100%.",
+      "body": "As a positive control we measured the two *WT1* exon 9 donors, nine nucleotides apart, whose +KTS and −KTS products are both made and whose balance Frasier syndrome variants disturb [14]. The +KTS donor took a median 0.615 of local reads in 1,723 GTEx samples (pooled 0.620), a majority but well short of all, so the rule detects both members of a coexisting in-frame pair. As a negative control, the constitutive *EBF3* exon 7 donor took all 58,367 local reads in 1,673 samples, so the method does not invent alternative donors where there are none (Fig. 1F).",
+      "limitations": "The controls test the read-counting rule, not whether c.781+1 variants shift splicing to the upstream donor.",
+      "data": "GTEx v8 junction counts (Snaptron gtexv2)",
+      "method": "*WT1*: local junctions share the exon 10 acceptor (junction start chr11:32,389,180) and end within 30 nucleotides of the +KTS donor; the +KTS share is +KTS reads over +KTS plus −KTS reads. *EBF3* exon 7: share of the main junction among all local junctions."
+    },
+    {
+      "heading": "Two splice models predict that c.781+1 and c.781+2 substitutions remove the downstream donor and spare the upstream one.",
+      "body": "SpliceAI [15] scored the MANE donor at 0.837 and the upstream donor at 0.991 on the reference sequence. For all six substitutions at c.781+1 and c.781+2 the MANE donor fell by 0.837 (0.8368 for c.781+2T>C), the upstream donor rose by 0.0065 to 0.0071, the exon 8 acceptor barely changed, and no other position within 500 nucleotides changed by more than 0.0074 (Fig. 2A). Pangolin's splice-probability models [16] also spared the upstream donor (+0.02 to +0.05 across its four tissue models) but predicted a smaller loss at the MANE donor, −0.24 in brain and as much as −0.35 in the other tissue models. This is largely because Pangolin gives that donor a reference splice probability in brain of only 0.29. Both models reproduced the Frasier syndrome pattern, lowering the *WT1* +KTS donor (SpliceAI −0.50 and −0.83) while sparing the −KTS donor. The segment the upstream donor removes is the least confident stretch of the AlphaFold model of EBF3 between its DNA-binding and IPT/TIG domains [18] (mean pLDDT 42.0 over residues 252 to 260, against 88.5 and 94.1 in the flanking 52 and 80 residues). The mouse Ebf1 construct crystallized as a DNA-bound dimer [17] carries a single alanine where the long isoform has eight residues (Fig. 2D).",
+      "limitations": "These are model predictions and a structural inference, not measurements. Neither shows whether the short protein activates the same target genes as the long one.",
+      "data": "SpliceAI 1.3.1; Pangolin; UCSC hg38; AlphaFold DB AF-Q9H4W6-F1 (version 6); PDB 3MLP; UniProt Q9H4W6, Q07802, Q07802-2",
+      "method": "Each model scored reference and variant sequences with 5,000 nucleotides of flank on each side of a ±500 nucleotide window, on the reverse complement for these minus-strand genes, and changes were read at the named splice-site bases. Pangolin scores are the splice probabilities, P(splice), of its heart, liver, brain, and testis models (the models its variant scoring uses), and ranges span the four tissues; Fig. 2A shows brain. pLDDT is the C-alpha B-factor of the AlphaFold model; the 3MLP construct was compared with the mouse Ebf1 isoforms between the flanking motifs RRLDPSE and ATPCIK."
+    },
+    {
+      "heading": "Canonical splice-site alleles in population data gather at the exon 8 MANE donor, and none fall at the upstream donor.",
+      "body": "*EBF3* is highly intolerant of loss of function in gnomAD v4.1 (pLI 1.00; LOEUF 0.346; 18 observed against 77.1 expected). Yet c.781+1G>T passed quality filters with 26 alleles in exomes and 2 in genomes, and the ClinVar allele c.781+1G>A appears once in each. Across the ±1 and ±2 positions of all 32 MANE splice sites of the gene, the exon 8 MANE donor held 27 of 46 single-nucleotide alleles in gnomAD exomes (26 of them c.781+1G>T, so mostly one recurrent variant; next highest site 7), 3 of 6 in gnomAD genomes, and 7 of 11 in All of Us genomes [19]. The ±1 and ±2 positions of the upstream donor, like most of the gene's splice sites, carried none in any source (Fig. 2B). A working upstream donor would explain why one canonical site carries far more alleles than any other splice site in the gene.",
+      "limitations": "Carriers are unphenotyped, and 25 of the 26 exome alleles of c.781+1G>T come from UK Biobank, so this line is not independent of one cohort (see the caveats). The comparison across sites is exploratory.",
+      "data": "gnomAD v4.1 (GraphQL API: gene variants, variant records, non-UK Biobank subset); All of Us public data browser (short-read genomes)",
+      "method": "Splice sites are the ±1 and ±2 intronic positions of the 16 donors and 16 acceptors of ENST00000440978 (Ensembl). gnomAD counts use PASS exome or genome calls with allele count above zero; All of Us counts all single-nucleotide variants in windows around each site."
+    }
+  ],
+  "against": [
+    {
+      "heading": "No carrier RNA exists, so the upstream donor's use on a mutant allele is still a prediction",
+      "body": "Every RNA measurement here comes from non-carriers, and no published patient carries a c.781+1 or c.781+2 variant. The variant lies 28 nucleotides into the upstream donor's intron, and splice models predict no effect on that donor, but models can miss long-range effects, and Pangolin scores the MANE donor loss at only −0.24 to −0.35. A mutant allele could also skip exon 8 or use a cryptic site, which would make it null despite the reference pattern."
+    },
+    {
+      "heading": "The population signal at this base comes mostly from UK Biobank and did not replicate in All of Us",
+      "body": "Of 26 gnomAD exome alleles of c.781+1G>T, 25 come from UK Biobank, where the allele frequency is 3.28 per 100,000, compared with 0.34 per 100,000 in other European cohorts combined (gnomAD exomes outside UK Biobank and All of Us genomes; 3 of 875,062), a 9.6-fold difference. All of Us carries 7 alleles in all, 5 of them in people of African ancestry, but only 2 European alleles where 13.87 were expected from gnomAD (one-sided exact conditional test of the two allele counts, P = 7.8 × 10⁻⁴). Whether this reflects a founder or cohort effect is unknown, and apparent tolerance in one adult cohort does not establish the variant's effect."
+    },
+    {
+      "heading": "An EBF3 loss-of-function burden signal for hereditary ataxia leaves out c.781+1G>T, so its carriers are untested",
+      "body": "In Genebass, the *EBF3* loss-of-function burden test associates with hereditary ataxia (P = 4.6 × 10⁻⁴, 245 cases), short of a Bonferroni threshold of 1.43 × 10⁻⁵ over the 3,492 phenotypes with *EBF3* results [20]. Genebass lists 38 high-confidence loss-of-function alleles in *EBF3*, 23 of them c.781+1G>T. The burden test, however, rests on 4 variants with 5 alleles, the ones present in its association results, and c.781+1G>T is not among them. One of the 4, a stop-gain variant with 2 alleles, 1 of them in a case, gives P = 4.2 × 10⁻⁴ by itself. Ataxia is part of the *EBF3* syndrome [3]. In a second UK Biobank resource, collapsing tests of truncating variants with at most 5 qualifying carriers, far fewer than the 29 c.781+1G>T heterozygotes there, gave P = 0.0015 to 0.0058 for ataxia [21]. In both resources the signal comes from other variants, and how c.781+1G>T carriers fare is unknown."
+    },
+    {
+      "heading": "Losing only the long isoform could still cause disease, as a shift between in-frame WT1 isoforms does",
+      "body": "Even if the upstream donor keeps working, a c.781+1 allele would remove the long isoform, about a fifth of *EBF3* RNA (21.8% pooled in GTEx). Frasier syndrome shows that changing the balance of two in-frame isoforms that differ by three residues can cause disease [14]. A review of the EBF family called the function of the nine-residue segment an open question [9], and it remains untested. A specific role for the long form in one cell type or developmental window would make these variants pathogenic even though they are not null."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Read RNA from a carrier",
+        "plan": "Sequence RNA from fibroblasts, or from neurons derived from induced pluripotent stem cells, of a person carrying c.781+1G>A or c.781+1G>T, alongside non-carrier controls, and count reads on the two exon 8 donor junctions, on exon 8 skipping, and on any cryptic junctions.",
+        "outcomes": "An upstream share midway between the control value and 100%, with no new junctions, would show the variant allele makes only the short form. A share unchanged from controls, with lower total expression, would point to a null allele, and new skipping or cryptic junctions would show partial loss."
+      },
+      {
+        "title": "Edit the variant into human cells",
+        "plan": "Introduce c.781+1G>T, and separately c.781+2T>C, by base editing into human stem cells, differentiate them into neurons, and measure junction use, EBF3 protein size and amount, and expression of known EBF3 target genes, compared with unedited cells.",
+        "outcomes": "Normal EBF3 protein levels made almost entirely of the short form, with target genes unchanged, would make these variants poor evidence for the syndrome. A drop in protein or target expression would mean the long form matters or the allele is partly null."
+      },
+      {
+        "title": "Estimate carrier phenotypes directly",
+        "plan": "Compare c.781+1G>T carriers in UK Biobank and All of Us with other carriers of truncating *EBF3* variants and with non-carriers for ataxia, cognitive scores, and neurodevelopmental diagnoses, using variant-level rather than gene-level tests.",
+        "outcomes": "Carriers resembling non-carriers while other truncating carriers show ataxia would support a spared allele. Carriers sharing the ataxia signal would argue that the variant is damaging despite the upstream donor, and too few carriers would leave the question to RNA studies."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could the same check change how other splice variants are read?",
+      "a": "Guidelines already allow an in-frame alternative site to downgrade a canonical splice variant [4][5], and population studies count in-frame alternative splice sites among the reasons predicted loss-of-function variants show low penetrance [22][23]. Usually, no one has measured how much splicing uses the alternative site in the relevant tissues. Ranking canonical sites by how much of their gene's splicing already runs through a nearby in-frame site would flag the cases most likely to be misread."
+    },
+    {
+      "q": "Does the nine-residue segment matter for EBF3 function?",
+      "a": "The segment lies in a linker that AlphaFold models with low confidence, between the DNA-binding domain and the IPT/TIG domain, and a DNA-bound Ebf1 construct without it formed dimers on DNA [17]. A founding disease study called a wild-type *EBF3* clone lacking these residues (among other differences) the most abundant splicing isoform, and that clone was active in its assays [1]. Neither result compares the two forms directly."
+    },
+    {
+      "q": "Why would c.781+1G>T be common in UK Biobank?",
+      "a": "Its UK Biobank frequency is 9.6 times that of other European samples, and 25 of its 26 gnomAD exome alleles come from that cohort. A founder variant within Britain, the healthy-volunteer makeup of the cohort, or a technical artifact specific to its sequencing could each contribute. Checking the variant in other British cohorts and confirming genotypes in carriers would separate these."
+    }
+  ],
+  "prior_art": "The short isoform has been known since the EBF family was cloned. Transcripts of O/E-2 (now EBF3) with and without a nine-residue insertion at this position were described in 1997 [8], and a review noted that the functional consequence of this variation and the expression pattern of the isoforms remained to be elucidated [9]. A founding disease study used a wild-type clone lacking these residues (among other differences), which it called the most abundant splicing isoform, without showing expression data [1]. In-frame alternative sites are a recognized reason to downgrade canonical splice variants in guidelines and tools [4][5][6] and in population studies of loss-of-function variants [24][22][23][25], but none names this donor. We add the measured dominance of the upstream donor across adult and prenatal tissues, its consequence for c.781+1 variants, and related population, model, and structural evidence.",
+  "data": [
+    {
+      "name": "GTEx v8 junction counts (recount3, via Snaptron)",
+      "detail": "Reads on the junctions sharing the EBF3 exon 9 acceptor, the EBF3 exon 8 acceptor, and the WT1 exon 10 acceptor, in every GTEx v8 sample, with donor and tissue from the GTEx sample attributes.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "recount3 human SRA compilation (via Snaptron)",
+      "detail": "The same junctions in all public human sequencing runs in recount3, with study and sample attributes, including the Human Developmental Biology Resource prenatal series (ERP016243).",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        },
+        {
+          "label": "HDBR (E-MTAB-4840)",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-4840"
+        }
+      ]
+    },
+    {
+      "name": "gnomAD v4.1",
+      "detail": "Allele counts, filters, and ancestry groups for EBF3 variants, the c.781+1 and c.781+2 substitutions, and the non-UK Biobank subset, retrieved through the gnomAD API on December 26, 2026.",
+      "links": [
+        {
+          "label": "gnomad.broadinstitute.org",
+          "url": "https://gnomad.broadinstitute.org/"
+        }
+      ]
+    },
+    {
+      "name": "All of Us public data browser",
+      "detail": "Short-read genome allele counts by ancestry for c.781+1G>T and for all variants around the 32 EBF3 MANE splice sites.",
+      "links": [
+        {
+          "label": "databrowser.researchallofus.org",
+          "url": "https://databrowser.researchallofus.org/"
+        }
+      ]
+    },
+    {
+      "name": "Genebass and AZ PheWAS (UK Biobank)",
+      "detail": "Genebass variant QC and pLoF burden results for EBF3 across 3,492 phenotypes; AZ PheWAS gene-level collapsing results and variant-level carrier counts for c.781+1G>T.",
+      "links": [
+        {
+          "label": "genebass.org",
+          "url": "https://genebass.org/"
+        },
+        {
+          "label": "azphewas.com",
+          "url": "https://azphewas.com/"
+        }
+      ]
+    },
+    {
+      "name": "Structures, sequences, and ClinVar",
+      "detail": "AlphaFold DB model AF-Q9H4W6-F1 (version 6), PDB 3MLP, UniProt Q9H4W6, Q07802, and Q07802-2, and the ClinVar record of c.781+1G>A.",
+      "links": [
+        {
+          "label": "alphafold.ebi.ac.uk",
+          "url": "https://alphafold.ebi.ac.uk/entry/Q9H4W6"
+        },
+        {
+          "label": "rcsb.org/structure/3MLP",
+          "url": "https://www.rcsb.org/structure/3MLP"
+        },
+        {
+          "label": "ClinVar 5007669",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5007669/"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/ebf3-upstream-donor.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Chao et al. 2017, American Journal of Human Genetics. “A syndromic neurodevelopmental disorder caused by de novo variants in EBF3.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2016.11.018"
+    },
+    {
+      "n": 2,
+      "text": "Sleven et al. 2017, American Journal of Human Genetics. “De novo mutations in EBF3 cause a neurodevelopmental syndrome.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2016.11.020"
+    },
+    {
+      "n": 3,
+      "text": "Harms et al. 2017, American Journal of Human Genetics. “Mutations in EBF3 disturb transcriptional profiles and cause intellectual disability, ataxia, and facial dysmorphism.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2016.11.012"
+    },
+    {
+      "n": 4,
+      "text": "Abou Tayoun et al. 2018, Human Mutation. “Recommendations for interpreting the loss of function PVS1 ACMG/AMP variant criterion.”",
+      "url": "https://doi.org/10.1002/humu.23626"
+    },
+    {
+      "n": 5,
+      "text": "Walker et al. 2023, American Journal of Human Genetics. “Using the ACMG/AMP framework to capture evidence related to predicted and observed impact on splicing: Recommendations from the ClinGen SVI Splicing Subgroup.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2023.06.002"
+    },
+    {
+      "n": 6,
+      "text": "Dawes et al. 2023, Nature Genetics. “SpliceVault predicts the precise nature of variant-associated mis-splicing.”",
+      "url": "https://doi.org/10.1038/s41588-022-01293-8"
+    },
+    {
+      "n": 7,
+      "text": "ClinVar variation 5007669, NM_001375380.1(EBF3):c.781+1G>A. Record accessed December 27, 2026.",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5007669/"
+    },
+    {
+      "n": 8,
+      "text": "Wang et al. 1997, Journal of Neuroscience. “The characterization of the Olf-1/EBF-like HLH transcription factor family: implications in olfactory gene regulation and neuronal development.”",
+      "url": "https://doi.org/10.1523/JNEUROSCI.17-11-04149.1997"
+    },
+    {
+      "n": 9,
+      "text": "Liberg et al. 2002, Molecular and Cellular Biology. “The EBF/Olf/Collier family of transcription factors: regulators of differentiation in cells originating from all three embryonal germ layers.”",
+      "url": "https://doi.org/10.1128/MCB.22.24.8389-8397.2002"
+    },
+    {
+      "n": 10,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 11,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 12,
+      "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 13,
+      "text": "Lindsay et al. 2016, Frontiers in Neuroanatomy. “HDBR Expression: a unique resource for global and individual gene expression studies during early human brain development.”",
+      "url": "https://doi.org/10.3389/fnana.2016.00086"
+    },
+    {
+      "n": 14,
+      "text": "Barbaux et al. 1997, Nature Genetics. “Donor splice-site mutations in WT1 are responsible for Frasier syndrome.”",
+      "url": "https://doi.org/10.1038/ng1297-467"
+    },
+    {
+      "n": 15,
+      "text": "Jaganathan et al. 2019, Cell. “Predicting splicing from primary sequence with deep learning.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.015"
+    },
+    {
+      "n": 16,
+      "text": "Zeng and Li 2022, Genome Biology. “Predicting RNA splicing from DNA sequence using Pangolin.”",
+      "url": "https://doi.org/10.1186/s13059-022-02664-4"
+    },
+    {
+      "n": 17,
+      "text": "Treiber et al. 2010, Genes & Development. “Structure of an Ebf1:DNA complex reveals unusual DNA recognition and structural homology with Rel proteins.”",
+      "url": "https://doi.org/10.1101/gad.1976610"
+    },
+    {
+      "n": 18,
+      "text": "Varadi et al. 2022, Nucleic Acids Research. “AlphaFold Protein Structure Database: massively expanding the structural coverage of protein-sequence space with high-accuracy models.”",
+      "url": "https://doi.org/10.1093/nar/gkab1061"
+    },
+    {
+      "n": 19,
+      "text": "All of Us Research Program Genomics Investigators 2024, Nature. “Genomic data in the All of Us Research Program.”",
+      "url": "https://doi.org/10.1038/s41586-023-06957-x"
+    },
+    {
+      "n": 20,
+      "text": "Karczewski et al. 2022, Cell Genomics. “Systematic single-variant and gene-based association testing of thousands of phenotypes in 394,841 UK Biobank exomes.”",
+      "url": "https://doi.org/10.1016/j.xgen.2022.100168"
+    },
+    {
+      "n": 21,
+      "text": "Wang et al. 2021, Nature. “Rare variant contribution to human disease in 281,104 UK Biobank exomes.”",
+      "url": "https://doi.org/10.1038/s41586-021-03855-y"
+    },
+    {
+      "n": 22,
+      "text": "Gudmundsson et al. 2025, Nature Communications. “Exploring penetrance of clinically relevant variants in over 800,000 humans from the Genome Aggregation Database.”",
+      "url": "https://doi.org/10.1038/s41467-025-61698-x"
+    },
+    {
+      "n": 23,
+      "text": "Cheng et al. 2027, Genes & Diseases. “Splice rescue of protein-truncating variants is associated with reduced selection pressure and attenuated disease phenotypes.”",
+      "url": "https://doi.org/10.1016/j.gendis.2026.102093"
+    },
+    {
+      "n": 24,
+      "text": "Cummings et al. 2020, Nature. “Transcript expression-aware annotation improves rare variant interpretation.”",
+      "url": "https://doi.org/10.1038/s41586-020-2329-2"
+    },
+    {
+      "n": 25,
+      "text": "Blair et al. 2025, American Journal of Human Genetics. “Residual allelic activity likely underlies the low rates of disease expression for predicted loss-of-function variants in population-scale biobanks.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2025.11.002"
+    }
+  ]
+}

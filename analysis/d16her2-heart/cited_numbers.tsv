@@ -1,0 +1,48 @@
+number	field	source	note
+16	summary; figures[0].caption	identifier	residues encoded by ERBB2 exon 16 (UniProt P04626 residues 633-648; 10_peptides.py exon16_residues_fl)
+2009	summary	[5]	publication year of Mitra et al.
+18	summary	[5]	Mitra et al. 2009 tested a panel of 18 normal human tissues (Methods; Results; main Fig. 1B)
+2016	summary	[4]	publication year of Turpin et al.
+2	summary; prior_art	[4]	lower bound of "2-10% of total ErbB2 transcript" in normal tissues (Turpin et al. 2016, Results and Fig. S1 legend)
+10	summary; prior_art	[4]	upper bound of the same range (Turpin et al. 2016); also "~10% of total HER2 transcripts" in Crosby et al. 2020 [18] (Results)
+9	prior_art; evidence[0].limitations	[3]	Castiglioni et al. 2006: about 9% of HER2 mRNA by quantitative RT-PCR (abstract)
+46	prior_art	[3]	Castiglioni et al. 2006: 46 breast carcinoma samples (abstract)
+14	prior_art	[18]	Crosby et al. 2020: 14 normal tissue specimens (Results; Fig. 1 legend "Normal (n=14)")
+3	prior_art	[18]	HER2 3+ tumours in Crosby et al. 2020 main Fig. 1B (IHC score)
+57	prior_art	[19]	Smith et al. 2020: 57 normal lung samples from TCGA (Results)
+448	prior_art	[19]	Smith et al. 2020: 448 NSCLC cases from TCGA (Results)
+15	summary; figures[0].caption; evidence[0].body; evidence[0].method; evidence[2].body; evidence[2].limitations	identifier	ERBB2 exon number (GENCODE v44 MANE ENST00000269571)
+17	figures[0].caption; evidence[0].body; evidence[2].body	identifier	ERBB2 exon number
+1	evidence[4].body	identifier	EGFR exon number (EGFRvIII joins exon 1 to exon 8)
+8	evidence[4].body	identifier	EGFR exon number
+14	evidence[4].body	identifier	MET exon number
+20	evidence[0].method; evidence[1].limitations	parameter	minimum informative reads per sample and minimum samples per group (common.py MIN_INF, MIN_N)
+2000	evidence[0].method; evidence[3].method	parameter	bootstrap resamples (common.py NBOOT)
+95	figures[0].caption; figures[1].caption; summary; evidence[0].body; evidence[1].body; evidence[3].body	parameter	confidence level of bootstrap intervals
+3	evidence[0].method	identifier	IHC score 3+
+0	evidence[0].method	identifier	IHC score 0
+2	evidence[0].method; evidence[1].method; evidence[3].method; evidence[4].body; evidence[4].method; figures[1].caption	identifier	IHC score 2+; Hardy scale 2; GISTIC2 thresholded call for amplification; minimum variant reads for a positive sample (07_controls.py)
+1	evidence[0].method; evidence[1].method; figures[1].caption	identifier	IHC score 1+; Hardy scale 1
+0	evidence[1].method; figures[1].caption	identifier	Hardy scale 0 (ventilator case)
+3	evidence[1].method; figures[1].caption	identifier	Hardy scale 3 (slow death)
+4	evidence[1].method; figures[1].caption	identifier	Hardy scale 4 (slow death)
+100	evidence[0].body	parameter	minimum informative samples for the tissue ranking (03_shares.py)
+10	evidence[1].limitations; evidence[2].body; evidence[1].method	parameter	read threshold in the sensitivity analysis (03_shares.py); also the minimum informative samples for a Sequence Read Archive group (03_shares.py, min_n=10)
+50	evidence[2].body; figures[0].caption	parameter	read threshold in the sensitivity analysis (03_shares.py)
+30	evidence[2].body; evidence[2].method	parameter	junction k-mer length for the uniqueness search (09_uniqueness.py)
+50	evidence[2].body; evidence[2].method	parameter	junction k-mer length for the uniqueness search (09_uniqueness.py)
+11	evidence[3].body	parameter	number of housekeeping genes (Eisenberg and Levanon 2013 [13]; common.py HOUSEKEEPING)
+90	evidence[3].body; followups[2].a	parameter	percentile of atrial appendage d16HER2 used for overlap (04_abundance.py)
+1	summary; evidence[3].body	parameter	ratio of 1 means equal margins for d16HER2 and total HER2
+3	evidence[3].body; evidence[4].body	parameter	three normal tissues and three normalizations (04_abundance.py)
+20	evidence[4].body	parameter	share threshold of 20% for METex14 calls (07_controls.py)
+30	evidence[4].body	parameter	lower bound of in-frame exon length range in nucleotides (06_baserate.py)
+66	evidence[4].body	parameter	upper bound of in-frame exon length range in nucleotides (06_baserate.py)
+200	evidence[4].method	parameter	minimum pooled inclusion reads per exon in the base rate (06_baserate.py)
+44	evidence[0].data; evidence[4].data; evidence[4].method; data	identifier	GENCODE release number
+23	evidence[3].data; data	identifier	GENCODE release used by the Toil recompute
+8	evidence[0].data; evidence[1].data; evidence[2].data; data	identifier	GTEx release v8
+2	evidence[3].data	identifier	GISTIC2 version
+0.8	terms.levels[].outcomes; figures[1].caption	parameter	threshold: heart d16HER2 share at least 0.8 times the HER2-positive tumour share (the complement of a margin ratio above 1.25)
+1.25	figures[1].caption	parameter	threshold for the d16HER2-to-total margin ratio, 1/0.8
+5	evidence[1].method	parameter	minimum informative samples for a single Sequence Read Archive study row (03_shares.py, min_n=5)

@@ -1,0 +1,29 @@
+number	field	source	note
+464	summary	[7]	Capel et al. 2009 abstract: "464 mostly adipocyte genes involved in metabolism that were downregulated during energy restriction, upregulated during weight stabilization"
+60	summary; followups[1].a; prior_art	[3]	Nygaard et al. 2018 abstract: "the effect of 60 h of fasting"; "KLB was significantly decreased in WAT in response to fasting in both lean and obese subjects"
+12	summary; prior_art	[6]	Fjeldborg et al. 2017 abstract (PubMed 28552744, full abstract read 25 December 2026): measures "at baseline and 12 months after RYGB"; "KLB and FGFR1 were upregulated in AT in relation to obesity, and both were further increased 12 months after RYGB"
+5	summary; evidence[0].body; figures[0].caption	[8]	Yoyo trial design (GEO GSE77962 overall design): 5-week very-low-calorie diet; also 5 years after surgery (GSE199063 time point label) and 5 lipogenic genes on the DiOGenes panel (numbers.json cohorts.GSE60946.lipo_genes)
+12	figures[0].caption; evidence[0].body	[8]	Yoyo trial design: 12-week low-calorie diet; also 12 structural adipocyte genes (common.py STRUCT)
+4	summary; evidence[1].body; evidence[1].limitations	[8]	Yoyo trial design: 4 weeks at stable weight; also 4 structural genes on the DiOGenes panel (numbers.json cohorts.GSE60946.struct_genes)
+4	evidence[0].body	[7]	Prague trial design (Capel et al. 2009 abstract): "an energy restriction phase with a 4-week very-low-calorie diet"
+2	evidence[1].limitations	[7]	Prague trial design: "a weight stabilization period composed of a 2-month low-calorie diet followed by 3-4 months of a weight maintenance diet"
+8	summary; evidence[0].body	[9]	DiOGenes design (GEO GSE60946 sample labels): "After calorie restriction (C2) 8 wk"
+26	summary; evidence[1].body	[9]	DiOGenes design (GEO GSE60946 sample labels): "After weight maintenance (C3) 26 wk"
+3	summary; evidence[0].body	[10]	GSE65540 design: samples before (T0) and 3 months (T3) after surgery
+1	summary; evidence[3].body; figures[1].caption; data[1]	identifier	GSE72158 time point label "1 year"; also FGF receptor 1 (FGFR1), Figure 1
+2	summary; evidence[3].body; figures[1].caption; data[1]	identifier	GSE66921 and GSE199063 time points (2 years); also Figure 2
+5	summary; evidence[3].body; figures[1].caption; data[1]	identifier	GSE199063 time point label "5_year"
+3	evidence[2].method	parameter	minimum mean log2 CPM for a structural gene in GSE65540 (01_bulk.py)
+95	figures; evidence	parameter	confidence level of bootstrap intervals (common.py boot_ci)
+20,000	evidence[0].method	parameter	bootstrap resamples (common.py N_BOOT)
+3	evidence[4].body; evidence[4].method	parameter	three cell groups and three factors of the decomposition (03_decompose.py)
+6	evidence[4].method	parameter	six orders of switching three factors in the Shapley split (03_decompose.py)
+15	terms.levels[0].plan	parameter	proposed smallest number of people in the first proposed study
+20	terms.levels[0].plan	parameter	proposed largest number of people in the first proposed study
+8	terms.levels[0].plan	parameter	proposed shortest active-loss phase (weeks)
+12	terms.levels[0].plan	parameter	proposed longest active-loss phase (weeks)
+3	terms.levels[0].plan	parameter	proposed minimum months at stable weight
+-0.2	terms.levels[0].outcomes	parameter	proposed threshold for a meaningful fall (log2)
+0.2	terms.levels[0].outcomes	parameter	proposed tolerance for recovery to baseline (log2)
+12	summary; prior_art	[4]	Schubel et al. 2019: HELENA trial "12-week intervention phase"; main-text Table 2 (highest vs lowest weight loss quartile, n = 138) lists "KLB Klotho beta -0.49"
+71	summary; prior_art	[5]	Tareen et al. 2018 (Yoyo trial, GSE77962): "The complete network contained 71 genes"; KLB is named in Cluster 3; genes other than 11 listed were "downregulated after weight loss", and after maintenance "many gene expression patterns showing a reversal in trend"

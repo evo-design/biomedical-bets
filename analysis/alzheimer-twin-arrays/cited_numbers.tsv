@@ -1,0 +1,26 @@
+number	field	source	note
+20	summary; figures[0].caption; evidence[2]	parameter	signature size of the primary random-label test (top 20 genes; k = 5 and 50 are sensitivity sizes)
+5	figures[0].caption; evidence[2]	parameter	signature size (k = 5)
+50	figures[0].caption; figures[1].caption; evidence[2]; evidence[3]	parameter	signature size (k = 50); 50 size-matched random training sets
+30	figures[1].caption; evidence[3]	parameter	random 70% training splits per model
+70	figures[1].caption; evidence[3]	parameter	training fraction of the random splits
+500	evidence[3].method	parameter	trees in the random forest
+1	evidence[2].method; evidence[3].method	parameter	inverse regularisation strength C = 1; correlation of 1 for identical arrays
+0.000001	evidence[0].method	parameter	largest absolute difference below which two arrays count as identical
+0.65	evidence[2]; against[1]	parameter	AUC bar used to describe the random-label distribution (share of permutations above 0.65, with_frac_gt_065 in results/permutation_summary.tsv) and as an example of an ordinary pass bar
+0.55	evidence[2].method	parameter	primary random-label test: median AUC with the twins in training must exceed 0.55 (the claim fails at 0.55 or lower)
+0.60	evidence[2].method	parameter	primary random-label test: median AUC without the twins must be no higher than 0.60 (the claim fails above 0.60)
+10	terms.levels[0].outcomes	parameter	kill threshold: at least 10 papers confirmed
+220	terms.levels[0].outcomes	parameter	identity check threshold for the re-test
+24	evidence[0].data; evidence[1].data; data[0]	identifier	download date, 24 December 2026
+25	evidence[1].data; references[1]	identifier	download date 25 December 2026; GEO public date 25 April 2013 (GSE44770)
+11	evidence[0].data; references	identifier	GEO last update date, 11 November 2026 (GSE33000 and GSE44770)
+31	references[0]	identifier	GEO public date of GSE33000, 31 July 2014
+16	followups[1]; references[21]	identifier	GEO last update date of GSE76885, 16 October 2026
+227	evidence[0].body	[1][2]	GEO design notes "227 Samples are reused in GSE44770/GSE33000" (also computed: numbers.json twins)
+227	summary; prior_art	[5]	Wu et al. 2026 abstract: "227 of 230 GSE44770 profiles exactly matched GSE33000 across 38,734 shared probes"
+0.925	evidence[3].limitations	[7]	necroptosis paper's reported GSE44770 AUC (also in paper_models.tsv; found in the paper text by 02_papers.py)
+0.968	evidence[3].limitations	[6]	m7G paper's reported GSE44770 AUC (also in paper_models.tsv; found in the paper text by 02_papers.py)
+2	followups[0].a	[10][17]	papers [10] (GSE44768, GSE44771) and [17] (GSE44768) used other regional series as external data
+2	followups[1].a	[22]	log2 in the GEO header
+−1	followups[1].a	[23]	"Data were multiplied by −1 to convert to Log2 (Cy3/Cy5) ratios" (Taroni et al. 2017, Methods)

@@ -1,0 +1,227 @@
+{
+  "slug": "orcs-decimal-loss",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "CRISPR screens",
+    "Data curation",
+    "Spreadsheet errors"
+  ],
+  "title": "In three BioGRID-ORCS records, nearly every log2 fold change of ±1 or more may have lost its decimal point",
+  "short": "Lost decimal points in ORCS",
+  "card": "Three BioGRID-ORCS CRISPR screen records store fold changes such as −1.7474 as −17474. Gene ranks survive, but meta-analyses that z-score these columns would miss 37–95% of each screen's extreme genes.",
+  "significance": "Three records in BioGRID-ORCS, a public database of published CRISPR screens, appear to hold fold changes a thousand or ten thousand times too large for almost every gene with a strong effect. The decimal point was apparently dropped from values such as −1.7474. The order of genes barely changes, so the original papers' hit lists stand. Any analysis that z-scores, averages, or pools these values across screens, as meta-analyses and machine-learning benchmarks can, would see each column's spread inflated more than two thousandfold and would miss 37% to 95% of the genes a standard cutoff should flag. For one record the authors have already posted a file with the decimals intact, so the database could be repaired from public data, and a simple automated check could catch the pattern.",
+  "summary": "We propose that in three BioGRID-ORCS records, screens 2373, 2139, and 2140 of release 2.0.19, nearly every gene-level log2 fold change of magnitude 1 or more is stored without its decimal point. The error distorts any use of the values as magnitudes but leaves gene ranks almost untouched. BioGRID-ORCS, the CRISPR screen database of the BioGRID project, curates published screens into searchable records that keep the authors' own scores [1]. Record 2373 comes from a knockout screen in neuroblastoma cells [2], and records 2139 and 2140 from melanoma cells exposed to CD8 T cells or natural killer cells [3]. All three report MAGeCK statistics [4]. In record 2373, 136 of 18,051 fold changes are integers between 1,041 and 33,567 in magnitude (*TXN* 33,567, *PRDX6* −17,474), compared with a median of −0.013. The other values stop at 1: 1,139 lie between 0.5 and 1, and only one lies beyond (Fig. 1B). Placing a decimal point after the first digit turns the 136 integers into values from 1.0036 to 3.3567, which continue the intact distribution. A scan of all 2,325 human screens in the release found the same signature in exactly three columns from two papers, adding 108 values in record 2139 and 14 in record 2140.\n\nThe integers are already present in the authors' own tables, which ORCS copied faithfully, and two independent checks confirm the restored values. For record 2373, ORCS links to the spreadsheet of version 3 of the authors' data deposit, the version the paper cites [5]. It stores the same 136 integers as numbers and nearly all other fold changes as text, and it holds one cell as the date January 1, 2024 (Fig. 1A). Version 4 of the deposit, posted on November 11, 2024, replaced the spreadsheet with a text file whose values equal the restored ORCS values for 136 of 136 genes, always differing from the stored ones by a factor of exactly 1,000 or 10,000 (Fig. 1C). For records 2139 and 2140, Table S1 of the paper stores 122 such integers, and ORCS reproduces all 122 exactly. Recomputing each guide's fold change from the means stored beside it matches 55,443 of 55,443 intact values and 99 of 99 integer-stored values once the decimal point is restored, while no integer matches with the point one place to either side (Fig. 1D). One plausible innocent cause is a spreadsheet import that read the point as a digit-group separator, and 1.01 as a date.\n\nThe damage is confined to magnitudes. Ranks are essentially unchanged (Spearman 1.0000 in each record), the records' hit flags come from MAGeCK score and FDR columns that are intact apart from one duplicate row, and a z-score based on the median selects identical genes either way. A standard z-score does not. Each column's standard deviation is inflated 4,287-, 4,105-, and 2,233-fold, so the number of genes with |z| > 3 falls from 201 to 127, from 344 to 100, and from 249 to 13 (Fig. 2). We found no published analysis that used these magnitudes. AssayBench, a benchmark built from ORCS records, includes record 2373 but scores it by FDR [6]. Re-running MAGeCK on the deposited reads of the screen behind record 2373 would test the restored values without any author table. Replacing the three columns with restored values, or record 2373 with the authors' current file, would repair the records.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure showing example rows of the authors' table and the ORCS record, the distribution of fold changes in record 2373 with the out-of-range integers far to the right, and two scatter plots in which the ratio of stored to independently derived values is 1 for intact values and exactly 1,000 or 10,000 for values of 1 or more.",
+      "caption": "The large values in three ORCS records are fold changes of magnitude 1 or more without their decimal point. (A) Four genes of the screen behind record 2373: the value in the authors' current file (version 4 of their data deposit) and the value in ORCS, which matches version 3. In version 3 the *RPS29* cell holds the date January 1, 2024, and ORCS records no value. (B) |log2 fold change| in ORCS 2373 as stored, on a log scale: intact values above 0.0001 (gray, n 17,911), the 136 integers (magenta) and the same 136 with a decimal point after the first digit (blue outline). The dashed line marks 1. (C) ORCS 2373 value divided by the value in the authors' current file, for 14,664 genes matched by symbol with |value| ≥ 0.05, including 134 of the 136 integers (magenta). Intact values sit at 1 and the integers at exactly 1,000 (values written with three decimals) or 10,000 (four decimals). The two gray points off the line, *C10orf67* and *CTRL*, are intact genes whose values differ between the files; a third, *CCDC7*, has a negative ratio and is not drawn. (D) The same ratio for guides in Table S1 of the paper behind records 2139 and 2140: stored fold change divided by the fold change recomputed from the stored control and treatment means, for 55,541 guides with both means stored as text and |recomputed value| ≥ 0.05. Text-stored values sit at 1 and the 99 values stored as numbers at 1,000 or 10,000.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure showing z-scores of all genes in record 2373 computed from stored and restored values, counts of genes with absolute z above 3 in the three records, column standard deviations stored and restored, and the ranks of the affected genes stored against restored.",
+      "caption": "Ranks survive the lost decimal points, but magnitudes do not. (A) z-scores of the 18,051 genes in ORCS 2373 against their restored fold change, computed from the restored column (blue) or from the stored column (magenta); stored z-scores beyond ±12 are drawn at the edge (triangles). The shaded band is |z| ≤ 3. As stored, intact genes collapse near 0, and *WDR82* (−2.546, stored as −2546) falls inside the band. (B) Genes with |z| > 3 in each record, restored and stored: 201 and 127 (2373), 344 and 100 (2139), 249 and 13 (2140). (C) Population standard deviation of each column, stored (magenta) and restored (blue): 1,261.5 against 0.294, 926.2 against 0.226, and 335.6 against 0.150. (D) Rank within direction (1, most extreme) of the 136 affected genes in ORCS 2373, stored against restored. Gray, values with five digits (n 127); magenta, values with four digits, written with three decimals (n 9). The dashed line is identity.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In record 2373, the 136 out-of-range fold changes are the screen's values of 1 or more with the decimal point removed.",
+      "body": "Record 2373 of BioGRID-ORCS release 2.0.19 holds a genome-wide knockout screen in neuroblastoma cells lacking selenocysteine lyase, grown with L-selenocystine [2]. Its second score column is the log2 fold change. Of 18,051 values, 136 (0.75%) are integers between 1,041 and 33,567 in magnitude, such as *TXN* 33,567, *SMU1* −32,956, and *PRDX6* −17,474, compared with a column median of −0.013. The intact values stop at 1. There are 1,139 between 0.5 and 1 and only one beyond, *RNPC3*, written with two decimals as −1.44. Of the 136 integers, 127 have five digits and 9 have four, and 120 begin with the digit 1, as expected for values just above 1. Placing a decimal point after the first digit gives 1.0036 to 3.3567 in magnitude. The signs agree with MAGeCK's own statistics. The 110 negative values have a median negative score of 0.023 and the 26 positive ones 0.927 (one-sided Mann–Whitney p = 1.3 × 10⁻¹⁵).",
+      "limitations": "The restoration puts one digit before the point, so a true value of 10 or more would be restored wrongly. The largest intact value in the three records is 1.44 in magnitude. The pattern alone does not establish the cause, which the comparisons with the authors' files test.",
+      "data": "BioGRID-ORCS release 2.0.19, screen 2373 and the screen index",
+      "method": "Values were read as written in the file. A value counted as having lost its decimal point if it was integer-valued with magnitude 1,000 or more; its restored value is the sign times its digits divided by 10 raised to the number of digits minus one. The sign check compares MAGeCK negative scores between the negative and positive affected genes."
+    },
+    {
+      "heading": "The authors' current file for screen 2373 holds exactly the restored values.",
+      "body": "The ORCS record links to the authors' spreadsheet, which is byte for byte the file in version 3 of their Mendeley Data deposit, the version the paper cites [5]. In it, the 136 out-of-range fold changes are stored as numbers, 17,914 others as text, and the *RPS29* cell as a date. ORCS copied the spreadsheet faithfully. All 134 integers whose gene symbols match carry identical values, and 99.98% of 17,339 other matched genes agree within 0.001. On November 11, 2024, version 4 of the deposit replaced the spreadsheet with a text file. Its fold changes never exceed 3.3567 in magnitude, its *RPS29* value is 1.01, and its values equal the restored ORCS values for 136 of 136 genes, two of them matched through a former symbol (Fig. 1C).\n\nThe same table explains a duplicate *PTEN* entry in record 2373. A row labeled \"Dec\" carries impossible values, including a MAGeCK negative score of 87,088 in version 3 and 8.7088 in version 4, where such scores lie between 0 and 1. ORCS appears to have matched it to *PTEN*, one of whose aliases is DEC. That match would explain a second *PTEN* row with an FDR of 1.0, a fold change of 0.0, and a score of 87,088 beside the genuine row (FDR 0.9367, fold change −0.21611).",
+      "limitations": "Version 4 carries no change log, so whether it was made to correct these values is not documented. Three intact genes (*C10orf67*, *CCDC7*, and *CTRL*) differ between ORCS and the authors' file, probably through symbol matching. They were not examined further.",
+      "data": "Source file linked from ORCS record 2373; Mendeley Data dhcf8jbhd4, versions 3 and 4 (file lists with SHA-256 checksums and the version 4 archive)",
+      "method": "Files were matched by gene symbol (first occurrence), with former symbols from the ORCS alias list where the official symbol was absent. Cell types were read with openpyxl. The SHA-256 checksums of the ORCS-linked file and of the version 4 text file were compared with those listed by the deposit."
+    },
+    {
+      "heading": "In the second paper's Table S1, fold changes recomputed from the authors' own means confirm the restored values.",
+      "body": "Records 2139 and 2140 come from a genome-wide knockout screen in D10 melanoma cells challenged with CD8 T cells or natural killer cells, whose MAGeCK results were published only as Table S1 [3]. Its two gene sheets store nearly all fold changes below 1 as text and 108 and 14 values as integers without a decimal point, such as *RNF31* −10411 and −12214 and *JAK1* 28122. ORCS reproduces all 122 of these integers exactly, 13 of them under renamed symbols such as *RACK1* for *GNB2L1* or *MIR5096* for hsa-mir-5096. The copy of the table that ORCS links is identical to the journal's in all 2,409,925 cells.\n\nThe guide sheets list each guide's control and treatment means beside its fold change. Where both means are stored as text, recomputing each guide's fold change as log2((treatment mean + 1)/(control mean + 1)) reproduces 55,443 of 55,443 text-stored values within rounding and 99 of 99 integer-stored values once the decimal point is restored. Moving the point one place either way matches none. At the gene level, the median of a gene's guide values equals its gene value for 1,687 of 1,698 text-stored genes with at least two guides, all of them listed (the mean does so for 146), and for 69 of 70 integer-stored genes after restoration.",
+      "limitations": "The means in the guide sheets show the same damage, so only guides with both means intact could be tested. Each guide sheet lists 65,535 guides below its header, filling the 65,536 rows of an Excel 97 worksheet, compared with 116,993 and 117,019 guides counted in the gene sheets. The paper lists no deposited screen reads or counts. Twelve other cells stored as numbers appear in ORCS rounded to two decimals, for example *NCOA4* −0.99507 as −1.0.",
+      "data": "Zhang et al. 2022 Table S1 (mmc2.xls) from the journal and the copy linked from ORCS; BioGRID-ORCS 2.0.19 records 2139 and 2140",
+      "method": "A recomputed guide value matched when it differed from the stored one by no more than the rounding of the stored fold change plus the rounding of the two means carried through the log ratio; this tolerance is exploratory, and the decimal-shift controls matched no guide under it or under a stricter tolerance that ignores the rounding of the means. Gene-level values were compared within the stored rounding plus 0.0001. Cells were read with xlrd 2.0.1. Table S1 genes were matched to ORCS by official symbol, then through the ORCS alias list, then, for microRNA IDs such as hsa-mir-5096, by the HGNC symbol (*MIR5096*)."
+    },
+    {
+      "heading": "Among all 2,325 human screens in the current release, only these three columns carry the signature.",
+      "body": "We scanned every score column of the 2,325 human screen files in release 2.0.19 (5,566 columns) for at least three integer values of 1,000 or more with 4 to 6 digits, in a column whose other values are mostly written with three or more decimals, include at least ten such values between 0.5 and 1, and never reach 1 with three or more decimals. Exactly three columns qualify: the fold-change columns of records 2373 (136 values), 2139 (108) and 2140 (14), from two papers. A looser rule, at least three such integers in a column with median magnitude below 5 whose other values are mostly written with three or more decimals, finds the same three. The 30 other columns that contain integers of 1,000 or more do not fit the pattern. In all but one of them no value below 100 is written with three or more decimals, and most are labeled as ranks or read counts. The exception is the score column of record 2373, whose one large integer comes from the \"Dec\" row described above. On December 28, 2026, the latest release listed was still 2.0.19, its human archive was byte for byte the copy analyzed, and the live pages of the three records showed release 2.0.19 and no correction note.",
+      "limitations": "The signature was designed for this pattern, so decimal loss in columns where values of 1 or more are common would be missed, and other repositories were not checked. The release and the record pages were checked only on December 28, 2026.",
+      "data": "BioGRID-ORCS release 2.0.19 human archive (2,325 screens and the index); the Latest-Release listing, current human archive, and record pages checked December 28, 2026",
+      "method": "Values were classified as written in the files (integer-valued or not, number of decimals). The release check compared the SHA-256 checksum of the current human archive with that of the analyzed copy; the saved record pages were searched for the word stems correct, errat, and retract."
+    },
+    {
+      "heading": "Ranks and hit calls survive, but z-scores computed from the stored columns lose 37% to 95% of their extreme genes.",
+      "body": "Stored and restored values have a Spearman correlation of 1.0000 in each record. The 20 most negative and 20 most positive genes overlap in 19 and 18 of 20 in record 2373 (18 and 20 in 2139, 20 and 20 in 2140), and a cutoff of |fold change| ≥ 1 selects the same 137, 111, and 14 genes. The records' hit flags rest on MAGeCK score and FDR columns, which are intact apart from the duplicate *PTEN* row, and a z-score built on the median and the median absolute deviation selects the same 369, 763, and 469 genes either way.\n\nA standard z-score does not. The column standard deviation is 1,261.5 as stored, compared with 0.294 restored, in record 2373 (4,287-fold), and 4,105- and 2,233-fold larger in records 2139 and 2140. Genes with |z| > 3 therefore fall from 201 to 127, from 344 to 100, and from 249 to 13, a loss of 37%, 71%, and 95% (Fig. 2A, B). Of the 554 genes lost, 536 have intact values, nearly all between the smallest restored value that passes the cutoff (|fold change| of 0.86, 0.64, and 0.44) and 1. The other 18 are values written with three decimals that became four-digit integers, among them *WDR82* (−2.546), the fifth most depleted gene in record 2373, which ranks 106th as stored (Fig. 2D). AssayBench includes record 2373 but scores it by FDR, which equals the ORCS FDR for 99.98% of 17,228 genes; it gives *PTEN* the mean of the two *PTEN* rows, 0.96835 [6]. Records 2139 and 2140 are not in it.",
+      "limitations": "We found no published analysis that used these magnitudes, so the harm is shown on the records themselves. No downstream result is known to be affected. One study that used ORCS fold changes as effect sizes drew on an earlier release, 1.1.16 of May 2024, and its published screen list includes none of these three records [7].",
+      "data": "BioGRID-ORCS 2.0.19 records 2373, 2139, and 2140; AssayBench biogrid subset (Hugging Face Genentech/assaybench, commit fa2ed41)",
+      "method": "Population standard deviations; z = (value − mean)/SD within each column; the median-based z uses 1.4826 times the median absolute deviation. Ranks within direction count from the most extreme value of the same sign. AssayBench entries were selected by screen identifier through the Hugging Face datasets server."
+    }
+  ],
+  "against": [
+    {
+      "heading": "No published analysis is known to have used these magnitudes, so the harm may remain hypothetical.",
+      "body": "Ranks are unchanged (Spearman 1.0000 in each record), the hit flags rest on intact MAGeCK score and FDR columns, and a z-score built on the median selects the same genes either way. The one benchmark found to include record 2373 scores it by FDR [6], and the one study known to use ORCS fold changes as effect sizes drew on an earlier release whose screen list includes none of the three records [7]. The damage is real in the files, but only mean-based scaling of raw magnitudes exposes it, and no such use has yet been found."
+    },
+    {
+      "heading": "For the two melanoma records, the confirmation rests on a truncated author table and no deposited reads.",
+      "body": "The paper behind records 2139 and 2140 published its MAGeCK results only as a spreadsheet, and its guide sheets stop at 65,535 rows, compared with 116,993 and 117,019 guides counted in the gene sheets. Because the guide means show the same damage, restored values could be checked only on guides with both means intact, 99 of them. The restoration is very likely right, but these records cannot be rebuilt from reads, and other damage in the missing rows would go unseen."
+    },
+    {
+      "heading": "The scan was built for this one pattern, so the count of three affected records is only a lower bound.",
+      "body": "The search required large integers in a column whose other values never reach 1 with three or more decimals. Decimal loss in columns where values of 1 or more are common would be missed, and other repositories were not checked. The three records are the cases this rule can find and do not show that the rest of the database is clean. The release and record pages were also checked only on December 28, 2026."
+    },
+    {
+      "heading": "Restoring the decimal points alone would not make the records match the authors' data.",
+      "body": "Twelve other cells in the melanoma table appear in ORCS rounded to two decimals, for example *NCOA4* −0.99507 as −1.0. Record 2373 also carries a duplicate *PTEN* row with impossible values, a missing *RPS29* value where the authors' earlier file held a date, and three intact genes that differ from the authors' file, probably through symbol matching. A repair would need the authors' current file for record 2373 and a cell-by-cell check of the melanoma table, not only an automated fix of the integers."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Recompute fold changes from reads",
+        "plan": "Re-run MAGeCK on the deposited sequencing reads of the screen behind record 2373 (SRA PRJNA1170571) and compute gene-level log2 fold changes for the 136 affected genes without using any author table, with a random set of intact genes as a check on the pipeline settings.",
+        "outcomes": "If at least 90% of recomputed values lie within 0.1 of the restored ones (*TXN* 3.3567, *PRDX6* −1.7474) and none exceeds 10 in magnitude, the integers are fold changes that dropped their decimal point. Agreement only in sign and rank would point to differences in pipeline settings, and values in the hundreds or thousands would mean the integers are something else."
+      },
+      {
+        "title": "Confirm the other records and repair",
+        "plan": "Ask the authors behind records 2139 and 2140, which have no deposited screen reads, for their original MAGeCK output and compare it with the restored values. Share all three restorations with the BioGRID-ORCS curators, and rerun a cross-screen analysis that z-scores or pools fold changes with stored and with restored values to measure how much its result moves.",
+        "outcomes": "Original output that matches the restored values would confirm the repair for all three records and allow a corrected release. Matches in some genes but not others would point to further damage in the source spreadsheets, such as the rounding seen in twelve cells. A cross-screen result that shifts once the three columns are repaired would show the practical size of the harm."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Would a check at curation have caught these records?",
+      "a": "The scan's rule, at least three integers of 1,000 or more in a column whose other values are mostly written with three or more decimals, flags these three columns and no other among 5,566. A second rule, that MAGeCK scores, p-values, and FDRs lie between 0 and 1, would have flagged the \"Dec\" row with its score of 87,088. Upstream, importing every cell of a results table as text, so that spreadsheet software cannot reinterpret it, would keep values such as 1.01 and −1.7474 intact."
+    },
+    {
+      "q": "How should cross-screen analyses scale fold changes?",
+      "a": "Ranks and z-scores built on the median and the median absolute deviation were unaffected here, whereas z-scores built on the mean and standard deviation lost 37–95% of the extreme genes. Analyses that pool magnitudes across many screens could check each column for values far outside the range that read counts allow before scaling."
+    },
+    {
+      "q": "Are other BioGRID-ORCS records affected by errors in their source tables?",
+      "a": "The scan finds no other decimal loss among 2,325 human screens, but it tests one pattern only. Two records of an oxygen screen in release 2.0.19 appear to hold each other's results, a different discrepancy that is the subject of [a separate bet on this site](https://bets.evodesign.org/bets/orcs-oxygen-swap/). Comparing each record with the source file it links, as done here, would measure how often records and sources disagree."
+    }
+  ],
+  "prior_art": "Spreadsheet damage to genomic data is well documented, mainly as gene symbols converted to dates or floating-point numbers, which has reached curated databases [8] and is common in published supplementary files [9][10]. A 2026 assessment of CRISPR screen repositories noted that BioGRID-ORCS holds screens with \"very different scoring metrics\" stored \"without any additional processing\" and excluded its Log2FC and MAGeCK screens because of their score distributions, without naming these records or decimal loss [11]. We found no report of lost decimal points in these three records or in the two source tables, nor of the duplicate *PTEN* row. We add the error itself, its confirmation against the authors' current file and their own guide-level means, and its consequence for any reuse of the magnitudes.",
+  "data": [
+    {
+      "name": "BioGRID-ORCS release 2.0.19",
+      "detail": "Records 2373, 2139, and 2140 and all 2,325 human screen files with the index, from the human bulk archive; the Latest-Release listing, current human archive, and record pages checked December 28, 2026.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org/Screen/2373",
+          "url": "https://orcs.thebiogrid.org/Screen/2373"
+        },
+        {
+          "label": "orcs.thebiogrid.org/Screen/2139",
+          "url": "https://orcs.thebiogrid.org/Screen/2139"
+        },
+        {
+          "label": "Release archive",
+          "url": "https://downloads.thebiogrid.org/BioGRID-ORCS/Release-Archive/"
+        }
+      ]
+    },
+    {
+      "name": "Chen et al. 2024, data deposit",
+      "detail": "Mendeley Data dhcf8jbhd4: version 3, whose spreadsheet record 2373 links, and version 4, whose text file replaced it on November 11, 2024.",
+      "links": [
+        {
+          "label": "data.mendeley.com/datasets/dhcf8jbhd4",
+          "url": "https://data.mendeley.com/datasets/dhcf8jbhd4"
+        }
+      ]
+    },
+    {
+      "name": "Zhang et al. 2022, Table S1",
+      "detail": "MAGeCK gene and guide summaries for the CD8 T cell and natural killer cell arms (mmc2.xls), from the journal and from the copy linked by records 2139 and 2140.",
+      "links": [
+        {
+          "label": "Journal supplement",
+          "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2666379122001872-mmc2.xls"
+        },
+        {
+          "label": "Copy linked from ORCS",
+          "url": "https://orcs.thebiogrid.org/uploads/processed/65c3b3ce9a626/mmc2%20(2).xls"
+        }
+      ]
+    },
+    {
+      "name": "AssayBench",
+      "detail": "The biogrid subset, Hugging Face commit fa2ed41; entries for screens 2373, 2139, and 2140.",
+      "links": [
+        {
+          "label": "huggingface.co/datasets/Genentech/assaybench",
+          "url": "https://huggingface.co/datasets/Genentech/assaybench"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Oughtred et al. 2021, Protein Science. “The BioGRID database: a comprehensive biomedical resource of curated protein, genetic, and chemical interactions.”",
+      "url": "https://doi.org/10.1002/pro.3978"
+    },
+    {
+      "n": 2,
+      "text": "Chen et al. 2024, Molecular Cell. “PRDX6 contributes to selenocysteine metabolism and ferroptosis resistance.”",
+      "url": "https://doi.org/10.1016/j.molcel.2024.10.027"
+    },
+    {
+      "n": 3,
+      "text": "Zhang et al. 2022, Cell Reports Medicine. “RNF31 inhibition sensitizes tumors to bystander killing by innate and adaptive immune cells.”",
+      "url": "https://doi.org/10.1016/j.xcrm.2022.100655"
+    },
+    {
+      "n": 4,
+      "text": "Li et al. 2014, Genome Biology. “MAGeCK enables robust identification of essential genes from genome-scale CRISPR/Cas9 knockout screens.”",
+      "url": "https://doi.org/10.1186/s13059-014-0554-4"
+    },
+    {
+      "n": 5,
+      "text": "Chen et al. 2024, Mendeley Data. “Chen_et_al_Molecular_Cell,” dataset dhcf8jbhd4, versions 3 and 4.",
+      "url": "https://data.mendeley.com/datasets/dhcf8jbhd4"
+    },
+    {
+      "n": 6,
+      "text": "De Brouwer et al. 2026, arXiv:2605.10876. “AssayBench: an assay-level virtual cell benchmark for LLMs and agents.”",
+      "url": "https://arxiv.org/abs/2605.10876"
+    },
+    {
+      "n": 7,
+      "text": "Howe et al. 2025, Nature Communications. “Evaluating transportability of in vitro cellular models to in vivo human phenotypes using gene perturbation data.”",
+      "url": "https://doi.org/10.1038/s41467-025-67199-1"
+    },
+    {
+      "n": 8,
+      "text": "Zeeberg et al. 2004, BMC Bioinformatics. “Mistaken identifiers: gene name errors can be introduced inadvertently when using Excel in bioinformatics.”",
+      "url": "https://doi.org/10.1186/1471-2105-5-80"
+    },
+    {
+      "n": 9,
+      "text": "Ziemann, Eren and El-Osta 2016, Genome Biology. “Gene name errors are widespread in the scientific literature.”",
+      "url": "https://doi.org/10.1186/s13059-016-1044-7"
+    },
+    {
+      "n": 10,
+      "text": "Abeysooriya et al. 2021, PLoS Computational Biology. “Gene name errors: lessons not learned.”",
+      "url": "https://doi.org/10.1371/journal.pcbi.1008984"
+    },
+    {
+      "n": 11,
+      "text": "Gumbis and Russo 2026, International Journal of Molecular Sciences. “A systematic multi-repository assessment of reproducibility in cancer CRISPR knockout screens.”",
+      "url": "https://doi.org/10.3390/ijms272310581"
+    }
+  ],
+  "sketch": "sketches/orcs-decimal-loss.svg"
+}

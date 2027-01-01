@@ -1,0 +1,269 @@
+{
+ "slug": "loh-allele-sensor",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Oncology",
+ "modality": "Gene therapy",
+ "topics": [
+  "Loss of heterozygosity",
+  "RNA sensors",
+  "Allele-specific expression"
+ ],
+ "title": "An allele-subtracting RNA sensor may flag LOH cells, but mouse cell data suggest few genes are quiet enough",
+ "short": "Allele-subtracting LOH sensor",
+ "card": "In mouse cells, only 14 of 259 genes, mostly ribosomal, kept both parental copies balanced over 6 h. An untested sensor flagging cancer cells that lost one copy would need such genes.",
+ "significance": "A gene therapy that compares the RNA of a gene's two parental copies could switch on only in tumor cells that have lost one copy of a chromosome arm, but few genes may keep their two copies even enough in normal cells for this to work. Cell therapies in development read such losses from proteins on the cell surface instead. In public single-cell data from mouse cells, about one in twenty highly expressed genes that are balanced between alleles in people stayed even enough when averaged over six hours, most of them ribosomal-protein genes, and about one in five over a day. If human cells behave the same way, such a sensor should read ribosomal-protein transcripts. If they are noisier, the idea fails before any sensor is built.",
+ "summary": "We propose that an intracellular sensor that subtracts the RNA of one allele from that of the other could switch a payload on only in tumor cells with loss of heterozygosity (LOH). We also propose that few genes keep their two alleles balanced enough in normal cells, so such a sensor would have to read ribosomal-protein or similarly abundant transcripts. Many carcinomas lose one copy of a chromosome arm and keep a single allele at every heterozygous single nucleotide polymorphism (SNP) on it. LOH is targeted today at the cell surface, by T cells that carry an activating receptor for the allele of the human leukocyte antigen (HLA) that a tumor keeps and an inhibitory receptor for the allele it lost, a design called NASCAR [1]. A related activator-blocker system, Tmod, is being developed for patients [2].\n\nRNA sensors that recruit the cell's RNA-editing enzyme ADAR switch on translation when they pair with a chosen RNA [3][4], and some tell alleles apart: one design, DART VADAR, detected SNPs [5], and a hairpin sensor detected a heterozygous *NRAS* variant at up to 87-fold activation in cells given extra ADAR2 [6]. Two arms, one per allele of a heterozygous SNP, could make an activator and an inhibitor that neutralize each other by sequestration [7]. The payload would then follow the excess of one allele over the other, and in a cell that expresses both alleles equally the two signals would cancel whatever the sensor dose (Fig. 1A). The device has not been built. Its first requirement is that in normal heterozygous cells one allele rarely exceeds the other by more than 2:1, or those cells too would switch on.\n\nWe tested that requirement in public allele-resolved single-cell counts from 682 hybrid mouse fibroblasts [8]. Among genes that are highly expressed across human tissues and show no strong allelic imbalance in people [9], 259 could be evaluated, 22 of them ribosomal-protein genes. For each gene we fitted the spread of the true allele ratio across cells. We call a gene quiet if at most 1% of cells lie beyond 2:1 around the gene's typical ratio. In a snapshot, 26 genes were quiet, and adding the noise expected from the finite number of RNA molecules in a human cell left 9, all ribosomal-protein genes. A sensor that integrates over hours would smooth both kinds of noise, so the count depends on an integration time that is not known. Averaged over 6 h, 14 genes qualified (5.4%), 10 of them ribosomal-protein genes and only 4 of the 237 others. Averaged over 24 h, 56 did (Fig. 1B,C). Every gene that qualified at 6 h is expressed at 401 transcripts per million (TPM) or more in its tenth-highest human tissue, compared with a median of 90.4 TPM for the candidates.\n\nRaw ratios in deeply sequenced cells, which need no model, rank the genes the same way (a median of 1.0% of cells beyond 2:1 for the 14 genes, 6.3% for 73 others). For these 14 genes, however, the raw ratios show tails about 16 times larger than the fit, so the count may be optimistic (Fig. 1D). The error could also run the other way. Thirty candidates are far more variable than the rest, and 21 of them look monoallelic in most deeply sequenced cells, with the allele chosen independently for each gene. Transcriptional bursting explains this poorly at their depths, and if the cause is technical, the count is a lower bound. The quiet genes were quiet again in fibroblasts sequenced with the same protocol (11 of 14), but not in two older, shallower datasets (1 of 5 and 2 of 7 that could be evaluated) [10] (Fig. 2A). The 6 h count ranged from 11 to 22 genes across assumed mRNA contents and lifetimes (Fig. 2B), and it assumes that allelic fluctuations are transient.\n\nPublished data narrow the premise without testing it. In the largest human study we found, of 203 fibroblasts sequenced without molecular barcodes, 76.4% of heterozygous variants looked monoallelic in single cells, and genes expressing both alleles were enriched among highly expressed genes [11]. In clonal mouse fibroblasts and human T cells, persistent monoallelic expression affects under 1% of genes, mostly weakly expressed ones [12], but more than 100 autosomal loci in human cells carry stable allele choices [13]. The genes quiet at 6 h lie on 11 chromosome arms, among them 17p and 3p, which are lost in 35.4% and 26.1% of tumors in The Cancer Genome Atlas (TCGA) [14] (Fig. 2D). If the claim holds, an LOH sensor of this kind is feasible only in a narrow form: it should read ribosomal-protein or similarly abundant transcripts and integrate over hours. Measuring per-cell allele ratios of such genes in a near-diploid human cell line would show whether the premise survives in human cells.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Four-panel figure: a schematic of a two-arm RNA sensor that subtracts one allele from the other; a scatter of the fraction of cells beyond a 2:1 allele ratio against human expression for 259 genes; bar counts of quiet genes under four estimates; and fitted and observed tails for quiet and other genes, colored by whether they encode ribosomal proteins.",
+   "caption": "Few genes keep their allele ratio within 2:1 in nearly every cell, and most of those that do are ribosomal-protein genes. (A) The proposed sensor, untested (dashed outlines). One arm reads allele A of a heterozygous SNP and makes an activator (+); the other reads allele B and makes an inhibitor (−) that sequesters it, so the payload follows the excess of A over B. A normal cell expresses both alleles; a tumor cell that lost the copy carrying allele B expresses only A. (B) For each of 259 candidate genes in 682 F1 hybrid mouse fibroblasts, the fitted fraction of cells beyond 2:1 after averaging over 6 h, against human expression (TPM in the gene's tenth-highest GTEx tissue). Magenta, the 22 ribosomal-protein genes. Values below 0.0001% are drawn at 0.0001%. Dashed lines, 1% of cells and 400 TPM. (C) Number of quiet genes (at most 1% of cells beyond 2:1) under four estimates: the fitted snapshot, the snapshot with the noise from the finite number of RNA molecules in a human cell holding 2 × 10⁵ mRNAs, and averages over 6 h and 24 h. (D) Fraction of cells beyond 2:1 in a snapshot for the 14 genes quiet at 6 h, from the fit and as observed in cells with at least 100 allele-informative unique molecular identifiers (UMIs, each a counted RNA molecule), and as observed for the 73 other candidates with at least 30 such cells; colors as in (B). Bars, medians (0.063%, 1.0%, and 6.3%). Observed ratios are centered on each gene's median, cells with no UMIs from one allele count as beyond 2:1, and values below 0.001% are drawn at 0.001%. This check is exploratory.",
+   "after": 3
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Four-panel figure: replication of the quiet genes in three other mouse datasets; the 6 h and 24 h counts under different assumptions; fitted tails for simulated genes and imprinted genes; and the share of TCGA tumors that lose each chromosome arm, colored by whether a quiet gene lies on it.",
+   "caption": "The quiet genes replicate with the same protocol, the counts depend on assumptions about mRNA, the fit passes its controls, and the quiet genes cover 11 chromosome arms. (A) Share of the 14 genes quiet at 6 h that are quiet again in other datasets, among those that could be evaluated there: female fibroblasts (224 cells) and male embryonic stem cells (94 cells) sequenced with an earlier protocol, and control-siRNA fibroblasts (263 cells) sequenced with the same protocol. Black lines, the share of all candidates in each dataset that are quiet (2 of 101, 2 of 82, and 12 of 229). (B) Number of quiet genes at 6 h (blue) and 24 h (violet) for 1, 2, and 5 × 10⁵ mRNAs per human cell, without burst kinetics, and with a fixed mRNA half-life of 9 or 13 h in place of the measured ones. (C) Fitted fraction of cells beyond 2:1 for each candidate's own per-cell depths simulated with binomial sampling only (gray) and with planted true tails of 0.5% and 2% (blue; black dashed lines mark the planted values), as well as for 8 imprinted genes in the main dataset, scored around a 1:1 ratio (green). Gray dashed line, 1%. The simulations are exploratory. (D) Share of TCGA tumors with arm-level copy loss (calls of Taylor et al. 2018 for 10,522 tumors; each share is over the tumors with a call for that arm) for each chromosome arm, by whether the arm carries a gene quiet at 6 h (dark blue), only at 24 h (light blue), or none (gray); this comparison is exploratory.",
+   "after": 4
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Only 14 of 259 highly expressed, balanced genes keep at most 1% of cells beyond 2:1 when averaged over 6 h, and 10 of them are ribosomal-protein genes.",
+   "body": "Candidates were mouse genes with a one-to-one human ortholog that reach at least 50 TPM in at least 10 of 28 human tissues (1,605 genes) [15]. We kept those whose lead eQTL changes allelic expression by at most 1.3-fold in every tissue (of 49) in which they are eGenes [9], leaving 358 genes. Of these, 259 were autosomal, not imprinted, and sampled deeply enough in the 682 fibroblasts, F1 hybrids of C57BL/6J (C57) and CAST/EiJ (CAST) mice [8]. The fit removes binomial sampling, so it describes the spread of each cell's true allele fraction. The median standard deviation of the fitted log odds was 0.624. The four estimates gave 26, 9, 14, and 56 quiet genes (Fig. 1C). The 6 h count falls short of the 20 genes taken here as the minimum for a broad design space, and the 24 h count is far above the 5 below which the premise would fail outright. Of the 30 candidates expressed at 400 TPM or more, 14 were quiet at 6 h, and no candidate below 401 TPM was. Without the human balance filter, 58 of 997 highly expressed genes were quiet at 6 h, 44 of them genes with a stronger common eQTL.",
+   "limitations": "All data come from one laboratory, one mouse cross, and cultured cells. The 6 h and 24 h estimates assume that every allele-specific fluctuation is transient, which snapshot data cannot show. They also rest on an assumed mRNA content and on mouse half-lives (median 4.85 h). None of the 14 genes that qualify at 6 h has published burst kinetics for both alleles (12 have none), so their averaged estimates use the fast-switching share g/(1 + g), which is optimistic if these genes burst slowly. Dropping burst kinetics for all genes left the 6 h count at 14.",
+   "data": "Johnsson et al. 2022 Smart-seq3 allele-split UMI tables (682 fibroblasts) and actinomycin D half-lives [8], and burst kinetics of the same cells from Larsson et al. 2021 [16]; HPA v26 GTEx tissue TPM; GTEx v8 eGenes; MGI orthologs; HGNC.",
+   "method": "Maximum-likelihood beta-binomial fit per gene over cells with at least one allele-informative UMI; the snapshot tail is the fitted Beta mass beyond 2:1 around its median. Molecule noise adds a variance of 4/N to the log ratio, with N = 0.2 × TPM molecules (2 × 10⁵ mRNAs per cell). Averaging through a first-order filter of 6 h or 24 h keeps a share of the transcriptional variance given by the telegraph model (or g/(1 + g) for an allele without published burst kinetics, as in 57 of the 259 genes) and a share g/(1 + g) of the molecule noise, where g is the mRNA lifetime divided by the filter time."
+  },
+  {
+   "heading": "Raw allele ratios in deeply sequenced cells rank the genes the same way as the fit but show larger tails for the quiet genes.",
+   "body": "In cells with at least 100 allele-informative UMIs of a gene, the 14 quiet genes had 0.29% to 1.91% of cells beyond 2:1 (median 1.0%; 7 of 14 at or below 1%), compared with a median of 6.3% for the 73 other candidates with at least 30 such cells (one-sided Mann-Whitney P = 1.1 × 10⁻⁷). Across these 87 genes the raw fraction correlated with the 6 h estimate (Spearman 0.87). Binomial sampling at the same depths predicts at most 0.02% for any quiet gene, so the raw tails reflect extra variation, biological or technical. For the same 14 genes the fitted snapshot tails have a median of 0.063%, about 16 times smaller than observed (Fig. 1D). Across all 125,814 cell-gene pairs with at least 20 UMIs, by contrast, the fit predicted 37,625 cells beyond 2:1, compared with 34,229 observed and 8,564 predicted by binomial sampling alone. The model is thus slightly conservative overall but optimistic for the quietest genes.",
+   "limitations": "This check is exploratory. A snapshot cannot tell transient tail cells, which averaging would remove, from persistent or technical ones, and counting cells with no UMIs from one allele as beyond 2:1 is a conservative choice.",
+   "data": "Johnsson et al. 2022 allele-split UMI tables (682 fibroblasts).",
+   "method": "Observed log2 ratio of C57 to CAST UMIs per cell, centered on the gene's median; cells with zero UMIs from one allele counted as beyond 2:1; the binomial expectation is exact at each cell's depth and the fitted mean. The pooled check uses continuity-corrected ratios around the fitted median."
+  },
+  {
+   "heading": "The quiet genes replicate in a second dataset made with the same protocol, but not in two older, shallower datasets.",
+   "body": "In 263 control-siRNA fibroblasts from the same study, sequenced with the same protocol and from the reciprocal cross [8], 11 of the 14 quiet genes were quiet again, compared with 12 of 229 candidates there, and per-gene variances agreed closely with the main dataset (Spearman 0.91). In 224 female fibroblasts and 94 of the 188 male embryonic stem cells (those in both released allele tables) sequenced with an earlier protocol [10], only 5 and 7 of the 14 genes could be evaluated, and 1 and 2 of them were quiet, compared with 2 of 101 and 2 of 82 candidates (Fig. 2A). For genes measured in both, these datasets were about half as deep (median depth ratios 0.47 and 0.57) and had larger variances (median 2.43 and 2.16 times those of the main dataset).",
+   "limitations": "All four datasets come from one laboratory and the same pair of mouse strains, so the successful replication cannot rule out protocol-specific technical noise, and the failed ones may reflect depth as much as biology.",
+   "data": "Johnsson et al. 2022 siRNA screen (control-siRNA cells); Larsson et al. 2019 fibroblast and embryonic stem cell tables (corrected C57 stem cell file).",
+   "method": "The same fits and thresholds; the minimum number of cells with at least 5 allele-informative UMIs was lowered from 200 to 77 for the same-protocol fibroblasts, in proportion to their number, and to 60 and 50 for the older fibroblasts and stem cells, and stem cells used SLAM-seq half-lives without burst kinetics."
+  },
+  {
+   "heading": "Imprinted genes are called monoallelic, and the fit recovers planted variation at the candidates' own depths.",
+   "body": "Seven of the 8 imprinted genes with enough cells to fit in the main dataset lay beyond 2:1 in at least 90% of cells, with maternally expressed genes from the C57 allele and paternally expressed genes from CAST. In the reciprocal-cross fibroblasts, all 6 such imprinted genes were monoallelic with the strains reversed (Fig. 2C). When each candidate's own per-cell depths were simulated with binomial sampling alone, no gene was called noisy, and the largest fitted tail was 0.018%. Planting true tails of 0.5% and 2% gave fitted medians of 0.49% and 1.91%, so the fit is close to unbiased, but calls near the 1% threshold are uncertain: 220 and 225 of the 259 genes were classified correctly. A logit-normal model in place of the Beta distribution agreed on all 259 snapshot calls.",
+   "limitations": "Thirty candidates, 5 of them ribosomal-protein genes, have very overdispersed fits. In the 27 of them with cells of at least 50 UMIs, a median of 71% of those cells draw more than 95% of their UMIs from one allele (more than half of the cells for 21 genes), with the allele chosen independently for each gene. Mostly the same genes are overdispersed in the other datasets (30 of 30 in the same-protocol fibroblasts, 6 of 8 and 5 of 6 fitted in the older ones). Transcriptional bursting explains this poorly for genes with dozens to hundreds of UMIs per cell, so it may be technical; if so, the quiet-gene count is a lower bound for these genes. The simulations are exploratory.",
+   "data": "Johnsson et al. 2022 and Larsson et al. 2019 allele-split UMI tables.",
+   "method": "Imprinted genes were fitted when at least 30 cells had 5 or more allele-informative UMIs and scored as the fitted mass beyond 2:1 around a 1:1 ratio. Simulations used each candidate's observed per-cell depths and fitted mean, with the Beta concentration solved to give the planted tail, one draw per gene with a fixed seed."
+  },
+  {
+   "heading": "Human single-cell data narrow the premise to highly expressed genes but have not tested it, and the quiet genes cover 11 chromosome arms.",
+   "body": "The largest human study we found profiled 203 primary fibroblasts over 133,633 heterozygous variants and found 76.4% of the variants monoallelic in single cells. Genes expressing both alleles in most cells were rare and enriched among highly expressed genes [11]. That study used no molecular barcodes, so dropout inflates monoallelic calls. In mouse cells, random monoallelic expression is explained by transcriptional bursting [16], and allele-specific noise falls as expression rises [17]. Persistent monoallelic expression in clonal mouse fibroblasts and human T cells affects under 1% of genes [12], whereas more than 100 autosomal loci show a stochastic, mitotically stable allele choice [13] that averaging cannot remove. The human orthologs of the genes quiet at 6 h lie on 11 chromosome arms (26 at 24 h). Among 10,522 tumors in TCGA [14], 9p is lost in 28.9% of those with a call for that arm but carries a quiet gene only at 24 h. The arms 13q (25.7%) and 18q (28.5%) carry no quiet gene (Fig. 2D). Hemizygous deletions of ribosomal-protein genes are themselves common, in about 43% of 10,744 cancer specimens and cell lines [18].",
+   "limitations": "No public human allele-resolved single-cell UMI table was found, and no study uses a 2:1 per-cell threshold. Arm-level loss relative to ploidy does not always mean LOH, and a patient must also be heterozygous at a SNP that the sensor can read in the gene's transcript, which was not assessed. Normal cells that carry the same loss would also switch the sensor on, a risk that [a separate bet on this site](https://bets.evodesign.org/bets/y-loss-normal-tissue/) examines for T cells gated on loss of chromosome Y. The TCGA comparison is exploratory.",
+   "data": "Published abstracts and full texts [11][12][13][16][17][18]; TCGA PanCanAtlas arm-level calls; HGNC cytogenetic locations.",
+   "method": "Arms were assigned from the HGNC location of each human ortholog. A tumor counts as having lost an arm when the arm-level call is a loss, and shares are over the tumors with a call for that arm."
+  }
+ ],
+
+ "against": [
+  {
+   "heading": "All the data come from cultured hybrid mouse fibroblasts from one laboratory, and human cells may be quieter or noisier.",
+   "body": "The 682 fibroblasts are F1 hybrids of two distant mouse strains, cultured and sequenced in one laboratory [8], and the only same-protocol replication comes from that laboratory too. Two older, shallower datasets replicated 1 of 5 and 2 of 7 evaluable quiet genes [10]. No allele-resolved single-cell UMI table from human cells was found, and the largest human study, without molecular barcodes, called 76.4% of variants monoallelic in single cells [11]. Whether human cells in tissue keep their alleles more or less balanced than these mouse cells is unknown, and either answer could change the count severalfold."
+  },
+  {
+   "heading": "The count depends on an integration time that has not been measured, and it ranges from 9 to 56 genes across the estimates.",
+   "body": "A snapshot with the noise of a human cell's finite RNA gave 9 quiet genes, a 6 h average 14, and a 24 h average 56, and the 6 h count moved from 11 to 22 with assumed mRNA content and lifetimes. The averaged counts assume that allelic fluctuations are transient, yet more than 100 autosomal loci in human cells hold stable allele choices that averaging cannot remove [13]. For the 14 quiet genes, raw tails in deep cells were about 16 times larger than the fit, so the count may be optimistic. On the other hand, 30 candidates that often look monoallelic, possibly for technical reasons, could make it a lower bound."
+  },
+  {
+   "heading": "Even with quiet genes in hand, the sensor faces obstacles that this analysis does not address.",
+   "body": "No two-arm allele-subtracting sensor exists, and ADAR sensors that tell alleles apart have been shown on single variants, with the largest activation in cells given extra ADAR2 [6]. Each patient must be heterozygous at a readable SNP in a quiet transcript on the lost arm, which was not assessed, and common losses such as 13q and 18q carry no quiet gene. Arm-level loss does not always mean LOH, and normal cells that carry the same loss would switch the sensor on. These points do not change the count, but they limit how much a favorable count would help."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Measure allele ratios in human cells",
+    "plan": "In a near-diploid human cell line such as hTERT RPE-1, choose 5 heterozygous SNPs in genes expressed at 400 TPM or more and measure per-cell allele ratios in about 384 cells by single-cell RNA sequencing with molecular barcodes. Repeat the measurement in a few single-cell-derived clones to separate transient from persistent imbalance, and refit the spread with the same model.",
+    "outcomes": "At least 3 of the 5 genes keeping 1% or fewer of cells beyond 2:1 under the 6 h estimate would carry the premise into human cells. One or two quiet genes would leave a narrow list, perhaps only ribosomal-protein genes. None, or persistent imbalance in clones, would suggest normal human cells are too noisy for this approach."
+   },
+   {
+    "title": "Test single-arm sensors on each allele",
+    "plan": "For one heterozygous SNP in a quiet gene, build single-arm ADAR sensors for each allele and test them in the same cells at their own ADAR levels, and in cells engineered to carry only one allele, measuring output for each arm against a scrambled control.",
+    "outcomes": "Each arm preferring its own allele 4-fold or more in both directions would make a two-arm sensor worth building. Discrimination in one direction only, or only with extra ADAR, would mean the sensor chemistry must improve first. No arm reaching 4-fold would show that current sensors cannot read this SNP at endogenous levels."
+   },
+   {
+    "title": "Build and test the two-arm sensor",
+    "plan": "Build the two-arm subtracting sensor for a quiet gene on an arm often deleted in tumors, such as 17p, and test it in isogenic near-diploid cells with and without engineered loss of that arm, mixed in co-culture, measuring payload in each cell over several days. Then test it in patient-derived tumor organoids with known LOH beside matched normal organoids.",
+    "outcomes": "Payload in LOH cells with little in heterozygous cells over days would make allele subtraction a working intracellular LOH gate. Separation with occasional leak in normal cells would point to adding a second input. No separation would show that subtraction does not hold at endogenous expression."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Can an ADAR sensor tell two alleles apart at an endogenous SNP?",
+   "a": "The closest evidence is a hairpin sensor that detected a heterozygous *NRAS* variant at up to 87-fold activation, in one direction and with ADAR2 overexpressed [6]. A subtracting pair needs both arms to discriminate, in opposite directions, at the cell's own ADAR level, which interferon raises. Measuring each arm's discrimination at a heterozygous SNP in a ribosomal-protein transcript is the first engineering test."
+  },
+  {
+   "q": "Would genotyping widen the list of usable genes?",
+   "a": "Without the human balance filter, 58 of 997 highly expressed genes were quiet at 6 h, 44 of them excluded because a common eQTL shifts their allelic expression by more than 1.3-fold in some tissue. Some of these genes might be usable in a patient who does not carry such an eQTL heterozygously, or with arms tuned to the patient's own allele ratio. This would add genes and possibly chromosome arms."
+  },
+  {
+   "q": "Do the readable genes lie where tumors lose a copy?",
+   "a": "Hemizygous deletions of ribosomal-protein genes occur in about 43% of 10,744 cancer specimens and cell lines, especially with *TP53* mutation [18], so the genes such a sensor could read are often among those lost. Whether losses of 17p and 3p coincide with common heterozygous SNPs in the quiet genes on those arms can be checked in tumor cohorts with matched normal genotypes."
+  }
+ ],
+ "prior_art": "Acting on the allele a tumor keeps while sparing cells that also carry the lost one was established at the cell surface, with T cells that carry an activating receptor for the retained HLA allele and an inhibitory receptor for the lost one (NASCAR) [1], and in the related Tmod system [2]. ADAR sensors that detect single nucleotide variants have been reported, among them DART VADAR [5] and a hairpin sensor [6]. Intracellular RNA sensing (CRISPR-ADAReader) has gated payloads on the absence of a whole transcript [19], and LOH at SNPs has been targeted with allele-specific antisense oligonucleotides [20] and CRISPR [21]. None of these approaches compares two alleles. Subtraction by molecular sequestration is an established circuit motif [7], and that allele-specific noise falls with expression is known [11][16][17]. We found no proposal of an intracellular sensor that subtracts two alleles to read LOH, and no count of the genes quiet enough for one. We add the design and that count.",
+ "data": [
+  {
+   "name": "Allele-resolved Smart-seq3 counts of F1 mouse cells (Sandberg laboratory repositories)",
+   "detail": "682 fibroblasts and 263 control-siRNA fibroblasts (Johnsson et al. 2022), 224 fibroblasts and 94 embryonic stem cells, those of 188 present in both released allele tables (Larsson et al. 2019), with mRNA half-lives and burst kinetics.",
+   "links": [
+    {
+     "label": "github.com/sandberg-lab/lncRNAs_bursting",
+     "url": "https://github.com/sandberg-lab/lncRNAs_bursting"
+    },
+    {
+     "label": "github.com/sandberg-lab/txburst",
+     "url": "https://github.com/sandberg-lab/txburst"
+    },
+    {
+     "label": "github.com/sandberg-lab/aRME_and_bursting",
+     "url": "https://github.com/sandberg-lab/aRME_and_bursting"
+    }
+   ]
+  },
+  {
+   "name": "Human expression and allelic balance",
+   "detail": "GTEx v8 tissue TPM as redistributed by the Human Protein Atlas (release 26, 28 tissues) and GTEx v8 single-tissue eGene tables (49 tissues); MGI mouse-human orthologs; HGNC locations.",
+   "links": [
+    {
+     "label": "proteinatlas.org",
+     "url": "https://www.proteinatlas.org/about/download"
+    },
+    {
+     "label": "gtexportal.org",
+     "url": "https://gtexportal.org/home/downloads/adult-gtex/qtl"
+    }
+   ]
+  },
+  {
+   "name": "TCGA PanCanAtlas arm-level copy-number calls",
+   "detail": "Arm-level calls of Taylor et al. 2018 for 10,522 tumors.",
+   "links": [
+    {
+     "label": "gdc.cancer.gov/about-data/publications/pancanatlas",
+     "url": "https://gdc.cancer.gov/about-data/publications/pancanatlas"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Hwang et al. 2021, Proceedings of the National Academy of Sciences. “Targeting loss of heterozygosity for cancer-specific immunotherapy.”",
+   "url": "https://doi.org/10.1073/pnas.2022410118"
+  },
+  {
+   "n": 2,
+   "text": "DiAndreth et al. 2022, Clinical Immunology. “The Tmod cellular logic gate as a solution for tumor-selective immunotherapy.”",
+   "url": "https://doi.org/10.1016/j.clim.2022.109030"
+  },
+  {
+   "n": 3,
+   "text": "Jiang et al. 2022, Nature Biotechnology. “Programmable eukaryotic protein synthesis with RNA sensors by harnessing ADAR.”",
+   "url": "https://doi.org/10.1038/s41587-022-01534-5"
+  },
+  {
+   "n": 4,
+   "text": "Kaseniit et al. 2022, Nature Biotechnology. “Modular, programmable RNA sensing using ADAR editing in living cells.”",
+   "url": "https://doi.org/10.1038/s41587-022-01493-x"
+  },
+  {
+   "n": 5,
+   "text": "Gayet et al. 2023, Nature Communications. “Autocatalytic base editing for RNA-responsive translational control.”",
+   "url": "https://doi.org/10.1038/s41467-023-36851-z"
+  },
+  {
+   "n": 6,
+   "text": "Qin et al. 2025, Nucleic Acids Research. “Programming ADAR-recruiting hairpin RNA sensor to detect endogenous molecules.”",
+   "url": "https://doi.org/10.1093/nar/gkae1146"
+  },
+  {
+   "n": 7,
+   "text": "Buchler and Cross 2009, Molecular Systems Biology. “Protein sequestration generates a flexible ultrasensitive response in a genetic network.”",
+   "url": "https://doi.org/10.1038/msb.2009.30"
+  },
+  {
+   "n": 8,
+   "text": "Johnsson et al. 2022, Nature Genetics. “Transcriptional kinetics and molecular functions of long noncoding RNAs.”",
+   "url": "https://doi.org/10.1038/s41588-022-01014-1"
+  },
+  {
+   "n": 9,
+   "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+   "url": "https://doi.org/10.1126/science.aaz1776"
+  },
+  {
+   "n": 10,
+   "text": "Larsson et al. 2019, Nature. “Genomic encoding of transcriptional burst kinetics.”",
+   "url": "https://doi.org/10.1038/s41586-018-0836-1"
+  },
+  {
+   "n": 11,
+   "text": "Borel et al. 2015, American Journal of Human Genetics. “Biased allelic expression in human primary fibroblast single cells.”",
+   "url": "https://doi.org/10.1016/j.ajhg.2014.12.001"
+  },
+  {
+   "n": 12,
+   "text": "Reinius et al. 2016, Nature Genetics. “Analysis of allelic expression patterns in clonal somatic cells by single-cell RNA-seq.”",
+   "url": "https://doi.org/10.1038/ng.3678"
+  },
+  {
+   "n": 13,
+   "text": "Heskett et al. 2026, eLife. “Autosomal allelic inactivation at loci with variable replication timing and dosage sensitivity.”",
+   "url": "https://doi.org/10.7554/eLife.109938"
+  },
+  {
+   "n": 14,
+   "text": "Taylor et al. 2018, Cancer Cell. “Genomic and functional approaches to understanding cancer aneuploidy.”",
+   "url": "https://doi.org/10.1016/j.ccell.2018.03.007"
+  },
+  {
+   "n": 15,
+   "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.”",
+   "url": "https://doi.org/10.1126/science.1260419"
+  },
+  {
+   "n": 16,
+   "text": "Larsson et al. 2021, PLoS Computational Biology. “Transcriptional bursts explain autosomal random monoallelic expression and affect allelic imbalance.”",
+   "url": "https://doi.org/10.1371/journal.pcbi.1008772"
+  },
+  {
+   "n": 17,
+   "text": "Sun and Zhang 2020, Nucleic Acids Research. “Allele-specific single-cell RNA sequencing reveals different architectures of intrinsic and extrinsic gene expression noises.”",
+   "url": "https://doi.org/10.1093/nar/gkz1134"
+  },
+  {
+   "n": 18,
+   "text": "Ajore et al. 2017, EMBO Molecular Medicine. “Deletion of ribosomal protein genes is a common vulnerability in human cancer, especially in concert with TP53 mutations.”",
+   "url": "https://doi.org/10.15252/emmm.201606660"
+  },
+  {
+   "n": 19,
+   "text": "Xiao et al. 2025, Small Methods. “Precision control of cell type-specific behavior via RNA sensing and editing.”",
+   "url": "https://doi.org/10.1002/smtd.202400952"
+  },
+  {
+   "n": 20,
+   "text": "ten Asbroek et al. 2000, Nucleic Acids Research. “Polymorphisms in the large subunit of human RNA polymerase II as target for allele-specific inhibition.”",
+   "url": "https://doi.org/10.1093/nar/28.5.1133"
+  },
+  {
+   "n": 21,
+   "text": "Nichols et al. 2020, Nature Communications. “Loss of heterozygosity of essential genes represents a widespread class of potential cancer vulnerabilities.”",
+   "url": "https://doi.org/10.1038/s41467-020-16399-y"
+  }
+ ],
+ "sketch": "sketches/loh-allele-sensor.svg"
+}

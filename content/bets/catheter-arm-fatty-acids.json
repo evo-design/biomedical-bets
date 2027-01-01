@@ -1,0 +1,179 @@
+{
+  "slug": "catheter-arm-fatty-acids",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Respiratory",
+  "modality": "Data quality",
+  "topics": [
+    "Metabolomics",
+    "Pulmonary hypertension",
+    "Systemic sclerosis"
+  ],
+  "title": "A free fatty acid rise reported in scleroderma PAH may reflect the catheterization arm where PAH was sampled",
+  "short": "Fatty acids and the catheter arm",
+  "card": "Higher free fatty acids reported in scleroderma pulmonary arterial hypertension may reflect a study design in which every affected patient was catheterized. Blood tests built on them may not detect the disease.",
+  "significance": "Blood fats linked to a lung-artery complication of scleroderma in one public dataset may instead record how that dataset's patients were sampled. In the University of Michigan study, every patient with pulmonary arterial hypertension (PAH) gave blood in the arm of the study that included a heart catheterization, and every comparison patient in an arm without one. Patients from the catheterization arm whose lung pressures proved normal have about the same twofold excess of free fatty acids, and two other cohorts that sampled patients and comparators alike show no excess. If this holds, free fatty acid tests built on these data would not pick out PAH in blood taken at a clinic visit, and anyone reusing the dataset to study PAH should compare patients within one arm.",
+  "summary": "We propose that the higher free long-chain fatty acids reported in scleroderma-associated PAH from the University of Michigan metabolomics deposit (Metabolomics Workbench ST000763) [1] may reflect the arm of the study in which the PAH samples were collected rather than the disease. People with systemic sclerosis (scleroderma, SSc) are screened for PAH with echocardiography, blood tests, and algorithms such as DETECT [2], and blood metabolites that could flag it earlier are being sought. In these data, Coursen et al. compared SSc patients who had borderline pressures or overt PAH at right heart catheterization with low-risk SSc patients and found higher free long-chain fatty acids together with lower triglycerides [3][4]. Philip et al. analyzed the same deposit [5]. A later paper from their group reports higher oleate and palmitate in SSc-PAH in an unnamed scleroderma cohort and cites the earlier paper’s analysis of “the full data set” [6]. In the deposit, every PAH, borderline-pressure, and normal-pressure sample is labeled “Type:Cath” and every healthy and low-risk sample “Type:Non-invasive” (Fig. 1A). The study summary describes the first group as high-risk patients who underwent a catheterization. It says that every subject’s blood was drawn into EDTA tubes at rest and at peak exercise, but not from which vessel or at what point in the procedure. Comparing PAH with low-risk SSc in these data therefore also compares the two arms.\n\nOur reanalysis reproduces the published contrast: the free fatty acid FFA(20:1) (eicosenoic acid) is 2.07 times higher in PAH than in low-risk SSc (Fig. 1B). Catheterized SSc patients with normal pressures have nearly the same excess (1.93-fold). Within the catheterization arm, PAH patients have 0.99 times the level of catheterized patients without PAH (95% confidence interval 0.82–1.19; Fig. 1C). None of the 16 measured free fatty acids differs by as much as half a standard deviation between PAH and catheterized patients without PAH, while 14 of them are higher in catheterized patients without PAH than in low-risk SSc (Fig. 1D). In an exploratory scan of the whole deposit, 33 of 584 features tested separate PAH from low-risk SSc at a 5% false discovery rate, and none of 582 separates PAH from catheterized patients without PAH (Fig. 2B, C). In three other cohorts in Coursen et al.’s supplement, free fatty acids are not higher in SSc-PAH. The fold change of eicosenoate (20:1) is 0.97 in a cohort sampled by venipuncture, 0.80 in one sampled at catheterization, and 0.79 in a third whose sampling route is not stated. N2,N2-dimethylguanosine, a metabolite reported higher in PAH [7] and used here as an exploratory positive control, is raised in all three (Fig. 2A).\n\nThese data cannot show which part of the catheterization arm raises free fatty acids. Heparin given during catheterization stimulates lipolysis, raising free fatty acids and lowering triglycerides [8], which is the direction seen here. Fasting before a procedure, procedural stress, sample handling, and the high-risk status shared by everyone referred for catheterization are other explanations besides PAH that the deposit cannot separate. Coursen et al. built and tested their acylcholine and linoleic acid metabolite models in the three other cohorts, so those models are not affected. Neither is Philip et al.’s link between oleate, palmitate, and right ventricular pressure in a separate PAH cohort [6]. Coursen et al. also used the Michigan data to show a fatty acid signature, including enrichment of linoleic acid metabolism, in patients with only mildly raised pressures, and that result rests on the same comparison across arms. If the claim is right, free fatty acid markers of SSc-PAH built on this deposit would not carry over to patients sampled in clinic. Measuring free fatty acids in banked plasma from SSc patients with and without PAH who were all sampled the same way would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a schematic of the Michigan deposit with healthy and low-risk scleroderma patients in a non-invasive arm and normal-pressure, borderline-pressure, and PAH patients in a catheterization arm; per-sample free fatty acid 20:1 levels, about twofold higher in all three catheterized groups; fold changes near 2 for every comparison across arms and near 1 within an arm; and 14 of 16 free fatty acids raised in catheterized patients without PAH, with none differing by half a standard deviation between PAH and other catheterized patients.",
+      "caption": "In the Michigan deposit, FFA(20:1) tracks the catheterization arm rather than PAH. (A) Study design as deposited: each diagnosis group falls in one protocol arm (resting samples in parentheses). The published comparison crosses arms; the within-arm comparison sets PAH against catheterized patients without PAH (normal or borderline pressures). (B) Log2 FFA(20:1) intensity (shotgun lipidomics, negative ion mode) in each resting plasma sample; blue, non-invasive arm; magenta on gray, catheterization arm; bars, group means. (C) Fold change of FFA(20:1) with t-based 95% confidence intervals for comparisons across arms (violet) and within one arm (green), at rest (filled) and at peak exercise (open; 18 PAH samples). Besides the published comparison, only the two resting comparisons with normal-pressure patients are primary tests; the other comparisons are exploratory. (D) Exploratory: standardized differences (difference of log2 means over the SD of all compared samples) of the 16 free fatty acids at rest, for catheterized patients without PAH against low-risk SSc (violet, 31 v 22) and PAH against catheterized patients without PAH (green, 20 v 31).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: free fatty acid fold changes near 2 for the Michigan comparison across arms but near or below 1 within the arm and in three other cohorts, where a positive-control metabolite is raised; a scatter in which none of the 33 features that separate PAH from low-risk scleroderma differs significantly within the catheterization arm; bar counts of 33 and 31 discoveries for comparisons across arms and none within arms; and triglyceride species shifted downward in the catheterization arm.",
+      "caption": "Free fatty acids are not higher in PAH where patients and comparators were sampled alike, and the deposit's differences are between the arms. (A) Fold change of four free fatty acids, PAH over comparator. Michigan deposit (our computation): PAH against low-risk SSc (violet, across arms) and against catheterized patients without PAH (green, within one arm). Other cohorts as printed in Coursen et al.'s supplement (Tables S1, S5, S6): JHSC (22 v 22, samples within 12 months of diagnosis, venipuncture for all) and JHPHP (24 v 14, blood collected at catheterization for all), both green because patients and comparators were sampled alike, and PVDOMICS (62 v 19, sampling route not stated; gray). Stars, N2,N2-dimethylguanosine, a modified nucleoside reported higher in PAH and not measured in the Michigan deposit, as a positive control (exploratory). (B–D) Exploratory analyses of the whole deposit. (B) Standardized differences of 581 features for PAH against low-risk SSc (x) and against catheterized patients without PAH (y); violet, the 33 features at a false discovery rate (FDR) below 5% in the published comparison. (C) Features at FDR below 5% (Benjamini–Hochberg) for each comparison, among 582 to 586 tested. (D) Standardized differences of 101 triglyceride species for comparisons across arms (violet) and within one arm (green); bars, medians (−0.22, −0.33, and +0.21 SD).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In the Michigan deposit, every PAH sample comes from the catheterization arm and every comparator from the non-invasive arm.",
+      "body": "The deposit holds 218 plasma samples, 110 at rest and 108 at peak exercise, with 673 features from four assays [1]. At rest, the catheterization arm holds all 20 PAH, 21 borderline-pressure, and 10 normal-pressure samples, and the non-invasive arm all 37 healthy and 22 low-risk samples; the exercise samples split the same way (Fig. 1A). Coursen et al. describe the Michigan comparator as SSc patients with “no PH (n = 22),” the low-risk group, and their Table 2 lists catheter measurements only for the borderline and PAH groups [3]. We reproduce the published contrast. FFA(20:1) is 2.07-fold higher in PAH than in low-risk SSc (95% CI 1.48–2.91), a standardized difference of +1.12 SD (0.60–1.64; p = 9.5 × 10⁻⁵), or +1.22 SD after adjusting for each sample's median and interquartile range. Compared with healthy controls, it is 2.64-fold higher. Coursen et al.’s own table gives 1.84 for gondoic acid (20:1) in overt PAH compared with low-risk SSc [4].",
+      "limitations": "“Type:Cath” is a protocol-arm label. The deposit does not record from which vessel or at what point in the procedure blood was drawn, whether heparin or line flushes came first, or whether patients had fasted; Philip et al. state that “the site of sample collection was the peripheral blood” [5]. Arm also coincides with referral status, because everyone in the catheterization arm was a high-risk patient referred for catheterization.",
+      "data": "Metabolomics Workbench ST000763 (project PR000551), version 1, mwTab with analyses AN001201–AN001204, downloaded December 24, 2026",
+      "method": "Group and arm labels were cross-tabulated from the deposit's sample factors. Intensities were log2-transformed; fold changes are ratios of geometric means with t-based 95% intervals, and standardized differences divide the difference of means by the SD of all compared samples, with p-values from two-sample t-tests with pooled variance. The adjusted value is an ordinary least squares model with the sample's median and interquartile range over features present in at least 60% of both groups."
+    },
+    {
+      "heading": "Catheterized patients without pulmonary hypertension carry the same free fatty acid excess, and within the catheterization arm PAH adds no detectable excess.",
+      "body": "Two comparisons are the primary tests. Normal-pressure catheterized SSc patients have 1.93-fold more FFA(20:1) than low-risk SSc patients (+0.99 SD, 95% CI 0.29–1.69; p = 0.0073; 10 v 22), about 90% of the PAH excess on a log scale. PAH patients differ little from them (1.08-fold, +0.21 SD, −0.59 to 1.01; p = 0.59; 20 v 10). In an exploratory comparison that pools all catheterized patients without PAH, PAH is 0.99-fold (0.82–1.19; −0.04 SD, −0.62 to 0.54; p = 0.90; 20 v 31). At peak exercise it is 0.98-fold (0.79–1.21), and catheterized patients without PAH again have 1.96-fold more than low-risk SSc. Mean log2 FFA(20:1) is 20.53, 20.71, and 20.63 in the normal, borderline, and PAH groups, compared with 19.58 in low-risk SSc and 19.23 in healthy controls. All 16 free fatty acids differ by less than 0.5 SD between PAH and catheterized patients without PAH, while 14 of 16 are higher in catheterized patients without PAH than in low-risk SSc (median +0.83 SD; Fig. 1D). In a joint model of the 73 resting SSc samples, adjusted for each sample's median and interquartile range, the effect of the catheterization arm is +1.39 SD, and the effect of PAH, after adjusting for arm, is +0.004 SD (p = 0.99). The features named oleic, palmitic, linoleic, and palmitoleic acid on the deposit's separate untargeted assay are also 2.13- to 2.44-fold higher in catheterized patients without PAH than in low-risk SSc (p = 0.002 to 0.013). The two non-invasive groups differ less (low-risk SSc compared with healthy, 1.27-fold; p = 0.098).",
+      "limitations": "The normal-pressure group has 10 patients. The pooled comparison includes borderline pressures, so it assumes that free fatty acids do not rise with pressure. The group means do not climb from normal to borderline to PAH. The pooled interval still allows a PAH effect of about half an SD.",
+      "data": "ST000763 resting samples (20 PAH, 21 borderline, 10 normal pressure, 22 low-risk, 37 healthy) and peak-exercise samples; 16 free fatty acids from the lipidomics assay AN001203",
+      "method": "Contrasts as in the first item. The joint model regresses log2 FFA on arm and PAH status together with each sample's median and interquartile range over all features, across the 73 resting SSc samples. The two comparisons with normal-pressure patients are the primary tests; the pooled, exercise, species-wide, and untargeted comparisons are exploratory."
+    },
+    {
+      "heading": "Where SSc patients with and without PAH were sampled the same way, free fatty acids are not higher in PAH.",
+      "body": "Coursen et al.’s supplement lists every metabolite in three further cohorts measured on a different platform [4]. In the Johns Hopkins Scleroderma Center cohort (JHSC), “blood samples were drawn via simple venipuncture” at scheduled visits, and cases were sampled within 12 months of PAH diagnosis (22 v 22) [3][4]. There the fold changes, SSc-PAH over SSc without pulmonary hypertension, are 0.97 for eicosenoate (20:1; p = 0.86), 0.96 for oleate, 0.94 for palmitate, and 0.90 for linoleate. In the Johns Hopkins Pulmonary Hypertension Program cohort (JHPHP), all patients were catheterized and “blood is collected during hemodynamic assessment” (24 v 14) [3], and the values are 0.80 (p = 0.13), 0.93, 0.97, and 0.96. In PVDOMICS (62 v 19), whose sampling route the paper does not state, they are 0.79 (p = 0.22), 0.74, 0.86, and 0.84. The largest of the eight values in the two uniformly sampled cohorts is 0.97, and none reaches p < 0.05. In the same supplement, the Michigan table gives 1.84, 1.61, 1.11, and 1.73 for the same four acids in overt PAH compared with low-risk SSc. As an exploratory positive control, N2,N2-dimethylguanosine, a modified nucleoside that distinguished PAH patients from controls in a large plasma study [7], is 2.34-fold higher in SSc-PAH in JHSC (p = 0.093), 1.35-fold in JHPHP (p = 0.0026), and 1.29-fold in PVDOMICS (p = 0.0057). These tables can therefore show a PAH-related rise.",
+      "limitations": "The three cohorts were measured on an untargeted platform (Metabolon) and Michigan by shotgun lipidomics, so the comparison crosses platforms. JHSC cases developed PAH while under surveillance and were sampled within 12 months of diagnosis, so some samples may predate it, and the PVDOMICS sampling route is not stated. None of the free fatty acid fold changes is significantly below 1, so these cohorts show only that the rise is missing.",
+      "data": "Coursen et al. 2024 supplement (figshare 10.6084/m9.figshare.25511572 version 2): Supplemental Tables S1, S4, S5, S6, and Supporting Information",
+      "method": "Fold changes and p-values were read from the supplement's cohort tables by exact metabolite name; JHSC values are for the proximate samples. The positive control is exploratory. The sampling descriptions are quoted from the paper's methods and its Supporting Information."
+    },
+    {
+      "heading": "Across the whole deposit, the differences are between arms and include a fall in triglycerides, the direction heparin produces.",
+      "body": "Of 584 features tested, 33 separate PAH from low-risk SSc at a 5% false discovery rate (including 6 free fatty acids and 12 triglycerides), and 31 separate catheterized patients without PAH from low-risk SSc. Of the 33, 30 differ in the same direction at p < 0.05 between catheterized patients without PAH and low-risk SSc (22 of them at the 5% rate). Within the catheterization arm, no feature of 582 separates PAH from catheterized patients without PAH, and 32 reach p < 0.05, compared with about 29 expected by chance (Fig. 2B, C). Low-risk SSc and healthy controls, both in the non-invasive arm, do not differ in any feature at the same rate. Triglycerides are lower in catheterized patients without PAH than in low-risk SSc (median −0.22 SD; 65 of 101 species lower; Fig. 2D). Brunner et al. found that in patients who received heparin during cardiac catheterization, non-esterified fatty acids rose by 1.20 mmol/L, compared with 0.37 mmol/L without heparin, and triglycerides fell by 36.50 compared with 9.33 mg/dL (19 v 10 patients). They introduced heparin as “a potential confounder of metabolic profiling” because it stimulates lipolysis, and concluded that the changes they saw were consistent with its known lipolytic effects [8].",
+      "limitations": "This analysis is exploratory, and heparin use is not recorded in the deposit. Triglycerides are also lower in PAH than in catheterized patients without PAH (median −0.33 SD; 96 of 101 lower, 6 at p < 0.05), so their fall is not purely an arm effect. Fasting before a procedure gives a similar pattern. The two comparisons across arms share the low-risk group, which inflates their agreement; the within-arm comparison does not depend on it.",
+      "data": "ST000763, all four assays (584 features passing the presence filter for the published comparison); Brunner et al. 2011",
+      "method": "Each feature present in at least 60% of samples in both groups was compared with a two-sample t-test, and q-values were computed by the Benjamini–Hochberg procedure within each comparison. Triglyceride species are the 101 features named TG in the lipidomics assays."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Catheterization arm and high-risk referral coincide, so the excess may mark early pulmonary vascular disease rather than sampling.",
+      "body": "Everyone in the catheterization arm was referred because of a high risk of PAH. If free fatty acids rise with early pulmonary vascular disease before pressures do, catheterized patients with normal pressures would carry the excess for a biological reason, and the flat means from normal to borderline to PAH (20.53, 20.71, and 20.63) would still fit. The deposit cannot separate referral status from how blood was drawn. The JHSC cohort, sampled by venipuncture, argues against this explanation but cannot rule it out."
+    },
+    {
+      "heading": "Triglycerides are lower in PAH than in catheterized patients without it, which hints at a PAH-related lipid change within one arm.",
+      "body": "Within the catheterization arm, 96 of 101 triglyceride species were lower in PAH (median −0.33 SD), though only 6 reached p < 0.05. Heparin or fasting would affect both groups in the arm alike, so this difference is not an arm effect. This difference does not involve free fatty acids, which were flat, but it shows that sampling does not explain every lipid difference, and that part of the published lipid signature may be genuine."
+    },
+    {
+      "heading": "The within-arm comparison is small and still allows a modest PAH effect on free fatty acids.",
+      "body": "PAH was compared with 31 catheterized patients without PAH, only 10 of them with normal pressures. The pooled interval, −0.62 to 0.54 SD, allows a PAH effect of about half an SD, and pooling assumes that free fatty acids do not rise with pressure in the borderline group. Within the arm, the data exclude an effect as large as the published contrast but not a smaller one."
+    },
+    {
+      "heading": "The cohorts without a rise used another platform and other sampling, so they show an absence rather than a contrary result.",
+      "body": "The three other cohorts were measured on an untargeted platform rather than by shotgun lipidomics, JHSC cases were sampled during surveillance within 12 months of diagnosis, and the PVDOMICS sampling route is not stated. None of their free fatty acid fold changes is significantly below 1. Heparin use is not recorded in the Michigan deposit either, so the mechanism offered for the arm effect is plausible but unconfirmed."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Recover sampling details for each sample",
+        "plan": "Ask the Michigan investigators for each sample's vessel, timing relative to heparin, and fasting status, and test whether free fatty acids track heparin exposure within the catheterization arm. Repeat the within-arm and across-arm comparisons with rest and peak-exercise samples analyzed separately, where the deposit holds both, and with borderline-pressure patients excluded.",
+        "outcomes": "Free fatty acids that rise with heparin given before sampling would point to the drug as the cause. No link with heparin or fasting would leave procedural stress, handling, or referral status as candidates. A PAH excess that appears within the arm once borderline patients are removed would revive a disease signal in these data."
+      },
+      {
+        "title": "Measure fatty acids under uniform sampling",
+        "plan": "Measure free fatty acids, including FFA(20:1), oleate, and palmitate, on a lipidomics platform like Michigan's in banked plasma from SSc patients with and without PAH who were all sampled the same way (all by clinic venipuncture, or all at catheterization before heparin), with at least 20 patients per group and heparin exposure and fasting recorded.",
+        "outcomes": "An FFA(20:1) fold change below 1.2, with an interval that excludes the 2-fold Michigan contrast, would show no rise in PAH under uniform sampling. A fold change between 1.2 and 1.5 would leave a small signal open for a larger study, and FFA(20:1) at least 1.5-fold higher (p < 0.05) would show a disease signal that sampling does not explain."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Do other public metabolomics deposits confound diagnosis with how samples were collected?",
+      "a": "A cross-tabulation of each deposit's sample factors is enough to find diagnosis groups that coincide entirely with a collection, procedure, or site label. Deposits are pooled for machine learning. This one is among 35 studies in an analysis that predicts health states from biofluid metabolomics [9], where a confound of this kind could go unnoticed. Flagging such deposits would tell reusers which comparisons are safe."
+    },
+    {
+      "q": "Which part of the catheterization arm raises free fatty acids?",
+      "a": "Paired samples drawn before and after heparin in the same patients would test heparin directly; heparin also raises ketones [8], which the deposit does not measure. A comparison of fasted and fed clinic samples would test fasting. If neither reproduces a twofold rise, the high-risk referral phenotype becomes the leading explanation, and the signal would mark risk of pulmonary vascular disease rather than the procedure."
+    },
+    {
+      "q": "Is there any free fatty acid signal of PAH left in scleroderma?",
+      "a": "Philip et al. also relate oleate and palmitate to right ventricular systolic pressure in a separate cohort of 100 patients with PAH of various causes [6], which this deposit does not address. A uniformly sampled SSc comparison, as in the experiment above, is the direct test for scleroderma."
+    }
+  ],
+  "prior_art": "Coursen et al. reported higher free long-chain fatty acids in SSc patients with borderline pressures or overt PAH, compared with low-risk SSc, in these data [3]. Philip et al. analyzed the same deposit [5]. A later paper from the same group reports higher oleate and palmitate in SSc-PAH in an unnamed scleroderma cohort, and its methods refer to the earlier analysis of “the full data set” [6]. Brunner et al. showed that heparin during catheterization raises non-esterified fatty acids and called it a potential confounder of metabolic profiling [8]. We found no paper that discusses the deposit's arm labels, the catheterized normal-pressure group, or the absence of the rise in the other cohorts, whose values are public in Coursen et al.’s supplement [4].",
+  "data": [
+    {
+      "name": "Metabolomics Workbench ST000763 (project PR000551)",
+      "detail": "Untargeted metabolomics and lipidomics of the University of Michigan scleroderma PAH discovery cohort, version 1: 218 plasma samples (110 at rest, 108 at peak exercise), 673 features from four assays, with group, exercise, and protocol-arm labels.",
+      "links": [
+        {
+          "label": "metabolomicsworkbench.org",
+          "url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST000763"
+        }
+      ]
+    },
+    {
+      "name": "Coursen et al. 2024 supplement",
+      "detail": "Supplemental Excel and Supporting Information (figshare version 2): metabolite tables for the JHSC, Michigan, JHPHP, and PVDOMICS cohorts and the JHSC sampling description.",
+      "links": [
+        {
+          "label": "figshare",
+          "url": "https://doi.org/10.6084/m9.figshare.25511572.v2"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Visovatti S, Kachman M et al. 2017, Metabolomics Workbench ST000763 (project PR000551). “Untargeted metabolomics and lipidomics of scleroderma PAH discovery cohort.”",
+      "url": "https://doi.org/10.21228/M8FH50"
+    },
+    {
+      "n": 2,
+      "text": "Coghlan JG et al. 2014, Annals of the Rheumatic Diseases. “Evidence-based detection of pulmonary arterial hypertension in systemic sclerosis: the DETECT study.”",
+      "url": "https://doi.org/10.1136/annrheumdis-2013-203301"
+    },
+    {
+      "n": 3,
+      "text": "Coursen JC et al. 2024, American Journal of Physiology Lung Cellular and Molecular Physiology. “Aberrant long-chain fatty acid metabolism associated with evolving systemic sclerosis-associated pulmonary arterial hypertension.”",
+      "url": "https://doi.org/10.1152/ajplung.00057.2024"
+    },
+    {
+      "n": 4,
+      "text": "Coursen J 2024, figshare. “Lipidomics in SSc-PAH” (Supplemental Excel and Supporting Information for reference 3), version 2.",
+      "url": "https://doi.org/10.6084/m9.figshare.25511572.v2"
+    },
+    {
+      "n": 5,
+      "text": "Philip N et al. 2023, Pulmonary Circulation. “Transpulmonary amino acid metabolism in the sugen hypoxia model of pulmonary hypertension.”",
+      "url": "https://doi.org/10.1002/pul2.12205"
+    },
+    {
+      "n": 6,
+      "text": "Philip N et al. 2024, American Journal of Physiology Lung Cellular and Molecular Physiology. “Fatty acid metabolism promotes TRPV4 activity in lung microvascular endothelial cells in pulmonary arterial hypertension.”",
+      "url": "https://doi.org/10.1152/ajplung.00199.2023"
+    },
+    {
+      "n": 7,
+      "text": "Rhodes CJ et al. 2017, Circulation. “Plasma metabolomics implicates modified transfer RNAs and altered bioenergetics in the outcomes of pulmonary arterial hypertension.”",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.116.024602"
+    },
+    {
+      "n": 8,
+      "text": "Brunner MP et al. 2011, Circulation: Cardiovascular Genetics. “Effect of heparin administration on metabolomic profiles in samples obtained during cardiac catheterization.”",
+      "url": "https://doi.org/10.1161/CIRCGENETICS.111.960575"
+    },
+    {
+      "n": 9,
+      "text": "Evans ED et al. 2020, Scientific Reports. “Predicting human health from biofluid-based metabolomics using machine learning.”",
+      "url": "https://doi.org/10.1038/s41598-020-74823-1"
+    }
+  ],
+  "sketch": "sketches/catheter-arm-fatty-acids.svg"
+}

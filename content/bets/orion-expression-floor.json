@@ -1,0 +1,129 @@
+{
+  "slug": "orion-expression-floor",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": ["Perturb-seq", "CRISPR interference", "Virtual cell models"],
+
+  "title": "In the PIE release of X-Atlas/Orion, most HEK293T perturbations with broad responses may not reflect knockdown",
+  "short": "Knockdowns of absent genes",
+  "card": "Most broad-response HEK293T perturbations in the PIE release of X-Atlas/Orion, 117 of 164, target barely expressed genes and may not reflect knockdown. Models trained on them may learn false gene functions.",
+
+  "significance": "Models of gene-knockdown responses trained or scored on HEK293T cells in the PIE release of X-Atlas/Orion may learn signals that do not reflect loss of the named gene, for most perturbations with broad responses. X-Atlas/Orion silences one gene per cell and reads its RNA. Most of the release's responsive HEK293T perturbations target barely expressed genes. The release's knockdown filter keeps a perturbation when the target falls below 30% of the control level, and its only test of basal expression is whether the control mean is exactly zero. A gene with almost no reads passes easily, whereas most knockdowns of expressed genes in HEK293T leave more than 30% of the RNA and fail. A floor on basal expression, like the one used by the screen's producers, would remove most such perturbations.",
+
+  "summary": "We propose that the knockdown filter of the PIE release of X-Atlas/Orion keeps perturbations of genes that HEK293T cells barely express. As a result, most HEK293T perturbations with many differentially expressed genes (DEGs) in the release may not reflect knockdown of their target. X-Atlas/Orion is a genome-wide Perturb-seq data set in HCT116 and HEK293T cells, in which CRISPR interference silences one gene per cell and single-cell sequencing reads the RNA response. Its producers report a median on-target knockdown of 75.4% in HCT116 and 51.5% in HEK293T and measured knockdown only for genes expressed in control cells [1]. PIE, from the Arc Institute, packages it as ready-made DE tables for training perturbation models [2]. Its filter, ported from the cell-load package [3], keeps a perturbation when the target's mean in perturbed cells is below 30% of its mean in control cells. Its only check on the target's basal expression is that the control mean is not numerically zero (Fig. 1A; code read at PIE commit e6eae9f and in cell-load 0.10.4, not run). For a gene the cells barely express, perturbed cells often carry no reads of it at all, so the ratio is zero and the perturbation passes. The code works as written, but a ratio test cannot tell a knocked-down gene from one with almost no reads. This gap matters most where knockdown is weak, as in HEK293T.\n\nThe release shows this selection. Of 12,568 targeted genes with a HEK293T control mean of at least 0.01 (log1p counts per 10,000), it keeps 682 (5.4%). Of 5,763 targeted genes absent from its gene list or below that floor, it keeps 3,615 (62.7%; Fig. 1B). These make up 84.1% of the 4,297 HEK293T rows and 117 of the 164 rows with at least 50 DEGs (hits; Fig. 1C). The share depends on the threshold on the log₂ fold change (log₂FC), falling to 52% at |log₂FC| > 0.5 and to 4 of 17 at |log₂FC| > 1 (Fig. 1D). In HCT116, where knockdown is stronger and fewer expressed targets are discarded, the count is 51 of 394. Bulk RNA data agree that nearly all of the 117 targets are silent in HEK293 cells: 9 of the 115 with data reach 1 normalized transcript per million (nTPM), compared with 42 of 47 targets of the other hits (Fig. 1E). None of the 21 that have an expressed gene near a guide site lowers that neighbor. But in HEK293T the same test detects neighbor knockdown at about the chance rate even for expressed targets (1 of 247, against 0.48 expected), so it cannot rule out silencing of an adjacent promoter. In an exploratory analysis, the 117 response profiles share one axis that follows the mean change of mitochondrially encoded transcripts (r = 0.87; Fig. 1F).\n\nPerturbations of barely expressed genes are hits less often than perturbations of expressed genes (3.2% against 6.9%), consistent with the excess false positives known for standard tests against control cells [4]. They dominate the hit list because the filter made them dominate the release. The same axis runs through 30 of the 47 hits on expressed targets, so it is a property of the HEK293T release as a whole and does not by itself mark the 117 as noise. A model trained on these rows may learn the axis as the function of genes the cells lack, which can inflate apparent performance in the way systematic variation does [5]. A floor on basal expression would remove 100 to 128 of the 164 hits, depending on its level. Training and scoring a model with and without them would show how much they matter.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six panels: a schematic of the knockdown filter, the share of targeted genes kept by expression class, target control expression against the number of DEGs for HEK293T perturbations, the share of hits with barely expressed targets under eight settings, bulk HEK293 expression of hit targets, and the cosine of each hit signature with a shared axis against the mean change of mitochondrial transcripts.",
+      "caption": "The PIE knockdown filter keeps perturbations of genes HEK293T cells barely express, and these dominate the HEK293T perturbations with many DEGs. (A) The filter keeps a perturbation when the target's mean in perturbed cells is below 30% of its control mean (dashed line); a gene with almost no reads in control cells passes with a ratio near zero. (B) Share of the 18,331 genes in the Orion guide library that the release keeps, by the target's class in each cell line: not in the released gene list, control mean (log1p counts per 10,000) below 0.01, or at least 0.01. (C) HEK293T rows (n 4,297): the target's control mean, with targets absent from the gene list at left, against the number of DEGs (FDR < 0.05 and |log₂FC| > 0.25) plus 1. Magenta, at least 50 DEGs with a barely expressed target (117); blue, at least 50 DEGs with an expressed target (47); gray, the rest. Dashed lines mark 50 DEGs and the 0.01 floor. (D) Share of rows with at least 50 DEGs whose target is barely expressed, in HEK293T (magenta) and HCT116 (violet), at the headline setting (at least 50 DEGs, |log₂FC| > 0.25, floor 0.01) and with one setting changed per row. (E) HEK293 bulk RNA (Human Protein Atlas, nTPM) of the targets of the 117 and 47 HEK293T hits (115 and 47 with data), plotted as nTPM + 0.1 on a log scale; bars mark medians and the dashed line 1 nTPM. (F) For the 164 HEK293T hits, the cosine of each signature with the first singular vector of the 117 barely expressed signatures (computed without the 13 mitochondrially encoded genes) against the mean log₂FC of those 13 genes; magenta, barely expressed target (Pearson r = 0.87); blue, expressed target (r = 0.71). Exploratory."
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "The filter's only test of basal expression is whether the control mean is exactly zero.",
+      "body": "PIE's knockdown filter (src/pie/process/knockdown.py at commit e6eae9f, line 133; the file is unchanged since it was added on September 30, 2026) ports filter_on_target_knockdown from cell-load 0.10.4 (data_utils.py, line 342) [2][3]. In both, valid_ctrl = ~np.isclose(ctrl_means, 0.0) is the only check on the target's expression in control cells. A perturbation passes stage 1 when its mean target expression is below 0.30 of the control mean, cells are then kept when their own target expression is below 0.50 of it, and perturbations with fewer than 30 remaining cells are dropped. The Orion configuration enables the filter. The filter has no floor on basal expression. The release's DE step, which runs after the filter, keeps genes at 5 or more counts per million [2], so a target missing from the released gene list of 22,182 genes most likely fell below that level after its perturbation had passed the filter. The release does not record this step. In the release, no HEK293T or HCT116 row has a target whose control mean is exactly 0. The barely expressed targets have small positive means (median 0.00078 among the HEK293T hits) or are absent from the gene list.",
+      "limitations": "We read the code at the commits given but did not run it, so the step at which a perturbation or gene was removed is inferred from the code and not observed. The filter works on raw counts, whereas the released control means are log1p counts per 10,000, so the 0.01 floor is a working definition in the release's units and differs from the producers' expressed-gene set.",
+      "data": "PIE source at commit e6eae9f (November 19, 2026); cell-load v0.10.4; PIE X-Atlas/Orion release, Hugging Face commit abfa3da (October 22, 2026)",
+      "method": "The filter, its defaults (process.yaml) and the Orion overlay (orion.yaml) were read from the pinned sources. Array checksums were verified against the release's own meta.json."
+    },
+    {
+      "heading": "The release keeps most perturbations of barely expressed genes and few of expressed genes, most strongly in HEK293T.",
+      "body": "We classed each of the 18,331 genes named in the Orion guide library by its control mean in each cell line and asked which the release keeps. In HEK293T it keeps 2,407 of 3,261 targets absent from the gene list (73.8%), 1,208 of 2,502 with a control mean below 0.01 (48.3%), and 682 of 12,568 with a mean of at least 0.01 (5.4%). A barely expressed target is 11.6 times more likely to be kept than an expressed one (Fig. 1B). In HCT116 the figures are 76.2%, 62.2%, and 37.6%, a 1.8-fold difference. The contrast follows the knockdown reported by the producers, a median of 51.5% in HEK293T, compared with 75.4% in HCT116 [1]. A 30% residual threshold rejects most HEK293T perturbations of expressed genes but cannot reject a gene with no reads. As a result, barely expressed targets make up 3,615 of 4,297 HEK293T rows (84.1%), 4,597 of 8,987 HCT116 rows, and 8,212 of 13,284 rows overall (61.8%).",
+      "limitations": "Classes use the release's control means, which exist only for genes in its gene list. The guide library names 18,331 genes, fewer than the 18,903 protein-coding genes on the dataset card [1]; we used the names in the library.",
+      "data": "Orion guide library (figshare+ 10.25452/figshare.plus.29190726, version 3); PIE release meta.json, ctrl_means and perturbation identifiers",
+      "method": "All 10,007 perturbations in the release are named in the guide library. Kept means present as a row for that cell line."
+    },
+    {
+      "heading": "Of the 164 HEK293T perturbations with at least 50 DEGs, 117 target barely expressed genes, a share that falls at stricter effect sizes.",
+      "body": "Counting DEGs as tested genes with FDR < 0.05 and |log₂FC| > 0.25, 164 HEK293T rows have at least 50, and 117 of them (71.3%) target a barely expressed gene: 80 targets absent from the gene list and 37 with a control mean below 0.01. The share stays above half when the DEG count threshold is 20 (216 of 298) or 100 (75 of 107), when the floor is 0.001 (100 of 164) or 0.05 (128 of 164), and with no effect-size threshold (182 of 241), but falls to 35 of 67 at |log₂FC| > 0.5 and to 4 of 17 at |log₂FC| > 1 (Fig. 1D). These hits are therefore mostly of low amplitude, with a median of 121 DEGs (maximum 3,064), compared with 144 (maximum 1,414) for hits on expressed targets. Per row, perturbations of barely expressed genes are hits less often than perturbations of expressed genes (3.2% against 6.9%; Fisher p = 2.6 × 10⁻⁵). In HCT116, barely expressed targets account for 51 of 394 hits. Across both cell lines they are 168 of the 13,284 rows (1.3%).",
+      "limitations": "The 71.3% depends on the DE definition and falls at stricter effect sizes. These are counts of rows in one release; whether the responses are noise or effects of another kind is tested below and remains open.",
+      "data": "PIE X-Atlas/Orion release: fdr, tested, lfc_true, ctrl_means, ctx_ids, and pert_ids arrays",
+      "method": "DEGs were counted over tested genes. A target is barely expressed if it is absent from the released gene list or its control mean is below the floor (0.01 unless stated)."
+    },
+    {
+      "heading": "The targets are silent in bulk HEK293 RNA, and a test for silencing of neighboring genes finds none, though it has no demonstrated power in HEK293T.",
+      "body": "If the single-cell data simply missed low expression, bulk RNA would show it. In the Human Protein Atlas cell-line data, 9 of the 115 targets of the 117 hits with data reach 1 nTPM in HEK293 (median 0), whereas 42 of the 47 targets of the hits on expressed genes do (median 16; Fig. 1E). If CRISPR interference had silenced a neighboring gene, as can happen at shared promoters, that gene would fall. Of the 117 perturbations, 21 have an expressed, tested neighbor within 10 kb of a guide site. None of these neighbors is significantly down, compared with 0.41 expected by chance from each row's share of significantly down-regulated genes among its expressed, tested genes. The test detects such effects in HCT116, where 37 of 1,380 perturbations of expressed genes with an expressed neighbor show significant neighbor knockdown (3.97 expected). In HEK293T, however, only 1 of 247 such perturbations does (0.48 expected), and none of the 21 hits on expressed targets that have an expressed neighbor does (0.43 expected). The null result among the 117 therefore does not exclude neighbor silencing in this cell line.",
+      "limitations": "HPA profiles HEK293, the parent line of HEK293T. A neighbor effect outside 10 kb, or one too small to reach FDR < 0.05, is not excluded.",
+      "data": "Human Protein Atlas rna_celline (HEK293 consensus nTPM, 20,162 genes); GENCODE v44 transcript start sites; guide positions from the Orion guide library",
+      "method": "Targets were matched to HPA by Ensembl gene identifier. Neighbors are genes in the released gene list, other than the target, with any transcript start within 10 kb of a guide site and a control mean of at least 0.01; down means FDR < 0.05 and log₂FC < 0."
+    },
+    {
+      "heading": "The 117 signatures share one axis that follows mitochondrial transcripts, and the axis also runs through hits on expressed genes.",
+      "body": "The first singular vector of the 117 signatures accounts for 29.5% of their total sum of squares (the second, 3.7%), and 114 of the 117 have an absolute cosine of at least 0.30 with it. Recomputed without the 13 mitochondrially encoded genes, each signature's cosine with this axis correlates with its mean log₂FC over those 13 genes (Pearson r = 0.87, Spearman 0.77; Fig. 1F), so the axis separates perturbed cells with more mitochondrial transcripts than the pooled controls from those with fewer. The 47 hits on expressed targets also align with the axis (30 of 47 at an absolute cosine of at least 0.30; r = 0.71). A shared component of this kind fits the confounding that is one cause of excess false positives in tests against control cells [4], and it is the kind of systematic variation that inflates the scores of perturbation-prediction models [5].",
+      "limitations": "This analysis is exploratory. The mitochondrial measure is the mean change of 13 transcripts in the released log fold changes, because per-cell mitochondrial read shares are not part of the release, and the cause of the axis (guide, batch, or cell state) cannot be resolved from the processed release.",
+      "data": "PIE X-Atlas/Orion release, lfc_true and tested arrays for the 164 HEK293T hits",
+      "method": "Signatures are log₂FC over tested genes (untested set to 0), clipped at ±10, with the target's own column set to 0; the singular value decomposition is uncentered, and the orientation puts the median cosine above 0."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The affected hits are mostly weak responses, so the practical effect on models may be small.",
+      "body": "At |log₂FC| > 1 only 4 of 17 HEK293T hits target barely expressed genes, and at |log₂FC| > 0.5 the share falls to 35 of 67. Across both cell lines these hits are 168 of 13,284 rows (1.3%), and in HCT116, where knockdown is stronger, they are 51 of 394 hits. A model trained or scored mainly on strong responses, or on HCT116, would see few of them. The claim matters most for HEK293T analyses that count every perturbation with 50 or more DEGs at a low effect-size threshold."
+    },
+    {
+      "heading": "The shared response axis also runs through hits on expressed genes, so it does not mark the 117 as noise.",
+      "body": "Of the 47 hits on expressed targets, 30 also align with the axis, so it is a property of the HEK293T release rather than a signature of failed knockdown. The 117 responses could be effects of another kind, such as guide toxicity or seed-driven silencing of distant genes, which a 10 kb neighbor test would miss. They would still not reflect loss of the named gene, but they would be reproducible responses rather than test noise, and removing them would leave the axis in the remaining hits."
+    },
+    {
+      "heading": "A test that calls 3.2% of rows with silent targets hits is miscalibrated, so some hits on expressed genes may be false too.",
+      "body": "Perturbations of genes the cells do not express should rarely reach 50 DEGs, yet 3.2% of such HEK293T rows do, about half the rate for expressed targets (6.9%). This fits the excess false positives known for tests against control cells [4], and it implies that some of the 47 hits on expressed genes may be false as well. An expression floor would remove the most obvious cases but would not fix the test. The problem is therefore broader than the filter, and the expressed-target hits are not a clean reference."
+    },
+    {
+      "heading": "The filter's behavior was read from code rather than observed, and the expression floor is a working definition.",
+      "body": "The step at which each perturbation or gene was removed is inferred from the code at the commits given. The 0.01 floor is set in the release's log1p units, whereas the filter works on raw counts and the producers used their own expressed-gene set, and targets absent from the gene list are assumed to have fallen below the DE step's cutoff. Across floors, 100 to 128 of the 164 hits target barely expressed genes, so the finding holds, but exact counts depend on these choices."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Retest the hits across sequencing batches",
+        "plan": "From the raw X-Atlas/Orion HEK293T cells, re-test the 117 perturbations and the 47 hits on expressed genes against non-targeting cells from the same sequencing batch, treating each guide pair and batch as a replicate, and count DEGs that reproduce between independent batches. Record per-cell mitochondrial read shares to test the shared axis directly.",
+        "outcomes": "Fewer than half of the 117 keeping at least 50 reproducible DEGs, while at least half of the 47 do, would show that most broad responses on absent genes are noise. Similar reproducibility in both groups at a lower level would point to batch or cell state across the release. At least half of the 117 reproducing would count against the claim."
+      },
+      {
+        "title": "Re-target absent genes with new guides",
+        "plan": "In HEK293T cells with CRISPR interference, deliver independent guide pairs against a random sample of the 117 absent targets and the 47 expressed hit targets, beside non-targeting guides, in replicate Perturb-seq runs. Confirm basal expression of each target by quantitative PCR and measure DEGs, the mitochondrial axis, and knockdown where the target is detectable.",
+        "outcomes": "Responses that vanish with new guides for absent targets but persist for expressed ones would show that the original profiles do not reflect knockdown. Responses that persist for a few absent targets would suggest guide effects at other sites worth tracing. Responses that reproduce for most absent targets would call for another explanation, such as a role of undetected transcripts."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Do other processed Perturb-seq releases share the problem?",
+      "a": "At commit e6eae9f, PIE's processing configurations enable the same filter for two other genetic data sets (named arc_vcc_25 and jiang) and leave it off for the Replogle screens. Repeating the selection analysis on each release (the share of targeted genes kept by expression class) would show where perturbations of absent genes dominate. The problem should be worst where knockdown is weakest."
+    },
+    {
+      "q": "How much do these rows change a model's apparent skill?",
+      "a": "Training and scoring a perturbation model on the HEK293T release with and without perturbations of barely expressed targets, and scoring it separately on the two groups, would measure how much of its apparent skill comes from predicting the shared axis rather than gene-specific effects."
+    }
+  ],
+
+  "prior_art": "Restricting knockdown analyses to expressed genes is standard: a genome-scale Perturb-seq study targeted all expressed genes [6], and the X-Atlas/Orion producers measured knockdown only for expressed genes [1]. Perturbations of genes the cells do not express have been used as nulls with no expected effect, to show that random halves of a perturbation's cells agree more often than independent replicates [7]. Tests against non-targeting control cells are known to give excess false positives [4], and systematic variation is known to inflate perturbation-prediction scores [5]. We found no report that the PIE release of X-Atlas/Orion lacks an expression floor, that its knockdown filter enriches for perturbations of absent genes, or that these dominate its HEK293T hits.",
+
+  "data": [
+    {"name": "PIE release of X-Atlas/Orion (Arc Institute)", "detail": "Preprocessed arrays for 13,284 perturbation rows (8,987 HCT116, 4,297 HEK293T) over 22,182 genes; Hugging Face commit abfa3da, checksums verified.", "links": [{"label": "huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion", "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion"}]},
+    {"name": "PIE and cell-load source code", "detail": "knockdown.py and the Orion configuration at PIE commit e6eae9f; data_utils.py at cell-load v0.10.4.", "links": [{"label": "github.com/ArcInstitute/pie", "url": "https://github.com/ArcInstitute/pie"}, {"label": "github.com/ArcInstitute/cell-load", "url": "https://github.com/ArcInstitute/cell-load"}]},
+    {"name": "X-Atlas/Orion guide library and dataset card", "detail": "Guide pairs for 18,331 named target genes with guide positions (figshare+ version 3); the producers' dataset card.", "links": [{"label": "doi.org/10.25452/figshare.plus.29190726", "url": "https://doi.org/10.25452/figshare.plus.29190726"}, {"label": "huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion", "url": "https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion"}]},
+    {"name": "Human Protein Atlas cell-line RNA", "detail": "HEK293 consensus nTPM for 20,162 genes (rna_celline.tsv, HPA version 23).", "links": [{"label": "v23.proteinatlas.org/about/download", "url": "https://v23.proteinatlas.org/about/download"}]},
+    {"name": "GENCODE v44", "detail": "Transcript start sites for the neighboring-gene check.", "links": [{"label": "gencodegenes.org", "url": "https://www.gencodegenes.org/human/release_44.html"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Huang et al. 2025, bioRxiv. “X-Atlas/Orion: genome-wide Perturb-seq datasets via a scalable fix-cryopreserve platform for training dose-dependent biological foundation models.” Dataset card at huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion.", "url": "https://doi.org/10.1101/2025.06.11.659105"},
+    {"n": 2, "text": "Arc Institute 2026. PIE source code (src/pie/process/knockdown.py and configs) and the PIE X-Atlas/Orion release with its dataset card.", "url": "https://github.com/ArcInstitute/pie"},
+    {"n": 3, "text": "Arc Institute 2026. cell-load 0.10.4, filter_on_target_knockdown (src/cell_load/utils/data_utils.py).", "url": "https://github.com/ArcInstitute/cell-load/blob/v0.10.4/src/cell_load/utils/data_utils.py"},
+    {"n": 4, "text": "Barry et al. 2024, Genome Biology. “Robust differential expression testing for single-cell CRISPR screens at low multiplicity of infection.”", "url": "https://doi.org/10.1186/s13059-024-03254-2"},
+    {"n": 5, "text": "Viñas Torné et al. 2025, Nature Biotechnology. “Systema: a framework for evaluating genetic perturbation response prediction beyond systematic variation.”", "url": "https://doi.org/10.1038/s41587-025-02777-8"},
+    {"n": 6, "text": "Replogle et al. 2022, Cell. “Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.”", "url": "https://doi.org/10.1016/j.cell.2022.05.013"},
+    {"n": 7, "text": "Huang 2026, arXiv:2610.32962. “Shared clones make random cell halves look reproducible in pooled screens.”", "url": "https://arxiv.org/abs/2610.32962"}
+  ],
+
+  "sketch": "sketches/orion-expression-floor.svg"
+}

@@ -1,0 +1,22 @@
+number	field	source	note
+400,000	summary	[7]	Pavlick et al. 2026 profiled 409,755 tissue biopsies by DNA sequencing (Methods)
+17.4	summary	[7]	Pavlick et al. 2026: 17.4% of MTAP loss events were detected in specimens with <20% tissue tumor purity (Results)
+20	summary; evidence[0].body; evidence[0].limitations; figures[0].caption	[7]	purity cutoff of the Pavlick et al. 2026 statement (<20%); also our parameter: types with at least 20 deletions (03_analysis.py)
+6,740	summary; prior_art	[7]	Pavlick et al. 2026: 6,740 tissue biopsies with DNA and RNA results and exon-level MTAP annotation (Results)
+10	summary; evidence[0].body; evidence[0].method; evidence[2].body; evidence[2].method; figures[0].caption; terms.experiment; terms.win	parameter	slopes are per 10 points of purity or leukocyte fraction; 10% tumor content in the proposed experiment; 10-point win margin
+5	summary; evidence[3].body; evidence[3].method; figures[1].caption; terms.lose	parameter	5th-percentile threshold (95% specificity); types with at least 5 deletions; 5-fold cross-validation; 5-point lose margin
+95	figures[1].caption; figures[1].alt; evidence[3].method	parameter	specificity at which thresholds are set (03_analysis.py)
+80	summary; evidence[3].body	parameter	purity bin edge (0.8)
+60	evidence[3].body; terms.experiment; terms.win	parameter	purity bin edge (0.6); 60 specimens in the proposed experiment; 60% tumor content in the win criterion
+40	summary; evidence[1].body; evidence[3].body; evidence[3].heading; terms.win	parameter	purity bin edge (0.4)
+0.4	figures[1].alt	parameter	purity bin edge
+0.5	evidence[0].body; figures[0].caption	parameter	purity restriction of the sensitivity analysis
+1	evidence[0].method; evidence[1].limitations; evidence[1].method; data	parameter	minimum median log2 RNA for the gene scan; reference slope of 1; the +1 in log2(x + 1) and 2^RNA − 1
+3	evidence[0].method	parameter	minimum tumors per class per cancer type (headline cohort)
+15	evidence[1].body	parameter	minimum clonal deletions per type for per-type fits
+0	evidence[0].method; evidence[1].body; evidence[1].method; evidence[3].method; evidence[0].limitations	identifier	GISTIC2 neutral code; ABSOLUTE total copy number of zero; random seed 0; interval bound
+-2	evidence[0].method	identifier	GISTIC2 thresholded code for deep deletion
+01	evidence[0].method	identifier	TCGA barcode sample type for primary tumor
+2	evidence[1].method	identifier	base of the log2 transform (2^RNA − 1)
+100	terms.experiment	parameter	upper number of specimens in the proposed experiment
+90	terms.experiment	parameter	upper tumor content in the proposed experiment

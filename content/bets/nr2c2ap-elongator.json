@@ -1,0 +1,242 @@
+{
+  "slug": "nr2c2ap-elongator",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "tRNA modification",
+    "Co-essentiality",
+    "Orphan genes"
+  ],
+  "title": "*NR2C2AP* may act in the Elongator tRNA-modification pathway, as its CRISPR fitness profile tracks pathway genes",
+  "short": "NR2C2AP and Elongator",
+  "card": "In two independent sets of CRISPR screens, losing *NR2C2AP* slows cancer cells in step with losing Elongator and its partner tRNA-modifying enzymes. Inherited Elongator defects cause familial dysautonomia.",
+  "significance": "A small protein named for a nuclear receptor it was reported to bind may be a working part of the machinery that modifies the wobble base of several transfer RNAs, a change cells need to read the genetic code efficiently. In CRISPR screens of more than a thousand cancer cell lines, the cells that grow worse without the Elongator complex and its partner enzymes are the same ones that grow worse without *NR2C2AP*, and the pattern repeats in an independent screen collection. This pathway is defective in familial dysautonomia and has been tied to motor neuron disease and to drug resistance in melanoma. If the assignment holds, a gene known mainly for reported nuclear-receptor partnerships would gain a role in translation, and these conditions a new gene to study.",
+  "summary": "We propose that NR2C2AP, a small and little-studied protein, acts in the pathway that modifies the wobble uridine at position 34 (U34) of several transfer RNAs (tRNAs). In this pathway, the six-subunit Elongator complex (ELP1 to ELP6), assisted by KTI12 and DPH3 (also called KTI11), adds a carboxymethyl group to U34 [1][2]. The methyltransferase ALKBH8, with its partner TRMT112, completes 5-methoxycarbonylmethyluridine (mcm5U) [3]. CTU1 and CTU2, supplied with sulfur through URM1 and MOCS3, add sulfur to the base to make its 2-thio form, mcm5s2U [2][4] (Fig. 1A). These modifications help tRNAs read their codons accurately and efficiently [1][4]. A splicing mutation in *ELP1* causes familial dysautonomia [5], *ELP3* variants have been associated with motor neuron degeneration [6], and melanoma cells driven by mutant BRAF depend on U34 enzymes and use them to resist targeted therapy [7]. NR2C2AP owes its name to a 2003 report that this 139-amino-acid protein binds and represses the orphan nuclear receptor TR4, encoded by *NR2C2* [8]. A later study reported that it also binds TR2 and enhances estrogen receptor β activity, and proposed that it promotes lung cancer growth [16]. No role in tRNA modification has been proposed for it. Two public analyses of CRISPR screens already place it beside Elongator genes without comment. A co-essentiality network figure in the FIREWORKS study links NR2C2AP to ELP1, ELP2, ELP3, ELP6, CTU2, and MOCS3 [9], and a co-essential module built from an earlier DepMap release groups it with Elongator subunits, KTI12, the thiolation genes, ALKBH8, and DPH3 [10].\n\nWe asked how tightly and how specifically *NR2C2AP* follows this pathway. We used DepMap 24Q4, which gives gene effects estimated by Chronos for 1,178 cancer cell lines [11]. We removed the five strongest principal components (shared growth and screen-quality factors) and correlated every gene with *NR2C2AP* across the lines. Its ten closest partners were all pathway genes, led by *ELP2* (r = 0.455; P = 2.7 × 10⁻⁶¹), *ELP6* (0.449), and *CTU2* (0.439), with *ALKBH8* and *CTU1* next (Fig. 1B). Scored by its mean correlation with nine core genes, *NR2C2AP* ranked first of 17,907 genes (0.415), ahead even of pathway members outside that core set, *MOCS3* (0.363), *CTU1* (0.357), and *DPH3* (0.301) (Fig. 1C). In Sanger's Project Score screens [12], made with a different library in 324 lines, the ten closest partners were again all pathway genes. On the core-set score, *NR2C2AP* ranked fourth, behind only three pathway members. The link is specific to the tRNA branch. Genes needed only for diphthamide, a modification of a translation factor whose synthesis also uses DPH3, stayed near zero (Fig. 1E). NR2C2AP does not appear in BioPlex 3.0 protein-interaction maps [13], so it is probably not a stable subunit. All of the evidence also comes from one kind of assay. Measuring wobble uridine modifications in tRNA from cells lacking *NR2C2AP* would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of the three steps that turn tRNA wobble uridine into mcm5s2U and the enzymes of each step; NR2C2AP's 15 closest partners in DepMap, nearly all pathway genes, with NR2C2 near zero; a histogram of every gene's mean correlation with nine core pathway genes, with NR2C2AP at the top; a scatter of correlations with NR2C2AP in DepMap against Project Score, with pathway genes in the upper right; correlations with NR2C2AP by gene group; and pathway gene pairs correlating in DepMap but not in HAP1 genetic-interaction screens.",
+      "caption": "NR2C2AP's fitness profile follows the Elongator and wobble uridine thiolation pathway in two screen collections. (A) The pathway that modifies U34 of several cytosolic tRNAs; which step, if any, involves NR2C2AP is unknown. (B) The 15 genes whose DepMap 24Q4 gene effects correlate best with *NR2C2AP* across 1,178 cell lines after removing five principal components (blue, pathway genes); its namesake partner *NR2C2* ranks 8,358th (r = 0.001). (C) Mean correlation of each of 17,907 genes with nine core pathway genes (*ELP1* to *ELP6*, *KTI12*, *CTU2*, and *URM1*; log scale); the dashed line is the 99th percentile for *NR2C2AP* against 10,000 random sets of nine genes (0.031). Pathway genes outside the core set are marked in blue, except *TRMT112* (near zero), a cofactor shared by many methyltransferases. (D) Correlation of each of 16,439 genes with *NR2C2AP* in DepMap against Project Score (325 screens of 324 lines, same processing); blue, the 14 pathway genes, including *TRMT112*, a cofactor shared by many methyltransferases. (E) Correlation with *NR2C2AP* in DepMap for gene groups: Elongator and *KTI12*, thiolation (*CTU1*, *CTU2*, *URM1*, and *MOCS3*), *ALKBH8* and *TRMT112*, *DPH3*, the five genes needed only for diphthamide synthesis, eight cytosolic iron-sulfur assembly genes, 11 other tRNA-modifying enzymes, and *NR2C2* and *NR2C1*. (F) Correlations among 13 pathway genes (78 pairs) and of *NR2C2AP* with each of them, in DepMap and across 222 HAP1 genetic-interaction screens; bars mark medians (DepMap 0.360 and HAP1 0.032 for the pairs).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In DepMap, the ten genes whose loss best matches the loss of *NR2C2AP* are all genes of the wobble uridine pathway.",
+      "body": "After the five strongest principal components were removed, the closest partners of *NR2C2AP* across 1,178 cell lines were *ELP2* (r = 0.455), *ELP6* (0.449), *CTU2* (0.439), *ELP5* (0.433), *KTI12* (0.429), *ELP1* (0.417), *ELP3* (0.414), *MOCS3* (0.371), *ELP4* (0.361), and *URM1* (0.341), followed by *ALKBH8* (0.321) and *CTU1* (0.306) (Fig. 1B). Without the principal-component step, 9 of the top 10 were pathway genes, the other being *MMS19*, a cytosolic iron-sulfur assembly gene. The relation runs both ways: *NR2C2AP* was the closest partner of *ELP2* and of *ELP4* among all genes, and the second closest of *KTI12*. Loss of *NR2C2AP* costs fitness in many lines (mean gene effect −0.397; 34.0% of lines below −0.5), so its profile carries enough signal to compare.",
+      "limitations": "Co-essentiality shows that two genes matter in the same cell lines. It cannot show that their proteins work together, or at which step. All lines are cancer-derived and grown in culture.",
+      "data": "DepMap Public 24Q4 CRISPRGeneEffect (Chronos), 1,178 cell lines and 17,916 genes.",
+      "method": "Genes with values in at least 100 lines were kept. Missing values were mean-imputed, the matrix was centered, the top five principal components were subtracted, missing values were restored, and Pearson correlations were computed over pairwise-complete lines with two-sided t-test P values."
+    },
+    {
+      "heading": "Among all 17,907 genes outside the core of the pathway, *NR2C2AP* tracks the core most closely.",
+      "body": "We scored every gene by its mean correlation with nine core genes (*ELP1* to *ELP6*, *KTI12*, *CTU2*, and *URM1*). *NR2C2AP* ranked first (0.415), above the pathway genes that were left out of the core, *MOCS3* (0.363), *CTU1* (0.357), *DPH3* (0.301), and *ALKBH8* (0.224) (Fig. 1C). The first gene not known to act in the pathway, *RNF25*, scored 0.175. Random sets of nine genes gave *NR2C2AP* a mean correlation of at most 0.031 in 99% of 10,000 draws. A missing pathway component or close collaborator would show this pattern, outranking known members on this score without an assigned role.",
+      "limitations": "The score rewards any gene whose loss is felt in the same lines, including genes that act upstream, for example by supplying a cofactor. The core set was chosen from the known pathway, so the ranking says nothing about which step NR2C2AP serves.",
+      "data": "DepMap Public 24Q4 CRISPRGeneEffect (Chronos).",
+      "method": "For each gene, the mean Pearson correlation with the nine core genes was computed on the principal-component-corrected matrix after mean imputation and standardization; core genes themselves were excluded from the ranking. The background drew 10,000 random sets of nine genes from NR2C2AP's own correlations (seed 34)."
+    },
+    {
+      "heading": "Independent Project Score screens and an Avana-only subset of DepMap give the same answer.",
+      "body": "Project Score screened 324 lines with a different library at another institute [12], one of them twice, and we used all 325 screens. When these screens were processed the same way, the ten closest partners of *NR2C2AP* were *ELP4* (0.549), *ELP1* (0.526), *KTI12* (0.486), *ELP5* (0.479), *ELP3* (0.468), *DPH3* (0.463), *ELP2* (0.454), *MOCS3* (0.436), *URM1* (0.408), and *CTU1* (0.398), and *NR2C2AP* was the closest partner of *KTI12* and *ELP6*. On the core-set score it ranked fourth (0.457), behind three pathway genes, *CTU1* (0.532), *MOCS3* (0.504), and *DPH3* (0.465), and well ahead of the next gene, *ZNF259* (also called *ZPR1*; 0.288). Across 16,439 genes measured in both, correlations with *NR2C2AP* agreed only loosely overall (r = 0.263), so the agreement is concentrated in the pathway genes (Fig. 1D). Because DepMap 24Q4 merges in Sanger's screens, we also removed the 331 DepMap lines that had a Sanger-library screen (315) or no Avana-library screen. In the remaining 847 lines, *NR2C2AP* still ranked first on the core-set score (0.389), with 9 of its top 10 partners in the pathway, the exception being *PPP4R1*.",
+      "limitations": "The two collections share many cell lines, so their agreement is replication across libraries and laboratories more than across biology. Both measure growth in culture.",
+      "data": "Sanger Project Score (Behan et al. 2019) corrected log fold changes, 325 screens of 324 lines and 17,995 genes; DepMap 24Q4 CRISPRScreenMap.",
+      "method": "Project Score symbols were updated to current names (for example *IKBKAP* to *ELP1*), and the matrix was processed exactly as DepMap. Avana-only lines are DepMap models with an Avana-library screen and no KY-library screen."
+    },
+    {
+      "heading": "The link is specific to the tRNA branch and does not extend to diphthamide synthesis, most other tRNA enzymes, or *NR2C2*.",
+      "body": "DPH3 serves both Elongator and the synthesis of diphthamide, a modified histidine on translation elongation factor 2. *DPH3* correlated with *NR2C2AP* at 0.262, whereas the five genes needed only for diphthamide ranged from −0.033 to 0.086 (Fig. 1E). Of 11 other tRNA-modifying enzymes, ten correlated between −0.009 and 0.104. The exception, *ADAT2* (0.205), edits the wobble base of other tRNAs. Among cytosolic iron-sulfur assembly genes, only *MMS19* (0.251) and *GLRX3* (0.212) stood out. *TRMT112* (0.007), which partners many methyltransferases besides ALKBH8, was flat. The namesake *NR2C2* scored 0.001, ranking 8,358th.",
+      "limitations": "The *NR2C2* result cannot test a partnership with NR2C2, because *NR2C2* knockout barely changes growth (mean gene effect −0.108, SD 0.137; 0.8% of lines below −0.5), leaving little signal to correlate.",
+      "data": "DepMap Public 24Q4 CRISPRGeneEffect (Chronos).",
+      "method": "Correlations with *NR2C2AP* after principal-component correction for named gene groups. Diphthamide only: *DPH1*, *DPH2*, *DPH5*, *DPH6*, and *DPH7*. Other tRNA enzymes: *TRMT61A*, *TRMT6*, *METTL1*, *WDR4*, *NSUN2*, *PUS1*, *PUS7*, *TRMT1*, *QTRT1*, *ADAT2*, and *ADAT3*."
+    }
+  ],
+  "against": [
+    {
+      "heading": "No protein-interaction map places NR2C2AP with Elongator, so it is unlikely to be a stable subunit",
+      "body": "In BioPlex 3.0 [13], ELP3 interacted with ELP1, ELP2, and ELP4 in HEK293T cells and also with KTI12 in HCT116 cells. NR2C2AP, however, was absent from both networks, which cover 13,957 and 10,115 proteins. A transient or substoichiometric partner, or a protein acting upstream, would fit this absence. An unrelated function that happens to matter in the same cell lines would fit it too."
+    },
+    {
+      "heading": "All of the support comes from one kind of measurement, cancer-cell growth after gene knockout",
+      "body": "Two screen collections agree, but both read fitness in dividing cancer lines, and the effect could be indirect. NR2C2AP might supply a cofactor or regulate the abundance of pathway enzymes without touching tRNA. Its weaker correlations with the iron-sulfur assembly genes *MMS19* (0.251) and *GLRX3* (0.212) leave such upstream roles open. No biochemical measurement of tRNA modification in cells lacking NR2C2AP exists."
+    },
+    {
+      "heading": "Protein abundance offers only modest support, and HAP1 genetic interactions cannot address the question",
+      "body": "In CCLE proteomics of 366 lines [14], NR2C2AP protein, after the same correction, correlated with BOLA2 (r = 0.223; P = 1.6 × 10⁻⁵) and KTI12 (0.207; P = 6.7 × 10⁻⁵), but none of its ten closest proteins belonged to the pathway. Across 222 HAP1 genetic-interaction screens [15], NR2C2AP correlated with *KTI12* at 0.175 and *ELP2* at 0.030. But pathway genes did not correlate with each other there either (median 0.032 over 78 pairs, against 0.360 in DepMap), so these screens cannot recover the pathway (Fig. 1F)."
+    },
+    {
+      "heading": "The co-essential link is visible in public resources and has been drawn before without interpretation",
+      "body": "NR2C2AP appears beside ELP1, ELP2, ELP3, ELP6, CTU2, and MOCS3 in a FIREWORKS network figure [9] and inside a co-essential module with Elongator and thiolation genes [10], and DepMap's portal lists the correlations. Neither paper discusses NR2C2AP. This page adds the assignment itself, its replication and specificity, and a test, but the underlying observation is not new."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure U34 modifications without NR2C2AP",
+        "plan": "Knock out *NR2C2AP* in two or three human cell lines, with *ELP3* knockout as a positive control and re-expression of NR2C2AP as a rescue. Measure mcm5U, mcm5s2U, and ncm5U in total tRNA by mass spectrometry of nucleosides, and 2-thiolation of tRNA-Lys, tRNA-Gln, and tRNA-Glu by APM gel retardation.",
+        "outcomes": "Loss of mcm5s2U close to the *ELP3* control, reversed by rescue, would place NR2C2AP in the pathway. A partial drop would suggest an accessory or upstream role, and normal modification would point to another explanation for the shared fitness profile, such as a role in the same cells' translation needs."
+      },
+      {
+        "title": "Find NR2C2AP's step and partners",
+        "plan": "Map NR2C2AP's neighbors by proximity labeling and by affinity purification of tagged protein from cells with and without Elongator, and test whether Elongator assembles, binds tRNA, and is loaded with its cofactor without NR2C2AP. Separately measure cm5U and mcm5U intermediates to locate the step.",
+        "outcomes": "Specific contacts with Elongator, KTI12, or the thiolation enzymes would point to a direct role at that step. Contacts only with cofactor-supply proteins would point upstream, and no contacts despite a modification defect would suggest an indirect regulator."
+      },
+      {
+        "title": "Test consequences in neurons and tumors",
+        "plan": "If modification falls, test codon-biased reporters rich in AAA, CAA, and GAA codons, neuronal differentiation and survival in stem cell-derived sensory neurons, and the dependence of BRAF-mutant melanoma cells on NR2C2AP during MAPK inhibition. Look for rare damaging *NR2C2AP* variants in cohorts with unexplained sensory neuropathy or neurodevelopmental disease.",
+        "outcomes": "Codon-specific translation defects, neuronal loss, or drug sensitization matching those of Elongator loss would make NR2C2AP a candidate gene and target in these settings. Weaker or absent phenotypes would suggest that it modulates the pathway without being needed for its main functions."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would a protein of this pathway have been named for a nuclear receptor?",
+      "a": "The name comes from a two-hybrid and co-immunoprecipitation study that found NR2C2AP binding the TR4 receptor and repressing its activity in reporter assays [8]. That finding and a role in tRNA modification are not mutually exclusive. The fitness data cannot test the receptor link, because *NR2C2* knockout barely affects growth in any line."
+    },
+    {
+      "q": "Could NR2C2AP matter for cancers that depend on wobble uridine modification?",
+      "a": "Melanoma cells driven by mutant BRAF depend on ELP3 and CTU1 or CTU2, and inhibiting MAPK signaling together with these enzymes kills them [7]. If NR2C2AP is needed for the same modification, its loss should sensitize such cells in the same way. A small protein without enzymatic activity is not an obvious drug target, but it could reveal an interface that is."
+    },
+    {
+      "q": "Would cells or animals tolerate losing NR2C2AP?",
+      "a": "Mice lacking ALKBH8 lose mcm5U and mcm5s2U from their tRNAs yet appear normal [3], whereas a partial loss of ELP1 causes familial dysautonomia [5]. The consequence of losing NR2C2AP would therefore depend on which step it serves and how completely. Cancer cells lose fitness without it, which suggests the role is not trivial in dividing cells."
+    }
+  ],
+  "prior_art": "Two public analyses of CRISPR screens show the observation without interpreting it. A co-essentiality network in the FIREWORKS study (Figure 6A) links NR2C2AP to ELP1, ELP2, ELP3, ELP6, CTU2, and MOCS3, and the text names only ELP1 and ELP2 [9]. In a genome-wide set of co-essential modules from an earlier DepMap release, module 197 holds NR2C2AP with ELP2 to ELP6, IKBKAP (ELP1), KTI12, CTU1, CTU2, URM1, MOCS3, ALKBH8, and DPH3, again without discussion [10]. The functions proposed for NR2C2AP are repression of the TR4 receptor [8] and, in a later study, binding of TR2 and enhancement of estrogen receptor β activity [16]. We add the assignment of NR2C2AP to the wobble uridine pathway, its replication in independent screens, its specificity for the tRNA branch, and a direct test.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "CRISPRGeneEffect (Chronos gene effects, 1,178 cell lines) and CRISPRScreenMap (to separate Avana-library and KY-library screens).",
+      "links": [
+        {
+          "label": "depmap.org",
+          "url": "https://depmap.org/portal/data_page/?tab=allData"
+        }
+      ]
+    },
+    {
+      "name": "Sanger Project Score (Behan et al. 2019)",
+      "detail": "Essentiality matrices, corrected log fold changes for 325 screens of 324 cell lines (HT-29 screened twice).",
+      "links": [
+        {
+          "label": "cog.sanger.ac.uk",
+          "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+        }
+      ]
+    },
+    {
+      "name": "CCLE proteomics (Nusinow et al. 2020)",
+      "detail": "Normalized TMT protein quantification; NR2C2AP was measured in 366 cell lines.",
+      "links": [
+        {
+          "label": "gygi.hms.harvard.edu",
+          "url": "https://gygi.hms.harvard.edu/publications/ccle.html"
+        }
+      ]
+    },
+    {
+      "name": "BioGRID ORCS 2.0.19 (Billmann et al. 2026)",
+      "detail": "Quantitative genetic interaction scores from 222 query-knockout CRISPR screens in HAP1 cells.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org",
+          "url": "https://orcs.thebiogrid.org/"
+        }
+      ]
+    },
+    {
+      "name": "BioPlex 3.0",
+      "detail": "Affinity purification and mass spectrometry networks from HEK293T and HCT116 cells.",
+      "links": [
+        {
+          "label": "bioplex.hms.harvard.edu",
+          "url": "https://bioplex.hms.harvard.edu/interactions.php"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Huang et al. 2005, RNA. “An early step in wobble uridine tRNA modification requires the Elongator complex.”",
+      "url": "https://doi.org/10.1261/rna.7247705"
+    },
+    {
+      "n": 2,
+      "text": "Huang et al. 2008, RNA. “A genome-wide screen identifies genes required for formation of the wobble nucleoside 5-methoxycarbonylmethyl-2-thiouridine in Saccharomyces cerevisiae.”",
+      "url": "https://doi.org/10.1261/rna.1184108"
+    },
+    {
+      "n": 3,
+      "text": "Songe-Møller et al. 2010, Molecular and Cellular Biology. “Mammalian ALKBH8 possesses tRNA methyltransferase activity required for the biogenesis of multiple wobble uridine modifications implicated in translational decoding.”",
+      "url": "https://doi.org/10.1128/MCB.01602-09"
+    },
+    {
+      "n": 4,
+      "text": "Dewez et al. 2008, Proceedings of the National Academy of Sciences. “The conserved wobble uridine tRNA thiolase Ctu1-Ctu2 is required to maintain genome integrity.”",
+      "url": "https://doi.org/10.1073/pnas.0709404105"
+    },
+    {
+      "n": 5,
+      "text": "Slaugenhaupt et al. 2001, American Journal of Human Genetics. “Tissue-specific expression of a splicing mutation in the IKBKAP gene causes familial dysautonomia.”",
+      "url": "https://doi.org/10.1086/318810"
+    },
+    {
+      "n": 6,
+      "text": "Simpson et al. 2009, Human Molecular Genetics. “Variants of the elongator protein 3 (ELP3) gene are associated with motor neuron degeneration.”",
+      "url": "https://doi.org/10.1093/hmg/ddn375"
+    },
+    {
+      "n": 7,
+      "text": "Rapino et al. 2018, Nature. “Codon-specific translation reprogramming promotes resistance to targeted therapy.”",
+      "url": "https://doi.org/10.1038/s41586-018-0243-7"
+    },
+    {
+      "n": 8,
+      "text": "Yang et al. 2003, Journal of Biological Chemistry. “Identification of a novel testicular orphan receptor-4 (TR4)-associated protein as repressor for the selective suppression of TR4-mediated transactivation.”",
+      "url": "https://doi.org/10.1074/jbc.M207116200"
+    },
+    {
+      "n": 9,
+      "text": "Amici et al. 2021, Life Science Alliance. “FIREWORKS: a bottom-up approach to integrative coessentiality network analysis.”",
+      "url": "https://doi.org/10.26508/lsa.202000882"
+    },
+    {
+      "n": 10,
+      "text": "Wainberg et al. 2021, Nature Genetics. “A genome-wide atlas of co-essential modules assigns function to uncharacterized genes.”",
+      "url": "https://doi.org/10.1038/s41588-021-00840-z"
+    },
+    {
+      "n": 11,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 12,
+      "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR-Cas9 screens.”",
+      "url": "https://doi.org/10.1038/s41586-019-1103-9"
+    },
+    {
+      "n": 13,
+      "text": "Huttlin et al. 2021, Cell. “Dual proteome-scale networks reveal cell-specific remodeling of the human interactome.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.04.011"
+    },
+    {
+      "n": 14,
+      "text": "Nusinow et al. 2020, Cell. “Quantitative proteomics of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.12.023"
+    },
+    {
+      "n": 15,
+      "text": "Billmann et al. 2026, Cell. “Global genetic interaction network of a human cell maps conserved principles and informs functional interpretation of gene co-essentiality profiles.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.03.044"
+    },
+    {
+      "n": 16,
+      "text": "Fang et al. 2013, Oncology Reports. “Testicular orphan nuclear receptor 4-associated protein 16 promotes non-small cell lung carcinoma by activating estrogen receptor β and blocking testicular orphan nuclear receptor 2.”",
+      "url": "https://doi.org/10.3892/or.2012.2107"
+    }
+  ],
+  "sketch": "sketches/nr2c2ap-elongator.svg"
+}

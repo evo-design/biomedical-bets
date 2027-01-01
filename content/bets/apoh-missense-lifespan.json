@@ -1,0 +1,256 @@
+{
+  "slug": "apoh-missense-lifespan",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Drug targets",
+  "topics": [
+    "Mendelian randomization",
+    "Lifespan",
+    "Lipoproteins"
+  ],
+  "title": "APOH’s genetic link to parental lifespan may come from its Cys325Gly variant rather than from APOH levels",
+  "short": "APOH variant and lifespan",
+  "card": "Genetically lower APOH tracks shorter parental lifespan only through the missense variant Cys325Gly. A non-coding variant lowering APOH half as much shows no lifespan effect, so raising APOH may not lengthen life.",
+  "significance": "Inherited variation that lowers the blood protein APOH, also called β2-glycoprotein I, is linked to shorter parental lifespan, but the link may come from one protein-altering variant, Cys325Gly, rather than from how much APOH people carry. Cys325Gly also raises LDL cholesterol, apolipoprotein B, and lipoprotein(a), whereas a non-coding variant that lowers APOH about half as much changes neither these lipids nor lifespan. Beyond adding a new genetic association with human lifespan, the result would be interesting for drug-target screens, which treat inherited differences in protein levels as natural experiments. This case passes their usual check against assay artifacts, agreement between two assays, yet the protein’s level appears not to matter. If this interpretation is right, raising APOH would not be expected to lengthen life.",
+  "summary": "We propose that the genetic association between lower plasma APOH (β2-glycoprotein I) and shorter parental lifespan comes from the missense variant rs1801689 (Cys325Gly, called Cys306Gly in the mature protein) rather than from the level of APOH. Studies that use protein-level genetics to find drug targets treat variants that change a protein’s blood level as natural experiments. If less of a protein shortens life, every variant that lowers it should shorten life in proportion to how much it lowers it. The UK Biobank Pharma Proteomics Project measured APOH with the Olink assay. In its genetic study of 33,687 people of European ancestry [1], Open Targets resolves six independent APOH signals [2] (Fig. 1A). The strongest is Cys325Gly, whose C allele (frequency 3.1%) lowers APOH by 1.46 SD. In a genome-wide study of parental lifespan in UK Biobank and LifeGen [3], each copy of this allele is associated with a 5% higher hazard of death, which corresponds to a protective effect of 0.033 log hazard units per SD higher APOH (P = 2.7 × 10⁻⁵). If level mattered, the second signal, an intronic variant that lowers APOH by 0.72 SD per allele, should raise the log hazard by 0.024 per allele. These data could detect that effect with 77% power. The intronic signal shows no effect (0.0001 per SD of APOH, P = 0.99), and the two estimates differ (P = 0.023). All four other signals that could be tested pool to −0.006 (P = 0.56) (Fig. 1B).\n\nThe two variants agree on traits that a true change in APOH level should affect. Per SD higher APOH, both raise triglycerides by about 0.05 SD and lower the risk of atrial fibrillation by similar amounts (Fig. 1D). This agreement suggests that Cys325Gly truly lowers APOH, and a second protein assay, SomaScan in the Fenland study [4], measures a similar fall (Fig. 1C). They differ in their effects on cholesterol-carrying particles. Cys325Gly changes LDL cholesterol, apolipoprotein B, and lipoprotein(a) in Pan-UK Biobank [5] and statin use in FinnGen [6], and the intronic signal changes none of them (Fig. 1D). Open Targets colocalizes Cys325Gly with genetic association studies of LDL cholesterol, apolipoprotein B, total cholesterol, and lipoprotein(a), whereas the intronic signal colocalizes with none of them (Fig. 1E). The substitution breaks a disulfide bond in the domain of APOH that binds phospholipids [7], the variant tags an APOH association with lipoprotein(a) [8], and a large lipid genetics study had already linked it to higher LDL cholesterol [9]. Its lifespan effect may therefore run through these particles, or through a change in what APOH does, rather than through how much APOH circulates. If so, raising APOH would not be expected to lengthen life. Genetic studies that use Cys325Gly as a stand-in for APOH level, as a recent drug-target study of atrial fibrillation did [10], would then capture the variant’s own effects along with any effect of APOH level.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure showing the six APOH protein signals along chromosome 17, the parental lifespan estimate for each signal, the effect of Cys325Gly on APOH in two protein assays, the effects of the missense and intronic signals on seven traits, and their colocalization with lipid traits and atrial fibrillation.",
+      "caption": "The lifespan association at *APOH* is confined to the missense variant Cys325Gly, which, unlike the intronic signal 2, also changes cholesterol-carrying lipoproteins. (A) The six Olink APOH credible sets in Open Targets 26.12 (UK Biobank Pharma Proteomics Project, 33,687 participants) at their lead variants, with the effect per alternative allele on APOH; signal 1 is Cys325Gly (rs1801689), and signal 2 is intronic. Gray bars mark Ensembl gene spans. (B) Parental lifespan per SD higher APOH (Wald ratio from Timmers et al. 2019; positive values mean longer life), with 95% CIs. Where a lead variant is missing from the lifespan file, the member of its credible set with the highest posterior probability is used; signal 5 has no member there. The pooled estimate is the fixed-effect inverse-variance mean of signals 2, 3, 4, and 6. The dotted line marks the Cys325Gly estimate. (C) Effect of the Cys325Gly C allele on APOH measured with Olink and with SomaScan (Fenland study, 10,708 participants), with 95% CIs. (D) Effects per SD higher APOH of signals 1 and 2 on triglycerides, LDL cholesterol, apolipoprotein B, and lipoprotein(a) (Pan-UK Biobank, SD units), atrial fibrillation and statin use (FinnGen R12, log odds), and parental lifespan (log hazard, protective), with 95% CIs. Above the gray line the two signals agree, and below it only signal 1 has an effect. (E) Highest colocalization posterior (H4) in Open Targets of each signal with genetic association studies of six traits; colors as in D; a missing bar means that no colocalization was reported. The dashed line marks H4 = 0.8.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The missense lead variant carries the parental lifespan association, and a well-powered intronic APOH signal does not.",
+      "body": "Per SD higher APOH, Cys325Gly gave a parental lifespan effect of 0.033 log hazard units (95% CI 0.018 to 0.049; P = 2.7 × 10⁻⁵) [3]. The intronic second signal gave 0.0001 (95% CI −0.024 to 0.024; P = 0.99). If only APOH level mattered, its allele would raise the log hazard by 0.024, an effect the lifespan data could detect with 77% power (expected z −2.7 in the study’s protective coding). The two estimates differ (z = 2.27, P = 0.023). Signals 2, 3, 4, and 6 pooled to −0.006 (95% CI −0.025 to 0.014; P = 0.56). The five testable signals disagree with one another (Cochran’s Q 13.0 on 4 degrees of freedom, P = 0.011). Signal 3, whose allele raises APOH by 0.50 SD, points the other way (−0.031, P = 0.098), and it differs from Cys325Gly (P = 0.0016).",
+      "limitations": "The lifespan contrast rests on one outcome study, and the difference between the two variants is moderate in strength. The signal-2 lead is missing from the lifespan file, so a credible-set member with almost the same APOH effect (−0.72 SD) stands in for it. UK Biobank contributes to both the protein and the lifespan data.",
+      "data": "UK Biobank Pharma Proteomics Project Olink APOH credible sets (Open Targets Platform 26.12); Timmers et al. 2019 parental lifespan summary statistics (UK Biobank and LifeGen)",
+      "method": "Alleles were aligned to the alternative allele of each GRCh38 variant, and GRCh38 positions were placed on GRCh37 with the UCSC liftOver chain. The Wald ratio is the outcome beta divided by the pQTL beta, with standard error equal to the outcome standard error divided by the absolute pQTL beta. Pooling used fixed-effect inverse-variance weights, differences between two ratios used a z-test assuming independence, and power was computed for a two-sided test at α = 0.05, taking the Cys325Gly point estimate as the true effect."
+    },
+    {
+      "heading": "Both variants raise triglycerides and lower atrial fibrillation risk in proportion to their effect on APOH, as a true change in APOH level would.",
+      "body": "Per SD higher APOH, Cys325Gly raised inverse-rank-normalized triglycerides by 0.052 SD (P = 2.6 × 10⁻²⁵) and the intronic signal by 0.051 SD (P = 1.4 × 10⁻¹⁰) in European-ancestry Pan-UK Biobank participants [5], a difference of z = 0.2. For atrial fibrillation in FinnGen R12 (63,532 cases, 252,810 controls) [6], the log odds per SD higher APOH were −0.092 (P = 0.0015) and −0.124 (P = 2.2 × 10⁻⁸), a difference of z = 0.9. Open Targets colocalizes the intronic signal with a triglyceride study (H4 0.99) and only weakly with atrial fibrillation (H4 0.57). A proteome-wide study had already named APOH as protective for atrial fibrillation [11]. Agreement on these two traits suggests that the fall in APOH caused by the missense variant behaves like the intronic variant’s fall in level.",
+      "limitations": "Agreement on two traits does not show that all of the missense variant’s apparent fall in APOH is a fall in functional protein. Ratios are expressed in Olink SD units, which may not map linearly onto protein mass.",
+      "data": "Pan-UK Biobank flat files (triglycerides, field 30870); FinnGen R12 endpoint I9_AF; Open Targets Platform 26.12 colocalization table",
+      "method": "Outcome effects were aligned to the same alleles as the pQTL betas and divided by them. Where the signal-2 lead was missing from FinnGen, the credible-set member with the highest posterior probability present was used."
+    },
+    {
+      "heading": "The missense variant changes LDL cholesterol, apolipoprotein B, lipoprotein(a), and statin use, and the intronic signal does not.",
+      "body": "Per SD higher APOH, Cys325Gly lowered LDL cholesterol by 0.049 SD, apolipoprotein B by 0.055 SD, and lipoprotein(a) by 0.046 SD (all P < 10⁻¹⁵), whereas the intronic signal gave −0.010 (P = 0.18), −0.001 (P = 0.92), and +0.014 (P = 0.12). The differences between the variants had z = −4.4, −5.8, and −5.7. Statin use in FinnGen (183,578 cases) followed the same split, −0.091 log odds per SD (P = 7.2 × 10⁻⁸) against −0.002 (P = 0.89), z = −4.2. The rise in LDL cholesterol with the C allele agrees with an earlier lipid genetics study, in which rs1801689 was the variant most strongly associated with LDL cholesterol at *APOH* [9]. In Open Targets, Cys325Gly colocalizes with LDL cholesterol, apolipoprotein B, total cholesterol, and lipoprotein(a) studies at H4 above 0.999, with lower APOH going with higher lipids. The intronic signal colocalizes with none of them. Cys325Gly colocalizes with 1,263 studies at H4 of at least 0.8 and the intronic signal with 62. The substitution breaks the Cys281–Cys306 disulfide bond in domain V, the phospholipid-binding domain [7], and the lipoprotein(a) variant found at *APOH* is in perfect linkage disequilibrium with Cys325Gly [8].",
+      "limitations": "These lipid effects show that the variant acts on lipoproteins, not that its lifespan effect runs through them. Of the weaker signals, signal 6 has nominal associations with lipoprotein(a) and apolipoprotein B in the Cys325Gly direction (P = 0.0037 and 0.035), and signal 3 has an opposite association with statin use (P = 0.0045). Colocalization rows come from the Open Targets pipeline and depend on its fine-mapping.",
+      "data": "Pan-UK Biobank flat files (LDL cholesterol 30780, apolipoprotein B 30640, lipoprotein(a) 30790); FinnGen R12 endpoint RX_STATIN; Open Targets Platform 26.12 colocalization table",
+      "method": "Same alignment and Wald ratios as above. Colocalization was summarized as the highest H4 across Open Targets rows for each signal and trait, using exact trait names, and as the number of distinct partner studies with H4 of at least 0.8."
+    },
+    {
+      "heading": "A second protein assay measures a similar fall in APOH, so the association is unlikely to be an antibody-binding artifact.",
+      "body": "A protein-altering variant can change how an assay’s binding reagent recognizes a protein without changing how much protein there is, and such epitope effects are a known caution for affinity-based protein genetics [12]. Here the aptamer-based SomaScan assay in the Fenland study [4] gave −1.66 SD per C allele (SE 0.038), compared with −1.46 SD (SE 0.022) with Olink, and Open Targets colocalizes the two signals with the same direction (H4 0.9999). Older studies associated the variant with APOH levels measured by ELISA [13] and by a bead immunoassay [14]. Together with the shared triglyceride and atrial fibrillation effects, these results argue that Cys325Gly truly lowers APOH and that mismeasurement does not explain its lifespan association.",
+      "limitations": "SomaScan, ELISA, and bead immunoassays all rely on binding reagents, and APOH has not been measured by genotype with mass spectrometry. The two platforms report effects in their own SD units.",
+      "data": "Fenland SomaScan v4 APOH credible set and its colocalization with the Olink set (Open Targets Platform 26.12)",
+      "method": "The SomaScan effect is the reported beta at rs1801689 in the Fenland credible set, which was fine-mapped by a different method from the Olink set. The colocalization row is the Open Targets record for the two sets."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The lifespan contrast rests on one outcome study and a moderate difference between the two variants",
+      "body": "The missense and intronic estimates differ at P = 0.023, and the intronic test had 77% power, so a true level effect would be missed about one time in four. That power assumes the Cys325Gly point estimate. At the lower end of its 95% CI, power falls to 30%. An independent longevity study of survival to the 90th percentile age [15] gives −0.0073 log odds per SD higher APOH at Cys325Gly (SE 0.047; P = 0.88). That estimate is far too imprecise to confirm or refute either variant. UK Biobank contributes to the protein study, the lifespan study, and Pan-UK Biobank."
+    },
+    {
+      "heading": "Cys325Gly may change what APOH does, so its lifespan effect could still act through the protein",
+      "body": "The claim is about the level of APOH. The substitution removes a disulfide bond in the phospholipid-binding domain, and APOH from people who carry it together with a second variant in that domain fails to bind negatively charged phospholipids [7]. A lifespan effect of an altered APOH would still be an effect of APOH biology. A drug that changed APOH function, rather than its amount, might reproduce it. The present data cannot separate an altered protein from the variant’s effects on lipoproteins."
+    },
+    {
+      "heading": "The route through lipoproteins is inferred from parallel associations and has not been tested",
+      "body": "Cys325Gly raises LDL cholesterol, apolipoprotein B, and lipoprotein(a), and variants at *LDLR* and *LPA*, genes that control LDL cholesterol and lipoprotein(a), are among the lifespan loci of the same parental lifespan study [3]. But no analysis here estimates how much of the variant’s lifespan effect runs through these lipids. A variant that raises LDL cholesterol by a few hundredths of an SD per SD of APOH might account for only part of a 5% higher hazard per allele, and other effects of the variant could contribute."
+    },
+    {
+      "heading": "The non-coding APOH signals are imprecise, and one points the other way, which makes them a weaker reference",
+      "body": "Across the five testable signals, Cochran’s Q is 13.0 (P = 0.011), mostly because Cys325Gly differs from the rest. The four non-lead signals alone give Q = 3.6 (P = 0.31). Signal 3 points opposite to Cys325Gly (−0.031 per SD, P = 0.098), and its credible set includes a second missense variant, Ser107Asn, with posterior probability 0.10. The pooled non-lead estimate (95% CI −0.025 to 0.014) excludes the Cys325Gly value but not a small level effect."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Test the lipoprotein route in existing data",
+        "plan": "Fit multivariable Mendelian randomization of parental lifespan on APOH together with LDL cholesterol, apolipoprotein B, and lipoprotein(a), and test whether the Cys325Gly association with lifespan survives adjustment for its lipid effects. Repeat the variant-by-variant comparison in other lifespan and mortality studies, such as FinnGen death endpoints.",
+        "outcomes": "A Cys325Gly lifespan effect that largely disappears after lipid adjustment would point to lipoproteins as the route. A partial drop would leave room for an effect of altered APOH, and an effect unchanged by adjustment would argue for a lipid-independent route."
+      },
+      {
+        "title": "Find more ways to lower APOH genetically",
+        "plan": "Test rare predicted loss-of-function and other protein-lowering variants in *APOH* (exome burden in UK Biobank) and non-coding variants that change *APOH* expression in liver for association with lifespan, lipids, and atrial fibrillation.",
+        "outcomes": "Variants that lower APOH without lifespan or LDL effects would confirm that the level of APOH does not matter for lifespan. A lifespan effect from protein-truncating variants would revive a level effect, and lipid effects from them would implicate loss of the protein."
+      },
+      {
+        "title": "Measure the variant’s effects in carriers",
+        "plan": "In carriers and non-carriers of Cys325Gly, measure APOH by targeted mass spectrometry, the binding of purified APOH to phospholipids and to lipoprotein(a), and detailed lipoprotein profiles.",
+        "outcomes": "Normal APOH mass with impaired binding would place the effect in protein function. Lower mass with normal binding would support a level change whose lipid effects need another explanation, and partial changes in both would argue for testing each in cell models."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How could one amino acid change in APOH alter lipoproteins?",
+      "a": "APOH circulates on lipoproteins and binds negatively charged phospholipids through its fifth domain. Cys325Gly removes the Cys281–Cys306 disulfide bond that holds this domain in shape [7]. The authors who found the *APOH* lipoprotein(a) variant suggested that weaker binding to oxidized phospholipids on apolipoprotein(a) lets more lipoprotein(a) circulate [8], and a family-based study linked the variant to triglyceride and apolipoprotein E levels [16]. The intronic signal lowers APOH without touching the domain, which fits the idea that a change in binding matters more than the amount."
+    },
+    {
+      "q": "How often might a single missense variant make a protein look like a cause?",
+      "a": "Protein-level genetic screens often rest on one strong variant near the gene, and when that variant alters the protein, effects of the altered protein cannot be separated from effects of its level. Epitope effects are one recognized reason for caution and were estimated to affect up to 12% of such results [12]. This case shows a second reason for caution, which applies even when two assays agree. Checking whether an independent non-coding signal, where one exists, gives the same estimate is a simple test that could be applied across a whole proteome."
+    }
+  ],
+  "prior_art": "rs1801689 was known to be associated with plasma APOH measured by ELISA [13] and by bead immunoassay [14] and to break a disulfide bond in the phospholipid-binding domain; APOH from people carrying it together with a second variant in that domain failed to bind phospholipids [7]. It tags the *APOH* association with lipoprotein(a) [8], it was the variant most strongly associated with LDL cholesterol at *APOH* in a large lipid genetics study [9], and a family-based study linked it to triglyceride and apolipoprotein E levels [16]. A 2025 drug-target study used rs1801689 as an instrument for APOH in atrial fibrillation [10], and a proteome-wide study named APOH as protective for atrial fibrillation [11]. Cautions about protein-altering variants in protein genetics focus on epitope artifacts [12]. We know of no report linking APOH or this variant to lifespan. We add the parental lifespan association, show that it is confined to the missense variant when compared with a well-powered intronic signal, and split the variant’s effects into level-like and variant-specific ones.",
+  "data": [
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "Credible sets, member variants, and colocalization rows of the UK Biobank Pharma Proteomics Project Olink APOH study (six signals, 26 members) and the Fenland SomaScan APOH study, from the bulk parquet release.",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/target/ENSG00000091583"
+        },
+        {
+          "label": "Release files",
+          "url": "http://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.12/output/"
+        }
+      ]
+    },
+    {
+      "name": "Timmers et al. 2019 parental lifespan GWAS",
+      "detail": "Summary statistics for parental survival from UK Biobank and LifeGen, HRC imputation, GRCh37, APOH window.",
+      "links": [
+        {
+          "label": "Edinburgh DataShare",
+          "url": "https://datashare.ed.ac.uk/handle/10283/3209"
+        }
+      ]
+    },
+    {
+      "name": "Deelen et al. 2019 longevity GWAS",
+      "detail": "Survival to the 90th percentile age, GWAS Catalog GCST008598, APOH window.",
+      "links": [
+        {
+          "label": "GWAS Catalog",
+          "url": "https://www.ebi.ac.uk/gwas/studies/GCST008598"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen release 12",
+      "detail": "Statin use (RX_STATIN, 183,578 cases, 316,770 controls) and atrial fibrillation (I9_AF, 63,532 cases, 252,810 controls), APOH window read by remote tabix.",
+      "links": [
+        {
+          "label": "finngen.fi/en/access_results",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Pan-UK Biobank",
+      "detail": "LDL cholesterol, apolipoprotein B, triglycerides, and lipoprotein(a) (fields 30780, 30640, 30870, and 30790, inverse-rank-normalized), European-ancestry columns, APOH window.",
+      "links": [
+        {
+          "label": "pan.ukbb.broadinstitute.org",
+          "url": "https://pan.ukbb.broadinstitute.org/"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl REST (GRCh38) and UCSC liftOver",
+      "detail": "Variant Effect Predictor consequences of the 26 credible-set members, gene coordinates of *APOH* and *PRKCA*, and the hg38-to-hg19 chain.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        },
+        {
+          "label": "UCSC liftOver chains",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 2,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 3,
+      "text": "Timmers et al. 2019, eLife. “Genomics of 1 million parent lifespans implicates novel pathways and common diseases and distinguishes survival chances.”",
+      "url": "https://doi.org/10.7554/eLife.39856"
+    },
+    {
+      "n": 4,
+      "text": "Pietzner et al. 2021, Science. “Mapping the proteo-genomic convergence of human diseases.”",
+      "url": "https://doi.org/10.1126/science.abj1541"
+    },
+    {
+      "n": 5,
+      "text": "Karczewski et al. 2025, Nature Genetics. “Pan-UK Biobank genome-wide association analyses enhance discovery and resolution of ancestry-enriched effects.”",
+      "url": "https://doi.org/10.1038/s41588-025-02335-7"
+    },
+    {
+      "n": 6,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 7,
+      "text": "Sanghera et al. 1997, Human Molecular Genetics. “Identification of structural mutations in the fifth domain of apolipoprotein H (β2-glycoprotein I) which affect phospholipid binding.”",
+      "url": "https://doi.org/10.1093/hmg/6.2.311"
+    },
+    {
+      "n": 8,
+      "text": "Hoekstra et al. 2021, Arteriosclerosis, Thrombosis, and Vascular Biology. “Genome-wide association study highlights APOH as a novel locus for lipoprotein(a) levels.”",
+      "url": "https://doi.org/10.1161/ATVBAHA.120.314965"
+    },
+    {
+      "n": 9,
+      "text": "Willer et al. 2013, Nature Genetics. “Discovery and refinement of loci associated with lipid levels.”",
+      "url": "https://doi.org/10.1038/ng.2797"
+    },
+    {
+      "n": 10,
+      "text": "Tao et al. 2025, Journal of Translational Medicine. “Genomic data-driven framework for drug target discovery in atrial fibrillation.”",
+      "url": "https://doi.org/10.1186/s12967-025-07217-4"
+    },
+    {
+      "n": 11,
+      "text": "Jia et al. 2025, BMC Cardiovascular Disorders. “Proteome-wide Mendelian randomization identifies drug targets for atrial fibrillation/flutter.”",
+      "url": "https://doi.org/10.1186/s12872-025-05383-3"
+    },
+    {
+      "n": 12,
+      "text": "Kuliesius et al. 2025, bioRxiv. “Epitope effect prevalence in affinity-based pQTL studies.”",
+      "url": "https://doi.org/10.1101/2025.06.20.660695"
+    },
+    {
+      "n": 13,
+      "text": "Kamboh et al. 1999, Lupus. “Genetic variation in apolipoprotein H (β2-glycoprotein I) affects the occurrence of antiphospholipid antibodies and apolipoprotein H concentrations in systemic lupus erythematosus.”",
+      "url": "https://doi.org/10.1191/096120399678840909"
+    },
+    {
+      "n": 14,
+      "text": "Mather et al. 2016, Scientific Reports. “Genome-wide significant results identified for plasma apolipoprotein H levels in middle-aged and older adults.”",
+      "url": "https://doi.org/10.1038/srep23675"
+    },
+    {
+      "n": 15,
+      "text": "Deelen et al. 2019, Nature Communications. “A meta-analysis of genome-wide association studies identifies multiple longevity genes.”",
+      "url": "https://doi.org/10.1038/s41467-019-11558-2"
+    },
+    {
+      "n": 16,
+      "text": "Leduc et al. 2008, Journal of Lipid Research. “Comprehensive evaluation of apolipoprotein H gene (APOH) variation identifies novel associations with measures of lipid metabolism in GENOA.”",
+      "url": "https://doi.org/10.1194/jlr.M800155-JLR200"
+    }
+  ],
+  "sketch": "sketches/apoh-missense-lifespan.svg"
+}

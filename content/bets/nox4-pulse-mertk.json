@@ -1,0 +1,128 @@
+{
+  "slug": "nox4-pulse-mertk",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cardiovascular",
+  "modality": "Biomarkers",
+  "topics": ["Human genetics", "Blood pressure", "Plasma proteomics"],
+
+  "title": "Two *NOX4* signals may each raise pulse pressure and plasma MERTK; one also shifts SEMA3F, SEMA4C, and CLEC4G",
+  "short": "NOX4, pulse pressure, and MERTK",
+  "card": "At two weakly correlated *NOX4* signals, the allele that raises pulse pressure also raises plasma MERTK and, at one, lowers an arterial *NOX4* transcript. NOX4 blockers might then raise pulse pressure.",
+
+  "significance": "Inherited differences at two separate spots in the *NOX4* gene may each raise pulse pressure, the gap between systolic and diastolic pressure that widens as arteries stiffen, and the blood level of MERTK, a receptor shed by immune cells into plasma. NOX4 is an enzyme of blood vessel walls that makes hydrogen peroxide. The two spots are weakly correlated, and at each the same variant leads both traits, though three other nearby variants that alter MERTK show no fine-mapped pulse-pressure signal. At the spot with the larger effect on pulse pressure, the version that raises both measures appears to lower NOX4 in vessels. If these markers follow NOX4 activity, drugs that block NOX4 might raise MERTK and pulse pressure rather than lower them, which trials could check from stored blood.",
+
+  "summary": "We propose that two separate variant signals in *NOX4* may each raise pulse pressure together with plasma MERTK, and that the first also shifts plasma SEMA3F, SEMA4C, and CLEC4G. NOX4 is an NADPH oxidase that makes hydrogen peroxide in the vessel wall. In mice, extra endothelial NOX4 widens vessels and lowers blood pressure [1]. The locus is an established pulse-pressure locus, and the A allele of rs2289125, which lowers pulse pressure, raised *NOX4* expression in human endothelial cells [2]. MERTK is a receptor used by macrophages to clear dying cells. ADAM17 cleaves it into a soluble form that circulates, in a pathway that needs NADPH oxidase activity (NOX2 in that study) [3]. The genetic association values are public, but the pairing of pulse pressure with plasma MERTK at this locus has not been reported.\n\nIn Open Targets Platform release 26.12 [4], fine-mapping of a pulse-pressure study of 1,028,980 Europeans [5] gives two credible sets in *NOX4*, one led by rs494144 (r² 0.99 with rs564699) and one by rs2289125. The leads lie 26 kb apart and are weakly correlated (r² 0.078, D′ 0.56 in 1000 Genomes Europeans [6]) (Fig. 1A, E). In the same release, fine-mapping of plasma MERTK in 34,049 UK Biobank participants [7] gives credible sets led by the same two variants. It also gives three further MERTK credible sets in the window, led by other variants, none of which shares a variant with a pulse-pressure credible set. The third pulse-pressure set in the window shares none with a MERTK set. At each signal, the allele that raises pulse pressure raises MERTK: rs494144 T (pulse pressure P = 5.4 × 10⁻²⁹; MERTK P = 2.0 × 10⁻³¹) and rs2289125 C (P = 1.4 × 10⁻⁶⁵ and 1.2 × 10⁻²⁶) (Fig. 1B). A larger meta-analysis that includes UK Biobank also links both leads to plasma MERTK, but its catalog record does not name the effect allele [14]. The platform's colocalization test [8] gives a posterior probability of one shared variant rather than two distinct ones (H4) of 0.998 at the first signal and 0.999 at the second (Fig. 1C). The first signal also leads the credible sets for plasma SEMA3F, SEMA4C, and CLEC4G (P from 1.1 × 10⁻¹⁸ to 3.5 × 10⁻¹⁴; H4 0.98 to 0.998), and the second leads the set for VSNL1. In each case the allele that raises pulse pressure raises the protein. SEMA3F and SEMA4C also share one of the other MERTK signals, and a second CLEC4G set is led by a variant that belongs to the second MERTK set. None of these proteins is encoded near *NOX4*.\n\nThe direction of the *NOX4* change is known only at the second signal. In GTEx arteries [9], the rs2289125 C allele lowers the *NOX4* transcript ENST00000393282 (aorta, P = 7.2 × 10⁻¹⁶) and shifts which of the gene's transcript start sites is used, both colocalizing with pulse pressure (Fig. 1D). In endothelial cells, the opposite allele raised *NOX4* [2]. The allele that raises pulse pressure and MERTK therefore appears to lower vascular NOX4, which argues against NOX4-driven shedding as the link. The first signal has no *NOX4* expression signal in the platform, so its assignment to *NOX4* rests on position. If the markers follow lifelong NOX4 activity, the NOX1 and NOX4 inhibitor GKT137831 (setanaxib), tested in phase 2 trials in diabetic kidney disease, primary biliary cholangitis, and pulmonary fibrosis [10][11][12], might raise plasma MERTK and pulse pressure. Stored trial plasma could show whether it does.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a map of the NOX4 region with fine-mapped variants of two pulse-pressure credible sets and two plasma MERTK credible sets at the same two positions, plus a NOX4 artery QTL at the second; bars of z-scores for pulse pressure and five plasma proteins at each signal; colocalization probabilities near 1 for each protein and the NOX4 QTLs with pulse pressure; effects of the rs2289125 C allele in seven NOX4 QTL sets, lowering one transcript and raising use of an alternative transcript start; and a linkage matrix showing the two signals weakly correlated.",
+      "caption": "Two weakly correlated signals in *NOX4* each raise pulse pressure and plasma MERTK. (A) Top, protein-coding genes of the region; the gray band marks the zoom. Bottom, fine-mapped variants (stalk height, posterior inclusion probability) of the two pulse-pressure credible sets (Keaton et al., 1,028,980 people; blue, signal 1 led by rs494144; magenta, signal 2 led by rs2289125), the two plasma MERTK credible sets (UK Biobank, 34,049 people), and the best-colocalizing *NOX4* transcript-usage QTL (GTEx tibial artery; green). (B) z-scores (effect divided by standard error) of the allele that raises pulse pressure at each signal (rs494144 T, rs2289125 C) for pulse pressure and for each plasma protein whose credible set the lead variant belongs to; missing bars mean no credible set. (C) Open Targets colocalization H4 (one shared variant against two distinct ones, computed from posterior inclusion probabilities) between each pulse-pressure set and the protein sets and *NOX4* QTL sets; dashed line, 0.8. The first signal shares no variant with any *NOX4* QTL set. (D) Effect of the rs2289125 C allele in the 7 GTEx *NOX4* QTL credible sets that contain it: expression of transcript ENST00000393282 or of an exon (violet) and relative use of the 5′ transcript start shared with ENST00000531342 (green). (E) Linkage disequilibrium (r²) among the leads in 1000 Genomes Europeans.",
+      "after": 2
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "The *NOX4* locus carries two separate pulse-pressure signals.",
+      "body": "In the Open Targets fine-mapping of the pulse-pressure GWAS of Keaton and colleagues [4][5], two of the 3 credible sets within 500 kb of *NOX4* contain the leads used here. The first is led by rs494144 (posterior inclusion probability 0.48), with rs564699 at 0.24, and the second by rs2289125 (1.0). The leads lie 33 kb and 7 kb from the 5′ end of *NOX4*, inside the gene. In 1000 Genomes Europeans [6], rs494144 and rs564699 are in near-complete linkage (r² 0.99), and both are weakly correlated with rs2289125 (r² 0.078 and 0.076; D′ 0.56 and 0.55) (Fig. 1A, E). The allele that raises pulse pressure is the T allele of rs494144 (P = 5.4 × 10⁻²⁹) and the C allele of rs2289125 (P = 1.4 × 10⁻⁶⁵).",
+      "limitations": "The first signal rests on one fine-mapping of one study. No other pulse-pressure study in the platform has a credible set that colocalizes with it, whereas the second signal recurs in many. The first signal cannot be narrowed between rs494144 and rs564699, and both signals also colocalize with height (H4 0.996 and 1.000), so the locus acts on more than blood pressure.",
+      "data": "Open Targets Platform 26.12 (credible_set, credible_set_variant, study); Ensembl REST pairwise LD, 1000 Genomes phase 3 EUR",
+      "method": "Credible sets overlapping *NOX4* ± 500 kb (GRCh38) were read with their variants, posterior inclusion probabilities, effects, standard errors, and P values. LD was taken from the Ensembl pairwise endpoint for the European super-population."
+    },
+    {
+      "heading": "At both signals, the allele that raises pulse pressure raises plasma MERTK, and the two traits colocalize.",
+      "body": "Plasma MERTK in the UK Biobank Pharma Proteomics Project [7] has credible sets led by the same variants. The rs494144 T allele raises MERTK with z = 11.7 (P = 2.0 × 10⁻³¹), compared with z = 11.2 for pulse pressure. The rs2289125 C allele raises it with z = 10.7 (P = 1.2 × 10⁻²⁶), compared with z = 17.1 for pulse pressure (Fig. 1B). The signs agree at both signals. The platform's colocalization is a Bayesian test [8] applied to the fine-mapped posterior inclusion probabilities. It weighs only one shared variant against two distinct ones, so H4 is high even when the sets overlap only modestly. It gives H4 0.998 and 0.999 with effects of the same sign, and the summed product of posterior inclusion probabilities (CLPP [13]) is 0.33 and 0.52 (Fig. 1C). *MERTK* lies on chromosome 2, so both are trans effects of the *NOX4* locus.",
+      "limitations": "The directions for plasma MERTK come from one antibody-based assay in one cohort. A multi-cohort meta-analysis that includes UK Biobank (76,892 people for MERTK) also lists both leads among its MERTK associations (P = 3 × 10⁻⁵⁷ and 5 × 10⁻⁵⁴) [14]. Its catalog record names no effect allele, however, so it cannot confirm the direction, and the platform's sign for its first-signal set, which runs opposite to UK Biobank's, cannot be interpreted. MERTK also has three other credible sets in the window that share no variant with a pulse-pressure set, so the region affects MERTK through more than the two pulse-pressure signals. A trans effect could act through cell numbers or another gene at the locus. Colocalization with a shared lead variant does not show that pulse pressure and MERTK are causally linked to each other.",
+      "data": "UK Biobank Pharma Proteomics Project (Olink), MERTK, as fine-mapped in Open Targets Platform 26.12; Open Targets colocalization",
+      "method": "Effects are reported for the alternative allele and were aligned to the allele that raises pulse pressure; z is the effect divided by its standard error. H4 and CLPP are the platform's precomputed values for the pulse-pressure and MERTK credible-set pairs. Directions use the UK Biobank Pharma Proteomics Project sets, whose alleles are harmonized; credible sets built from GWAS Catalog top hits without a stated effect allele were not used for direction."
+    },
+    {
+      "heading": "The first signal also moves plasma SEMA3F, SEMA4C, and CLEC4G, and the second moves VSNL1.",
+      "body": "Among UK Biobank plasma proteins, rs494144 lies in the credible sets of 4 proteins (those for SEMA3F and SEMA4C are led by rs564699): MERTK, SEMA3F (P = 1.1 × 10⁻¹⁸), CLEC4G (P = 6.3 × 10⁻¹⁷), and SEMA4C (P = 3.5 × 10⁻¹⁴), each raised by the T allele (z 7.6 to 11.7). Each colocalizes with the first pulse-pressure signal (H4 0.98 to 0.998), but the summed products of posterior inclusion probabilities are 0.29 for SEMA3F, 0.33 for SEMA4C, and only 0.05 for CLEC4G, whose credible set spreads over many variants. At the second signal, rs2289125 lies in the sets of 2 proteins, MERTK and VSNL1 (P = 5.0 × 10⁻¹⁴, z 7.5, H4 1.000, CLPP 0.66), each raised by the C allele (Fig. 1B, C). rs494144 lies in no VSNL1 credible set, and rs2289125 in no SEMA3F, SEMA4C, or CLEC4G set. However, CLEC4G has a second set led by chr11:89,483,257 (P = 3.7 × 10⁻²¹), a variant that also belongs to the second MERTK set. SEMA3F and SEMA4C share with MERTK a set led by chr11:89,449,498, which shares no variant with a pulse-pressure set.",
+      "limitations": "These proteins were measured on one platform in one cohort, and apart from SEMA3F and SEMA4C, which are both semaphorins, they have no known connection to each other or to NOX4. Absence of a credible set at one signal does not exclude an effect there.",
+      "data": "UK Biobank Pharma Proteomics Project credible sets in Open Targets Platform 26.12",
+      "method": "All UK Biobank plasma-protein credible sets containing rs494144, rs564699, or rs2289125 were listed; the effect and P value shown are those of rs494144 (first signal) or rs2289125 (second signal) in each set."
+    },
+    {
+      "heading": "At the second signal, the allele that raises pulse pressure and MERTK lowers an arterial *NOX4* transcript.",
+      "body": "Of 29 *NOX4* QTL credible sets in the window, 7 contain rs2289125, all from GTEx [9]. The C allele lowers transcript ENST00000393282 in aorta (effect −0.38, P = 7.2 × 10⁻¹⁶, CLPP with pulse pressure 0.93), in tibial artery, and in subcutaneous fat, and lowers an exon in tibial artery. It raises the relative use of the transcript start shared with ENST00000531342 in the same tissues (aorta +0.58, P = 1.2 × 10⁻²⁴) (Fig. 1D). The variant lies in the first exon of ENST00000393282, just upstream of the start of ENST00000531342. The platform's colocalization of these sets with pulse pressure reaches H4 1.000, with CLPP from 0.05 to 0.95. Warren and colleagues found that the A allele of rs2289125, which lowers pulse pressure, raises *NOX4* expression in human endothelial cells but not in vascular smooth muscle cells [2]. Together these results link lower endothelial NOX4 to the haplotype that raises pulse pressure and MERTK. None of the 29 *NOX4* QTL sets shares variants with the first signal.",
+      "limitations": "The arterial transcript changes go in both directions, so the net change in NOX4 protein is not known, and GTEx tissue mixes endothelial, smooth muscle, and other cells. The direction at the first signal is unknown.",
+      "data": "GTEx release 10 transcript, exon, and transcript-usage QTL credible sets in Open Targets Platform 26.12; Warren et al. 2017",
+      "method": "*NOX4* QTL credible sets overlapping the window were listed with the effect of rs2289125 where present, and CLPP was computed between each and the second pulse-pressure set."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Which way NOX4 activity moves on the risk haplotype is uncertain, so the predicted direction for NOX4 inhibitors could be wrong.",
+      "body": "At the second signal the C allele lowers one arterial *NOX4* transcript but raises use of another start site, so the net change in NOX4 protein is unknown. GTEx arteries also mix endothelial, smooth muscle, and other cells. At the first signal there is no *NOX4* expression signal at all, so its assignment to *NOX4* rests on position. Both signals also colocalize with height. If the variants act through another gene, or raise NOX4 in some cell type, the prediction that inhibitors would raise MERTK and pulse pressure would not follow."
+    },
+    {
+      "heading": "Pulse pressure and plasma MERTK may be parallel effects of the variants, not a marker and the trait it reflects.",
+      "body": "Colocalization shows that one variant drives both signals, not that MERTK tracks the arterial process behind pulse pressure. The protein effects are all trans. MERTK, CLEC4G, VSNL1, and the two semaphorins SEMA3F and SEMA4C have no known link to each other or to NOX4, so the effects could reflect cell numbers or a change in a tissue other than the vessel wall. Three further MERTK signals in the window, one shared with SEMA3F and SEMA4C, have no pulse-pressure credible set, so the region shifts these proteins through more than the pulse-pressure signals. The allele that raises MERTK appears to lower NOX4, which argues against NADPH oxidase-driven shedding [3]. Without a mechanism, a drug could move one measure without the other."
+    },
+    {
+      "heading": "The protein directions come from one assay in one cohort, and the first pulse-pressure signal from one study.",
+      "body": "Every protein direction used here was measured with one antibody-based panel in UK Biobank participants (34,049 for MERTK). A larger meta-analysis that includes those participants also links both leads to MERTK [14], but without a stated effect allele it cannot show which allele raises it. No other pulse-pressure study in the platform has a credible set that colocalizes with the first signal, which also cannot be narrowed between two variants. The two-signal argument against chance therefore rests on a first signal that has not been seen elsewhere. A second proteomic platform or cohort could fail to show the MERTK pairing at one of the signals."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Check both signals in other data",
+        "plan": "Look up rs494144 and rs2289125 against plasma MERTK, SEMA3F, SEMA4C, and CLEC4G in public protein QTL studies that use a different assay, and against pulse pressure in studies outside the one fine-mapped here. Search endothelial and arterial expression data beyond GTEx for a *NOX4* expression effect of the first signal, keeping the allele of each row.",
+        "outcomes": "The same allele raising MERTK on a second assay, and the first signal recurring in another pulse-pressure study, would make the pairing hard to explain by one assay or one study. Agreement for MERTK alone would narrow the claim to it. No MERTK effect on a different assay would point to an effect on the first assay rather than on protein level."
+      },
+      {
+        "title": "Measure MERTK under NOX4 inhibition",
+        "plan": "Measure plasma MERTK, SEMA3F, SEMA4C, and CLEC4G with an independent assay in stored plasma from placebo-controlled trials of the NOX1 and NOX4 inhibitor GKT137831, before and during treatment. In parallel, knock down and overexpress *NOX4* in human endothelial cells and macrophages, and measure soluble MERTK and the other proteins in the medium, with non-targeting and empty-vector controls.",
+        "outcomes": "A rise in plasma MERTK on drug, and more soluble MERTK when *NOX4* is lowered in cells, would match the direction the second signal predicts and give a marker of NOX4 activity. A change in cells but not in trial plasma would suggest the drug's exposure or NOX1 action matters. No change with effective NOX4 inhibition would leave the genetic pairing unexplained by NOX4."
+      },
+      {
+        "title": "Edit the variants and test mice",
+        "plan": "Edit rs2289125 and rs494144 in stem-cell-derived endothelial cells and macrophages, and measure *NOX4* transcripts and protein, hydrogen peroxide output, and soluble MERTK for each allele. In mice lacking or overexpressing *Nox4* in endothelium, measure pulse pressure by telemetry, aortic stiffness, and plasma MERTK over several months, compared with littermate controls.",
+        "outcomes": "Lower NOX4 with the pulse-pressure-raising alleles, and higher pulse pressure and MERTK in mice with less endothelial NOX4, would assign both signals to *NOX4* and warn that its inhibitors could raise pulse pressure. Effects at the second signal only would leave the first assigned by position. No change in mice would point to another gene or cell type at the locus."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Is *NOX4* the gene behind both signals?",
+      "a": "For the second signal the case is good. It colocalizes with arterial *NOX4* transcript and usage QTLs (H4 1.000), and an allele at the lead changed *NOX4* expression in endothelial cells [2]. The same study also found a rare *NOX4* missense variant predicted to be damaging among the coding variants at its blood-pressure loci [2]. The first signal has no *NOX4* expression partner, and *TYR*, a pigmentation gene, lies nearby. Assigning that signal would need an endothelial eQTL map or allele-specific expression in endothelial cells."
+    },
+    {
+      "q": "Why would less NOX4 mean more plasma MERTK?",
+      "a": "We do not know. NADPH oxidase activity promotes MERTK shedding in macrophages [3], which predicts the opposite direction. The genetic link may therefore run through vessel stiffness, the cells that make MERTK, or a gene other than *NOX4*. Extra endothelial NOX4 lowers blood pressure in mice through hydrogen peroxide [1], which fits the pulse-pressure direction but says nothing about MERTK."
+    }
+  ],
+
+  "prior_art": "The *NOX4* locus is an established pulse-pressure locus, and Warren and colleagues reported that the allele of rs2289125 that lowers pulse pressure raises *NOX4* expression in endothelial cells [2]. Endothelial NOX4 lowers blood pressure in mice [1], and NADPH oxidase activity drives ADAM17 cleavage of MERTK in macrophages [3]. The protein associations themselves are public in the UK Biobank proteomics summary statistics [7] and in Open Targets [4]. We add the observation that both *NOX4* signals couple pulse pressure with plasma MERTK in the same direction and that one also moves SEMA3F, SEMA4C, and CLEC4G, along with the implication that NOX4 inhibitors may raise these markers.",
+
+  "data": [
+    {"name": "Open Targets Platform release 26.12", "detail": "Credible sets (3,776 within 500 kb of NOX4), fine-mapped variants with effects and P values, study metadata, and precomputed colocalization with the pulse-pressure sets, including the pulse-pressure GWAS of Keaton et al. 2024, UK Biobank plasma proteins, and GTEx release 10 QTLs.", "links": [{"label": "platform.opentargets.org", "url": "https://platform.opentargets.org/downloads"}]},
+    {"name": "Ensembl REST, 1000 Genomes phase 3", "detail": "Pairwise linkage disequilibrium (r² and D′) among rs494144, rs564699, and rs2289125 in Europeans.", "links": [{"label": "rest.ensembl.org", "url": "https://rest.ensembl.org/"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Ray et al. 2011, Arteriosclerosis, Thrombosis, and Vascular Biology. “Endothelial Nox4 NADPH oxidase enhances vasodilatation and reduces blood pressure in vivo.”", "url": "https://doi.org/10.1161/ATVBAHA.110.219238"},
+    {"n": 2, "text": "Warren et al. 2017, Nature Genetics. “Genome-wide association analysis identifies novel blood pressure loci and offers biological insights into cardiovascular risk.”", "url": "https://doi.org/10.1038/ng.3768"},
+    {"n": 3, "text": "Thorp et al. 2011, Journal of Biological Chemistry. “Shedding of the Mer tyrosine kinase receptor is mediated by ADAM17 protein through a pathway involving reactive oxygen species, protein kinase Cδ, and p38 mitogen-activated protein kinase (MAPK).”", "url": "https://doi.org/10.1074/jbc.M111.263020"},
+    {"n": 4, "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”", "url": "https://doi.org/10.1093/nar/gkae1128"},
+    {"n": 5, "text": "Keaton et al. 2024, Nature Genetics. “Genome-wide analysis in over 1 million individuals of European ancestry yields improved polygenic risk scores for blood pressure traits.”", "url": "https://doi.org/10.1038/s41588-024-01714-w"},
+    {"n": 6, "text": "1000 Genomes Project Consortium 2015, Nature. “A global reference for human genetic variation.”", "url": "https://doi.org/10.1038/nature15393"},
+    {"n": 7, "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”", "url": "https://doi.org/10.1038/s41586-023-06592-6"},
+    {"n": 8, "text": "Giambartolomei et al. 2014, PLoS Genetics. “Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.”", "url": "https://doi.org/10.1371/journal.pgen.1004383"},
+    {"n": 9, "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”", "url": "https://doi.org/10.1126/science.aaz1776"},
+    {"n": 10, "text": "ClinicalTrials.gov NCT02010242. “Safety and efficacy of oral GKT137831 in patient with type 2 diabetes and albuminuria.” Phase 2, completed (accessed 25 December 2026).", "url": "https://clinicaltrials.gov/study/NCT02010242"},
+    {"n": 11, "text": "ClinicalTrials.gov NCT05014672. “A trial of setanaxib in patients with primary biliary cholangitis (PBC) and liver stiffness.” Phase 2, completed (accessed 25 December 2026).", "url": "https://clinicaltrials.gov/study/NCT05014672"},
+    {"n": 12, "text": "ClinicalTrials.gov NCT03865927. “GKT137831 in IPF patients with idiopathic pulmonary fibrosis.” Phase 2, completed (accessed 25 December 2026).", "url": "https://clinicaltrials.gov/study/NCT03865927"},
+    {"n": 13, "text": "Hormozdiari et al. 2016, American Journal of Human Genetics. “Colocalization of GWAS and eQTL signals detects target genes.”", "url": "https://doi.org/10.1016/j.ajhg.2016.10.003"},
+    {"n": 14, "text": "Koprulu et al. 2026, Cell. “Multi-cohort proteogenomic analyses reveal genetic effects across the proteome and diseasome.”", "url": "https://doi.org/10.1016/j.cell.2026.03.049"}
+  ],
+
+  "sketch": "sketches/nox4-pulse-mertk.svg"
+}

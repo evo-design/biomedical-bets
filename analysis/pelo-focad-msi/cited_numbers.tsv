@@ -1,0 +1,19 @@
+number	field	source	note
+95	summary; figures[0].caption; figures[1].caption; terms.win	parameter	confidence level of the intervals (normal approximation, HC3 errors)
+95507014	evidence[2].data	identifier	genomic position (hg38) of the TTC37 intron 29 poly-T site in OmicsMicrosatelliteRepeatsProfile
+0.514	followups[1].a	[1]	Borck et al. 2025: minimum SKI protein level vs PELO dependency, Pearson R (Extended Data Fig. 5d)
+302	followups[1].a	[1]	Borck et al. 2025: number of cell lines in that correlation
+0.25	evidence[0].method; evidence[3].method	parameter	relative copy number below which FOCAD or MTAP counts as deleted (02_depmap.py, 03_sanger.py)
+20	evidence[0].method	parameter	MSIsensor2 score threshold for MSI-high (02_depmap.py, 03_sanger.py)
+30	summary; figures[0].caption; evidence[0].method	parameter	share of patients in the held-out split (hash >= 0.7; 02_depmap.py)
+10,000	evidence[0].body	parameter	label permutations, fixed seed (02_depmap.py)
+3	evidence[0].method	parameter	minimum lines per lineage for a lineage indicator in the Project Score fit (03_sanger.py)
+5	evidence[1].method	parameter	minimum models per lineage for a lineage indicator in the organoid fit (03_sanger.py)
+0.5	evidence[1].method	parameter	WGS total copy number below which FOCAD counts as deleted (03_sanger.py)
+9	figures[1].caption; evidence[2].body; figures[1].alt	parameter	TTC37 poly-T repeat count at or below which TTC37 counts as lost (Borck et al. definition: two or more deletions)
+10	figures[1].caption; evidence[2].method	parameter	alternative poly-T cut-off (sensitivity)
+11	figures[1].caption; evidence[2].body	[1]	reference length of the TTC37 intron 29 poly-T tract (Borck et al. 2025)
+29	evidence[2].body	identifier	TTC37 intron 29
+-1	summary; figures[1].caption	parameter	Chronos gene effect below which a PELO effect counts as strong (median of common essential genes on the Chronos scale)
+8	terms.experiment	parameter	minimum models per group in the proposed experiment
+2	figures[0].caption	identifier	log2 (fold change base)

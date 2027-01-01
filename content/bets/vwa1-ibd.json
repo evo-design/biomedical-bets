@@ -1,0 +1,270 @@
+{
+  "slug": "vwa1-ibd",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Gastroenterology",
+  "modality": "Drug targets",
+  "topics": [
+    "Human genetics",
+    "Inflammatory bowel disease",
+    "Plasma proteomics"
+  ],
+  "title": "Genetically lower plasma VWA1 may not protect against IBD because its strongest pQTLs miss predicted effects",
+  "short": "VWA1 and IBD genetics",
+  "card": "The variants that change plasma VWA1 most shift inflammatory bowel disease risk far less than predicted. VWA1 was nominated as a genetic cause of the disease, but lowering it may not help.",
+  "significance": "Lowering the blood protein VWA1 may do little for inflammatory bowel disease (IBD), although a 2025 genetic study listed it among nine proteins with high-confidence evidence of a shared genetic cause with the disease. If a protein causes a disease, the inherited variants that change its level most should change disease risk most. For VWA1 they do not. Its two strongest variants have much smaller effects on IBD than predicted from the one weak VWA1 signal that tracks the disease, and one points the opposite way. The published probability of a shared cause also appears to describe a single variant rather than the whole region. If so, VWA1 should be set aside as an IBD target, and the same two checks could screen other genetics-nominated proteins before money is spent.",
+  "summary": "We propose that genetically lower plasma VWA1 may not protect against inflammatory bowel disease (IBD), which would remove the genetic case for lowering VWA1 as a treatment. Zhu and colleagues combined plasma protein quantitative trait loci (pQTLs) from the UK Biobank Pharma Proteomics Project (UKB-PPP) with IBD genetics and named VWA1, an extracellular-matrix protein, among nine proteins “supported by high-confidence evidence of genetic colocalization (PP4 > 95%)” [1]. In fine-mapped UKB-PPP data [2][3], one of VWA1's four cis signals does colocalize with IBD in FinnGen [4][5]. The posterior probability that both traits share one causal variant is 0.879, and in this model the allele that raises VWA1 raises risk. That signal is VWA1's weakest (pQTL P = 5.6 × 10⁻⁷). A credible set for the neighboring gene *MXRA8*, which another study prioritized for IBD [6], colocalizes as well (0.882) with the opposite sign (Fig. 1A).\n\nIf VWA1 caused this IBD signal, VWA1's strongest variants should shift IBD risk in proportion to their effect on the protein. They do not (Fig. 1B, C). In the fine-mapped model, rs115503338 and rs35564873 change plasma VWA1 7.8 and 4.8 times as much per allele as the colocalizing variant (marginal pQTL z-scores −52 and +35). They should therefore change the log odds of IBD by −0.875 and +0.545 in FinnGen. The observed changes are +0.093, of the opposite sign, and +0.079. We compared each variant's IBD-to-VWA1 ratio with the colocalizing ratio, allowing for the uncertainty in both IBD effects. The departures were |z| 3.5 to 5.9 in all eight comparisons across FinnGen, Pan-UK Biobank [7], a UK Biobank-based IBD meta-analysis [8], and a multi-ancestry IBD study [9]. Fine-mapped effects are published without errors. Adding errors approximated from each variant's P value shrinks the departures to |z| 2.9 to 4.0, with 6 of the 8 beyond 3. A third variant, rs3843248, changes VWA1 about half as much as the colocalizing variant in the fine-mapped model, is nominally associated with IBD, and fits the colocalizing ratio (|z| 0.48 to 1.33). The case therefore rests on two variants. Both strong variants are non-coding, and rs115503338 also lowers VWA1 on an aptamer assay in two other cohorts [10][11] (Fig. 1D), which argues against an antibody-binding artifact. The other strong variant, rs35564873, shifts VWA1 in the same direction on that assay without reaching nominal significance (Fenland P = 0.074) and is absent from the second cohort.\n\nThe published colocalization appears to rest on a per-variant value. For VWA1, Supplementary Table 25 of Zhu and colleagues lists rs35564873, one of the two strong variants, with an IBD z-score of 1.70 and a value of 0.99994 in its only posterior column, the per-variant posterior SNP.PP.H4 [1]. The other numbers in that row limit the locus-level posterior to at most 0.074 under the most generous prior assumption and to 0.0079 under the method's default priors (Fig. 2D). The table and text may differ because the per-variant value was reported under the locus-level label. The difference concerns only the colocalization, and their Mendelian randomization estimates stand. With marginal pQTL statistics [12], VWA1 does not colocalize with FinnGen IBD (posterior 0.00), while MXRA8 reaches 0.65. The IBD lead variant also lies inside MXRA8's credible set (Fig. 2A–C). MXRA8 is only a possible alternative cause. An earlier analysis put the posterior probability that its plasma signal and IBD have distinct causal variants above 0.7 [13]. The strong-variant comparison is exploratory in FinnGen and held, at the same threshold, in the three other datasets. A joint model of all VWA1 signals that accounts for linkage between them, conditioned on the MXRA8 signal, would show whether any VWA1 effect on IBD remains.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a map of the 1p36.33 locus with FinnGen IBD association, VWA1 and MXRA8 credible sets, and genes; a scatter of fine-mapped effects on plasma VWA1 against IBD log odds ratios in four datasets, in which the two strongest VWA1 pQTLs fall far from the line set by the colocalizing variant; departures of each VWA1 variant from that line as z-scores; and the variants' effects on plasma VWA1 on Olink and SomaScan assays.",
+      "caption": "VWA1's strongest cis-pQTLs miss the IBD effects that its colocalizing signal predicts. (A) The 1p36.33 locus (GRCh38): FinnGen R12 IBD association (10,960 cases; dashed line, P = 5 × 10⁻⁸), variants of the VWA1 credible set that colocalizes with IBD (magenta) and of the MXRA8 credible set (green), the two strongest VWA1 cis-pQTLs (blue diamonds), rs3843248 (violet diamond), and GENCODE v44 protein-coding genes. (B) For each UKB-PPP VWA1 cis credible-set lead, the fine-mapped effect per allele on plasma VWA1 (Open Targets) against the IBD log odds ratio with 95% confidence interval in FinnGen R12, Pan-UK Biobank (European ancestry, phecode 555), a UK Biobank-based IBD meta-analysis (30,793 cases), and a multi-ancestry IBD study; symbols are offset slightly along the x axis. The dashed line has the slope of the colocalizing variant's FinnGen ratio (0.95); if VWA1 alone caused the IBD signal, all leads would lie near it. (C) Departure of each other lead's ratio from the colocalizing ratio in the same dataset, z = (r − r_lead)/√(se² + se_lead²), with first-order errors; dashed line, z = −3. With approximate errors for the fine-mapped effects added, the strong-variant departures are |z| 2.9 to 4.0. rs3843248 is absent from the meta-analysis. The comparison in B and C is exploratory in FinnGen; the same threshold was applied unchanged to the other three datasets. (D) Marginal effect of each lead on plasma VWA1 as a z-score on Olink in UKB-PPP (47,745 people) and on SomaScan in Fenland (10,708) and AGES (5,360), on a symmetric log scale, with rows as in C and the assays labeled on the top row (rs115503338); missing symbols are variants absent from that study.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: scatter plots of marginal pQTL z-scores against FinnGen IBD z-scores across the locus for VWA1, where they do not track, and for MXRA8, where they track closely; bars of colocalization posterior probability for VWA1 and MXRA8 in fine-mapped and marginal analyses; and, for the nine proteins named by Zhu and colleagues, the reported per-variant posterior next to the much lower upper bound on the locus-level posterior.",
+      "caption": "VWA1 colocalizes with IBD only in the fine-mapped analysis, and the value printed in the published table is a per-variant posterior. (A, B) Marginal pQTL z-score (UKB-PPP, 47,745 people) against FinnGen IBD z-score for the 3,011 variants in chr1:1.0–1.8 Mb present in both studies; variants with pQTL |z| > 5 are colored (849 for VWA1, 211 for MXRA8; Spearman correlation −0.13 and −0.89). Diamonds, the VWA1 cis credible-set leads colored as in Fig. 1; open circle, the FinnGen IBD lead rs61766198. (C) Posterior probability of one shared causal variant (PP4) for VWA1 and MXRA8 with FinnGen IBD, computed from credible-set Bayes factors (credible sets) or from marginal statistics with one causal variant per trait (marginal); dashed line, 0.8. The marginal VWA1 value is below 0.01 (short line). (D) Zhu et al. 2025 Supplementary Table 25, for the nine proteins named in their text: the reported per-variant posterior SNP.PP.H4 (open circles) and the upper bound on the locus-level PP4 implied by the same row (filled; PP4 ≤ B/(1 + B) with B = exp(lABF_IBD)/SNP.PP.H4, which holds whenever p12 ≤ p2). Panels A, B, and D and the marginal analysis in C are exploratory checks."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "A weak fine-mapped VWA1 signal and an MXRA8 signal colocalize equally with one IBD signal, in opposite directions.",
+      "body": "UKB-PPP lists four cis credible sets for plasma VWA1 (fine-mapped with SuSiE-inf [14]; 33,906 people in the Open Targets record [3]). In colocalization with FinnGen R12 IBD (10,960 cases and 489,388 controls), the set led by rs112301494 gives a posterior probability of a shared causal variant (PP4) of 0.879, and the MXRA8 set led by rs34582295 gives 0.882. The ratio of IBD effect to fine-mapped protein effect per allele at the top shared variant is +0.95 for VWA1 (SE 0.16) and −1.27 for MXRA8, so higher VWA1 would raise risk and higher MXRA8 would lower it. A ratio of 0.95 log odds per unit of plasma VWA1 corresponds to an odds ratio of 2.6 per unit. The G allele of rs112301494 raises the log odds of IBD by 0.113 in FinnGen (SE 0.019; P = 2.7 × 10⁻⁹), by 0.134 in Pan-UK Biobank (P = 4.9 × 10⁻⁴), by 0.151 in the UK Biobank-based meta-analysis (P = 3.6 × 10⁻⁵), and by 0.092 in the multi-ancestry study (P = 4.2 × 10⁻⁹). Every outcome dataset used here therefore detects the IBD signal. The VWA1 set is VWA1's weakest cis signal (lead P = 5.6 × 10⁻⁷, against 4.5 × 10⁻⁹³ or smaller for the other three). Open Targets lists both pairings as database rows (colocalization H4 of 0.933 for VWA1 and 0.916 for MXRA8, computed from fine-mapping probabilities).",
+      "limitations": "Colocalization assumes one causal variant per trait in the region, which a locus with four VWA1 signals violates. A PP4 near 0.88 at a crowded locus is weak evidence on its own, and a second protein reaching the same value shows that the method cannot pick between them.",
+      "data": "Open Targets Platform 26.09 (UKB-PPP European credible sets for VWA1 and MXRA8); FinnGen R12 K11_IBD_STRICT; Pan-UK Biobank phecode 555; GWAS Catalog GCST90558090 and GCST90292538",
+      "method": "Colocalization with the credible-set log Bayes factors from Open Targets against Wakefield approximate Bayes factors for FinnGen (prior SD 0.2) within 500 kb of each lead, with priors 10⁻⁴, 10⁻⁴, and 5 × 10⁻⁶. Variants outside the credible set carry no pQTL evidence; giving them a Bayes factor of 1 changes PP4 by less than 0.001. Of the 18 variants in the VWA1 set, 14 are in the FinnGen file and enter the calculation. Effects are aligned to the FinnGen alternative allele. Open Targets fine-mapped effects, which are per standard deviation of the genotype, are converted to per-allele effects with the UKB-PPP European allele frequency."
+    },
+    {
+      "heading": "VWA1's two strongest cis-pQTLs give IBD effects inconsistent with the colocalizing signal in four outcome datasets.",
+      "body": "The fine-mapped effects of rs115503338 (−0.917 per allele) and rs35564873 (+0.571) are 7.8 and 4.8 times that of rs112301494 (+0.118), and their marginal effects are −1.36 and +0.587 units (z = −52.2 and +34.7). At the colocalizing ratio they should change the log odds of IBD in FinnGen by −0.875 and +0.545. The observed values are +0.093 (SE 0.075; P = 0.21) and +0.079 (SE 0.046; P = 0.088). Their ratios depart from the colocalizing ratio by z = −5.87 and −4.53 in FinnGen, −3.50 and −3.46 in Pan-UK Biobank, −4.20 and −3.95 in the UK Biobank-based meta-analysis, and −5.92 and −4.60 in the multi-ancestry study. These errors treat the fine-mapped protein effects as exact. Adding an error for each, approximated from the variant's P value (20% of the effect for the colocalizing variant), gives departures of |z| 2.9 to 4.0, with 6 of the 8 beyond 3 and all 8 beyond 2. Combining the four VWA1 signals in FinnGen gives a weighted ratio of 0.144 with strong heterogeneity (Cochran's Q = 37.1; P = 4.5 × 10⁻⁸; with the added errors, Q = 21.0; P = 1.0 × 10⁻⁴). Without the colocalizing signal, the weighted ratio falls to 0.045 (P = 0.43).\n\nrs3843248 (marginal z = +23.6) has a fine-mapped effect about half the colocalizing variant's and departs by only z = −0.48 to −1.33, consistent with the colocalizing ratio. It is nominally associated with IBD in the same direction (FinnGen P = 0.033; multi-ancestry P = 0.0018). The result therefore shows that the strong variants miss the predicted effects. It does not show that VWA1 variants have no IBD effect at all.",
+      "limitations": "The comparison is exploratory in FinnGen. The threshold |z| > 3 for variants with at least twice the colocalizing pQTL effect was applied unchanged to the other three datasets. Fine-mapped effects have no standard errors, and their per-allele scale rests on UKB-PPP allele frequencies. The added errors come from P values in the Open Targets record. For the colocalizing variant, this error is larger than its fine-mapping Bayes factor implies, and for overlapping signals it may be smaller. Linkage between the signals is not modeled. The outcome datasets overlap: Pan-UK Biobank and the meta-analysis both draw on UK Biobank, the multi-ancestry study includes 5,671 cases from an earlier FinnGen release, and the UKB-PPP participants are themselves UK Biobank participants. The Pan-UK Biobank phenotype (phecode 555) also includes other gastroenteritis and colitis. There is no known positive control for the test.",
+      "data": "FinnGen R12; Pan-UK Biobank phecode 555 (European ancestry; 5,183 cases); GWAS Catalog GCST90558090 (30,793 cases) and GCST90292538 (14,393 East Asian and 30,713 European cases); Open Targets Platform 26.09; GWAS Catalog GCST90471061 (marginal UKB-PPP VWA1)",
+      "method": "Wald ratio r = IBD log odds ratio / per-allele fine-mapped pQTL effect at each credible-set lead, with SE = IBD SE / |pQTL effect|; with added errors, SE₂ = √(SE² + r²/z²), where z is the normal score of the lead's P value in the Open Targets record. Departure z = (r − r_lead)/√(se² + se_lead²), with the colocalizing ratio recomputed in each dataset. The fixed-effect inverse-variance-weighted ratio and Cochran's Q use the four FinnGen ratios. Pan-UK Biobank positions were lifted from GRCh37 through the GRCh37 identifiers in the UKB-PPP file."
+    },
+    {
+      "heading": "The strongest variant lowers VWA1 on two assays, while the colocalizing variant's direction depends on the statistical model.",
+      "body": "None of the four leads changes the VWA1 protein sequence (Ensembl VEP [15]): rs115503338 lies upstream of *VWA1*, rs35564873 in its 3′ untranslated region, and rs3843248 in an intron. rs115503338 also lowers VWA1 measured with SomaScan aptamers, by 1.63 units in Fenland (P = 2 × 10⁻¹²⁸) and by 1.15 units in AGES (P = 6 × 10⁻⁶³), so its effect does not depend on the Olink antibodies. rs35564873 shifts VWA1 in the same direction on SomaScan without reaching nominal significance (Fenland +0.15; P = 0.074) and is absent from AGES.\n\nThe colocalizing variant behaves differently. In marginal UKB-PPP statistics the G allele of rs112301494 lowers VWA1 (−0.068; SE 0.011; P = 3.2 × 10⁻¹⁰), although its fine-mapped effect is +0.118, and it has no effect on SomaScan (Fenland P = 0.76; AGES P = 0.25). The direction in which it would nominate VWA1 therefore depends on the model. When the ratio comparison is repeated with marginal effects, all three other leads depart from the colocalizing ratio (|z| 3.4 to 6.6, or 2.9 to 4.8 when the errors of the marginal effects are included).",
+      "limitations": "Plasma VWA1 may not reflect VWA1 in the gut wall, and a variant that changed only a tissue pool or one isoform would be missed. SomaScan and Olink scales differ, so only signs and significance are compared across them.",
+      "data": "Ensembl VEP (GRCh38); GWAS Catalog GCST90471061 (UKB-PPP Olink, 47,745 people), GCST90019464 (Fenland SomaScan, 10,708 people) and GCST90089386 (AGES SomaScan, 5,360 people)",
+      "method": "Effects of each lead were read from the harmonized GRCh38 files and aligned to the FinnGen alternative allele. The marginal-frame comparison replaces the fine-mapped effects by the marginal UKB-PPP effects in the ratio test."
+    },
+    {
+      "heading": "In marginal statistics the IBD signal tracks MXRA8 rather than VWA1.",
+      "body": "Colocalization of the marginal UKB-PPP statistics with FinnGen IBD across chr1:1.0–1.8 Mb gives PP4 = 0.00 for VWA1, whose evidence goes almost entirely to distinct causal variants (PP3 = 1.00), and PP4 = 0.65 for MXRA8. Among variants with marginal pQTL |z| > 5, IBD z-scores track MXRA8 pQTL z-scores (Spearman ρ = −0.89; 211 variants) but not VWA1's (ρ = −0.13; 849 variants) (Fig. 2A, B). The window's lead IBD variant, rs61766198 (P = 9.6 × 10⁻¹⁰), lies inside the 95% MXRA8 credible set and outside the VWA1 set. In 1000 Genomes Europeans [16], its r² is 0.80 with the top MXRA8 variant, rs9730511, and 0.34 with rs112301494.",
+      "limitations": "Single-signal colocalization is dominated by the strongest pQTL in a window with several signals. The fine-mapped analysis is therefore the primary one. The z-score correlations ignore linkage between variants and are descriptive. None of this shows that MXRA8 is causal.",
+      "data": "GWAS Catalog GCST90471061 and GCST90469968 (marginal UKB-PPP VWA1 and MXRA8); FinnGen R12; Ensembl REST linkage disequilibrium (1000 Genomes phase 3 European)",
+      "method": "coloc.abf-style posteriors from Wakefield Bayes factors (pQTL prior SD 0.15, IBD 0.2; same priors as above) over the 3,011 variants shared by UKB-PPP and FinnGen. Credible-set membership from the Open Targets variant rows of each set."
+    },
+    {
+      "heading": "The published VWA1 colocalization value appears to describe one variant rather than the locus.",
+      "body": "Zhu and colleagues ran coloc (coloc.abf, ±1 Mb around lead variants) and reported results with PPH4 > 0.95 [1]. For each protein, their Supplementary Table 25 prints the per-variant output of coloc at one variant: z-scores and log approximate Bayes factors (lABF) for IBD (dataset 1) and the pQTL (dataset 2), and SNP.PP.H4, the share of the shared-signal evidence carried by that variant. It has no locus-level PP4 column. The VWA1 row (accessed December 25, 2026) is rs35564873, with IBD z = 1.70, IBD lABF = −2.53, pQTL P = 1.1 × 10⁻²⁰⁴, and SNP.PP.H4 = 0.99994. H4 sums Bayes factors over variants, and this variant carries nearly all of that sum, so PP4/PP2 ≤ (p12/p2) × exp(−2.53)/0.99994. This caps the locus-level PP4 at 0.074 when p12 equals p2 and at 0.0079 with the coloc default priors. The table lists the same per-variant quantity for the other eight named proteins, at variants with IBD z-scores from −2.85 to 1.95; the same calculation caps their locus-level PP4 at 0.29 or less. The text describes all 40 rows of the table as shared loci, but the bound is below 0.5 for 35 of them.\n\nThis is a discrepancy between the table and the text, and it may have an innocent cause. The table may show per-variant output from a different run than the one behind the main-text statement, since the text mentions several priors and windows. Alternatively, the per-variant column, which coloc names SNP.PP.H4, may have been reported under the locus-level PP4 label. No correction was listed in CrossRef on December 25, 2026. Only the reading of these rows as locus-level colocalization is affected. The per-variant statistics themselves, the protein associations from their Mendelian randomization (Supplementary Table 24), and their genome-wide analyses are unaffected. Their estimate for VWA1 (odds ratio 1.0099 per unit over 14 variants; P = 0.031) is small and consistent with the small IBD effects of the strong variants.",
+      "limitations": "Their analysis was not rerun, and their IBD data are a multi-trait meta-analysis that may differ from the datasets used here. The bound holds only if the printed values belong to the run that produced the reported result. Only VWA1 was tested against outcome data on this page.",
+      "data": "Zhu et al. 2025 supplementary workbook (supplementary_table_bbaf633.xlsx, Europe PMC open-access copy PMC12659791), Supplementary Tables 24 and 25; CrossRef record of the article",
+      "method": "In coloc.abf, H4 ∝ p12 Σ exp(lABF_IBD + lABF_pQTL) and H2 ∝ p2 Σ exp(lABF_pQTL). With SNP.PP.H4 the share of the first sum at the printed variant and the second sum at least its term at that variant, PP4/PP2 ≤ (p12/p2) exp(lABF_IBD)/SNP.PP.H4 = B, so PP4 ≤ B/(1 + B). The row's internal consistency (lABF sum) was checked before use."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Plasma levels may not be the VWA1 pool that matters, so the strong variants might not change VWA1 in the gut, and their failure would not rule VWA1 out.",
+      "body": "The test assumes that every variant acts on IBD through the same plasma level. VWA1 is an extracellular-matrix protein, and an upstream or 3′ untranslated variant could change how much reaches the blood without changing the protein in the gut wall, or the reverse. If the colocalizing variant acted on a tissue pool or isoform that the strong variants leave alone, the ratios would disagree even if VWA1 caused the IBD signal. This could explain all of the mismatch. No known positive control shows how the test behaves at a true causal protein."
+    },
+    {
+      "heading": "Several observations still tie VWA1 to IBD, so the data argue only against a large effect.",
+      "body": "In a prospective UK Biobank cohort, higher plasma VWA1 preceded later Crohn's disease [17], although that could reflect early disease rather than cause. rs3843248 is nominally associated with IBD in the expected direction (FinnGen P = 0.033; multi-ancestry P = 0.0018), and the published Mendelian randomization estimate is an odds ratio of 1.0099 per unit (P = 0.031) [1]. A small VWA1 effect remains possible, and the strong-variant test cannot exclude it."
+    },
+    {
+      "heading": "The strong-variant comparison is exploratory and rests on simplified statistics.",
+      "body": "The test is exploratory in FinnGen and was applied unchanged to the other three datasets. Two of these draw on UK Biobank, and one includes an earlier FinnGen release. Fine-mapped effects have no standard errors, and linkage between the four VWA1 signals is not modeled. With approximate errors for the fine-mapped effects added, the departures shrink from |z| 3.5 to 5.9 to 2.9 to 4.0, and 6 of the 8 stay beyond 3, so the margin is modest. The colocalizing variant's own direction flips between fine-mapped and marginal statistics, and a joint model could shift the ratios enough to weaken the departures further."
+    },
+    {
+      "heading": "The reading of the published colocalization as a per-variant value is an inference, and the alternative gene is unproven.",
+      "body": "The bound on the locus-level posterior holds only if the printed table row belongs to the run behind the main-text statement, and the authors' analysis was not rerun on their multi-trait IBD data [1]. If the reported value came from another run, it could stand. MXRA8 reaches a PP4 of 0.65 in marginal statistics, but an earlier analysis put the posterior probability that its plasma signal and IBD have distinct causal variants above 0.7 [13]. This crowded locus therefore has no settled cause."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Rerun the published colocalization",
+        "plan": "Rerun the colocalization of VWA1 with IBD using the inputs Zhu and colleagues used, where they can be obtained, and report the locus-level posterior under the default and more generous priors beside the per-variant SNP.PP.H4. Repeat the same for MXRA8.",
+        "outcomes": "A locus-level posterior within the bound of 0.0079 to 0.074 would confirm that the published value describes one variant, and the table's label could be corrected. A locus-level value above 0.95 would show that their data differ from those used here and would weaken that part of the case. The strong-variant test would be unaffected."
+      },
+      {
+        "title": "Model all VWA1 signals jointly",
+        "plan": "Fit a joint cis Mendelian randomization of all four VWA1 signals on the largest public IBD summary statistics with a linkage-disequilibrium reference panel, conditioning on the MXRA8 signal. In parallel, condition the IBD signal on the MXRA8 pQTL lead and test whether any remaining association colocalizes with marginal VWA1. Both need only summary statistics and a reference panel.",
+        "outcomes": "Suppose the VWA1 signals are heterogeneous (P < 0.05) or the ratio's 95% interval includes zero, and no VWA1-colocalizing IBD association remains after conditioning on MXRA8. That would confirm that the genetics do not support VWA1. One consistent ratio whose interval excludes zero in the direction of the colocalizing signal, or a VWA1 colocalization that survives conditioning, would restore part of the genetic case."
+      },
+      {
+        "title": "Calibrate the strong-variant test",
+        "plan": "Apply the strong-variant test, with the same fixed threshold, to protein–disease pairs with established causal effects, such as drug targets whose genetic and drug effects agree, and to pairs with no known link, using the same proteomic resource and fine-mapping.",
+        "outcomes": "If the test rarely flags known causal pairs but often flags unlinked ones, it would gain the positive control it now lacks, and VWA1's departures would carry weight. If it flags known causal pairs as often, departures like VWA1's would reflect the method more than an absent causal effect, and the case would rest on the joint model."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Do the other proteins named in the same study pass the strong-variant test?",
+      "a": "Supplementary Table 25 lists the same per-variant posterior for the other eight named proteins, so their locus-level colocalization is open as well [1]. For each protein with several cis signals, the same ratio comparison between its strongest pQTLs and its colocalizing signal would show which nominations hold. Proteins whose only support is a weak fine-mapped signal at a crowded locus are the first to check."
+    },
+    {
+      "q": "Is MXRA8 the gene behind this IBD signal?",
+      "a": "Zhang and colleagues prioritized MXRA8 for IBD, with higher MXRA8 going with lower risk [6], the same direction as here (ratio −1.27). Bai and colleagues instead listed MXRA8 among proteins whose plasma signal and IBD probably have distinct causal variants (posterior above 0.7) [13]. Colocalization with gut-tissue expression of *MXRA8*, and conditional analysis of the IBD signal, would test it directly."
+    },
+    {
+      "q": "Could VWA1 still act on IBD in the gut wall?",
+      "a": "It could, if gut VWA1 were controlled by variants that leave plasma VWA1 unchanged. The variants tested here change plasma VWA1 by up to 1.36 units without a detectable IBD effect. Higher plasma VWA1 has been observed in people who later developed Crohn's disease [17], which may reflect inflammation rather than cause it. Measuring VWA1 in inflamed and uninflamed mucosa would address the tissue question."
+    }
+  ],
+  "prior_art": "Zhu and colleagues named VWA1 among nine proteins with Mendelian randomization and colocalization support for IBD, with an odds ratio of 1.0099 per unit [1]. We dispute only the colocalization inference. Open Targets lists the fine-mapped VWA1 and MXRA8 colocalizations with FinnGen IBD as database rows [3]. Zhang and colleagues prioritized MXRA8 for IBD on Mendelian randomization and colocalization evidence [6], and Bai and colleagues listed MXRA8 among proteins whose plasma signal and IBD probably have distinct causal variants [13]. Feng and colleagues found higher plasma VWA1 associated with a higher risk of later Crohn's disease in a prospective UK Biobank cohort [17]. We add a test of VWA1's strongest cis-pQTLs against the colocalizing ratio, their failure in four IBD datasets, and the reading of the published value as a per-variant posterior.",
+  "data": [
+    {
+      "name": "Open Targets Platform, release 26.09",
+      "detail": "UKB-PPP European cis credible sets (SuSiE-inf) for plasma VWA1 (4 sets, 33,906 people) and MXRA8 (3 sets), with variant-level log Bayes factors and fine-mapped effects, and their colocalization rows, through the GraphQL API.",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen release R12",
+      "detail": "Summary statistics for K11_IBD_STRICT (10,960 cases and 489,388 controls), chr1:0.7–2.1 Mb by remote tabix query, and the release manifest.",
+      "links": [
+        {
+          "label": "finngen.fi",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Pan-UK Biobank",
+      "detail": "Phecode 555 (inflammatory bowel disease and other gastroenteritis and colitis), European-ancestry columns (5,183 cases and 330,270 controls), GRCh37 window by remote tabix query, and the phenotype manifest.",
+      "links": [
+        {
+          "label": "pan.ukbb.broadinstitute.org",
+          "url": "https://pan.ukbb.broadinstitute.org/"
+        }
+      ]
+    },
+    {
+      "name": "GWAS Catalog harmonized summary statistics",
+      "detail": "Marginal UKB-PPP Olink pQTLs for VWA1 (GCST90471061) and MXRA8 (GCST90469968; 47,745 people); IBD from a UK Biobank-based meta-analysis (GCST90558090; 30,793 cases) and a multi-ancestry study (GCST90292538); SomaScan VWA1 pQTLs from Fenland (GCST90019464; 10,708 people) and AGES (GCST90089386; 5,360 people). The chromosome 1 window only.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/gwas",
+          "url": "https://www.ebi.ac.uk/gwas/"
+        }
+      ]
+    },
+    {
+      "name": "Zhu et al. 2025 supplementary workbook",
+      "detail": "Supplementary Tables 24 (Mendelian randomization) and 25 (colocalization), open-access copy in Europe PMC (PMC12659791), accessed December 25, 2026.",
+      "links": [
+        {
+          "label": "doi.org/10.1093/bib/bbaf633",
+          "url": "https://doi.org/10.1093/bib/bbaf633"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl REST and GENCODE v44",
+      "detail": "Variant Effect Predictor consequences of the four VWA1 leads, pairwise linkage disequilibrium in 1000 Genomes phase 3 Europeans, and protein-coding gene positions for the locus map.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Zhu et al. 2025, Briefings in Bioinformatics. “Large-scale multi-trait genome-wide analysis for inflammatory bowel disease reveals new insights into its molecular mechanisms and emphasizes the roles of systemic immune regulation.”",
+      "url": "https://doi.org/10.1093/bib/bbaf633"
+    },
+    {
+      "n": 2,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 3,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 4,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 5,
+      "text": "Giambartolomei et al. 2014, PLoS Genetics. “Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1004383"
+    },
+    {
+      "n": 6,
+      "text": "Zhang et al. 2025, Nature Communications. “Associations of 2923 plasma proteins with incident inflammatory bowel disease in a prospective cohort study and genetic analysis.”",
+      "url": "https://doi.org/10.1038/s41467-025-57879-3"
+    },
+    {
+      "n": 7,
+      "text": "Karczewski et al. 2024, medRxiv. “Pan-UK Biobank GWAS improves discovery, analysis of genetic architecture, and resolution into ancestry-enriched effects.”",
+      "url": "https://doi.org/10.1101/2024.03.13.24303864"
+    },
+    {
+      "n": 8,
+      "text": "Shigesi et al. 2025, Human Reproduction. “The phenotypic and genetic association between endometriosis and immunological diseases.”",
+      "url": "https://doi.org/10.1093/humrep/deaf062"
+    },
+    {
+      "n": 9,
+      "text": "Liu et al. 2023, Nature Genetics. “Genetic architecture of the inflammatory bowel diseases across East Asian and European ancestries.”",
+      "url": "https://doi.org/10.1038/s41588-023-01384-0"
+    },
+    {
+      "n": 10,
+      "text": "Pietzner et al. 2020, Nature Communications. “Genetic architecture of host proteins involved in SARS-CoV-2 infection.”",
+      "url": "https://doi.org/10.1038/s41467-020-19996-z"
+    },
+    {
+      "n": 11,
+      "text": "Gudjonsson et al. 2022, Nature Communications. “A genome-wide association study of serum proteins reveals shared loci with common diseases.”",
+      "url": "https://doi.org/10.1038/s41467-021-27850-z"
+    },
+    {
+      "n": 12,
+      "text": "Loya et al. 2025, Nature Genetics. “A scalable variational inference approach for increased mixed-model association power.”",
+      "url": "https://doi.org/10.1038/s41588-024-02044-7"
+    },
+    {
+      "n": 13,
+      "text": "Bai et al. 2024, Scientific Reports. “Integrating plasma proteomics with genome-wide association data to identify novel drug targets for inflammatory bowel disease.”",
+      "url": "https://doi.org/10.1038/s41598-024-66780-w"
+    },
+    {
+      "n": 14,
+      "text": "Cui et al. 2024, Nature Genetics. “Improving fine-mapping by modeling infinitesimal effects.”",
+      "url": "https://doi.org/10.1038/s41588-023-01597-3"
+    },
+    {
+      "n": 15,
+      "text": "McLaren et al. 2016, Genome Biology. “The Ensembl Variant Effect Predictor.”",
+      "url": "https://doi.org/10.1186/s13059-016-0974-4"
+    },
+    {
+      "n": 16,
+      "text": "The 1000 Genomes Project Consortium 2015, Nature. “A global reference for human genetic variation.”",
+      "url": "https://doi.org/10.1038/nature15393"
+    },
+    {
+      "n": 17,
+      "text": "Feng et al. 2025, Nature Communications. “Plasma proteomic profiles identify biomarkers predicting Crohn’s disease up to 16 years before onset.”",
+      "url": "https://doi.org/10.1038/s41467-025-66483-4"
+    }
+  ],
+  "sketch": "sketches/vwa1-ibd.svg"
+}

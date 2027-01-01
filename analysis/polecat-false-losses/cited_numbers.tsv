@@ -1,0 +1,16 @@
+number	field	source	note
+1.5	all	parameter	flag threshold on family-relative loss count; also MANE Select release 1.5
+1	all	parameter	flag threshold on contig N50 (Mb)
+90	evidence	parameter	minimum protein coverage of an intact alignment (%)
+0.18	evidence	identifier	miniprot version
+38	all	parameter	hg38 reference (GRCh38) in resource name
+14.2	prior_art	[1]	share of genes with inactivating mutations in the gaur assembly
+4.3	prior_art	[1]	share of genes with inactivating mutations in the cattle assembly
+5	prior_art; evidence[2].method	parameter	identity floor at the 5th percentile of identity among intact controls (04_ferret_analyze.py); also the canFam5 dog assembly name
+3	evidence[2].method	parameter	up to three alignments per protein (miniprot --outn=3, 03_ferret_miniprot.sbatch)
+85.35	against	[3]	error-free bases of the polecat assembly by read mapping (REAPR)
+84.65	against	[3]	error-free bases, lower end for the producers' linked-read assemblies
+85.9	against	[3]	error-free bases, upper end for the producers' linked-read assemblies
+20547723	evidence;data	identifier	Zenodo record of the GISMO code archive
+27	all	identifier	download date (December 27)
+2026	all	identifier	year

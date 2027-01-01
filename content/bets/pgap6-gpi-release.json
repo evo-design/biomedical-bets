@@ -1,0 +1,281 @@
+{
+  "slug": "pgap6-gpi-release",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "GPI anchors",
+    "Protein QTLs",
+    "Plasma proteomics"
+  ],
+  "title": "Two *PGAP6* haplotypes lower plasma contactin-1, contactin-3, LYPD3, and prostasin, which PGAP6 may release",
+  "short": "PGAP6 and plasma GPI proteins",
+  "card": "Contactin-1 tracks *PGAP6* variants in seven studies, and proteins PGAP6 frees in cells shift more with them than those it spares. Genotype may matter for contactin-1 as a heart failure marker.",
+  "significance": "Blood levels of contactin-1, contactin-3, LYPD3, and prostasin may depend on PGAP6, an enzyme that cuts the lipid anchor holding certain proteins to the cell surface. In cultured cells PGAP6 frees only a few proteins [1][2], and whether it does so in the human body has not been shown. Two separate sets of *PGAP6* variants lower the same plasma proteins in 47,745 UK Biobank participants, and the contactin-1 association recurs in six further studies, including Black and Qatari adults and children. If PGAP6 releases these proteins, the genetics would show the enzyme at work in people, and their plasma levels would reflect its activity. *PGAP6* genotype would then need to be accounted for wherever these proteins are measured as biomarkers, as contactin-1 has been in heart failure [19].",
+  "summary": "PGAP6 may set the plasma levels of contactin-1, contactin-3, LYPD3, and prostasin in humans by freeing them from the cell surface. PGAP6 is a phospholipase A2 that cuts the glycosylphosphatidylinositol (GPI) anchor, a lipid that tethers certain proteins to cells, and in cultured cells it releases only a few GPI-anchored proteins [1][2]. In UK Biobank Olink data from 47,745 people [3][4], the common *PGAP6* haplotype tagged by rs2071916-C (frequency 58%), which carries the I310V change, lowered contactin-1 (z −49.2), LYPD3 (z −16.9), contactin-3 (z −12.0), and prostasin (z −9.6). A second, low-frequency haplotype carrying *PGAP6* R567W (rs3743887-A, frequency 7.0%) lowered the same four proteins (z −22.1, −9.0, −7.1, and −15.5). Of the 287 proteins read, all 18 that moved with either haplotype at |z| of 4 or more moved in the same direction with both (Figure 1B).\n\nThe R567W allele occurs on the rs2071916-C background, but linkage alone would give it about a quarter of the common haplotype's z (r 0.23). That would be −11.4 for contactin-1 and −2.2 for prostasin, for example, far short of what was seen. Statistical fine-mapping in Open Targets, which lists for each signal a credible set of variants likely to include the causal one, separates the two signals in overlapping UK Biobank samples [5]. Credible sets of contactin-1, LYPD3, prostasin, and NCAM2 that contain R567W contain none of the common-haplotype variants. Most credible sets of either signal fall inside *PGAP6*, but those of prostasin are led by variants in or just beyond *MRPL28*, the neighboring gene (Figure 2A). In 11 of 12 credible sets of either signal, colocalization (evidence that two signals share a causal variant) was stronger with QTLs of *PGAP6* than with those of *MRPL28* (Figure 2B). These QTLs are variants that change a gene's expression, splicing, or transcript usage. I310V is the lead of a fine-mapped *PGAP6* splicing QTL in blood, though a synonymous *MRPL28* variant in near-complete linkage leads other fine-mapped *PGAP6* QTLs.\n\nLee and colleagues graded 56 GPI-anchored proteins for release by PGAP6 in HEK293 cells [1]. Of the 33 that Olink measures, the 12 they found sensitive moved more with the common haplotype than the 21 resistant ones (median |z| 3.87 against 0.69; P = 0.0087). Of the three panel proteins they graded most sensitive, contactin-1 and prostasin are lowered, while CRIPTO, the first substrate described [2], does not move (z +1.3). Contactin-3 and LYPD3 were not tested in cells. As in cells, the effect is narrow. The other 67 GPI-anchored proteins on the panel moved little as a group. The match to the cell grades is also imperfect. CFC1 and NCAM1, which resist PGAP6 in cells, are lowered, and so is NCAM2, which has no annotated GPI-anchored human isoform. How either haplotype changes PGAP6 activity is not known.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a schematic of PGAP6 releasing a GPI-anchored protein into plasma, a scatter of plasma protein z scores at the common PGAP6 haplotype against the R567W haplotype, z scores of proteins graded for release by PGAP6 in cells, and z scores of ten candidate targets, other GPI-anchored proteins, and random proteins.",
+      "caption": "Two *PGAP6* haplotypes lower the same plasma proteins, which include two of the strongest PGAP6 substrates in cells. (A) Proposed mechanism, in which PGAP6 cleaves the GPI anchor of a cell-surface protein and releases it into plasma (not drawn to scale). (B) z of each of the 287 proteins read at rs2071916-C (the common haplotype that carries I310V) against rs3743887-A (R567W), in UK Biobank Olink data (47,745 people). GPI-anchored proteins (UniProt, or graded by Lee et al. 2020) are colored. (C) z at rs2071916-C for the 33 Olink proteins that Lee et al. graded for release by PGAP6 in HEK293 cells, by grade, with sensitive grades colored. (D) z at rs2071916-C for ten candidate targets with GWAS Catalog associations near *PGAP6* (contactin-1, contactin-3, NCAM2, LYPD3, CFC1, EFNA1, EFNA4, ART3, UMOD, and prostasin), the other 67 GPI-anchored proteins on the panel, and 200 random proteins that are neither GPI-anchored nor graded."
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: positions and posterior inclusion probabilities of plasma protein credible set variants near PGAP6 with a gene track, the best colocalization of each set with PGAP6 and MRPL28 QTLs, and bars of the contactin-1 association strength in seven studies.",
+      "caption": "Most plasma signals fine-map inside *PGAP6*, colocalize with *PGAP6* QTLs more than with those of *MRPL28*, and recur across cohorts. (A) Variants of the UK Biobank protein QTL credible sets of contactin-1, contactin-3, LYPD3, prostasin, and NCAM2 near *PGAP6*, sized by posterior inclusion probability (Open Targets 26.12), for the common-haplotype signal (magenta) and the R567W signal (blue). Dashed lines mark rs3830160 (synonymous in *MRPL28*), R567W, and I310V, and the track below shows the two genes (GRCh38). (B) Best colocalization posterior probability (CLPP, the sum over shared variants of the products of posterior inclusion probabilities) of these sets and the CFC1 set with any expression, splicing, or transcript-usage QTL credible set of *PGAP6* or *MRPL28*. The ART3 and TCTN3 sets, counted in the text, are not shown. (C) −log10 P for contactin-1 at the locus in UK Biobank (rs2071916, P from z) and in the lead row per study in the GWAS Catalog for Fenland, Greek isolates (MANOLIS and Pomak), Black adults (Katz et al.), AGES-Reykjavik, Qatari adults (Thareja et al.), and children (Niu et al.)."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Two independent *PGAP6* haplotypes lower the same plasma proteins in 47,745 UK Biobank participants.",
+      "body": "Each rs2071916-C allele, which tags *PGAP6* I310V (r² 1.0), lowered plasma contactin-1 (z −49.2), NCAM2 (z −32.7), LYPD3 (z −16.9), CFC1 (z −14.4), contactin-3 (z −12.0), and prostasin (z −9.6) [3]. Each rs3743887-A allele, which encodes *PGAP6* R567W, lowered the same proteins (z −22.1, −14.8, −9.0, −5.9, −7.1, and −15.5). Across the 287 proteins read, z at the two variants correlated (Spearman 0.49), and all 18 proteins with |z| of 4 or more at either variant moved in the same direction at both (Figure 1B).\n\nThe R567W allele occurs only on the rs2071916-C background (D′ 1.0, r² 0.054 in 1000 Genomes GBR [20]). If it had no effect of its own, it would show the common haplotype's z scaled by r, 0.23, which is −11.4 for contactin-1, −7.6 for NCAM2, −3.9 for LYPD3, −2.8 for contactin-3, and −2.2 for prostasin. Every observed value is larger, prostasin most of all.",
+      "limitations": "One cohort of European ancestry and one assay platform carry both signals. The scaled expectation is an approximation that ignores other variants on the haplotype, and for prostasin fine-mapping favors a variant just beyond *MRPL28* over R567W itself (Figure 2A), so part of its excess may come from that variant. Olink measures about one in seven human proteins, so other substrates cannot be seen.",
+      "data": "UK Biobank Olink summary statistics (Loya et al. 2025) from the GWAS Catalog; Ensembl LD",
+      "method": "Rows at rs2071916, rs3743887, rs3830160, and rs28365941 were read by remote tabix from the harmonized files of 287 proteins (every GPI-anchored or graded Olink protein, those named near *PGAP6*, and 200 random proteins), with z = beta / SE aligned to the alleles named. r was computed from the UK Biobank allele frequencies, assuming D′ of 1."
+    },
+    {
+      "heading": "Fine-mapping places most of both signals inside *PGAP6* and ties them to *PGAP6* QTLs more than to those of *MRPL28*.",
+      "body": "In Open Targets, the UK Biobank contactin-1 credible set of the common haplotype (−log10 P 422) holds 9 variants, all inside *PGAP6*, with rs2071916 at posterior inclusion probability 0.32 and I310V outside the set [5]. Separate credible sets contain R567W and none of the common variants, for contactin-1 (probability 0.52, −log10 P 90.1), NCAM2 (0.35, 36.7), prostasin (0.15, 44.2), and LYPD3 (0.10, 14.6) (Figure 2A). Prostasin is the exception to placement inside *PGAP6*, because its common-signal set is led by a variant in *MRPL28* and its R567W set by a variant just beyond the end of *MRPL28*. rs3830160, synonymous in *MRPL28*, lies outside the sets of contactin-1, contactin-3, LYPD3, and prostasin.\n\nIn 11 of 12 credible sets of either signal, the best colocalization posterior probability with a *PGAP6* QTL exceeded that with an *MRPL28* QTL [5][6]. The R567W sets reach 0.18 to 0.49 with *PGAP6* QTLs and 0 with *MRPL28* (Figure 2B). I310V leads a *PGAP6* splicing QTL credible set in INTERVAL blood at posterior inclusion probability 1.0, but fine-mapping does not reliably separate it from rs3830160. That variant leads other *PGAP6* QTL sets at up to 1.0, among them a splicing QTL in the same INTERVAL samples.",
+      "limitations": "Colocalization of the common sets with *PGAP6* QTLs is modest (0.16 to 0.27 for contactin-1, contactin-3, LYPD3, and prostasin), and contactin-3 colocalizes equally with both genes (0.162 and 0.163). Each common-signal set overlaps 3.5 to 6.5 times as many *PGAP6* QTL sets as *MRPL28* sets, which favors *PGAP6* when the best is taken. But within the 210 QTL datasets that hold sets for both genes, 11 of 12 sets still favor *PGAP6*. Posterior probabilities depend on the fine-mapping method and the variants genotyped.",
+      "data": "Open Targets Platform 26.12 credible sets (UK Biobank protein QTLs and molecular QTLs from the eQTL Catalogue and other studies)",
+      "method": "Credible sets led within chr16:250,000–520,000 (GRCh38) were extracted. A set belongs to the common signal if it contains rs2071916 or I310V and to the R567W signal if it contains R567W but neither. CLPP is the sum over shared variants of the product of posterior inclusion probabilities, maximized over the expression, splicing, and transcript-usage QTL sets of each gene."
+    },
+    {
+      "heading": "Proteins that PGAP6 releases in cells move more in plasma than proteins that resist it, with exceptions both ways.",
+      "body": "Lee and colleagues graded 56 GPI-anchored proteins by release in HEK293 cells that overexpress PGAP6 [1]. Olink measures 33 of them. The 12 graded sensitive (3 high, 5 medium, and 4 low) had a median |z| of 3.87 at rs2071916-C, compared with 0.69 for the 21 resistant ones (P = 0.0087; Figure 1C). Among the high grade, contactin-1 (z −49.2) and prostasin (z −9.6) are lowered and CRIPTO is unchanged (z +1.3). EFNA1 (medium, z −5.5) and ART3 (low, z −8.7) are lowered, while two resistant proteins, CFC1 (z −14.4) and NCAM1 (z −4.0), are lowered too.",
+      "limitations": "The cell grades come from overexpression in one cell line, and the groups are small. Contactin-3 and LYPD3 were not graded.",
+      "data": "Lee et al. 2020, Table 1; UK Biobank Olink summary statistics (Loya et al. 2025)",
+      "method": "Proteins graded high, medium, or low were compared with resistant ones by a one-sided Mann-Whitney test of |z| at rs2071916-C."
+    },
+    {
+      "heading": "GPI-anchored proteins make up most of the fine-mapped targets, but the haplotype does not shift GPI-anchored proteins as a class.",
+      "body": "Eight UK Biobank proteins have an Open Targets credible set of either *PGAP6* signal, and five of them are GPI-anchored in UniProt (ART3, CFC1, contactin-1, contactin-3, and LYPD3), compared with 70 of the 2,923 proteins on the panel (P = 3.6 × 10⁻⁷) [5][7]. Prostasin, which Lee and colleagues released with PGAP6 in cells, is among the other three. Of the 12 GPI-anchored proteins with |z| of 4 or more, plus NCAM2 and prostasin, 13 of 14 are lowered.\n\nThe 67 other GPI-anchored proteins on the panel, excluding ten candidate targets with GWAS Catalog associations near *PGAP6*, had a median |z| of 0.69, compared with 0.61 for 200 random proteins (P = 0.12; Figure 1D). Five of the 67 passed a Bonferroni threshold (CNTN4 z −5.0, GFRA1 −4.7, CD55 −4.1, NCAM1 −4.0, and CEACAM6 +4.0), and none of the 200 did. [A separate bet on this site](https://bets.evodesign.org/bets/pigc-gpi-proteins/) applies the same test, with the same 200 random proteins, to a haplotype of *PIGC*, which helps build GPI anchors.",
+      "limitations": "UniProt does not annotate prostasin as GPI-anchored, so the enrichment counts it among the non-GPI proteins. A group test of 67 proteins has little power to detect small shifts, and the random background was drawn once.",
+      "data": "Open Targets Platform 26.12; UniProt reviewed human proteome; UK Biobank Olink summary statistics",
+      "method": "For the enrichment, GPI anchoring is a UniProt lipidation entry (70 proteins); for the group comparison, it is a lipidation or keyword entry (75 proteins). The enrichment is a one-sided Fisher test against the 2,923 Olink proteins, the group comparison a one-sided Mann-Whitney test of |z|, and the Bonferroni threshold P < 0.05 divided by 2,923, applied to the P values reported in the summary statistics, which are somewhat smaller than those implied by z."
+    },
+    {
+      "heading": "The contactin-1 association recurs in six other studies, including Black and Qatari adults and children.",
+      "body": "The GWAS Catalog lists contactin-1 signals at the locus in Fenland (SomaScan, 10,708 people, P = 5 × 10⁻⁸³, r² 1.0), the Greek isolates MANOLIS and Pomak (Olink, 2,893 people, P = 8 × 10⁻³⁵, r² 0.81), Black adults (1,852 people, P = 2 × 10⁻²⁹, r² 0.98), AGES-Reykjavik (SomaScan, 5,362 people, P = 3 × 10⁻²⁴), Qatari adults (2,935 people, P = 5 × 10⁻²¹, r² 0.98), and children and adolescents (mass spectrometry, 1,909 people, P = 8 × 10⁻¹⁰, r² 0.77) [8][9][10][11][12][13][14] (Figure 2C). Each r² is between the study's lead and rs2071916 in 1000 Genomes GBR. NCAM2 recurs in Fenland (P = 5 × 10⁻¹⁸), INTERVAL (P = 1 × 10⁻¹⁵), and AGES-Reykjavik (P = 5 × 10⁻¹⁵) [8][11][15].\n\nIn the Black adults, the lead rs11641693 has r² 0.91 with rs2071916 in 1000 Genomes YRI [20] but only 0.054 with rs3830160, so in African ancestry the contactin-1 signal follows the *PGAP6* haplotype rather than the synonymous *MRPL28* variant.",
+      "limitations": "The catalog lists one lead per study, and effect directions were not aligned for these leads. LD comes from 1000 Genomes rather than the cohorts, the AGES-Reykjavik lead has no LD record, and catalog rows were examined only for contactin-1 and NCAM2.",
+      "data": "GWAS Catalog associations (December 8, 2026 release); Ensembl LD in 1000 Genomes GBR and YRI",
+      "method": "For each study, the strongest catalog row for the protein within the *PGAP6* window was kept, with protein ratio traits and UK Biobank reanalyses excluded, and the lead's LD with rs2071916 was taken from Ensembl."
+    }
+  ],
+  "against": [
+    {
+      "heading": "CRIPTO, a strong PGAP6 substrate in cells, does not move in plasma, while CFC1 and NCAM1, which resist PGAP6, do",
+      "body": "PGAP6 was discovered as the enzyme that sheds CRIPTO but leaves its relative CFC1 in place [2], and Lee and colleagues graded CRIPTO high and CFC1 and NCAM1 resistant [1]. In plasma the pattern is partly reversed. CRIPTO is unchanged at rs2071916-C (z +1.3), while CFC1 (z −14.4) and NCAM1 (z −4.0) are lowered. If PGAP6 set plasma levels only by cutting GPI anchors, the cell grades should predict the plasma effects better than this, so part of the signal may run through another route."
+    },
+    {
+      "heading": "NCAM2, the second-strongest plasma signal, has no annotated GPI-anchored human isoform and is also cut by proteases",
+      "body": "NCAM2 falls with both haplotypes (z −32.7 and −14.8), yet the human isoforms annotated in UniProt are not GPI-anchored [7], and NCAM2 is cleaved by ADAM10 and BACE1 [16]. A GPI-anchored isoform, NCAM2.2, has been described [16], but none is annotated for the human protein. If NCAM2 is lowered without a GPI anchor, *PGAP6* genotype may change plasma proteins by a route other than anchor cleavage, and the same route could act on the four named proteins."
+    },
+    {
+      "heading": "In Europeans the common haplotype is nearly inseparable from a synonymous *MRPL28* variant",
+      "body": "rs3830160, synonymous at tyrosine 139 of MRPL28, has r² 0.978 with rs2071916 in 1000 Genomes GBR and leads an *MRPL28* splicing QTL credible set in INTERVAL blood (posterior inclusion probability 1.0) [5][17]. Colocalization of the common-haplotype sets favors *PGAP6* only modestly, and contactin-3 colocalizes equally with both genes. Prostasin's credible sets are led by variants in or just beyond *MRPL28* (Figure 2A), although its colocalization still favors *PGAP6*. The R567W signal and the African-ancestry contactin-1 lead both point to *PGAP6*, but no fine-mapped African-ancestry protein data were available to separate the two genes directly."
+    },
+    {
+      "heading": "How either haplotype changes PGAP6 activity is unknown, and the R567W allele raises *PGAP6* RNA in one tissue",
+      "body": "I310V is predicted tolerated and benign (SIFT 0.38, PolyPhen 0), and its haplotype changes *PGAP6* splicing, but which isoform changes and whether it alters enzyme activity are untested [17]. R567W is predicted deleterious (SIFT 0.03) and possibly damaging (PolyPhen 0.56), consistent with a loss of function, yet in the GTEx cerebellum expression QTL credible set that contains it (probability 0.70), the R567W allele raises *PGAP6* RNA (beta 0.77) [6]. Lower plasma levels are consistent with less release, but the step from genotype to activity has not been measured."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Read the haplotypes in other ancestries and assays",
+        "plan": "Test contactin-1, contactin-3, LYPD3, and prostasin at rs2071916, rs3830160, and R567W in plasma proteomics of people of African ancestry, where the *PGAP6* and *MRPL28* variants separate, and fit the two *PGAP6* signals jointly. Repeat with mass spectrometry measurements of the four proteins.",
+        "outcomes": "Effects that follow rs2071916 and R567W and not rs3830160, on more than one assay, would assign the signal to *PGAP6*. Effects that follow rs3830160 would point to *MRPL28* or to a shared regulatory variant."
+      },
+      {
+        "title": "Remove PGAP6 from cells that make the four proteins",
+        "plan": "Delete *PGAP6* by CRISPR in cultured cells that make contactin-1, contactin-3, LYPD3, and prostasin, and rescue with PGAP6 carrying I310, V310, R567, or W567. Measure each protein in the medium and on the cell surface, the latter released with bacterial phosphatidylinositol-specific phospholipase C.",
+        "outcomes": "Less protein in the medium and more on the surface after deletion, restored by rescue, would show that PGAP6 releases them. Rescue that differs between the variant forms would connect the plasma haplotypes to enzyme activity, and no change would point away from release."
+      },
+      {
+        "title": "Find the cleaved anchor on plasma proteins",
+        "plan": "Purify contactin-1 and prostasin from the plasma of carriers and non-carriers of the two haplotypes, and analyze the structure of their C-terminal anchor remnants by mass spectrometry.",
+        "outcomes": "An anchor remnant consistent with PGAP6 processing, less common in carriers of the lowering alleles, would tie the plasma proteins to PGAP6 in people. A protease-cut C-terminus with no anchor remnant would point to another route."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why are NCAM2 and CFC1 left out of the claim, although they move strongly?",
+      "a": "NCAM2 has no GPI-anchored human isoform annotated in UniProt and is shed by ADAM10 and BACE1 [7][16], and CFC1 resists PGAP6 in cells [1][2]. Both fall with the two haplotypes, so they are part of the plasma signal, but a claim that PGAP6 releases them would go beyond what the cell work supports. If they turn out to be released by PGAP6 after all, the enzyme's range in the body is wider than in HEK293 cells."
+    },
+    {
+      "q": "Does *PGAP6* genotype matter where contactin-1 is measured as a biomarker?",
+      "a": "The common haplotype is carried by most people (rs2071916-C frequency 58%) and changed contactin-1 by a beta of −0.252 per allele in UK Biobank. An earlier study found that a single variant at this locus explained 6.1% of the variation in contactin-1 [18], and in a population cohort, lower contactin-1 was one of 16 plasma proteins associated with later heart failure [19]. Studies that compare contactin-1 between groups could adjust for rs2071916 genotype, and the same applies, more weakly, to contactin-3, LYPD3, and prostasin."
+    },
+    {
+      "q": "Could the nearby PDIA2 signal explain the plasma pattern?",
+      "a": "A separate signal at rs28365941, near *PDIA2* on the same stretch of chromosome 16, moves a set of pancreatic proteins. That set barely moves at rs2071916-C (median |z| 1.38, against 7.78 at rs28365941-C), and the ten candidate targets near *PGAP6* move far less at rs28365941-C (median |z| 2.69, against 10.8 at rs2071916-C). The two signals act on different proteins."
+    },
+    {
+      "q": "Does TMEM8B, a relative of PGAP6, act on the same proteins?",
+      "a": "Lee and colleagues proposed that TMEM8B may also be a GPI-specific phospholipase A2, because a hybrid of the PGAP6 N-terminal region and the TMEM8B C-terminal region released CRIPTO [1]. Variants that lower *TMEM8B* RNA lower plasma RGMA, a GPI-anchored regulator of nerve growth, which [a separate bet on this site](https://bets.evodesign.org/bets/tmem8b-rgma/) proposes as a candidate TMEM8B substrate. RGMA does not move with either *PGAP6* haplotype, and that bet finds no other plasma protein with a fine-mapped signal at the *TMEM8B* variants. If both are GPI lipases at work in the body, they would therefore act on different proteins."
+    }
+  ],
+  "prior_art": "Zhernakova and colleagues reported a trans-pQTL for plasma contactin-1 at rs61261356 in an intron of *TMEM8A*, the former name of *PGAP6*, explaining 6.1% of its variation [18], and Egerstedt and colleagues named the Ile310Val change in TMEM8A at the contactin-1 locus [19]. Neither linked the signal to cleavage of the GPI anchor. Lee and colleagues identified PGAP6 as a GPI-processing phospholipase A2 that sheds CRIPTO [2] and later graded 56 GPI-anchored proteins, finding narrow specificity, with contactin-1 and prostasin among the substrates [1]. The associations themselves are in public protein QTL resources [3][5][8][9][10][11][12][13]. We add the interpretation of the contactin-1 signal as PGAP6 release, the independent R567W haplotype, the extension to contactin-3 and LYPD3, and the comparison with the cell grades.",
+  "data": [
+    {
+      "name": "UK Biobank Olink protein QTL summary statistics (Loya et al. 2025)",
+      "detail": "Harmonized GWAS Catalog files of 287 proteins (47,745 people), read at four chromosome 16 variants by remote tabix.",
+      "links": [
+        {
+          "label": "GWAS Catalog summary statistics",
+          "url": "https://www.ebi.ac.uk/gwas/downloads/summary-statistics"
+        }
+      ]
+    },
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "Study, credible set, credible set variant, and target tables (UK Biobank protein QTLs and molecular QTLs).",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/downloads"
+        }
+      ]
+    },
+    {
+      "name": "GWAS Catalog (December 8, 2026 release)",
+      "detail": "All associations (ontology-annotated table) and the study list of the UK Biobank Olink reanalysis.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/gwas",
+          "url": "https://www.ebi.ac.uk/gwas/docs/file-downloads"
+        }
+      ]
+    },
+    {
+      "name": "Lee et al. 2020, Table 1",
+      "detail": "Release of 56 GPI-anchored proteins by PGAP6 in HEK293 cells, graded high, medium, low, or resistant.",
+      "links": [
+        {
+          "label": "PMC7573272",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7573272/"
+        }
+      ]
+    },
+    {
+      "name": "UniProt and Ensembl REST",
+      "detail": "Reviewed human proteome (GPI-anchor annotations), pairwise LD in 1000 Genomes phase 3 GBR and YRI, and variant effect predictions for I310V, R567W, and rs3830160.",
+      "links": [
+        {
+          "label": "rest.uniprot.org",
+          "url": "https://rest.uniprot.org/"
+        },
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Lee et al. 2020, Journal of Biological Chemistry. “PGAP6, a GPI-specific phospholipase A2, has narrow substrate specificity against GPI-anchored proteins.”",
+      "url": "https://doi.org/10.1074/jbc.RA120.014643"
+    },
+    {
+      "n": 2,
+      "text": "Lee et al. 2016, Journal of Cell Biology. “A GPI processing phospholipase A2, PGAP6, modulates Nodal signaling in embryos by shedding CRIPTO.”",
+      "url": "https://doi.org/10.1083/jcb.201605121"
+    },
+    {
+      "n": 3,
+      "text": "Loya et al. 2025, Nature Genetics. “A scalable variational inference approach for increased mixed-model association power.”",
+      "url": "https://doi.org/10.1038/s41588-024-02044-7"
+    },
+    {
+      "n": 4,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 5,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 6,
+      "text": "Kerimov et al. 2021, Nature Genetics. “A compendium of uniformly processed human gene expression and splicing quantitative trait loci.”",
+      "url": "https://doi.org/10.1038/s41588-021-00924-w"
+    },
+    {
+      "n": 7,
+      "text": "The UniProt Consortium 2025, Nucleic Acids Research. “UniProt: the Universal Protein Knowledgebase in 2025.”",
+      "url": "https://doi.org/10.1093/nar/gkae1010"
+    },
+    {
+      "n": 8,
+      "text": "Pietzner et al. 2021, Science. “Mapping the proteo-genomic convergence of human diseases.”",
+      "url": "https://doi.org/10.1126/science.abj1541"
+    },
+    {
+      "n": 9,
+      "text": "Png et al. 2023, Human Molecular Genetics. “Identifying causal serum protein–cardiometabolic trait relationships using whole genome sequencing.”",
+      "url": "https://doi.org/10.1093/hmg/ddac275"
+    },
+    {
+      "n": 10,
+      "text": "Katz et al. 2022, Circulation. “Whole Genome Sequence Analysis of the Plasma Proteome in Black Adults Provides Novel Insights Into Cardiovascular Disease.”",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.121.055117"
+    },
+    {
+      "n": 11,
+      "text": "Gudjonsson et al. 2022, Nature Communications. “A genome-wide association study of serum proteins reveals shared loci with common diseases.”",
+      "url": "https://doi.org/10.1038/s41467-021-27850-z"
+    },
+    {
+      "n": 12,
+      "text": "Thareja et al. 2023, Human Molecular Genetics. “Differences and commonalities in the genetic architecture of protein quantitative trait loci in European and Arab populations.”",
+      "url": "https://doi.org/10.1093/hmg/ddac243"
+    },
+    {
+      "n": 13,
+      "text": "Niu et al. 2025, Nature Genetics. “Plasma proteome variation and its genetic determinants in children and adolescents.”",
+      "url": "https://doi.org/10.1038/s41588-025-02089-2"
+    },
+    {
+      "n": 14,
+      "text": "Cerezo et al. 2025, Nucleic Acids Research. “The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity.”",
+      "url": "https://doi.org/10.1093/nar/gkae1070"
+    },
+    {
+      "n": 15,
+      "text": "Sun et al. 2018, Nature. “Genomic atlas of the human plasma proteome.”",
+      "url": "https://doi.org/10.1038/s41586-018-0175-2"
+    },
+    {
+      "n": 16,
+      "text": "Parcerisas et al. 2021, International Journal of Molecular Sciences. “The Hidden Side of NCAM Family: NCAM2, a Key Cytoskeleton Organization Molecule Regulating Multiple Neural Functions.”",
+      "url": "https://doi.org/10.3390/ijms221810021"
+    },
+    {
+      "n": 17,
+      "text": "McLaren et al. 2016, Genome Biology. “The Ensembl Variant Effect Predictor.”",
+      "url": "https://doi.org/10.1186/s13059-016-0974-4"
+    },
+    {
+      "n": 18,
+      "text": "Zhernakova et al. 2018, Nature Genetics. “Individual variations in cardiovascular-disease-related protein levels are driven by genetics and gut microbiome.”",
+      "url": "https://doi.org/10.1038/s41588-018-0224-7"
+    },
+    {
+      "n": 19,
+      "text": "Egerstedt et al. 2019, Nature Communications. “Profiling of the plasma proteome across different stages of human heart failure.”",
+      "url": "https://doi.org/10.1038/s41467-019-13306-y"
+    },
+    {
+      "n": 20,
+      "text": "The 1000 Genomes Project Consortium 2015, Nature. “A global reference for human genetic variation.”",
+      "url": "https://doi.org/10.1038/nature15393"
+    }
+  ],
+  "sketch": "sketches/pgap6-gpi-release.svg"
+}

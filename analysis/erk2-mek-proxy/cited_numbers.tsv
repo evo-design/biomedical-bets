@@ -1,0 +1,13 @@
+number	field	source	note
+95	summary; figures[0].caption; figures[1].caption; evidence[0].body; evidence[1].method; evidence[2].body	parameter	confidence level of intervals and the central range of the shuffle null
+2,000	evidence[1].method	parameter	lineage-bootstrap resamples (02_analysis.py NBOOT)
+1,000	figures[0].caption; evidence[2].body	parameter	within-lineage shuffles of ERK2 dependence (02_analysis.py NPERM)
+3	evidence[0].method; evidence[1].method	parameter	minimum donors per lineage (02_analysis.py); ridge penalty 3 (LAMBDA)
+10	evidence[0].body	parameter	number of genes in the MAPK pathway activity score (Wagle et al. 2018)
+8.5	data; evidence[3].data	identifier	GDSC release number
+6025238	data	identifier	figshare article of DEMETER2 data v6
+30	terms.levels[0].plan	parameter	lower size of the proposed model panel
+50	terms.levels[0].plan	parameter	upper size of the proposed model panel
+1	terms.levels[0].outcomes	parameter	win threshold for the gain after the five dependencies (1%); also Fig. 1 identifiers
+2	terms.levels[0].outcomes	parameter	lose threshold for the gain after the five dependencies (2%); also Fig. 2 identifiers
+48	prior_art	[1]	share of MAPK-pathway inhibitors whose sensitivity was associated with MAPK1 dependence (Sinkala et al. 2021, Results, section on gene dependencies)

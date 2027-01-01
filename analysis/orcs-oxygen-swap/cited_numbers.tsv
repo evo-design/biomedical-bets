@@ -1,0 +1,20 @@
+number	field	source	note
+21	title; summary; evidence; captions	identifier	oxygen condition, 21% O2 (normal air), and the ORCS label "21 %"
+1	summary; evidence; captions	identifier	oxygen condition, 1% O2, and the ORCS label "1 %"; also p = 1 for GLRX5 and FXN in ORCS 1145
+15	figures[0].caption	identifier	day 15 of the screen (the authors' comparison)
+2.0	summary; evidence[4]; data	identifier	BioGRID-ORCS release 2.0.19 (the number parser reads "2.0")
+1145	everywhere	identifier	BioGRID-ORCS screen identifier
+1146	everywhere	identifier	BioGRID-ORCS screen identifier
+24	summary; evidence[4]; data	identifier	access date, 24 December 2026
+100	summary; evidence[3]; captions; terms	parameter	top 100 genes, the benchmark's task size
+0.10	evidence[0]; evidence[2]	parameter	FDR cutoff that defines the authors' gene lists
+0.001	evidence[0].method	parameter	relative tolerance for calling two p-values equal (01_compare.py)
+600	figures[0].caption	parameter	random sample of other genes drawn in Fig. 1D (seed 0)
+3	evidence[3].body	parameter	AssayBench provides three random splits (randomfold0-2)
+0.99	terms.win	parameter	Spearman threshold for the decisive experiment
+0.95	evidence[3].body	[4]	AssayBench dataset card, curation steps 6-7: screens with AUROC < 0.95 against the original hit labels are excluded
+109	summary; evidence	[1]	Jain et al. 2020 abstract: fitness defects in low oxygen (109 genes); also recomputed (jain_n_1pct_list)
+213	summary; evidence	[1]	Jain et al. 2020 abstract: fitness defects in high oxygen (213 genes); also recomputed (jain_n_21pct_list)
+2020	everywhere	identifier	publication year of Jain et al.
+1e-9	evidence[0].method	parameter	absolute tolerance for calling two p-values equal (01_compare.py, np.isclose atol)
+1e-6	evidence[0].method	parameter	absolute tolerance for calling two FDR values equal (01_compare.py, np.isclose atol)

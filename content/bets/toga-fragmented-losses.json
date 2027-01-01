@@ -1,0 +1,218 @@
+{
+  "slug": "toga-fragmented-losses",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Comparative genomics",
+    "Gene loss",
+    "Genome assembly"
+  ],
+  "title": "About one-fifth of TOGA gene-loss calls from mammal assemblies with contig N50 below 50 kb may be false",
+  "short": "False losses in fragmented genomes",
+  "card": "About one-fifth of gene losses called by the TOGA mammal catalog in fragmented assemblies may be false. Such losses serve as natural knockouts, hinting that drugs blocking a gene might be tolerated.",
+  "significance": "About one in five genes listed by the TOGA catalog as lost in a poorly assembled mammal genome may be intact. TOGA records which genes 681 mammal genome assemblies appear to have lost. Such losses serve as natural knockouts, evidence that a species can live without a gene and that a drug blocking it might be tolerated. Assemblies built from short, broken stretches of sequence supply 37% of all loss calls. Where the same species has a far more complete assembly, a median 20% of those calls are intact there, beyond the disagreement in the reverse direction. Because these assemblies carry no more losses than their relatives, this widely used resource would mislead users without warning. Such losses need confirming with a second assembly or raw reads.",
+  "summary": "We propose that about one-fifth of the gene-loss calls made by TOGA in fragmented mammal genome assemblies, those with a contig N50 below 50 kilobases (kb), may be false. These assemblies supply more than a third of all loss calls in the resource. The contig N50 is the length such that half of an assembly lies in unbroken stretches of sequence (contigs) at least that long. TOGA projects human genes onto other genomes and classifies each gene as intact, partly intact, lost, missing, or uncertain [1]. Its public tables for the human reference cover 681 mammal assemblies, and its loss calls are reused as natural knockouts, for example in a 2026 score of gene essentiality built from gene losses across mammals [2]. TOGA takes the mutations in an assembly as given, without correcting base errors, and its specificity of 99.80% to 99.89% was measured in four high-quality assemblies of mouse, rat, cow, and dog [1]. Many of the other assemblies were built from short reads, and the Zoonomia assemblies, for instance, have a median contig N50 of 46.8 kb [3]. In the TOGA tables, the 244 assemblies with a contig N50 below 50 kb hold 218,122 of 595,091 gene-level loss calls (36.7%; Fig. 1B).\n\nWe compared assemblies of the same species. In 104 species with two or more TOGA assemblies (subspecies counted as one species), we paired each assembly with the most contiguous one (136 pairs). We then measured the share of the test assembly's loss calls that the partner calls intact (forward discordance), and the share of the partner's loss calls that the test assembly calls intact (reverse discordance; Fig. 1A). The difference, called the excess, removes the disagreement that any two assemblies share. The key group was 23 pairs from 20 species whose test assembly had a contig N50 below 50 kb and a partner at least 10 times more contiguous. In these pairs, a median 27.8% of loss calls were intact in the partner, compared with 6.2% in the reverse direction, giving a species-median excess of 0.20 (95% interval 0.13 to 0.27; Fig. 1C to E). Pairs of similar contiguity disagreed far less (excess 0.020 in 35 pairs), and test assemblies of 50 to 500 kb showed a smaller excess (0.074, 95% interval 0.012 to 0.129; Fig. 1D). The estimate stayed between 0.19 and 0.22 when partly intact genes counted as intact, when only genes classified in both assemblies were kept, without the two gap-free, telomere-to-telomere partners, and with any one species left out (Fig. 2A). Genes reported lost in whales, pangolins, sloths, anteaters, and cats [4][5][6] were never called intact in 42 of 43 species-gene instances.\n\nTwo checks with other methods point the same way, with smaller values in some species. We aligned the human proteins of genes that TOGA calls lost in older assemblies to 11 newer assemblies of 10 species with miniprot [7]. In 10 of the 11 newer assemblies (all but the narwhal), 4.0% to 34.6% of the old loss calls were intact, beyond the rate at which intact control genes were missed. The median was 18.8% in the five where every older assembly had a contig N50 below 50 kb (Fig. 2B). NCBI RefSeq gene models of three newer assemblies, whose older counterparts had contig N50s of 57 to 266 kb, gave lower values. An intact model existed for 20.6% of the old Bactrian camel losses, 22.6% of beaver losses, and 7.2% of Asian elephant losses, compared with 13.3% for the losses of a contiguous wild-camel assembly (Fig. 2C).\n\nFragmented assemblies carry no more loss calls than their relatives (a median 1.01 times their family's median; Fig. 1F), so their false losses are invisible to quality flags that count losses. The general problem is known. Earlier assemblies of four species carried errors in 26% to 60% of genes [8]. The TOGA documentation advises merging the calls of several assemblies of one species [9], and careful gene-loss studies confirm each reported loss with raw reads or sister genomes [4][10]. We measure the rate across the resource. If this rate holds, a loss call from a fragmented assembly should be confirmed before it is used as a natural knockout, and screens that use thousands of calls at once should give such calls less weight. Mapping the raw reads behind the fragmented assemblies across their reported lesions would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of a gene called lost in a fragmented assembly and intact in a contiguous assembly of the same species; bars showing the share of all TOGA loss calls by contig N50; a scatter of the excess for 135 same-species pairs against the test assembly's contig N50; species-median excess with intervals for four groups of pairs; forward and reverse discordance for 20 species; and loss-call counts relative to the family median by contig N50.",
+      "caption": "Loss calls from fragmented assemblies are often intact in a more contiguous assembly of the same species. (A) In a fragmented assembly, an exon that falls into a gap or a base error that mimics a frameshift can make TOGA call an intact gene lost. Forward discordance is the share of the test assembly's loss calls that the partner calls intact; reverse discordance is the converse; the excess is their difference. (B) Share of the 595,091 gene-level loss calls in the 681 TOGA assemblies by contig N50 (number of assemblies in parentheses). (C) Excess for 135 of the 136 same-species pairs against the contig N50 of the test assembly (one siamang pair whose test assembly has no listed N50 is omitted). Magenta, partner at least 10 times more contiguous and test assembly below 50 kb (23 pairs); filled gray, other pairs with a partner at least 10 times more contiguous; open circles, partner less than 10 times more contiguous; dashed line, 50 kb. Partners without a listed N50 are telomere-to-telomere assemblies of primates and the northern tree shrew. (D) Species-median excess with bootstrap 95% intervals, haplotype pairs and GenBank and RefSeq copies of one assembly excluded, for pairs with a partner at least 10 times more contiguous and a test assembly below 50 kb (23 pairs, 20 species), of 50 to 500 kb (20 pairs, 17 species), or of at least 5 Mb (22 pairs, 14 species, all with a telomere-to-telomere partner), and for pairs of similar contiguity (ratio below 2; 35 pairs; open circle). (E) Forward and reverse discordance for the 20 species of the headline group (mean of two pairs for the golden hamster, the mandrill, and the Bolivian squirrel monkey). (F) Loss calls of each assembly divided by the median of the other species' assemblies in its family; bars, medians.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: the headline excess under five alternative definitions and with each species left out in turn; for 11 newer assemblies, the share of older TOGA loss calls intact in the newer assembly beyond the control miss rate; and the share of old loss and intact calls with an intact RefSeq gene model in three newer assemblies and a wild-camel control.",
+      "caption": "The excess holds under other definitions, and newer assemblies analyzed with other methods rescue many old loss calls. (A) Species-median excess in the headline group (test assembly below 50 kb, partner at least 10 times more contiguous) when partly intact genes count as intact, when only genes classified as intact, partly intact, lost, or uncertain in both assemblies are kept, without the two pairs whose partner is a telomere-to-telomere assembly (black snub-nosed monkey and northern tree shrew; 21 pairs), and for pairs with a partner 2 to 10 times more contiguous (12 pairs), with bootstrap 95% intervals; the bottom bar spans the medians with each species left out. (B) Human MANE proteins of genes that TOGA calls lost in any older assembly of a species, aligned with miniprot to a newer assembly. Bars, share of old loss genes intact in the newer assembly minus the share of 300 TOGA-intact control genes not called intact, with the identity floor applied to both; ticks, the same with the floor applied to loss genes only. Contig N50 of the older assemblies in parentheses; magenta, all older assemblies below 50 kb. (C) Share of old TOGA loss calls (gray; older assemblies of 57 to 266 kb) and intact calls (light blue) with an intact protein-coding RefSeq gene model in the newer assembly, counting symbols absent from RefSeq as not intact. The open bar, the loss calls of the wild camel's contiguous TOGA assembly compared with the Bactrian camel annotation, is a control for true differences between related species.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Assemblies with a contig N50 below 50 kb hold 36.7% of all TOGA loss calls, and their loss counts look normal.",
+      "body": "The public tables of TOGA [1] for the human reference, downloaded on December 27, 2026, classify up to 19,464 genes in each of 681 mammal assemblies and contain 595,091 gene-level loss calls. The 244 assemblies with a contig N50 below 50 kb hold 218,122 of them (36.7%), the 243 assemblies of 50 to 500 kb another 35.3%, the 34 assemblies of 0.5 to 5 Mb 6.2%, and the 139 assemblies of at least 5 Mb 20.8%. The remaining 1.0% come from 21 telomere-to-telomere assemblies (20 primates and the northern tree shrew), which have no N50 because the overview table does not list them (Fig. 1B).\n\nDivided by the median of the other species in their family, the loss counts of fragmented assemblies had a median of 1.006, compared with 0.997, 0.976, and 1.022 in the three more contiguous groups (Fig. 1F). A fragmented assembly therefore does not stand out by its number of losses, plausibly because it also misses real losses in genes it cannot assemble, which TOGA then calls missing rather than lost.",
+      "limitations": "Contig N50 is taken from the TOGA overview table and summarizes a whole assembly, so a fragmented assembly can still contain well-assembled genes. Family medians mix species with different numbers of true losses.",
+      "data": "TOGA human hg38 reference: overview table and gene-level loss summaries of 681 assemblies (downloaded December 27, 2026)",
+      "method": "Gene-level classes were read from each assembly's loss summary, and only the class L (lost) was counted as a loss call; uncertain losses (UL) were not. Assemblies were binned by contig N50 at 50 kb, 500 kb, and 5 Mb. The family was the last taxon ending in -idae in the overview lineage, and the inflation of an assembly was its loss count divided by the median loss count of the other species' assemblies in the family (at least three)."
+    },
+    {
+      "heading": "Loss calls from fragmented assemblies are intact in a same-species assembly at least ten times more contiguous far more often than the reverse, with a species-median excess of 0.20.",
+      "body": "Of 136 same-species pairs in 104 species, 23 pairs from 20 species had a test assembly with a contig N50 of 3.0 to 46.0 kb and a partner at least 10 times more contiguous. Of their 19,466 loss calls, 6,389 (32.8%) were intact in the partner. Per species, the median forward discordance was 27.8% and the median reverse discordance 6.2%, and the median of the per-species excess was 0.202 (bootstrap 95% interval 0.126 to 0.273; Fig. 1D, E). The excess ranged from 0.735 in the northern tree shrew, whose older assembly has a contig N50 of 3.0 kb, to −0.092 in the mandrill. The eastern gray squirrel (−0.059) was also negative, and 10 of the 20 species reached 0.20.\n\nThe comparison has its own baseline. In 35 pairs whose contig N50s differed less than twofold (haplotype pairs and GenBank and RefSeq copies of one assembly excluded), the median excess was 0.020 (0.004 to 0.029). For test assemblies of 50 to 500 kb with a 10-fold better partner, it was 0.074 (0.012 to 0.129; 20 pairs, 17 species), so the effect is largest below 50 kb and smaller, though still above zero, from 50 to 500 kb.",
+      "limitations": "Twenty species stand in for 244 fragmented assemblies. The two assemblies of a species usually come from different individuals, and sometimes from different subspecies, so a loss that is polymorphic within the species can appear as discordance, and the partner assembly has errors of its own.",
+      "data": "TOGA human hg38 reference loss summaries and overview table",
+      "method": "Species were grouped by the binomial species name in each assembly's folder, so that subspecies count as one species, and two species that TOGA files under two genus names (*Sciurus* and *Neosciurus carolinensis*, *Phataginus* and *Manis tricuspis*) were merged. The partner was the assembly with the highest contig N50; telomere-to-telomere assemblies, which have no listed N50, ranked first, and ties were broken by name. Discordances were computed over genes classified in both assemblies, averaged per species, and summarized by the median over species with 4,000 bootstrap resamples of species. Haplotype pairs (assembly names differing by an A or B suffix) and five pairs of GenBank and RefSeq copies of one assembly (same accession number and contig N50) were excluded from the similar-contiguity baseline and from the comparisons with a partner at least 10 times more contiguous."
+    },
+    {
+      "heading": "The estimate is stable under alternative definitions, and genes known to be lost stay lost.",
+      "body": "Counting partly intact genes in the partner as intact gave a median excess of 0.196, and keeping only genes classified as intact, partly intact, lost, or uncertain in both assemblies gave 0.195. Dropping the two pairs whose partner is a telomere-to-telomere assembly (black snub-nosed monkey and northern tree shrew) gave 0.188 (21 pairs, 18 species; Fig. 2A). With each species left out in turn, the median ranged from 0.188 to 0.217. Fragmented test assemblies paired with a partner only 2 to 10 times more contiguous showed an excess of 0.168 (12 pairs).\n\nAs positive controls, *UCP1*, *KLK8*, and *MMP12* in whales and dolphins, *UCP1* in pangolins, sloths, and anteaters, and the sweet-taste receptor gene *TAS1R2* in two cats were examined in every assembly of 19 species with at least two assemblies [4][5][6]. In 42 of 43 species-gene instances, no assembly called the gene intact. The exception was *KLK8* in one sperm whale assembly.",
+      "limitations": "The alternative definitions reuse the same pairs and calls, so they test the choice of definition on the same sample. The controls show that true losses survive the comparison but cannot show that every discordant call is false.",
+      "data": "TOGA human hg38 reference loss summaries; MANE Select v1.5 gene symbols",
+      "method": "Each alternative changed one element of the headline computation and kept the bootstrap. Control genes were identified by their MANE Select Ensembl gene identifiers [11], and an instance passed if no assembly of the species classified the gene as intact or partly intact."
+    },
+    {
+      "heading": "Newer assemblies analyzed with other methods rescue many old loss calls, though less consistently.",
+      "body": "For 11 newer assemblies of 10 species, we used miniprot [7] to align the human proteins of every gene that TOGA calls lost in an older assembly of the species, with 300 TOGA-intact genes as controls. Controls were called intact in 88.0% to 96.3% of cases. With an identity floor applied to both loss and control genes, the share of old loss genes intact in the newer assembly exceeded the control miss rate by 0.346 in the polar bear, 0.316 in the American black bear, 0.276 in the beaver, 0.274 in the Bactrian camel, 0.188 in the fin whale, 0.184 in the brown bear, 0.173 in the Asian elephant, 0.110 in the humpback whale, 0.098 and 0.040 in two naked mole-rat assemblies, and −0.068 in the narwhal (Fig. 2B). Applying the floor to loss genes only gave 0.087 to 0.393 in the ten positive cases. The three genes known to be lost in cetaceans (*UCP1*, *KLK8*, and *MMP12*) were called broken in 7 of 9 gene-assembly cases in the three cetacean assemblies.\n\nRefSeq gene models gave lower values for three of these species. An intact model existed for 20.6% of old Bactrian camel loss calls, 22.6% of beaver loss calls, and 7.2% of Asian elephant loss calls, compared with 85.7% to 86.0% of their intact calls and 13.3% of the loss calls of a contiguous wild-camel assembly (Fig. 2C).",
+      "limitations": "Human proteins can align poorly to divergent genes or be stitched across paralogs (the fin whale *KLK8* and narwhal *UCP1* controls aligned intact), and the identity floor was fitted to the controls. Subtracting the control miss rate is a conservative adjustment rather than an estimate of the false-loss rate. Dividing by the control intact rate instead would raise every value. The three RefSeq comparisons involve older assemblies of 57 to 266 kb, outside the headline group.",
+      "data": "NCBI genome assemblies GCF_053883595.1, GCA_988278965.1, GCF_965194825.1, GCA_041834305.1, GCF_024610735.1, GCA_062004589.1, GCF_023065955.2, GCF_024166365.1, GCF_048773025.1, GCF_047511655.1, and GCA_005190385.4; RefSeq feature tables of three; MANE Select v1.5 proteins",
+      "method": "miniprot 0.18 was run with three alignments per protein. A gene was intact when its best-scoring alignment covered at least 90% of the protein with no frameshift and no stop; loss genes also needed an identity at or above the 5th percentile of intact controls. Human gene symbols were the MANE Select symbols, or TOGA's own where MANE lists none. In RefSeq, a symbol was intact when a protein-coding gene of that name had a CDS not marked as low quality or partial, and symbols absent from RefSeq counted as not intact."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The rate rests on 20 species and varies widely between them",
+      "body": "The headline group holds 23 pairs from 20 species, a small sample of the 244 fragmented assemblies. Only 10 of the 20 species reached an excess of 0.20, the northern tree shrew alone reached 0.735, and the mandrill and the eastern gray squirrel were negative (−0.092 and −0.059). The interval for the species median (0.126 to 0.273) is correspondingly wide, so the share of false losses in any particular fragmented assembly could be much higher or lower than one-fifth."
+    },
+    {
+      "heading": "The more contiguous partner is not always the cleaner assembly, and contig N50 is not the only warning sign",
+      "body": "In three primate pairs, the partner's own loss calls were often intact in the fragmented assembly, with reverse discordances of 0.33 in the white-fronted capuchin, 0.39 in the red guenon, and 0.36 in the mandrill. Test assemblies with contigs of at least 5 Mb paired with telomere-to-telomere primate assemblies also showed a median excess of 0.291 (22 pairs, 14 species), which points to base errors in some long-contig assemblies [12]. A contig N50 below 50 kb flags one of several sources of false losses."
+    },
+    {
+      "heading": "An annotation-based check gives smaller rescue rates than protein alignment",
+      "body": "With RefSeq gene models, 20.6% of old Bactrian camel losses, 22.6% of beaver losses, and 7.2% of Asian elephant losses had an intact model, below the alignment-based shares of 37.2%, 39.0%, and 26.1% for the same species before the control miss rate is subtracted. The wild-camel control reached 13.3%, so part of any rescue reflects real differences between genomes or annotation. These three older assemblies also lie in the 50 to 500 kb range, where the pair analysis found a smaller excess (0.074)."
+    },
+    {
+      "heading": "No raw reads were examined, and some discordance may be real variation",
+      "body": "No lesion was checked against the sequencing reads of the fragmented assembly, so the excess measures disagreement between assemblies and does not count proven errors. Different individuals or subspecies can differ in polymorphic losses, and incomplete alternate haplotypes can disagree with their primary assembly for reasons other than fragmentation. The similar-contiguity baseline of 0.020 limits, but does not exclude, these explanations."
+    },
+    {
+      "heading": "False gene losses in older assemblies and the advice to confirm them are already known",
+      "body": "Earlier assemblies of four species carried errors in 26% to 60% of genes [8], TOGA's authors note that assemblies of the same species can differ in base error rate [1], and the TOGA documentation advises merging calls across assemblies of one species [9]. A study of gene loss across mammals warned against inferring a loss from a missing ortholog in a less contiguous genome [13]. A 2026 preprint left out the Damaraland mole-rat over concerns that its annotation could yield false gene-loss calls [14], and careful gene-loss studies already confirm each reported loss [4][10]. We add the rate across the resource and the share of calls it affects."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check discordant lesions in the reads",
+        "plan": "For a random sample of loss calls that the partner assembly calls intact, in the 20 species of the headline group, map the raw reads behind the fragmented assembly across each reported frameshift, stop codon, splice-site change, or deleted exon.",
+        "outcomes": "If most lesions lack read support, the one-fifth estimate stands as an error rate. If many are supported, part of the excess reflects variation between individuals and the false-loss share is lower. Results by lesion type would show which calls to distrust."
+      },
+      {
+        "title": "Repeat the comparison with new long-read assemblies",
+        "plan": "As large sequencing projects release long-read assemblies of species that TOGA now covers only with fragmented assemblies, rerun the pair analysis on many more of the 244 fragmented assemblies, binned by sequencing technology and assembler.",
+        "outcomes": "A stable rate near one-fifth across dozens of new species would make a simple correction possible. A rate that depends strongly on technology or lineage would call for assembly-specific flags rather than one rule."
+      },
+      {
+        "title": "Rerun a screen built on loss calls",
+        "plan": "Repeat a published resource-wide analysis that uses TOGA loss calls, such as the cross-mammal gene-essentiality score [2], after merging same-species calls or down-weighting unconfirmed losses from fragmented assemblies, and compare the gene rankings.",
+        "outcomes": "Large changes in rankings for specific genes would show where conclusions depend on false losses. Little change would show that such screens tolerate this error rate."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Should gene-loss resources flag calls by assembly quality?",
+      "a": "A flag on every loss call from an assembly with short contigs, or a merged call per species following TOGA's own precedence rule, would let users choose. Because fragmented assemblies do not carry more losses than their relatives, loss counts cannot reveal the problem, and such a flag has to come from the assembly itself or from a second assembly."
+    },
+    {
+      "q": "Which reported natural knockouts rest only on fragmented assemblies?",
+      "a": "Species represented in TOGA by a single short-read assembly cannot be checked by the pair method. Listing the losses that have been cited as natural knockouts, for example in long-lived, cancer-resistant, or hibernating mammals, and checking which come only from such assemblies would show where published conclusions are most vulnerable."
+    }
+  ],
+  "prior_art": "TOGA's authors reported that the method does not correct base errors, measured its specificity in four high-quality assemblies, and showed that two assemblies of the spotted hyena differ in base error rate [1]. The TOGA documentation advises merging same-species assemblies because a base error can turn an intact gene into an uncertain loss [9]. Prior studies have established false gene losses in earlier assemblies of four species [8], indel errors in older long-read assemblies [12], the warning not to infer a loss from a missing ortholog in a lower-N50 genome [13], and the confirmation of each loss with raw reads or sister genomes [4][10]. A 2026 preprint excluded the Damaraland mole-rat from a comparison over concerns that its annotation quality could lead to false gene-loss calls [14]. We add the rate of discordant loss calls across the TOGA mammal tables by contig N50, measured with same-species assembly pairs, and the 36.7% share of all loss calls that comes from assemblies below 50 kb.",
+  "data": [
+    {
+      "name": "TOGA, human hg38 reference (Kirilenko et al. 2023)",
+      "detail": "Overview table and gene-level loss summaries of 681 mammal assemblies, downloaded December 27, 2026.",
+      "links": [
+        {
+          "label": "genome.senckenberg.de/download/TOGA",
+          "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"
+        }
+      ]
+    },
+    {
+      "name": "NCBI genome assemblies and RefSeq annotations",
+      "detail": "Eleven newer assemblies of 10 species (FASTA) and RefSeq feature tables of three of them.",
+      "links": [
+        {
+          "label": "ftp.ncbi.nlm.nih.gov/genomes",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/"
+        }
+      ]
+    },
+    {
+      "name": "MANE Select v1.5",
+      "detail": "Human protein sequences and gene symbols used as alignment queries and control identifiers.",
+      "links": [
+        {
+          "label": "ftp.ncbi.nlm.nih.gov/refseq/MANE",
+          "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.5/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+      "url": "https://doi.org/10.1126/science.abn3107"
+    },
+    {
+      "n": 2,
+      "text": "Liao et al. 2026, Nature Genetics. “The landscape of gene loss and missense variation across the mammalian tree informs on gene essentiality.”",
+      "url": "https://doi.org/10.1038/s41588-026-02783-9"
+    },
+    {
+      "n": 3,
+      "text": "Zoonomia Consortium 2020, Nature. “A comparative genomics multitool for scientific discovery and conservation.”",
+      "url": "https://doi.org/10.1038/s41586-020-2876-6"
+    },
+    {
+      "n": 4,
+      "text": "Sharma et al. 2018, Nature Communications. “A genomics approach reveals insights into the importance of gene losses for mammalian adaptations.”",
+      "url": "https://doi.org/10.1038/s41467-018-03667-1"
+    },
+    {
+      "n": 5,
+      "text": "Gaudry et al. 2017, Science Advances. “Inactivation of thermogenic UCP1 as a historical contingency in multiple placental mammal clades.”",
+      "url": "https://doi.org/10.1126/sciadv.1602878"
+    },
+    {
+      "n": 6,
+      "text": "Li et al. 2005, PLoS Genetics. “Pseudogenization of a sweet-receptor gene accounts for cats’ indifference toward sugar.”",
+      "url": "https://doi.org/10.1371/journal.pgen.0010003"
+    },
+    {
+      "n": 7,
+      "text": "Li 2023, Bioinformatics. “Protein-to-genome alignment with miniprot.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btad014"
+    },
+    {
+      "n": 8,
+      "text": "Kim et al. 2022, Genome Biology. “False gene and chromosome losses in genome assemblies caused by GC content variation and repeats.”",
+      "url": "https://doi.org/10.1186/s13059-022-02765-0"
+    },
+    {
+      "n": 9,
+      "text": "Hiller lab. TOGA documentation, “Getting assembly quality statistics” (GitHub repository hillerlab/TOGA, accessed December 27, 2026).",
+      "url": "https://github.com/hillerlab/TOGA"
+    },
+    {
+      "n": 10,
+      "text": "Jebb et al. 2020, Nature. “Six reference-quality genomes reveal evolution of bat adaptations.”",
+      "url": "https://doi.org/10.1038/s41586-020-2486-3"
+    },
+    {
+      "n": 11,
+      "text": "Morales et al. 2022, Nature. “A joint NCBI and EMBL-EBI transcript set for clinical genomics and research.”",
+      "url": "https://doi.org/10.1038/s41586-022-04558-8"
+    },
+    {
+      "n": 12,
+      "text": "Rhie et al. 2021, Nature. “Towards complete and error-free genome assemblies of all vertebrate species.”",
+      "url": "https://doi.org/10.1038/s41586-021-03451-0"
+    },
+    {
+      "n": 13,
+      "text": "Turakhia et al. 2020, Nucleic Acids Research. “A fully-automated method discovers loss of mouse-lethal and human-monogenic disease genes in 58 mammals.”",
+      "url": "https://doi.org/10.1093/nar/gkaa550"
+    },
+    {
+      "n": 14,
+      "text": "Sokolowski et al. 2026, bioRxiv. “Decoding the naked mole-rat genome, telomere to telomere.”",
+      "url": "https://doi.org/10.64898/2026.10.14.758906"
+    }
+  ],
+  "sketch": "sketches/toga-fragmented-losses.svg"
+}

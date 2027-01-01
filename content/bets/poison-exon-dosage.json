@@ -1,0 +1,359 @@
+{
+  "slug": "poison-exon-dosage",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Rare disease",
+  "modality": "Gene function",
+  "topics": [
+    "Splicing",
+    "Copy number",
+    "Down syndrome"
+  ],
+  "title": "Splicing regulators such as *SON* may send more of their own transcripts to decay when they gain gene copies",
+  "short": "Poison exons absorb extra copies",
+  "card": "Splicing regulators such as *SON* may discard part of an extra gene copy by routing transcripts to decay. Part of the extra *SON* in Down syndrome may then never become protein.",
+  "significance": "Genes that encode splicing regulators may hold back part of an extra gene copy by splicing more of their messages into a form destroyed by the cell. We found this most clearly for *SON* on chromosome 21. The destroyed form became more common as *SON* copy number rose in cancer cells and tumors, and it was more common in every Down syndrome cohort we examined. If this holds, part of the extra *SON* in Down syndrome never becomes protein. It also matters for ZTTK syndrome, a developmental disorder caused by losing one copy of *SON*. Drugs that block the destructive splice could raise output from the healthy copy, but patients' cells may already use that splice less, so the possible gain has to be measured in patient neurons.",
+  "summary": "We propose that splicing regulator genes with a poison exon include it more often when a cell carries extra gene copies, so that part of a copy-number gain is discarded before it reaches protein. A poison exon is an exon whose inclusion marks the transcript for nonsense-mediated decay (NMD). *SON* on chromosome 21 is the clearest case, in cancers as well as in trisomy 21 (Down syndrome). Many splicing regulators lower their own output through poison exons when their protein level rises [1][2][3], and such loops have been proposed as dosage buffers [4][5]. Yet a recent study of dosage compensation in aneuploid cells judged NMD unlikely to act on numeric copy-number changes [6]. *SON* encodes a nuclear speckle protein that supports splicing [7], and losing one copy causes ZTTK (Zhu–Tokita–Takenouchi–Kim) syndrome, a neurodevelopmental disorder [8][9].\n\nIn 780 cancer cell lines of the Cancer Cell Line Encyclopedia (CCLE) [10], the share of *SON* reads that use its poison exon rose by 1.25 logit per doubling of *SON* copy number (t 17.6; Fig. 1B). In 8,055 tumors from The Cancer Genome Atlas (TCGA) with a call for chromosome arm 21q, the share was 0.091 with loss of the arm, 0.154 without change, and 0.225 with gain (Fig. 1C). In 13 trisomy 21 cohorts from 10 studies it was higher in every one. Pooled over independent donor groups, the rise of 0.77 logit was close to the 0.73 logit predicted by the cell-line slope for a 1.5-fold dose (Fig. 1D). An earlier analysis of one of these cohorts had listed *SON* among genes with altered splicing, without naming the event or its direction [11].\n\nRead counts show where the extra transcripts go. Per doubling of *SON* copy number, poison-exon reads rose with a log2 slope of 2.34, and all *SON* reads at the two junctions rose with 0.95, close to the median for other genes. Productive reads rose with only 0.56, a slope near the 5th percentile of 479 genes compared (Fig. 1E). The pattern extends beyond *SON*. Of the 1,188 junctions whose share at least doubled when NMD was blocked in HeLa cells [12] and that could be tested in the cell lines, 12.96% tracked their own gene's copy number at t > 3, compared with 3.20% with a random gene's copy number and 3.45% for control junctions unchanged by NMD (Fig. 2A). At an empirical false discovery rate of 5%, 116 junctions in 82 genes passed, as did 14 of 18 testable splicing regulators known to autoregulate, and 13 of the 14 also passed in tumors (Fig. 2B). The gene's own copy number beat that of a neighbor 15 Mb away in 120 of 135 junctions tested in held-out lines (Fig. 2C). In 101 human blastocysts screened as euploid or as carrying a single trisomy or monosomy [13], the responsive junctions rose with gains and fell with losses more than a chromosome-shuffling null predicts (Fig. 2D).\n\nTwo caveats limit the claim. First, RPE1 cells with an engineered trisomy 5 and a spontaneous trisomy 12 also showed a higher *SON* share (p 0.12), although HCT116 cells with extra copies of chromosome 5 or 8 did not, so part of the trisomy 21 rise may be general to aneuploidy. Second, knocking down *SON* in stem cells did not change the share, so the loop may not run through SON protein; titration of a limiting splicing factor by extra pre-mRNA would fit the data as well.\n\nIf the claim holds, the read slopes imply that a 1.5-fold *SON* dose gives about 1.25 times the productive transcripts, so part of the extra *SON* dose in Down syndrome never reaches protein. The claim also matters for drug development. Antisense oligonucleotides that block poison exons can raise output from a healthy gene copy [14][15]. *SON*'s poison exon already appears among candidate targets in two catalogs [14][16], and a patent application proposes raising *SON* for ZTTK syndrome with antisense oligonucleotides against retained introns [17]. Fully redirecting *SON* splicing to the productive form would raise output 1.75-fold in HeLa cells but only 1.09-fold in stem cells with NMD blocked, and at least 1.13- to 1.31-fold in adult brain based on the steady-state share (Fig. 2E). Because the share fell with copy loss in cancer lines, cells of a person with ZTTK syndrome may already use the poison exon less, leaving even less room for a drug to raise output. An isogenic dose series in neurons would test this most directly.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five panels: a schematic of SON splicing with two and three gene copies, a scatter of SON poison-exon share against SON copy ratio in cancer cell lines, bars of the share in tumors by chromosome arm 21q status, a forest plot of the share change in 13 trisomy 21 cohorts and engineered aneuploid lines, and bars of SON read slopes per copy doubling.",
+      "caption": "*SON*'s poison exon tracks *SON* copy number in cancer cells and tumors and rises in trisomy 21. (A) Splicing into the poison exon (magenta) gives a transcript that NMD destroys, and skipping it gives productive mRNA (blue); the hypothesis is that an extra gene copy shifts splicing toward the poison exon. (B) Share of *SON* reads that use the poison exon's exit junction against *SON* copy ratio in 961 CCLE lines with at least 20 reads at its splice sites (gray); magenta points are pooled shares in copy-number octiles. (C) Pooled share in TCGA primary tumors with 21q loss (n = 1,530), no change (n = 5,812), and gain (n = 713). (D) Change in share (logit, trisomic minus disomic) with 95% confidence intervals from the t distribution of each cohort's model in 13 trisomy 21 cohorts (none for the isogenic neural progenitors, one library per karyotype); gray diamonds are the median change of responsive poison junctions on other chromosomes in the same samples, the black diamond is the random-effects estimate over one cohort per donor group, and the bottom four rows are engineered aneuploid lines (RPE1 trisomy 21 in magenta, other aneuploidies in gray). (E) Exploratory analysis: log2 change in *SON* reads per doubling of *SON* copy number in 780 lines, with 95% confidence intervals, for the poison exit junction, both junctions together, and the productive skipping junction; the dashed line and band mark the median and interquartile range of the same slope for 479 other genes, and the dotted line marks a slope of 1.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five panels: tail curves of copy-number t statistics for poison and control junctions against a random-gene null, a scatter of t statistics in cell lines and tumors for splicing-regulator controls, bars of how often a gene's own copy number beats a neighbor's, blastocyst log odds ratios for gains and losses by junction class, and SON poison-exon shares with and without NMD inhibition and across GTEx tissues.",
+      "caption": "Copy-number tracking is specific to poison junctions, to the gene's own copy number, and to the responsive set. (A) Fraction of junctions whose copy-number t statistic exceeds each value, for 1,188 poison junctions and 7,069 NMD-insensitive control junctions (solid) and for the same junctions fitted with random genes' copy number (dashed). (B) t statistics in cell lines and in tumors for 18 splicing-regulator controls (blue; open circles fail in either) and *SON* (magenta); the dashed line marks the calibrated cell-line threshold (t = 4.31). (C) Percentage of junctions, selected in one half of the lines, for which the gene's own copy number beat that of a neighbor about 3 or 15 Mb away in the other half (A→B, 135 junctions; B→A, 151 junctions); the dotted line marks chance. (D) Mantel–Haenszel log odds ratio for one extra copy (magenta) or one lost copy (blue) against two copies in 101 blastocysts, for 113 responsive poison junctions, 1,082 other poison junctions, and 7,515 NMD-insensitive control junctions on autosomes (each comparison uses the junctions with reads in both groups), with 95% confidence intervals that treat junctions as independent strata, although several come from the same genes and all from the same embryos, so they are too narrow (the p-values come from the null, which keeps junctions and embryos together); gray bars mark the medians of the chromosome-shuffling null. (E) *SON* share at steady state (blue) and with NMD inhibited (magenta) in HeLa and H9 cells, and at steady state in 13 GTEx brain and spinal cord regions (blue) and 35 other adult tissues (gray).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Across cancer cell lines, poison junctions follow their own gene's copy number well beyond a random-gene null, led by autoregulated splicing factors.",
+      "body": "Of 1,226 junctions in 903 genes whose share at least doubled when NMD was blocked in HeLa cells by SMG6 and SMG7 knockdown or by UPF1 knockdown [12], 1,188 in 876 genes could be fitted in up to 780 CCLE lines [10] from recount3 counts [18], with the share modeled against the gene's own DepMap copy number. The Wald statistics are inflated. When a random gene's copy number replaced the gene's own, t > 3 occurred in 3.20% of fits against 0.13% expected, so every threshold comes from that null. With the gene's own copy number, 12.96% of poison junctions had t > 3 (154 observed against 38 expected), while the negative tail matched the null (2.86% against 3.00%). In 7,069 annotated control junctions that NMD did not change, t > 3 occurred in 3.45% against 2.61% (Fig. 2A).\n\nAt an empirical false discovery rate of 5% (t > 4.31), 116 poison junctions in 82 genes passed, led by *HNRNPL*, *HNRNPC*, and *HNRNPA2B1*. Of 23 splicing regulators with published NMD-coupled autoregulation, a list drawn from the literature alone (mostly SR proteins and hnRNPs [1][2][3], along with genes from later single-gene studies), 18 were testable and 14 passed (*CIRBP*, *FUS*, *RBM3*, and *SRSF4* did not), compared with 7.9% of the other tested genes and 5 of 90 genes matched for read depth and junction count.",
+      "limitations": "The NMD-sensitive set comes from one cell type and requires at least a doubling with NMD blocked and no main-isoform intron, so breadth counts leave out weaker or cell-type-specific poison exons. Its q-values were computed only among junctions whose share changed at least 1.41-fold, so they do not control the false discovery rate over all junctions, and some junctions in the set may not be NMD targets. Control junctions show a small excess too (244 against 185 expected at t > 3), so part of the poison-junction signal may be technical, although at an empirical false discovery rate of 5% only 4 control junctions passed (threshold t > 8.87).",
+      "data": "CCLE RNA-seq junctions (recount3, SRP186687); DepMap Public 24Q4 OmicsCNGene, Model, and OmicsSignatures; HeLa NMD knockdowns (recount3, SRP083135); GENCODE v44",
+      "method": "Quasi-binomial generalized linear model per junction on raw counts in lines with at least 20 reads at the junction's donor or acceptor: share against own log2 copy ratio (clipped to 0.25–4 and centered within lineage), with lineage, a global NMD index, and ploidy as covariates. The null used the copy number of random genes on other chromosomes (three draws per junction); the empirical false discovery rate is the expected null tail over the observed tail. NMD-sensitive junctions had, in the SMG6+SMG7 or the UPF1 knockdown, at least 20 reads at the donor or acceptor in each arm and 5 junction reads in total, a Benjamini–Hochberg q < 0.05 computed among junctions whose share changed at least 1.41-fold, a log2 fold change in share of at least 1, and a share of at least 0.05 with NMD blocked, as well as no fall in the other knockdown where testable, a protein-coding gene, and no MANE Select intron. Control junctions were annotated, had a share of 0.02–0.6 without knockdown, and changed less than 1.41-fold in both knockdowns; their reading frame was not checked."
+    },
+    {
+      "heading": "*SON*'s poison exon follows *SON* copy number in cancer lines and tumors, beats its neighbors, and takes up the extra transcripts.",
+      "body": "The junction leaving *SON*'s poison exon, shared by its short and long forms, rose by 1.25 logit per doubling of *SON* copy number (95% CI 1.11–1.38, t 17.6, 780 lines with all covariates; Fig. 1B), seventh among the 116 responsive junctions. The slope held with heteroskedasticity-robust errors (t 11.3), when any one of 22 lineages was left out (t 14.0 to 17.7), and separately in lines with losses (0.99 logit, t 5.36, 425 lines) and gains (1.42, t 10.9, 355 lines). In joint models, *SON*'s own copy number kept t 10.1 to 16.3, whereas that of *SCAF4* (1.86 Mb away), *DYRK1A* (3.89 Mb), and *U2AF1* (9.54 Mb) did not (t −1.39, −0.65, and −3.8). Genome-wide, with junctions selected in one half of the lines and tested in the other, the gene's own copy number beat that of a neighbor about 15 Mb away in 120 of 135 junctions, and in 125 of 151 with the halves swapped (Fig. 2C).\n\nIn 8,790 primary tumors of 32 types in TCGA, with junction counts from Snaptron [19], the slope was 1.56 logit per doubling of the tumor copy ratio (t 37.8, against 4.04 at the 99th percentile of 298 random genes). In the 8,055 with a 21q arm call, the share was 0.091, 0.154, and 0.225 with 21q loss, no change, and gain [20] (Fig. 1C). Of the 14 splicing-factor controls that passed in cell lines, 13 passed in tumors as well (Fig. 2B). Read counts in cell lines showed where the extra transcripts went. Per doubling of *SON*, poison-exon reads rose with a log2 slope of 2.34 (2.07–2.60), all reads at the two junctions with 0.95, close to the median of 0.95 for 479 other genes, and productive reads with 0.56 (0.46–0.66), near the 5th percentile of those genes (Fig. 1E).",
+      "limitations": "Copy number in cancer moves with whole arms; the neighbor test separates a gene from nearby genes but cannot exclude a regulator elsewhere on 21q. Read slopes are steady-state measures in which decayed poison transcripts are under-counted, so the poison slope understates how many transcripts are made.",
+      "data": "CCLE (recount3, SRP186687); DepMap Public 24Q4; TCGA junctions (Snaptron tcgav2); TCGA PanCanAtlas GISTIC2 gene-level copy number, ABSOLUTE purity, and arm calls",
+      "method": "Share is exit-junction reads over all reads at its donor or acceptor. The tumor model used GISTIC2 gene-level copy number (copy number minus 2, converted to a log2 copy ratio) with cancer-type fixed effects and purity, one primary tumor per patient, and a null of 300 random genes on other chromosomes. Read slopes are least-squares fits of log2(reads / size factor + 1) on log2 copy ratio with the same covariates as the share model, with size factors from 749 control junctions; the comparison applied the same fit to each other gene's summed reads at the donor and acceptor sites of its control junctions. The split-sample test selected junctions at Benjamini–Hochberg q < 0.05 in one half of the lines, split within lineage, and fitted own and neighbor copy number jointly in the other half."
+    },
+    {
+      "heading": "*SON*'s poison-exon share was higher in all 13 trisomy 21 cohorts tested, by about the amount the cell-line slope predicts.",
+      "body": "Across 13 cohorts from 10 studies (66 trisomic and 59 disomic samples summed over cohorts, each a donor, line, clone, replicate culture, or library; some donors and lines appear in two cohorts), the share was higher with trisomy 21 in every cohort, by 0.58 to 1.76 logit (Fig. 1D). The cohorts are fibroblasts from unrelated donors (0.206 to 0.325) and from discordant twins [21]; fibroblasts, lymphoblastoid lines, monocytes, and T cells from other donors [22][23]; white blood cells of the Human Trisome Project (0.161 to 0.358); stem cells of discordant twins [24]; isogenic stem cells and their neurons [11]; isogenic neural progenitors [25]; and interneurons [26]. Taking one cohort per donor group, all 10 groups rose (sign test p = 0.00098; 6 of the 9 that could be tested at p < 0.05). The random-effects pooled rise over those 9 was 0.77 logit (95% CI 0.62–0.91, I² 33%), near the 0.73 logit predicted from the cell-line slope at 1.5 copies. In the same samples, responsive poison junctions of genes on other chromosomes did not change (median of cohort medians −0.07; higher in 4 of 13 cohorts), and *SON*'s rise was at or above their 91.5th percentile in every cohort. The ratio of chromosome 21 to other control-junction reads rose by a median of 0.541 log2 units (0.240 to 0.908 across cohorts), near the 0.585 expected for three copies compared with two, consistent with little transcriptional compensation in trisomy 21 [27].",
+      "limitations": "Part of the rise may be general to aneuploidy. RPE1 cells with engineered trisomy 21 rose by 0.62 logit (p 0.23, 67 exit reads) and RPE1 cells with trisomies 5 and 12 by 0.52 (p 0.12) [28], whereas HCT116 cells with tetrasomy 5 or trisomy 8 did not (−0.02 and −0.43). Most cohorts are small, and several compare clones or replicate cultures of one trisomic and one disomic genome, so their tests reflect culture rather than donor variation.",
+      "data": "recount3 junctions for SRP039348, SRP032928, SRP113668, SRP072769, SRP078912, SRP188973, SRP188969, SRP186520, SRP174927, and SRP131623; engineered aneuploid lines (SRP115894)",
+      "method": "Per-cohort change from a quasi-binomial model of exit reads over donor and acceptor reads with donors, lines, clones, or replicate cultures as observations. The isogenic neural progenitors (Xu) have one library per karyotype, each sequenced in four runs, so that cohort gives a shift but no test, and it is left out of the pooled estimate. Cohorts that share donors or one genome pair form a donor group; the pooled estimate is a DerSimonian–Laird random-effects mean over the most precise cohort of each group. Comparison junctions needed at least 50 reads per arm. SRP187586, a fibroblast study from the same laboratory as SRP186520, was left out because its runs carry junction counts identical to those of SRP186520 in recount3, so they appear to be the same sequencing data deposited under two studies and would count the same donors twice."
+    },
+    {
+      "heading": "In human blastocysts, responsive poison junctions rose with whole-chromosome gains and fell with losses beyond a chromosome-shuffling null.",
+      "body": "RNA-seq of 101 blastocysts with screening karyotypes, a few euploid and the rest each carrying one whole-chromosome trisomy or monosomy [13], gives one, two, or three copies of each autosome without the selection that shapes cancer genomes. The study confirmed 71 of these karyotypes by variant calling in the RNA data and found most of the others to be mosaic. For the 113 responsive poison junctions on autosomes (111 and 109 with reads in both groups compared for gains and for losses), the Mantel–Haenszel log odds ratio was +0.283 for three copies against two (null median −0.051, p = 0.005) and −0.436 for one copy against two (null median 0.086, p = 0.001) (Fig. 2D). NMD-insensitive control junctions shifted slightly with gains (+0.023, null median 0.005, p = 0.003) and not with losses (+0.029). The 1,082 NMD-sensitive junctions outside the responsive set moved slightly the other way (−0.083 with gains, +0.162 with losses).",
+      "limitations": "Most junctions have few reads in single embryos, so the test pools junctions and cannot assess *SON* alone. The screening karyotypes were used for all 101 embryos, so mosaic embryos dilute the copy-number contrast. The opposite shift of the other NMD-sensitive junctions suggests that copy-number tracking is confined to the responsive set and is not a property of poison exons in general.",
+      "data": "recount3 junctions for SRP147923 (101 blastocysts)",
+      "method": "Reads were pooled per junction and copy-number group, and Mantel–Haenszel odds ratios used junctions as strata. The null gave each junction the karyotype groups of a randomly chosen other autosome (1,000 seeded draws), which keeps embryo-level differences in depth and NMD; p-values are one-sided."
+    },
+    {
+      "heading": "*SON*'s poison exon is a strong NMD target, but the gain that blocking it could give differs widely between cell types.",
+      "body": "When NMD was blocked in HeLa cells by SMG6 and SMG7 knockdown [12], the share rose from 0.047 to 0.429, so redirecting every transcript that enters the poison exon to the productive form would raise *SON* about 1.75-fold; UPF1 knockdown alone gave 0.051 to 0.204 (1.26-fold). In H9 embryonic stem cells, UPF1 knockdown [29] raised the share only from 0.019 to 0.085 (1.09-fold, 18 exit reads). In GTEx [30], the steady-state share was 0.114 to 0.239 in 13 brain and spinal cord regions, which implies a gain of at least 1.13- to 1.31-fold for the tissue, and 0.150 to 0.575 (median 0.429) in 35 other adult tissues (Fig. 2E). *SON* knockdown in H1 embryonic stem cells [7] did not change the share (0.0359 against 0.0353, 59 exit reads).",
+      "limitations": "Knockdowns block NMD incompletely, so these ceilings are approximate, and GTEx tissue is post-mortem and mixes neurons with glia. The *SON* knockdown argues against feedback through SON protein in stem cells, which leaves titration of a limiting splicing factor by extra pre-mRNA as an alternative.",
+      "data": "HeLa NMD knockdowns (SRP083135); H9 UPF1 knockdown (SRP074494); H1 *SON* knockdown (ERP003259); GTEx v8 junctions (Snaptron gtexv2)",
+      "method": "Shares were pooled over replicates. The ceiling with NMD blocked is poison-exon exit reads plus skipping reads over the skipping reads, the gain if every transcript that includes the exon skipped it instead, and the tissue bound is 1/(1 − share) at steady state, a lower bound because decayed transcripts are under-counted. GTEx shares were pooled per tissue for tissues with at least 20 samples and 200 reads, leaving out cultured cells."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Part of the rise in trisomy 21 may come from aneuploidy in general rather than from the extra *SON* copy.",
+      "body": "RPE1 cells with an engineered trisomy 5 and a spontaneous trisomy 12 raised *SON*'s poison-exon share by 0.52 logit (p 0.12) [28], close to the 0.62 logit seen in RPE1 cells with trisomy 21 and not far below the 0.77 logit pooled across trisomy 21 cohorts. HCT116 cells with extra copies of chromosome 5 or 8 did not shift, so the evidence is mixed, but a general response to aneuploidy could explain much of the trisomy 21 effect. Most trisomy 21 cohorts are also small, and several compare clones of one trisomic and one disomic genome, so clonal differences could add to the shift."
+    },
+    {
+      "heading": "The loop may not run through SON protein, in which case *SON* is not sensing its own dose.",
+      "body": "Knocking down *SON* in H1 stem cells left the share unchanged (0.0359 against 0.0353) [7], which argues against feedback through SON protein, although on only 59 exit reads. Titration of a limiting splicing factor by extra pre-mRNA fits the copy-number data as well, and would make the effect a by-product of transcript load rather than a dedicated buffer. A recent study of aneuploid cells also judged NMD unlikely to act on numeric copy-number changes [6]. The copy-number tracking would still stand, but the idea that splicing regulators trim their own extra dose would not."
+    },
+    {
+      "heading": "The genome-wide statistics are inflated, and part of the poison-junction signal may be technical.",
+      "body": "When a random gene's copy number replaced the gene's own, t > 3 occurred in 3.20% of fits against 0.13% expected, so the model's Wald statistics overstate significance and every threshold rests on an empirical null. Annotated junctions that NMD does not change also showed a small excess (244 against 185 expected). In cancer lines copy number moves with whole arms, and the neighbor test cannot rule out a regulator elsewhere on 21q. In blastocysts, NMD-sensitive junctions outside the responsive set moved the other way, so the tracking holds only for a subset chosen in cancer lines, not for poison exons in general."
+    },
+    {
+      "heading": "Even if real, the buffer is partial, rests on RNA alone, and may leave little headroom for a drug in ZTTK syndrome.",
+      "body": "By the read slopes, a 1.5-fold *SON* dose still gives about 1.25 times the productive transcripts, so only about half of the extra dose is held back, and no protein data show how much reaches SON. The gain from fully blocking the poison exon ranged from 1.75-fold in HeLa cells to 1.09-fold in stem cells, the latter on 18 exit reads, and the brain estimate comes from post-mortem bulk tissue. Because the share fell with copy loss, cells with one working *SON* copy may leave even less room, and an antisense drug for ZTTK syndrome could give too small a rise to help."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Separate *SON* dose from aneuploidy",
+        "plan": "In the CCLE lines and TCGA tumors, refit the *SON* poison-exon share against *SON* copy number with the overall extent of aneuploidy as a covariate. In public RNA-seq of cells with engineered trisomies, compare the *SON* share with extra chromosome 21 and with extra copies of other chromosomes, pooling replicates to raise read counts, and repeat for the other responsive junctions.",
+        "outcomes": "A *SON* slope that holds after the aneuploidy adjustment, with a larger rise for trisomy 21 than for other trisomies, would point to *SON*'s own dose. Equal rises across trisomies would favor a general response, such as titration of a limiting splicing factor, and a slope that vanishes with adjustment would leave little support for the dose claim."
+      },
+      {
+        "title": "Build an isogenic *SON* dose series",
+        "plan": "In induced pluripotent stem cells, build a heterozygous *SON* deletion and a line with one extra copy of the whole *SON* gene with its introns, beside the parent line. Differentiate all three into neurons and measure the poison-exon share and productive *SON* mRNA at steady state and with NMD blocked. In parental neurons, express a *SON* cDNA without the poison exon to ask whether SON protein sets the endogenous share.",
+        "outcomes": "A rise of 0.3 logit or more with the extra copy, a fall with the deletion, and productive mRNA up less than 1.5-fold would show buffering at *SON* itself. A shift with the cDNA as well would point to protein feedback, and differences below 0.1 logit would point to aneuploidy or to other genes on 21q as the cause of the cancer and trisomy patterns."
+      },
+      {
+        "title": "Measure the buffer and its headroom",
+        "plan": "In neurons from people with trisomy 21 and with ZTTK syndrome, beside matched controls, measure SON protein as well as poison and productive transcripts. Treat them with a range of doses of an antisense oligonucleotide that blocks the *SON* poison exon and measure the gain in productive mRNA and protein. Run the same dose series and blocking test for several of the 82 responsive genes.",
+        "outcomes": "SON protein near 1.25-fold rather than 1.5-fold in trisomy 21 neurons, and a clear gain with the oligonucleotide in ZTTK neurons, would show both the buffer and a use for it. A gain no larger than the 1.13-fold estimated for adult brain would leave little room to treat ZTTK this way, and a full 1.5-fold protein rise would mean the buffer is undone downstream."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Would blocking the *SON* poison exon help in ZTTK syndrome?",
+      "a": "Splice-switching antisense oligonucleotides against a poison exon raised *Scn1a* and reduced seizures in a mouse model of Dravet syndrome [15], and *SON*'s exon appears in catalogs of such targets [14][16]. Our data indicate that the gain has to be measured in patient neurons. With NMD blocked it ranged from 1.09-fold in stem cells to 1.75-fold in HeLa cells, and a cell with one copy may use the exon less. Compensation of this kind has a precedent in another splicing regulator: fibroblasts from a person with a heterozygous *SRSF3* frameshift variant had control levels of SRSF3 mRNA and protein, which the authors interpreted as a compensatory mechanism [31]."
+    },
+    {
+      "q": "Which other genes might limit their own dose in the same way?",
+      "a": "The 82 responsive genes are led by RNA-binding proteins, and only 2 of them, *SON* and *HNRNPD*, are ClinGen haploinsufficient genes. For any gene whose loss causes disease, the same test (share against copy number, with a neighbor control) tells whether a patient's cells already use the poison exon less, which would leave a poison-exon-blocking drug less to gain."
+    },
+    {
+      "q": "What does this mean for Down syndrome?",
+      "a": "Chromosome 21 genes whose extra output is partly absorbed by a poison exon are weaker candidates for dosage-driven traits than their gene count suggests. *SON* was the only chromosome 21 gene in the responsive set, so mapping the rest of chromosome 21 needs deeper data, such as long-read sequencing of trisomic neurons."
+    }
+  ],
+  "prior_art": "Negative autoregulation of splicing regulators through poison exons and NMD is well established [1][2][3], and poison exons have been proposed as a route to dosage compensation [4] and as a guard against toxic splicing-factor levels [5], without copy-number data. A recent study of dosage compensation in aneuploid cells judged NMD unlikely to act on numeric copy-number changes [6]. *SON*'s poison exon appears in supplementary tables of two catalogs of NMD exons and splice-switching candidates, neither of which discusses it [14][16], and a supplementary table of Gonzales et al. listed *SON* among genes with altered splicing in the trisomic stem cells reanalyzed here, without naming the event or its direction [11]. A patent application describes antisense oligonucleotides against retained introns that raise *SON* expression, for ZTTK syndrome [17]. We add copy-number tracking of poison exons across cell lines, tumors, and embryos with a neighbor control, the direction and replication of the *SON* change in trisomy 21, and what it implies for poison-exon-blocking drugs.",
+  "data": [
+    {
+      "name": "CCLE RNA-seq junctions (recount3)",
+      "detail": "SRA study SRP186687; 961 lines matched to DepMap.",
+      "links": [
+        {
+          "label": "rna.recount.bio",
+          "url": "https://rna.recount.bio/"
+        }
+      ]
+    },
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "OmicsCNGene relative copy ratio, Model lineage annotations, and OmicsSignatures ploidy; 780 lines with all covariates.",
+      "links": [
+        {
+          "label": "depmap.org",
+          "url": "https://depmap.org/portal/data_page/?tab=allData"
+        }
+      ]
+    },
+    {
+      "name": "NMD and SON knockdowns (recount3)",
+      "detail": "HeLa SMG6 and SMG7 or UPF1 knockdown (SRP083135), H9 UPF1 knockdown (SRP074494), and H1 SON knockdown (ERP003259).",
+      "links": [
+        {
+          "label": "rna.recount.bio",
+          "url": "https://rna.recount.bio/"
+        }
+      ]
+    },
+    {
+      "name": "Trisomy 21 and aneuploidy RNA-seq (recount3)",
+      "detail": "13 trisomy 21 cohorts from 10 SRA studies (SRP187586 left out as a duplicate of SRP186520), engineered aneuploid RPE1 and HCT116 lines (SRP115894), and 101 blastocysts (SRP147923).",
+      "links": [
+        {
+          "label": "rna.recount.bio",
+          "url": "https://rna.recount.bio/"
+        }
+      ]
+    },
+    {
+      "name": "TCGA junctions (Snaptron tcgav2) and PanCanAtlas",
+      "detail": "Junction counts at the target junctions; GISTIC2 gene-level copy number, ABSOLUTE purity, and arm calls; 8,790 primary tumors for *SON*.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        },
+        {
+          "label": "gdc.cancer.gov",
+          "url": "https://gdc.cancer.gov/about-data/publications/pancanatlas"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 junctions (Snaptron gtexv2)",
+      "detail": "*SON* exit and skipping junctions in 18,129 tissue samples (cultured cells left out).",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44 and ClinGen",
+      "detail": "Gene models and MANE Select introns; ClinGen haploinsufficiency curations (GRCh38) as labels.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        },
+        {
+          "label": "clinicalgenome.org",
+          "url": "https://dosage.clinicalgenome.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Lareau LF et al. 2007, Nature. “Unproductive splicing of SR genes associated with highly conserved and ultraconserved DNA elements.”",
+      "url": "https://doi.org/10.1038/nature05676"
+    },
+    {
+      "n": 2,
+      "text": "Ni JZ et al. 2007, Genes & Development. “Ultraconserved elements are associated with homeostatic control of splicing regulators by alternative splicing and nonsense-mediated decay.”",
+      "url": "https://doi.org/10.1101/gad.1525507"
+    },
+    {
+      "n": 3,
+      "text": "Leclair NK et al. 2020, Molecular Cell. “Poison exon splicing regulates a coordinated network of SR protein expression during differentiation and tumorigenesis.”",
+      "url": "https://doi.org/10.1016/j.molcel.2020.10.019"
+    },
+    {
+      "n": 4,
+      "text": "Basilicata MF, Keller Valsecchi CI 2021, PLoS Genetics. “The good, the bad, and the ugly: evolutionary and pathological aspects of gene dosage alterations.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1009906"
+    },
+    {
+      "n": 5,
+      "text": "Dalgliesh C et al. 2025, BioEssays. “Ultra-conserved poison exons enable rapid and safe splicing factor gene expression switches: a hypothesis.”",
+      "url": "https://doi.org/10.1002/bies.70081"
+    },
+    {
+      "n": 6,
+      "text": "Papanicolaou N et al. 2026, Nature Communications. “Autosomal dosage compensation in aneuploidy and cancer involves transcriptional burst regulation.”",
+      "url": "https://doi.org/10.1038/s41467-026-79621-3"
+    },
+    {
+      "n": 7,
+      "text": "Lu X et al. 2013, Nature Cell Biology. “SON connects the splicing-regulatory network with pluripotency in human embryonic stem cells.”",
+      "url": "https://doi.org/10.1038/ncb2839"
+    },
+    {
+      "n": 8,
+      "text": "Kim JH et al. 2016, American Journal of Human Genetics. “De novo mutations in SON disrupt RNA splicing of genes essential for brain development and metabolism, causing an intellectual-disability syndrome.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2016.06.029"
+    },
+    {
+      "n": 9,
+      "text": "Tokita MJ et al. 2016, American Journal of Human Genetics. “De novo truncating variants in SON cause intellectual disability, congenital malformations, and failure to thrive.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2016.06.035"
+    },
+    {
+      "n": 10,
+      "text": "Ghandi M et al. 2019, Nature. “Next-generation characterization of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1038/s41586-019-1186-3"
+    },
+    {
+      "n": 11,
+      "text": "Gonzales PK et al. 2018, PLoS One. “Transcriptome analysis of genetically matched human induced pluripotent stem cells disomic or trisomic for chromosome 21.”",
+      "url": "https://doi.org/10.1371/journal.pone.0194581"
+    },
+    {
+      "n": 12,
+      "text": "Colombo M et al. 2017, RNA. “Transcriptome-wide identification of NMD-targeted human mRNAs reveals extensive redundancy between SMG6- and SMG7-mediated degradation pathways.”",
+      "url": "https://doi.org/10.1261/rna.059055.116"
+    },
+    {
+      "n": 13,
+      "text": "Licciardi F et al. 2018, Scientific Reports. “Human blastocysts of normal and abnormal karyotypes display distinct transcriptome profiles.”",
+      "url": "https://doi.org/10.1038/s41598-018-33279-0"
+    },
+    {
+      "n": 14,
+      "text": "Lim KH et al. 2020, Nature Communications. “Antisense oligonucleotide modulation of non-productive alternative splicing upregulates gene expression.”",
+      "url": "https://doi.org/10.1038/s41467-020-17093-9"
+    },
+    {
+      "n": 15,
+      "text": "Han Z et al. 2020, Science Translational Medicine. “Antisense oligonucleotides increase Scn1a expression and reduce seizures and SUDEP incidence in a mouse model of Dravet syndrome.”",
+      "url": "https://doi.org/10.1126/scitranslmed.aaz6100"
+    },
+    {
+      "n": 16,
+      "text": "Hu K et al. 2026, Journal of Clinical Investigation. “Alternative splicing–triggered mRNA decay informs splice-switching targets for neurodevelopmental disorders.”",
+      "url": "https://doi.org/10.1172/jci197271"
+    },
+    {
+      "n": 17,
+      "text": "Bohrson CL, Park PJ, Kim JK (President and Fellows of Harvard College). US 2025/0034569 A1, “Antisense oligonucleotide drug targets.” Published 30 January 2025.",
+      "url": "https://patents.google.com/patent/US20250034569A1/en"
+    },
+    {
+      "n": 18,
+      "text": "Wilks C et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 19,
+      "text": "Wilks C et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 20,
+      "text": "Taylor AM et al. 2018, Cancer Cell. “Genomic and functional approaches to understanding cancer aneuploidy.”",
+      "url": "https://doi.org/10.1016/j.ccell.2018.03.007"
+    },
+    {
+      "n": 21,
+      "text": "Letourneau A et al. 2014, Nature. “Domains of genome-wide gene expression dysregulation in Down’s syndrome.”",
+      "url": "https://doi.org/10.1038/nature13200"
+    },
+    {
+      "n": 22,
+      "text": "Sullivan KD et al. 2016, eLife. “Trisomy 21 consistently activates the interferon response.”",
+      "url": "https://doi.org/10.7554/eLife.16220"
+    },
+    {
+      "n": 23,
+      "text": "Bordi M et al. 2019, Cell Death & Disease. “mTOR hyperactivation in Down Syndrome underlies deficits in autophagy induction, autophagosome formation, and mitophagy.”",
+      "url": "https://doi.org/10.1038/s41419-019-1752-5"
+    },
+    {
+      "n": 24,
+      "text": "Hibaoui Y et al. 2014, EMBO Molecular Medicine. “Modelling and rescuing neurodevelopmental defect of Down syndrome using induced pluripotent stem cells from monozygotic twins discordant for trisomy 21.”",
+      "url": "https://doi.org/10.1002/emmm.201302848"
+    },
+    {
+      "n": 25,
+      "text": "Xu R et al. 2019, Cell Stem Cell. “OLIG2 drives abnormal neurodevelopmental phenotypes in human iPSC-based organoid and chimeric mouse models of Down syndrome.”",
+      "url": "https://doi.org/10.1016/j.stem.2019.04.014"
+    },
+    {
+      "n": 26,
+      "text": "Huo HQ et al. 2018, Stem Cell Reports. “Modeling Down syndrome with patient iPSCs reveals cellular and migration deficits of GABAergic neurons.”",
+      "url": "https://doi.org/10.1016/j.stemcr.2018.02.001"
+    },
+    {
+      "n": 27,
+      "text": "Hunter S et al. 2023, BMC Biology. “Transcription dosage compensation does not occur in Down syndrome.”",
+      "url": "https://doi.org/10.1186/s12915-023-01700-4"
+    },
+    {
+      "n": 28,
+      "text": "Dürrbaum M et al. 2018, BMC Genomics. “The deregulated microRNAome contributes to the cellular response to aneuploidy.”",
+      "url": "https://doi.org/10.1186/s12864-018-4556-6"
+    },
+    {
+      "n": 29,
+      "text": "Lou CH et al. 2016, Stem Cell Reports. “Nonsense-mediated RNA decay influences human embryonic stem cell fate.”",
+      "url": "https://doi.org/10.1016/j.stemcr.2016.05.008"
+    },
+    {
+      "n": 30,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 31,
+      "text": "Lisfeld J et al. 2026, American Journal of Human Genetics. “De novo variants in the essential splicing factor gene SRSF3 cause variable developmental phenotypes.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2026.09.018"
+    }
+  ],
+  "sketch": "sketches/poison-exon-dosage.svg"
+}

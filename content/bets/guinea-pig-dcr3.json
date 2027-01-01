@@ -1,0 +1,241 @@
+{
+ "slug": "guinea-pig-dcr3",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Immunology",
+ "modality": "Antibodies",
+ "topics": [
+  "Species differences",
+  "Model organisms",
+  "TL1A"
+ ],
+ "title": "Unlike mice and rats, guinea pigs may retain an expressed DcR3 decoy, and squirrels IL-26, S100A12, and MCHR2",
+ "short": "Guinea pig DcR3",
+ "card": "Guinea pigs, unlike mice and rats, may keep an intact, expressed DcR3 decoy gene. They could then test DcR3-sparing antibodies against TL1A, a target in ulcerative colitis trials.",
+ "significance": "Guinea pigs may be the laboratory rodent in which drugs designed to spare DcR3, a natural decoy receptor, can be tested. DcR3 is a soluble protein that soaks up the inflammatory signal TL1A, and one TL1A antibody was built to keep TL1A off its signaling receptor while sparing DcR3. Its developers could not test that design in rats or mice, which lack the gene. Guinea pigs keep an intact, transcribed copy at the same chromosomal position as in humans. Squirrels keep three genes, for IL-26, S100A12, and MCHR2, described in published papers as missing from rodents. This would be interesting because a drug property that standard rodent tests cannot reveal could be studied in a common laboratory animal, and because genes thought lost from all rodents survive in some.",
+ "summary": "We propose that guinea pigs, unlike mice and rats, keep an intact and expressed gene for decoy receptor 3 (DcR3, encoded by *TNFRSF6B*), so that they could serve as a rodent model for drugs designed to spare this decoy. We also propose that squirrels keep intact genes for IL-26, S100A12, and MCHR2 that mice and rats lack. DcR3 is a soluble receptor that binds the inflammatory cytokine TL1A as well as FAS ligand and LIGHT, keeping them from their signaling receptors [1]. Antibodies against TL1A have entered clinical trials in ulcerative colitis [2]. In preclinical work, the anti-TL1A antibody C03V blocked TL1A binding to its signaling receptor DR3 78-fold more potently than binding to DcR3, a profile meant to preserve part of the natural antagonism by DcR3. The antibody also bound guinea pig TL1A strongly. Its developers noted that the advantage of this design could not be examined in rat models because there is no evidence that rats or mice have DcR3 [1] (Fig. 1A). The loss of *TNFRSF6B* in mice, rats, and hamsters had been recorded in a survey of gene losses across mammals [3], but no one had reported which rodents keep the gene or whether one of them could test such antibodies.\n\nWe aligned human proteins to 17 genome assemblies of 16 rodent species with a protein-to-genome aligner [4] and kept only gene models whose best match back in the human proteome was the query gene (Fig. 2A). In both guinea pig assemblies, *TNFRSF6B* is a three-exon gene that covers the whole human protein at 70.4% identity without a frameshift or stop codon, lies between *ARFRP1* and *RTEL1* as in humans, and has all 7 of its human neighbor genes nearby (Fig. 1B). In mouse, rat, and golden hamster the same interval is 3.0 to 3.1 kb long, contains no assembly gap, and holds no *TNFRSF6B* model. In RNA-seq of guinea pig colon, 98 reads fall on the gene, 32 of them spliced exactly at its two introns (Fig. 1C). The NCBI RefSeq model of the gene is also supported by RNA-seq across 60 samples. In the public tables of TOGA, a genome-wide classifier of gene loss [5], *TNFRSF6B* is intact in 16 of 19 hystricomorph species (guinea pigs and their relatives) and in all 5 jerboas and blind mole-rats, but in none of 44 mice, rats, hamsters, and voles or 18 squirrels and marmots (Fig. 1D).\n\nSquirrels show a different pattern. All 5 squirrel and marmot assemblies carry intact *MCHR2* (86.2% to 88.5% identity to the human protein), *S100A12*, and *IL37*, and 3 of the 5 carry intact *IL26*. The four mouse, rat, hamster, and deer mouse assemblies have no intact copy of any of the five genes (Fig. 2A). TOGA agrees across 23 species of squirrels and their relatives (Fig. 2B). MCHR2 was already known to be nonfunctional in mice, rats, hamsters, guinea pigs, and rabbits [6], but the squirrel genes contradict published statements that MCHR2 was lost in Glires, the group of rodents and rabbits [7], that IL-26 is absent from rodents [8], and that S100A12 is not expressed in rodents [9]. Guinea pigs themselves lack intact *MCHR2* and *S100A12*, so no single rodent keeps all of these genes. None of this shows that the guinea pig or squirrel proteins bind their partners as the human proteins do. The most direct test would be to measure whether guinea pig DcR3 binds guinea pig TL1A, and then to compare a DcR3-sparing TL1A antibody with a non-sparing one in a guinea pig model of colitis or airway inflammation.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Four-panel figure: a schematic of TL1A, its receptor DR3, and the decoy DcR3 in humans and guinea pigs but not mice and rats; gene models in the interval between ARFRP1 and RTEL1 in nine rodents, with a three-exon TNFRSF6B gene in guinea pig, chinchilla, naked mole-rat, and jerboa and none in the others; guinea pig colon RNA-seq coverage with two splice junctions on TNFRSF6B; and TOGA classes of TNFRSF6B across six rodent groups.",
+   "caption": "Guinea pigs carry an intact, transcribed *TNFRSF6B* gene for DcR3 where mice and rats have none. (A) DcR3 is a soluble decoy that binds TL1A and keeps it from its signaling receptor DR3; an antibody that blocks TL1A on DR3 but spares DcR3 cannot be tested in mice or rats, which lack DcR3. (B) Gene models in the interval between *ARFRP1* and *RTEL1* (gray, ends of their coding models) in nine rodent assemblies, oriented with *ARFRP1* on the left; blue boxes are coding exons of *TNFRSF6B* models whose best match in the human proteome is DcR3. Numbers give the length of the interval between the two neighbors; none of the intervals without a model contains an assembly gap. (C) Read depth of 8 million read-1 sequences from two RNA-seq runs of healthy adult guinea pig colon, mapped to the mCavPor4.1 assembly, over *TNFRSF6B* with 3 kb on each side. Arcs mark the two splice junctions found in reads on the gene, with read counts; both match the introns of the protein-based model. Coverage between the genes may come from the untranslated ends of either neighbor. (D) TOGA class of *TNFRSF6B* in 96 rodent species (115 assemblies), by group; when a species has several assemblies the most intact class is used. Numbers give intact species of all species.",
+   "after": 2
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Two-panel figure: a grid of 17 rodent genome assemblies by seven genes showing intact, disrupted, partial, or absent gene models and identity to the human protein, with TNFRSF6B intact in guinea pigs and relatives and MCHR2, S100A12, IL37, and IL26 intact in squirrels, and all five absent in mice, rats, and hamsters; and a heatmap of the share of species with an intact TOGA call in six rodent groups.",
+   "caption": "Different rodent branches keep different human immune and appetite genes that mice and rats lack. (A) Best gene model of each human protein in 17 rodent assemblies: intact (at least 90% of the protein aligned, no frameshift or stop), with a frameshift or stop, or no model whose best match in the human proteome is the query gene; no best model was short without a frameshift or stop. Numbers give percent identity to the human protein. *TNFRSF11B* (osteoprotegerin, the closest relative of DcR3) and *MCHR1* are controls kept by all rodents. (B) Species with an intact TOGA call for each gene, of all species in each group (96 species, 115 assemblies); shading scales with the share. TOGA calls *MCHR1* an uncertain loss in most rodents although every assembly in (A) carries it intact.",
+   "after": 3
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Both guinea pig assemblies carry a full-length *TNFRSF6B* gene, without a frameshift or stop, between the same neighbors as in humans.",
+   "body": "In the mCavPor4.1 and Cavpor3.0 assemblies, the human DcR3 protein aligns over 100% of its length at 70.4% identity, as three coding exons with no frameshift and no in-frame stop. Searched back against every human MANE Select protein, the guinea pig model matches DcR3 best (402 bits in mCavPor4.1) and osteoprotegerin, the closest related human protein, far less well (156 bits). All 7 human neighbors of *TNFRSF6B* (*ARFRP1*, *RTEL1*, *ZGPAT*, *LIME1*, *SLC2A4RG*, *STMN3*, and *GMEB2*) lie within 1 Mb on the same scaffold, and the gene is located between *ARFRP1* and *RTEL1* as in humans (Fig. 1B). Chinchilla, degu, and naked mole-rat carry the same intact three-exon gene, and the five intact hystricomorph models share 70.4% to 74.8% identity with human DcR3. The Damaraland mole-rat model is full length with one frameshift, and the jerboa keeps an intact gene covering 94.7% of the protein at 68.1% identity.",
+   "limitations": "A gene model with an open frame does not show that the protein is made, secreted, or able to bind TL1A, FAS ligand, or LIGHT. At about 70% identity, the guinea pig protein may differ from human DcR3 at contact residues.",
+   "data": "NCBI genome assemblies GCF_034190915.1 (mCavPor4.1), GCF_000151735.1 (Cavpor3.0), and 15 other rodent assemblies; NCBI MANE Select v1.5 human proteins",
+   "method": "Human MANE Select proteins were aligned to each assembly with miniprot 0.18 (up to 10 alignments per protein down to 30% of the best score), and each translated model was searched against all MANE Select proteins with DIAMOND (more-sensitive mode). A model counts as an ortholog only if its best match is the query gene; the best such model, intact ones first, gives the call. Neighbors count if their best model lies on the same sequence within 1 Mb."
+  },
+  {
+   "heading": "Mice, rats, and hamsters have no *TNFRSF6B* model in an unbroken stretch of sequence where the gene should be.",
+   "body": "No assembly of a mouse, rat, golden hamster, or deer mouse, and none of the squirrels, marmots, or beaver, has a *TNFRSF6B* model. Between the *ARFRP1* and *RTEL1* models, mouse has 3.0 kb of sequence, rat 3.0 kb, and golden hamster 3.1 kb, compared with 3.7 kb in guinea pig, where this space holds the gene. Of 10 assemblies without a model, 9 have no unknown bases in this interval; the exception is a fragmented draft of the Daurian ground squirrel. The method behaves as expected on controls. *TNFRSF11B* and *MCHR1* are intact in all 17 assemblies. *CETP*, which mice and rats are known to lack, is absent from mouse and broken in rat. *GULO*, the vitamin C gene that guinea pigs are known to have lost, is broken in guinea pig by 2 frameshifts and 2 stops but intact in mouse and rat.",
+   "limitations": "The absence of DcR3 from mice and rats is already recorded [1][3]. This evidence confirms it on current assemblies. A protein search could miss a very short or highly diverged remnant.",
+   "data": "NCBI genome assemblies GCF_000001635.27 (GRCm39), GCF_036323735.1 (GRCr8), GCF_017639785.1 (golden hamster), GCF_003704035.1 (deer mouse), and the squirrel, marmot, and beaver assemblies; rat GULO protein (UniProt P10867)",
+   "method": "The interval is the sequence between the *ARFRP1* and *RTEL1* models chosen by the rule above (intact reverse-best-hit models first, so that broken retrocopies do not stand in for the parent genes). Unknown bases are counted as N in the assembly sequence. *GULO* was queried with the rat protein because the human gene is a pseudogene."
+  },
+  {
+   "heading": "Guinea pig colon RNA is spliced exactly at the two introns of the *TNFRSF6B* model.",
+   "body": "We mapped the first 4 million read-1 sequences of each of two RNA-seq runs of healthy adult guinea pig colon to mCavPor4.1, and 7.27 million reads mapped uniquely enough to keep (mapping quality at least 20). The *TNFRSF6B* model drew 98 reads, 32 of them spliced, and every spliced read joined the exon boundaries of the model: 21 reads across one intron and 11 across the other, with no other junction (Fig. 1C). Per kilobase of gene span, the gene had 11.66 reads per million, compared with 6.23 for *ARFRP1*, 4.49 for *STMN3*, and 0.83 for *RTEL1*, its neighbors on the same scaffold. Independently, the NCBI RefSeq model of guinea pig *Tnfrsf6b* (XM_003462829.6) reports 100% coverage of the annotated gene by RNA-seq alignments, 60 samples with support for all its introns, and 15 long SRA reads.",
+   "limitations": "The read evidence comes from one tissue in two runs, and RNA does not show how much protein reaches the blood or the gut. Dividing by the whole gene span, introns included, favors a compact gene such as *TNFRSF6B* over neighbors with long introns, so the comparison with neighbors is rough. The NCBI statement is produced by its annotation pipeline and does not name tissues.",
+   "data": "NCBI SRA runs SRR18919721 and SRR18919723 (guinea pig colon); NCBI RefSeq record XM_003462829.6 (annotation GCF_062101037.1-RS_2026_12)",
+   "method": "Reads were aligned with minimap2 2.31 in short-read splice mode; primary alignments with mapping quality at least 20 that overlap each model were counted, and junctions were read from the alignment strings. The RefSeq support statement was parsed from the GenBank record retrieved on December 27, 2026."
+  },
+  {
+   "heading": "Squirrels and marmots keep intact *MCHR2*, *S100A12*, and *IL37*, and most keep *IL26*, while no mouse, rat, or hamster assembly has any of them.",
+   "body": "In all 5 squirrel and marmot assemblies, *MCHR2* is intact at 86.2% to 88.5% identity to the human protein, *S100A12* at 59.8% to 65.2%, and *IL37* at 62.1% to 66.0%. *IL26* is intact in 3 of the 5 (77.5% to 79.8%) and full length with a single frameshift in the other 2, the Daurian ground squirrel and the yellow-bellied marmot (Fig. 2A). In the thirteen-lined ground squirrel, the NCBI RefSeq models of *Il26* and *S100a12* are supported by RNA-seq across 48 and 58 samples with all introns, and *Mchr2* has 98% of its annotated length covered by RNA-seq. Guinea pigs keep *IL26* (75.1% identity) but carry only a broken remnant of *MCHR2*, covering 55.9% of the protein with a frameshift and a stop, and no *S100A12* or *IL37*. The four mouse, rat, hamster, and deer mouse assemblies have no intact model of any of the five genes.",
+   "limitations": "A single frameshift in one assembly may be a sequencing error, so the two broken *IL26* calls may not be real losses. S100A12 belongs to a family of similar proteins, and the reverse search is the only guard against calling a relative.",
+   "data": "NCBI assemblies of the thirteen-lined and Daurian ground squirrels, woodchuck, yellow-bellied marmot, and gray squirrel; NCBI RefSeq records XM_021728691.3, XM_005331250.5, XM_005335882.5, and XM_005340256.3",
+   "method": "Same alignment, reverse-search, and calling rules as for *TNFRSF6B*. Identity is the share of identical residues in the miniprot alignment."
+  },
+  {
+   "heading": "TOGA calls across 96 rodent species agree with the gene models and show where each gene was kept.",
+   "body": "Across the 115 rodent assemblies in the public tables of TOGA [5] (downloaded December 26, 2026), *TNFRSF6B* is intact in 16 of 19 hystricomorph species and in all 5 jerboas and blind mole-rats, and in none of the 44 mice, rats, hamsters, voles, and relatives, the 18 squirrels and marmots, or the other 10 species (Fig. 1D). Among 23 species of squirrels and their relatives, *MCHR2* is intact in 20, *S100A12* in 22, *IL26* in 18, and *IL37* in 16, compared with none of 44 for each gene in the mouse and rat group (Fig. 2B). In guinea pig, TOGA calls *TNFRSF6B* and *IL26* intact and *MCHR2* and *S100A12* lost, as the gene models do. TOGA's loss calls are noisy. It calls *MCHR1* an uncertain loss in 71 of 96 rodent species although all 17 assemblies above carry it intact, so the intact calls carry most of the weight here.",
+   "limitations": "TOGA and the gene models read the same assemblies, so they are not independent of assembly errors. Species-level calls take the most intact class when a species has several assemblies.",
+   "data": "TOGA human (hg38) reference, gene-loss tables for 115 rodent assemblies, as served by the Hiller lab TOGA server in December 2026",
+   "method": "Gene-level classes were read for each assembly (I intact, PI partly intact, UL uncertain loss, L lost, M missing). Species were grouped by suborder and family from the TOGA overview table, and the gray squirrel, listed under two genus names (*Sciurus* and *Neosciurus*), counts once."
+  }
+ ],
+ "against": [
+  {
+   "heading": "No one has shown that guinea pig DcR3 binds TL1A, FAS ligand, or LIGHT, or that it reaches useful levels in blood or tissue",
+   "body": "The guinea pig protein is 70.4% identical to human DcR3, and its binding to the guinea pig ligands has not been measured. C03V does bind guinea pig TL1A, and its preference for DR3 over DcR3 traces to a TL1A residue needed for DR3 but not DcR3 binding [1]. Whether that preference holds with guinea pig proteins is unknown. If guinea pig DcR3 binds TL1A weakly or is made in small amounts, a guinea pig model could not show the benefit of sparing it."
+  },
+  {
+   "heading": "Transgenic mice that carry human DcR3 or human MCHR2 already exist and may be easier to use than guinea pigs or squirrels",
+   "body": "Mice expressing human DcR3 in pancreatic beta cells were protected from autoimmune diabetes [10], and male mice expressing human MCHR2 were protected from diet-induced obesity [11]. A transgenic model has been urged for S100A12 [9]. Such mice place a human protein among mouse partners, at sites and levels chosen by the experimenter, unlike a rodent that makes its own protein naturally. They do avoid the limited antibodies and reagents available for guinea pigs and squirrels."
+  },
+  {
+   "heading": "For MCHR2, larger animals already serve as models, and squirrels are not standard laboratory species",
+   "body": "Dogs, ferrets, and rhesus macaques carry functional MCHR1 and MCHR2 and were proposed as models for drugs acting through the MCH system more than two decades ago [6]. A later report states that in dogs and nonhuman primates MCHR2 does not offset the effect of MCHR1 antagonists on food intake and body weight [12], so carrying MCHR2 may add little when testing such drugs. Squirrels and marmots are rarely bred for research, so the squirrel half of the claim matters mainly as a correction to statements that these genes are missing from all rodents [7][8][9], and less as a practical model."
+  },
+  {
+   "heading": "The losses happened separately in several rodent branches, so the pattern is patchier than a contrast between guinea pigs and mice",
+   "body": "*TNFRSF6B* is also kept by jerboas and blind mole-rats and was lost separately in squirrels, beavers, and the mouse and rat group. Guinea pigs lack *MCHR2*, *S100A12*, and *IL37*, squirrels lack *TNFRSF6B*, and no rodent examined keeps all five genes. *IL37* in particular was already known to be lost in a subclade of rodents that includes the mouse [13]. Among the hystricomorphs we aligned, only the two mole-rats keep it (TOGA also calls it intact in the North American porcupine and the dassie-rat, 4 of 19 hystricomorph species)."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Measure guinea pig DcR3 binding and levels",
+    "plan": "Express guinea pig DcR3 and guinea pig TL1A, FAS ligand, and LIGHT, measure binding by surface plasmon resonance, with the human pairs for comparison, and measure DcR3 in guinea pig serum and colon by immunoassay or targeted mass spectrometry.",
+    "outcomes": "Binding to guinea pig TL1A within a few fold of the human affinity, with measurable serum DcR3, would make the guinea pig a usable model. Weaker binding would limit it to qualitative tests, and no binding or no detectable protein would mean the gene does not supply a working decoy."
+   },
+   {
+    "title": "Compare antibodies in a guinea pig model",
+    "plan": "Treat guinea pigs with colitis or allergic airway inflammation with a DcR3-sparing TL1A antibody such as C03V and with an antibody that blocks TL1A binding to both receptors, at matched exposure. Measure inflammation, fibrosis, and free and DcR3-bound TL1A.",
+    "outcomes": "Better control of inflammation by the DcR3-sparing antibody, with DcR3-bound TL1A preserved, would support the design rationale in an animal that has the decoy. Equal effects would suggest that sparing DcR3 adds little in vivo, and a worse result would argue against the design."
+   },
+   {
+    "title": "Confirm squirrel genes as protein",
+    "plan": "Measure IL-26 and S100A12 protein in stimulated blood cells of thirteen-lined ground squirrels, and MCHR2 binding of MCH in cells transfected with the squirrel receptor, alongside human proteins.",
+    "outcomes": "Squirrel proteins made and active like the human ones would make squirrel cells a source of rodent material for these pathways. Proteins made but less active would limit their use to comparison, and no protein would leave only the correction to published gene-loss statements."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Could rodents other than guinea pigs serve as DcR3 models?",
+   "a": "Chinchillas, degus, and naked mole-rats carry intact genes at 73.1% to 74.8% identity to human DcR3, and the jerboa carries one at 68.1%. TOGA calls the gene intact in 21 of 96 rodent species. Guinea pigs are the most practical of these because they are bred for research and the TL1A antibody C03V binds guinea pig TL1A [1]."
+  },
+  {
+   "q": "Why does the squirrel result matter if squirrels are rarely studied?",
+   "a": "Statements that a gene is absent from rodents steer research away from rodents altogether, as when IL-26 was studied in zebrafish because of its absence in rodents [8]. The squirrel genes show that the absence is a feature of the mouse and rat lineage rather than of rodents in general. That matters for anyone choosing a model species or interpreting rodent data on these pathways."
+  }
+ ],
+ "prior_art": "The absence of these genes from mice and rats is known: *TNFRSF6B* appears among genes eroded in mouse, rat, Chinese and golden hamster, and prairie vole in a survey of gene losses across 58 mammals [3], MCHR2 is nonfunctional in rat, mouse, hamster, guinea pig, and rabbit [6], mice and rats lack an *S100A12* ortholog [14], and *IL37* was lost in a subclade of rodents that includes the mouse [13]. The strategy of choosing a species that keeps a human gene is also published, with dogs, ferrets, and rhesus macaques proposed for MCHR2 [6], and transgenic mice carrying human DcR3 or MCHR2 exist [10][11]. The developers of the DcR3-sparing antibody C03V named the lack of DcR3 in rats and mice as a limitation and reported that the antibody binds guinea pig TL1A, without linking the two [1]. The underlying gene models are public in NCBI RefSeq and TOGA [5]. We show that guinea pigs carry an intact, syntenic, transcribed *TNFRSF6B* that could serve as a rodent model for DcR3-sparing drugs, and that squirrels keep *MCHR2*, *IL26*, and *S100A12*, contrary to statements that these genes are lost in Glires or absent from rodents [7][8][9].",
+ "data": [
+  {
+   "name": "NCBI genome assemblies",
+   "detail": "17 rodent assemblies: guinea pig (mCavPor4.1, Cavpor3.0), chinchilla, degu, naked mole-rat, Damaraland mole-rat, thirteen-lined and Daurian ground squirrels, woodchuck, yellow-bellied marmot, gray squirrel, beaver, jerboa, golden hamster, deer mouse, rat (GRCr8), and mouse (GRCm39).",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/datasets",
+     "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/"
+    }
+   ]
+  },
+  {
+   "name": "NCBI MANE Select v1.5",
+   "detail": "Human proteins used as queries and as the reference proteome for the reverse search.",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/refseq/MANE",
+     "url": "https://www.ncbi.nlm.nih.gov/refseq/MANE/"
+    }
+   ]
+  },
+  {
+   "name": "TOGA human (hg38) reference",
+   "detail": "Gene-loss tables for 115 rodent assemblies and the species overview table.",
+   "links": [
+    {
+     "label": "genome.senckenberg.de/download/TOGA",
+     "url": "https://genome.senckenberg.de/download/TOGA/"
+    }
+   ]
+  },
+  {
+   "name": "NCBI SRA",
+   "detail": "Runs SRR18919721 and SRR18919723, RNA-seq of healthy adult guinea pig colon (first 4 million read-1 sequences of each).",
+   "links": [
+    {
+     "label": "SRR18919721",
+     "url": "https://www.ncbi.nlm.nih.gov/sra/SRR18919721"
+    }
+   ]
+  },
+  {
+   "name": "NCBI RefSeq records",
+   "detail": "Guinea pig Tnfrsf6b (XM_003462829.6) and thirteen-lined ground squirrel Mchr2, Il26, S100a12, and Il37 models, retrieved December 27, 2026.",
+   "links": [
+    {
+     "label": "XM_003462829.6",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/XM_003462829.6"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Clarke et al. 2018, mAbs. “An anti-TL1A antibody for the treatment of asthma and inflammatory bowel disease.”",
+   "url": "https://doi.org/10.1080/19420862.2018.1440164"
+  },
+  {
+   "n": 2,
+   "text": "Sands et al. 2024, New England Journal of Medicine. “Phase 2 trial of anti-TL1A monoclonal antibody tulisokibart for ulcerative colitis.”",
+   "url": "https://doi.org/10.1056/NEJMoa2314076"
+  },
+  {
+   "n": 3,
+   "text": "Turakhia et al. 2020, Nucleic Acids Research. “A fully-automated method discovers loss of mouse-lethal and human-monogenic disease genes in 58 mammals.”",
+   "url": "https://doi.org/10.1093/nar/gkaa550"
+  },
+  {
+   "n": 4,
+   "text": "Li 2023, Bioinformatics. “Protein-to-genome alignment with miniprot.”",
+   "url": "https://doi.org/10.1093/bioinformatics/btad014"
+  },
+  {
+   "n": 5,
+   "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+   "url": "https://doi.org/10.1126/science.abn3107"
+  },
+  {
+   "n": 6,
+   "text": "Tan et al. 2002, Genomics. “Melanin-concentrating hormone receptor subtypes 1 and 2: species-specific gene expression.”",
+   "url": "https://doi.org/10.1006/geno.2002.6771"
+  },
+  {
+   "n": 7,
+   "text": "Diniz and Bittencourt 2019, Frontiers in Neuroscience. “The melanin-concentrating hormone (MCH) system: a tale of two peptides.”",
+   "url": "https://doi.org/10.3389/fnins.2019.01280"
+  },
+  {
+   "n": 8,
+   "text": "Salloum et al. 2025, EMBO Journal. “IL-26 from innate lymphoid cells regulates early-life gut epithelial homeostasis by shaping microbiota composition.”",
+   "url": "https://doi.org/10.1038/s44318-025-00588-w"
+  },
+  {
+   "n": 9,
+   "text": "Bagheri 2022, Molecular Immunology. “S100A12 is not expressed in rodents: transgenic mouse model is needed.”",
+   "url": "https://doi.org/10.1016/j.molimm.2022.10.003"
+  },
+  {
+   "n": 10,
+   "text": "Sung et al. 2004, Journal of Experimental Medicine. “Transgenic expression of decoy receptor 3 protects islets from spontaneous and chemical-induced autoimmune destruction in nonobese diabetic mice.”",
+   "url": "https://doi.org/10.1084/jem.20031939"
+  },
+  {
+   "n": 11,
+   "text": "Chee et al. 2014, Endocrinology. “Expression of melanin-concentrating hormone receptor 2 protects against diet-induced obesity in male mice.”",
+   "url": "https://doi.org/10.1210/en.2013-1738"
+  },
+  {
+   "n": 12,
+   "text": "Beke et al. 2026, Journal of Medicinal Chemistry. “The discovery of RGH-706, a highly efficacious MCH1 receptor antagonist, for the treatment of obesity and insatiable hunger.”",
+   "url": "https://doi.org/10.1021/acs.jmedchem.5c02708"
+  },
+  {
+   "n": 13,
+   "text": "Lachner et al. 2017, Scientific Reports. “Epidermal cornification is preceded by the expression of a keratinocyte-specific set of pyroptosis-related genes.”",
+   "url": "https://doi.org/10.1038/s41598-017-17782-4"
+  },
+  {
+   "n": 14,
+   "text": "Fuellen et al. 2004, OMICS. “Computational searches for missing orthologs: the case of S100A12 in mice.”",
+   "url": "https://doi.org/10.1089/omi.2004.8.334"
+  }
+ ],
+ "sketch": "sketches/guinea-pig-dcr3.svg"
+}

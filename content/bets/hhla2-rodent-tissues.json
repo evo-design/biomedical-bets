@@ -1,0 +1,236 @@
+{
+  "slug": "hhla2-rodent-tissues",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Drug safety",
+  "topics": [
+    "Immune checkpoints",
+    "Tissue expression",
+    "Animal models",
+    "Species differences"
+  ],
+  "title": "Checkpoint ligand *HHLA2* may be brain-biased in guinea pigs but liver- and skin-biased in naked mole-rats",
+  "short": "HHLA2 rodent tissue switch",
+  "card": "Brain carried more *HHLA2* RNA than liver and skin in all 24 guinea pigs, and less in every naked mole-rat. Neither matches people, complicating species choice for drugs against this cancer target.",
+  "significance": "The checkpoint ligand HHLA2 may be made mainly in the brain of guinea pigs but in the liver and skin of naked mole-rats, two rodents that, unlike mice and rats, keep the gene. All 24 guinea pigs had more *HHLA2* RNA in brain than in liver or skin, and all 22 to 24 naked mole-rats with both tissues had less. This would be interesting because test species for antibodies are chosen largely because they carry the target, on the assumption that they use it in similar tissues. That reasoning would fail here, because both rodents make most of the measured RNA where human tissues have almost none. Neither is a ready model for drugs against this cancer target, and gene presence alone may mislead species choice for other targets.",
+  "summary": "We propose that the checkpoint ligand *HHLA2* switches its tissue preference between two rodents, with most RNA in the brain of guinea pigs and in the liver and skin of naked mole-rats. HHLA2 is a B7-family protein that acts on T cells through the receptors TMIGD2 and KIR3DL3 [1][2][3]. Mice and rats lack the gene [1][4], whereas guinea pigs carry a *TMIGD2* ortholog [1] and naked mole-rats an *HHLA2* ortholog [2][5]. In human tissues, *HHLA2* RNA is highest in the small intestine (129.9 normalized transcripts per million, nTPM), duodenum, and colon, and near zero in cerebellum (0.0), hypothalamus (0.1), and liver (0.1) [6]. Species differences in HHLA2 have been suggested in general terms. Frog HHLA2 is expressed in intestine, kidney, liver, and stomach [4], baboon HHLA2 uses other polyadenylation signals than the human gene [7], and the retroviral sequence that shapes the human gene may explain differences between species [8]. Bens et al. sequenced RNA from 11 tissues of 24 guinea pigs and 24 naked mole-rats [9], but HHLA2 had not been compared between them.\n\nIn the deposited counts [9], guinea-pig *HHLA2* had median expression of 8.76 counts per million (CPM) in cerebellum and 8.67 in hypothalamus, compared with 0.46 in skin and 0.18 in liver. Naked mole-rats showed the reverse, at 42.44 CPM in liver, 20.57 in ovary, and 11.72 in skin, compared with 0.94 in cerebellum and 0.50 in hypothalamus (Fig. 1A). Animal by animal, cerebellum exceeded liver and hypothalamus exceeded skin in 24 of 24 guinea pigs, while liver exceeded cerebellum in 22 of 22 naked mole-rats and skin exceeded hypothalamus in 24 of 24 (Fig. 1B). This brain-against-periphery comparison comes from these same data and is exploratory. We therefore also searched all 15,136 shared genes for the strongest reversal over any choice of two tissues against two others. *HHLA2* ranked second, with a reversal of more than 16-fold (a score of 4.13 log2) between cerebellum and hypothalamus on one side and liver and ovary on the other. Only 2 genes reversed by more than 16-fold, while 158 reversed by more than 4-fold (Fig. 1C). The rank stayed between 4 and 6 when liver or the gonads were left out or the pseudocount was changed.\n\nThree independent cohorts test the pattern (Fig. 2). In a separate set of naked mole-rat tissues [10], median *HHLA2* was 33.56 per million in liver, 8.69 in skin, and 3.64 in brain, a 9-fold liver bias. In guinea-pig RNA from another study [11], realigned to the whole genome, *Hhla2* reached a median of 2.80 reads per million in whole brain, compared with 0.56 in liver, about 5-fold. Brain exceeded liver in 8 of the 9 comparisons of each brain sample with each liver sample, while the liver gene *Alb* and the neuronal gene *Snap25* behaved as expected. In 16 guinea-pig libraries from 4 animals in a third source, cerebellum had a median of 7.25 reads per million, compared with 0.07 in 8 non-neural libraries, but one kidney library (4.75) matched the lowest cerebellum (4.73). No independent set has both brain and skin from guinea pigs, so that contrast was not retested. The guinea-pig brain bias over liver is thus about 3- to 5-fold in independent data, compared with 48-fold in the first cohort. The naked mole-rat liver bias holds. If the switch is real, neither rodent mirrors human *HHLA2*, whose RNA peaks in the intestine (Fig. 2D). Measuring the protein across tissues, intestine included, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure: lollipop plot of median HHLA2 counts per million across eleven tissues for guinea pig and naked mole-rat, with guinea pig highest in cerebellum and hypothalamus and naked mole-rat highest in liver, ovary, and skin; lines joining cerebellum to liver and hypothalamus to skin for each animal, sloping down in guinea pigs and up in naked mole-rats; and a histogram of the best reversal score for 15,136 genes with HHLA2 near the top.",
+      "caption": "*HHLA2* RNA across eleven tissues of 24 guinea pigs and 24 naked mole-rats (Bens et al. [9]). (A) Median counts per million (CPM) per tissue; blue, guinea pig; magenta, naked mole-rat; log axis with 0.05 CPM added so that zeros show. (B) Each line joins two tissues of one animal, cerebellum (cer) to liver (liv) and hypothalamus (hyp) to skin, with the same offset as in A; numbers give the animals in which brain is higher (guinea pig) or lower (naked mole-rat). (C) For each of 15,136 genes shared by both tables, the best score over 1,980 choices of two tissues above two others in guinea pig and below them in naked mole-rat; the score is the smallest of the eight log2 median contrasts (pseudocount 0.25 CPM). *HHLA2* ranks second.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: dot plots of HHLA2 per million in brain, heart, kidney, lung, liver, and skin of naked mole-rats and guinea pigs from an independent cohort; reads per million for Hhla2, Alb, and Snap25 in three guinea-pig brains and livers; Hhla2 reads per million in guinea-pig cerebellum, whole brain, and other tissues, with one kidney library near the cerebellum values; and horizontal bars of human HHLA2 RNA, highest in small intestine and colon.",
+      "caption": "*HHLA2* in independent cohorts and in human tissues. Horizontal bars in A to C mark medians, and values of 0 are plotted at the axis floor. (A) Naked mole-rat (magenta) and guinea-pig (blue) tissues from Lu et al. [10], per million of each sample's total; no guinea-pig brain was sampled. (B) Guinea-pig whole brain and liver (GSE43013 [11]), reads per million aligned to the genome with mapping quality of at least 10 overlapping the exons of *Hhla2*, the liver gene *Alb*, and the neuronal gene *Snap25*; blue, brain; gray, liver. (C) Guinea-pig libraries of BioProject PRJNA580502: cerebellum and whole brain (blue) and other tissues (gray; liver, kidney, heart, ovary, and testis); the labeled point is the kidney library that matches the lowest cerebellum. (D) Human *HHLA2* RNA (Human Protein Atlas consensus, nTPM [6]).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In every animal, guinea-pig brain had more *HHLA2* RNA than liver and skin, and naked mole-rat brain had less.",
+      "body": "Guinea-pig cerebellum and hypothalamus had median *HHLA2* of 8.76 and 8.67 CPM, compared with 0.46 in skin and 0.18 in liver. No other guinea-pig tissue exceeded 0.32. Naked mole-rat liver, ovary, and skin had 42.44, 20.57, and 11.72 CPM, compared with 0.94 in cerebellum and 0.50 in hypothalamus (Fig. 1A). Within animals, guinea-pig brain exceeded liver and skin in all four comparisons (24 of 24 animals each). In naked mole-rats, liver exceeded cerebellum in 22 of 22 animals and hypothalamus in 23 of 23, and skin exceeded hypothalamus in 24 of 24 and cerebellum in 23 of 23 (Fig. 1B).",
+      "limitations": "One study, one laboratory, and one processing pipeline produced both species' tables, and the brain-against-periphery comparison comes from these same data, so this result is exploratory.",
+      "data": "Bens et al. 2018 count tables, GEO GSE98653 (guinea pig, 238 libraries) and GSE98663 with GSE98667 (naked mole-rat, 238 libraries)",
+      "method": "Counts per million with every row of a library in the denominator; symbols that occur twice dropped; medians per tissue and paired comparisons within animals."
+    },
+    {
+      "heading": "Among 15,136 genes searched over all tissue choices, *HHLA2* shows the second-largest reversal between the two species.",
+      "body": "For every gene shared by the two tables, we took the best score over all 1,980 ways of choosing two tissues expected to be higher in guinea pigs and two others expected to be higher in naked mole-rats. The score is the smallest of the eight resulting log2 contrasts of tissue medians. *HHLA2* scored 4.13 with cerebellum and hypothalamus against liver and ovary, second only to *HSD17B2* (4.17). Only 2 genes scored above 4, a reversal of more than 16-fold in all eight contrasts, and 158 above 2 (Fig. 1C). *HHLA2* ranked 4 without liver, 6 without ovary and testis, and 6 and 4 with pseudocounts of 0.05 and 1 CPM.",
+      "limitations": "Large reversals between the two species are not rare, so the search shows that the *HHLA2* reversal is among the strongest, not that it is unique. Tissue medians hide variation between animals.",
+      "data": "Bens et al. 2018 count tables (GEO GSE98653, GSE98663, GSE98667)",
+      "method": "Exhaustive search over choices of two tissues against two others among eleven; pseudocount 0.25 CPM; sensitivity runs as stated."
+    },
+    {
+      "heading": "An independent naked mole-rat cohort reproduces the liver and skin bias.",
+      "body": "In Lu et al.'s multi-species tissue set [10], naked mole-rat *HHLA2* had a median of 33.56 per million in liver (5 samples, lowest 27.6) and 8.69 in skin (4 samples), compared with 3.64 in brain (5 samples, highest 3.9), 1.44 in lung, 0.45 in heart, and 0.39 in kidney (Fig. 2A). The median liver value is 9 times the median brain value. Guinea-pig samples in the same set, which include no brain, had medians of at most 0.28 per million in every tissue, although one guinea-pig liver sample reached 4.8.",
+      "limitations": "The skin values vary widely, from 1.15 to 10.39 per million, and the set has no guinea-pig brain, so it tests only the naked mole-rat side. Two of the 5 liver samples carry the same animal label (NMR9_1 and NMR9_2); counting them once would raise the liver median rather than lower it.",
+      "data": "Lu et al. 2022, GEO GSE190756: 48 per-sample salmon tables of guinea-pig and naked mole-rat tissues",
+      "method": "Each gene's value divided by the sample's column total and multiplied by one million; medians per species and tissue."
+    },
+    {
+      "heading": "Two guinea-pig read sets, realigned to the genome, show a smaller brain bias in the same direction.",
+      "body": "In GSE43013 [11], *Hhla2* reads per million were 2.80, 1.69, and 2.83 in three whole brains and 0.56, 0.37, and 1.91 in three livers, a 5-fold difference of medians. Brain was higher in 8 of the 9 comparisons of each brain with each liver (Fig. 2B). The controls behaved as expected. *Alb* was higher in liver in all nine comparisons and *Snap25* higher in brain in all nine. PRJNA580502 has 16 libraries from 4 animals. Its four cerebellum libraries had 4.73, 6.74, 10.25, and 7.75 reads per million (median 7.25) and four whole brains a median of 4.92, compared with a median of 0.07 in the 8 non-neural libraries. The single liver library had 2.14, 2.2-fold below the cerebellum of the same animal, and one kidney library had 4.75 from 110 reads, 9 of them spliced (Fig. 2C).",
+      "limitations": "One set has three animals per tissue, and the other has 4 animals with one or two libraries per non-neural tissue. In that set, reads were first matched end to end to one RefSeq mRNA per gene with at most 2 mismatches, which can miss reads from other isoforms or untranslated regions. The kidney library overlaps the cerebellum values, and neither set includes skin.",
+      "data": "SRA runs of GSE43013 (BioProject PRJNA184055; 160 million read pairs) and PRJNA580502 (589 million reads); guinea-pig RefSeq genome GCF_034190915.1",
+      "method": "GSE43013 read 1 aligned to the whole genome with minimap2 (splice:sr); PRJNA580502 reads matched to a five-mRNA panel with bowtie2 and then placed on the genome; primary alignments with mapping quality of at least 10 overlapping annotated exons counted per million reads, and read totals checked against ENA."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The guinea-pig brain bias is much smaller in independent data, and its contrast with skin was never retested",
+      "body": "Brain exceeded liver by about 5-fold in GSE43013 and cerebellum exceeded liver by about 3-fold in PRJNA580502 (2.2-fold within the one animal with a liver library), compared with 48-fold in the first cohort. One of the 9 brain-liver pairs went the other way, and one kidney library matched the lowest cerebellum. One guinea-pig liver sample in Lu et al.'s set reached 4.8 per million, compared with a median of 0.1, and the only other set with guinea-pig skin has no brain samples. The guinea-pig half of the switch therefore rests on a modest, consistent bias rather than the stark contrast of the first cohort."
+    },
+    {
+      "heading": "The tissue pair comes from the same data that show the reversal, and large reversals are common",
+      "body": "The comparison of brain with liver and skin comes from the first cohort itself, so that result is exploratory. The independent cohorts provide the tests. The search over all tissue choices puts *HHLA2* second of 15,136, but 158 genes reverse by more than 4-fold, so tissue patterns often differ between these two species."
+    },
+    {
+      "heading": "RNA in whole tissues says little about protein, cell type, or function",
+      "body": "All the data are bulk RNA. Which cells make HHLA2, whether the protein is made, and what it does in brain or liver are unknown. *TMIGD2* RNA had a median of 0.00 CPM in naked mole-rat liver in the first cohort and 0.00 per million in the second, so the receptor may be absent where the ligand is highest. Neither rodent cohort includes intestine, the human peak, so the comparison with human tissues is incomplete."
+    },
+    {
+      "heading": "Species differences in HHLA2 expression and the rodent orthologs were already described in general terms",
+      "body": "Flajnik et al. reported HHLA2 in frog intestine, kidney, liver, and stomach and noted that a related B7 gene is expressed differently in human and rat [4]. Mager et al. found that baboon HHLA2 uses other polyadenylation signals [7], and Janakiram et al. proposed that the primate retroviral insertion could explain species differences in expression [8]. The values used here are public in GEO and in the Bgee database. We add the opposite tissue preference in two rodents and its test in independent cohorts."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure HHLA2 protein across rodent tissues",
+        "plan": "Confirm antibody reactivity with guinea-pig and naked mole-rat HHLA2, then stain or quantify the protein in brain, liver, skin, kidney, and intestine of both species, and identify the cells that make it.",
+        "outcomes": "If the protein follows the RNA in both species, that would confirm the switch at the level that matters for drugs. Protein in only one species, or in intestine as in humans, would narrow it. Protein absent where the RNA is high would point to translational control."
+      },
+      {
+        "title": "Add rodents to date the switch",
+        "plan": "Profile *HHLA2* across the same tissues, intestine included, in hamster, gerbil, deer mouse, chinchilla, and Damaraland mole-rat, using public atlases where they exist and new samples where they do not.",
+        "outcomes": "A brain bias confined to guinea pigs and their relatives, or a liver bias confined to African mole-rats, would show where on the evolutionary tree each change arose. Intestinal expression in most species would make both rodents exceptions, and scattered patterns would suggest frequent regulatory turnover."
+      },
+      {
+        "title": "Find the regulatory change",
+        "plan": "Compare the promoter, first exons, and nearby enhancers of *HHLA2* between guinea pig, naked mole-rat, and human, with chromatin accessibility from brain and liver of each species, and test candidate elements in reporter assays.",
+        "outcomes": "Species-specific elements active in the matching tissues would explain the switch. Shared elements with different activity would point to transcription factor differences. If no candidate is found, post-transcriptional control would remain as the explanation."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would this matter for drug development?",
+      "a": "Safety studies of an antibody are run in species whose version of the target is present and behaves like the human one. Guinea pigs and naked mole-rats keep HHLA2, unlike mice and rats, but express it mainly in tissues where human RNA is near zero. If the protein follows the RNA, an antibody tested in them would meet its target in the wrong places. Hamsters and other rodents that keep the gene would need their own tissue profiles first."
+    },
+    {
+      "q": "Is the guinea-pig result solid?",
+      "a": "The direction is consistent in three cohorts, but the size is not. Independent data show about a 3- to 5-fold brain bias over liver, not the 48-fold of the first cohort, and the brain-over-skin contrast has been measured in only one cohort. The naked mole-rat liver bias, about 9-fold in an independent cohort, is the better-supported half."
+    },
+    {
+      "q": "What is HHLA2 doing in a guinea-pig brain or a mole-rat liver?",
+      "a": "Nothing is known. In humans, the RNA is highest in the intestine, with less in kidney and lung [6][7], and the protein can stimulate or inhibit T cells depending on the receptor it meets [1][3]. Whether the rodent proteins bind their receptors, and which cells make them, would need to be measured."
+    }
+  ],
+  "prior_art": "Species differences in HHLA2 expression were suggested in general terms. Flajnik et al. described frog HHLA2 in intestine, kidney, liver, and stomach and a related B7 gene expressed differently in human and rat [4]. Mager et al. found that baboon HHLA2 uses other polyadenylation signals [7], and Janakiram et al. proposed that the primate retroviral insertion could explain expression differences between species [8]. A guinea-pig *TMIGD2* ortholog [1] and a naked mole-rat *HHLA2* ortholog [2][5] were known. The expression values are public in GEO and in the Bgee database. We add the opposite tissue preferences of *HHLA2* in guinea pigs and naked mole-rats, the genome-wide search showing how unusual the reversal is, and its test in three independent cohorts.",
+  "data": [
+    {
+      "name": "Bens et al. 2018 count tables",
+      "detail": "Eleven tissues of 24 guinea pigs and 24 naked mole-rats, GEO GSE98653, GSE98663, and GSE98667.",
+      "links": [
+        {
+          "label": "GEO GSE98653",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98653"
+        },
+        {
+          "label": "GEO GSE98663",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98663"
+        },
+        {
+          "label": "GEO GSE98667",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98667"
+        }
+      ]
+    },
+    {
+      "name": "Lu et al. 2022 tissue set",
+      "detail": "Per-sample salmon tables for guinea-pig and naked mole-rat tissues, GEO GSE190756.",
+      "links": [
+        {
+          "label": "GEO GSE190756",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190756"
+        }
+      ]
+    },
+    {
+      "name": "Guinea-pig RNA sequencing reads",
+      "detail": "Three whole brains and three livers (GSE43013, BioProject PRJNA184055) and 16 libraries of cerebellum, whole brain, liver, kidney, heart, ovary, and testis (BioProject PRJNA580502), streamed from SRA.",
+      "links": [
+        {
+          "label": "GEO GSE43013",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE43013"
+        },
+        {
+          "label": "BioProject PRJNA580502",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA580502"
+        }
+      ]
+    },
+    {
+      "name": "Guinea-pig reference genome",
+      "detail": "RefSeq assembly GCF_034190915.1 (mCavPor4.1) and its annotation.",
+      "links": [
+        {
+          "label": "NCBI GCF_034190915.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_034190915.1/"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas",
+      "detail": "Consensus tissue RNA, release 26.",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/ENSG00000114455-HHLA2/tissue"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Zhu et al. 2013, Nature Communications. “B7-H5 costimulates human T cells via CD28H.”",
+      "url": "https://doi.org/10.1038/ncomms3043"
+    },
+    {
+      "n": 2,
+      "text": "Zhao et al. 2013, Proceedings of the National Academy of Sciences. “HHLA2 is a member of the B7 family and inhibits human CD4 and CD8 T-cell function.”",
+      "url": "https://doi.org/10.1073/pnas.1303524110"
+    },
+    {
+      "n": 3,
+      "text": "Wei et al. 2021, Science Immunology. “KIR3DL3-HHLA2 is a human immunosuppressive pathway and a therapeutic target.”",
+      "url": "https://doi.org/10.1126/sciimmunol.abf9792"
+    },
+    {
+      "n": 4,
+      "text": "Flajnik et al. 2012, Immunogenetics. “Evolution of the B7 family: co-evolution of B7H6 and NKp30, identification of a new B7 family member, B7H7, and of B7’s historical relationship with the MHC.”",
+      "url": "https://doi.org/10.1007/s00251-012-0616-2"
+    },
+    {
+      "n": 5,
+      "text": "Ying et al. 2022, eBioMedicine. “Human endogenous retrovirus-H long terminal repeat-associating 2: The next immune checkpoint for antitumour therapy.”",
+      "url": "https://doi.org/10.1016/j.ebiom.2022.103987"
+    },
+    {
+      "n": 6,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.”",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 7,
+      "text": "Mager et al. 1999, Genomics. “Endogenous retroviruses provide the primary polyadenylation signal for two new human genes (HHLA2 and HHLA3).”",
+      "url": "https://doi.org/10.1006/geno.1999.5877"
+    },
+    {
+      "n": 8,
+      "text": "Janakiram et al. 2017, Immunological Reviews. “The third group of the B7-CD28 immune checkpoint family: HHLA2, TMIGD2, B7x, and B7-H3.”",
+      "url": "https://doi.org/10.1111/imr.12521"
+    },
+    {
+      "n": 9,
+      "text": "Bens et al. 2018, BMC Biology. “Naked mole-rat transcriptome signatures of socially suppressed sexual maturation and links of reproduction to aging.”",
+      "url": "https://doi.org/10.1186/s12915-018-0546-z"
+    },
+    {
+      "n": 10,
+      "text": "Lu et al. 2022, Cell Metabolism. “Comparative transcriptomics reveals circadian and pluripotency networks as two pillars of longevity regulation.”",
+      "url": "https://doi.org/10.1016/j.cmet.2022.04.011"
+    },
+    {
+      "n": 11,
+      "text": "Fushan et al. 2015, Aging Cell. “Gene expression defines natural changes in mammalian lifespan.”",
+      "url": "https://doi.org/10.1111/acel.12283"
+    }
+  ],
+  "sketch": "sketches/hhla2-rodent-tissues.svg"
+}

@@ -1,0 +1,24 @@
+number	field	source	note
+1,000	summary	[4]	Milieu Interieur healthy donors in which anti-IL-1alpha titers tracked lower IL-1alpha after LPS stimulation (R = -0.46)
+10.5281	evidence[0].data	identifier	Zenodo DOI prefix of the DBDS summary statistics
+1000	evidence; data	identifier	name of the 1000 Genomes Project
+5e-8	evidence[2].limitations	parameter	genome-wide significance threshold for a cis association validating an assay
+28.0	data[0]	parameter	start of the chromosome 6 window extracted from the DBDS files (Mb, GRCh38)
+34.5	data[0]	parameter	end of the chromosome 6 window extracted from the DBDS files (Mb, GRCh38)
+0.8	evidence; caption	parameter	r-squared threshold for DRB1*13:02 tag SNPs; imputation info threshold
+0.5	evidence[1].method	parameter	r-squared threshold for African tag SNPs
+4	evidence[1]	parameter	|z| threshold for SNPs in profile correlations
+0.1	evidence[1].body	parameter	|r| threshold defining SNPs unlinked to the haplotype
+7,769	evidence[0].body	[6]	von Stemann et al. 2026: GWAS cohort N = 7769 for anti-IL-1alpha, IL-6, IL-10, GM-CSF and IFN-alpha after QC (Results and Fig. 1 legend); the per-SNP n at rs7451882 in the anti-IL-1alpha file is 7,763 (numbers.json antibody.n)
+3.66	evidence[3].data; data[2]	identifier	IPD-IMGT/HLA release of the DQB1 protein alignment (tag v3.66.0-alpha of github.com/ANHIG/IMGTHLA)
+71	evidence[3]; against[1]	identifier	DQB1 mature-protein position of the Krishna et al. conditional marker AA_DQB1_71_32632639_exon2_AD (Supplementary Data 2)
+47,745	summary; evidence[1]; evidence[2]	GWAS Catalog GCST90469569	initial sample size of the study record (UK Biobank Olink IL-1alpha); hard-coded in 02_assoc.py DATASETS, checked against the GWAS Catalog REST API on 28 December 2026; also numbers.json platform.*.N_catalog
+11,788	summary; evidence[1]; evidence[2]	GWAS Catalog GCST90274805	initial sample size of the study record (SCALLOP Olink IL-1alpha); hard-coded in 02_assoc.py DATASETS, checked against the GWAS Catalog REST API on 28 December 2026; also numbers.json platform.*.N_catalog
+5,330	summary; evidence[1]; evidence[2]	GWAS Catalog GCST90088784	initial sample size of the study record (AGES SomaScan); hard-coded in 02_assoc.py DATASETS, checked against the GWAS Catalog REST API on 28 December 2026; also numbers.json platform.*.N_catalog
+3,301	summary; evidence[1]; evidence[2]	GWAS Catalog GCST90241573	initial sample size of the study record (INTERVAL SomaScan); hard-coded in 02_assoc.py DATASETS, checked against the GWAS Catalog REST API on 28 December 2026; also numbers.json platform.*.N_catalog
+2,338	summary; evidence[1]; evidence[2]	GWAS Catalog GCST90621891	initial sample size of the study record (Knight ADRC SomaScan (per-SNP n in the file is 2,181, used for the expected z)); hard-coded in 02_assoc.py DATASETS, checked against the GWAS Catalog REST API on 28 December 2026; also numbers.json platform.*.N_catalog
+997	summary; evidence[1]; evidence[2]	GWAS Catalog GCST90101160	initial sample size of the study record (KORA SomaScan (per-SNP neff in the file averages 993 at the tags, used for the expected z)); hard-coded in 02_assoc.py DATASETS, checked against the GWAS Catalog REST API on 28 December 2026; also numbers.json platform.*.N_catalog
+2,935	summary; evidence[1]; evidence[2]	GWAS Catalog GCST90162159	initial sample size of the study record (Qatar Genome Programme SomaScan); hard-coded in 02_assoc.py DATASETS, checked against the GWAS Catalog REST API on 28 December 2026; also numbers.json platform.*.N_catalog
+2,227	summary; evidence[1]; evidence[2]	GWAS Catalog GCST90809104	initial sample size of the study record (pregnancy cohort bead immunoassay, early); hard-coded in 02_assoc.py DATASETS, checked against the GWAS Catalog REST API on 28 December 2026; also numbers.json platform.*.N_catalog
+2,098	summary; evidence[1]; evidence[2]	GWAS Catalog GCST90809151	initial sample size of the study record (pregnancy cohort bead immunoassay, mid); hard-coded in 02_assoc.py DATASETS, checked against the GWAS Catalog REST API on 28 December 2026; also numbers.json platform.*.N_catalog
+525	summary; evidence[1]; evidence[2]	GWAS Catalog GCST90648194	initial sample size of the study record (continental African Olink (Uganda)); hard-coded in 02_assoc.py DATASETS, checked against the GWAS Catalog REST API on 28 December 2026; also numbers.json platform.*.N_catalog

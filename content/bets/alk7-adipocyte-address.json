@@ -1,0 +1,239 @@
+{
+ "slug": "alk7-adipocyte-address",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Metabolism",
+ "modality": "Drug delivery",
+ "topics": [
+  "Obesity",
+  "Targeted delivery",
+  "Single-cell RNA"
+ ],
+ "title": "ALK7 may be a receptor address for delivering drugs into fat cells",
+ "short": "ALK7 as a fat-cell address",
+ "card": "ALK7 may be a receptor address for steering drugs into fat cells, sparing liver, muscle, and blood. By RNA, its gene is among the two most fat-cell-specific of about 3,100 surface-protein genes.",
+ "significance": "Drugs that need to act inside fat cells could be steered there by binding ALK7, a receptor whose gene is expressed more in fat cells than in any other cell type. Gene-silencing medicines reach the liver through a receptor that few other cells carry, and no comparable receptor is known for fat. In single-cell RNA maps of human tissues, the gene for ALK7 is one of the two most fat-cell-specific of about 3,100 genes for surface proteins, and the other has almost nothing outside the cell to bind. If ALK7 protein on fat cells is as selective as its RNA, an antibody or ligand could carry a gene-silencing drug into fat while sparing liver, muscle, and blood. Whether fat cells display enough of the protein has not been measured.",
+ "summary": "We propose that ALK7, the activin receptor-like kinase 7 encoded by *ACVR1C*, may serve as a receptor address for carrying drugs into adipocytes, in the way the asialoglycoprotein receptor carries sugar-conjugated small interfering RNA (siRNA) into hepatocytes [1]. By single-cell RNA, *ACVR1C* is among the two most adipocyte-selective of about 3,100 genes for surface proteins across the body's cell types and the most selective within human white fat. Whether the protein is as selective has not been measured. Fat has no established address of this kind. A 2020 review named the lack of adipose-selective surface proteins as one of the biggest obstacles to targeting adipocytes [2]. The best-known adipocyte surface markers, ASC-1, PAT2, and P2RX5 [3], are also found elsewhere, ASC-1 for example in the central nervous system [2]. ALK7 itself is well studied. Its expression was reported to be specific to adipose tissue in 2009 [4] and to adipocytes within fat in 2013 [5]. It is already a drug target. A neutralizing antibody against ALK7 reduced fat mass in obese mice [6], human variants predicted to lower its function are associated with less abdominal fat and a lower risk of type 2 diabetes [7], and an siRNA that silences it, carried into fat by lipid conjugates, is in a phase 1/2a trial [8][9]. No study we know of has compared ALK7 with every other surface protein across the cell types of the whole body or proposed using it to deliver cargo.\n\nIn the Human Protein Atlas (HPA) v26 single-cell clusters of 36 tissues [10], *ACVR1C* ranks second for adipocyte selectivity among 3,094 genes that encode surface proteins [11][12]. Its mean in the six adipocyte clusters, 439.8 normalized counts per million (nCPM), is 2.2 times that of the highest other cluster, brain excitatory neurons at 196.3 nCPM, and only two surface genes clear a log2 margin of 1 (Fig. 1B, C). The gene ranked first, *TRARG1*, encodes a protein with 3 residues outside the cell [12][13], too few to bind. That leaves ALK7, with an extracellular domain of 92 residues, as the leading candidate. Within human white fat, among 137,684 nuclei profiled by Emont and colleagues [14], *ACVR1C* ranks first of 2,630 surface genes. Adipocytes carry 5.24 counts per 10,000 (CP10K), compared with at most 0.50 in 15 other cell types, 75.4% of adipocyte nuclei contain its RNA, and its margin is positive in all 23 samples (Fig. 1D–F). The same ranking rule recovers established targets of other cells, placing *MS4A1* (CD20) first for B cells and *ASGR1* sixth for hepatocytes, and *ACVR1C* stays second when the rule is varied (Fig. 2A–D). Earlier adipocyte markers fall behind body-wide because other cells, such as astrocytes, cardiomyocytes, or blood vessel cells, express them as much or more.\n\nThe ranking uses RNA only, and no protein data yet show ALK7 confined to adipocytes. The HPA immunostain for ALK7 is rated uncertain and stains 18 non-adipocyte cell types strongly, across 16 tissues. Mass spectrometry of 20 tissues, none of them fat, found no ALK7. But it also missed ALK4, a related receptor whose RNA reaches 10 nCPM in 80% of HPA cell clusters, so the panel may simply not detect this receptor class (Fig. 2E). Deep proteomics of 27 cell types detected ALK7 only in pancreatic islets (Fig. 2F), whose beta cells express it [15]. Adipocytes carry 3.1 to 7.4 times more *ACVR1C* RNA than islet cells, adrenal medulla, Leydig cells, and pituitary somatotrophs. These hormone-producing cells are reachable from the blood and would be among the main sites to watch. A binder that blocks ALK7 would also act on fat by itself [6]. That may help in obesity, but it means that binding the address would itself have an effect. Measuring surface ALK7 and antibody uptake in primary human adipocytes, with islet cells as the comparator, would test most directly whether the RNA ranking translates into a usable address.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Six-panel figure: a schematic of a binder carrying a payload to ALK7 on an adipocyte; bars ranking surface genes by body-wide adipocyte selectivity in the Human Protein Atlas with ACVR1C second; ACVR1C levels in every HPA cluster, highest in adipocytes; bars ranking surface genes within white fat with ACVR1C first; ACVR1C levels across 16 fat cell types; and per-sample margins in subcutaneous and visceral fat, all above zero.",
+   "caption": "By single-cell RNA, *ACVR1C* is among the two most adipocyte-selective surface genes body-wide and the most selective within white fat. The ranking uses RNA only, and no protein data yet show ALK7 confined to adipocytes. (A) The proposal: a binder carrying a payload attaches to ALK7 on the adipocyte surface. (B) Body-wide margin in the HPA single-cell clusters, log2((T + 10)/(M + 10)), where T is the mean nCPM of the six adipocyte clusters and M the highest nCPM of any other cluster, for the 10 highest of 3,094 surface genes (gray, *ACVR1C* magenta) and for earlier adipocyte surface markers (blue); numbers are ranks. *TRARG1* (open bar) has 3 extracellular residues. The 91 surface genes with no reads in any cluster tie at a margin of 0 and take ranks 12 to 102, ahead of every gene with a negative margin. (C) *ACVR1C* in each HPA cluster: the adipocyte clusters (magenta), the clusters of the eight non-adipocyte cell types with the highest values and of pancreatic islet cells (one point per cluster), and all other clusters; dashed line, adipocyte mean (439.8 nCPM). (D) Margin within white adipose tissue (Emont and colleagues, 137,684 nuclei from 16 cell types), log2((T + 0.1)/(M + 0.1)) in CP10K against the 15 other cell types with at least 100 nuclei, for the 10 highest of 2,630 surface genes and earlier markers; colors and ranks as in B. (E) Mean *ACVR1C* CP10K per nucleus in each cell type. (F) *ACVR1C* margin in each of 23 samples with at least 100 adipocyte nuclei, with comparators of at least 50 nuclei in the sample; bars, pooled margin per depot.",
+   "after": 2
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Six-panel figure: the same selectivity margin for known targets of hepatocytes, plasma cells, and B cells; the ACVR1C margin and rank under five variants of the rule, rank 2 in each; histograms of the margin over all surface genes with ACVR1C at the upper tail; and counts of tissues and cell types in which proteomics detected ALK7, its sibling receptors, and reference proteins.",
+   "caption": "The ranking recovers known selective targets, its result is stable, and protein data for ALK7 are missing. (A) The body-wide HPA margin computed for other target cell types: *TNFRSF17* (BCMA) for plasma cells, *MS4A1* (CD20) and *CD19* for B cells, and *ASGR1* for hepatocytes, with *ACVR1C* for adipocytes; numbers are ranks among 3,094 surface genes for that target. For plasma cells and B cells, each other's clusters were left out of the comparators. (B) *ACVR1C* margin and rank under the main rule and four variants: pseudocounts of 1 and 50 nCPM, the second-highest instead of the highest comparator, and comparators outside the brain and eye only. (C, D) Distribution of the margin over all surface genes body-wide (HPA, 3,094 genes) and within fat (Emont, 2,630 genes), log scale; vertical lines, *ACVR1C* (magenta) and *TRARG1* (dark gray). (E) Number of 20 tissues in which the HPA mass-spectrometry (MS) tissue proteome quantified each protein, for the seven type I receptors of the activin, TGF-β, and BMP family (violet; ALK7 magenta) and reference proteins (gray); crosses mark zero. Adipose tissue is not in the panel. (F) The same for 27 cell types profiled by Deep Visual Proteomics (DVP), which detected ALK7 only in pancreatic islets. The choice of comparison proteins in E and F is exploratory.",
+   "after": 3
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Body-wide, *ACVR1C* is the second most adipocyte-selective of 3,094 surface genes and the first whose protein has a sizable extracellular domain.",
+   "body": "For each surface gene in the HPA v26 single-cell clusters [10], we compared its mean in the six clusters labeled adipocytes (from adipose tissue, heart, kidney, and skeletal muscle) with its highest value in any of the other clusters. *TRARG1* ranked first (log2 margin 2.40; 97.7 against 10.4 nCPM in retinal amacrine cells) and *ACVR1C* second (1.12; 439.8 against 196.3 nCPM). *PNPLA2* followed at 0.84. This lipase works mainly on lipid droplets and enters the list because UniProt also places it at the cell membrane. Only 11 surface genes had a margin above 0 and only these two above 1. After brain excitatory neurons, the cell types with the highest *ACVR1C* clusters were adrenal medulla (141.7 nCPM, from 13 reads), brain inhibitory neurons (119.9), Bergmann glia (118.8), Leydig cells (93.0), and pituitary somatotrophs (76.5), compared with 327.4 to 579.5 nCPM in the adipocyte clusters. Pancreatic islet cells, where proteomics detected ALK7, reached 59.5 (Fig. 1C). The rank stayed at 2 with pseudocounts of 1 or 50 nCPM, with the second-highest comparator, and with clusters of the brain and eye left out for an agent that does not cross their barriers (margin 1.57, adrenal medulla then highest; Fig. 2B). Earlier adipocyte surface proteins ranked far lower: *SLC7A10* (ASC-1) 259th, because astrocytes express it more; *CD36* 499th; and *P2RX5* 520th (Fig. 1B). *SLC36A2* (PAT2), not drawn, ranked 2,462nd, because skeletal muscle fibers express it more. *TRARG1* is set aside because UniProt gives it an extracellular segment of 3 residues [12][13], compared with 92 for ALK7.",
+   "limitations": "RNA levels need not match surface protein. The margin is set by a single comparator cluster, so it depends on which cell types HPA sampled. Brain neurons, adrenal medulla, Leydig cells, somatotrophs, and islet cells all express *ACVR1C* at between about a seventh and a half of the adipocyte level.",
+   "data": "Human Protein Atlas v26 single-cell clusters (1,214 clusters from 36 tissues, nCPM and read counts); UniProtKB/Swiss-Prot human release 2026_04 and the SURFY surfaceome (combined surface list of 3,181 genes)",
+   "method": "Surface genes are those labeled surface by SURFY [11], or placed at the cell membrane by UniProt with an extracellular domain, a GPI anchor, or a transmembrane segment and signal peptide [12]. Margin = log2((T + 10)/(M + 10)) with T the mean nCPM of the adipocyte clusters and M the highest nCPM of any other cluster; genes missing from a cluster in the download are treated as not measured there. Ranks are among the 3,094 surface genes present."
+  },
+  {
+   "heading": "Within human white fat, *ACVR1C* is the most adipocyte-selective surface gene in both depots and is higher in adipocytes than in other cell types in every sample.",
+   "body": "We recomputed per-nucleus levels from the raw counts of Emont and colleagues [14] (137,684 nuclei from subcutaneous and visceral fat, of which 25,871 are adipocytes). *ACVR1C* ranked first of 2,630 surface genes, with a log2 margin of 3.14. Adipocytes averaged 5.24 CP10K, 10.4 times the highest of 15 other cell types (neutrophils, 0.50 CP10K), and 75.4% of adipocyte nuclei had at least one read (Fig. 1D, E). *TENM3* (2.81) and *AQP7* followed, and *TRARG1* ranked sixth (2.57). *ACVR1C* also ranked first in each depot (subcutaneous 2.81, visceral 3.95). In the 23 samples from 12 donors with at least 100 adipocyte nuclei, its margin was above 0 in every sample (median 2.79, lowest 0.91), and it ranked in the top 10 in 16 samples, with a median rank of 5 (Fig. 1F). Within fat, *SLC7A10* (ASC-1) ranked 14th, so the published marker is selective inside adipose tissue and loses its lead only body-wide.",
+   "limitations": "This is one tissue, so it says nothing about the brain, adrenal gland, or islets. The highest comparator, neutrophils, is the smallest group (144 nuclei), which makes the margin noisy, and per-sample comparators contain as few as 50 nuclei. Free RNA from adipocytes in single-nucleus data would raise other cell types' values and so would shrink the margin. The deposited metadata list 7 of the 23 samples under one donor, including four subcutaneous samples whose visceral pairs carry other donor IDs, so per-sample summaries weight that donor heavily. With one median per donor, the margin had a median of 3.04 and a lowest value of 2.42.",
+   "data": "GEO GSE176171 (Emont et al. 2022), human 10x single-nucleus counts and cell metadata, 24 samples",
+   "method": "Counts per 10,000 (CP10K) per nucleus from each nucleus's total counts; means per author-labeled cell type; margin = log2((T + 0.1)/(M + 0.1)) against the other cell types with at least 100 nuclei. Gene symbols were updated through Ensembl IDs to those of HPA v26 (for example *TUSC5* to *TRARG1*). Per-sample margins use samples with at least 100 adipocyte nuclei and comparator types with at least 50 nuclei in that sample."
+  },
+  {
+   "heading": "The same ranking recovers known selective targets of other cell types, including the hepatocyte receptor used to deliver siRNA.",
+   "body": "To check that the margin finds real addresses, we applied it unchanged with other target cell types in HPA (Fig. 2A). For hepatocytes, *ASGR1*, which encodes the receptor that takes up sugar-conjugated siRNA [1], had a margin of 1.80 and ranked sixth of 3,094, behind *SLC22A1*, *ASGR2*, and *SLCO1B1*, among others. For plasma cells, *TNFRSF17* (BCMA) had 2.71 (sixth, after membrane immunoglobulin genes). For B cells, *MS4A1* (CD20) had 2.63 and ranked first, and *CD19* had 0.18 and ranked ninth. All 4 controls had margins above 0. For adipocytes, five known marker genes scored an area under the curve of 0.879 against all surface genes in HPA and 0.893 within fat, while the leukocyte gene *PTPRC* ranked 2,979th. Across all surface genes, *ACVR1C* lies in the far upper tail of both distributions (Fig. 2C, D).",
+   "limitations": "A known address need not rank first. *ASGR1* is sixth for hepatocytes, so rank alone does not decide usefulness. *ASGR1* is also expressed about three times more highly in hepatocytes than *ACVR1C* is in adipocytes. Receptor number and uptake, which matter most for delivery, cannot be inferred from RNA.",
+   "data": "Human Protein Atlas v26 single-cell clusters; Emont et al. 2022",
+   "method": "Target clusters were those labeled hepatocytes, plasma cells, or B-cells; for plasma cells and B cells the other's clusters were left out of the comparators. The adipocyte markers were *AQP7*, *SLC7A10*, *ADRB3*, *CD36*, and *SLC2A4*; the area under the curve is the probability that a marker outscores a random surface gene."
+  },
+  {
+   "heading": "Protein evidence for ALK7 on adipocytes is missing, and the public proteomics data leave the question open.",
+   "body": "The HPA immunostain for ALK7 is rated uncertain. It stains adipocytes of adipose tissue at medium intensity but stains 18 non-adipocyte cell types in 16 tissues at high intensity, a pattern the RNA does not support. The HPA mass-spectrometry tissue proteome quantified ALK7 in none of 20 tissues, but adipose tissue is not among them. The proteome also missed ALK4 (*ACVR1B*), whose RNA reaches 10 nCPM in 80.4% of HPA clusters, and ALK6. In all, 3 of the 7 type I receptors of this family were not detected anywhere, whereas the insulin receptor was detected in all 20 tissues and the asialoglycoprotein receptor in 2, including liver (Fig. 2E). Deep Visual Proteomics of 27 cell types, which also lacks adipocytes, detected ALK7 only in pancreatic islets (Fig. 2F). ALK7 is known to be expressed in beta cells and in hypothalamic and pituitary neurons [15], and in mice an anti-ALK7 antibody accumulated in white fat but not in the hypothalamus or liver [6]. No study we know of has measured surface ALK7 on human adipocytes or the uptake of an ALK7-bound payload.",
+   "limitations": "Tissue proteomics can miss low-abundance receptors, so absence of detection is weak evidence in either direction. The islet detection shows that ALK7 protein exists outside fat at a site reachable from the blood.",
+   "data": "Human Protein Atlas v26: normal tissue immunohistochemistry, mass-spectrometry tissue proteome (20 tissues), Deep Visual Proteomics (27 cell types)",
+   "method": "A protein counts as detected in a tissue or cell type when the download gives it a quantified intensity. Immunohistochemistry levels and the antibody reliability score are read from the normal tissue file."
+  }
+ ],
+
+ "against": [
+  {
+   "heading": "No protein data show that ALK7 is selective for fat cells, and the only immunostain points the other way.",
+   "body": "The ranking uses RNA alone, and ALK7 would fail a stricter criterion that also required protein evidence confined to adipocytes. The HPA immunostain is rated uncertain and stains 18 non-adipocyte cell types in 16 tissues more strongly than adipocytes. No study has measured ALK7 on the surface of human fat cells. If surface ALK7 on adipocytes turns out to be low, or no more selective than elsewhere, the case for an address fails entirely."
+  },
+  {
+   "heading": "A signaling receptor may be too scarce, and too slowly taken into the cell, to carry much cargo.",
+   "body": "The asialoglycoprotein receptor works as a delivery route because hepatocytes carry it in large numbers and recycle it quickly [9]. *ASGR1* RNA in hepatocytes is about three times the *ACVR1C* level in adipocytes. The proteomics that missed ALK7 also missed three of the seven type I receptors of its family, which fits a receptor class present at low copy number. Nothing is known about how fast ALK7 is internalized or whether it returns to the surface. If ALK7 carries too little siRNA into fat cells, its selectivity would not make it useful."
+  },
+  {
+   "heading": "Pancreatic islets and several hormone-producing cells reachable from the blood also carry ALK7, by protein or by RNA.",
+   "body": "Deep proteomics found ALK7 protein only in pancreatic islets, whose beta cells express it [15]. Adipocytes carry just 3.1 to 7.4 times more *ACVR1C* RNA than islet cells, adrenal medulla, Leydig cells, and pituitary somatotrophs, as well as single clusters of dendritic cells, plasma cells, and vascular smooth muscle. The body-wide lead over the next cluster is 2.2-fold. A payload meant to silence a fat gene could therefore also act in beta cells or endocrine cells, where it may do harm. Such uptake would not stop ALK7 from serving as an address, but it would limit which payloads are safe to send."
+  },
+  {
+   "heading": "Binding ALK7 changes fat biology by itself, and obesity lowers ALK7 in the people who would be treated.",
+   "body": "A neutralizing antibody to ALK7 reduced fat mass in obese mice, raised lipolysis, and temporarily increased liver triglycerides [6]. An ALK7-directed carrier would therefore not be inert, since each dose of cargo might also block the receptor and add the target's own effects to the drug's. Carlsson and colleagues also found ALK7 expression reduced in obesity [4], so the patients most likely to receive fat-directed drugs may display less of it. Both points limit how useful ALK7 would be, but neither refutes its selectivity by RNA."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Validate antibodies and stain tissues",
+    "plan": "Validate two anti-ALK7 antibodies by ALK7 knockdown in cultured human adipocytes, then stain human subcutaneous and visceral fat beside islets, adrenal medulla, testis, and pituitary, the sites with the most *ACVR1C* RNA outside fat. Score membrane staining in each cell type, with the insulin receptor stained on the same sections as a reference.",
+    "outcomes": "Membrane ALK7 on adipocytes clearly above that on islet and other cells would justify measuring it on live cells. Similar staining in fat and islets would make islets the main site to watch. No specific staining with validated antibodies would point to mass spectrometry of isolated adipocytes before any further work."
+   },
+   {
+    "title": "Measure surface ALK7 and antibody uptake",
+    "plan": "In primary human subcutaneous and visceral adipocytes, with human islet cells as the main comparator, measure surface ALK7 by flow cytometry with a knockdown-validated antibody and follow uptake of a fluorescent anti-ALK7 antibody against an isotype control. In obese mice, compare the biodistribution of a radiolabeled anti-ALK7 antibody with that of an isotype control.",
+    "outcomes": "Surface ALK7 at 10% or more of the insulin receptor's level, uptake at least twice the isotype control, and less ALK7 per islet cell than per adipocyte would make ALK7 a usable address. Surface protein without uptake would point to binders built to trigger internalization. Equal islet levels, or adipocyte levels below that 10% mark, would count against the route."
+   },
+   {
+    "title": "Carry an siRNA into fat",
+    "plan": "Conjugate a non-blocking anti-ALK7 binder to an siRNA against an adipocyte gene and dose obese mice beside the free siRNA and an isotype conjugate. Measure silencing in subcutaneous and visceral fat, liver, muscle, islets, and adrenal glands, with insulin secretion and fat mass, and confirm that the lead binder recognizes primate adipocytes and islets.",
+    "outcomes": "Silencing in fat several times that of the free siRNA, with little in liver or islets, would make ALK7 a working address for drugs that act inside fat cells. Silencing in fat that comes with islet or adrenal effects would point to tuning affinity and dose, and no gain over the free siRNA would leave ALK7 a drug target rather than a delivery route."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Is it a problem that a binder of ALK7 might also block it?",
+   "a": "For obesity it may be an advantage. A neutralizing antibody against ALK7 increased lipolysis and reduced fat mass in obese mice, with a temporary rise in liver triglycerides [6], and carriers of predicted damaging *ACVR1C* variants had a 54% lower risk of type 2 diabetes [7]. For payloads meant for other purposes, such as anti-inflammatory drugs for fat, a binder that leaves signaling intact would be needed, and the two kinds could be compared in the experiment above."
+  },
+  {
+   "q": "Which other cells would an ALK7-directed drug reach?",
+   "a": "Neurons, the cells with the most *ACVR1C* RNA outside fat, sit behind the blood-brain barrier, and the mouse antibody did not accumulate appreciably in the hypothalamus [6]. Pancreatic islets, the adrenal medulla, Leydig cells, and the anterior pituitary are reachable from the blood. Islet cells also carry ALK7 protein (Fig. 2F). Single HPA clusters of dendritic cells (76.0 nCPM), vascular smooth muscle (71.3), and plasma cells (68.1) exceed islets (59.5) in RNA, so these blood-reachable cells would need checking too. Choosing a payload that acts only in adipocytes, for example an siRNA against a gene that islets do not express, would limit the consequences of uptake there."
+  },
+  {
+   "q": "Would another body-wide reference agree?",
+   "a": "The body-wide rank comes from one reference that samples 36 tissues, so a cell type it lacks could outrank adipocytes. Repeating the ranking in an independent single-nucleus collection that includes fat, brain, pituitary, adrenal gland, and pancreas would test this. Targeted mass spectrometry of human fat for ALK7 peptides would fill the gap in the proteomics panel."
+  }
+ ],
+ "prior_art": "ALK7 has long been known to be adipose-specific. Carlsson and colleagues found its expression specific to adipose tissue [4], Song and colleagues called *ACVR1C* adipose- and adipocyte-specific [5], and Ahn and colleagues list it among adipose-specific genes [16]. ALK7 is also a published drug target in obesity: a neutralizing antibody reduced adiposity in mice and accumulated in white fat but not in liver or hypothalamus [6], human loss-of-function variants are linked to less abdominal fat [7], and an siRNA against it is in clinical testing [8][9]. The single-cell values used here are public in the Human Protein Atlas [10] and the data of Emont and colleagues [14], and earlier work proposed ASC-1, PAT2, and P2RX5 as adipocyte surface markers for targeting [3]. No study we know of has ranked *ACVR1C* against all surface genes across the body's cell types or proposed ALK7 as a receptor for delivering a payload into adipocytes. The ranking, its controls, and the delivery proposal are new.",
+ "data": [
+  {
+   "name": "Human Protein Atlas v26",
+   "detail": "Single-cell type clusters (1,214 clusters from 36 tissues), normal tissue immunohistochemistry, mass-spectrometry tissue proteome, and Deep Visual Proteomics downloads.",
+   "links": [
+    {
+     "label": "v26.proteinatlas.org",
+     "url": "https://v26.proteinatlas.org/about/download"
+    }
+   ]
+  },
+  {
+   "name": "Emont et al. 2022 (GEO GSE176171)",
+   "detail": "Human white adipose single-nucleus counts (137,684 nuclei, 24 samples) and cell metadata.",
+   "links": [
+    {
+     "label": "GSE176171",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176171"
+    }
+   ]
+  },
+  {
+   "name": "UniProtKB/Swiss-Prot, release 2026_04",
+   "detail": "Reviewed human entries (20,429) with subcellular location, topology, lipidation, and signal peptide annotations.",
+   "links": [
+    {
+     "label": "uniprot.org",
+     "url": "https://www.uniprot.org/"
+    }
+   ]
+  },
+  {
+   "name": "SURFY in silico surfaceome",
+   "detail": "Predicted human surface proteins (Bausch-Fluck et al. 2018), table S3.",
+   "links": [
+    {
+     "label": "wollscheidlab.org/SURFY",
+     "url": "https://wollscheidlab.org/SURFY/"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Nair et al. 2014, Journal of the American Chemical Society. “Multivalent N-acetylgalactosamine-conjugated siRNA localizes in hepatocytes and elicits robust RNAi-mediated gene silencing.”",
+   "url": "https://doi.org/10.1021/ja505986a"
+  },
+  {
+   "n": 2,
+   "text": "Onogi, Khalil, and Ussar 2020, Biochemical Journal. “Identification and characterization of adipose surface epitopes.”",
+   "url": "https://doi.org/10.1042/BCJ20190462"
+  },
+  {
+   "n": 3,
+   "text": "Ussar et al. 2014, Science Translational Medicine. “ASC-1, PAT2, and P2RX5 are cell surface markers for white, beige, and brown adipocytes.”",
+   "url": "https://doi.org/10.1126/scitranslmed.3008490"
+  },
+  {
+   "n": 4,
+   "text": "Carlsson et al. 2009, Biochemical and Biophysical Research Communications. “ALK7 expression is specific for adipose tissue, reduced in obesity and correlates to factors implicated in metabolic disease.”",
+   "url": "https://doi.org/10.1016/j.bbrc.2009.03.014"
+  },
+  {
+   "n": 5,
+   "text": "Song et al. 2013, PLoS One. “Identification of novel tissue-specific genes by analysis of microarray databases: a human and mouse model.”",
+   "url": "https://doi.org/10.1371/journal.pone.0064483"
+  },
+  {
+   "n": 6,
+   "text": "Zhao et al. 2023, JCI Insight. “Targeting activin receptor-like kinase 7 ameliorates adiposity and associated metabolic disorders.”",
+   "url": "https://doi.org/10.1172/jci.insight.161229"
+  },
+  {
+   "n": 7,
+   "text": "Emdin et al. 2019, Diabetes. “DNA sequence variation in ACVR1C encoding the activin receptor-like kinase 7 influences body fat distribution and protects against type 2 diabetes.”",
+   "url": "https://doi.org/10.2337/db18-0857"
+  },
+  {
+   "n": 8,
+   "text": "ClinicalTrials.gov NCT06937203. “A first-in-human study of ARO-ALK7 in adults with obesity with and without type 2 diabetes mellitus.” Registry record accessed 25 December 2026.",
+   "url": "https://clinicaltrials.gov/study/NCT06937203"
+  },
+  {
+   "n": 9,
+   "text": "Anand et al. 2025, Journal of Medicinal Chemistry. “Metabolic stability and targeted delivery of oligonucleotides: advancing RNA therapeutics beyond the liver.”",
+   "url": "https://doi.org/10.1021/acs.jmedchem.4c02528"
+  },
+  {
+   "n": 10,
+   "text": "Karlsson et al. 2021, Science Advances. “A single-cell type transcriptomics map of human tissues.”",
+   "url": "https://doi.org/10.1126/sciadv.abh2169"
+  },
+  {
+   "n": 11,
+   "text": "Bausch-Fluck et al. 2018, Proceedings of the National Academy of Sciences. “The in silico human surfaceome.”",
+   "url": "https://doi.org/10.1073/pnas.1808790115"
+  },
+  {
+   "n": 12,
+   "text": "The UniProt Consortium 2025, Nucleic Acids Research. “UniProt: the Universal Protein Knowledgebase in 2025.”",
+   "url": "https://doi.org/10.1093/nar/gkae1010"
+  },
+  {
+   "n": 13,
+   "text": "Duan et al. 2018, Biochemistry. “Membrane topology of trafficking regulator of GLUT4 1 (TRARG1).”",
+   "url": "https://doi.org/10.1021/acs.biochem.8b00361"
+  },
+  {
+   "n": 14,
+   "text": "Emont et al. 2022, Nature. “A single-cell atlas of human and mouse white adipose tissue.”",
+   "url": "https://doi.org/10.1038/s41586-022-04518-2"
+  },
+  {
+   "n": 15,
+   "text": "Ibáñez 2022, FEBS Journal. “Regulation of metabolic homeostasis by the TGF-β superfamily receptor ALK7.”",
+   "url": "https://doi.org/10.1111/febs.16090"
+  },
+  {
+   "n": 16,
+   "text": "Ahn, Wu, and Lee 2019, Scientific Reports. “Integrative analysis revealing human adipose-specific genes and consolidating obesity loci.”",
+   "url": "https://doi.org/10.1038/s41598-019-39582-8"
+  }
+ ],
+ "sketch": "sketches/alk7-adipocyte-address.svg"
+}

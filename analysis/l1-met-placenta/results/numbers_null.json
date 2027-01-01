@@ -1,0 +1,168 @@
+{
+ "J1_tcga_samples_any_read": 1891,
+ "J1_gtex_samples_any_read": 153,
+ "tcga_range": [
+  473,
+  7564
+ ],
+ "gtex_max_samples": 306,
+ "tcga_in_range": 351026,
+ "matched_any_annotation": 11431,
+ "matched_unannotated": 9007,
+ "null_chromosomes": [
+  "chr1",
+  "chr10",
+  "chr11",
+  "chr12",
+  "chr13",
+  "chr14",
+  "chr15",
+  "chr16",
+  "chr17",
+  "chr18",
+  "chr19",
+  "chr2",
+  "chr20"
+ ],
+ "scored_any_annotation": 6328,
+ "scored_unannotated": 4989,
+ "J1_class": [
+  "L1 antisense 5' UTR",
+  "L1PA2"
+ ],
+ "n_placenta_tissue_runs": 730,
+ "J1_plac_prev_pct": 20.5,
+ "null_unannotated": {
+  "n": 4989,
+  "J1_percentile": 99.74,
+  "n_ge_J1": 13,
+  "median_prev_pct": 0.0,
+  "frac_present_5pct": 0.0194,
+  "n_present_5pct": 97
+ },
+ "class_unannotated": {
+  "L1 antisense 5' UTR": {
+   "n": 85,
+   "n_present": 10,
+   "frac_present": 0.1176,
+   "median_prev_pct": 0.14,
+   "mean_prev_pct": 1.44
+  },
+  "LTR/ERV": {
+   "n": 281,
+   "n_present": 5,
+   "frac_present": 0.0178,
+   "median_prev_pct": 0.0,
+   "mean_prev_pct": 0.54
+  },
+  "no TE": {
+   "n": 4055,
+   "n_present": 59,
+   "frac_present": 0.0145,
+   "median_prev_pct": 0.0,
+   "mean_prev_pct": 0.37
+  },
+  "other L1": {
+   "n": 155,
+   "n_present": 6,
+   "frac_present": 0.0387,
+   "median_prev_pct": 0.14,
+   "mean_prev_pct": 0.74
+  },
+  "other TE": {
+   "n": 413,
+   "n_present": 17,
+   "frac_present": 0.0412,
+   "median_prev_pct": 0.0,
+   "mean_prev_pct": 0.75
+  }
+ },
+ "test_unannotated_L1_antisense_vs_noTE": {
+  "odds_ratio": 9.03,
+  "fisher_p": 9.86e-07,
+  "mannwhitney_p": 5.83e-09
+ },
+ "test_unannotated_any_TE_vs_noTE": {
+  "odds_ratio": 2.87,
+  "fisher_p": 2.11e-06,
+  "mannwhitney_p": 1.64e-09
+ },
+ "test_unannotated_LTR_vs_noTE": {
+  "odds_ratio": 1.23,
+  "fisher_p": 0.606,
+  "mannwhitney_p": 0.00127
+ },
+ "null_any": {
+  "n": 6328,
+  "J1_percentile": 99.42,
+  "n_ge_J1": 37,
+  "median_prev_pct": 0.0,
+  "frac_present_5pct": 0.0335,
+  "n_present_5pct": 212
+ },
+ "class_any": {
+  "L1 antisense 5' UTR": {
+   "n": 136,
+   "n_present": 17,
+   "frac_present": 0.125,
+   "median_prev_pct": 0.14,
+   "mean_prev_pct": 1.84
+  },
+  "LTR/ERV": {
+   "n": 433,
+   "n_present": 14,
+   "frac_present": 0.0323,
+   "median_prev_pct": 0.0,
+   "mean_prev_pct": 0.76
+  },
+  "no TE": {
+   "n": 5038,
+   "n_present": 146,
+   "frac_present": 0.029,
+   "median_prev_pct": 0.0,
+   "mean_prev_pct": 0.68
+  },
+  "other L1": {
+   "n": 196,
+   "n_present": 9,
+   "frac_present": 0.0459,
+   "median_prev_pct": 0.14,
+   "mean_prev_pct": 0.89
+  },
+  "other TE": {
+   "n": 525,
+   "n_present": 26,
+   "frac_present": 0.0495,
+   "median_prev_pct": 0.0,
+   "mean_prev_pct": 0.98
+  }
+ },
+ "test_any_L1_antisense_vs_noTE": {
+  "odds_ratio": 4.79,
+  "fisher_p": 9.26e-07,
+  "mannwhitney_p": 7.98e-14
+ },
+ "test_any_any_TE_vs_noTE": {
+  "odds_ratio": 1.81,
+  "fisher_p": 0.000174,
+  "mannwhitney_p": 6.59e-12
+ },
+ "test_any_LTR_vs_noTE": {
+  "odds_ratio": 1.12,
+  "fisher_p": 0.656,
+  "mannwhitney_p": 2.19e-05
+ },
+ "s300": {
+  "n": 300,
+  "median_tcga_prev2_pct": 2.42,
+  "median_gtex_pos2_nonK562": 27.0,
+  "J1_percentile_plac": 99.67,
+  "n_ge_J1": 1,
+  "n_present_5pct": 5
+ },
+ "s300_strict_gtex_le5": {
+  "n": 54,
+  "n_present_5pct": 0,
+  "n_ge_J1": 0
+ }
+}

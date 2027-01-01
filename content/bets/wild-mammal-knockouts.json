@@ -1,0 +1,841 @@
+{
+  "slug": "wild-mammal-knockouts",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Comparative genomics",
+  "modality": "Drug targets",
+  "topics": [
+    "Gene loss",
+    "Species differences",
+    "Target safety"
+  ],
+  "title": "Bat, rhino, camelid, canid, seal, orangutan, and spiny-mouse lineages may be natural knockouts of drug targets",
+  "short": "Wild mammal knockouts",
+  "card": "Genomes suggest lineages of bats, rhinos, camelids, canids, seals, orangutans, and spiny mice lack genes in drug pathways for clotting, cholesterol, diabetes, inflammation, preeclampsia, and fibrosis. They may preview lifelong inhibition.",
+  "significance": "Several mammal lineages may have lived for many generations without working genes for proteins that drugs block or might block, or for their partners. Among them are factor XI in bats, the ezetimibe target NPC1L1 in rhinoceroses, the diabetes target MAP3K15 in camelids, the preeclampsia target HTRA4 in orangutans, and CXCL11, a ligand of the drug target CXCR3, in canids. Target safety is usually judged from human carriers, most of whom keep one working copy, and from short-lived knockout mice. These lineages are breeding populations that tolerate lifelong loss, a test no animal study or short trial can run. Since dogs are standard safety-test animals, dog studies may also miss effects that run through CXCL11. Tolerating a loss informs safety but does not show that blocking a target helps.",
+  "summary": "We propose that lineages of bats, rhinoceroses, camelids, canids, true seals, orangutans, and spiny mice carry shared stops, frameshifts, or deletions in fourteen genes for proteins that drugs block or might block, or that act in the same pathways. These animals may therefore be lifelong natural knockouts of human drug targets. Factor XI (*F11*), the target of a new class of anticoagulants, may have been lost at least three separate times in bats, and the rousette fruit bats may have lost *ANGPTL3*, the target of the lipid-lowering antibody evinacumab. Several leaf-nosed bat lineages may carry a stop in *APOC3* at the codon of the protective human R19X allele, and all camelids share a stop near the end of the gene that removes the last 17 residues of apoC-III and may leave a weakened protein. Every rhinoceros genome examined carries the same stops in *NPC1L1*, the target of ezetimibe, and every true-seal genome examined carries the same frameshift in *ABCG8*. This gene is broken in the human disease sitosterolemia, and its transporter exports the sterols that NPC1L1 takes up. Every camelid genome carries the same stops in *MAP3K15*, a proposed diabetes target. Free-tailed bats may lack *NLRP3*, the inflammasome sensor blocked by anti-inflammatory drugs in clinical trials, and bats across ten families may lack *ALKAL1*, the gene for augmentor-β, a ligand of the ALK and LTK receptors. Dogs and all other canids examined share a stop in *CXCL11*, the ligand that binds the drug target CXCR3 most tightly. Orangutans lost *HTRA4*, the gene for a placental protease proposed as a preeclampsia target, in one of at least five separate losses in mammals. Spiny mice, the best-known mammalian model of scar-free repair, may lack working copies of *UBD* (FAT10), *FOLR2* (folate receptor β), and *TNNI3K*, genes whose deletion in laboratory mice lessens fibrosis or favors heart muscle cell division.\n\nNatural losses of human disease-associated genes in other mammals can show how a body copes without a protein [1]. The safety of losing a drug target is otherwise judged from human carriers of loss-of-function variants, most of whom keep one working copy, and from knockout mice, which live short lives in laboratories. Each lineage here instead includes wild populations that have lived and reproduced without the protein over many generations, a record of lifelong loss that no animal study or drug trial can provide. Such a record tests whether a mammal can live without the protein, and so informs the safety of blocking it. It cannot show that blocking the protein would treat a disease, and for some targets the animals point the other way. Llamas and alpacas, for example, are markedly insulin resistant [2] even though people who carry broken *MAP3K15* copies are protected against diabetes [3]. One loss also matters for how drugs are tested. Dogs are among the animals most often used in drug safety studies [4], and an animal that lacks CXCL11 cannot show the effects that drugs aimed at its receptor exert through this ligand.\n\nThe losses were called and checked in similar ways for all fourteen genes (Fig. 1). TOGA projects human genes onto other mammal genomes through whole-genome alignments and classifies each projection as intact, partially intact, uncertain loss, lost, or missing from the inactivating mutations it finds [5]. Its public tables for 681 mammal genome assemblies supplied the gene-loss calls (Fig. 1B), which were not counted for *CXCL11*. Inactivating mutations shared by several species of a lineage, such as the same premature stop codon, frameshift, or deletion, place a loss in the lineage's common ancestor, and when they recur at one site in separately assembled genomes they are unlikely to be assembly errors. Each loss was then checked by aligning proteins, exons, or gene regions directly to genome assemblies with miniprot [6], minimap2, or BLAST [7], at the gene's conserved position between its neighbors and in assemblies that include animals TOGA did not use. Paralogs, neighboring genes, and close relatives that keep the gene served as controls, and for every loss at least one close relative or paralog is intact. Two losses are also supported by RNA, a third by an exploratory RNA comparison, one by contigs assembled from single sequencing runs [8], and one by variant calls in 1,987 dogs, wolves, and coyotes [9]. The fourteen analyses are shown in Figs. 2 to 15, grouped as below. The family-wide interpretation of the *NLRP3* calls, part of the *TNNI3K* comparison, and the seal liver RNA comparison are exploratory.\n\nSix losses involve clotting and blood lipids. People with severe inherited factor XI deficiency have fewer ischemic strokes [10] and deep-vein thromboses [11] and bleed relatively little, which made the protein the target of new anticoagulants [12]. TOGA calls *F11* lost in 43 of 64 bat assemblies from eight families and in none of the 10 leaf-nosed bat assemblies. Four inactivating mutations are each shared within one lineage, and on the bat family tree the calls require at least 3 separate losses (Fig. 2). In nine independent assemblies from four families, no intact gene lies beside its neighbor *KLKB1*. The rousettine fruit bats share an *ANGPTL3* frameshift at codon 233 and a stop in its partner gene *ANGPTL8*, and an independently built Egyptian fruit bat genome [13] keeps only 25.2% of *ANGPTL3*, broken by frameshifts and stops, inside its full-length host gene (Fig. 3). People with two broken copies of *ANGPTL3* have low blood lipids with no evident harm [14, 15]. *APOC3* codon 19 is a stop codon in five leaf-nosed bat genera in TOGA and in all 5 leaf-nosed bats whose first exon could be read directly, including the vampire bat. The same change creates the protective human R19X allele [16], although a nearby splice donor could bypass the stop in some lineages (Fig. 4). All 11 camelid assemblies in TOGA, from all seven living camelid species, carry a different *APOC3* stop, at codon 83 in the last coding exon, as do six recent camelid assemblies. Liver RNA from two Bactrian camels carries only the stop allele (Fig. 5). That stop removes the last 17 residues of apoC-III, part of its lipid-binding region, but leaves tryptophan 42, the residue that mutagenesis found most important for lipid binding [17], so camels probably make a short protein of untested activity rather than none.\n\nThe last two of the six involve sterol transport. NPC1L1 takes up dietary cholesterol and plant sterols in the gut, and people with inactivating *NPC1L1* variants have lower LDL cholesterol and less coronary heart disease [18]. All 7 rhinoceros assemblies in TOGA share two stops and a frameshift in *NPC1L1*, four further rhino assemblies carry both stops, and horses and tapirs keep the gene (Fig. 6). ABCG8 pairs with ABCG5 to pump cholesterol and plant sterols out of liver cells into bile and out of gut cells back into the gut [19], and people with two broken copies of either gene develop sitosterolemia, with plant sterol accumulation, high cholesterol, and early coronary disease [20]. *ABCG8* is thus a disease gene in the pathway of a drug target rather than a drug target itself. All 16 true-seal assemblies examined, from 15 species and subspecies in five tribes, share one net four-base deletion in exon 4 of *ABCG8* that walrus, eared seals, and other carnivores lack. Contigs assembled from single sequencing runs of six true seals carry it [8], and in an exploratory comparison three true-seal livers contain almost no *ABCG8* RNA (Fig. 7). True seals eat animal prey with little plant sterol, which may have made the exporter dispensable, although walrus and eared seals eat similar prey and keep the gene.\n\nFour losses involve metabolism, inflammation, and growth signaling. TOGA calls *MAP3K15* lost in all 11 camelid assemblies, each carrying the same ten inactivating mutations. Direct alignment to six camelid assemblies, three from animals TOGA did not use, finds all six shared stops, while the paralog *MAP3K5* and the pig gene are intact (Fig. 8). *NLRP3* is called lost in all 3 free-tailed bat assemblies and in only 1 of the 61 other bat assemblies, and a second *Tadarida* genome from another animal carries 7 frameshifts and 5 stops (Fig. 9). NLRP3 inhibitors are in clinical trials, although genetically lower NLRP3 activity goes with higher coronary risk in people [21, 22], so the bats can show only whether losing it is tolerated. *ALKAL1* is lost or uncertain in all 34 bat species of a high-quality set of 333 placental species, compared with 3 of 299 other species, and among 19,464 genes no other loss is as specific to bats (Fig. 10). Augmentor-β activates LTK at far lower concentrations than ALK [23], and antibodies that block the augmentors were claimed in a patent application [24]. Every bat has also lost *LTK*, but most mammals that lost *LTK* kept *ALKAL1*.\n\nThe fourth, in canids, matters for how drugs are tested. CXCL9, CXCL10, and CXCL11 steer activated T cells through the receptor CXCR3, and CXCL11 binds it with the highest affinity and potency of the three [25]. *CXCL11* codon 41, a lysine codon in cat and human, is a stop codon in all 20 readable assemblies of 12 canid species in 9 genera, from the gray fox, on the oldest surviving canid branch [26], to the maned wolf and bush dog. None of 20 species from the eight other families of dog-like carnivores carries it (Fig. 11). No variant of any kind lies within 30 bases of the stop in 1,987 dogs, wolves, and coyotes [9]. Stimulated dog macrophages [27] transcribe the gene, and of 432 reads across codon 41, 378 run through the stop and the other 54 splice from a donor it creates, none restoring the reading frame. Dogs are among the animals most often used in safety studies of small-molecule drugs [4], and one experimental CXCR3 blocker inhibits G-protein signaling driven by CXCL11 with 12-fold selectivity over signaling driven by CXCL10 [28]. If canids make no CXCL11, dog studies of CXCR3-directed drugs cannot show the part of a drug's effect that acts through the missing ligand, although blockers that act whichever ligand is bound should work in dogs much as in people. Canine *CXCL11* RNA, reported as a marker of macrophage activation [29], would then measure a transcript without its protein.\n\nOne loss involves pregnancy. *HTRA4* encodes a protease made almost only by the human placenta, at 62.7 nTPM, compared with 6.5 in the next tissue [30]. HtrA4 in maternal blood is raised in early-onset preeclampsia [31], and because high levels harm the cells lining blood vessels [32], circulating HtrA4 has been proposed as a therapeutic target [33]. TOGA calls the gene lost or uncertain in all 38 cetacean species, 11 of 13 pinniped species, the dugong and the manatee, the Asian elephant and the African savanna elephant, and all six orangutan assemblies. Lesions shared within each clade point to at least five separate losses, counting sirenians and elephants, which share no lesion, separately. A single loss in their common ancestor would make four. Each of the three changes found in two clades occurs in only one species of at least one of them (Fig. 12). Both telomere-to-telomere orangutan genomes [34] carry the same three premature stops, while human, chimpanzee, and gorilla align intact. A great ape without HTRA4 supports the idea that neutralizing circulating HtrA4 is tolerable. It does not show that doing so helps preeclampsia, and cell studies find HTRA4 necessary for human trophoblast differentiation [35].\n\nThree losses involve regeneration. Spiny mice (*Acomys*) regrow skin and ear tissue after injuries that scar laboratory mice [36, 37], restore kidney function after severe injury without fibrosis [38], and recover heart function better than laboratory mice after an induced heart attack [39, 40]. None of the six sequenced species appears to carry a working copy of three genes tied to fibrosis or heart repair. Four share the same 1,422-base deletion, which removes codons 8 to 162 of *Ubd*, the gene for FAT10, and the other two carry broken remnants (Fig. 13). Mice lacking FAT10 developed less kidney fibrosis after ureteral obstruction [41]. All six carry frameshifts at the same two positions of *FOLR2*, the gene for FRβ, which marks macrophages that promote liver and kidney fibrosis [42, 43] (Fig. 14). The best alignments of the 834-residue mouse TNNI3K need 2 to 5 frameshifts in every spiny mouse, while murine controls align uninterrupted (Fig. 15). Deleting *Tnni3k* in laboratory mice enlarges the share of heart muscle cells able to divide [44]. If these losses hold, every comparison of injured spiny and laboratory mice already compares animals with and without the three genes, although no loss has been tested as a cause of repair.\n\nIf the losses hold, whole lineages live without these proteins. This says more about the safety of blocking them than about whether blocking them helps. Some of the animals may also have had little use for the lost protein. Rhinos eat grasses and browse, which supply almost no cholesterol; true seals eat prey with little plant sterol; and bat immune cells already activate NLRP3 only weakly [45]. The camelid apoC-III may keep part of its function. Laboratory mice of the C57BL/6 strain also lack CXCL11, yet mice with the gene repaired looked largely like them at rest and in two viral infections [46]. Several of the genes are also lost in species without the trait in question. TOGA calls *UBD* lost in cats and dogs, and chronic kidney disease is common in cats [47]. *FOLR2* is lost in rodents not known to regenerate, and *TNNI3K* in 19 rodent species other than spiny mice and gerbils. Every case rests on genome sequence, with RNA for three, and no lineage has yet had the missing protein measured. Measuring each protein, and the pathway it controls, in these animals beside close relatives that keep the gene would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Table-like overview of fourteen gene losses grouped into clotting and lipids, metabolism and inflammation, pregnancy, and regeneration, listing for each gene the lineage that lost it and the drug, target, or pathway it relates to, with bars of the share of TOGA assemblies called lost, dots for shared stops, frameshifts, and deletions, the number of directly aligned genomes with a broken copy, and the number of separate losses.",
+      "caption": "Fourteen genes for current or proposed drug targets, or for proteins in their pathways, appear to be lost or truncated in lineages of mammals, each supported by shared lesions and direct alignments. (A) The gene (with its protein where the names differ), the lineage that lost it, and the drug, drug class, proposed target, or pathway it relates to, grouped as on this page. (B) Bars show the share of the lineage's TOGA assemblies called lost or uncertain loss (species, one assembly each, for *ALKAL1* and *ABCG8*; not counted for *CXCL11*); for *F11*, the five bat families with shared lesions (fruit, horseshoe, roundleaf, vesper, and free-tailed bats), and for *HTRA4*, the six orangutan assemblies. Filled dots mark kinds of inactivating lesion shared by two or more species or assemblies of the lineage and used as evidence; deletions include deleted exons and missing parts of the gene, and the four-base deletions in *ABCG8* and *CXCL11* count as frameshifts. Broken in direct alignments gives the lineage genomes in which a direct alignment finds no intact copy, of those examined (for *F11*, nine independent assemblies from four bat families; for *APOC3*, leaf-nosed bats whose codon 19 reads as a stop and camelid assemblies with the codon-83 stop; for *ABCG8*, true-seal assemblies with the four-base deletion; for *CXCL11*, readable canid assemblies with the codon-41 stop; for *HTRA4*, the two telomere-to-telomere orangutan genomes). Separate losses is the minimum number each analysis supports. For *F11* it rises to 8 if uncertain calls are accepted, for *NLRP3* one family-wide loss is plausible but not shown, for *ALKAL1* the number is unresolved, and the five *HTRA4* losses are in whales, pinnipeds, sirenians, elephants, and orangutans, counting sirenians and elephants, which share no lesion, separately. The camelid *APOC3* stop removes only the last 17 residues of apoC-III.",
+      "after": 3
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: a family-level bat tree with, for each family, the share of TOGA assemblies with F11 called lost, the most widely shared F11 mutation and its carriers, and the share with KLKB1 kept; bars of leaf-nosed bat FXI alignment coverage beside KLKB1 in nine independent assemblies from loss families and seven leaf-nosed bat assemblies; and a matrix of three uncertain calls with the minimum number of separate losses under each combination.",
+      "caption": "Bats from eight families carry *F11* loss calls with lineage-wide mutations, independent assemblies confirm the losses, and leaf-nosed bats keep an intact gene. (A) Bat families on a family-level tree (sheath-tailed bats as the sister group of vesper bats and their relatives [48]; bent-winged bats as the sister group of vesper bats [49]), with the share of TOGA assemblies whose *F11* is called lost (L), the most widely shared inactivating mutation and its carriers (codons numbered on the 625-residue human FXI precursor), and the share whose *KLKB1* is called intact or partially intact (I or PI). For *F11* and the mutations, magenta marks all assemblies of a family, light magenta some, and gray none; for *KLKB1*, blue marks all assemblies and gray fewer. The ghost-faced and mustached bats (*Mormoops* and *Pteronotus*, one assembly each) belong to one family and are shown separately because their calls differ. Sheath-tailed bats have no TOGA assembly. (B) Coverage of the *Phyllostomus discolor* FXI protein by its best alignment within 30 kb of *KLKB1* in 16 assemblies, nine independent assemblies from the loss lineages and seven leaf-nosed bat controls (the *Sturnira hondurensis* control is a later version of a TOGA assembly), with the number of frameshifts (FS) and stop codons; × marks assemblies with no FXI alignment. The *Ia io* assembly has a gap within 50 kb of *KLKB1*. The *Trachops cirrhosus* gene is intact with the bat query and has 2 stops with the human query. (C) Minimum number of separate losses on the tree in A, assuming a lost gene is not regained, under each combination of three uncertain calls: losses called from one assembly each (bumblebee, ghost-faced, and bulldog bats), the sheath-tailed bat remnant in B, and TOGA's intact call in *Miniopterus natalensis*. Filled circles mark calls that are accepted.",
+      "after": 4
+    },
+    {
+      "src": "fig3.png",
+      "alt": "Three-panel figure: a table of TOGA calls for ANGPTL3, DOCK7, and ANGPTL8 in 13 fruit bat assemblies, with dots marking carriers of four ANGPTL3 mutations and one ANGPTL8 stop shared by the rousettine bats; bars of human ANGPTL3 aligned inside DOCK7 in five assemblies, short remnants in three rousette assemblies and full length in two other fruit bats, with DOCK7 coverage and the best RefSeq match; and a grid of ANGPTL1 to ANGPTL8 models in three RefSeq annotations with ANGPTL3 missing from both Egyptian fruit bat annotations.",
+      "caption": "Rousettine fruit bats share *ANGPTL3*-breaking mutations, an independent Egyptian fruit bat genome keeps only a remnant of the gene inside an intact *DOCK7*, and neither Egyptian fruit bat annotation has an ANGPTL3 model. (A) TOGA calls for *ANGPTL3*, its host gene *DOCK7*, and *ANGPTL8* in the 13 fruit bat assemblies (L lost, UL uncertain loss, I intact, PI partially intact), and carriers (filled dots) of the four *ANGPTL3* mutations and the *ANGPTL8* stop shared among rousettine bats. Codons are numbered on the human proteins (460 and 198 residues). (B) Human ANGPTL3 residues covered by its best alignment inside *DOCK7* in five assemblies (magenta, remnant; blue, intact), with the number of frameshifts (FS) and stops; triangles mark the four TOGA mutations. Raegyp2.0 is an Egyptian fruit bat genome built independently of the TOGA assembly (mRouAeg1); the *Rousettus madagascariensis*, *Pteropus alecto*, and *Eidolon dupreanum* assemblies are those TOGA used. Next to each, the coverage and identity of the human DOCK7 alignment and the RefSeq protein closest to human ANGPTL3 by BLASTP (identity; not annotated, no RefSeq annotation for that assembly). (C) Angiopoietin-like family members with at least one RefSeq model (filled squares) in the two Egyptian fruit bat annotations and the black flying fox annotation.",
+      "after": 4
+    },
+    {
+      "src": "fig4.png",
+      "alt": "Three-panel figure: a schematic of the APOC3 codon-19 junction in which canonical splicing joins C and GA into an arginine codon in other bats and T and GA into a stop codon in leaf-nosed bats, with an in-frame donor 33 nt into the intron; a table of the exon-1 base, donor, spliced codon, downstream donor, and APOA1 status in 13 bat assemblies; and TOGA calls for APOC3 and APOA1 with codon-19 stop carriers in leaf-nosed and mormoopid bats.",
+      "caption": "Several leaf-nosed bat lineages share a stop at the *APOC3* codon homologous to human Arg19, and some lineages carry further lesions or a possible splice rescue. (A) Codon 19 is split by an intron. Its first base ends coding exon 1 (after the codons for Leu-Ala-Ser-Ala in other bats and Leu-Ala-Ser-Val in leaf-nosed bats), and canonical splicing joins it to the first two bases of exon 2, making CGA (arginine) in other bats and TGA (stop) in leaf-nosed bats. A donor 33 nt into the intron, in frame, would add 11 codons and a new junction codon without a stop. (B) Codon 19 read from 13 assemblies: the last base of coding exon 1, the first two bases of the intron (canonical donor GT), the codon made by canonical splicing, and whether a GT donor lies 33 nt into the intron; the *APOA1* column shows whether the neighboring gene aligns intact. Where the first coding exon was not found, the box notes whether the model has a stop at the codon of the tryptophan conserved as human Trp85. (C) TOGA calls for *APOC3* and *APOA1* in the 10 leaf-nosed bat and 2 mormoopid assemblies, two of them of *Artibeus jamaicensis* and labeled by assembly name (L lost, UL uncertain loss, I intact) and assemblies whose *APOC3* projection carries the CGA to TGA change at codon 19 (filled dots).",
+      "after": 4
+    },
+    {
+      "src": "fig5.png",
+      "alt": "Five-panel figure: a schematic of human and camelid apoC-III showing the camelid stop at codon 83 and a 20-residue gap; bars of TOGA APOC3 calls in which all 11 camelid assemblies are uncertain losses; a table of six camelid assemblies that all carry TAA at the human E83 codon, with the pig carrying GAC; match scores showing that the missing pig stretch is absent from camelid loci; and liver RNA read counts with thousands of stop-allele reads and none for the ancestral codon.",
+      "caption": "Camelids share a stop codon at *APOC3* codon 83, and camel liver expresses only the stop allele. (A) Human apoC-III precursor (99 residues; gray, signal peptide) and the predicted camelid protein, which lacks 20 residues facing human precursor residues 38 to 57 and ends before human glutamate 63 of the mature protein (codon 83). Ticks mark aromatic residues of the human C-terminal half and those the camelid protein keeps. (B) TOGA *APOC3* calls in 681 mammal assemblies by group (number of assemblies at right). (C) Six camelid assemblies and the pig: the codon aligned to human E83, in-frame stops and frameshifts in the alignment of pig apoC-III, and whether human apoA-I aligns at full length with neither. (D) Best local alignment score of the 20 residues that pig apoC-III carries at the end of exon 3 in each region (rows as in C; dots), against the highest score (right end of the gray bar) and 95th percentile (tick) of 200 shuffled versions of the same residues. (E) Reads containing diagnostic 19-mers (log scale) in the first 4 million spots of liver RNA from two Bactrian camels (camel 1, SRR22387671; camel 2, SRR41770498): the stop allele, the ancestral glutamate codons, the exon 3 to exon 4 splice of the shortened exon, and unspliced exon 3.",
+      "after": 4
+    },
+    {
+      "src": "fig6.png",
+      "alt": "Four-panel figure: the two stop codons and one frameshift shared by all rhinoceros assemblies on the NPC1L1 coding sequence; TOGA calls showing NPC1L1 lost in 7 of 7 rhinoceros assemblies, 0 of 11 horse and tapir assemblies, and 4 of 663 other mammal assemblies; a grid showing stop codons at human codons 731 and 1,186 in TOGA rhino assemblies and four further rhino assemblies but sense codons in two tapirs and horse, with NPC1 intact; and lower LDL cholesterol, total cholesterol, and apolipoprotein B in human carriers.",
+      "caption": "Every rhinoceros genome examined carries the same *NPC1L1* stop codons, while tapirs, horse, and the paralog *NPC1* are intact. (A) The two stops and one frameshift found by TOGA, unmasked, in all 7 rhinoceros assemblies, placed on the human coding sequence (transcript ENST00000289547); stop labels give the human residue and the codon change. (B) TOGA gene-level calls of *NPC1L1* across 681 mammal assemblies, by group; numbers at right are assemblies called lost. Intact includes partially intact; missing or other includes missing, partially missing, paralogous projection, and no call. (C) Codon aligned to human codons 731 and 1,186 (magenta, stop codon; green, sense codon) in the 7 TOGA rhino assemblies, grouped by genus, and in four further rhino assemblies, two tapir assemblies, and horse aligned directly with miniprot. At right, frameshifts and in-frame stops in the best alignment of human NPC1L1 at its locus and of human NPC1 at its locus; for the TOGA rows, TOGA's gene-level calls instead (lost, or intact including partially intact; the *Ceratotherium* assembly HLcerSimCot2, of a northern white rhinoceros, is called uncertain loss for *NPC1*). (D) Rare-variant burden associations of *NPC1L1* in UK Biobank exomes (Regeneron analyses, Open Targets Platform 26.12): effect on lipid levels in standard deviation units with 95% intervals, for predicted loss-of-function variants together with predicted deleterious missense variants (3,787 carriers for LDL cholesterol).",
+      "after": 5
+    },
+    {
+      "src": "fig7.png",
+      "alt": "Four-panel figure: an alignment of ABCG8 exon 4 around human codon 163 in which every true seal has a four-base gap that the dog, walrus, and eared seals lack; a list of 24 genome assemblies in which all true seals have a 77-base window and all outgroups 81 bases; stacked bars of TOGA calls for ABCG8 in true seals, eared seals and walrus, and other carnivores, with a codon 163 frameshift only in true seals; and bars of liver RNA reads for ABCG8 and ABCB11 in five pinnipeds, with almost no ABCG8 reads in the three true seals.",
+      "caption": "True seals share one *ABCG8* frameshift and make almost no *ABCG8* RNA in liver. (A) *ABCG8* exon 4 around human codon 163 (shaded), where TOGA places the frameshift, in the dog query, three outgroup pinnipeds (blue), and one true seal from each of five tribes plus the ringed seal (magenta); the four bases absent from every true seal, which fall in codons 161 and 162, are highlighted in the outgroups. (B) Length of the window of human codons 149 to 175 in 24 genome assemblies, grouped by tribe or family; open diamonds mark species whose single-run read contigs span the site and carry the same allele. (C) TOGA calls for *ABCG8* in one assembly per species, with subspecies counted under their species: 8 true seals, 5 eared seals and walruses, and 54 other carnivores; numbers at right are species with a frameshift at codon 163. (D) Exploratory comparison: reads assigned to *ABCG8* (blue, eared seals; magenta, true seals) and to the bile salt exporter *ABCB11* (gray) per 10 million reads in liver RNA of one animal per species (counts above bars); bars at the floor have no *ABCG8* reads.",
+      "after": 5
+    },
+    {
+      "src": "fig8.png",
+      "alt": "Five-panel figure: the six stop codons and four frameshifts shared by all camelid assemblies on the MAP3K15 coding sequence; TOGA calls across mammal groups with camelids the only group lost in every assembly; a grid showing the same six stops in 11 TOGA assemblies and in six camelid assemblies aligned directly, three of them from animals not used by TOGA, but not in pig, with the MAP3K5 paralog intact; identity plots showing each locus matches its own gene; and lower HbA1c and glucose in human carriers.",
+      "caption": "Every camelid genome examined carries the same *MAP3K15* stop codons, while the paralog and the pig gene are intact. (A) The six stops and four frameshifts found by TOGA, unmasked, in all 11 camelid assemblies, placed on the human coding sequence (transcript ENST00000338883); stop labels give the human residue. (B) TOGA gene-level calls of *MAP3K15* across 681 mammal assemblies, by group; numbers at right are assemblies called lost. Intact includes partially intact; missing or other includes missing, partially missing, paralogous projection, and no call. (C) Codon aligned to each shared stop position (magenta, stop codon; green, sense codon) in the 11 TOGA assemblies, grouped by genus, and in six camelid assemblies and pig aligned directly with miniprot; asterisks mark assemblies from animals that TOGA did not use. At right, frameshifts and in-frame stops in the best alignment of human MAP3K15 at its locus and of human MAP3K5 at its locus. (D) Identity of the best alignment of each human protein at the *MAP3K15* and *MAP3K5* loci of the six directly aligned camelid assemblies; each locus matches its own gene best (0.72 to 0.75 against 0.52 to 0.54 at the *MAP3K15* locus). (E) Rare-variant burden associations in UK Biobank exomes (Regeneron analyses, Open Targets Platform 26.12): effect on HbA1c and glucose in standard deviation units with 95% intervals, for predicted loss-of-function variants together with predicted deleterious missense variants (LoF + missense; 7,551 and 6,885 carriers) or alone (LoF only; 3,929 and 3,565 carriers).",
+      "after": 6
+    },
+    {
+      "src": "fig9.png",
+      "alt": "Four-panel figure: TOGA calls showing NLRP3 lost in 3 of 3 free-tailed bat assemblies, 1 of 61 other bat assemblies, and 11 of 617 other mammal assemblies; the stops and frameshifts in the Molossus and Tadarida assemblies and the exon losses in Mops on the human NLRP3 coding sequence; a table of frameshifts and stops showing NLRP3 disrupted in three free-tailed bat assemblies and intact in three other bats, with NLRP12 and ZNF496 intact in all; and lower CRP and neutrophil counts in human carriers.",
+      "caption": "*NLRP3* is disrupted in every free-tailed bat genome examined, while the neighboring and related genes, and *NLRP3* in nearly all other bats, are intact. (A) TOGA gene-level calls of *NLRP3* across 681 mammal assemblies, by group; numbers at right are assemblies called lost. Intact includes partially intact; missing or other includes missing, partially missing, and paralogous projection. (B) Unmasked inactivating mutations listed by TOGA for the human transcript ENST00000391828 in the three free-tailed bat assemblies, with deleted exons and exons TOGA could not find listed under each bar; the outlined frameshift (a 1-base insertion at codon 784) is identical in *Molossus* and *Tadarida*, and the exon 9 deletion is shared by *Mops* and *Tadarida*. (C) Frameshifts and in-frame stops in the best miniprot alignment of human NLRP3, *Myotis myotis* NLRP3 (bat), human NLRP12, and human ZNF496 to each locus, in three free-tailed bat assemblies (above the line) and three bats of other families. (D) Rare-variant burden associations of *NLRP3* (Open Targets Platform 26.12) with CRP in UK Biobank (AstraZeneca analysis) and with CRP and neutrophil count in Genes & Health, with 95% intervals; effects are in each study's units.",
+      "after": 6
+    },
+    {
+      "src": "fig10.png",
+      "alt": "Four panels: a scatter of 19,464 genes by the share of bat and other placental species in which each is lost, with ALKAL1 alone in the top-left corner; stacked bars of gene-loss calls for ALKAL1, ALKAL2, ALK, LTK, ST18, and RB1CC1 in 34 bats; paired bars showing LTK lost in bats, carnivores, ruminants, whales, and camelids but ALKAL1 lost only in bats; and a map of the four ALKAL1 exons found in the gene's conserved slot in 18 raw genome assemblies, intact in human, dog, and pig and absent or broken in bats.",
+      "caption": "*ALKAL1* is lost across bats while *ALKAL2* and *ALK* are kept, and mammals that lost *LTK* elsewhere kept *ALKAL1*. (A) For each of 19,464 genes, the share of 34 bat species and of 299 other placental species in which TOGA calls the gene lost or uncertainly lost, one assembly per species. (B) TOGA calls in the 34 bats for *ALKAL1*, its paralog *ALKAL2*, its receptors *ALK* and *LTK*, and its neighboring genes *ST18* and *RB1CC1*; intact includes partly intact. (C) Share of species with *LTK* and with *ALKAL1* lost or uncertainly lost in selected orders, with even-toed ungulates split into TOGA's subgroups; n, number of species. (D) The *ALKAL1* slot between *ST18* and *RB1CC1* in 18 raw genome assemblies. Boxes are the four coding exons of human *ALKAL1*. An exon is filled when miniprot aligns the full protein in the slot or tblastn finds at least five of its residues there. Triangles mark stop codons in tblastn hits (in *Rousettus*, miniprot aligns the full protein in the slot with one frameshift and no stop, so the two tblastn stops there may be frame artifacts); the columns on the right give the miniprot result in the slot and whether *ALKAL2* aligns intact anywhere in the genome (filled circle) or not (open circle).",
+      "after": 6
+    },
+    {
+      "src": "fig11.png",
+      "alt": "Five-panel figure: a schematic of the CXCL11 coding exons with the codon-41 stop and the exon-3 deletion and of the truncated protein, a table of carriers by carnivore family, Dog10K variant frequencies across the dog CXCL11 gene with an empty window around codon 41, CXCL10 and CXCL11 reads in resting and M1 canine macrophages, and the fates of RNA reads crossing codon 41.",
+      "caption": "Every canid examined carries a stop at *CXCL11* codon 41 that no other carnivore family shares, dogs show no sense allele, and stimulated dog macrophages transcribe the gene with the stop. (A) *CXCL11* coding exons (drawn to scale, introns shortened) with the codon-41 stop (AAA in cat and human, TAA in canids) and the 4-nt exon-3 deletion; below, the human protein (94 residues), with its 21-residue signal peptide, the 19 mature residues kept before the stop, the 54 of 73 mature residues lost, and the four cysteines (residues 30, 32, 57, and 74; disulfide bonds 30 to 57 and 32 to 74). (B) Species carrying each lesion, by family, from 42 genome assemblies; a species carries a lesion when all of its readable assemblies do. The golden jackal assembly has a net 1-nt deletion at the exon-3 site, and one of 8 dog assemblies, which reads AAA inside a stretch of exon 2 broken by small indels, is counted as unreadable at codon 41. (C) Dog10K variant records (SNPs and indels, including filtered records) across the dog *CXCL11* gene in 1,987 canids, by position from the start codon and alternate-allele frequency in the whole cohort (the largest one at multiallelic sites); the shaded window is codon 41 ±30 bases, which has no record. Circled, the start-codon SNP (ATG allele 9.7% in dogs, 36.5% in wolves). Boxes, coding exons. (D) Exon reads per million reads for *CXCL10* (positive control) and *CXCL11* in resting (M0) and M1-polarized canine macrophages. (E) The 432 M1 reads crossing codon 41: 378 run unspliced through the site and keep the TAA, and 54 splice from the donor created by the TAA, all of which give frameshifted or truncated products or join outside the gene when each read is translated on the exon-3 sequence it carries (7 would keep the native frame on the canFam4 reference, which lacks the 1-base exon-3 deletion these reads carry).",
+      "after": 7
+    },
+    {
+      "src": "fig12.png",
+      "alt": "Three panels: stacked bars of TOGA gene calls for HTRA4 in whales, pinnipeds, sirenians, elephants, orangutans, and comparison groups; a map of frameshifts and stop codons along the human HTRA4 protein in 25 raw genome assemblies; and bars of HTRA4 RNA in the five human tissues with the most.",
+      "caption": "*HTRA4* is called lost in five mammal clades, and raw assemblies from these clades carry frameshifts and stops at the gene's conserved position. (A) TOGA calls for *HTRA4* (human hg38 reference), one assembly per species (the one with the largest contig N50) and, for orangutans, all six assemblies; n, species or assemblies. Other covers partially intact, missing, and paralog-only calls. Other placental mammals excludes the five clades and the four comparison groups above it; together with those four groups it makes up the 468 other placental species, 4 called lost and 36 uncertain. (B) Best alignment of the human HTRA4 protein (476 residues) at its conserved position next to *PLEKHA2* and *TM2D2* in each assembly. Dark bars show the aligned part of the protein (light gray, unaligned), ticks mark frameshifts, and triangles mark premature stop codons, in human protein coordinates. (C) *HTRA4* RNA in the five human tissues with the highest Human Protein Atlas v26 consensus expression.",
+      "after": 8
+    },
+    {
+      "src": "fig13.png",
+      "alt": "Five-panel figure: a map of the mouse Ubd region aligned to six spiny mice, five gerbils, and four murines, with the same segment missing in four spiny mice; alignments of mouse FAT10 showing a frameshift in the other two spiny mice and full-length copies in the controls; distances to the neighboring Gabbr1 gene, which lies on another sequence in spiny mice; bars of TOGA UBD calls by muroid subfamily; and bars of mammal species with UBD lost, by group.",
+      "caption": "No sequenced spiny-mouse species has an intact *UBD* gene. (A) Segments of the 4.5-kb mouse *Ubd* region (GRCm39 chr17 from 37,503,500) that align to each genome (gray), with the mouse gene model above (coding sequence in darker blue). The shaded band marks the 1,422-base deletion with identical breakpoints in four spiny-mouse species. (B) Mouse FAT10 (162 codons) in each genome: gray bars show aligned codons, gaps show in-frame deletions, red ticks show frameshifts, and the triangle shows a premature stop; percentages give protein identity to mouse FAT10. (C) Distance from *Ubd* to *Gabbr1*; crosses, *Gabbr1* on a different sequence; nr, *Gabbr1* not resolved in the assembly. (D) TOGA calls for *UBD* (human reference) in 46 muroid species by subfamily; a species counts as lost if any of its assemblies is called lost. (E) Species with *UBD* called lost and at least one inactivating mutation, for mammalian groups with at least 5 species in TOGA; subspecies listed by TOGA are counted under their species.",
+      "after": 9
+    },
+    {
+      "src": "fig14.png",
+      "alt": "Four-panel figure: a grid of reading-frame status for FOLR2, FOLR1, ITGAX, and ITGAM in six spiny mice, five gerbils, and four murines, with FOLR2 disrupted in every spiny mouse; lesion maps along mouse FRβ showing frameshifts at the same three positions in the spiny mice and elsewhere in two murines; lesion maps along mouse CD11c showing one shared set of frameshifts in three spiny mice and different lesions in two others; and stacked bars of TOGA FOLR2 calls by rodent subfamily.",
+      "caption": "*FOLR2* carries the same frameshifts in all six sequenced spiny-mouse species, whereas *ITGAX* lesions differ between lineages. (A) Reading-frame status of *FOLR2*, its neighbor *FOLR1*, *ITGAX*, and its neighbor *ITGAM*, from alignments of the mouse proteins to six spiny mice, five gerbils, and four murines; numbers give frameshifts plus premature stops; hatched, no lesions but the best alignment covers less than 95% of the mouse protein (mouse and rat *ITGAM*, which the 10,000-base intron limit splits into two alignments); nr, locus not resolved in the assembly. (B) Frameshifts (red ticks) and premature stops (triangles) along mouse FRβ (251 residues); gray bars show the aligned span. Shaded columns mark the frameshifts at residues 178 and 224 shared by all six spiny mice and at residue 200 shared by five; *Mastomys coucha* and *Arvicanthis niloticus* carry lesions at other positions. (C) The same along mouse CD11c (1,169 residues); shading marks the four frameshifts shared by *A. cahirinus*, *A. dimidiatus*, and *A. minous*. (D) TOGA calls for *FOLR2* (human reference) in 46 Muroidea species, one assembly per species, by subfamily.",
+      "after": 9
+    },
+    {
+      "src": "fig15.png",
+      "alt": "Four-panel figure: gene order around Tnni3k in six spiny mice, five gerbils, and four murine rodents; frameshift counts in the best mouse and human protein alignments, nonzero in every spiny mouse and three gerbils; a grid of matches to the 25 mouse coding segments, with segments 12 to 17 missing in four spiny mice; and local codons showing premature stops.",
+      "caption": "The *Tnni3k* region is present in all six spiny mice, with breaks in the protein code. Rows in A–C show six spiny mice, five gerbils, and four murine rodents, grouped at left. (A) Genomic spans of the best alignments, oriented along *Tnni3k* from its first aligned base, with the neighboring genes *Fpgt* and *Erich3*. The great gerbil (*R. opimus*, pale blue) has a partial match, with *Fpgt* not found on the same sequence. (B) Frameshifts in the best alignments of the mouse and human proteins; darker shading marks four or more. A dash marks an alignment spanning at most 90% of the protein. (C) Separate DNA searches for the 25 coding segments of mouse *Tnni3k*. Gray indicates no qualifying match. Segments 12–17 are missing from the matches in the first four rows. (D) Examples of premature stops (pink) in the local mouse reading frame. The first four spiny mice share the sequence at left. Positions refer to mouse codons. Panels C and D are exploratory.",
+      "after": 9
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Bats, camelids, rhinoceroses, and true seals carry shared inactivating mutations in *F11*, *ANGPTL3*, *APOC3*, *NPC1L1*, and *ABCG8*, genes for clotting and lipid drug targets or their pathways.",
+      "body": "*F11* (factor XI). TOGA calls *F11* lost in 43 of the 64 bat assemblies in its public tables, from eight of the 12 families it covers, and in none of the 10 leaf-nosed bat assemblies, of which 8 are intact (Fig. 2A). Four inactivating mutations are each shared within one lineage. A 1-nt deletion at codon 520 is present in 11 of 13 fruit bat assemblies from six genera, a stop at codon 171 in all 7 horseshoe bats and the roundleaf bat *Aselliscus stoliczkanus*, a 1-nt deletion at codon 151 in 7 of 17 vesper bats, and a 1-nt insertion at codon 436 in all 3 free-tailed bats. Because families that keep the gene lie between the loss lineages on the bat family tree [48, 49], the calls require at least 3 separate losses, 6 if single-assembly losses in the bumblebee, ghost-faced, and bulldog bats are accepted, and 8 if a sheath-tailed bat remnant and an intact call in *Miniopterus natalensis* are accepted as well (Fig. 2C). The neighboring *KLKB1*, from which *F11* arose [50], is intact or partially intact in 60 of 64 assemblies. In nine independent assemblies from four families, six of them from species absent from TOGA, a protein-to-genome search finds no intact *F11* beside *KLKB1*. Five carry a remnant 5.5 to 15.2 kb from *KLKB1* with 3 to 5 frameshifts and up to 3 stops, and four have no FXI alignment there, while all seven leaf-nosed bat assemblies carry a full-length gene (Fig. 2B). The Egyptian fruit bat remnant lies in Raegyp2.0, built from a different animal than the TOGA assembly [13], whose RefSeq annotation lists only factor XI-like fragments of 179 to 214 residues. Captive flying foxes have a prolonged intrinsic clotting pathway [51].\n\n*ANGPTL3*. TOGA calls *ANGPTL3* lost in 4 of 64 bat assemblies, all of them rousettine fruit bats (the Egyptian, Leschenault's, and Madagascan rousettes and the lesser dawn bat), while 7 of the 9 other fruit bat assemblies keep it intact or partially intact (Fig. 3A). All four share a 1-nt insertion at codon 233, and the three rousettes also share a 2-nt deletion at codon 216, a 1-nt deletion at codon 284, and a stop at codon 299, which marks one ancestral loss followed by further decay. All four also share a stop at codon 123 of *ANGPTL8*, whose protein acts with ANGPTL3 [52], and TOGA calls that gene lost or uncertain in each, though *Eidolon dupreanum*, which keeps *ANGPTL3*, has a stop at codon 124. In Raegyp2.0, human DOCK7, the host gene of *ANGPTL3*, aligns over its full length at 98.8% identity in a 353 kb region with no assembly gap. Yet only residues 202 to 317 of ANGPTL3 remain inside it (25.2%), with 2 frameshifts and 2 stops, whereas a black flying fox and *Eidolon dupreanum* carry a full-length, intact gene (Fig. 3B). Neither Egyptian fruit bat RefSeq annotation has an ANGPTL3 model, although both have the other seven family members, and the closest annotated protein is ANGPTL4, at 31.3% identity (Fig. 3C). ANGPTL3 restrains lipoprotein and endothelial lipases [52], carriers of one broken copy have lower triglycerides and fewer coronary events [53, 54], and the antibody evinacumab lowers LDL cholesterol [55]. Captive Egyptian fruit bats have low plasma triglycerides [56], but the ranges that the same report lists for free-living Egyptian fruit bats and for a flying fox, whose genus keeps the gene, overlap [56], so the lipid data neither support nor refute an effect.\n\n*APOC3* (apoC-III). TOGA calls *APOC3* lost in 5 and uncertain in 4 of the 10 leaf-nosed bat assemblies, compared with 1 lost in the 54 assemblies of other bats, while the neighboring *APOA1* is intact in all 10 leaf-nosed bats (Fig. 4C). Five leaf-nosed genera share the same CGA to TGA change at codon 19, the C to T change that creates the human R19X allele. Codon 19 is split by an intron. Read directly from genome assemblies, its first base is T in all 5 leaf-nosed bats whose first exon could be read, among them the vampire bat *Desmodus rotundus*. It is C in *Mormoops megalophylla*, of the sister family, and in three more distant bats (Fig. 4A, B). The species with the stop eat insects, frogs, blood, nectar, or mixed diets, so the change probably predates the family's dietary radiation [57]. In *Glossophaga* and *Trachops* the splice donor after the T has mutated, and all five readable leaf-nosed bats keep an in-frame donor 33 nt further into the intron, which would add 11 codons and remove the stop. *Phyllostomus* and *Desmodus*, which keep the canonical donor and the stop, are the strongest candidates for apoC-III-null mammals. People with one R19X allele make half as much apoC-III and have lower triglycerides [16], and antisense drugs that silence *APOC3* are approved for familial chylomicronemia syndrome [58].\n\n*APOC3* in camelids. TOGA calls *APOC3* an uncertain loss in all 11 camelid assemblies, from seven species of *Camelus*, *Lama*, and *Vicugna*, and each carries exactly one unmasked inactivating mutation, GAG to TAA at codon 83 of the last coding exon, with no frameshift. Of the 681 assemblies, 627 carry an intact gene, and no pig, peccary, ruminant, whale, or hippo assembly has a stop at codon 83 (Fig. 5B). Six recent camelid assemblies, three from animals that TOGA did not use, read TAA at the codon aligned to human glutamate 83, where the pig has GAC, and the neighboring *APOA1* aligns intact in every one (Fig. 5C). The camelid gene also lacks 20 codons near the end of exon 3. The pig counterpart of these codons scores no better than shuffled sequence at any camelid locus (27 to 29, against 92 at the pig locus), so the predicted mature protein has about 42 residues, compared with 79 in humans (Fig. 5A, D). In liver RNA from two Bactrian camels, 10,145 and 2,164 reads carry the stop allele, none carries a glutamate codon, and the shortened exon 3 is spliced to exon 4 (Fig. 5E). A stop in the last exon is expected to escape nonsense-mediated decay. The short protein keeps tryptophan 42, which mutagenesis ranked as the residue most important for lipid binding [17], and lysines 58 and 60, whose joint replacement almost eliminated lipid binding [59], so it may still work in part. NCBI's RefSeq models for four camelid species, flagged as low quality, replace the stop with an unknown residue. Carriers of one inactive *APOC3* copy have lower triglycerides and less vascular disease [60, 61].\n\n*NPC1L1*. Of 681 TOGA assemblies, 11 are called lost for *NPC1L1*, among them all 7 rhinoceros assemblies, from all four living genera, and every rhinoceros assembly carries the same three lesions, P731* (CCA to TGA, exon 7), a 1-base deletion at codon 783, and W1186* (TGG to TGA, exon 17) (Fig. 6A, B). All 11 horse, ass, zebra, and tapir assemblies are called intact or partially intact, with no stops or frameshifts. Aligned directly, four further rhino assemblies, one from each genus, carry TGA stops at codons 731 and 1,186 with 5 to 9 frameshifts, while two tapirs and the horse align end to end and the paralog *NPC1* has no stop at any of the 7 loci (Fig. 6C). In UK Biobank exomes, carriers of damaging *NPC1L1* variants have LDL cholesterol 0.142 standard deviations lower than noncarriers [62] (Fig. 6D), and in an earlier study carriers of inactivating mutations had a 53% lower risk of coronary heart disease [18]. NPC1L1 also carries vitamin E into intestinal cells [63], but vitamin E levels in rhinos follow diet despite the shared loss. Free-ranging black and white rhinos had plasma α-tocopherol of 0.58 and 0.62 µg/ml in one survey [64], and 28 free-living black rhinos averaged 1.92 mg/l in another [65]. In people, the ezetimibe label reports no clinically meaningful effect on vitamins A, D, and E in a trial of 113 patients [66].\n\n*ABCG8*. Aligned with the dog and walrus loci, the stretch of *ABCG8* exon 4 corresponding to human codons 149 to 175 is 77 bases long in all 16 true-seal assemblies examined, from 15 species and subspecies in five tribes and both subfamilies, each with the same deleted sequence. It is 81 bases long in walrus, three eared seals, three mustelids, and the giant panda (Fig. 7A, B). True seals form one family whose closest relatives are walrus and eared seals [67], so one allele shared by both subfamilies points to a single loss in their common ancestor. Contigs assembled from single sequencing runs [8] of six true seals from four tribes carry the deletion, and those of two fur seals carry the intact sequence. TOGA calls *ABCG8* lost or uncertain in all 8 true-seal species it covers and places a frameshift at codon 163 in 7 of them, while none of 76 other carnivore assemblies has a frameshift there. Of the 5 eared-seal and walrus species, only the Antarctic fur seal is called lost, without that frameshift (Fig. 7C). In an exploratory comparison of liver RNA from one animal per species, *ABCG8* gave 118 and 646 reads in a northern fur seal and a California sea lion but 6, 0, and 0 in spotted, ringed, and Weddell seals, although the bile salt exporter *ABCB11* was detected in every liver (Fig. 7D). NCBI's reference models of seal *ABCG8* show a full-length protein only by inserting bases into the genome sequence, 5 in harbor seal and 4 in gray seal. Mice lacking both transporter genes secrete very little cholesterol into bile [68], and in mice lacking the transporter, the harm from ordinary chow is reversed when plant sterol uptake is blocked or limited [69].",
+      "limitations": "TOGA calls depend on assembly quality and alignment chains, and an alignment error repeated in related assemblies could look like a shared mutation. Three *F11* loss calls rest on one assembly each, the leaf-nosed bat *APOC3* stop exists only if the canonical splice donor is used, and the camelid *APOC3* stop leaves a short protein of untested activity. The seal liver comparison has one animal per species. The rousette, leaf-nosed bat, camelid, rhinoceros, and true-seal losses are each one evolutionary event, so each gives a single comparison.",
+      "data": "TOGA human hg38 tables (64 bat assemblies; 681 mammal assemblies for *APOC3* and *NPC1L1*; 85 carnivore assemblies for *ABCG8*); NCBI assemblies and RefSeq annotations of bats, camelids, pig, rhinoceroses, tapirs, horse, seals, and other carnivores; NCBI SRA liver RNA of two Bactrian camels and five pinnipeds; Logan contigs of eight pinniped sequencing runs; UniProt proteins; Open Targets Platform 26.12.",
+      "method": "TOGA gene-level calls and unmasked inactivating mutations were counted per family or genus, and mutations carried by two or more assemblies of a lineage were listed. Proteins were aligned with miniprot 0.18 to regions cut around the gene itself or its neighboring or host gene, with flanks of 20 to 250 kb, and for *F11* and *ANGPTL3* a copy counted as intact only if it covered at least 90% of the query with no frameshift or stop. The camelid *APOC3* codon corresponding to human residue 83 was read from the last coding exon, located by a conserved peptide in a six-frame translation and aligned to the human protein, and the seal *ABCG8* window was read from minimap2 alignments of the dog and walrus loci. Liver reads were counted by diagnostic 19-mers (camels) or by 25-mers unique to each gene (seals). Minimum numbers of separate losses assume that a lost gene is not regained (analysis/wild-mammal-knockouts/f11_bats, angptl3_rousettes, apoc3_leafnosed, apoc3_camelids, npc1l1_rhinos, and abcg8_seals)."
+    },
+    {
+      "heading": "Camelids, free-tailed bats, bats across ten families, and canids carry broken or deleted copies of *MAP3K15*, *NLRP3*, *ALKAL1*, and *CXCL11*, while paralogs, neighbors, and relatives stay intact.",
+      "body": "*MAP3K15*. Of 681 TOGA assemblies, 28 are called lost for *MAP3K15*, including all 11 camelid assemblies, from seven species of *Camelus*, *Lama*, and *Vicugna*, and every camelid assembly carries the same ten inactivating mutations, six stops and four frameshifts (Fig. 8A, B). Direct alignment to six camelid assemblies, three from animals that TOGA did not use, found stop codons at all six shared positions in every one, at a locus that matches MAP3K15 (identity 0.72 to 0.75) far better than MAP3K5 (0.52 to 0.54) (Fig. 8C, D). The paralog *MAP3K5* had no frameshift or stop in any assembly, and pig *MAP3K15* aligned end to end. Outside camelids, 17 of 670 assemblies are called lost, 7 of them toothed whales, and none of the pig, peccary, horse, rhino, or tapir assemblies. In UK Biobank exomes, carriers of damaging variants have lower HbA1c (β = −0.085 standard deviations, P = 7.8 × 10⁻³⁰; 7,551 carriers) and glucose [62] (Fig. 8E), recessive carriers were 30% less likely to develop diabetes, and no adverse phenotypes were found in carriers of protein-truncating variants [3]. *Ask3* knockout mice are hypertensive [70], whereas human carriers are, if anything, less likely to have hypertension [3].\n\n*NLRP3*. Of 681 TOGA assemblies, 15 are called lost for *NLRP3*, the 3 free-tailed bats (*Molossus molossus*, *Mops condylurus*, and *Tadarida brasiliensis*), one other bat among 61, and 11 scattered single species (Fig. 9A). The *Molossus* assembly carries 9 frameshifts and 3 stops and *Tadarida* 8 frameshifts and 2 stops, with an identical 1-base insertion at codon 784. *Mops* has lost exon 9, as *Tadarida* has, and its exons 1 and 3 were not found (Fig. 9B). No mutation is shared by all three, so treating them as one family-wide loss is exploratory. A long-read *Tadarida* assembly from another animal gave 7 frameshifts and 5 stops when aligned directly, and *Molossus molossus* gave 5 frameshifts with 4 stops, while *NLRP12*, the neighboring *ZNF496*, and *NLRP3* in three bats of other families aligned end to end (Fig. 9C). In exploratory checks, a second *Molossus* species, *M. alvarezi*, gave 5 frameshifts with 3 stops, and NCBI Gene has 31 bat *NLRP3* records and none for free-tailed bats. Human carriers of rare damaging *NLRP3* variants have lower C-reactive protein [71, 72] and, in Genes & Health [73], lower neutrophil counts (Fig. 9D). Mouse macrophages lacking NLRP3 cannot release interleukin-1β in response to ATP or nigericin [74].\n\n*ALKAL1* (augmentor-β), a ligand of ALK and LTK [23, 75]. In a set of 333 placental species, each represented by its most complete TOGA assembly, *ALKAL1* is lost in 26 of the 34 bats and uncertain in the other 8, across 10 families from both suborders, compared with 3 of the 299 other species (Fig. 10B). Ranked by how specifically each is lost in bats, *ALKAL1* comes first among 19,464 genes (Fig. 10A). In the same bats, the paralog *ALKAL2* is intact in 33 and the receptor *ALK* in 30. TOGA lists whole-gene deletions in 11 horseshoe, vesper, and bent-winged bats and the same stop at codon 96 in 11 bats from four families on both sides of the deepest split in the bat tree. In the 11 raw bat assemblies where the gene's slot between *ST18* and *RB1CC1* is gap-free, none holds an intact gene (Fig. 10D), although the Egyptian fruit bat and mouse-tailed bat copies are each broken only by a single frameshift, and the *Hipposideros larvatus* copy by a single stop, any of which could be a sequencing error. Every bat has also lost *LTK*, the receptor augmentor-β prefers, but of 143 other placental species without *LTK*, 131 keep *ALKAL1* intact (Fig. 10C). In humans, the most common loss-of-function allele of *ALKAL1* in gnomAD v4.1 is a stop at the same codon 96 [76], and mice lacking augmentor-β are viable [77, 78].\n\n*CXCL11*, the highest-affinity ligand of CXCR3 [25], which also binds the atypical receptor ACKR3 [79]. We aligned the four exons of cat *CXCL11* to genome regions of 42 carnivore assemblies. Codon 41 reads TAA in 7 of 8 dog assemblies and in all 13 assemblies of the gray wolf, the dingo, and 11 further canid species, among them foxes, the maned wolf, and the bush dog, and a 4-nt deletion in exon 3 is found in 19 of the 20 readable canid assemblies (Fig. 11A, B). The eighth dog assembly reads AAA inside a stretch of exon 2 broken by small indels, whereas an earlier assembly of the same animal reads TAA. Codon 41 is AAA in all 20 species from the eight other families of dog-like carnivores, among them bears, seals, sea lions, weasels, and the red panda, and in cat and rat, so the gene was disabled before the living canid lineages diverged. The same procedure finds the known frameshift that disables *Cxcl11* in C57BL/6J mice [46]. In the Dog10K panel of 1,987 dogs, wolves, and coyotes [9], neither call set has a record within 30 bases of codon 41, at a callable site whose nearest SNPs were genotyped in every animal (Fig. 11C). In canine macrophages [27], polarization toward the inflammatory M1 state raised *CXCL11* exon reads from 0 to 1,141, and all 378 reads that covered codon 41 read TAA (Fig. 11D). The stop truncates the protein after residue 40, losing 54 of the 73 residues of the mature chemokine, including the partner cysteines of both of its disulfide bonds [80]. The TAA also creates a splice donor, used by 54 of the 432 reads crossing the site (12.5%), but none of these reads restores the reading frame. Seven would restore it on the canFam4 reference sequence, but all 7 carry a 1-base deletion in exon 3, as do 189 of the 214 reads covering exon 3, and with that deletion they stay out of frame (Fig. 11E). NCBI's RefSeq models for dog and red fox CXCL11 are titled low-quality proteins with a corrected genomic stop codon, and Ensembl annotates dog *CXCL11* as protein-coding through a model that removes the stop as a 3-base intron.",
+      "limitations": "The camelid loss is one evolutionary event, and several assemblies may come from the same animals. The *Mops* *NLRP3* call rests on exon losses, and no *NLRP3* mutation is shared by all three free-tailed bats. The stop at *ALKAL1* codon 96 lies at a CpG site where the same change recurs, so the number of separate *ALKAL1* losses is unresolved. Only one of the study's three M1-polarized macrophage samples was analyzed for *CXCL11* RNA, and short reads cannot exclude rare transcripts that avoid both canid lesions.",
+      "data": "TOGA human hg38 tables (681 assemblies); NCBI assemblies of camelids, pig, and bats, 18 mammals for *ALKAL1*, and 42 carnivores for *CXCL11*; NCBI Gene; Open Targets Platform 26.12; gnomAD v4.1; Dog10K call sets (1,987 canids); canine macrophage RNA sequencing (BioProject PRJNA856643); Ensembl, UCSC, and UniProt records for *CXCL11*.",
+      "method": "TOGA calls were tallied across all assemblies, or across a high-quality set of species with at least 80% of genes intact for *ALKAL1*, whose genome-wide ranking scores each gene by the share of bat species called lost or uncertain minus the share of other species. Proteins were aligned with miniprot 0.18 to the loci of each gene and of its paralog or neighbor, and *ALKAL1* exons were also searched with tblastn (E < 0.001) within the slot between *ST18* and *RB1CC1*. The four exons of cat *CXCL11* were aligned end to end to each carnivore region (match 2, mismatch −3, gap opening −6, gap extension −1), Dog10K calls were queried within 30 bases of codon 41, and reads of one resting and one M1-polarized macrophage sample were aligned with minimap2 to the dog *CXCL9*-to-*CXCL11* locus, with each splice junction from the new donor translated on the exon-3 sequence its read carries (analysis/wild-mammal-knockouts/map3k15_camelids, nlrp3_molossids, alkal1_bats, and cxcl11_canids)."
+    },
+    {
+      "heading": "Lesions shared within each of five clades point to at least five separate losses of *HTRA4*, and both complete orangutan genomes carry the same premature stops.",
+      "body": "With one TOGA assembly per species, *HTRA4* is called lost or uncertain in all 38 cetacean species (28 lost), in 11 of 13 pinniped species, in the dugong and the manatee, and in the Asian elephant and the African savanna elephant. All six orangutan assemblies, from the Sumatran and Bornean species, are called lost, while the chimpanzee, bonobo, and gorilla assemblies are intact apart from one uncertain call (Fig. 12A). Among 468 other placental species, 4 are called lost and 36 uncertain, and the closest land relatives of the five clades, the hippopotamus, the hyraxes, and the aardvark, keep the gene.\n\nShared lesions include a premature stop at codon 380 in 30 of the 38 cetacean species, across ten families of baleen and toothed whales, a two-base deletion at codon 300 in all three sirenians in TOGA, including the extinct Steller's sea cow, two lesions in both elephants, and five in both orangutan species. No lesion is shared by sirenians and elephants, the closest relatives among the five clades, so they count as two losses, and pinniped lesions are specific to one family each, so pinnipeds count as one loss or up to three. Three changes recur in two distantly related clades, each in only one species of at least one of them. Aligned directly at the gene's conserved position between *PLEKHA2* and *TM2D2*, both telomere-to-telomere orangutan genomes [34] cover the full protein with two frameshifts and the same three premature stops, at residues 141, 190, and 357, while human, chimpanzee, and gorilla align without any (Fig. 12B). Ten of 11 whale, pinniped, sirenian, and elephant assemblies carry one to five frameshifts and up to two stops. In the dolphin and the manatee, the best genome-wide match to HTRA4 is its paralog HTRA1, which the positional check avoids.\n\nIn humans, *HTRA4* RNA reaches 62.7 nTPM in placenta, compared with 6.5 in bone marrow, the next tissue [30] (Fig. 12C). The gene shows no depletion of loss-of-function variants in gnomAD v4.1 (40 observed against 34.6 expected) [76], and mice lacking it are fertile with normal placental function [81], though mice may make little of it in the placenta [82]. NCBI's RefSeq model of Bornean orangutan HTRA4 is flagged as a low-quality protein, with 2 indels and 3 internal stops corrected.",
+      "limitations": "Single frameshifts can be sequencing or assembly errors, and the pig and two New World monkeys carry one each, so the count rests on lesions shared within clades and on clade-wide calls. Some direct alignments, including those of the Weddell seal and the manatee, end at assembly gaps and cover only part of the protein. A clade without a shared lesion could still have lost the gene once, through a regulatory change that left no coding mark, and for the same reason sirenians and elephants could have lost it once in a common ancestor, which would lower the count to four.",
+      "data": "TOGA human hg38 tables (681 assemblies); 25 NCBI assemblies, including the telomere-to-telomere genomes of both orangutans, chimpanzee, and gorilla; Human Protein Atlas v26; gnomAD v4.1.",
+      "method": "TOGA calls were taken for one assembly per species, the one with the largest contig N50, and for all six orangutan assemblies, and inactivating mutations were compared within and between clades. The human HTRA4 protein, its paralogs, and its flanking genes were aligned with miniprot 0.18, and the best alignment within 60 kb of a flanking-gene alignment was taken as the gene's slot (analysis/wild-mammal-knockouts/htra4_placentals)."
+    },
+    {
+      "heading": "All six sequenced spiny-mouse species carry broken copies of *UBD*, *FOLR2*, and *TNNI3K*, with lesions that laboratory mice and rats lack.",
+      "body": "*UBD* (FAT10). In *A. cahirinus*, *A. dimidiatus*, *A. kempi*, and *A. minous*, the same 1,422-base segment is missing at the *Ubd* locus, with identical breakpoints, removing codons 8 to 162 of the 162-codon mouse protein. The sequences on either side lie 22 bases apart with no unknown bases between them (Fig. 13A). In *A. russatus* the remaining coding sequence carries a stop and a frameshift, and in *A. percivali* a 14-base frameshifting deletion, and the proteins they would encode are only 60% and 56% identical to mouse FAT10 (Fig. 13B). In five gerbils and four murines the gene is full length (with a single-base frameshift at codon 154 in the draft *Meriones psammophilus* assembly), 79% to 88% identical to mouse FAT10 (mouse itself aside), and lies 62 to 120 kb from *Gabbr1*. In every spiny mouse in which *Gabbr1* was found, the remnant lies on a different chromosome or scaffold (Fig. 13C). TOGA calls *UBD* lost in all 4 spiny-mouse assemblies it covers and intact in 17 of 18 other murid species (Fig. 13D). FAT10 is induced by interferon-γ and TNF [83], it rises in the tubules of diseased human kidneys [84, 85, 86], and inhibiting its expression to treat kidney disease is the subject of a patent application [87].\n\n*FOLR2* (FRβ). Aligned to each genome, mouse FRβ (251 residues) has frameshifts at residues 178 and 224 in all six spiny-mouse species and a third at residue 200 in five, for 4 to 8 lesions per copy (Fig. 14B). The adjacent paralog *FOLR1* is intact in all six, and *FOLR2* is intact in all five gerbils, mouse, and rat (Fig. 14A). TOGA calls *FOLR2* lost in all 4 spiny-mouse assemblies it covers, and NCBI annotates the locus as a pseudogene in both annotated species. *ITGAX*, which encodes the macrophage and dendritic-cell marker CD11c, is disrupted too, but by different lesions in different lineages, so it was lost at least twice (Fig. 14C). Spiny-mouse regeneration requires macrophages [88], and FRβ-bearing macrophages have been proposed and patented as antifibrotic targets [89, 90].\n\n*TNNI3K*. In each spiny mouse, the closest match to mouse TNNI3K lies between *Fpgt* and *Erich3*, as in the laboratory mouse (Fig. 15A). The best alignments of the 834-residue mouse protein need 2 to 5 frameshifts per species, and those of the human protein 2 to 4, and neither search found a copy that could encode a nearly complete protein, while the laboratory mouse, rat, southern multimammate mouse, and Nile grass rat give uninterrupted matches (Fig. 15B). Four species share an extra C that brings a stop into the mouse reading frame at codon 57, also present in a second *A. cahirinus* assembly. In an exploratory comparison, none of the four matched mouse coding segments 12 to 17 at a BLAST E value of 0.001 or less over at least half the segment (Fig. 15C, D). Three gerbils from two genera also carry disrupted copies, while the fat-tailed gerbil keeps an apparently intact one, so the gerbil losses probably arose separately. Deleting *Tnni3k* in mice enlarged the share of mononuclear diploid heart muscle cells and increased heart muscle cell division after injury [44, 91]. One study found a single nucleus in 25.9% of spiny-mouse heart muscle cells, compared with 6.3% in C57BL/6 mice [39], but a second found no such cells in either species [40].",
+      "limitations": "Each species is represented by one assembly, and no sequencing reads or RNA were examined. NCBI treats the *A. russatus* *UBD* lesions and the spiny-mouse *ITGAX* lesions as sequence errors, and the *A. minous* *FOLR2* pseudogene is transcribed. The three genes are also lost in other mammals, so none of the losses alone explains fibrosis-free repair.",
+      "data": "NCBI assemblies of six spiny mice, five gerbils, and four murines, with a second *A. cahirinus* assembly; RefSeq annotations of *A. russatus* and *A. minous*; Ensembl mouse *Ubd* region; UniProt; TOGA human hg38 tables.",
+      "method": "Mouse and human proteins were aligned with miniprot 0.18, keeping up to 50 alignments per protein for *UBD* and *FOLR2* and 10 for *TNNI3K*, and the mouse *Ubd* region and the 25 mouse *Tnni3k* coding segments were searched with BLAST+. Lesions within 2 residues of each other in different species counted as one site, and a copy counted as intact only with no frameshift or stop over at least 95% of the mouse protein for *FOLR2*, or with at least 80% coverage and 60% identity for FAT10 (analysis/wild-mammal-knockouts/ubd_spiny, folr2_spiny, and tnni3k_spiny)."
+    }
+  ],
+  "against": [
+    {
+      "heading": "No lineage has had the missing protein measured, so each loss rests on genome sequence and, for three, on RNA",
+      "body": "No bat or camelid plasma has been tested for apoC-III, nor bat plasma for factor XI, dog cells for CXCL11, or spiny-mouse macrophages for FRβ. Remnants could still yield short proteins, a nearby splice donor could bypass the leaf-nosed bat *APOC3* stop, and the camelid apoC-III keeps residues needed for lipid binding [17, 59]. In stimulated dog macrophages, 12.5% of reads splice around the *CXCL11* stop, though none restores its reading frame, and the *A. minous* *FOLR2* pseudogene is transcribed. Several calls rest on one assembly per species, and single frameshifts can be sequencing errors. Hibernating mammals lower clotting factors during torpor [92], so clotting in vesper or horseshoe bats would need to be measured in active animals."
+    },
+    {
+      "heading": "Tolerating a loss concerns safety alone, and for several targets the animals or human genetics argue against benefit",
+      "body": "Llamas and alpacas are markedly insulin resistant [2], and camel blood glucose is about twice that of other ruminants [93], the opposite of the profile of human *MAP3K15* carriers. Genetically lower NLRP3 activity was linked to higher risk of coronary artery disease (odds ratio 1.06) [21]. In mice, augmentor-α controls body weight and augmentor-β does not [77], and the augmentor that potentiates neuroblastoma is augmentor-α [94]. Cell studies find HTRA4 necessary for human trophoblast differentiation [35], and loss of TNNI3K activity can impair contraction of the mouse heart [95]."
+    },
+    {
+      "heading": "Animal physiology differs, and a gene with little to do in one lineage can decay at no cost",
+      "body": "Rhinos eat grasses and browse, which supply plant sterols but almost no cholesterol, so their loss shows only that NPC1L1 is dispensable on a rhino diet. True seals eat prey with little plant sterol, though walrus and eared seals eat similar prey and keep *ABCG8*. Bat immune cells activate NLRP3 only weakly [45], and no species other than primates is reported to make HTRA4 abundantly [82], so the whale, pinniped, sirenian, and elephant losses may concern a gene those placentas never used. Every bat that lost *ALKAL1* also lost *LTK*, the rousettine bats that lost *ANGPTL3* carry a stop in *ANGPTL8*, and free-tailed bats lack prekallikrein as well as factor XI, so none shows the effect of losing one protein alone."
+    },
+    {
+      "heading": "Several of these genes are also lost in mammals without the trait, so no loss alone explains fibrosis-free repair",
+      "body": "TOGA calls *UBD* lost, with at least one inactivating mutation, in 63 of 547 mammal species, including the cat and dog, and chronic kidney disease affects an estimated 20% to 50% of cats over 10 years of age [47]. *FOLR2* is lost or uncertain in 10 of 43 other muroid rodents, and *TNNI3K* is lost in 19 rodent species other than spiny mice and gerbils. The naked mole-rat, which lacks a working *TNNI3K*, has about 7% mononuclear diploid heart muscle cells, within the range of inbred mice [91]. FAT10 can also protect tissue, since mice lacking it develop excessive cardiac fibrosis after infarction [96], and mice lacking FRβ show signs of autoimmunity [97]."
+    },
+    {
+      "heading": "Human carriers and knockout mice already show that many of these losses are tolerated, and whether dog studies miss drug effects is untested",
+      "body": "People with severe factor XI deficiency have fewer strokes and deep-vein thromboses [10, 11], families with complete ANGPTL3 deficiency have low lipids [14], people with two knocked-out copies of *APOC3* have been studied [98], and hemizygous men with truncating *MAP3K15* variants show no adverse phenotypes [3]. Mice lacking NLRP3 [74], augmentor-β [77], or HTRA4 [81] are viable, and C57BL/6 mice, which lack CXCL11, looked largely like mice with the gene repaired at rest and in two viral infections [46]. No CXCR3-directed drug is approved, and the species used to test those in development are not public, so it is unknown whether the canid loss has hidden any effect. The animals add a lifelong record but cannot reveal rare human-specific risks."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Confirm the losses in reads and RNA",
+        "plan": "Resequence each locus with long reads in several animals per lineage, and sequence full-length RNA from the tissue that makes each protein (liver for *F11*, *ANGPTL3*, *APOC3*, and *ABCG8*; intestine for *NPC1L1* and *ABCG8*; kidney for *MAP3K15* and *UBD*; placenta for *HTRA4*; macrophages for *NLRP3*, *FOLR2*, and *CXCL11*; heart for *TNNI3K*), beside relatives that keep each gene.",
+        "outcomes": "No transcript, or transcripts that carry the shared lesions, beside normal expression in relatives would support each loss. Transcripts that splice around a lesion into an open reading frame, as could happen for *APOC3* in leaf-nosed bats and *CXCL11* in dogs, would point to a shortened protein worth testing, and an intact transcript would contradict the call for that lineage."
+      },
+      {
+        "title": "Measure the proteins and their pathways",
+        "plan": "Measure factor XI activity and clotting times in active fruit, horseshoe, and vesper bats beside leaf-nosed bats, lipase activity and lipids in rousettes, plasma apoC-III in *Phyllostomus* and *Desmodus*, apoC-III peptides on either side of residue 63 in camelid plasma by mass spectrometry, CXCL11 peptides beyond codon 41 in stimulated dog cells, interleukin-1β release after nigericin by free-tailed bat macrophages, and FRβ on spiny-mouse macrophages by staining or folate-conjugate binding.",
+        "outcomes": "Absent protein and the expected pathway change in each loss lineage, with normal values in relatives, would make these animals natural knockouts in function. Low but measurable activity would suggest a partial protein or compensation, and normal activity would show that the genome evidence misleads for that gene."
+      },
+      {
+        "title": "Compare matched species on physiology",
+        "plan": "Compare plant sterols and vitamin E in rhinos and tapirs fed the same diet, plasma plant sterols and biliary cholesterol in true seals and eared seals on the same fish diet, renal salt handling in camelids and pigs or cattle, and the nuclei and DNA content of heart muscle cells in spiny mice, the three gerbils that lost *TNNI3K*, and the fat-tailed gerbil. Compare a CXCL11-biased and an unbiased CXCR3 blocker on dog and human T cells, and test *Ubd*-knockout laboratory mice in the kidney injuries from which spiny mice recover.",
+        "outcomes": "Differences that track each loss across matched species would show what lifelong absence does in a mammal, and their absence would suggest that the protein's role is minor or compensated. Either result would inform the safety of long-term inhibition in people, and a biased blocker that spares dog but not human responses would show that dog studies understate its effects."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does any one animal lack several of these targets at once?",
+      "a": "The Egyptian fruit bat may lack three. Direct alignment to its independently built genome, Raegyp2.0 [13], finds only remnants of *F11* and *ANGPTL3*, and the *ALKAL1* slot of an Egyptian fruit bat assembly holds a copy broken by a frameshift. The species is kept in research colonies, so clotting, lipids, and lipase activity could be measured in the same animals, with flying foxes, which keep *ANGPTL3* but share the fruit bat loss of *F11*, as a partial control. Every camelid examined carries both the *MAP3K15* loss and the *APOC3* stop."
+    },
+    {
+      "q": "Why would so many lineages lose genes for drug targets?",
+      "a": "The data do not say. In several cases a partner of the lost protein went too, since bats that lost *ALKAL1* also lack *LTK*, rousettine bats that lost *ANGPTL3* carry a stop in *ANGPTL8*, and free-tailed bats lack prekallikrein as well as factor XI. Diet may relax constraint, as on *NPC1L1* in rhinos and perhaps *ABCG8* in true seals, and some of these genes are often eroded in other mammals, with 125 uncertain-loss calls for *MAP3K15* among TOGA's assemblies. Targets chosen because human carriers stay healthy may be the kind of gene that mammals can lose."
+    },
+    {
+      "q": "Could the same approach find more natural knockouts?",
+      "a": "Probably. *ALKAL1* came first when 19,464 genes were ranked by how specifically each is lost in bats, and the same ranking could be run for any lineage and crossed with lists of drug targets. Each candidate would need the checks used here (shared lesions, direct alignment to further genomes, and intact relatives) before it is treated as a natural knockout."
+    }
+  ],
+  "prior_art": "TOGA's public tables contain the gene-loss calls behind every lineage here [5], mostly without discussion, and natural gene losses are an established way to study what losing a human disease-associated gene does [1]. Several of the losses were partly noted before. A study of captive flying foxes reported stop codons in two exons of the factor XI gene of *Pteropus vampyrus* and a prolonged intrinsic clotting pathway [51], low triglycerides in captive Egyptian fruit bats were reported without a genetic explanation [56], and a 2026 survey of bat immune genes listed *NLRP3* of *Molossus molossus* as absent in a supplementary table without discussing it [99]. The supplementary table of a 2026 survey of chemical-defense genes in marine mammals calls *ABCG8* a pseudogene in five true seals and in the California sea lion, counting frameshifts and stops in each gene model without locating them [100], and losses of *ABCG5* and *ABCG8* in elephants and manatees were linked to a plant diet [1]. A 2024 study concluded from more than 100 species that HtrA4 is well conserved only in higher primates [35], while large screens of gene loss in cetaceans and across mammals do not mention *HTRA4* [5, 101]. A comparative study of the ALK family noted lineage-specific absences of the augmentors without mentioning bats [102], a 2025 study of camelid gene inactivations searched only for losses specific to Old World camels, which excludes changes shared by all camelids [103], and a 2026 study of desert ungulates reported convergent substitutions in NPC1L1 without loss [104]. NCBI RefSeq models camelid and leaf-nosed bat *APOC3*, rhinoceros *NPC1L1*, camelid *MAP3K15*, dog and red fox *CXCL11*, true-seal *ABCG8*, and orangutan *HTRA4* as low-quality or stop-corrected proteins, annotates spiny-mouse *FOLR2* as a pseudogene, and has no free-tailed bat *NLRP3* record. The consequences of losing many of these proteins are published from human carriers [3, 16, 18, 20] and knockout mice [41, 42, 44], and those of lower NLRP3 activity from genetic proxies [21]. C57BL/6 mice are known to lack CXCL11, with consequences for experiments [46], mutagenesis has mapped the residues of apoC-III needed for lipid binding [17, 59], separately broken *TNNI3K* copies were found in two mole-rats [91, 105], and a mouse study suggested targeting ANGPTL3 and ANGPTL8 together [52]. HtrA4, FAT10, FRβ-bearing macrophages, and the augmentors have been proposed or patented as targets [24, 33, 87, 90]. We add the lineage-wide losses themselves, dated by shared lesions and confirmed in further genomes with paralog, neighbor, and relative controls. We also add the counts of separate losses for *F11* and *HTRA4*, the liver RNA of camels and seals, the macrophage RNA and population data of dogs, the consequence of the canid loss for dog studies of CXCR3-directed drugs, and the proposal that these lineages, taken together, may be natural knockouts of drug targets.",
+  "data": [
+    {
+      "name": "TOGA gene-loss tables (human hg38 reference)",
+      "detail": "Gene-level calls for 681 mammal assemblies, inactivating-mutation tables for the bat, rhinoceros, horse, tapir, camelid and other even-toed ungulate, cetacean, carnivore, sirenian, elephant, orangutan, and rodent assemblies examined, and the assembly overview table.",
+      "links": [
+        {
+          "label": "genome.senckenberg.de/download/TOGA",
+          "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"
+        }
+      ]
+    },
+    {
+      "name": "NCBI genome assemblies and RefSeq annotations",
+      "detail": "The assemblies or genome regions aligned directly in each part, including Raegyp2.0, further rhinoceros and camelid assemblies, 42 carnivore assemblies for *CXCL11*, 24 pinniped and other carnivore assemblies for *ABCG8*, the telomere-to-telomere ape genomes, and six spiny-mouse species (accessions in each part's folder under analysis/wild-mammal-knockouts), with the RefSeq annotations and records named in the text.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/datasets",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/"
+        }
+      ]
+    },
+    {
+      "name": "NCBI Sequence Read Archive",
+      "detail": "Liver RNA sequencing of two Bactrian camels (SRR22387671 and SRR41770498, first 4,000,000 spots of each) and five pinnipeds (BioProjects PRJNA805216 and PRJNA474945), and resting and M1-polarized canine macrophages (BioProject PRJNA856643).",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/bioproject/PRJNA856643",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA856643"
+        },
+        {
+          "label": "ncbi.nlm.nih.gov/bioproject/PRJNA805216",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA805216"
+        },
+        {
+          "label": "SRR22387671",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/SRR22387671"
+        }
+      ]
+    },
+    {
+      "name": "Dog10K consortium call sets",
+      "detail": "SNP and indel calls for 1,987 canids (canFam4), callable-genome mask, and sample table.",
+      "links": [
+        {
+          "label": "kiddlabshare.med.umich.edu/dog10K",
+          "url": "https://kiddlabshare.med.umich.edu/dog10K/"
+        }
+      ]
+    },
+    {
+      "name": "Logan per-run contigs",
+      "detail": "Contigs assembled from eight genome sequencing runs of six true seals and two fur seals.",
+      "links": [
+        {
+          "label": "github.com/IndexThePlanet/Logan",
+          "url": "https://github.com/IndexThePlanet/Logan"
+        }
+      ]
+    },
+    {
+      "name": "NCBI Gene",
+      "detail": "Record counts for *NLRP3* in bats and in free-tailed bats, retrieved on December 27, 2026.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/"
+        }
+      ]
+    },
+    {
+      "name": "UniProt",
+      "detail": "Human, mouse, and other query proteins for each gene, its paralogs, and its neighbors, and the human CXCL11 signal peptide, mature chain, and disulfide bonds (O14625).",
+      "links": [
+        {
+          "label": "uniprot.org",
+          "url": "https://www.uniprot.org/"
+        }
+      ]
+    },
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "Gene-burden evidence for *NPC1L1*, *MAP3K15*, and *NLRP3* from UK Biobank exome analyses (Regeneron, AstraZeneca, and Genebass) and from Genes & Health.",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/"
+        }
+      ]
+    },
+    {
+      "name": "gnomAD v4.1 and Human Protein Atlas v26",
+      "detail": "Loss-of-function constraint and variants for *ALKAL1* and *HTRA4*, and consensus tissue RNA for *HTRA4*.",
+      "links": [
+        {
+          "label": "gnomAD constraint",
+          "url": "https://gnomad.broadinstitute.org/downloads#v4-constraint"
+        },
+        {
+          "label": "v26.proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/ENSG00000169495-HTRA4/tissue"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl and UCSC Genome Browser",
+      "detail": "Mouse *Ubd* gene model and the GRCm39 sequence of the *Ubd* region; human, mouse, and rat *CXCL11* sequences, the dog *CXCL11* annotation (ENSCAFT00845052923), and the canFam4 *CXCL9*-to-*CXCL11* locus.",
+      "links": [
+        {
+          "label": "ensembl.org",
+          "url": "https://www.ensembl.org/Mus_musculus/Gene/Summary?g=ENSMUSG00000035186"
+        },
+        {
+          "label": "genome.ucsc.edu",
+          "url": "https://genome.ucsc.edu/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Sharma and Hiller 2020, NAR Genomics and Bioinformatics. “Losses of human disease-associated genes in placental mammals.”",
+      "url": "https://doi.org/10.1093/nargab/lqz012"
+    },
+    {
+      "n": 2,
+      "text": "Firshman et al. 2013, American Journal of Veterinary Research. “Evaluation of insulin secretion and action in New World camelids.”",
+      "url": "https://doi.org/10.2460/ajvr.74.1.96"
+    },
+    {
+      "n": 3,
+      "text": "Nag et al. 2022, Science Advances. “Human genetics uncovers MAP3K15 as an obesity-independent therapeutic target for diabetes.”",
+      "url": "https://doi.org/10.1126/sciadv.add5430"
+    },
+    {
+      "n": 4,
+      "text": "Prior et al. 2020, Toxicology Research. “Justification for species selection for pharmaceutical toxicity studies.”",
+      "url": "https://doi.org/10.1093/toxres/tfaa081"
+    },
+    {
+      "n": 5,
+      "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+      "url": "https://doi.org/10.1126/science.abn3107"
+    },
+    {
+      "n": 6,
+      "text": "Li 2023, Bioinformatics. “Protein-to-genome alignment with miniprot.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btad014"
+    },
+    {
+      "n": 7,
+      "text": "Camacho et al. 2009, BMC Bioinformatics. “BLAST+: architecture and applications.”",
+      "url": "https://doi.org/10.1186/1471-2105-10-421"
+    },
+    {
+      "n": 8,
+      "text": "Chikhi et al. 2024, bioRxiv. “Logan: planetary-scale genome assembly surveys life’s diversity.”",
+      "url": "https://doi.org/10.1101/2024.07.30.605881"
+    },
+    {
+      "n": 9,
+      "text": "Meadows et al. 2023, Genome Biology. “Genome sequencing of 2000 canids by the Dog10K consortium advances the understanding of demography, genome function and architecture.”",
+      "url": "https://doi.org/10.1186/s13059-023-03023-7"
+    },
+    {
+      "n": 10,
+      "text": "Salomon et al. 2008, Blood. “Reduced incidence of ischemic stroke in patients with severe factor XI deficiency.”",
+      "url": "https://doi.org/10.1182/blood-2007-10-120139"
+    },
+    {
+      "n": 11,
+      "text": "Salomon et al. 2011, Thrombosis and Haemostasis. “Patients with severe factor XI deficiency have a reduced incidence of deep-vein thrombosis.”",
+      "url": "https://doi.org/10.1160/TH10-05-0307"
+    },
+    {
+      "n": 12,
+      "text": "Oikonomou et al. 2026, Journal of Clinical Medicine. “Factor XI and XIa inhibitors: a state-of-the-art review across clinical indications.”",
+      "url": "https://doi.org/10.3390/jcm15197431"
+    },
+    {
+      "n": 13,
+      "text": "Pavlovich et al. 2018, Cell. “The Egyptian rousette genome reveals unexpected features of bat antiviral immunity.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.03.070"
+    },
+    {
+      "n": 14,
+      "text": "Musunuru et al. 2010, New England Journal of Medicine. “Exome sequencing, ANGPTL3 mutations, and familial combined hypolipidemia.”",
+      "url": "https://doi.org/10.1056/NEJMoa1002926"
+    },
+    {
+      "n": 15,
+      "text": "Tarugi et al. 2019, Journal of Biomedical Research. “Angiopoietin-like protein 3 (ANGPTL3) deficiency and familial combined hypolipidemia.”",
+      "url": "https://doi.org/10.7555/JBR.32.20170114"
+    },
+    {
+      "n": 16,
+      "text": "Pollin et al. 2008, Science. “A null mutation in human APOC3 confers a favorable plasma lipid profile and apparent cardioprotection.”",
+      "url": "https://doi.org/10.1126/science.1161524"
+    },
+    {
+      "n": 17,
+      "text": "Meyers et al. 2017, Journal of Lipid Research. “Aromatic residues in the C terminus of apolipoprotein C-III mediate lipid binding and LPL inhibition.”",
+      "url": "https://doi.org/10.1194/jlr.M071126"
+    },
+    {
+      "n": 18,
+      "text": "Myocardial Infarction Genetics Consortium Investigators (Stitziel et al.) 2014, New England Journal of Medicine. “Inactivating mutations in NPC1L1 and protection from coronary heart disease.”",
+      "url": "https://doi.org/10.1056/NEJMoa1405386"
+    },
+    {
+      "n": 19,
+      "text": "Graf et al. 2003, Journal of Biological Chemistry. “ABCG5 and ABCG8 are obligate heterodimers for protein trafficking and biliary cholesterol excretion.”",
+      "url": "https://doi.org/10.1074/jbc.M310223200"
+    },
+    {
+      "n": 20,
+      "text": "Berge et al. 2000, Science. “Accumulation of dietary cholesterol in sitosterolemia caused by mutations in adjacent ABC transporters.”",
+      "url": "https://doi.org/10.1126/science.290.5497.1771"
+    },
+    {
+      "n": 21,
+      "text": "Zuckerman et al. 2026, medRxiv. “Genetically proxied NLRP3 inflammasome downregulation and cardiovascular disease.”",
+      "url": "https://doi.org/10.64898/2026.11.16.26368176"
+    },
+    {
+      "n": 22,
+      "text": "Hirschmüller et al. 2026, medRxiv. “Genetically proxied NLRP3 activity and coronary artery disease risk: a drug-target Mendelian randomization study.”",
+      "url": "https://doi.org/10.64898/2026.11.20.26368563"
+    },
+    {
+      "n": 23,
+      "text": "Reshetnyak et al. 2015, Proceedings of the National Academy of Sciences. “Augmentor α and β (FAM150) are ligands of the receptor tyrosine kinases ALK and LTK: hierarchy and specificity of ligand-receptor interactions.”",
+      "url": "https://doi.org/10.1073/pnas.1520099112"
+    },
+    {
+      "n": 24,
+      "text": "FAM150A, FAM150B, and FAM150 antagonists and uses thereof. International patent application WO 2014/159074 (European counterpart EP 2970495), priority March 12, 2013.",
+      "url": "https://patentscope.wipo.int/search/en/WO2014159074"
+    },
+    {
+      "n": 25,
+      "text": "Cole et al. 1998, Journal of Experimental Medicine. “Interferon-inducible T cell alpha chemoattractant (I-TAC): a novel non-ELR CXC chemokine with potent activity on activated T cells through selective high affinity binding to CXCR3.”",
+      "url": "https://doi.org/10.1084/jem.187.12.2009"
+    },
+    {
+      "n": 26,
+      "text": "Lindblad-Toh et al. 2005, Nature. “Genome sequence, comparative analysis and haplotype structure of the domestic dog.”",
+      "url": "https://doi.org/10.1038/nature04338"
+    },
+    {
+      "n": 27,
+      "text": "Chow et al. 2022, Frontiers in Veterinary Science. “Canine polarized macrophages express distinct functional and transcriptomic profiles.”",
+      "url": "https://doi.org/10.3389/fvets.2022.988981"
+    },
+    {
+      "n": 28,
+      "text": "Bernat et al. 2015, ChemMedChem. “Ligand-biased and probe-dependent modulation of chemokine receptor CXCR3 signaling by negative allosteric modulators.”",
+      "url": "https://doi.org/10.1002/cmdc.201402507"
+    },
+    {
+      "n": 29,
+      "text": "Herrmann et al. 2018, Developmental and Comparative Immunology. “Canine macrophages can like human macrophages be in vitro activated toward the M2a subtype relevant in allergy.”",
+      "url": "https://doi.org/10.1016/j.dci.2018.01.005"
+    },
+    {
+      "n": 30,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.”",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 31,
+      "text": "Singh et al. 2015, Journal of Clinical Endocrinology and Metabolism. “Human HtrA4 expression is restricted to the placenta, is significantly up-regulated in early-onset preeclampsia, and high levels of HtrA4 cause endothelial dysfunction.”",
+      "url": "https://doi.org/10.1210/jc.2014-3969"
+    },
+    {
+      "n": 32,
+      "text": "Wang et al. 2019, FASEB Journal. “High levels of HtrA4 detected in preeclamptic circulation may disrupt endothelial cell function by cleaving the main VEGFA receptor KDR.”",
+      "url": "https://doi.org/10.1096/fj.201802151RR"
+    },
+    {
+      "n": 33,
+      "text": "Wang, Lim, and Nie 2019, Scientific Reports. “HtrA4 may play a major role in inhibiting endothelial repair in pregnancy complication preeclampsia.”",
+      "url": "https://doi.org/10.1038/s41598-019-39565-9"
+    },
+    {
+      "n": 34,
+      "text": "Yoo et al. 2025, Nature. “Complete sequencing of ape genomes.”",
+      "url": "https://doi.org/10.1038/s41586-025-08816-3"
+    },
+    {
+      "n": 35,
+      "text": "Wang, Li, and Nie 2024, Placenta. “HtrA4 is well conserved only in higher primates and functionally important for EVT differentiation.”",
+      "url": "https://doi.org/10.1016/j.placenta.2024.05.132"
+    },
+    {
+      "n": 36,
+      "text": "Seifert et al. 2012, Nature. “Skin shedding and tissue regeneration in African spiny mice (Acomys).”",
+      "url": "https://doi.org/10.1038/nature11499"
+    },
+    {
+      "n": 37,
+      "text": "Gawriluk et al. 2016, Nature Communications. “Comparative analysis of ear-hole closure identifies epimorphic regeneration as a discrete trait in mammals.”",
+      "url": "https://doi.org/10.1038/ncomms11164"
+    },
+    {
+      "n": 38,
+      "text": "Okamura et al. 2021, iScience. “Spiny mice activate unique transcriptional programs after severe kidney injury regenerating organ function without fibrosis.”",
+      "url": "https://doi.org/10.1016/j.isci.2021.103269"
+    },
+    {
+      "n": 39,
+      "text": "Peng et al. 2021, npj Regenerative Medicine. “Adult spiny mice (Acomys) exhibit endogenous cardiac recovery in response to myocardial infarction.”",
+      "url": "https://doi.org/10.1038/s41536-021-00186-4"
+    },
+    {
+      "n": 40,
+      "text": "Koopmans et al. 2021, npj Regenerative Medicine. “Ischemic tolerance and cardiac repair in the spiny mouse (Acomys).”",
+      "url": "https://doi.org/10.1038/s41536-021-00188-2"
+    },
+    {
+      "n": 41,
+      "text": "Shao et al. 2022, Aging. “Ubiquitin-like protein FAT10 promotes renal fibrosis by stabilizing USP7 to prolong CHK1-mediated G2/M arrest in renal tubular epithelial cells.”",
+      "url": "https://doi.org/10.18632/aging.204301"
+    },
+    {
+      "n": 42,
+      "text": "Yuan et al. 2026, Acta Pharmacologica Sinica. “Macrophage FOLR2 drives liver fibrosis via intercellular engagement of TGFβRII.”",
+      "url": "https://doi.org/10.1038/s41401-026-01878-7"
+    },
+    {
+      "n": 43,
+      "text": "Cohen et al. 2024, Nature Communications. “WNT-dependent interaction between inflammatory fibroblasts and FOLR2+ macrophages promotes fibrosis in chronic kidney disease.”",
+      "url": "https://doi.org/10.1038/s41467-024-44886-z"
+    },
+    {
+      "n": 44,
+      "text": "Patterson et al. 2017, Nature Genetics. “Frequency of mononuclear diploid cardiomyocytes underlies natural variation in heart regeneration.”",
+      "url": "https://doi.org/10.1038/ng.3929"
+    },
+    {
+      "n": 45,
+      "text": "Ahn et al. 2019, Nature Microbiology. “Dampened NLRP3-mediated inflammation in bats and implications for a special viral reservoir host.”",
+      "url": "https://doi.org/10.1038/s41564-019-0371-3"
+    },
+    {
+      "n": 46,
+      "text": "Dalit et al. 2022, Immunology and Cell Biology. “CXCL11 expressing C57BL/6 mice have intact adaptive immune responses to viral infection.”",
+      "url": "https://doi.org/10.1111/imcb.12541"
+    },
+    {
+      "n": 47,
+      "text": "Grecu et al. 2025, Life. “Epidemiology of chronic kidney disease (CKD) in cats: an analysis of the factors involved.”",
+      "url": "https://doi.org/10.3390/life15121856"
+    },
+    {
+      "n": 48,
+      "text": "Morales et al. 2026, Nature. “Reference genomes and fossils revise bat family phylogeny and biogeography.”",
+      "url": "https://doi.org/10.1038/s41586-026-11007-3"
+    },
+    {
+      "n": 49,
+      "text": "Miller-Butterworth et al. 2007, Molecular Biology and Evolution. “A family matter: conclusive resolution of the taxonomic position of the long-fingered bats, Miniopterus.”",
+      "url": "https://doi.org/10.1093/molbev/msm076"
+    },
+    {
+      "n": 50,
+      "text": "Ponczek et al. 2020, Blood Advances. “The evolution of factor XI and the kallikrein-kinin system.”",
+      "url": "https://doi.org/10.1182/bloodadvances.2020002456"
+    },
+    {
+      "n": 51,
+      "text": "Brenner et al. 2024, Journal of Zoo and Wildlife Medicine. “Use of viscoelastic coagulation testing in Megachiroptera (Pteropus hypomelanus and Pteropus vampyrus) reveals high variability in clot kinetics.”",
+      "url": "https://doi.org/10.1638/2023-0037"
+    },
+    {
+      "n": 52,
+      "text": "Xu et al. 2026, Circulation. “Dual control of low-density lipoprotein cholesterol levels by ANGPTL3 and ANGPTL8.”",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.126.080412"
+    },
+    {
+      "n": 53,
+      "text": "Dewey et al. 2017, New England Journal of Medicine. “Genetic and pharmacologic inactivation of ANGPTL3 and cardiovascular disease.”",
+      "url": "https://doi.org/10.1056/NEJMoa1612790"
+    },
+    {
+      "n": 54,
+      "text": "Stitziel et al. 2017, Journal of the American College of Cardiology. “ANGPTL3 deficiency and protection against coronary artery disease.”",
+      "url": "https://doi.org/10.1016/j.jacc.2017.02.030"
+    },
+    {
+      "n": 55,
+      "text": "Raal et al. 2020, New England Journal of Medicine. “Evinacumab for homozygous familial hypercholesterolemia.”",
+      "url": "https://doi.org/10.1056/NEJMoa2004215"
+    },
+    {
+      "n": 56,
+      "text": "Moretti et al. 2021, Laboratory Animals. “Haematological, serum biochemical and electrophoretic data on healthy captive Egyptian fruit bats (Rousettus aegyptiacus).”",
+      "url": "https://doi.org/10.1177/0023677220948542"
+    },
+    {
+      "n": 57,
+      "text": "Potter et al. 2021, Molecular Biology and Evolution. “Dietary diversification and specialization in Neotropical bats facilitated by early molecular evolution.”",
+      "url": "https://doi.org/10.1093/molbev/msab028"
+    },
+    {
+      "n": 58,
+      "text": "Tsimikas 2025, Current Atherosclerosis Reports. “Anti-apoC-III therapies and implications for treatment of pancreatitis and cardiovascular disease.”",
+      "url": "https://doi.org/10.1007/s11883-025-01345-4"
+    },
+    {
+      "n": 59,
+      "text": "Qin et al. 2011, Journal of Biological Chemistry. “Missense mutation in APOC3 within the C-terminal lipid binding domain of human ApoC-III results in impaired assembly and secretion of triacylglycerol-rich very low density lipoproteins: evidence that ApoC-III plays a major role in the formation of lipid precursors within the microsomal lumen.”",
+      "url": "https://doi.org/10.1074/jbc.M110.203679"
+    },
+    {
+      "n": 60,
+      "text": "TG and HDL Working Group of the Exome Sequencing Project, National Heart, Lung, and Blood Institute 2014, New England Journal of Medicine. “Loss-of-function mutations in APOC3, triglycerides, and coronary disease.”",
+      "url": "https://doi.org/10.1056/NEJMoa1307095"
+    },
+    {
+      "n": 61,
+      "text": "Jørgensen et al. 2014, New England Journal of Medicine. “Loss-of-function mutations in APOC3 and risk of ischemic vascular disease.”",
+      "url": "https://doi.org/10.1056/NEJMoa1308027"
+    },
+    {
+      "n": 62,
+      "text": "Backman et al. 2021, Nature. “Exome sequencing and analysis of 454,787 UK Biobank participants.”",
+      "url": "https://doi.org/10.1038/s41586-021-04103-z"
+    },
+    {
+      "n": 63,
+      "text": "Narushima et al. 2008, Molecular Pharmacology. “Niemann-Pick C1-like 1 mediates α-tocopherol transport.”",
+      "url": "https://doi.org/10.1124/mol.107.043034"
+    },
+    {
+      "n": 64,
+      "text": "Clauss et al. 2002, Journal of Wildlife Diseases. “Fat soluble vitamins in blood and tissues of free-ranging and captive rhinoceros.”",
+      "url": "https://doi.org/10.7589/0090-3558-38.2.402"
+    },
+    {
+      "n": 65,
+      "text": "Ghebremeskel et al. 1988, Comparative Biochemistry and Physiology A. “Serum alpha-tocopherol, all-trans retinol, total lipids and cholesterol in the black rhinoceros (Diceros bicornis).”",
+      "url": "https://doi.org/10.1016/0300-9629(88)90428-8"
+    },
+    {
+      "n": 66,
+      "text": "ZETIA (ezetimibe) US prescribing information, Organon, label effective November 16, 2026. Section 12.2, Pharmacodynamics.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=174e45e0-45bb-48b7-9e60-8f6cfc1d22bb"
+    },
+    {
+      "n": 67,
+      "text": "Higdon et al. 2007, BMC Evolutionary Biology. “Phylogeny and divergence of the pinnipeds (Carnivora: Mammalia) assessed using a multigene dataset.”",
+      "url": "https://doi.org/10.1186/1471-2148-7-216"
+    },
+    {
+      "n": 68,
+      "text": "Yu et al. 2002, PNAS. “Disruption of Abcg5 and Abcg8 in mice reveals their crucial role in biliary cholesterol secretion.”",
+      "url": "https://doi.org/10.1073/pnas.252582399"
+    },
+    {
+      "n": 69,
+      "text": "Solca et al. 2013, Journal of Lipid Research. “Dietary xenosterols lead to infertility and loss of abdominal adipose tissue in sterolin-deficient mice.”",
+      "url": "https://doi.org/10.1194/jlr.M031476"
+    },
+    {
+      "n": 70,
+      "text": "Naguro et al. 2012, Nature Communications. “ASK3 responds to osmotic stress and regulates blood pressure by suppressing WNK1-SPAK/OSR1 signaling in the kidney.”",
+      "url": "https://doi.org/10.1038/ncomms2283"
+    },
+    {
+      "n": 71,
+      "text": "Wang et al. 2021, Nature. “Rare variant contribution to human disease in 281,104 UK Biobank exomes.”",
+      "url": "https://doi.org/10.1038/s41586-021-03855-y"
+    },
+    {
+      "n": 72,
+      "text": "Karczewski et al. 2022, Cell Genomics. “Systematic single-variant and gene-based association testing of thousands of phenotypes in 394,841 UK Biobank exomes.”",
+      "url": "https://doi.org/10.1016/j.xgen.2022.100168"
+    },
+    {
+      "n": 73,
+      "text": "Finer et al. 2020, International Journal of Epidemiology. “Cohort profile: East London Genes & Health (ELGH), a community-based population genomics and health study in British Bangladeshi and British Pakistani people.”",
+      "url": "https://doi.org/10.1093/ije/dyz174"
+    },
+    {
+      "n": 74,
+      "text": "Mariathasan et al. 2006, Nature. “Cryopyrin activates the inflammasome in response to toxins and ATP.”",
+      "url": "https://doi.org/10.1038/nature04515"
+    },
+    {
+      "n": 75,
+      "text": "Guan et al. 2015, eLife. “FAM150A and FAM150B are activating ligands for anaplastic lymphoma kinase.”",
+      "url": "https://doi.org/10.7554/eLife.09811"
+    },
+    {
+      "n": 76,
+      "text": "Karczewski et al. 2020, Nature. “The mutational constraint spectrum quantified from variation in 141,456 humans.”",
+      "url": "https://doi.org/10.1038/s41586-020-2308-7"
+    },
+    {
+      "n": 77,
+      "text": "Ahmed et al. 2022, Proceedings of the National Academy of Sciences. “A hypothalamic pathway for Augmentor α-controlled body weight regulation.”",
+      "url": "https://doi.org/10.1073/pnas.2200476119"
+    },
+    {
+      "n": 78,
+      "text": "Sukumar et al. 2026, Disease Models and Mechanisms. “Anaplastic lymphoma kinase: functional insights from the Drosophila model system.”",
+      "url": "https://doi.org/10.1242/dmm.053141"
+    },
+    {
+      "n": 79,
+      "text": "Burns et al. 2006, Journal of Experimental Medicine. “A novel chemokine receptor for SDF-1 and I-TAC involved in cell survival, cell adhesion, and tumor development.”",
+      "url": "https://doi.org/10.1084/jem.20052144"
+    },
+    {
+      "n": 80,
+      "text": "UniProt Consortium 2025, Nucleic Acids Research. “UniProt: the Universal Protein Knowledgebase in 2025.” Entry O14625.",
+      "url": "https://doi.org/10.1093/nar/gkae1010"
+    },
+    {
+      "n": 81,
+      "text": "Liu et al. 2015, Molecular Medicine Reports. “Generation and characterization of mice with a conditional null allele of the HtrA4 gene.”",
+      "url": "https://doi.org/10.3892/mmr.2015.4291"
+    },
+    {
+      "n": 82,
+      "text": "Wang and Nie 2021, International Journal of Molecular Sciences. “Overview of human HtrA family proteases and their distinctive physiological roles and unique involvement in diseases, especially cancer and pregnancy complications.”",
+      "url": "https://doi.org/10.3390/ijms221910756"
+    },
+    {
+      "n": 83,
+      "text": "Aichem and Groettrup 2020, Journal of Cell Science. “The ubiquitin-like modifier FAT10 – much more than a proteasome-targeting signal.”",
+      "url": "https://doi.org/10.1242/jcs.246041"
+    },
+    {
+      "n": 84,
+      "text": "Ross et al. 2006, Journal of the American Society of Nephrology. “Role of ubiquitin-like protein FAT10 in epithelial apoptosis in renal disease.”",
+      "url": "https://doi.org/10.1681/ASN.2005070692"
+    },
+    {
+      "n": 85,
+      "text": "Gong et al. 2010, Journal of the American Society of Nephrology. “The ubiquitin-like protein FAT10 mediates NF-κB activation.”",
+      "url": "https://doi.org/10.1681/ASN.2009050479"
+    },
+    {
+      "n": 86,
+      "text": "O’Sullivan et al. 2023, Science Translational Medicine. “Indian Hedgehog release from TNF-activated renal epithelia drives local and remote organ fibrosis.”",
+      "url": "https://doi.org/10.1126/scitranslmed.abn0736"
+    },
+    {
+      "n": 87,
+      "text": "Ross, Klotman, and Klotman. US patent application 2009/0220515 A1, “Treatment and prevention of renal disease,” published September 3, 2009.",
+      "url": "https://patents.google.com/patent/US20090220515A1/en"
+    },
+    {
+      "n": 88,
+      "text": "Simkin et al. 2017, eLife. “Macrophages are necessary for epimorphic regeneration in African spiny mice.”",
+      "url": "https://doi.org/10.7554/eLife.24623"
+    },
+    {
+      "n": 89,
+      "text": "Qu et al. 2020, Biomedicine & Pharmacotherapy. “Folate and macrophage folate receptor-β in idiopathic pulmonary fibrosis disease: the potential therapeutic target?”",
+      "url": "https://doi.org/10.1016/j.biopha.2020.110711"
+    },
+    {
+      "n": 90,
+      "text": "Purdue Research Foundation. US patent 12,397,059 B2, “Compounds and methods for the treatment and prevention of fibrotic disease states and cancer,” issued August 26, 2025.",
+      "url": "https://patents.google.com/patent/US12397059B2/en"
+    },
+    {
+      "n": 91,
+      "text": "Gan et al. 2019, PLOS Genetics. “Tnni3k alleles influence ventricular mononuclear diploid cardiomyocyte frequency.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1008354"
+    },
+    {
+      "n": 92,
+      "text": "de Vrij et al. 2023, Frontiers in Physiology. “Hibernation and hemostasis.”",
+      "url": "https://doi.org/10.3389/fphys.2023.1207003"
+    },
+    {
+      "n": 93,
+      "text": "Bactrian Camels Genome Sequencing and Analysis Consortium 2012, Nature Communications. “Genome sequences of wild and domestic bactrian camels.”",
+      "url": "https://doi.org/10.1038/ncomms2192"
+    },
+    {
+      "n": 94,
+      "text": "Borenäs et al. 2021, EMBO Journal. “ALK ligand ALKAL2 potentiates MYCN-driven neuroblastoma in the absence of ALK mutation.”",
+      "url": "https://doi.org/10.15252/embj.2020105784"
+    },
+    {
+      "n": 95,
+      "text": "Gan et al. 2021, Human Molecular Genetics. “The prevalent I686T human variant and loss-of-function mutations in the cardiomyocyte-specific kinase gene TNNI3K cause adverse contractility and concentric remodeling in mice.”",
+      "url": "https://doi.org/10.1093/hmg/ddaa234"
+    },
+    {
+      "n": 96,
+      "text": "Chen et al. 2023, International Journal of Biological Sciences. “Ubiquitin like protein FAT10 repressed cardiac fibrosis after myocardial ischemic via mediating degradation of Smad3 dependent on FAT10-proteasome system.”",
+      "url": "https://doi.org/10.7150/ijbs.77677"
+    },
+    {
+      "n": 97,
+      "text": "Zhang et al. 2025, Frontiers in Immunology. “Folate receptor β performs an immune checkpoint function in activated macrophages.”",
+      "url": "https://doi.org/10.3389/fimmu.2025.1638907"
+    },
+    {
+      "n": 98,
+      "text": "Saleheen et al. 2017, Nature. “Human knockouts and phenotypic analysis in a cohort with a high rate of consanguinity.”",
+      "url": "https://doi.org/10.1038/nature22034"
+    },
+    {
+      "n": 99,
+      "text": "Liu et al. 2026, BMC Biology. “Extraordinary diversity of antiviral immune-related gene families across 38 bat species.”",
+      "url": "https://doi.org/10.1186/s12915-026-02571-1"
+    },
+    {
+      "n": 100,
+      "text": "Danneels et al. 2026, Genome Biology and Evolution. “Convergent and lineage-specific remodelling of the chemical defensome in marine mammals.”",
+      "url": "https://doi.org/10.1093/gbe/evag318"
+    },
+    {
+      "n": 101,
+      "text": "Huelsmann et al. 2019, Science Advances. “Genes lost during the transition from land to water in cetaceans highlight genomic changes associated with aquatic adaptations.”",
+      "url": "https://doi.org/10.1126/sciadv.aaw6671"
+    },
+    {
+      "n": 102,
+      "text": "Dornburg et al. 2021, Genome Biology and Evolution. “Comparative genomics within and across bilaterians illuminates the evolutionary history of ALK and LTK proto-oncogene origination and diversification.”",
+      "url": "https://doi.org/10.1093/gbe/evaa228"
+    },
+    {
+      "n": 103,
+      "text": "Guo et al. 2025, iScience. “Deciphering genetic adaptations of Old World camels through comparative genomic analyses across all camelid species.”",
+      "url": "https://doi.org/10.1016/j.isci.2025.112477"
+    },
+    {
+      "n": 104,
+      "text": "Li et al. 2026, Communications Biology. “INSIG1 parallel substitution drives lipid/sterol metabolic plasticity mediating desert adaptation in ungulates.”",
+      "url": "https://doi.org/10.1038/s42003-026-09523-z"
+    },
+    {
+      "n": 105,
+      "text": "Zheng et al. 2022, BMC Biology. “Gene losses may contribute to subterranean adaptations in naked mole-rat and blind mole-rat.”",
+      "url": "https://doi.org/10.1186/s12915-022-01243-0"
+    }
+  ],
+  "sketch": "sketches/wild-mammal-knockouts.svg"
+}

@@ -1,0 +1,19 @@
+number	field	source	note
+9	prior_art	[9]	Yang et al. 2026 Results 2.2: "Significant differences in UPR scores were observed in 10 tumor types ... Among these, nine cancer types showed increased UPR activity, whereas thyroid cancer exhibited a slight decrease"
+14	prior_art	[9]	Yang et al. 2026 Results 2.2: "We compared UPR levels between tumors and matched adjacent tissues across 14 TCGA cancer types"
+22	prior_art	[9]	Yang et al. 2026 Results 2.2: "we found elevated UPR activity in 22 of 28 cancer types (Figure S6)"; 22 is also the number of carcinoma types here (numbers.json states.n_tumour_types)
+28	prior_art	[9]	Yang et al. 2026 Results 2.2: "22 of 28 cancer types"
+51	evidence[4].body; terms.levels[0].plan	identifier	eIF2alpha serine 51 (S52 in UniProt P05198 numbering with the initiator methionine)
+5	terms.levels[0].plan; evidence[3].method	identifier; parameter	5' leader of ATF4 mRNA (identifier); minimum GTEx samples per normal state (common.py MIN_GTEX_STATE)
+3	evidence[3].method	parameter	minimum samples per study class (common.py MIN_SRA_STATE)
+10	summary; figures[0].caption; figures[1].caption; evidence[0].body	parameter	minimum tumour/adjacent-normal pairs per tumour type (common.py MIN_PAIRS)
+2	summary; card; significance; evidence; terms.levels[0].outcomes; figures	parameter	2-fold threshold used throughout; 2 million input reads (common.py MIN_READS); reporter-ratio threshold in the proposed experiment's outcomes
+4	terms.levels[0].outcomes	parameter	4-fold reporter-ratio threshold in the proposed experiment's outcomes
+1	summary; terms.levels[0].outcomes	parameter	ratio of 1 (no difference)
+0.05	evidence[0].body	parameter	significance level for the per-type Wilcoxon tests
+25	evidence[2].method	parameter	25th percentile of ischemic time within each GTEx tissue (02_scores.py)
+50	evidence[2].method	parameter	minimum GTEx tissue-group size for ischemic-time correlations (common.py MIN_ISCH_N)
+0.3	evidence[2].body	parameter	correlation level used to count tissues (numbers.json ischaemia.n_rho_gt_0_3)
+5.5	evidence[3].method	identifier	language model version (Claude Opus 5.5, Anthropic) that chose the public studies and assigned their classes
+0.1	summary; evidence[0].limitations	parameter	offset of the log2(TPM + offset) score in the sensitivity analysis (02_scores.py, results/offset_sensitivity.tsv)
+0.01	summary; evidence[0].limitations	parameter	offset of the log2(TPM + offset) score in the sensitivity analysis (02_scores.py, results/offset_sensitivity.tsv)

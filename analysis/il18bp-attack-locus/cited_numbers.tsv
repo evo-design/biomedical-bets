@@ -1,0 +1,19 @@
+number	field	source	note
+1000	evidence[0].method	parameter	minimum UMIs per cell (cell filter)
+500	evidence[0].method	parameter	minimum genes per cell; also the sibling analysis's looser UMI filter
+200	evidence[0].method	parameter	minimum genes per cell in the sibling analysis's looser filter
+25	evidence[0].method	parameter	maximum mitochondrial share (%)
+2	evidence[0].method	parameter	INS share of UMIs (%) for SC-beta cells; minimum PTPRC reads for immune cells; twofold threshold
+10	evidence[0].body	parameter	per-cell rule: >= 10 SC-beta cells per graft and clean SC-beta >= 10x control; hashtag minimum counts
+3	evidence[0].body	parameter	per-cell rule: >= 3 grafts, >= 3% positive, >= 3x control share; hashtag ratio; >= 3 samples with 1 CPM
+5	evidence[0].body	parameter	per-cell rule: >= 5x ambient expectation; adult rules: median treated level >= 5 CPM
+1	summary	parameter	pseudocount 1 CPM; 1 CPM threshold for resting expression; at least one read; 1% bound of the leak
+20	evidence[3].method	parameter	minimum gated beta cells per donor or pseudobulk
+24	figures[0].caption	parameter	co-culture time point (h)
+48	summary	parameter	time point (h) of single-stimulus and poly(I:C) arms
+6	summary	parameter	exposure time (h) in GSE251730
+18	summary	parameter	exposure time (h) in GSE251730
+0.1	figures[1].caption	parameter	plotting offset (CPM + 0.1)
+0.01	figures[0].caption	parameter	plotting offset (CPM + 0.01)
+3′	summary	identifier	3′ untranslated region
+4	evidence[3].method	identifier	donor 4 in GSE274264

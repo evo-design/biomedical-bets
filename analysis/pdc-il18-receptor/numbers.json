@@ -1,0 +1,358 @@
+{
+ "dataset_sizes": {
+  "haemopedia_human": 12,
+  "haemopedia_mouse": 57,
+  "hao_cells": 161764,
+  "hao_celltypes": 31,
+  "hpa": 18,
+  "immgen_array": 217,
+  "immgen_mnp": 137,
+  "immgen_uli": 127,
+  "monaco": 29
+ },
+ "haemopedia_max_gap_other_cells": 0.36,
+ "haemopedia_pairs": {
+  "CD4T": {
+   "human_rank": 0.721,
+   "mouse_population": "CD4T",
+   "mouse_rank": 0.856
+  },
+  "CD8T": {
+   "human_rank": 0.689,
+   "mouse_population": "CD8T",
+   "mouse_rank": 0.902
+  },
+  "Eo": {
+   "human_rank": 0.862,
+   "mouse_population": "Eo",
+   "mouse_rank": 0.497
+  },
+  "Mono": {
+   "human_rank": 0.336,
+   "mouse_population": "MonoPB",
+   "mouse_rank": 0.369
+  },
+  "NK": {
+   "human_rank": 0.879,
+   "mouse_population": "NK",
+   "mouse_rank": 0.994
+  },
+  "Neut": {
+   "human_rank": 0.784,
+   "mouse_population": "NeutPB",
+   "mouse_rank": 0.765
+  },
+  "NveB": {
+   "human_rank": 0.427,
+   "mouse_population": "Fob",
+   "mouse_rank": 0.43
+  },
+  "myDC": {
+   "human_rank": 0.644,
+   "mouse_population": "cDC2",
+   "mouse_rank": 0.408
+  },
+  "pDC": {
+   "human_rank": 0.845,
+   "mouse_population": "pDC",
+   "mouse_rank": 0.372
+  }
+ },
+ "haemopedia_pdc_rank_gap": 0.47,
+ "haemopedia_second_gap_other_cells": 0.24,
+ "human": {
+  "aida": {
+   "cdc2_il18r1": 17.5,
+   "cdc2_il18r1_rank": 0.661,
+   "n_universe": 15886,
+   "pdc_donor_groups": 121,
+   "pdc_il18r1": 60.3,
+   "pdc_il18r1_detected": 0.395,
+   "pdc_il18r1_detected_pct": 39.5,
+   "pdc_il18r1_rank": 0.855,
+   "pdc_il18rap": 2.06,
+   "pdc_il18rap_rank": 0.426,
+   "pdc_n_cells": 3537,
+   "pdc_n_cells_kept": 2277,
+   "pdc_pooled_cpm": 60.2,
+   "unit": "CPM"
+  },
+  "haemopedia_human": {
+   "n_universe": 15951,
+   "nk_il18r1": 105.2,
+   "nk_il18r1_rank": 0.879,
+   "nk_il18rap": 361.5,
+   "nk_il18rap_rank": 0.971,
+   "pdc_il18r1": 73.7,
+   "pdc_il18r1_rank": 0.845,
+   "pdc_il18rap": 9.39,
+   "pdc_il18rap_rank": 0.587,
+   "unit": "RPKM"
+  },
+  "hao": {
+   "cdc2_il18r1": 15.9,
+   "n_donors": 8,
+   "n_universe": 15430,
+   "nk_cd56bright_il18r1": 161.0,
+   "nk_cd56bright_il18rap": 115.0,
+   "nk_il18r1": 43.3,
+   "nk_il18r1_rank": 0.821,
+   "nk_il18rap": 70.3,
+   "nk_il18rap_rank": 0.889,
+   "pdc_donor_cpm_max": 94.2,
+   "pdc_donor_cpm_min": 48.5,
+   "pdc_donor_ncells_min": 40,
+   "pdc_il18r1": 67.6,
+   "pdc_il18r1_detected": 0.506,
+   "pdc_il18r1_detected_pct": 50.6,
+   "pdc_il18r1_rank": 0.89,
+   "pdc_il18rap": 1.29,
+   "pdc_il18rap_rank": 0.41,
+   "pdc_lilra4_detected_pct": 98.0,
+   "pdc_n_cells": 861,
+   "unit": "CPM"
+  },
+  "hpa": {
+   "n_universe": 15897,
+   "nk_il18r1": 45.8,
+   "nk_il18r1_rank": 0.903,
+   "nk_il18rap": 120.7,
+   "nk_il18rap_rank": 0.961,
+   "pdc_il18r1": 10.4,
+   "pdc_il18r1_rank": 0.766,
+   "pdc_il18rap": 0.8,
+   "pdc_il18rap_rank": 0.495,
+   "unit": "nTPM"
+  },
+  "monaco": {
+   "n_universe": 15897,
+   "nk_il18r1": 39.2,
+   "nk_il18r1_rank": 0.791,
+   "nk_il18rap": 448.9,
+   "nk_il18rap_rank": 0.99,
+   "pdc_il18r1": 55.2,
+   "pdc_il18r1_rank": 0.825,
+   "pdc_il18rap": 8.2,
+   "pdc_il18rap_rank": 0.557,
+   "unit": "nTPM"
+  },
+  "n_datasets": 6,
+  "n_donors_cohorts": {
+   "aida": 508,
+   "onek1k": 981
+  },
+  "nk_il18r1_rank_max": 0.903,
+  "nk_il18r1_rank_min": 0.791,
+  "nk_il18rap_max": 448.9,
+  "nk_il18rap_min": 70.3,
+  "onek1k": {
+   "n_universe": 15891,
+   "pdc_donor_groups": 12,
+   "pdc_il18r1": 30.4,
+   "pdc_il18r1_detected": 0.113,
+   "pdc_il18r1_detected_pct": 11.3,
+   "pdc_il18r1_rank": 0.83,
+   "pdc_il18rap": 3.69,
+   "pdc_il18rap_rank": 0.511,
+   "pdc_n_cells": 1897,
+   "pdc_n_cells_kept": 196,
+   "pdc_pooled_cpm": 23.9,
+   "unit": "CPM"
+  },
+  "pdc_il18r1_rank_max": 0.89,
+  "pdc_il18r1_rank_min": 0.766,
+  "pdc_il18rap_max": 9.39,
+  "pdc_il18rap_min": 0.8,
+  "pdc_il18rap_rank_max": 0.587,
+  "pdc_il18rap_rank_min": 0.41
+ },
+ "mouse": {
+  "haemopedia_mouse": {
+   "cdc2_il18r1": 1.7,
+   "cdc2_il18r1_rank": 0.408,
+   "il18r1_max": 0.59,
+   "il18r1_min": 0.59,
+   "il18r1_rank_max": 0.372,
+   "il18r1_rank_min": 0.372,
+   "n_pdc_populations": 1,
+   "n_universe": 15979,
+   "pdc": {
+    "pDC": {
+     "bst2_rank": 1.0,
+     "il18r1": 0.59,
+     "il18r1_rank": 0.372,
+     "il18rap": 0.51,
+     "il18rap_rank": 0.365
+    }
+   },
+   "reference": {
+    "il18r1": 639.7,
+    "il18r1_rank": 0.994,
+    "il18rap": 872.3,
+    "il18rap_rank": 0.996,
+    "population": "NK"
+   }
+  },
+  "immgen_array": {
+   "il18r1_max": 30.21,
+   "il18r1_min": 22.06,
+   "il18r1_rank_max": 0.111,
+   "il18r1_rank_min": 0.067,
+   "n_nk_populations": 12,
+   "n_pdc_populations": 4,
+   "n_universe": 14592,
+   "nk_rank_min": 0.892,
+   "pdc": {
+    "DC.pDC.8+.MLN": {
+     "bst2_rank": 0.999,
+     "il18r1": 30.21,
+     "il18r1_rank": 0.111,
+     "il18rap": 36.48,
+     "il18rap_rank": 0.155
+    },
+    "DC.pDC.8+.SLN": {
+     "bst2_rank": 0.999,
+     "il18r1": 24.71,
+     "il18r1_rank": 0.074,
+     "il18rap": 38.16,
+     "il18rap_rank": 0.169
+    },
+    "DC.pDC.8+.Sp": {
+     "bst2_rank": 0.999,
+     "il18r1": 22.06,
+     "il18r1_rank": 0.067,
+     "il18rap": 31.55,
+     "il18rap_rank": 0.141
+    },
+    "DC.pDC.8-.Sp": {
+     "bst2_rank": 0.999,
+     "il18r1": 23.3,
+     "il18r1_rank": 0.074,
+     "il18rap": 32.06,
+     "il18rap_rank": 0.141
+    }
+   },
+   "reference": {
+    "il18r1": 1014.6,
+    "il18r1_rank": 0.967,
+    "il18rap": 3392.0,
+    "il18rap_rank": 0.997,
+    "population": "NK.Sp"
+   }
+  },
+  "immgen_mnp": {
+   "dn_bm_nkg7_rank": 0.936,
+   "dn_sp_nkg7_rank": 0.828,
+   "il18r1_max": 9.25,
+   "il18r1_min": 0.0,
+   "il18r1_rank_max": 0.481,
+   "il18r1_rank_min": 0.096,
+   "il18rap_max": 61.1,
+   "il18rap_min": 0.07,
+   "migratory_cdc2_il18r1": 108.0,
+   "n_pdc_populations": 7,
+   "n_universe": 15588,
+   "pdc": {
+    "DC.pDC.120g8p11cintp6Cp.Lv": {
+     "bst2_rank": 0.998,
+     "il18r1": 2.98,
+     "il18r1_rank": 0.433,
+     "il18rap": 8.04,
+     "il18rap_rank": 0.5
+    },
+    "DC.pDC.DN.BM": {
+     "bst2_rank": 0.928,
+     "il18r1": 9.25,
+     "il18r1_rank": 0.481,
+     "il18rap": 61.1,
+     "il18rap_rank": 0.751
+    },
+    "DC.pDC.DN.Sp": {
+     "bst2_rank": 0.952,
+     "il18r1": 3.22,
+     "il18r1_rank": 0.421,
+     "il18rap": 15.23,
+     "il18rap_rank": 0.573
+    },
+    "DC.pDC.DP.BM": {
+     "bst2_rank": 0.998,
+     "il18r1": 0.0,
+     "il18r1_rank": 0.096,
+     "il18rap": 0.07,
+     "il18rap_rank": 0.233
+    },
+    "DC.pDC.SigHn6Cp.BM": {
+     "bst2_rank": 0.991,
+     "il18r1": 0.23,
+     "il18r1_rank": 0.331,
+     "il18rap": 1.67,
+     "il18rap_rank": 0.42
+    },
+    "DC.pDC.SigHn6Cp.Sp": {
+     "bst2_rank": 0.996,
+     "il18r1": 1.28,
+     "il18r1_rank": 0.402,
+     "il18rap": 1.72,
+     "il18rap_rank": 0.42
+    },
+    "DC.pDC.SigHp6Cn.BM": {
+     "bst2_rank": 0.998,
+     "il18r1": 4.99,
+     "il18r1_rank": 0.467,
+     "il18rap": 5.13,
+     "il18rap_rank": 0.469
+    }
+   },
+   "reference": {
+    "il18r1": 108.3,
+    "il18r1_rank": 0.919,
+    "il18rap": 41.9,
+    "il18rap_rank": 0.781,
+    "population": "DC.mig.11bp.LuLN"
+   }
+  },
+  "immgen_uli": {
+   "il18r1_max": 0.53,
+   "il18r1_min": 0.53,
+   "il18r1_rank_max": 0.325,
+   "il18r1_rank_min": 0.325,
+   "n_pdc_populations": 1,
+   "n_universe": 15588,
+   "nk_il18r1_max": 333.0,
+   "nk_il18r1_min": 248.0,
+   "nk_over_pdc_fold": 470.0,
+   "nk_rank_min": 0.96,
+   "pdc": {
+    "DC.pDC.Sp": {
+     "bst2_rank": 0.998,
+     "il18r1": 0.53,
+     "il18r1_rank": 0.325,
+     "il18rap": 1.59,
+     "il18rap_rank": 0.4
+    }
+   },
+   "reference": {
+    "il18r1": 333.2,
+    "il18r1_rank": 0.975,
+    "il18rap": 1930.5,
+    "il18rap_rank": 0.999,
+    "population": "NK.27-11b+.Sp"
+   }
+  },
+  "n_other_populations_bst2": 525,
+  "n_pdc_main": 9,
+  "n_pdc_populations": 13,
+  "n_pdc_rank_below_half": 13,
+  "other_bst2_rank_max": 0.996,
+  "pdc_il18r1_rank_max": 0.481,
+  "pdc_il18r1_rank_min": 0.067,
+  "pdc_il18rap_rank_max": 0.751,
+  "pdc_il18rap_rank_min": 0.141,
+  "pdc_less_pure_bst2_rank_max": 0.996,
+  "pdc_less_pure_bst2_rank_min": 0.928,
+  "pdc_main_bst2_rank_min": 0.998,
+  "pdc_main_il18rap_rank_max": 0.5,
+  "pdc_main_il18rap_rank_min": 0.141
+ },
+ "universe_genes": 16108
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "parabiosis-chip-layout",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Data quality",
+  "topics": [
+    "Parabiosis",
+    "Epigenetic clocks",
+    "Batch effects"
+  ],
+  "title": "GSE224361 parabiosis liver groups sit on separate array chips, but sequencing suggests clock results may hold",
+  "short": "Parabiosis array chips",
+  "card": "In a mouse parabiosis study of epigenetic rejuvenation, the compared liver groups sit on separate methylation array chips. Lane-balanced sequencing of the same livers suggests the reported age differences may still hold.",
+  "significance": "In a mouse experiment reporting that old animals joined to young partners become epigenetically younger, the liver groups being compared were run on separate methylation array chips, although a companion paper describes randomized chips. The main array comparisons are therefore also comparisons between chips. Two checks suggest the published findings may nonetheless hold: clock differences remain within a shared chip and with chip in the model, and sequencing of the same livers on balanced lanes gives similar group differences. This matters because these arrays are reused to validate new aging clocks, and an unmodeled chip effect can enlarge or shrink apparent rejuvenation. Reanalyses therefore need a chip term, while the central finding itself does not appear to be an artifact of the layout.",
+  "summary": "We propose that in GEO series GSE224361, the methylation arrays from a mouse parabiosis study, the long-term liver groups that are compared with each other were run on separate array chips. Array comparisons between these groups are therefore also comparisons between chips. Sequencing of the same livers suggests that the reported differences in epigenetic age may largely hold. In heterochronic parabiosis, an old mouse is surgically joined to a young one so that they share a circulation; isochronic pairs of the same age serve as controls. Zhang et al. reported that about three months of attachment made the livers and blood of old mice epigenetically younger, that the effect persisted two months after detachment, and that the old partners lived longer [1]. Poganik et al. reported from the same arrays that young heterochronic partners aged and then recovered after detachment, and their methods state that samples were randomized to avoid batch and chip effects [2]. The liver arrays have since served as validation data for a new aging clock [3].\n\nThe IDAT file names deposited for each array include the identifier of its chip. All 5 old heterochronic livers are on one chip (A) and all 5 old isochronic livers on another (B), with no chip in common. The young groups are separated the same way. Of the heterochronic and isochronic pairs, only the detached old groups share a chip, with 3 and 4 livers on chip A (Fig. 1A). The 19 livers of a separate five-week arm are spread over 4 chips, with every group on each. We trained liver clocks on 1,080 mouse liver arrays from the Mammalian Methylation Consortium [4], after removing 39 arrays also present in this series, and applied them to the 59 livers (Fig. 1B). As run, old heterochronic livers read 5.5 to 6.2 months younger than old isochronic ones. In the primary within-chip test, detached heterochronic livers on chip A read 3.9 to 4.3 months younger than detached isochronic livers on the same chip. In an exploratory model with chip as a covariate, old heterochronic livers read 3.8 to 4.7 months younger than old isochronic ones (Fig. 1C).\n\nReduced-representation bisulfite sequencing (RRBS) of the same livers, with every group spread across all 5 sequencing lanes, gives an independent check (Fig. 1D). We used three published RRBS clocks, with the coefficients compiled by Meer et al. [5], and a signature trained on the isochronic mice. On these measures, old heterochronic minus old isochronic was −0.24 to −0.48 of each measure's gap between old and young isochronic mice, compared with −0.33 on the array as run and −0.28 with chip offsets removed. Every interval for the difference between platforms included zero (Fig. 1E). The young attached contrast was similar (+0.27 on the array as run, +0.23 chip-adjusted, and +0.22 to +0.45 by RRBS). In an exploratory comparison, the detached old contrast was smaller on the array (−0.24, against −0.27 to −0.44), but clearly so only compared with the trained signature. The ratio of attached to detached old effects on the array fell from 1.38 as run to 1.11 with chip offsets removed, inside the RRBS range of 0.73 to 1.20. A reanalysis of the sequencing data alone by another group also reported that methylation changes opposing aging persisted after detachment [6]. The layout does not change the published directions, but array reanalyses need chip in the model, because clock estimates are known to vary with slide position [7]. Measuring the stored liver DNA on chips with randomized groups would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five panels showing the compared long-term parabiosis liver groups on separate array chips, array ages colored by chip, clock differences that persist within a chip and with chip adjustment, sequencing lanes balanced across groups, and similar group differences on array and sequencing.",
+      "caption": "The compared long-term parabiosis liver groups in GSE224361 sit on separate array chips, yet clock differences persist within a chip, with chip in the model, and in sequencing of the same mice. Het, heterochronic (joined to a partner of the other age); iso, isochronic (same-age partner); detached, sampled two months after separation; 5 weeks, a separate short-term arm. (A) Number of liver arrays per group on each chip (A–H), read from the IDAT file names. (B) Array age of each long-term liver from the clock trained on all CpGs, colored by chip; gray bars mark actual age. (C) Differences in array age between groups for three clocks, built from the 2,500 CpGs most positively (rising) or most negatively (falling) correlated with age, or from all CpGs: as run, with chip as a covariate (exploratory; 40 long-term livers), within chip A (3 vs 4 livers), and in the five-week arm, where groups share chips. (D) Number of liver RRBS libraries per group on each of 5 sequencing lanes. (E) Heterochronic minus isochronic differences in units of each measure's gap between old and young isochronic mice, for the 40 mice on both platforms: the all-CpG array clock as run (filled diamonds) and with chip offsets from the model in C removed (open diamonds), and four RRBS measures (the whole-lifespan clock of Meer et al. and the young-age and blood clocks compiled with it, and a signature trained on isochronic mice).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Chip identifiers in the deposited file names place the compared long-term liver groups on separate array chips.",
+      "body": "GSE224361 lists two IDAT files per array, named by chip and position. Among the 40 long-term livers, all 5 old heterochronic livers are on chip A and all 5 old isochronic livers on chip B. The 5 young heterochronic livers share chip C with the 5 detached young heterochronic livers, 4 of 5 young isochronic livers are on chip D, and the 5 detached young isochronic livers are on chip B. Of the heterochronic and isochronic pairs, only the detached old groups share a chip, with 3 heterochronic and 4 isochronic livers on chip A. In the five-week arm, all three groups appear on each of 4 chips. Every one of the 119 processed beta columns carried the values of the array assigned by its IDAT names (Fig. 1A).",
+      "limitations": "Chip identity comes from file names. The authors' laboratory records, which a supplementary table of the original study may list, were not available. Hearts, kidneys, brains, and fat in the same series were not examined.",
+      "data": "GEO GSE224361 series matrix (IDAT file names, groups, mouse IDs, and ages) and processed beta values.",
+      "method": "The chip and position were parsed from each IDAT name. Each series-matrix sample was correlated with every processed beta column across 37,554 CpGs and assigned to its best match, which agreed with the IDAT assignment for every array."
+    },
+    {
+      "heading": "Clock differences between heterochronic and isochronic livers persist within a shared chip and with chip in the model.",
+      "body": "Clocks trained on independent mouse livers (cross-validated r = 0.977 to 0.982) read old heterochronic livers 5.5 to 6.2 months younger than old isochronic livers as run, a comparison that is also between chips A and B. In the primary within-chip test, the 3 detached heterochronic livers on chip A read 3.9 to 4.3 months younger than the 4 detached isochronic livers there (P = 0.018 to 0.033). In exploratory models with chip as a covariate across all 40 long-term livers, old heterochronic livers read 3.8 to 4.7 months younger than old isochronic ones (P = 0.0002 to 0.008), and young heterochronic livers read 3.8 to 4.7 months older than young isochronic ones (P = 0.012 to 0.069). On chip C, the age acceleration of young heterochronic livers exceeded that of detached young heterochronic livers by 3.8 to 4.4 months, in line with the reported recovery after detachment. However, detached young isochronic livers also read 1.1 to 1.6 months below attached ones, on other chips, so part of this drop may not be specific to heterochronic partners (Fig. 1B, C).",
+      "limitations": "The within-chip comparison has 3 and 4 livers, and chip adjustment rests on the few arrays that link chips, single livers in two cases. The adjusted model's P values also assume equal variance in all groups, although old livers vary more, so they are optimistic. These are retrained clocks, not the published ones.",
+      "data": "GSE224361 liver arrays; GEO GSE223748 mouse liver arrays for training.",
+      "method": "Ridge regression on the 2,500 CpGs most positively or most negatively correlated with age, or on all CpGs, trained on 1,080 GSE223748 mouse livers after removing 39 arrays shared with GSE224361 (same chip and position), with five-fold cross-validation. Chip-adjusted estimates come from least-squares regression of age acceleration (array age minus actual age) on group and chip; within-chip contrasts use Welch t tests."
+    },
+    {
+      "heading": "In the five-week arm, where every group spans the same chips, chip has no detectable effect on clock readings.",
+      "body": "The 19 livers of the five-week arm sit on 4 chips, each holding all three groups. Old heterochronic and old isochronic livers differed by −0.3 to +0.3 months (P ≥ 0.53), and adding chip to a model with group did not improve the fit (F test P = 0.73 to 0.89). Old isochronic livers read 16.4 to 17.7 months older than young isochronic ones, close to their difference in actual age, so the clocks resolve age in this arm (Fig. 1C).",
+      "limitations": "The published liver-trained clock also found no reduction at five weeks, although three other published clocks found a small one [1], so this arm shows the absence of a detectable chip effect, not the absence of rejuvenation. Four chips and 19 livers give limited power for a small chip effect.",
+      "data": "GSE224361 five-week liver arrays.",
+      "method": "Clocks as above. F test comparing least-squares models of array age on group with and without chip."
+    },
+    {
+      "heading": "Sequencing of the same livers, balanced across lanes, gives group differences similar to the array's.",
+      "body": "In GSE224442, the 46 liver RRBS libraries place every group on each of 5 sequencing lanes (Fig. 1D). Three published RRBS clocks, with coefficients as compiled by Meer et al. [5], and a signature trained on isochronic mice all separated old from young isochronic mice completely (AUC = 1.0). For the 40 mice measured on both platforms, in units of each measure's gap between old and young isochronic mice, old heterochronic minus old isochronic was −0.33 on the array and −0.24 to −0.48 by RRBS, and young heterochronic minus young isochronic was +0.27, compared with +0.22 to +0.45. Seven of the eight array-minus-RRBS bootstrap intervals for these attached-state contrasts included zero. The exception, the young contrast against the trained signature, differed by 0.06 (95% interval 0.01 to 0.11; Fig. 1E). These array values are as run. With chip offsets removed, the array contrasts were −0.28 and +0.23. The difference for that exception shrank to 0.01, and the young contrast against the young-age clock became the one interval that excluded zero, by a narrow margin (array lower by 0.22).",
+      "limitations": "Mice are matched across platforms by their labels and ages only. The published liver clock compiled by Meer et al. failed the positive control (AUC = 0.87) and was not used.",
+      "data": "GEO GSE224442 series matrix and Bismark coverage files; clock coefficients compiled by Meer et al. [5].",
+      "method": "Published clocks used methylated and unmethylated counts pooled over each clock position and its neighbors, coverage of at least 5, and the CpG mean for missing values (0.5 where no sample covered a CpG). The signature was a cross-fitted ridge regression on the 3,000 CpGs most correlated with age in isochronic mice, among CpGs with coverage of at least 10 in 90% of samples. Array age came from the all-CpG clock, as run and with each array's chip offset from the chip-adjusted model of the second item subtracted. Contrasts were divided by each measure's old-minus-young isochronic gap, and 2,000 paired bootstrap resamples of mice within groups gave intervals for the array-minus-RRBS difference. For chip-adjusted values the offsets were held fixed, so those intervals omit the offsets' uncertainty. The trained signature was not refitted in each resample, so its intervals omit the uncertainty of training."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Chip-adjusted arrays and lane-balanced sequencing both agree with the published findings, so the layout does not overturn them",
+      "body": "The layout matters for how the arrays should be analyzed, not for whether old mice joined to young ones show younger livers. Chip-adjusted and within-chip array contrasts keep the published directions in both old and young mice. Sequencing of the same livers, which the original study ran in randomized libraries and reported as agreeing with the arrays [1], gives similar attached-state differences. A sequencing-only reanalysis also reported that methylation changes opposing aging persisted after detachment [6]."
+    },
+    {
+      "heading": "Within-chip comparisons are small, and chip adjustment depends on the few arrays that link chips",
+      "body": "Only chip A holds two groups that differ in partner age (3 and 4 livers), and the chip terms of the adjusted model rest on the few livers of split groups (2 detached old heterochronic livers on chip C, and 1 detached old isochronic and 1 young isochronic liver on chip B). On the clock built from falling CpGs, the old difference shrank from 6.2 months as run to 3.8 months with chip in the model. A smaller published effect is a drop in epigenetic age of young isochronic mice after detachment [2]. It read −1.1 to −1.6 months as run (P = 0.022 to 0.047) and −1.6 to −2.3 months with chip in the model (P = 0.07 to 0.11). The adjusted estimate is larger but less certain, because with chip in the model it compares the detached livers with the one young isochronic liver on their chip. Magnitudes thus depend on chip handling, even where directions do not."
+    },
+    {
+      "heading": "The randomization statement may describe other experiments in the companion study rather than the long-term liver arrays",
+      "body": "The methods sentence on randomized chips belongs to a paper that also profiled stress models in mice and humans [2], and it may refer to those experiments or to the longitudinal samples it mentions. The long-term parabiosis arrays may have been run as each group was collected, and a supplementary table of the original study, not available here, may record chips. None of this implies an error in the reported biology, but reusers still need the chip information provided by the file names."
+    },
+    {
+      "heading": "The array reads the detached old contrast smaller than the trained sequencing signature",
+      "body": "In an exploratory comparison, detached old heterochronic minus isochronic was −0.24 of the age gap on the array (−0.25 chip-adjusted) and −0.27 to −0.44 by RRBS. The difference was clear only for the trained signature (0.20, 95% interval 0.12 to 0.28; 0.19, 0.10 to 0.27 chip-adjusted). The ratio of attached to detached old effects was 1.38 on the array as run, above the RRBS range of 0.73 to 1.20, but 1.11 with chip offsets removed, inside that range. Compared with the trained signature (0.73), the ratio still differed (by 0.38, 95% interval 0.06 to 0.84, with offsets and the trained signature held fixed). Estimates of how much rejuvenation persists after detachment are therefore imprecise, even though persistence itself appears on both platforms."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Refit published clocks with chip terms",
+        "plan": "Apply the published universal and liver clocks to the GSE224361 liver arrays, estimate group differences with chip as a covariate and within chip A, and report them next to the published values.",
+        "outcomes": "Adjusted differences close to the published ones would show that the layout changes little. Differences reduced by half or more would show that published magnitudes carry a chip component. Reversed signs would contradict the sequencing data and call for a technical explanation."
+      },
+      {
+        "title": "Re-run stored DNA on randomized chips",
+        "plan": "Hybridize stored liver DNA from the long-term groups onto new chips with groups randomized across chips and positions, and compare clock differences with the original arrays mouse by mouse.",
+        "outcomes": "Matching group differences would show that the original layout was harmless. Smaller differences would measure the chip contribution directly. No differences on the new chips would point to the original arrays, though the sequencing data argue against that."
+      },
+      {
+        "title": "Recheck analyses that reused the arrays",
+        "plan": "Repeat published analyses that used the GSE224361 liver contrasts to validate aging clocks, adding chip as a covariate or restricting comparisons to livers on the same chip.",
+        "outcomes": "Unchanged results would show that the reuse was sound. Weaker results would mean that part of the reported validation came from chip differences. Results that hinge on clocks built from falling CpGs would deserve the closest look."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How should a reanalysis of these arrays handle the chips?",
+      "a": "Fit chip as a covariate alongside group, compare the detached old groups within chip A, and check estimates against the RRBS data of the same mice in GSE224442. Chip identifiers can be read from the IDAT file names in GEO."
+    },
+    {
+      "q": "Why might the detached old contrast differ between platforms?",
+      "a": "Both detached old groups are mostly on chip A, so their array contrast is the one least affected by chips. Only one RRBS measure differed clearly from the array, so the gap may be chance, a property of the clocks used, or a real difference in what the two platforms capture. These data cannot tell these explanations apart."
+    }
+  ],
+  "prior_art": "Zhang et al. described the methylation array as an independent platform alongside RRBS, which they randomized across libraries, and reported agreement between the two [1]. Poganik et al., using the same arrays, stated that samples were randomized to avoid batch and chip effects, and reported that sequencing-based clocks agreed with the array clocks [2]. Meyer and Schumacher used the GSE224361 liver contrast to validate a new aging clock without modeling chips [3], and Kovalchuk et al. reanalyzed only the sequencing data [6]. Sehgal et al. reported that clock estimates vary when technical replicates differ in slide location [7]. None of these reports the group-wise chip layout of the long-term liver arrays.",
+  "data": [
+    {
+      "name": "Parabiosis methylation arrays (GEO GSE224361)",
+      "detail": "HorvathMammalMethylChip40 series matrix with IDAT file names, groups, mouse IDs, and ages, and processed beta values; 59 liver arrays used.",
+      "links": [
+        {
+          "label": "GSE224361",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224361"
+        }
+      ]
+    },
+    {
+      "name": "Mammalian Methylation Consortium arrays (GEO GSE223748)",
+      "detail": "Series matrix and normalized beta values; 1,080 mouse liver arrays not shared with GSE224361 trained the clocks.",
+      "links": [
+        {
+          "label": "GSE223748",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223748"
+        }
+      ]
+    },
+    {
+      "name": "Same-mouse liver RRBS (GEO GSE224442)",
+      "detail": "Series matrix (mouse IDs, ages, and sequencing lanes in file names) and Bismark coverage files of 46 liver libraries.",
+      "links": [
+        {
+          "label": "GSE224442",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224442"
+        }
+      ]
+    },
+    {
+      "name": "RRBS clocks compiled by Meer et al.",
+      "detail": "Supplementary file 3 of the eLife article: CpG positions and weights of the whole-lifespan clock built there and of the published young-age, blood, and liver clocks.",
+      "links": [
+        {
+          "label": "eLife supplementary file",
+          "url": "https://cdn.elifesciences.org/articles/40675/elife-40675-supp3-v2.xlsx"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Zhang et al. 2023, Nature Aging. “Multi-omic rejuvenation and lifespan extension on exposure to youthful circulation.”",
+      "url": "https://doi.org/10.1038/s43587-023-00451-9"
+    },
+    {
+      "n": 2,
+      "text": "Poganik et al. 2023, Cell Metabolism. “Biological age is increased by stress and restored upon recovery.”",
+      "url": "https://doi.org/10.1016/j.cmet.2023.03.015"
+    },
+    {
+      "n": 3,
+      "text": "Meyer and Schumacher 2024, Nature Aging. “Aging clocks based on accumulating stochastic variation.”",
+      "url": "https://doi.org/10.1038/s43587-024-00619-x"
+    },
+    {
+      "n": 4,
+      "text": "Lu et al. 2023, Nature Aging. “Universal DNA methylation age across mammalian tissues.”",
+      "url": "https://doi.org/10.1038/s43587-023-00462-6"
+    },
+    {
+      "n": 5,
+      "text": "Meer et al. 2018, eLife. “A whole lifespan mouse multi-tissue DNA methylation clock.”",
+      "url": "https://doi.org/10.7554/eLife.40675"
+    },
+    {
+      "n": 6,
+      "text": "Kovalchuk et al. 2026, The Journals of Gerontology, Series A. “Youthful circulation reshapes age-associated DNA methylation across blood and liver.”",
+      "url": "https://doi.org/10.1093/gerona/glag258"
+    },
+    {
+      "n": 7,
+      "text": "Sehgal et al. 2026, Aging Cell. “Biological versus technical reliability of epigenetic clocks and implications for disease prognosis and intervention response.”",
+      "url": "https://doi.org/10.1111/acel.70635"
+    }
+  ],
+  "sketch": "sketches/parabiosis-chip-layout.svg"
+}

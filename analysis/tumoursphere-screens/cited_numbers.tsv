@@ -1,0 +1,38 @@
+number	field	source	note
+1238	figures[0].caption; evidence[1].data; data[0]	identifier	BioGRID-ORCS screen identifier (Han 2020, NCI-H23 2D)
+1240	figures[0].caption; evidence[1].data; data[0]	identifier	BioGRID-ORCS screen identifier (NCI-H23 3D)
+1242	figures[0].caption; evidence[0].data; data[0]	identifier	BioGRID-ORCS screen identifier (NCI-H23 3D/2D)
+1243	figures[0].caption; evidence[1].data	identifier	BioGRID-ORCS screen identifier (NCI-H2009 2D)
+1244	figures[0].caption; evidence[1].data	identifier	BioGRID-ORCS screen identifier (NCI-H2009 3D)
+1245	figures[0].caption; evidence[0].data	identifier	BioGRID-ORCS screen identifier (NCI-H2009 3D/2D)
+1246	figures[0].caption; evidence[1].data	identifier	BioGRID-ORCS screen identifier (NCI-H1975 2D)
+1247	figures[0].caption; evidence[1].data	identifier	BioGRID-ORCS screen identifier (NCI-H1975 3D)
+1248	figures[0].caption; evidence[0].data; data[0]	identifier	BioGRID-ORCS screen identifier (NCI-H1975 3D/2D)
+2569	everywhere	identifier	BioGRID-ORCS screen identifier (Stiff 2024, HCC1395)
+2570	everywhere	identifier	BioGRID-ORCS screen identifier (Stiff 2024, MCF-7)
+2.0	data; evidence	identifier	"BioGRID-ORCS release 2.0.19 (the number parser reads ""2.0"")"
+24	data[3]	identifier	DepMap release 24Q4 (if parsed)
+25	data[1]	identifier	access date, 25 December 2026
+80	prior_art	[1]	"Stiff et al. 2024 Results: ""The screen performance was excellent with over 80% of the library mapped at time 0 (T0) and in the 2D or 3D samples"""
+4	evidence[2].limitations	[1]	"Stiff et al. 2024: ""split the screen into 2D/3D growth conditions and cultured for 4 weeks""; ORCS index DURATION ""4 Weeks"""
+97	summary	[6]	"Herranz-Ors et al. 2026: ""This identified 654 shared core fitness genes and 97 that were unique to organoids"""
+0.67	evidence[1].body	[12]	"Doench et al. 2016: ""producing AUC values of 0.77 and 0.80, versus GeCKO AUC values of 0.67 to 0.70"" (guide-level, A375)"
+0.70	evidence[1].body	[12]	as above
+0.77	evidence[1].body	[12]	as above
+0.80	evidence[1].body	[12]	as above
+1	evidence[2].body	[10]	"MAGeCK-VISPR Table 1: zero sgRNAs ""At most 1 % of total sgRNAs""; also: parameter Spearman-Brown formula 2r/(1 + r)"
+0.1	evidence[2].body	[10]	"MAGeCK-VISPR Table 1: Gini index of log-scaled counts ""At most 0.1 for plasmid or initial state samples"""
+0.2	evidence[2].body	[10]	"MAGeCK-VISPR Table 1: ""and at most 0.2 for negative selection samples"""
+100	evidence[2].body; evidence[3].body	parameter	guide filter: at least 100 reads at T0 (sensitivity analysis)
+10	evidence[2].body	parameter	count threshold: guides with fewer than 10 reads
+−1	figures[0].caption; evidence[1].body	parameter	DepMap essential set: median Chronos below -1
+−0.05	figures[0].caption; evidence[1].body	parameter	DepMap non-essential set: median Chronos above -0.05
+95	everywhere	parameter	confidence level of intervals
+0.001	evidence[2].method	parameter	relative tolerance for calling two scores equal
+0.0001	evidence[2].method	parameter	absolute tolerance for calling two scores equal (np.isclose atol)
+0.5	terms.levels[1].outcomes	parameter	correlation threshold named in the re-screen outcome
+2	evidence[3].method	parameter	at least two guides in each half; formula 2r/(1 + r)
+3	figures[0].caption	identifier	3 lung pairs (count of pairs from three lines)
+6	figures[0].caption	identifier	6 lung-breast pairs (3 x 2)
+9	data[1]	identifier	GEO series last update date, 9 August 2024
+22	data[4]	identifier	HGNC download date, December 22, 2026

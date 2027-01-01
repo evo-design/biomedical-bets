@@ -1,0 +1,649 @@
+{
+ "catalog": {
+  "GCST90090801_rs6913474-C": {
+   "author": "Gudjonsson A",
+   "beta": 0.444894,
+   "ci": "[0.41-0.48] unit increase",
+   "n": "5,367 Icelandic ancestry individuals",
+   "p": 2e-119,
+   "trait": "Serum levels of protein NQO2"
+  },
+  "GCST90265420_rs6913474-G": {
+   "author": "Schlosser P",
+   "beta": 0.541,
+   "ci": "[0.5-0.58] unit decrease",
+   "n": "4,134 European ancestry individuals",
+   "p": 1e-161,
+   "trait": "Urine isoxanthopterin levels in chronic kidney disease"
+  },
+  "GCST90265884_rs6913474-G": {
+   "author": "Schlosser P",
+   "beta": 0.371,
+   "ci": "[0.33-0.41] unit decrease",
+   "n": "4,809 European ancestry individuals",
+   "p": 6e-76,
+   "trait": "Urine pterin levels in chronic kidney disease"
+  },
+  "GCST90301166_rs12200513-A": {
+   "author": "Feofanova EV",
+   "beta": 0.689,
+   "ci": "[0.58-0.8] unit increase",
+   "n": "918 European, Hispanic or African American individuals",
+   "p": 1e-36,
+   "trait": "Metabolite levels (pterin)"
+  },
+  "GCST90427898_rs1143684-C": {
+   "author": "Western D",
+   "beta": 0.9934,
+   "ci": "[0.95-1.04] unit decrease",
+   "n": "3,506 European ancestry individuals",
+   "p": 8e-319,
+   "trait": "Ribosyldihydronicotinamide dehydrogenase [quinone] levels"
+  }
+ },
+ "concordance": {
+  "csf_isoxanthopterin_min_p_in_window_": {
+   "n": 308.0,
+   "n_same_direction": "",
+   "pearson_r": 0.01105
+  },
+  "isoxanthopterin_1e-100": {
+   "n": 117.0,
+   "n_same_direction": 117.0,
+   "pearson_r": 0.6486
+  },
+  "isoxanthopterin_1e-50": {
+   "n": 144.0,
+   "n_same_direction": 144.0,
+   "pearson_r": 0.6564
+  },
+  "pterin_1e-100": {
+   "n": 117.0,
+   "n_same_direction": 117.0,
+   "pearson_r": 0.7153
+  },
+  "pterin_1e-50": {
+   "n": 144.0,
+   "n_same_direction": 144.0,
+   "pearson_r": 0.7053
+  }
+ },
+ "conditional": {
+  "isoxanthopterin_r+": {
+   "cond_missense": 10.347,
+   "cond_noncoding": 19.75,
+   "z_missense": 20.479,
+   "z_noncoding": 26.503
+  },
+  "isoxanthopterin_r-": {
+   "cond_missense": 34.74,
+   "cond_noncoding": 38.599,
+   "z_missense": 20.479,
+   "z_noncoding": 26.503
+  },
+  "nqo2_protein_r+": {
+   "cond_missense": 30.156,
+   "cond_noncoding": 20.532,
+   "z_missense": 42.645,
+   "z_noncoding": 36.48
+  },
+  "nqo2_protein_r-": {
+   "cond_missense": 63.732,
+   "cond_noncoding": 59.783,
+   "z_missense": 42.645,
+   "z_noncoding": 36.48
+  },
+  "pterin_r+": {
+   "cond_missense": 9.005,
+   "cond_noncoding": 12.91,
+   "z_missense": 15.855,
+   "z_noncoding": 18.356
+  },
+  "pterin_r-": {
+   "cond_missense": 25.901,
+   "cond_noncoding": 27.503,
+   "z_missense": 15.855,
+   "z_noncoding": 18.356
+  }
+ },
+ "csf_isoxanthopterin_window": {
+  "min_p": 0.01105,
+  "n_variants": 308
+ },
+ "gtex": {
+  "rs1143684": {
+   "median_nes": -0.53457,
+   "min_p": 1.01818e-58,
+   "n_rna_up": 0,
+   "n_sig": 19,
+   "up": "T"
+  },
+  "rs12200513": {
+   "median_nes": 0.379072,
+   "min_p": 2.14833e-19,
+   "n_rna_up": 25,
+   "n_sig": 25,
+   "up": "A"
+  },
+  "rs2756078": {
+   "median_nes": null,
+   "min_p": null,
+   "n_rna_up": 0,
+   "n_sig": 0,
+   "up": "A"
+  },
+  "rs3823096": {
+   "median_nes": 0.371812,
+   "min_p": 8.83279e-22,
+   "n_rna_up": 24,
+   "n_sig": 24,
+   "up": "T"
+  }
+ },
+ "gtex_summary": {
+  "n_tissues_with_nqo2_eqtl": 49
+ },
+ "ld": {
+  "phase_rs12200513_rs1143684": {
+   "eur_freq_rs1143684_T": 0.789264413518887,
+   "eur_freq_rs12200513_A": 0.395626242544732,
+   "r2_if_coupling": 0.17478125414291393,
+   "r2_if_repulsion": 0.40788324494006406,
+   "sign_r": "+"
+  },
+  "rs12200513": {
+   "d_prime": 0.999977,
+   "r2": 0.174773
+  },
+  "rs3823096": {
+   "d_prime": 0.999974,
+   "r2": 0.18141
+  },
+  "rs6913474_rs1143684": {
+   "d_prime": 0.984842,
+   "r2": 0.212139
+  },
+  "rs6913474_rs12200513": {
+   "d_prime": 0.941418,
+   "r2": 0.708226
+  }
+ },
+ "studies": {
+  "GCST90090801": {
+   "accession": "GCST90090801",
+   "n": 5367
+  },
+  "GCST90301166": {
+   "accession": "GCST90301166",
+   "n": 918
+  },
+  "biopterin": {
+   "accession": "GCST90264874",
+   "n": 4897
+  },
+  "csf_dihydrobiopterin": {
+   "accession": "GCST90290920",
+   "n": 977
+  },
+  "csf_isoxanthopterin": {
+   "accession": "GCST90291058",
+   "n": 977
+  },
+  "dihydrobiopterin": {
+   "accession": "GCST90265032",
+   "n": 3644
+  },
+  "dihydroneopterin": {
+   "accession": "GCST90264740",
+   "n": 2746
+  },
+  "isoxanthopterin": {
+   "accession": "GCST90265420",
+   "n": 4134
+  },
+  "neopterin": {
+   "accession": "GCST90265716",
+   "n": 4826
+  },
+  "nqo2_protein": {
+   "accession": "GCST90427898",
+   "n": 3506
+  },
+  "pterin": {
+   "accession": "GCST90265884",
+   "n": 4809
+  },
+  "xanthopterin": {
+   "accession": "GCST90266866",
+   "n": 4780
+  }
+ },
+ "variants": {
+  "rs1143684-T": {
+   "biopterin": {
+    "beta": 0.008371,
+    "ci_hi": 0.039889759999999996,
+    "ci_lo": -0.02314776,
+    "p": 0.602671,
+    "se": 0.016081,
+    "z": 0.5206
+   },
+   "consequence": "L47F",
+   "csf_dihydrobiopterin": {
+    "beta": 0.01086,
+    "ci_hi": 0.11226824399999999,
+    "ci_lo": -0.090548244,
+    "p": 0.8338,
+    "se": 0.0517389,
+    "z": 0.2099
+   },
+   "csf_isoxanthopterin": {
+    "beta": 0.003936,
+    "ci_hi": 0.101625732,
+    "ci_lo": -0.093753732,
+    "p": 0.9371,
+    "se": 0.0498417,
+    "z": 0.079
+   },
+   "dihydrobiopterin": {
+    "beta": 0.04161,
+    "ci_hi": 0.08924583999999999,
+    "ci_lo": -0.006025839999999998,
+    "p": 0.0868844,
+    "se": 0.024304,
+    "z": 1.7121
+   },
+   "dihydroneopterin": {
+    "beta": -0.03662,
+    "ci_hi": 0.04165063999999999,
+    "ci_lo": -0.11489063999999999,
+    "p": 0.359131,
+    "se": 0.039934,
+    "z": -0.917
+   },
+   "isoxanthopterin": {
+    "beta": 0.533154,
+    "ci_hi": 0.58418064,
+    "ci_lo": 0.48212736,
+    "p": 3.28295e-93,
+    "se": 0.026034,
+    "z": 20.4791
+   },
+   "neopterin": {
+    "beta": 0.027728,
+    "ci_hi": 0.06124792,
+    "ci_lo": -0.0057919199999999955,
+    "p": 0.104945,
+    "se": 0.017102,
+    "z": 1.6213
+   },
+   "nqo2_protein": {
+    "beta": 0.998778,
+    "ci_hi": 1.0446829640000002,
+    "ci_lo": 0.9528730360000001,
+    "p": 7.97995e-319,
+    "se": 0.0234209,
+    "z": 42.6447
+   },
+   "position": 3010156,
+   "pterin": {
+    "beta": 0.379389,
+    "ci_hi": 0.42628984,
+    "ci_lo": 0.33248816,
+    "p": 1.30011e-56,
+    "se": 0.023929,
+    "z": 15.8548
+   },
+   "xanthopterin": {
+    "beta": -0.05013,
+    "ci_hi": -0.016747280000000003,
+    "ci_lo": -0.08351272,
+    "p": 0.00324799,
+    "se": 0.017032,
+    "z": -2.9433
+   }
+  },
+  "rs12200513-A": {
+   "biopterin": {
+    "beta": -0.015912,
+    "ci_hi": 0.011535840000000002,
+    "ci_lo": -0.04335984,
+    "p": 0.255845,
+    "se": 0.014004,
+    "z": -1.1362
+   },
+   "consequence": "noncoding",
+   "csf_dihydrobiopterin": {
+    "beta": 0.1594,
+    "ci_hi": 0.24998394799999998,
+    "ci_lo": 0.06881605199999999,
+    "p": 0.000588,
+    "se": 0.0462163,
+    "z": 3.449
+   },
+   "csf_isoxanthopterin": {
+    "beta": -0.01889,
+    "ci_hi": 0.06886625599999999,
+    "ci_lo": -0.106646256,
+    "p": 0.6732,
+    "se": 0.0447736,
+    "z": -0.4219
+   },
+   "dihydrobiopterin": {
+    "beta": 0.007215,
+    "ci_hi": 0.048472999999999995,
+    "ci_lo": -0.034043,
+    "p": 0.731791,
+    "se": 0.02105,
+    "z": 0.3428
+   },
+   "dihydroneopterin": {
+    "beta": -0.017574,
+    "ci_hi": 0.05091819999999999,
+    "ci_lo": -0.08606619999999998,
+    "p": 0.615041,
+    "se": 0.034945,
+    "z": -0.5029
+   },
+   "isoxanthopterin": {
+    "beta": 0.540634,
+    "ci_hi": 0.58061604,
+    "ci_lo": 0.5006519599999999,
+    "p": 9.02068e-155,
+    "se": 0.020399,
+    "z": 26.503
+   },
+   "neopterin": {
+    "beta": 0.018582,
+    "ci_hi": 0.047750719999999997,
+    "ci_lo": -0.010586719999999997,
+    "p": 0.211792,
+    "se": 0.014882,
+    "z": 1.2486
+   },
+   "nqo2_protein": {
+    "beta": 0.75789,
+    "ci_hi": 0.798610372,
+    "ci_lo": 0.717169628,
+    "p": 2.86418e-246,
+    "se": 0.0207757,
+    "z": 36.4796
+   },
+   "position": 3001024,
+   "pterin": {
+    "beta": 0.376764,
+    "ci_hi": 0.416993,
+    "ci_lo": 0.336535,
+    "p": 2.93718e-75,
+    "se": 0.020525,
+    "z": 18.3563
+   },
+   "xanthopterin": {
+    "beta": -0.065471,
+    "ci_hi": -0.036343440000000005,
+    "ci_lo": -0.09459856,
+    "p": 1.05448e-05,
+    "se": 0.014861,
+    "z": -4.4056
+   }
+  },
+  "rs2756078-A": {
+   "biopterin": {
+    "beta": 0.008324,
+    "ci_hi": 0.03985059999999999,
+    "ci_lo": -0.023202599999999997,
+    "p": 0.604793,
+    "se": 0.016085,
+    "z": 0.5175
+   },
+   "consequence": "noncoding",
+   "csf_dihydrobiopterin": {
+    "beta": 0.01086,
+    "ci_hi": 0.11226824399999999,
+    "ci_lo": -0.090548244,
+    "p": 0.8338,
+    "se": 0.0517389,
+    "z": 0.2099
+   },
+   "csf_isoxanthopterin": {
+    "beta": 0.003936,
+    "ci_hi": 0.101625732,
+    "ci_lo": -0.093753732,
+    "p": 0.9371,
+    "se": 0.0498417,
+    "z": 0.079
+   },
+   "dihydrobiopterin": {
+    "beta": 0.041778,
+    "ci_hi": 0.08942756,
+    "ci_lo": -0.005871559999999998,
+    "p": 0.0857139,
+    "se": 0.024311,
+    "z": 1.7185
+   },
+   "dihydroneopterin": {
+    "beta": -0.036633,
+    "ci_hi": 0.04166116,
+    "ci_lo": -0.11492716,
+    "p": 0.35911,
+    "se": 0.039946,
+    "z": -0.9171
+   },
+   "isoxanthopterin": {
+    "beta": 0.533501,
+    "ci_hi": 0.5845394,
+    "ci_lo": 0.4824626,
+    "p": 2.78245e-93,
+    "se": 0.02604,
+    "z": 20.4877
+   },
+   "neopterin": {
+    "beta": 0.027664,
+    "ci_hi": 0.06119372,
+    "ci_lo": -0.005865719999999998,
+    "p": 0.105843,
+    "se": 0.017107,
+    "z": 1.6171
+   },
+   "nqo2_protein": {
+    "beta": 0.997527,
+    "ci_hi": 1.0434008000000001,
+    "ci_lo": 0.9516532000000001,
+    "p": 1.57761e-318,
+    "se": 0.023405,
+    "z": 42.6203
+   },
+   "position": 3009869,
+   "pterin": {
+    "beta": 0.379393,
+    "ci_hi": 0.42630559999999995,
+    "ci_lo": 0.3324804,
+    "p": 1.37697e-56,
+    "se": 0.023935,
+    "z": 15.851
+   },
+   "xanthopterin": {
+    "beta": -0.050005,
+    "ci_hi": -0.01661248,
+    "ci_lo": -0.08339752,
+    "p": 0.00333416,
+    "se": 0.017037,
+    "z": -2.9351
+   }
+  },
+  "rs3823096-T": {
+   "biopterin": {
+    "beta": -0.006103,
+    "ci_hi": 0.02078624,
+    "ci_lo": -0.03299224,
+    "p": 0.656452,
+    "se": 0.013719,
+    "z": -0.4449
+   },
+   "consequence": "noncoding",
+   "csf_dihydrobiopterin": {
+    "beta": 0.1331,
+    "ci_hi": 0.22150266400000002,
+    "ci_lo": 0.04469733599999999,
+    "p": 0.003244,
+    "se": 0.0451034,
+    "z": 2.951
+   },
+   "csf_isoxanthopterin": {
+    "beta": 0.02398,
+    "ci_hi": 0.10948264799999999,
+    "ci_lo": -0.061522647999999985,
+    "p": 0.5827,
+    "se": 0.0436238,
+    "z": 0.5497
+   },
+   "dihydrobiopterin": {
+    "beta": 0.010483,
+    "ci_hi": 0.05087468,
+    "ci_lo": -0.02990868,
+    "p": 0.61099,
+    "se": 0.020608,
+    "z": 0.5087
+   },
+   "dihydroneopterin": {
+    "beta": -0.006198,
+    "ci_hi": 0.06083399999999999,
+    "ci_lo": -0.07322999999999999,
+    "p": 0.856181,
+    "se": 0.0342,
+    "z": -0.1812
+   },
+   "isoxanthopterin": {
+    "beta": 0.515773,
+    "ci_hi": 0.5551062800000001,
+    "ci_lo": 0.47643972,
+    "p": 1.13515e-145,
+    "se": 0.020068,
+    "z": 25.7013
+   },
+   "neopterin": {
+    "beta": 0.015529,
+    "ci_hi": 0.04412736,
+    "ci_lo": -0.01306936,
+    "p": 0.287199,
+    "se": 0.014591,
+    "z": 1.0643
+   },
+   "nqo2_protein": {
+    "beta": 0.735386,
+    "ci_hi": 0.7761410639999999,
+    "ci_lo": 0.694630936,
+    "p": 1.16413e-233,
+    "se": 0.0207934,
+    "z": 35.3663
+   },
+   "position": 3014249,
+   "pterin": {
+    "beta": 0.353682,
+    "ci_hi": 0.39315836,
+    "ci_lo": 0.31420564,
+    "p": 4.98416e-69,
+    "se": 0.020141,
+    "z": 17.5603
+   },
+   "xanthopterin": {
+    "beta": -0.056251,
+    "ci_hi": -0.027674200000000003,
+    "ci_lo": -0.08482780000000001,
+    "p": 0.00011426,
+    "se": 0.01458,
+    "z": -3.8581
+   }
+  },
+  "rs6913474-C": {
+   "biopterin": {
+    "beta": -0.025015,
+    "ci_hi": 0.0018409200000000028,
+    "ci_lo": -0.05187092,
+    "p": 0.0679014,
+    "se": 0.013702,
+    "z": -1.8256
+   },
+   "consequence": "",
+   "csf_dihydrobiopterin": {
+    "beta": 0.1248,
+    "ci_hi": 0.212915328,
+    "ci_lo": 0.036684672,
+    "p": 0.005603,
+    "se": 0.0449568,
+    "z": 2.776
+   },
+   "csf_isoxanthopterin": {
+    "beta": -0.05068,
+    "ci_hi": 0.03443809599999999,
+    "ci_lo": -0.13579809599999998,
+    "p": 0.2436,
+    "se": 0.0434276,
+    "z": -1.167
+   },
+   "dihydrobiopterin": {
+    "beta": 0.005397,
+    "ci_hi": 0.04583376,
+    "ci_lo": -0.03503976,
+    "p": 0.793642,
+    "se": 0.020631,
+    "z": 0.2616
+   },
+   "dihydroneopterin": {
+    "beta": -0.031058,
+    "ci_hi": 0.03619744,
+    "ci_lo": -0.09831344,
+    "p": 0.365412,
+    "se": 0.034314,
+    "z": -0.9051
+   },
+   "isoxanthopterin": {
+    "beta": 0.54085,
+    "ci_hi": 0.5799696400000001,
+    "ci_lo": 0.50173036,
+    "p": 1.01917e-161,
+    "se": 0.019959,
+    "z": 27.0981
+   },
+   "neopterin": {
+    "beta": 0.0126,
+    "ci_hi": 0.04112584,
+    "ci_lo": -0.015925839999999997,
+    "p": 0.386634,
+    "se": 0.014554,
+    "z": 0.8657
+   },
+   "position": 2996087,
+   "pterin": {
+    "beta": 0.370554,
+    "ci_hi": 0.4099304,
+    "ci_lo": 0.3311776,
+    "p": 5.77143e-76,
+    "se": 0.02009,
+    "z": 18.4447
+   },
+   "xanthopterin": {
+    "beta": -0.073073,
+    "ci_hi": -0.044578519999999996,
+    "ci_lo": -0.10156748,
+    "p": 4.99809e-07,
+    "se": 0.014538,
+    "z": -5.0263
+   }
+  }
+ },
+ "window_urine_only": {
+  "isoxanthopterin": {
+   "min_urine_p_protein_p_above_0.05": 7.87062e-45,
+   "n_protein_p_above_0.05": 51,
+   "n_protein_p_ge_1e-50": 144,
+   "n_urine_p_below_1e-8": 288
+  },
+  "pterin": {
+   "min_urine_p_protein_p_above_0.05": 8.05028e-14,
+   "n_protein_p_above_0.05": 13,
+   "n_protein_p_ge_1e-50": 34,
+   "n_urine_p_below_1e-8": 178
+  }
+ }
+}

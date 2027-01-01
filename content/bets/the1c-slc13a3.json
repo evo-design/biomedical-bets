@@ -1,0 +1,238 @@
+{
+  "slug": "the1c-slc13a3",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Cell therapy",
+  "topics": [
+    "Transposable elements",
+    "Tumor antigens",
+    "Melanoma"
+  ],
+  "title": "A retrotransposon-driven *SLC13A3* RNA in about 30% of melanomas may encode a shared melanocyte-lineage antigen",
+  "short": "THE1C-SLC13A3 in melanoma",
+  "card": "About 30% of melanomas may splice a retrotransposon exon into *SLC13A3*, which healthy tissues barely do, possibly encoding a shared antigen. One T-cell therapy or vaccine could then serve many patients.",
+  "significance": "Roughly three in ten melanomas may use a dormant retrotransposon inside the *SLC13A3* gene as a start site, making a shortened RNA whose first 40 amino acids would match no annotated human protein. Because this does not depend on mutations, one T-cell therapy or vaccine against these peptides could serve many patients. The RNA appears largely confined to the pigment-cell lineage. Healthy tissues, skin included, show almost no trace of it, but pigment cells grown in a dish make it, as do a few stimulated immune cells. Its risks would therefore resemble those of pigment-cell antigens already targeted in melanoma, where engineered T cells have damaged skin, eye, and ear. Two measurements would test its value: the RNA in fresh, uncultured pigment cells, and the peptides on melanoma cells.",
+  "summary": "We propose that a THE1C retrotransposon, an ancient long terminal repeat inside intron 10 of *SLC13A3*, acts as a promoter in about 30% of cutaneous melanomas and in cultured melanocytes, but not in the melanocytes of intact skin. We further propose that the RNA it starts may encode a shared, lineage-restricted melanoma antigen that does not depend on mutations. Retrotransposon promoters reawakened in tumors produce chimeric transcripts [1][2] and antigens from junctions between transposon and gene exons [3]. Shah and colleagues' pan-cancer catalog of such transcripts already lists this one in a supplementary table, with counts in 167 melanomas of The Cancer Genome Atlas (TCGA), but neither discusses it nor includes it among the candidates that passed its normal-tissue filters [1]. We counted the splice junction from the THE1C exon to *SLC13A3* exon 11 in public RNA-seq [4][5] and called a sample positive at 5 or more reads making up at least 5% of the reads at each of its splice sites. By this rule, the junction was present in 32 of 103 primary and 102 of 369 metastatic TCGA melanomas, in none of 10,134 samples of 32 other tumor types, and in none of 18,877 samples from 54 normal tissues of the Genotype-Tissue Expression project (GTEx v8) [6] (Fig. 1B). In positive tumors the THE1C exon supplied most reads entering exon 11 (median share 0.87 in primary tumors), and 12 of the 13 cancer cell lines with at least 5 junction reads are melanomas [7] (Fig. 1E).\n\nSome cultured melanocytes, one nevus, and a few stimulated immune cells also make the RNA, which matters for safety. Counting only runs with at least 20 reads on a junction of the melanocyte genes *MLANA* or *PMEL*, 13 of 174 runs of cultured melanocytes in public archives (7.5%), from 3 of 19 studies, had at least 2 junction reads, compared with 284 of 1,982 melanoma runs (14.3%) from 43 of 103 studies (Fig. 2B). One adult epidermal melanocyte culture from ENCODE had 30 reads [8], a tumor-like level, and 1 of 27 common nevi was positive [9]. Of 12,288 runs labeled as monocytes, macrophages, or dendritic cells, 4 had at least 5 reads (at most 13), 3 of them from THP-1 monocytic leukemia cells treated with the phorbol ester TPA or from macrophages treated with bacterial lipopolysaccharide (LPS) (Fig. 2D). The transcript is therefore best described as lineage-restricted, and a therapy aimed at it would need the safety testing given to melanocyte antigens.\n\nMelanocytes in intact skin, by contrast, appear to keep the promoter silent. A skin biopsy holds few melanocytes, so in the primary test we used reads on an *MLANA* junction to estimate how many THE1C junction reads skin should show if its melanocytes behaved like melanoma. Melanomas carried 7.2 junction reads per 1,000 *MLANA* junction reads. The 1,420 GTEx skin samples had 64,583 *MLANA* junction reads and so should have shown about 464 junction reads, but showed 1 (515 expected when scaled by *PMEL*; Fig. 2A). Kidney cortex, which transcribes *SLC13A3* from its own promoter, spliced 13,717 reads into exon 11 and none from the THE1C (Fig. 1C). Within melanomas, positivity did not rise with *MLANA* expression beyond the lowest quartile (Fig. 1D). If transcription starts upstream of an ATG 134 nucleotides into the THE1C, the RNA would encode a 198-residue protein whose first 40 residues are new, followed by the last 158 residues of SLC13A3 (Fig. 1A). Whether that protein is made and presented on HLA molecules is untested. Long-read sequencing and immunopeptidomes of high-expressing melanoma lines, together with measurement in uncultured melanocytes, would be the most direct test of both the antigen and its safety.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of the THE1C exon in SLC13A3 intron 10 spliced to exon 11 and the predicted 198-residue protein; bars showing the junction in about 30% of TCGA melanomas and in no other tumor type or normal tissue; a scatter plot of junction reads against other reads into exon 11 for melanomas and kidney cortex; melanoma positivity by MLANA quartile; and junction reads in the 13 positive cancer cell lines.",
+      "caption": "A THE1C exon in *SLC13A3* is spliced in about 30% of melanomas and in no other tumor type or bulk normal tissue. (A) Schematic drawn 5′ to 3′ along the transcript (*SLC13A3* lies on the minus strand; not to scale, except within the THE1C). The THE1C (an ERVL-MaLR long terminal repeat) in intron 10 supplies an exon (magenta, drawn from the element's 5′ end to the donor) that splices to exon 11 (junction chr20:46566391-46571015). The first ATG whose reading frame continues into *SLC13A3* lies inside the THE1C; the predicted protein has 40 new residues followed by the last 158 residues of SLC13A3 (602 residues), replacing the first 444 (a prediction; the transcription start is unknown). (B) Samples positive (at least 5 junction reads, making up at least 5% of the reads at each splice site; solid) and with at least 2 reads (pale) in TCGA melanoma, 32 other TCGA tumor types, TCGA adjacent normal tissue, GTEx (54 tissues), and GTEx skin; labels give positive over total samples. (C) Junction reads against other reads entering exon 11 per sample, for TCGA melanomas (positive, dark; negative, pale) and GTEx kidney cortex (94 samples, 13,717 exon 11 reads, no junction reads; an exploratory control); small jitter added. (D) Share of TCGA melanoma samples positive by quartile of reads on the reference *MLANA* junction (118 samples per quartile; Wilson 95% intervals; exploratory). (E) Junction reads in the 13 lines of the Cancer Cell Line Encyclopedia with at least 5 reads.",
+      "after": 1
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: expected versus observed junction reads in GTEx skin; the share of cultured melanocyte and melanoma runs with the junction among runs with enough melanocyte-gene coverage; junction reads against MLANA reads in those runs; and binned junction reads in ENCODE melanocytes, newborn melanocyte cultures, nevus and melanoma runs from one study, myeloid cells, and retina cultures.",
+      "caption": "Skin melanocytes in vivo appear not to use the THE1C exon, whereas cultured melanocytes from a few studies do, in fewer studies than melanoma. (A) Junction reads expected in 1,420 GTEx skin samples if their melanocytes used the exon at the TCGA melanoma rate per read on the reference *MLANA* junction (primary) or *PMEL* junction (exploratory), and reads observed; log scale. (B) Runs in the Sequence Read Archive (Snaptron) with at least 2 junction reads (pale) or positive (solid), among cultured normal melanocytes (174 runs, 19 studies) and melanoma tumors and lines (1,982 runs, 103 studies) with at least 20 reads on the reference *MLANA* or *PMEL* junction; 95% intervals from resampling studies, since runs cluster within studies. (C) Junction reads against *MLANA* junction reads in the runs of B; small jitter added. (D) Junction reads per run (exploratory): ENCODE epidermal melanocyte cultures from 2 adult and 2 child donors, 101 newborn foreskin melanocyte cultures, 27 common acquired nevi and 51 primary melanomas from one study (reads summed over each lesion's two runs), 12,288 runs labeled as macrophages, monocytes, or dendritic cells, and the four sequenced organotypic retina cultures from a study of the splicing factor PRPF31, shown together because the SRA records and the paper disagree on which cultures were treated; numbers at right are runs or lesions.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "About 30% of TCGA melanomas splice the THE1C exon into SLC13A3, and no other TCGA tumor type does.",
+      "body": "We read the junction from the Snaptron tables of recount3 [4][5] together with the reads of every junction sharing its acceptor (exon 11) or its donor (the THE1C exon). In TCGA, 32 of 103 primary melanomas (31.1%) and 102 of 369 metastatic samples (27.6%; 368 patients) were positive, and 47 and 139 had at least 2 reads. Positive tumors had a median of 22.5 (primary) and 27.5 (metastatic) junction reads, and in 111 of the 134 the THE1C junction made up at least half of the reads entering exon 11 (Fig. 1C). All 134 positive TCGA tumor samples were melanomas. None of 10,134 samples from 32 other tumor types was positive, and 4 had 2 reads. None of 742 adjacent normal samples was positive. In an exploratory analysis, positivity was 14.4% in the quarter of melanomas with the least *MLANA* expression and 30.5% to 37.3% in the other three (Fig. 1D). Among tumors that express *MLANA*, the junction therefore behaves as an on-off feature that does not scale with melanocyte gene expression. Melanoma cells make the junction themselves. In the Cancer Cell Line Encyclopedia [7], 12 of the 13 lines with at least 5 reads were melanomas, led by IGR-37 (242 reads), Hs 944.T (74), and COLO 829 (45); the other was the glioma line LN-464 (Fig. 1E).",
+      "limitations": "Short reads show the splice but cannot place the transcription start, so the full structure of the RNA is inferred. TCGA melanomas are mostly metastases that contain normal cells. Only 20 of 56 melanoma lines had at least 2 reads, so many melanoma lines do not express it.",
+      "data": "Snaptron tcgav2 (TCGA, 10,606 tumor and 742 normal samples) and srav3h (Cancer Cell Line Encyclopedia, SRP186687); recount3 alignments.",
+      "method": "Junction chr20:46566391-46571015 (minus strand, GRCh38). Share = junction reads / the larger of the acceptor-side and donor-side totals. Positive at 5 or more reads and share at least 0.05; detected at 2 or more reads. Metastatic samples include one Additional Metastatic sample. *MLANA* depth = reads on its annotated junction with the most reads in TCGA melanoma (chr9:5890937-5892449)."
+    },
+    {
+      "heading": "Normal tissues, including skin and SLC13A3-rich kidney, do not use the THE1C exon.",
+      "body": "None of 18,877 GTEx v8 samples from 54 tissues was positive [6]. Of these samples, 5 had at least 2 reads (at most 3), and the highest share of samples with at least 2 reads in any tissue was 0.58% (1 of 171 spinal cord samples). Kidney cortex expresses *SLC13A3* strongly from its own promoter and spliced 13,717 reads into exon 11 across 94 samples, none of them from the THE1C (an exploratory control; Fig. 1C). Absence from skin could simply reflect how few melanocytes a skin biopsy holds, so we scaled the expectation by melanocyte gene reads, the primary test. In TCGA melanomas there were 7.2 THE1C junction reads per 1,000 reads on the reference *MLANA* junction. The 1,420 GTEx skin samples had 64,583 *MLANA* junction reads, so 464 THE1C reads were expected if skin melanocytes behaved like an average melanoma, and 1 was observed (observed over expected 0.0022; Fig. 2A). Scaling by *PMEL* instead, an exploratory sensitivity analysis, gave 515 expected.",
+      "limitations": "The expectation assumes that the ratio of THE1C to *MLANA* reads in melanoma would apply to normal melanocytes, whose *MLANA* expression may differ. GTEx does not sample melanocytes of the eye or inner ear, which are targets of on-target toxicity for melanocyte antigens [10].",
+      "data": "Snaptron gtexv2 (GTEx v8; the K562 leukemia line and 133 samples without a tissue label excluded) and tcgav2.",
+      "method": "Ratio = summed THE1C junction reads / summed reference-junction reads over 472 TCGA melanoma samples; expected skin reads = ratio × summed skin reference-junction reads, with the same rule for *PMEL* (chr12:55955864-55956102). A similar observed-over-expected test of normal tissue is applied to a *RAC1* junction in [a separate bet on this site](https://bets.evodesign.org/bets/splice-junction-gates/)."
+    },
+    {
+      "heading": "Cultured melanocytes from a few studies and occasional nevi use the exon, in fewer studies than melanoma samples with enough melanocyte-gene reads to show it.",
+      "body": "We labeled runs of the Sequence Read Archive in Snaptron from their metadata alone as cultured normal melanocytes (182 runs, 21 studies) or melanoma (4,244 runs), and kept runs with at least 20 reads on the reference *MLANA* or *PMEL* junction. Among 174 such melanocyte runs from 19 studies, 13 (7.5%), from 3 studies, had at least 2 junction reads and 4 (2.3%) were positive. Among 1,982 melanoma runs from 103 studies, the corresponding numbers were 284 (14.3%), from 43 studies, and 161 (8.1%). Runs cluster within studies (101 of the melanocyte runs come from one). With intervals from resampling studies, the run-level rates overlap (at least 2 reads: melanocytes 0% to 16.4%, melanoma 8.3% to 21.6%). By study, 3 of 19 melanocyte studies and 43 of 103 melanoma studies had a run with at least 2 reads (Fisher's exact P = 0.039), and 2 and 24 had a positive run (P = 0.36) (Fig. 2B, C). The strongest melanocyte signal came from ENCODE epidermal melanocytes [8]. A culture from a 55-year-old donor had 30 reads (share 0.53) and one from a 52-year-old donor had 2, whereas cultures from two child donors had none. The other three positive melanocyte runs came from one study of MITF knockdown in cultured melanocytes (SRP150609; 14, 8, and 21 reads), in knockdown and control runs alike. Of 101 newborn foreskin melanocyte cultures from an expression study [11], 24 had at least 1 read, 8 had at least 2, and none had 5 (maximum 4). A study of primary melanomas and common acquired nevi deposited two runs per lesion [9]. With reads summed per lesion, 1 of 27 nevi was positive (13 reads, share 0.13) and 4 had at least 2 reads, compared with 15 of 51 primary melanomas positive (Fig. 2D).",
+      "limitations": "Culture conditions may switch the promoter on, so cultured cells may overstate what melanocytes do in the body, and no uncultured, sorted melanocytes were available. Labels come from free-text metadata, and the melanocyte runs include knockdown and other perturbation experiments. The melanoma runs mix tumors, lines, and treatments, including 79 uveal melanoma runs, none positive (as for the 80 TCGA uveal melanomas), and cell lines, many of which lack the junction, so their positivity (8.1%) is well below that of TCGA melanomas (28.4%).",
+      "data": "Snaptron srav3h (316,449 runs of human RNA-seq) and its sample metadata; ENCODE SRP013565; SRP154388; SRP106011.",
+      "method": "Melanocyte runs matched melanocyte, NHEM, HEMn, or HEMa and not melanoma, nevus, stem-cell-derived, differentiated, uveal, named melanoma lines, other cancer lines, immortalized Hermes lines, BRAF V600E-transduced cells, or ENPP1-deficient patient cells; melanoma runs matched melanoma or a named melanoma line. Runs with identical recount3 alignment totals, the same data deposited twice, were counted once (236 runs left out, among them 4 melanocyte and 21 melanoma runs with enough reference reads). Because runs cluster within studies, 95% intervals come from resampling whole studies, and the numbers of studies with a detected or positive run were compared by Fisher's exact test."
+    },
+    {
+      "heading": "Some myeloid cells and retina cultures also produce the junction, which does not account for the tumor signal.",
+      "body": "Of 12,288 runs labeled as macrophages, monocytes, or dendritic cells, 122 had at least 1 junction read, 25 had at least 2, and 4 had at least 5 (maximum 13); 3 of those 4 were THP-1 cells treated with the phorbol ester TPA or macrophages treated with LPS (Fig. 2D). THE1 elements are enriched in chromatin that opens when macrophages are stimulated, and NF-κB motifs occur in 83% of accessible THE1C copies [12], so stimulation may switch on some THE1C promoters. Myeloid infiltration does not explain the melanoma signal, because inflamed tumor types of other lineages had no positive samples. One unexpected source was organotypic culture of donated retina from a study of the splicing factor PRPF31 [13]. Three of the 4 sequenced cultures were positive (714, 14, and 7 reads) and one had none (Fig. 2D). The SRA records label the three positive cultures as treated with siRNA against PRPF31 and the negative one as a control, but the paper reports two treated and two control samples, in which case at least one positive culture was a control.",
+      "limitations": "Myeloid and retina hits come from metadata labels and were not curated further. The retina cultures contain several cell types, possibly including pigment cells of the eye, and their treatment labels in the SRA records disagree with the paper, so whether PRPF31 loss induces the transcript is not established. The two TPA-treated THP-1 runs were each deposited twice, under two submissions with the same title, and were counted once.",
+      "data": "Snaptron srav3h and its sample metadata; SRP172904 (retina cultures).",
+      "method": "Myeloid runs matched macrophage, monocyte, dendritic, or THP-1 in their metadata and not melanoma. Counts at 1, 2, and 5 reads, and duplicate runs counted once, as above."
+    },
+    {
+      "heading": "The THE1C exon carries its own start codon and would replace the first 444 residues of SLC13A3 with 40 new ones.",
+      "body": "In UCSC RepeatMasker the donor splice site lies inside a THE1C element on the same strand as *SLC13A3*. If transcription starts inside the element, the exon runs at most 254 nucleotides, from the element's 5′ end to the donor. Read in the frame of *SLC13A3*, the exon's last stop codon lies upstream of an ATG 134 nucleotides into the element, which opens a reading frame that runs through the junction into exon 11 and on to the normal stop codon. The predicted protein has 198 residues: 40 new residues encoded by the THE1C, then the last 158 residues of the 602-residue transporter (Fig. 1A). None of the 160 peptides of 8 to 11 residues that contain a new residue occurs in the reviewed human proteome. The shared part keeps 2 of the 11 membrane-spanning segments whole and part of a third, so the isoform could not be the itaconate and dicarboxylate transporter that full-length SLC13A3 is in tumors [14]. For HLA class I presentation, the location of the protein would not matter.",
+      "limitations": "This is a prediction. The transcription start, the full transcript, and translation have not been measured. If transcription starts downstream of this ATG, a later in-frame ATG would give a shorter new segment, and if it starts near the element's 5′ end, three earlier ATGs open short reading frames that could reduce use of this one. We did not check FANTOM5 CAGE data, which map transcription starts, for a start inside this THE1C, and no immunopeptidome has been searched with this sequence.",
+      "data": "GENCODE v44 (*SLC13A3* MANE Select ENST00000279027); UCSC hg38 genome and RepeatMasker; UniProt reviewed human proteome (Q8WWT9).",
+      "method": "The exon was taken from the 5′ end of the THE1C to the observed donor and joined to exon 11 and the downstream coding exons; the start codon is the first ATG in the exon whose reading frame continues into *SLC13A3* without a stop codon, and the canonical translation was checked against UniProt. New residues are those of the predicted protein not shared with the canonical C-terminus. Peptide uniqueness by exact match against all reviewed human protein sequences (canonical isoforms); membrane segments as annotated in UniProt (exploratory)."
+    }
+  ],
+  "against": [
+    {
+      "heading": "No one has shown that the RNA is translated or that its peptides are presented, so the antigen remains a prediction.",
+      "body": "Short reads show the splice but not where transcription starts. If it starts near the element's 5′ end, three earlier ATGs open short reading frames that could reduce use of the predicted one, and if it starts downstream, a later ATG would shorten the new segment. No immunopeptidome has been searched for the 40 new residues. Many predicted tumor antigens, transposon-derived ones included, are never found on HLA molecules, so the antigen claim could fail even though the RNA finding stands."
+    },
+    {
+      "heading": "A published pan-cancer catalog listed this transcript but left it off its shortlist of candidates that passed normal-tissue filters.",
+      "body": "Shah and colleagues counted the transcript in 167 melanomas but also in 2 normal samples and 7 GTEx samples, and it is absent from their 2,297 transcripts that passed filters against TCGA normal tissue, GTEx, and adult promoter activity in FANTOM5 [1]. Which filter removed it is not known, and FANTOM5 has not been checked here for a transcription start inside this THE1C. If some adult tissues use this promoter at a low level, its clean absence from normal tissue would partly reflect the read threshold used here."
+    },
+    {
+      "heading": "Cultured melanocytes, a nevus, stimulated myeloid cells, and retina cultures also make the RNA, so on-target toxicity is possible.",
+      "body": "One adult melanocyte culture carried 30 reads, a tumor-like level. Of cultured melanocyte runs, 7.5% had at least 2 reads, compared with 14.3% of melanoma runs, only a 1.9-fold difference, and the intervals overlap once runs are grouped by study. Stimulated THP-1 cells, LPS-treated macrophages, and organotypic retina cultures made it too. GTEx does not sample melanocytes of the eye or inner ear, which T cells against melanocyte antigens have damaged [10], and uncultured melanocytes have not been measured. The skin test also assumes that normal melanocytes keep the melanoma ratio to *MLANA*."
+    },
+    {
+      "heading": "Even if presented, any one peptide would serve only part of the roughly 30% of patients whose tumors make the RNA.",
+      "body": "A T-cell receptor recognizes a peptide on one HLA type, so a single receptor would reach only patients who both make the RNA and carry that type. Only 20 of 56 melanoma lines had at least 2 reads, and TCGA melanomas are mostly metastases mixed with normal cells, which hides how uniformly tumor cells express it. Because the transcript has no known function in the tumor, cancer cells could also switch it off under immune pressure without cost. These points limit how many patients one therapy could help rather than refute the antigen."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check CAGE starts and public immunopeptidomes",
+        "plan": "Look for a transcription start inside the THE1C in FANTOM5 CAGE data, placing it relative to the ATG 134 nucleotides into the element, and search public HLA class I immunopeptidomes of melanoma lines and tumors with a database that includes the 40 new residues. Check long-read RNA data from melanoma, where available, for the full transcript.",
+        "outcomes": "A CAGE start upstream of the ATG and a peptide from the new residues in any public melanoma immunopeptidome would support the predicted antigen. A start downstream of the ATG would point to a shorter new segment to test, and no peptide in well-sampled immunopeptidomes would make translation and presentation the main open questions."
+      },
+      {
+        "title": "Map the RNA and measure uncultured melanocytes",
+        "plan": "In IGR-37, Hs 944.T, and COLO 829 melanoma cells, map the transcription start and full RNA by long-read sequencing or CAGE, test translation by ribosome profiling, and search HLA class I immunopeptidomes for the 40 new residues. Measure the junction by RT-qPCR, normalized to *MLANA*, in freshly sorted epidermal melanocytes from at least 5 donors, before and after 2 weeks in culture.",
+        "outcomes": "A presented peptide from the new residues, with uncultured melanocytes below 10% of the melanoma level, would make the transcript a candidate shared antigen with a margin over normal pigment cells. Translation without presentation would point to other HLA types, and uncultured melanocytes at 10% or more would give it the risks of existing melanocyte antigens."
+      },
+      {
+        "title": "Test T-cell receptors against the peptide",
+        "plan": "Raise T-cell receptors against the presented peptide and test killing of junction-positive and junction-negative melanoma lines, cultured and uncultured melanocytes, including those of the eye where available, and stimulated myeloid cells. Measure the junction by RNA in situ hybridization across a melanoma tissue cohort to size the eligible population and check that expression lies in tumor cells.",
+        "outcomes": "Killing of positive melanoma with sparing of uncultured melanocytes would make the antigen a candidate for T-cell therapy or vaccines. Killing of melanocytes as well would place it among existing pigment-cell antigens, usable only with their safety precautions, and no receptor able to kill positive lines would suggest presentation is too low to target."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would culture switch the promoter on when skin does not?",
+      "a": "Most THE1C copies that open in stimulated macrophages carry NF-κB motifs [12], and myeloid cells treated with TPA or LPS produced junction reads here, so signaling set off by culture conditions or inflammation may be enough. One adult ENCODE culture used the exon at a tumor-like level and another weakly, whereas two child cultures did not and the newborn cultures barely did. This pattern may point to donor age, passage, or medium. Comparing fresh and cultured melanocytes from the same donors, with and without such stimuli, would separate these."
+    },
+    {
+      "q": "Does the junction mark a kind of melanoma?",
+      "a": "Positivity was lowest in melanomas with the least *MLANA* expression (14.4%), which suggests the promoter needs a melanocytic state. Among differentiated melanomas, however, the junction was present in about a third and absent in the rest. Relating it to transcriptional subtypes, prior treatment, and response to immunotherapy would show whether it marks a biological state as well as a target."
+    },
+    {
+      "q": "Could the same approach find safer melanoma antigens?",
+      "a": "Pigment-cell antigens such as MART-1 and gp100 work as T-cell targets but bring toxicity to melanocytes of the skin, eye, and ear [10]. A lineage transcript that melanocytes in tissue do not use could offer a wider margin, so other retrotransposon junctions listed but not prioritized in public catalogs [1] could be screened the same way, scaling the normal-skin expectation by melanocyte gene reads."
+    }
+  ],
+  "prior_art": "Shah and colleagues cataloged 26,816 transposon-chimeric transcripts across TCGA and GTEx, and this one appears as row TCONS_00076503 of their Supplementary Table 1, with counts in 167 TCGA melanomas, 14 other tumors, 2 normal samples, and 7 GTEx samples [1]. It is absent from their shortlist of 2,297 transcripts that passed filters against TCGA normal tissue, GTEx, and adult promoter activity in FANTOM5, from their other supplementary tables, and from the main text, which does describe a chimeric protein started by a THE1C in another gene, *TMEM260* [1]. Tumor antigens from transposon promoters and from junctions between transposon and gene exons are established as a class [1][2][3], and a repeat-rich, melanoma-associated noncanonical transcript has yielded a presented peptide and a T-cell receptor [15]. The counts showing that this transcript is common in melanoma were therefore public. We add its absence, at our threshold, from every other tumor type and every bulk normal tissue, and a test showing that skin melanocytes do not use it at the depth where they should reveal it. We also report its use by cultured melanocytes, a nevus, and stimulated myeloid cells, and the predicted 40-residue protein.",
+  "data": [
+    {
+      "name": "TCGA, GTEx v8, and SRA junctions (Snaptron, recount3)",
+      "detail": "Compilations tcgav2 (10,606 tumor and 742 normal samples), gtexv2 (18,877 samples of 54 tissues), and srav3h (316,449 runs, including the Cancer Cell Line Encyclopedia, ENCODE melanocytes, newborn melanocyte cultures, nevi, and retina cultures), with sample metadata.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44, UCSC hg38, and UniProt",
+      "detail": "*SLC13A3* MANE Select exons and coding sequence, the genome sequence and RepeatMasker track (THE1C coordinates), and reviewed human protein sequences and membrane segments.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        },
+        {
+          "label": "genome.ucsc.edu",
+          "url": "https://genome.ucsc.edu/"
+        },
+        {
+          "label": "uniprot.org",
+          "url": "https://www.uniprot.org/"
+        }
+      ]
+    },
+    {
+      "name": "Shah et al. 2023, Supplementary Tables",
+      "detail": "Every supplementary table, searched for every *SLC13A3* row; Supplementary Table 1 lists all transposon-chimeric transcripts and Table 2 the shortlist that passed normal-tissue filters.",
+      "links": [
+        {
+          "label": "doi.org/10.1038/s41588-023-01349-3",
+          "url": "https://doi.org/10.1038/s41588-023-01349-3"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Shah et al. 2023, Nature Genetics. “Pan-cancer analysis identifies tumor-specific antigens derived from transposable elements.”",
+      "url": "https://doi.org/10.1038/s41588-023-01349-3"
+    },
+    {
+      "n": 2,
+      "text": "Jang et al. 2019, Nature Genetics. “Transposable elements drive widespread expression of oncogenes in human cancers.”",
+      "url": "https://doi.org/10.1038/s41588-019-0373-3"
+    },
+    {
+      "n": 3,
+      "text": "Burbage et al. 2023, Science Immunology. “Epigenetically controlled tumor antigens derived from splice junctions between exons and transposable elements.”",
+      "url": "https://doi.org/10.1126/sciimmunol.abm6360"
+    },
+    {
+      "n": 4,
+      "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 5,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 6,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 7,
+      "text": "Ghandi et al. 2019, Nature. “Next-generation characterization of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1038/s41586-019-1186-3"
+    },
+    {
+      "n": 8,
+      "text": "ENCODE Project Consortium 2020, Nature. “Expanded encyclopaedias of DNA elements in the human and mouse genomes.”",
+      "url": "https://doi.org/10.1038/s41586-020-2493-4"
+    },
+    {
+      "n": 9,
+      "text": "Badal et al. 2017, JCI Insight. “Transcriptional dissection of melanoma identifies a high-risk subtype underlying TP53 family genes and epigenome deregulation.”",
+      "url": "https://doi.org/10.1172/jci.insight.92102"
+    },
+    {
+      "n": 10,
+      "text": "Johnson et al. 2009, Blood. “Gene therapy with human and mouse T-cell receptors mediates cancer regression and targets normal tissues expressing cognate antigen.”",
+      "url": "https://doi.org/10.1182/blood-2009-03-211714"
+    },
+    {
+      "n": 11,
+      "text": "Zhang et al. 2018, Genome Research. “Cell-type-specific eQTL of primary melanocytes facilitates identification of melanoma susceptibility genes.”",
+      "url": "https://doi.org/10.1101/gr.233304.117"
+    },
+    {
+      "n": 12,
+      "text": "Bogdan et al. 2020, Philosophical Transactions of the Royal Society B. “Transposable elements have contributed human regulatory regions that are activated upon bacterial infection.”",
+      "url": "https://doi.org/10.1098/rstb.2019.0332"
+    },
+    {
+      "n": 13,
+      "text": "Azizzadeh Pormehr et al. 2019, European Journal of Human Genetics. “PRPF31 reduction causes mis-splicing of the phototransduction genes in human organotypic retinal culture.”",
+      "url": "https://doi.org/10.1038/s41431-019-0531-1"
+    },
+    {
+      "n": 14,
+      "text": "Lin et al. 2024, Cancer Cell. “Itaconate transporter SLC13A3 impairs tumor immunity via endowing ferroptosis resistance.”",
+      "url": "https://doi.org/10.1016/j.ccell.2024.10.010"
+    },
+    {
+      "n": 15,
+      "text": "Hulen et al. 2026, Signal Transduction and Targeted Therapy. “Receptor-defined targeting of a genomically unique melanoma-enriched noncanonical antigen.”",
+      "url": "https://doi.org/10.1038/s41392-026-02961-5"
+    }
+  ],
+  "sketch": "sketches/the1c-slc13a3.svg"
+}

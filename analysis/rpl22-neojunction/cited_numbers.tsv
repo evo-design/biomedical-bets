@@ -1,0 +1,38 @@
+number	field	source	note
+9,166	summary; evidence[1].body	[1]	Kwok et al. 2025: GTEx normal samples used for the cancer-specificity cutoff (PSR GTEx < 1%; Results and Methods)
+1	summary; evidence[1].body; prior_art	[1]	Kwok et al. 2025: read frequency of at least 1% of the canonical junction, and the GTEx positive-sample-rate cutoff of 1% (Methods)
+10	summary; evidence[1].body	[1]	Kwok et al. 2025: public junction expressed in at least 10% of the TCGA cohort; minimum of 10 target spliced reads (Methods)
+20	summary; evidence[1].body	[1]	Kwok et al. 2025: minimum of 20 total spliced reads (Methods)
+12	evidence[1].limitations	[1]	Kwok et al. 2025: 12 TCGA cancer types analysed (Results, Fig. 1)
+128	summary; figures[0].caption	identifier	length of the RPL22 protein (MANE transcript, GENCODE v44); also protein.length in numbers.json
+2	summary; evidence; figures[0]	identifier	RPL22 exon 2 (also 2 copies of the 48-mer, numbers.json kmer_copies)
+3	summary; evidence; figures[0]	identifier	RPL22 exon 3; also 3 NJ reads expected at 1% with 300 reads (parameters.expected_reads_at_1pct)
+6	summary; figures[0].caption; prior_art	identifier	the NJ acceptor lies 6 nt inside exon 3 (GAGCAG, protein.exon3_first6)
+1	prior_art	[13]	Aygunes-Jafari et al. 2026: two RPL22 junctions each carried by 1 matched normal sample (main text)
+300	summary; evidence[0]; evidence[1]; figures[0].caption	parameter	minimum NJ + competing reads for an informative sample (rpl.MIN_DEPTH)
+500	summary; evidence[0].limitations	parameter	higher depth threshold in the sensitivity analysis (03_gtex_tcga.py)
+95	evidence; figures	parameter	confidence level of Wilson and bootstrap intervals
+2,000	figures; evidence[2].method	parameter	bootstrap resamples (05_pooled.py)
+29	evidence[1].body; figures[0].caption	parameter	depth-bin edge (03_gtex_tcga.py): 1-29 reads
+30	evidence[1].body	parameter	depth-bin edge: 30-99 reads
+99	evidence[1].body	parameter	depth-bin edge: 30-99 reads
+100	summary; evidence[1].body	parameter	depth-bin edge: 100-299 reads; fewer than 100 reads (literal_rule n_tot_lt100)
+299	evidence[1].body	parameter	depth-bin edge: 100-299 reads
+40	evidence[3].body	parameter	SRA mate-length bin edge (rpl.RL_BINS): 40 nt or less
+41	summary; evidence[3].body	parameter	SRA mate-length bin edge: 41-55 nt
+55	summary; evidence[3].body	parameter	SRA mate-length bin edge: 41-55 nt
+56	evidence[3].body	parameter	SRA mate-length bin edge: 56-80 nt
+80	evidence[3].body	parameter	SRA mate-length bin edge: 56-80 nt
+81	summary; evidence[3].body	parameter	SRA mate-length bin edge and split of the SRA test: 81 nt or more (04_sra.py)
+110	summary; evidence[3].body	parameter	SRA mate-length bin edge: 81-110 nt and above 110 nt
+24	summary; evidence[3]	parameter	k-mer length spanning each junction (06_kmer.py)
+32	evidence[3]	parameter	k-mer length spanning each junction (06_kmer.py)
+48	summary; evidence[3]	parameter	k-mer length spanning each junction (06_kmer.py)
+3.5	figures[1].caption	parameter	log2 axis limit at which CIs are clipped in Fig. 2E (09_fig2.py)
+76	evidence[3].method	parameter	studies of the pooled normal discovery panel excluded from the SRA test (inputs/discovery_panel_sra_studies.txt)
+44	evidence[3].data; data[2]	identifier	GENCODE release 44
+10	figures[1].caption	parameter	minimum samples per GTEx tissue in Fig. 2B (05_pooled.py)
+20	figures[1].caption	parameter	minimum tumors per TCGA project and read-length group in Fig. 2B (05_pooled.py)
+2	summary; evidence[1].body	[2]	SSNIP released code (GitHub dakwok/SSNIP, commit 1137698), step 09: GTEx per-sample minimum of 2 NJ reads (count >= 2 & depth >= 10 & freq >= 0.01)
+10	summary; evidence[1].body	[2]	SSNIP released code, step 09: GTEx per-sample minimum depth of 10 NJ plus canonical reads; step 07: TCGA minimum of 10 NJ reads
+20	summary	[2]	SSNIP released code, step 07: TCGA per-sample minimum depth of 20 reads (count >= 10 & depth >= 20 & freq >= 0.01)

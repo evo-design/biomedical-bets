@@ -1,0 +1,404 @@
+{
+ "cohort": {
+  "n": 1418,
+  "eaf": 0.224,
+  "eaf_pct": 22.0,
+  "eaf_nfe": 0.097,
+  "eaf_nfe_pct": 10.0,
+  "n_trans_targets": 3,
+  "eaf_ratio": 2.3
+ },
+ "lead_ms": {
+  "TMEM199": {
+   "beta": 0.7,
+   "beta3": 0.699,
+   "lo": 0.61,
+   "hi": 0.78,
+   "log10p": 56.8,
+   "p": {
+    "mantissa": 1.5,
+    "exponent": -57,
+    "value": 1.5e-57
+   },
+   "pip": 1.0,
+   "cs_variants": 1,
+   "peptides": 4
+  },
+  "CCDC115": {
+   "beta": 0.69,
+   "beta3": 0.692,
+   "lo": 0.61,
+   "hi": 0.78,
+   "log10p": 57.3,
+   "p": {
+    "mantissa": 4.7,
+    "exponent": -58,
+    "value": 4.700000000000001e-58
+   },
+   "pip": 1.0,
+   "cs_variants": 1,
+   "peptides": 10
+  },
+  "ATP6V1F": {
+   "beta": 0.33,
+   "beta3": 0.329,
+   "lo": 0.24,
+   "hi": 0.41,
+   "log10p": 13.5,
+   "p": {
+    "mantissa": 3.5,
+    "exponent": -14,
+    "value": 3.5e-14
+   },
+   "pip": 1.0,
+   "cs_variants": 1,
+   "peptides": 3
+  }
+ },
+ "source_annotation": {
+  "effector_gene": "RNASEK",
+  "effector_score": 2.5,
+  "eqtl_gene_id": "ENSG00000219200",
+  "eqtl_pip": 0.7,
+  "eqtl_tissues": 1
+ },
+ "affinity": {
+  "ATP6V1F_Olink": {
+   "beta": 0.02,
+   "beta3": 0.023,
+   "log10p": 0.2,
+   "p": {
+    "mantissa": 5.9,
+    "exponent": -1,
+    "value": 0.5900000000000001
+   },
+   "n": 1434,
+   "spearman": 0.16,
+   "lo": -0.06,
+   "hi": 0.11,
+   "significant": false
+  },
+  "ATP6V1F_SomaLogic": {
+   "beta": 0.05,
+   "beta3": 0.05,
+   "log10p": 0.6,
+   "p": {
+    "mantissa": 2.3,
+    "exponent": -1,
+    "value": 0.22999999999999998
+   },
+   "n": 1540,
+   "spearman": 0.23,
+   "lo": -0.03,
+   "hi": 0.13,
+   "significant": false
+  },
+  "CCDC115_SomaLogic": {
+   "beta": 0.35,
+   "beta3": 0.347,
+   "log10p": 17.3,
+   "p": {
+    "mantissa": 5.4,
+    "exponent": -18,
+    "value": 5.4000000000000005e-18
+   },
+   "n": 1540,
+   "spearman": 0.44,
+   "lo": 0.27,
+   "hi": 0.43,
+   "significant": true
+  }
+ },
+ "affinity_threshold": {
+  "n_trans_lookups": 391,
+  "log10p": 3.89
+ },
+ "ccdc115_disc": {
+  "variant": "17_7002039_C_T",
+  "eaf": 0.2,
+  "n_soma": 1535,
+  "beta_soma": 0.33,
+  "log10p_soma": 12.9,
+  "p_soma": {
+   "mantissa": 1.2,
+   "exponent": -13,
+   "value": 1.2e-13
+  },
+  "beta_ms": 0.56,
+  "log10p_ms": 33.8,
+  "p_ms": {
+   "mantissa": 1.8,
+   "exponent": -34,
+   "value": 1.7999999999999998e-34
+  },
+  "eaf_ms": 0.196,
+  "lead_eaf_ms": 0.224,
+  "r2_max_from_study_eaf": 0.85
+ },
+ "alox12_disc": {
+  "variant": "17_7012082_C_G",
+  "beta_soma": -0.27,
+  "log10p_soma": 12.3,
+  "beta_ms": -0.25,
+  "log10p_ms": 10.1
+ },
+ "coverage": {
+  "subunits_tested": 16,
+  "subunits_moved": [
+   "ATP6V1F"
+  ],
+  "n_subunits_other": 15,
+  "subunits_other": [
+   "ATP6AP1",
+   "ATP6AP2",
+   "ATP6V0A1",
+   "ATP6V0A2",
+   "ATP6V0C",
+   "ATP6V0D1",
+   "ATP6V0D2",
+   "ATP6V1A",
+   "ATP6V1B2",
+   "ATP6V1C1",
+   "ATP6V1D",
+   "ATP6V1E1",
+   "ATP6V1G1",
+   "ATP6V1H",
+   "TCIRG1"
+  ],
+  "subunits_other_max_missing_pct": 22.5,
+  "vma21_missing_pct": 0.6,
+  "missing_pct": {
+   "CCDC115": 1.8,
+   "TMEM199": 4.7,
+   "VMA21": 0.6,
+   "ATP6AP1": 0.0,
+   "ATP6AP2": 0.0,
+   "ATP6V0A1": 0.1,
+   "ATP6V0A2": 0.3,
+   "ATP6V0C": 0.0,
+   "ATP6V0D1": 0.0,
+   "ATP6V0D2": 22.5,
+   "ATP6V1A": 0.0,
+   "ATP6V1B2": 0.0,
+   "ATP6V1C1": 0.5,
+   "ATP6V1D": 0.6,
+   "ATP6V1E1": 0.3,
+   "ATP6V1F": 2.3,
+   "ATP6V1G1": 0.1,
+   "ATP6V1H": 0.0,
+   "TCIRG1": 20.6
+  }
+ },
+ "ld": {
+  "rs11571337_PJL+BEB": {
+   "r": 0.98,
+   "r2": 0.97,
+   "dprime": 1.0,
+   "n": 182,
+   "freq_lead": 0.22
+  },
+  "rs11571337_SAS": {
+   "r": 0.98,
+   "r2": 0.97,
+   "dprime": 0.99,
+   "n": 489,
+   "freq_lead": 0.24
+  },
+  "rs11571337_EUR": {
+   "r": 0.99,
+   "r2": 0.98,
+   "dprime": 1.0,
+   "n": 503,
+   "freq_lead": 0.09
+  },
+  "rs2271316_PJL+BEB": {
+   "r": 0.31,
+   "r2": 0.1,
+   "dprime": 1.0,
+   "n": 182,
+   "freq_lead": 0.22
+  },
+  "rs2271316_SAS": {
+   "r": 0.32,
+   "r2": 0.11,
+   "dprime": 1.0,
+   "n": 489,
+   "freq_lead": 0.24
+  },
+  "rs2271316_EUR": {
+   "r": 0.24,
+   "r2": 0.06,
+   "dprime": 1.0,
+   "n": 503,
+   "freq_lead": 0.09
+  },
+  "rs434844_PJL+BEB": {
+   "r": 0.31,
+   "r2": 0.09,
+   "dprime": 1.0,
+   "n": 182,
+   "freq_lead": 0.22
+  },
+  "rs434844_SAS": {
+   "r": 0.32,
+   "r2": 0.1,
+   "dprime": 1.0,
+   "n": 489,
+   "freq_lead": 0.24
+  },
+  "rs434844_EUR": {
+   "r": 0.24,
+   "r2": 0.06,
+   "dprime": 1.0,
+   "n": 503,
+   "freq_lead": 0.09
+  }
+ },
+ "ld_summary": {
+  "alox12_r2_min": 0.06,
+  "alox12_r2_max": 0.1,
+  "alox12_r2_max_sas_superpopulation": 0.11,
+  "samples": {
+   "PJL+BEB": 182,
+   "SAS": 489,
+   "EUR": 503
+  },
+  "samples_total": 2504,
+  "alox12_dprime_min": 1.0,
+  "alox12_r2_over_ceiling_min": 1.0
+ },
+ "region_gwas": [
+  {
+   "rsid": "rs312462",
+   "trait": "Height",
+   "allele": "rs312462-A",
+   "beta": "0.0063 unit increase",
+   "p": {
+    "mantissa": 3,
+    "exponent": -7,
+    "value": 3e-07
+   }
+  },
+  {
+   "rsid": "rs2271316",
+   "trait": "Metabolite levels (12-HETE)",
+   "allele": "rs2271316-G",
+   "beta": "0.209 unit decrease",
+   "p": {
+    "mantissa": 1,
+    "exponent": -32,
+    "value": 1e-32
+   }
+  },
+  {
+   "rsid": "rs2271316",
+   "trait": "X-12441--12-hydroxyeicosatetraenoate 12-HETE levels",
+   "allele": "rs2271316-C",
+   "beta": "0.113 unit increase",
+   "p": {
+    "mantissa": 2,
+    "exponent": -23,
+    "value": 2e-23
+   }
+  },
+  {
+   "rsid": "rs2271316",
+   "trait": "Serum metabolite levels",
+   "allele": "rs2271316-C",
+   "beta": "0.208 unit increase",
+   "p": {
+    "mantissa": 5,
+    "exponent": -21,
+    "value": 5e-21
+   }
+  },
+  {
+   "rsid": "rs434844",
+   "trait": "ALOX12 protein levels",
+   "allele": "rs434844-?",
+   "beta": "0.3098422 unit decrease",
+   "p": {
+    "mantissa": 7,
+    "exponent": -21,
+    "value": 7e-21
+   }
+  },
+  {
+   "rsid": "rs434844",
+   "trait": "Mean platelet thrombocyte volume (UKB data field 30100)",
+   "allele": "rs434844-C",
+   "beta": "0.015341177 unit decrease",
+   "p": {
+    "mantissa": 1,
+    "exponent": -19,
+    "value": 1e-19
+   }
+  },
+  {
+   "rsid": "rs434844",
+   "trait": "Mean platelet volume",
+   "allele": "rs434844-C",
+   "beta": "0.013656482 unit decrease",
+   "p": {
+    "mantissa": 2,
+    "exponent": -9,
+    "value": 2e-09
+   }
+  }
+ ],
+ "gtex": {
+  "ALOX12-AS1_Adipose_Visceral_Omentum": {
+   "nes": -0.38,
+   "p": {
+    "value": 8.3e-08
+   }
+  },
+  "ALOX12-AS1_Artery_Tibial": {
+   "nes": -0.32,
+   "p": {
+    "value": 3.7e-06
+   }
+  },
+  "RNASEK_Esophagus_Mucosa": {
+   "nes": 0.35,
+   "p": {
+    "value": 1.7e-13
+   }
+  },
+  "RNASEK_Vagina": {
+   "nes": 0.77,
+   "p": {
+    "value": 2e-08
+   }
+  },
+  "RP11-589P10.5_Colon_Sigmoid": {
+   "nes": -0.38,
+   "p": {
+    "value": 5.5e-05
+   }
+  },
+  "RP11-589P10.5_Thyroid": {
+   "nes": -0.27,
+   "p": {
+    "value": 2.1e-05
+   }
+  }
+ },
+ "gtex_summary": {
+  "n_pairs": 6,
+  "n_rnasek": 2,
+  "n_other": 4,
+  "n_genes": 3
+ },
+ "genes": {
+  "ALOX12": {
+   "start": 6996049,
+   "end": 7010754
+  },
+  "RNASEK": {
+   "start": 7012412,
+   "end": 7014535
+  },
+  "lead_to_rnasek_kb": 2.1
+ }
+}

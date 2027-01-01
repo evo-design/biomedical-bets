@@ -1,0 +1,14 @@
+number	field	source	note
+149	summary; followups[0].a	identifier	residue number of the S149F substitution (serine 149 of PCYOX1, rs2706762)
+250	summary; evidence[3].method	parameter	window around rs2706762 for counting curated CLSA metabolite associations and for grouping loci (03_catalog.py; common.py PCYOX1_WINDOW)
+5e-8	figures[0].caption; evidence[3].limitations; evidence[3].method	parameter	genome-wide significance threshold (03_catalog.py; dashed line in 07_fig1.py)
+500	figures[0].caption	parameter	Manhattan highlight window around each labeled locus (07_fig1.py)
+4e-704	evidence[0].body	[8]	Fenland PCYOX1 SomaScan association of rs2706762 (Pietzner et al. 2021, curated GWAS Catalog row); also numbers.json fenland.p_mantissa and fenland.p_exponent
+26.12	evidence[0].data; data[1]	identifier	Open Targets Platform release number
+1000	evidence[1].data; data[4]	identifier	name of the 1000 Genomes Project reference panel
+200	terms.levels[1].plan	parameter	proposed number of genotyped volunteers in the second experiment
+57.9	summary; against[1].body; figure panel F	[16]	median plasma total FAD, 57.9 nmol/L (Hustad et al. 1999, cohort 1); typed into 05_context.py as a cited constant and carried into numbers.json stoich.fad_1999_nM
+74	summary; against[1].body; figure panel F	[4]	median plasma total FAD, 74 nmol/L (Hustad et al. 2002); typed into 05_context.py as a cited constant and carried into numbers.json stoich.fad_2002_nM
+44.5	05_context.py	[16]	5th percentile of plasma FAD in Hustad et al. 1999 (nmol/L), used only to compute the implied drop per S149F allele
+78.1	05_context.py	[16]	95th percentile of plasma FAD in Hustad et al. 1999 (nmol/L), used only to compute the implied drop per S149F allele
+31,684	evidence[3].data	[18]	total eQTLGen phase I sample (Võsa et al. 2021 abstract: blood-derived expression from 31,684 individuals)

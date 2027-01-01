@@ -1,0 +1,242 @@
+{
+  "slug": "primate-phylop-paralogs",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Evolutionary conservation",
+    "Genome alignments",
+    "Variant interpretation"
+  ],
+  "title": "UCSC's 2023 primate phyloP may call mammal-conserved coding exons relaxed mostly due to misaligned paralogs",
+  "short": "Primate phyloP artifacts",
+  "card": "UCSC's 2023 primate phyloP conservation track may wrongly mark most of 316 mammal-conserved coding exons as relaxed, because of misaligned paralogs. That could push 35 pathogenic variants there toward a benign call.",
+  "significance": "A primate conservation track served by the UCSC Genome Browser since 2023 may wrongly mark most of 316 human coding exons as free to change. These exons are conserved across mammals. The primate signal appears to come mostly from second copies of the exons in other primate genomes, aligned in place of the true counterparts. Corrected scores from the alignment's developers, an independent alignment, and the raw alignment rows all point the same way. This matters because primate conservation scores help decide whether a human variant is likely to be harmful. In these exons, 35 variants classified as pathogenic or likely pathogenic lie at bases that the served track treats as tolerating change and the corrected scores do not. A standard resource could therefore push a disease-causing variant toward benign.",
+  "summary": "We propose that most coding exons conserved across mammals but scored as evolving freely by UCSC's 2023 primate phyloP track get those scores from an alignment artifact rather than from change in primates. In many primate genomes, the alignment behind the track holds a second copy of the exon (a paralog) in place of its true counterpart. phyloP scores each base as evolving more slowly (positive) or faster (negative) than neutral DNA on a species tree [1]. Since 2023 the UCSC Genome Browser has served such scores from a Cactus alignment of 447 mammals with an expanded set of primates [2][3], both across all mammals and on the primate subset alone [4]. An exon conserved across mammals rarely loses that constraint in primates, so disagreement between the two marks either real primate-specific change or an error. We averaged each track over the first two codon positions of 188,466 coding exons and found 316 exons in 238 genes (0.17%) with a mammal-wide score of at least 4 and a primate score of at most 0.15 (Fig. 1A). Of these, 59.2% had another copy in the human genome at 90% identity or more, compared with 10.2% of 3,160 exons matched for length, GC content, and expression (odds ratio 12.8; Fig. 1B). A primate study found the same excess of duplicated exons among fast-evolving ones and interpreted it as real [5]. Misaligned sequence, however, is a known source of false signals of fast evolution [6].\n\nThree further checks point to an artifact. The multiz 30-way phyloP track, built with a different aligner and species set [7], scores only 3.5% of the 316 exons as relaxed. Primate phyloP recomputed by the alignment's developers in November 2026 from a corrected export of the same alignment [8] no longer calls 78.5% of them relaxed. The primate likelihood-ratio subtrack served by UCSC beside the 2023 track does not score 83.6% of them as relaxed (Fig. 1C, D). In the raw alignment rows of 60 sampled exons, 37 traced their negative scores to rows that the 2023 single-copy export took from second copies of the exon in tens to hundreds of primate genomes. The corrected export replaced these rows with the orthologous copy (Fig. 2). Exons that are single-copy in humans are affected too, because the extra copies lie in other primate genomes. UCSC still serves the 2023 file. In these exons, 81 of the 210 single-nucleotide variants classified as pathogenic or likely pathogenic in the December 2026 ClinVar release [9] lie at bases it scores negative, compared with 5.3% in matched exons. Of these variants, 35 lie at bases that are not negative in the corrected scores. Conservation is one of the lines of evidence used to classify variants [10], so rescoring such variants with the corrected track would show how far the choice of file changes their interpretation.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "after": 1,
+      "alt": "Five panels: a density plot of mammal-wide against primate phyloP for coding exons with the regime exons boxed, stacked bars of copy status for regime, matched, and control exons, per-base primate scores of FBXO38 exon 7 in four tracks, bars of the share of exons each track scores as relaxed, and bars of the share of pathogenic variants at negatively scored bases.",
+      "caption": "Coding exons conserved across mammals but scored as relaxed by UCSC's 2023 primate phyloP track are mostly duplicated, and other primate scorings call few of them relaxed. Exon scores are means over codon positions 1 and 2. (A) Mammal-wide against primate 2023 phyloP for 188,466 coding exons (gray, density). The dashed box marks the 316 exons with a mammal-wide score of at least 4 and a primate score of at most 0.15 (the regime), colored by copy status as in B. (B) Copy status in the human genome. Duplicated, another locus matches at 90% identity or more over at least 80% of the exon; single-copy, no other locus at 80% identity over half of the exon and no pseudogene named after the gene; intermediate, neither. Matched, 3,160 exons with mammal-wide scores of at least 4, ten per regime exon, matched for length, GC content, and expression; fast exons, 300 random exons that both 2023 tracks score low (mammal-wide at most 1 and primate at most 0.15); fast genes, 56 exons of seven genes known to evolve fast in primates (*TRIM5*, *PRM1*, *PRM2*, *BST2*, *MX2*, *EIF2AK2*, and *SAMHD1*). (C) Per-base scores at codon positions 1 and 2 of *FBXO38* exon 7 in four primate tracks; values below −8 are drawn at −8. (D) Share of exons scored as relaxed: at most 0.15 for the three 447-way tracks, and at most 0.308 for the multiz 30-way track, the value that marks the same share of all scored exons (6.0%) as 0.15 does in the 2023 track. The LRT track has no score for 12 of the 316 regime exons. (E) Share of ClinVar single-nucleotide variants classified as pathogenic or likely pathogenic that sit at bases with a negative primate score."
+    },
+    {
+      "src": "fig2.png",
+      "after": 2,
+      "alt": "Schematic of a primate genome holding an ortholog and a second copy of a human exon, stacked bars classifying sampled exons by the source of their negative scores, line plots of mismatching primate rows and of identity to human in the 2023 and 2025 alignment exports, and a strip plot of corrected primate scores by class.",
+      "caption": "Negative 2023 primate scores in sampled regime exons trace mostly to primate alignment rows taken from second copies of the exon. (A) The 2023 single-copy export of the 447-way alignment kept one row per genome, which in some genomes came from a second copy of the exon; the corrected 2025 export keeps the ortholog. (B) Classes of 30 duplicated and 30 single-copy regime exons, 30 matched exons, and 15 fast-exon controls, chosen at random. Negative sites are bases at codon positions 1 and 2 with a 2023 primate score of −1 or lower. An exon is copy replaced when at least half of the primate rows that differ from human at its negative sites were replaced in the 2025 export, non-syntenic when at least half lie away from the gene's position in that genome and were kept in 2025, and divergence at ortholog otherwise. (C) Median number of primate rows differing from human at the negative sites of each sampled regime exon, colored by class as in B, in the two exports. (D) Mean identity to human, over codon positions 1 and 2 of the exon outside its negative sites, of the replaced 2023 rows and of the 2025 rows from the same genomes, for the 37 copy-replaced exons (exploratory). (E) Corrected 2026 primate score of the 60 sampled regime exons by class (exploratory); the dashed line marks 0.15."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Most regime exons have a second copy in the human genome, compared with about a tenth of matched exons.",
+      "body": "Of the 316 exons conserved across mammals but scored as relaxed in primates, 187 (59.2%) have another locus in the human genome at 90% identity or more over at least 80% of the exon, compared with 321 of 3,160 matched exons (10.2%; odds ratio 12.82, P = 3.4 × 10⁻⁸⁶; Fig. 1B). The excess holds per gene (odds ratio 12.52, P = 1.1 × 10⁻⁶⁵), and 55.4% of regime exons belong to genes with a pseudogene named after them, compared with 12.4% of matched exons (odds ratio 8.79; per gene, 129 of 238 against 330 of 2,532, odds ratio 7.90). Only 41 regime exons (13.0%) are clearly single-copy, compared with 76.6% of matched exons. Real fast evolution does not need a second copy. Of 56 exons in seven genes known to evolve fast in primates, such as *TRIM5* and *MX2*, 1.8% are duplicated.",
+      "limitations": "A second copy in the human genome is only a proxy for the copies that matter, which lie in other primate genomes, and the identity thresholds are arbitrary. Matched exons are more conserved across mammals than regime exons (median 6.22 against 4.54), so part of the contrast could reflect weaker constraint. Exon-level tests treat exons of one gene as independent (the 316 regime exons lie in 238 genes), which is why the per-gene tests are also given.",
+      "data": "UCSC hg38 447-way phyloP, mammal-wide and primate (2023); GENCODE v46; hg38 genome; Human Protein Atlas v26 GTEx tissue RNA.",
+      "method": "Mean phyloP over codon positions 1 and 2 of each coding exon of at least 30 bp in one transcript per gene (MANE Select, else Ensembl canonical), with scores at 80% or more of those bases in both tracks. Ten matched exons per regime exon, drawn without replacement from non-regime exons with mammal-wide scores of at least 4 in the same quintiles of length, GC content, and maximum tissue expression. Copies found with BLAST dc-megablast against hg38 without alternate contigs; Fisher's exact test."
+    },
+    {
+      "heading": "Three other primate scorings call most regime exons conserved, while still calling fast-evolving exons relaxed.",
+      "body": "Primate phyloP recomputed in 2026 by the alignment's developers from a corrected export [8] scores 68 of the 316 exons (21.5%) at 0.15 or less, with a median of 0.981, compared with 1.278 for matched exons. The primate likelihood-ratio file that UCSC serves beside the 2023 track scores 50 of 304 (16.4%) that low. The multiz 30-way track, from a different aligner and species set, puts only 11 (3.5%) below the cut-off that marks the same share of all exons (Fig. 1D). At cut-offs matched in the same way, the 2026 and likelihood-ratio tracks call 76 (24.1%) and 54 (17.8%) relaxed. The same three tracks still detect fast evolution. They score as relaxed 92.0% of the 300 fast-exon controls, 79.6% of the 260 with a likelihood-ratio score, and 81.3% of the 299 scored in the 30-way track. Outside the regime, the 2023 and 2026 primate tracks agree closely (r = 0.922 over 188,150 exons). In *FBXO38* exon 7, the 2023 track averages −3.45 and reaches −20 at single bases, while the other three average 1.45, 1.53, and 1.16 (Fig. 1C).",
+      "limitations": "The tracks differ in model and species set, so their scores are not on one scale, and the 30-way comparison depends on a quantile cut-off. The 12 regime exons without a likelihood-ratio score are all duplicated, so that track's relaxed share may be understated. The 2026 track comes from the same alignment and group as the 2023 track, so it is a correction rather than an independent replication. Only the 30-way track is independent.",
+      "data": "UCSC hg38 447-way primate and primate LRT phyloP (2023); corrected primate phyloP for the 447-way alignment (November 2026); UCSC hg38 multiz 30-way phyloP.",
+      "method": "Exon means as above. Relaxed means a mean of 0.15 or less in the 447-way tracks; in the 30-way track, a mean at or below 0.308, the value that marks the same share of all scored exons (6.0%) as 0.15 does in the 2023 track. Pearson correlation over non-regime exons scored in both tracks."
+    },
+    {
+      "heading": "In the raw alignment rows, most negative bases trace to second copies of the exon chosen in place of the ortholog.",
+      "body": "We read the alignment blocks around 60 randomly chosen regime exons in the 2023 single-copy export and in the corrected 2025 export. At bases scoring −1 or lower in 2023, the median exon had 33.5 primate rows differing from human for duplicated exons and 36 for single-copy exons, compared with 9.75 and 1.75 in the 2025 export (medians across exons of each exon's median; Fig. 2C). In 37 exons (61.7%), most of these rows had been replaced in 2025. In an exploratory check, at least half of the replaced rows in each of the 37 reappear as extra copies in the same genomes in the corrected export that keeps duplications. In the genomes whose rows were replaced, the 2023 rows also matched human slightly less closely than the 2025 rows away from the negative sites (median identity 98.9% against 99.6%, lower in 35 of the 37 exons; Fig. 2D). In 5 more exons, the differing rows lay away from the gene's position in both exports, and 18 showed divergence at the orthologous locus (Fig. 2B). Of 30 matched exons, 23 had no negative site, and the other 7 showed divergence at the ortholog. In the corrected 2026 track, 3 of the 37 copy-replaced exons still score 0.15 or less, compared with all 5 whose rows lay away from the gene and 8 of the 18 with divergence at the ortholog (exploratory; Fig. 2E).",
+      "limitations": "Only 60 of the 316 exons were read, and gene position in each genome is inferred from flanking blocks with simple rules, so a tandem copy near the gene can pass as the ortholog. That the 2023 single-copy export is the input of the 2023 UCSC track is inferred from the alignment documentation [11]. The block-length bug fixed in later exports explains none of the negative bases.",
+      "data": "Taffy indexes and blocks of three 447-way alignment exports: 2023 single-copy, corrected 2025 single-copy, and corrected 2025 with duplications.",
+      "method": "Blocks within 3 kb of each exon read by HTTP range requests. A negative site is explained when at least two primate rows differ from human. A row lies at the gene's position if it is on the modal contig of that genome's rows in the flanking blocks and within 100 kb of their median position; a row counts as replaced if the 2025 row of that genome is missing, gapped, on another contig, or more than 1 kb away, and lies away from the gene in both exports if it is away in 2023 and not replaced. An extra copy is a row of the same genome on the same contig within 1 kb in the export that keeps duplications, at a site where that genome has at least one other row. Identity is computed over the exon's codon positions 1 and 2, outside its negative sites, for the genomes whose rows were replaced."
+    },
+    {
+      "heading": "In these exons, 81 of 210 pathogenic variants lie at bases that the served track scores negative.",
+      "body": "In the ClinVar release of December 15, 2026, the 316 regime exons hold 210 single-nucleotide variants classified as pathogenic or likely pathogenic, in 53 exons. Of these, 81 (38.6%) lie at bases with a negative 2023 primate score and 50 at −2 or lower, compared with 152 of 2,845 (5.3%) in matched exons (Fig. 1E). With the corrected 2026 track, 48 (22.9%) lie at negative bases and 35 of the 81 no longer do, while the share in matched exons barely moves (5.2%). Variants of uncertain significance show the same pattern, 751 of 2,293 (32.8%) compared with 7.0% in matched exons. For such variants, supporting evidence like conservation can change a classification [10].",
+      "limitations": "We did not test any classification pipeline, and most tools combine many scores, so a negative primate score need not change a call. The pathogenic variants are concentrated in 53 of the 316 exons.",
+      "data": "ClinVar GRCh38 VCF, release of December 15, 2026.",
+      "method": "Single-nucleotide variants at any base of regime and matched exons. Pathogenic or likely pathogenic when the clinical significance mentions pathogenic and not benign or conflicting; uncertain when it mentions uncertain significance. Primate scores read at each variant base from the 2023 and 2026 tracks."
+    }
+  ],
+  "against": [
+    {
+      "heading": "About a fifth of the exons stay relaxed in the corrected 2026 track, and some may be truly fast-evolving",
+      "body": "In the 2026 track, 68 exons (21.5%) still score 0.15 or less. Most are duplicated in humans (80.9%), only 7 are single-copy, and 14.7% are also relaxed in the 30-way track. Four exons, in *AGAP4*, *AGAP6*, and *ATAD3B*, are relaxed in all three other tracks. In the row sample, 18 of 60 exons showed divergence at the orthologous locus. Some of these exons may have changed in primates, so the claim covers most of the 316 exons, not all of them."
+    },
+    {
+      "heading": "The alignment's developers flagged the faulty duplicate filter in 2023 and have since released corrected exports and primate scores",
+      "body": "A 2023 pull request to the toolkit that filters these exports fixed a bug in its duplicate filter and noted that it “calls into question the validity of MAFs previously created with cactus-hal2maf --filterGapCausingDupes” [12], the option used to build the 2023 export [11]. The developers posted a corrected export in 2025 and primate phyloP from it in November 2026 [8], and the 2024 primate constraint study removed regions with ambiguous mappings before its analyses [3]. The developers know these exports were faulty, although the block-length bug they described explains none of the negative bases studied here. We add the exon-level effect in the primate file that UCSC still serves [4]."
+    },
+    {
+      "heading": "The affected exons are a small share of the genome, and the companion likelihood-ratio file is far less affected",
+      "body": "The 316 exons are 0.17% of scored coding exons, in 238 genes. Users of the mammal-wide track see no problem in these exons, and the primate likelihood-ratio file served beside the 2023 track scores only 16.4% of them as relaxed, compared with 1.5% of matched exons. Conservation is usually one input among many in variant interpretation, so the practical harm may be modest even where the 2023 primate file is used."
+    },
+    {
+      "heading": "Matched exons are more conserved across mammals than regime exons, which could inflate some contrasts",
+      "body": "Matching on length, GC content, and expression left matched exons with a higher median mammal-wide score (6.22 against 4.54). Exons just above the mammal-wide cut-off of 4 may be less constrained and, if duplicated, more open to gene conversion or real primate change. In the 30-way track, regime exons still score slightly lower than matched exons (median 1.019 against 1.043, P = 0.005), so a small real difference cannot be ruled out."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Classify the alignment rows of all 316 exons",
+        "plan": "Extend the row classification from 60 sampled exons to all 316, assigning orthologs by flanking synteny in each primate genome, and compare each class with the 2026 and likelihood-ratio scores.",
+        "outcomes": "Replaced or misplaced rows behind most exons would confirm that the artifact explains most of the regime. Divergence at the ortholog well above the 18 of 60 seen here would narrow the claim to the duplicated exons, and a majority with such divergence would leave it unsupported."
+      },
+      {
+        "title": "Test the exons that remain relaxed",
+        "plan": "For the 68 exons still relaxed in 2026, align orthologs identified by synteny in long-read primate assemblies and estimate the ratio of amino-acid to silent substitutions on primate branches.",
+        "outcomes": "Ratios like those of matched exons would mark the remaining calls as artifacts too. Raised ratios in a few lineages would point to real primate-specific change in those exons, and raised ratios across most primates would point to relaxed constraint."
+      },
+      {
+        "title": "Measure the effect on variant interpretation",
+        "plan": "Score the 210 pathogenic and 2,293 uncertain variants in these exons with variant-effect tools or classification pipelines that take primate phyloP as input, once with the 2023 file and once with the 2026 file.",
+        "outcomes": "Changed scores or evidence codes for many variants would make the choice of file clinically relevant. Small changes would show that other inputs buffer the artifact, and changes confined to a few genes would show where the 2023 file should not be used."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which tools and resources take the 2023 primate file as input?",
+      "a": "We did not survey this. Any variant-effect predictor, annotation pipeline, or constraint study that downloaded the primate subtrack from UCSC since 2023 would inherit the artifact in these exons, with an effect that depends on how much weight primate conservation carries. Checking the inputs of widely used predictors would show where the corrected file matters."
+    },
+    {
+      "q": "Why are exons that are single-copy in humans affected?",
+      "a": "The copies that replaced the ortholog lie in other primate genomes, so an exon can be single-copy in humans and still gain a paralogous row in tens to hundreds of primates. In the row sample, 19 of 30 single-copy regime exons were copy replaced, as were 18 of 30 duplicated ones."
+    },
+    {
+      "q": "Are other products of the 2023 export affected?",
+      "a": "The mammal-wide 2023 track still scores these exons as conserved, which is how they were found. This may be because primates are a minority of the 447 genomes. Other products built from the 2023 single-copy export, such as primate constrained elements, may carry the same paralogous rows, and the corrected exports allow the same comparison for them [8]."
+    }
+  ],
+  "prior_art": "A 2013 study found that 55% of rapidly evolving primate exons were partially or totally duplicated and interpreted this as accelerated evolution within segmental duplications [5]. A 2009 study showed that most of the candidate signals of positive selection in chimpanzees that it re-examined disappeared once misassembled and misaligned regions were removed [6]. The alignment's developers reported and fixed a bug in the duplicate filter behind the 2023 export in a pull request opened in October 2023 [12] and posted corrected primate scores in November 2026 [8]. We add evidence that the primate phyloP file UCSC serves scores mammal-conserved coding exons as relaxed because of paralogous rows. We also add the size of the effect across three other scorings, the row-level mechanism, and the exposure of pathogenic variants.",
+  "data": [
+    {
+      "name": "UCSC hg38 447-way phyloP",
+      "detail": "Mammal-wide, primate (2023), and primate likelihood-ratio (2023) phyloP bigWig files, with checksums.",
+      "links": [
+        {
+          "label": "hgdownload.soe.ucsc.edu",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/phyloP447way/"
+        }
+      ]
+    },
+    {
+      "name": "Corrected 447-way primate phyloP and alignment exports",
+      "detail": "Primate phyloP from the corrected 2025 single-copy export (posted November 25, 2026) with its model file, and taffy indexes of the 2023 single-copy and two corrected 2025 exports, read by range requests.",
+      "links": [
+        {
+          "label": "cgl.gi.ucsc.edu/data/cactus",
+          "url": "https://cgl.gi.ucsc.edu/data/cactus/"
+        }
+      ]
+    },
+    {
+      "name": "UCSC hg38 multiz 30-way phyloP",
+      "detail": "PhyloP from an independent primate-focused alignment.",
+      "links": [
+        {
+          "label": "hgdownload.soe.ucsc.edu",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/phyloP30way/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v46 and hg38",
+      "detail": "Primary-assembly annotation for the coding exon set, and the hg38 genome for copy searches.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_46.html"
+        },
+        {
+          "label": "hg38 (UCSC)",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas v26",
+      "detail": "GTEx tissue RNA (nTPM) for expression matching.",
+      "links": [
+        {
+          "label": "v26.proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/about/download"
+        }
+      ]
+    },
+    {
+      "name": "ClinVar",
+      "detail": "GRCh38 VCF, release of December 15, 2026.",
+      "links": [
+        {
+          "label": "ftp.ncbi.nlm.nih.gov/pub/clinvar",
+          "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/2026/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Pollard et al. 2010, Genome Research. “Detection of nonneutral substitution rates on mammalian phylogenies.”",
+      "url": "https://doi.org/10.1101/gr.097857.109"
+    },
+    {
+      "n": 2,
+      "text": "Armstrong et al. 2020, Nature. “Progressive Cactus is a multiple-genome aligner for the thousand-genome era.”",
+      "url": "https://doi.org/10.1038/s41586-020-2871-y"
+    },
+    {
+      "n": 3,
+      "text": "Kuderna et al. 2024, Nature. “Identification of constrained sequence elements across 239 primate genomes.”",
+      "url": "https://doi.org/10.1038/s41586-023-06798-8"
+    },
+    {
+      "n": 4,
+      "text": "UCSC Genome Browser, hg38 track description “Cactus 447-way alignment and phyloP conservation” (cactus447way.html, read December 27, 2026).",
+      "url": "https://github.com/ucscGenomeBrowser/kent/blob/master/src/hg/makeDb/trackDb/human/hg38/cactus447way.html"
+    },
+    {
+      "n": 5,
+      "text": "Lorente-Galdos et al. 2013, Genome Biology. “Accelerated exon evolution within primate segmental duplications.”",
+      "url": "https://doi.org/10.1186/gb-2013-14-1-r9"
+    },
+    {
+      "n": 6,
+      "text": "Mallick et al. 2009, Genome Research. “The difficulty of avoiding false positives in genome scans for natural selection.”",
+      "url": "https://doi.org/10.1101/gr.086512.108"
+    },
+    {
+      "n": 7,
+      "text": "Blanchette et al. 2004, Genome Research. “Aligning multiple genomic sequences with the threaded blockset aligner.”",
+      "url": "https://doi.org/10.1101/gr.1933104"
+    },
+    {
+      "n": 8,
+      "text": "Computational Genomics Laboratory, UC Santa Cruz. “November 2023 Nature Zoonomia with expanded primates alignment” (data page listing the corrected alignment exports and the primate phyloP scores added November 25, 2026; read December 27, 2026).",
+      "url": "https://cglgenomics.ucsc.edu/november-2023-nature-zoonomia-with-expanded-primates-alignment/"
+    },
+    {
+      "n": 9,
+      "text": "Landrum et al. 2018, Nucleic Acids Research. “ClinVar: improving access to variant interpretations and supporting evidence.”",
+      "url": "https://doi.org/10.1093/nar/gkx1153"
+    },
+    {
+      "n": 10,
+      "text": "Richards et al. 2015, Genetics in Medicine. “Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology.”",
+      "url": "https://doi.org/10.1038/gim.2015.30"
+    },
+    {
+      "n": 11,
+      "text": "Computational Genomics Laboratory, UC Santa Cruz. README for the 447-mammalian-2022v1 alignment and its exports (447-mammalian-2022v1.README.md, read December 27, 2026).",
+      "url": "https://cgl.gi.ucsc.edu/data/cactus/447-mammalian-2022v1.README.md"
+    },
+    {
+      "n": 12,
+      "text": "ComparativeGenomicsToolkit/taffy pull request 32, “Fix bug in greedy dupe filter” (opened October 25, 2023; read December 27, 2026).",
+      "url": "https://github.com/ComparativeGenomicsToolkit/taffy/pull/32"
+    }
+  ],
+  "sketch": "sketches/primate-phylop-paralogs.svg"
+}

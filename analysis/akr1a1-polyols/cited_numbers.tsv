@@ -1,0 +1,20 @@
+number	field	source	note
+5e-8	figures[0].caption; evidence[0].body	parameter	genome-wide significance threshold (02_locus.py)
+1e-354	evidence[1].body	[15]	GWAS Catalog row GCST90248582 (Pietzner et al. 2021), reported p for rs72688441 (r² 1.00 with rs2229540); stored as text in results/catalog_haplotype_rows.tsv because it underflows a float (mlog10p = 354 in numbers.json)
+2.5	evidence[0].body; data	parameter	width of the regional window, chr1:44.5-47.0 Mb (02_locus.py, 00_fetch_sumstats.py)
+0.72	evidence[1].body	[23]	Bains et al. 2008 abstract: N52S daunorubicinol formation, nmol/min/mg purified protein
+2.34	evidence[1].body	[23]	Bains et al. 2008 abstract: wild-type daunorubicinol formation, nmol/min/mg purified protein
+0.99	evidence[1].body	[22]	Li et al. 2024: rs2229540 "a functional (posterior probability = 0.99) variant (Asn52Ser)"
+85	evidence[2].body	[10]	Grimmett et al. 2025 Table 1: plasma glucaric acid, sham SCoR2-/- 1.81E+08 vs SCoR2+/+ 2.13E+06 mean ion abundance (ratio 85.0)
+20	terms.levels[0].outcomes	parameter	threshold for the proposed cell experiment (percent reduction)
+0.5	evidence[0].body	parameter	minimum minor allele frequency (0.5%) for the LD calculation (02_locus.py)
+0.9	evidence[0].body; figures[0].caption	parameter	r² threshold defining the haplotype (02_locus.py)
+0.8	evidence[0].body; evidence[1].method; evidence[3].method	parameter	r² threshold for catalog rows and for 'outside the haplotype' in the conditional scan (02_locus.py, 04_catalog.py)
+0.05	evidence[2].method	parameter	family-wise error rate for the Bonferroni threshold (03_metabolome.py)
+0.001	evidence[2].method	parameter	p threshold of the gulonate decision rule (03_metabolome.py)
+80	evidence[2].method	parameter	power used for the detectable gulonate effect (03_metabolome.py)
+95	figures[1].caption	parameter	confidence level of the intervals in Fig. 2B
+44	evidence[0].data; figures[0].caption; data	identifier	GENCODE release number
+30	figures[0].caption; evidence[0].body	identifier	1000 Genomes 30x (coverage in the panel name)
+1000	figures[0].caption; evidence[0].body; data	identifier	1000 Genomes Project name
+1	summary	identifier	chromosome 1 and figure numbers

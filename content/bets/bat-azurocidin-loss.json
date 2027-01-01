@@ -1,0 +1,199 @@
+{
+  "slug": "bat-azurocidin-loss",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Infectious disease",
+  "modality": "Gene function",
+  "topics": [
+    "Sepsis",
+    "Gene loss",
+    "Bats"
+  ],
+  "title": "Bats may have lost heparin-binding protein at least four times, and dogs may lack it, contrary to a 2021 paper",
+  "short": "Azurocidin lost in bats and dogs",
+  "card": "Bats and dogs may lack azurocidin, the sepsis marker heparin-binding protein, although a 2021 paper lists both as carrying it. Only one of 24 bat genomes holds an intact gene.",
+  "significance": "Azurocidin, the neutrophil protein better known as heparin-binding protein, may have been lost at least four times in bats and may be missing from dogs. The protein makes blood vessels leak and is measured in blood as an early sign of sepsis. Gene-loss calls and raw genome sequence agree that only one of 24 bat species keeps an intact gene. The result would matter because a 2021 study names bats and dogs among the animals that carry the protein, and errors about which animals carry a drug target mislead the choice of models. A dog cannot test a treatment that blocks a protein dogs do not make. Veterinary tests that report this protein in dogs or cats would also need to show what they detect.",
+  "summary": "We propose that most bats and dogs lack a working gene for azurocidin (*AZU1*), the neutrophil protein also called heparin-binding protein, and that bats lost it at least four times independently, contrary to published statements that both carry it. Azurocidin is released by activated neutrophils and makes blood vessels leak [1], its blood level is studied as an early marker of sepsis, and blocking it has been proposed as a treatment [2]. A 2021 study of how the protein is cleared from blood used rats, although rodents lack the protein. The study lists bats among the animals that possess the protein and names pigs and dogs as larger animals that have it [3]. Rodents are known to lack the gene [4][5], but its loss in bats and dogs has not been reported.\n\nTOGA is a method that projects human genes onto other genomes and classifies each copy as intact or lost. In its gene-loss calls for a high-quality set of 333 placental species [6], *AZU1* was lost or probably lost in 33 of 34 bats and intact only in the greater mouse-tailed bat (*Rhinopoma microphyllum*). Its neighboring relatives (paralogs) *ELANE* (33 intact), *PRTN3* (31), and *CFD* (33) were kept (Fig. 1D). It was also called lost in all 5 dog assemblies and in 42 of 47 carnivores (Fig. 1C). We aligned the human proteins to the raw DNA of 24 bat species from 13 families and 8 other mammals with miniprot [7]. We also searched the stretch between *PLPPR3* and *PRTN3*, which holds *AZU1* in human, with tblastn [8] (Fig. 1A). Only *Rhinopoma* carried an intact copy; 5 bats of the families Megadermatidae, Rhinolophidae, and Hipposideridae carried full-length copies broken by frameshifts or stop codons, 12 carried fragments, and 6 fruit bats carried nothing (Fig. 1B). The same stretch in the dog held no *AZU1* sequence, while human, goat, horse, pig, and hedgehog carried intact genes. Because *Rhinopoma* is intact and nested among the broken lineages on the bat tree [9], at least four losses are needed if the gene was never regained (Fig. 1B).\n\nThe loss says nothing about whether blocking azurocidin would help patients. Mice, which lack the protein, still develop lung injury after endotoxin [10]. The loss does mean that dog and bat tissues cannot report on azurocidin itself. Testing dog and bat neutrophils for the protein with assays validated against a species that has the gene would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "after": 2,
+      "alt": "Four-panel figure: a schematic of the human PLPPR3, AZU1, PRTN3, ELANE, and CFD genes; a bat family tree with four inferred losses, beside bars of AZU1 codons left in each genome, intact only in Rhinopoma, broken in five Rhinolophoidea, fragmentary in Yangochiroptera, and absent in fruit bats, dog, and mouse; bars of AZU1 loss by mammalian order in TOGA, high in bats, rodents, carnivores, lagomorphs, and pangolins and low in primates, ruminants, whales, and horses; and bars showing that the neighboring paralogs are intact in nearly all bats.",
+      "caption": "Azurocidin (*AZU1*) is intact in one bat lineage and was lost at least four times. (A) The human *AZU1* region on chromosome 19 (not to scale); the slot between *PLPPR3* and *PRTN3* was searched in each genome. (B) Left, bat families on the tree of Teeling et al., with species within a family drawn as a polytomy; red bars mark the fewest losses, with no regain, that explain the intact copy in *Rhinopoma* alone. Right, *AZU1* codons covered by tblastn hits in the slot that match *AZU1* better than its paralogs, colored by what miniprot found there: an intact copy, a full-length copy with frameshifts or stops, or fragments only; a tick at zero means nothing was detected. Gap marks slots that contain assembly gaps. (C) Share of species in selected orders and groups with *AZU1* called lost or uncertain loss in TOGA's high-quality placental set; counts at right. Lagomorpha are rabbits and hares; Pholidota, pangolins; Ruminantia, cattle, sheep, deer, and their relatives; Whippomorpha, whales, dolphins, and hippos; and Perissodactyla, odd-toed ungulates such as horses. (D) Share of the 34 bats in that set with each gene called intact."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "TOGA calls *AZU1* lost in 33 of 34 high-quality bat species, while its neighboring paralogs are kept.",
+      "body": "TOGA projects human genes onto other genome assemblies and classifies each ortholog [6]. In a set of 333 placental species, with one assembly each and subspecies merged into their species, *AZU1* was called lost in 29 bats, uncertain loss in 4, and intact only in *Rhinopoma microphyllum*. In the same bats, *ELANE* was intact in 33, *PRTN3* in 31, *CFD* in 33, and *PLPPR3* in all 34. Among all 64 bat assemblies, a second intact call came from one of two *Pipistrellus pipistrellus* assemblies, which fell below the quality cutoff. The other was called lost, and the raw genome of the related *P. kuhlii* holds only fragments. Ranked by the bat loss share minus the non-bat loss share, *AZU1* came 132nd of 19,464 genes.",
+      "limitations": "TOGA calls depend on assembly quality, and many genes are lost across bats; *AZU1* is one of 249 genes called lost in at least 33 of the 34 bats.",
+      "data": "TOGA human hg38 reference: gene-level loss tables for 681 assemblies and the overview table",
+      "method": "Gene-level calls for *AZU1* (ENSG00000172232) and its neighbors. Lost means a call of lost or uncertain loss. The high-quality set keeps placental orders only, merges subspecies into their species, picks for each species the assembly with the largest share of genes called intact, and keeps the species if that share is at least 80%."
+    },
+    {
+      "heading": "In raw DNA, only *Rhinopoma* among 24 bat species carries an intact *AZU1*, and the others hold broken copies, fragments, or nothing.",
+      "body": "We aligned human AZU1 and its neighbors to 24 bat genomes from 13 families with miniprot [7], counting an AZU1 alignment only if it did not overlap the best alignment of a paralog. *Rhinopoma microphyllum* carried a complete copy at 76% identity, with no frameshift or stop. Full-length copies broken by frameshifts or stops lay in the slot of *Megaderma lyra* (57% identity, 3 frameshifts, 1 stop), *Rhinolophus ferrumequinum* (67%, 2 frameshifts), *Hipposideros armiger* (65%, 3 frameshifts, 1 stop), *H. larvatus* (66%, 3 frameshifts), and *Aselliscus stoliczkanus* (63%, 1 frameshift, 2 stops). Tblastn found only fragments in *Craseonycteris thonglongyai* (41 of 251 codons) and in all 11 species of Yangochiroptera, the larger of the two bat suborders (69 to 211 codons). It found nothing in 6 fruit bats, whose slots are 5.4 to 5.7 kb long, compared with 8.3 to 16.8 kb in other bats.",
+      "limitations": "Two slots contain assembly gaps (*Pteropus alecto*, 895 gap bases; *Miniopterus natalensis*, 584), although the other 5 fruit bats show the same empty slot. Fragments of a pseudogene are hard to tell from other serine protease genes, so the codon counts are approximate. In *Myotis myotis* and *Eptesicus fuscus*, the best AZU1 alignments were nearly full length, with a frameshift (and a stop codon in *Myotis*), but ran on into *ELANE*. By the overlap rule they were not counted, so these two species are listed with fragments. Neither has an intact copy either way.",
+      "data": "NCBI assemblies of 24 bats (accessions in the analysis files) and of human, goat, horse, pig, hedgehog, mouse, dog, and pangolin; UniProt AZU1 P20160, PRTN3 P24158, ELANE P08246, CFD P00746, PLPPR3 Q6T4P5",
+      "method": "miniprot 0.18 with up to 20 alignments per protein; an AZU1 alignment counts if it has at least 55% identity and does not overlap the best PRTN3, ELANE, or CFD alignment. Intact means at least 90% of the protein covered with no frameshift and no stop. Tblastn hits of AZU1 in the slot count if no overlapping paralog hit scores within 5 bits."
+    },
+    {
+      "heading": "With *Rhinopoma* intact, the bat family tree requires at least four separate losses.",
+      "body": "On the bat family tree [9], fruit bats are sister to Rhinolophoidea (horseshoe, roundleaf, false vampire, and mouse-tailed bats, and the bumblebee bat). Within Rhinolophoidea, *Rhinopoma* is sister to *Craseonycteris*, and Megadermatidae is sister to Rhinolophidae and Hipposideridae. Because *Rhinopoma* keeps an intact gene, the common ancestor of bats had one, and without regain the fewest losses are four: in fruit bats, in *Craseonycteris*, in the ancestor of Megadermatidae, Rhinolophidae, and Hipposideridae, and in Yangochiroptera (Fig. 1B). The kinds of damage differ between these lineages: fruit bats have shortened, empty slots, Rhinolophoidea other than *Rhinopoma* keep full-length copies with a few lesions, and Yangochiroptera keep scattered fragments.",
+      "limitations": "The count is a minimum and assumes the gene was not regained. More sampling within families, especially of other Rhinopomatidae, could change where the losses fall.",
+      "data": "Raw-genome calls above; bat family relationships from Teeling et al. 2005",
+      "method": "Dollo parsimony on the family tree: each largest subtree without an intact species receives one loss on its stem branch. Species within a family and the three superfamilies of Yangochiroptera are drawn as polytomies, which do not change the count."
+    },
+    {
+      "heading": "Dogs lack *AZU1* in raw DNA and in every TOGA assembly, as do most carnivores, contrary to a published statement that dogs carry it.",
+      "body": "The dog genome's slot next to *PLPPR3* (10.6 kb) held no AZU1-specific sequence, and all 5 dog assemblies in TOGA were called lost, as were 42 of 47 carnivore species, including the cat. Losses were also frequent in rodents (57 of 65), lagomorphs (3 of 3), and pangolins (3 of 3), but rare in primates (3 of 87), ruminants (0 of 40), whales, dolphins, and hippos (1 of 20), and odd-toed ungulates (1 of 10) (Fig. 1C). A 2021 study of the protein as a sepsis biomarker states that \"larger animals such as pigs and dogs\" have a homolog and that bats possess it [3]. The pig carries an intact gene, but dogs and nearly all bats do not. Both statements cite UniProt and BLAST. A sequence search for azurocidin also finds its close relatives proteinase 3 and elastase. Most bats keep both, and dogs keep elastase, which may explain the discrepancy. If dogs lack the protein, dog experiments cannot report on it.",
+      "limitations": "Dog loss rests on one raw genome and TOGA's assemblies of one species. TOGA also calls *PRTN3* lost or uncertain loss in all 5 dog assemblies. In the dog and Malayan pangolin genomes the best PRTN3 alignment falls on *ELANE*, so there the searched slot runs from *PLPPR3* to *ELANE*. This slot still spans the position that holds *AZU1* in human. A feline study found that serum levels of what an ELISA reported as heparin-binding protein did not rise in infected cats [11], which fits absence but does not show what the assay measured.",
+      "data": "TOGA calls as above; dog assembly GCF_011100685.1; full text of the 2021 study as accessed on December 27, 2026",
+      "method": "Same slot search as for bats. Orders as in the TOGA overview table, high-quality set."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Losing the gene does not show that blocking azurocidin would help, and mice without it still get lung injury",
+      "body": "Mice, which lack the gene, still develop lung injury after endotoxin, and human azurocidin injected into mice causes similar injury [10]. The protein is therefore not needed for endotoxin lung injury in every species, and absence over evolutionary time says nothing about the benefit or safety of blocking it in patients. The bet concerns which animals carry the gene and what that means for models and assays, not whether anti-azurocidin treatment works."
+    },
+    {
+      "heading": "*AZU1* is lost in many mammals, so its loss in bats may reflect relaxed constraint rather than anything specific to bats",
+      "body": "In the same high-quality set, 114 of 299 non-bat placental species (38.1%) were called lost, including most rodents and carnivores, and *AZU1* is one of 249 genes called lost in at least 33 of the 34 bats. The bat losses are further instances of a common pattern. Among the 132 other species of Laurasiatheria, the group that holds bats, carnivores, hoofed mammals, whales, and hedgehogs, 49 (37.1%) were called lost. A gene search that excluded genes lost in more than 20% of other Laurasiatheria, as one bat genome study did [12], would therefore have passed over the gene. This may explain why bat genome papers [12][13] do not mention it."
+    },
+    {
+      "heading": "One TOGA assembly of the common pipistrelle is called intact, so a few bats may keep the gene",
+      "body": "One of two *Pipistrellus pipistrellus* assemblies, just below the quality cutoff, is called intact, while the other is called lost and the related *P. kuhlii* holds only fragments covering 169 of 251 codons. An intact gene in a vespertilionid would mean either a further loss event or a TOGA error. Checking that species in raw DNA, and sampling more families, would refine the number of losses but would not change the conclusion that most bats lack the gene."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check more bats and carnivores in raw DNA",
+        "plan": "Run the slot search on long-read assemblies of the common pipistrelle, other Rhinopomatidae, Nycteridae, and more carnivores, including cat and ferret, and look for *AZU1* reads in public bat and dog neutrophil RNA-seq.",
+        "outcomes": "Intact genes only in Rhinopomatidae, and none in the pipistrelle, Nycteridae, or the carnivores, would support the pattern. An intact, expressed copy in the pipistrelle or in a carnivore would add a lineage that keeps the gene and change the loss count. Intact copies in many of the new genomes would undercut the claim."
+      },
+      {
+        "title": "Test whether dog and bat neutrophils make the protein",
+        "plan": "Probe neutrophil lysates of dog, cat, a fruit bat, and *Rhinopoma* or another species with an intact gene by mass spectrometry and by the antibodies used in commercial heparin-binding protein assays, with human and pig neutrophils as positive controls.",
+        "outcomes": "No azurocidin peptides in dog, cat, and fruit bat neutrophils, with clear peptides in the controls, would confirm absence at the protein level. Assay signal without azurocidin peptides would show that the assay detects another protein in those species. Azurocidin peptides in dog neutrophils would contradict the gene-loss calls."
+      },
+      {
+        "title": "Choose sepsis models that carry the gene",
+        "plan": "Survey published large-animal sepsis studies that measured or targeted heparin-binding protein and note the species, and test candidate anti-azurocidin treatments only in species with an intact gene, such as pigs, sheep, or primates.",
+        "outcomes": "Studies in dogs reporting changes in the protein would need re-examination. Effects of anti-azurocidin agents in species with the gene but not in dogs would separate effects on the target from off-target effects."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which mammals are good models for studying azurocidin?",
+      "a": "In TOGA's high-quality set, *AZU1* was intact in all 40 ruminants, 19 of 20 whales, dolphins, and hippos, 8 of 10 odd-toed ungulates, and 76 of 87 primates, and in raw DNA it was intact in human, goat, horse, pig, and hedgehog. Pigs, sheep, and primates therefore carry the gene. Rodents lack it [4][5], and in this analysis so do rabbits, dogs, cats, pangolins, and most bats (Fig. 1)."
+    },
+    {
+      "q": "Was this loss known before?",
+      "a": "Loss in rodents was described in surveys of granule serine proteases, which found that azurocidin \"was only found in some placental mammals but not in rodents\" [4] and was \"completely lost in the rodent lineage\" [5]. Neither survey reports on bats, and a 2021 study of the protein's clearance from blood lists bats among its carriers and dogs among species with a homolog [3]."
+    }
+  ],
+  "prior_art": "Azurocidin's absence from rodents is published [4][5], and blocking it has been proposed as a sepsis treatment [2]. A 2021 study of the protein as a biomarker states that bats possess it and that dogs have a homolog [3]. Bat genome papers do not mention it [12][13], and one of them excluded genes lost in more than 20% of other Laurasiatheria from its search [12]. TOGA's calls are public [6]. We add the near-complete loss across bats, confirmed in raw DNA, together with the single intact lineage, the minimum of four losses it implies, and the absence of the gene from dogs, which contradicts the published statements.",
+  "data": [
+    {
+      "name": "TOGA gene-loss calls (human hg38 reference)",
+      "detail": "Gene-level loss tables for 681 mammalian assemblies and the overview table.",
+      "links": [
+        {
+          "label": "genome.senckenberg.de",
+          "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"
+        }
+      ]
+    },
+    {
+      "name": "NCBI genome assemblies",
+      "detail": "Raw genome sequence of 24 bats from 13 families, and of human, goat, horse, pig, hedgehog, mouse, dog, and pangolin.",
+      "links": [
+        {
+          "label": "NCBI Datasets",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/"
+        }
+      ]
+    },
+    {
+      "name": "UniProt",
+      "detail": "Human protein sequences of AZU1 (P20160), PRTN3 (P24158), ELANE (P08246), CFD (P00746), and PLPPR3 (Q6T4P5).",
+      "links": [
+        {
+          "label": "uniprot.org",
+          "url": "https://www.uniprot.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Gautam et al. 2001, Nature Medicine. “Heparin-binding protein (HBP/CAP37): a missing link in neutrophil-evoked alteration of vascular permeability.”",
+      "url": "https://doi.org/10.1038/nm1001-1123"
+    },
+    {
+      "n": 2,
+      "text": "Fisher and Linder 2017, Journal of Internal Medicine. “Heparin-binding protein: a key player in the pathophysiology of organ dysfunction in sepsis.”",
+      "url": "https://doi.org/10.1111/joim.12604"
+    },
+    {
+      "n": 3,
+      "text": "Fisher et al. 2021, Journal of Innate Immunity. “The dynamics of circulating heparin-binding protein: implications for its use as a biomarker.”",
+      "url": "https://doi.org/10.1159/000521064"
+    },
+    {
+      "n": 4,
+      "text": "Akula et al. 2015, PLOS ONE. “Granule associated serine proteases of hematopoietic cells: an analysis of their appearance and diversification during vertebrate evolution.”",
+      "url": "https://doi.org/10.1371/journal.pone.0143091"
+    },
+    {
+      "n": 5,
+      "text": "Weiss et al. 2021, International Journal of Molecular Sciences. “Origin and expansion of the serine protease repertoire in the myelomonocyte lineage.”",
+      "url": "https://doi.org/10.3390/ijms22041658"
+    },
+    {
+      "n": 6,
+      "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+      "url": "https://doi.org/10.1126/science.abn3107"
+    },
+    {
+      "n": 7,
+      "text": "Li 2023, Bioinformatics. “Protein-to-genome alignment with miniprot.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btad014"
+    },
+    {
+      "n": 8,
+      "text": "Camacho et al. 2009, BMC Bioinformatics. “BLAST+: architecture and applications.”",
+      "url": "https://doi.org/10.1186/1471-2105-10-421"
+    },
+    {
+      "n": 9,
+      "text": "Teeling et al. 2005, Science. “A molecular phylogeny for bats illuminates biogeography and the fossil record.”",
+      "url": "https://doi.org/10.1126/science.1105113"
+    },
+    {
+      "n": 10,
+      "text": "Bentzer et al. 2016, Intensive Care Medicine Experimental. “Heparin-binding protein is important for vascular leak in sepsis.”",
+      "url": "https://doi.org/10.1186/s40635-016-0104-3"
+    },
+    {
+      "n": 11,
+      "text": "Cho et al. 2020, Journal of Feline Medicine and Surgery. “Evaluation and comparison of serum procalcitonin and heparin-binding protein levels as biomarkers of bacterial infection in cats.”",
+      "url": "https://doi.org/10.1177/1098612X20959973"
+    },
+    {
+      "n": 12,
+      "text": "Jebb et al. 2020, Nature. “Six reference-quality genomes reveal evolution of bat adaptations.”",
+      "url": "https://doi.org/10.1038/s41586-020-2486-3"
+    },
+    {
+      "n": 13,
+      "text": "Morales et al. 2025, Nature. “Bat genomes illuminate adaptations to viral tolerance and disease resistance.”",
+      "url": "https://doi.org/10.1038/s41586-024-08471-0"
+    }
+  ],
+  "sketch": "sketches/bat-azurocidin-loss.svg"
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "brainspan-fetal-copies",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Neurology",
+  "modality": "Data quality",
+  "topics": [
+    "Brain development",
+    "Reference datasets",
+    "Errors in public data"
+  ],
+  "title": "The 25–26-week fetal samples in BrainSpan's current RNA-seq release may all be copies of other donors' samples",
+  "short": "BrainSpan fetal copies",
+  "card": "All four 25–26-week fetal RNA-seq samples in BrainSpan, the standard atlas of brain development, match other donors' samples almost exactly, three of them a 3-year-old's. Tools built on it inherit the copies.",
+  "significance": "BrainSpan, the standard public reference for which genes the human brain uses at each stage of development, may have no genuine data for 25 and 26 weeks after conception in its current RNA-seq files. Each of the four samples at those ages duplicates another donor's sample, three from a 3-year-old child and one from a 12-week fetus. If so, a widely used reference misleads without warning. Anyone who asks when a gene switches on, directly or through FUMA or ABAEnrichment, would read a toddler's brain as late-fetal tissue, with the myelin gene *MBP* about 50 times too high. The copies are also in the public alignment files, so reprocessing them cannot remove the problem. Gene-set tests for autism and schizophrenia barely change, but single-gene values at these ages do.",
+  "summary": "We propose that the four samples labeled 25 or 26 post-conception weeks (pcw) in BrainSpan's current RNA-seq release, the Gencode v10 gene and exon matrices, are copies of samples from other donors, and that the same copies are also in the public per-sample coverage and alignment files behind those matrices. BrainSpan's developmental transcriptome [1][2] is the standard reference for when genes are expressed in the human brain from 8 pcw to 40 years, and tools such as FUMA [3][4] and ABAEnrichment [5] package its v10 gene matrix. In that matrix (524 samples), each 25–26 pcw column correlates with a column from another donor at r = 0.9999995 to 0.9999999. No other pair of columns from different donors exceeds 0.9852, and no two regions of one brain exceed 0.9951 (Fig. 1B). Three of the four match regions of a 3-year-old's brain, and the fourth matches a 12 pcw hippocampus (Fig. 1A). Values agree within 1% for 99.8% to 99.9% of expressed genes but are almost never exactly equal (at most 0.006%), as expected if one library was quantified twice. The exon-level matrix holds the same four pairs and no others.\n\nOlder data show what these samples should look like. In the superseded Gencode v3c matrices, whose files are dated September 14, 2012, and on the independent exon array [1], the same label pairs correlate at only 0.63 to 0.79. The four v10 columns also agree less well with the v3c columns of the same samples than any of the other 485 do (r 0.637 to 0.723, against a median of 0.906) (Fig. 1C, D). In v10, the three childhood copies carry little *DCX*, a marker of young neurons (log2(RPKM + 1) of 1.00 to 1.68, compared with a median of 7.63 at 24 pcw). The four columns average 516.5 RPKM of the myelin gene *MBP*, compared with 9.9 at 24 and 37 pcw. The v3c and exon-array data of the same donors look far more fetal (Fig. 1E, F). The public coverage files of the late-fetal samples correlate with their partners' at r = 0.99968 to 0.99987, compared with at most 0.760 for 226 other pairs. The three alignment files compared share 99.99% of read positions with their partners' files (Fig. 2A, B). A fifth coverage file, from a 26 pcw cerebellum sample without a matrix column, copies a 13 pcw striatum sample. The alignments are published in two directories, labeled Gencode v3c and v10, and 507 of the 508 files in the first are byte-identical to files in the second. Among the public RNA-seq files, therefore, only the 2012 v3c matrices appear to hold genuine values for these samples.\n\nTools that ship the v10 values carry the copies. FUMA's 26 pcw label consists of three samples, all of them copies, and the genes it reports as up or down at 26 pcw change from 11 up and 0 down to 642 up and 220 down when the v3c values are substituted (Fig. 2C). ABAData, the data package of ABAEnrichment, bundles prenatal means that equal the as-released values. In the primary auditory cortex, its prenatal *MBP* is 30.5 RPKM, about 50 times the 0.60 obtained with v3c values (Fig. 2E). Conclusions drawn from gene sets moved much less. In FUMA-style enrichment tests of autism, schizophrenia, and SFARI genes, no significant call changed when v3c values were substituted. A myelin gene set also kept every call, so these tests may be too coarse to detect a change in four columns. Yet 31 of 100 autism genes moved by more than one log2 unit in the 26 pcw heat map (Fig. 2D). The errors therefore affect single-gene and late-fetal values, which users can avoid by dropping the four columns or taking 25–26 pcw values from v3c. Comparing the controlled-access raw reads of the four samples with those of their partners would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic linking each 25–26 pcw sample to the sample it copies, a histogram of cross-donor correlations in the v10 gene matrix with four pairs near 1, correlations of the same four label pairs in five releases, agreement of each v10 column with its v3c counterpart, and DCX and MBP expression by age.",
+      "caption": "Every 25–26 pcw column of BrainSpan's v10 matrices duplicates a column from another donor. (A) The four 25–26 pcw columns (magenta) and the columns whose data they carry (gray): inferolateral temporal cortex (ITC), primary visual cortex (V1C), and amygdala (AMY) of a 3-year-old, and hippocampus (HIP) of a 12 pcw fetus; A1C, primary auditory cortex; DFC, dorsolateral prefrontal cortex; STC, superior temporal cortex. (B) Pearson r of log2(RPKM + 1) between columns from different donors in the v10 gene matrix (17,022 genes with mean RPKM ≥ 1; 133,617 pairs in gray, log scale; more than half of the pairs fall below the axis range and are not shown). Magenta, the four flagged pairs (r 0.9999995 to 0.9999999), all in the top bin; dashed line, the highest correlation between two regions of one brain (0.9951). (C) r of the same four label pairs (magenta) in five releases; gray bars run to the highest r of any other cross-donor pair in that release (0.9852, 0.9685, 0.987, 0.9629, and 0.9776 from top). Exon-array values are log2 intensities of the 8,802 genes in the upper half by mean. (D) r between each v10 column and the v3c column with the same donor and region (489 columns, 12,862 genes); the four flagged columns (magenta bars of one column each, marked by triangles) are the lowest. (E, F) *DCX* and *MBP* by age in v10 (gray), the four 25–26 pcw v10 columns (magenta), and the 7 v3c columns of the same two donors (open blue).",
+      "after": 1
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five-panel figure: correlations between public coverage files, read-position overlap between alignment files, FUMA 26 pcw gene counts as released and with v3c values, the change in FUMA heat-map values for autism genes, and prenatal MBP values bundled in ABAData against v3c-based values.",
+      "caption": "The copies are in the public coverage and alignment files and in tools that package the v10 matrix. (A) Pearson r of log2 mean coverage in 10-kb bins between 22 coverage (bigWig) files: the four late-fetal files against their matrix partners (0.99968 to 0.99987), the 26 pcw cerebellum (CBC) file against a 13 pcw striatum file (0.99986), and 226 other pairs (at most 0.760). (B) Jaccard index of read start positions on chromosome 22 between alignment (MRF) files: three late-fetal files against their partners (0.99992 to 0.99996; the fourth partner's file was not downloaded) and pairs from different donors (0.09 to 0.17). (C) Genes up (dark) and down (light) in FUMA's 26 pcw label, as released (magenta) and with each copied column replaced by the v3c column of the same sample, quantile-mapped onto genuine 24–37 pcw v10 columns (blue). (D) Change in the 26 pcw FUMA heat-map value (as released minus v3c-based) for 100 autism genes; magenta, changes larger than one log2 unit (31 genes). (E) Prenatal mean *MBP* in three cortical regions as bundled in ABAData 1.24.0, which equals the as-released v10 mean (filled), and with v3c values (open).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Each 25–26 pcw column of the v10 gene and exon matrices matches a column from another donor at r ≥ 0.99998, far above any other pair.",
+      "body": "The v10 gene matrix has 524 columns, 1 labeled 25 pcw and 3 labeled 26 pcw. Over 17,022 expressed genes, exactly 4 pairs of columns from different donors reach r ≥ 0.999, at 0.9999995 to 0.9999999, and they involve all four 25–26 pcw columns. The other 133,617 cross-donor pairs reach at most 0.9852 (99.9th percentile 0.9739), and two regions of the same brain reach at most 0.9951 (Fig. 1B). The 25 pcw primary auditory cortex matches a 3-year-old's inferolateral temporal cortex; the 26 pcw primary visual and dorsolateral prefrontal cortex match the same child's primary visual cortex and amygdala; and the 26 pcw superior temporal cortex matches a 12 pcw hippocampus (Fig. 1A). Within each pair, 99.8% to 99.9% of expressed genes agree within 1%, at most 0.006% are exactly equal, and the largest difference is 0.046 to 0.09 log2 units. Over 145,552 expressed exons, the same four pairs correlate at 0.99998 to 0.99999 and no other cross-donor pair exceeds 0.9685.",
+      "limitations": "High correlation shows that the two columns of each pair carry one library's data. The next line of evidence addresses which label is correct. Near-identical values with small differences fit one library quantified twice, but the processing step that differed is not documented.",
+      "data": "BrainSpan RNA-Seq Gencode v10 summarized to genes and to exons (brainspan.org; downloaded December 27, 2026).",
+      "method": "Pearson r of log2(RPKM + 1) over features with mean RPKM ≥ 1 across all columns, for every pair of columns; pairs from the same donor were set aside as a reference. Identity within a pair was computed on raw RPKM over genes with pair mean RPKM ≥ 1."
+    },
+    {
+      "heading": "The superseded v3c matrices and the exon array hold different, fetal-looking data for the same samples.",
+      "body": "In the v3c gene and exon matrices, the same four label pairs correlate at 0.683 to 0.788 and 0.628 to 0.742, and on the exon array at 0.683 to 0.776. In none of the three does any pair of donors exceed 0.995 (Fig. 1C). When each v10 column is compared with the v3c column of the same donor and region over 12,862 genes, the four flagged columns give the four lowest correlations of 489 (0.637 to 0.723; the other 485 have a median of 0.906 and a minimum of 0.779). Each of them matches its partner donor's v3c columns better (0.89 to 0.91) (Fig. 1D). Marker genes indicate the age of the copied tissue. The three columns that match the 3-year-old have *DCX* at log2(RPKM + 1) 1.00 to 1.68, compared with a median of 7.63 in the 16 columns at 24 pcw and 1.22 at 3 years. The four columns average 516.5 RPKM of *MBP* (*PLP1* 429.6), compared with 9.9 at 24 and 37 pcw and 901.2 at 3 years. On the exon array, the 7 samples of the two late-fetal donors have *DCX* at 10.94 to 13.08, compared with a median of 7.39 at 3 years (Fig. 1E, F).",
+      "limitations": "The v3c matrices used an older annotation and normalization, so their values are not directly comparable with v10, and v3c values of the same donors vary widely for *DCX* (2.31 to 7.14) and *MBP*. The case that the 3-year-old and 12 pcw labels are the genuine ones rests on marker biology and the older releases.",
+      "data": "BrainSpan RNA-Seq Gencode v3c summarized to genes and to exons; exon microarray summarized to genes (brainspan.org).",
+      "method": "As above for each release; exon-array values are log2 intensities, and probes in the upper half by mean were used. Duplicated gene symbols were resolved by the highest mean."
+    },
+    {
+      "heading": "The copies are already present in the public coverage files and read alignments, which are published twice.",
+      "body": "The Allen Institute publishes a coverage file (bigWig) and an alignment file (MRF) for each sample. Over 10-kb bins, each late-fetal coverage file correlates with its matrix partner's at r = 0.99968 to 0.99987, with 99.4% to 99.8% of bins identical. The 226 other pairs among 22 files, including other regions of the same donors, reach at most 0.760 (Fig. 2A). A fifth file, for a 26 pcw cerebellum sample that has no v10 matrix column, matches a 13 pcw striatum sample (r = 0.99986; 99.3% of bins identical). In the alignment files, three late-fetal files share 99.99% of their read positions on chromosome 22 with their partners (Jaccard index 0.99992 to 0.99996), compared with 0.09 to 0.17 for pairs from different donors (Fig. 2B). The alignments are in two directories, labeled Gencode v3c (files dated September 17 to 28, 2012) and Gencode v10 (dated January 3, 2013). All 7 alignment files we downloaded from the v3c directory were identical to their counterparts in the v10 directory, and the member lists of all 83 archives show that 507 of the 508 files in the v3c directory are byte-identical to a file in the v10 directory. The v3c matrices, dated September 14, 2012, predate both.",
+      "limitations": "The raw reads are controlled access and were not examined, so whether the copying happened at sequencing, alignment, or file handling cannot be read from the public files. The specimen identifiers of the coverage files were matched to matrix donors by their sets of brain regions. An older child donor has the same set of regions as the 3-year-old. The coverage files alone therefore show that the late-fetal files copy a child's, and the matrix identifies that child as the 3-year-old.",
+      "data": "Allen Institute download server, BrainSpan MRF_BigWig_Gencode_v10 (bigwig and mrf directories) and MRF (v3c) directory.",
+      "method": "Mean coverage in 10-kb bins over chromosomes 1 to 22, X, and Y; Pearson r of log2(coverage + 0.01) over bins covered in either file. Alignments were compared by the set of (strand, start) read positions on chromosome 22. Archive member lists were read from each archive's central directory with HTTP range requests; files were counted identical when size and CRC-32 matched."
+    },
+    {
+      "heading": "Tools that package the v10 matrix carry the copies into their late-fetal labels and bundled values.",
+      "body": "FUMA's GENE2FUNC uses the v10 gene matrix with 29 age labels and 11 stages and drops labels with fewer than 3 samples [4], which removes 25 pcw but keeps 26 pcw. Our emulation reproduces its filtered gene counts (21,001 for ages and 19,600 for stages, against 21,001 and 19,601 reported [4]). Its 26 pcw label consists of the three 26 pcw copies, and its 26 pcw gene sets change from 11 up and 0 down to 642 up and 220 down when the v3c values are substituted, with no gene in common (Fig. 2C). The late-prenatal stage, 22 samples of which 4 are copies, keeps a Jaccard overlap of 0.71 for up and 0.50 for down genes. In its heat map, 31 of 100 autism genes and 55 of 242 SFARI score 1 genes change by more than one log2 unit at 26 pcw (Fig. 2D). ABAData's prenatal means equal the as-released means (largest relative difference 6 × 10⁻¹⁶), so ABAEnrichment ships the copied values. In the primary auditory, primary visual, and dorsolateral prefrontal cortex, 278 to 471 genes change more than 1.5-fold when the copies are removed or replaced, and prenatal *MBP* falls from 30.5, 48.5, and 54.7 RPKM to 0.60, 0.92, and 0.76 with v3c values (Fig. 2E).",
+      "limitations": "These analyses emulate the tools' documented procedures, and the tools themselves were not run. The replacement values come from an older pipeline and are mapped onto v10's distribution, so they only approximate the genuine v10 values. Genes absent from v3c (6,272 of the 21,085 that pass the expression filter with substituted values) take the genuine 24–37 pcw means, but 641 of the 642 up genes and all 220 down genes have v3c values. With Welch's unequal-variance t test, the 26 pcw sets change from 14 up and 50 down as released to 247 up and 293 down with v3c values.",
+      "data": "BrainSpan v10 and v3c gene matrices; FUMA documentation [4]; Bioconductor ABAData 1.24.0; ASC autism genes [6], SCHEMA schizophrenia genes [7], SFARI Gene [8]; HGNC.",
+      "method": "FUMA-style analysis [4]: genes with mean RPKM above 1 in at least one label; one-versus-rest two-sided pooled-variance t tests on log2(RPKM + 1), Bonferroni-corrected P ≤ 0.05 and absolute log2 fold change ≥ 0.58; heat-map values are label means of log2(RPKM + 1) with RPKM capped at 50. Replacement: each copied column replaced by the v3c column of the same donor and region, quantile-mapped onto the genuine 24–37 pcw v10 columns; genes absent from v3c take the mean of the genuine 24–37 pcw columns of the same region. ABAData prenatal values were compared with per-region means over all prenatal columns."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Conclusions drawn from disease gene sets barely change, so the practical harm is to values rather than to published findings",
+      "body": "In FUMA-style enrichment tests of 102 autism genes [6], 32 schizophrenia genes [7], and the 247 score 1 genes of the SFARI Gene list downloaded in December 2026 [8], none of the 21, 5, and 33 significant calls changed when v3c values were substituted, and one schizophrenia call changed when the copies were removed. Random gene sets changed in 5.5% of draws. A myelin gene set also kept every call, so these tests may simply be insensitive to four columns. Peak developmental periods changed for 1 of 100, 0 of 28, and 2 of 239 genes. One published claim built on the 26 pcw label, higher *APOC1* expression at 26 pcw [9], holds with v3c values (4.56 as released, 4.47 substituted, against 2.42 at 24 pcw)."
+    },
+    {
+      "heading": "Which member of each pair is the copy rests on marker genes and an older release, and the raw reads were not examined",
+      "body": "Correlation shows that two labels carry one library's data but cannot say which label belongs to it. Postnatal *DCX* and *MBP* levels in three columns, the fetal-looking v3c and exon-array data for the same donors, and the better match of each column to its partner's v3c data all point the same way. But public files cannot exclude a mix-up in the other direction or a deliberate placeholder. No release note mentions placeholders, and the columns keep their own donor and region labels. The raw reads, which would show directly whose library each file holds, are controlled access."
+    },
+    {
+      "heading": "The affected samples are few, FUMA drops one of them, and many analyses pool late-fetal samples",
+      "body": "The copies are 4 of 524 columns and 4 of the 22 prenatal columns at 25 pcw or later, so genuine 24 and 37 pcw samples bracket the gap. FUMA's rule of at least 3 samples per label already removes the single 25 pcw column [4]. Stage-level summaries dilute the copies, so FUMA's late-prenatal gene sets keep most of their genes, and analyses that pool 16 to 26 pcw samples are affected less than those that read 26 pcw alone. Genome-wide, 418 of 17,022 genes (2.5%) change peak period when the v3c values are substituted."
+    },
+    {
+      "heading": "The substitute values come from an older pipeline, so the corrected numbers in this analysis are approximate",
+      "body": "The v3c matrices used an older gene annotation and normalization, and their values for the same donors vary more than v10's. Mapping them onto genuine v10 late-fetal columns by quantiles makes them comparable, but the size of any single-gene correction, such as the 50-fold drop in prenatal *MBP*, depends on that choice. Removing the four columns instead changes more genes by over 1.5-fold in the three cortical regions (327 to 471, against 278 to 433 with substitution)."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Confirm the copies at the read level",
+        "plan": "Obtain the controlled-access raw reads of the four 25–26 pcw libraries, the 26 pcw cerebellum library, and their five partners, and compare them by read identity and by genotypes at common variants, along with the sex chromosomes. Check the BrainSpan sample-tracking records for the two late-fetal donors.",
+        "outcomes": "Identical reads and genotypes within each pair, with genotypes matching the 3-year-old and 12 pcw donors, would confirm the copies and their direction. Distinct reads that converge only after alignment would place the error in processing, and reads matching the late-fetal donors would mean the partner columns carry the wrong labels instead."
+      },
+      {
+        "title": "Measure the effect on published work",
+        "plan": "List papers that report BrainSpan values at 26 pcw or late-fetal trajectories for single genes, through FUMA, ABAEnrichment, or the matrix itself, and recompute each reported result with the four columns removed and with v3c values substituted.",
+        "outcomes": "Results that change direction or are no longer significant would call for corrections in those papers and a warning in the tools. Small changes, as in the gene-set tests here, would confine the problem to values read directly at 26 pcw, which a note in the documentation would cover."
+      },
+      {
+        "title": "Correct the release and the tools",
+        "plan": "Share the evidence with the data provider and the maintainers of FUMA and ABAData, propose flagging or removing the four columns and the cerebellum file, and supply a corrected late-fetal table built from v3c values or from re-quantified raw reads.",
+        "outcomes": "Flagged or corrected files would protect future users of these tools. If the files stay as they are, a short public note listing the affected columns would let users drop them themselves."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How could the copies have arisen?",
+      "a": "All but one of the alignment files in the v3c directory are byte-identical to files in the v10 directory. They were written in September 2012 and January 2013, after the v3c matrices of September 14, 2012, which still hold distinct values for these samples. That timing would fit a slip in sample assignment or file naming when the alignment files were assembled, an ordinary processing error. The public files cannot show which step it was, and the raw reads would be the most direct way to find out."
+    },
+    {
+      "q": "What should users of BrainSpan do now?",
+      "a": "Users of the v10 matrices can drop the four 25–26 pcw columns, or take values for those samples from the v3c release, and treat FUMA's 26 pcw label and ABAData's prenatal values for the four affected regions as unreliable. The Allen Institute has said it does not plan to reprocess the BrainSpan bulk RNA-seq data [11], so corrections are likely to fall to users and tool maintainers."
+    },
+    {
+      "q": "Could other public brain references contain similar copies?",
+      "a": "Hidden duplicate profiles are a known problem in large expression databases [12], and the check used here, correlation between samples from different donors, is cheap to run on any release. Any resource re-quantified from BrainSpan's public alignment files would inherit these copies."
+    }
+  ],
+  "prior_art": "We found no report of these duplicates. A 2025 community-forum thread about v10 gene-file values that did not match the BrainSpan web heat map did not raise them, and a staff reply stated that the v10 gene files can be trusted [10]. FUMA's documentation describes using the v10 gene matrix, keeping the 26 pcw label and dropping 25 and 35 pcw for having fewer than 3 samples [4]. Hidden duplicate profiles in expression databases are a known general problem [12]. We report that every 25–26 pcw sample of the current release is a copy, that the copies are also in the public coverage and alignment files, and how they affect the tools that package these values.",
+  "data": [
+    {
+      "name": "BrainSpan developmental transcriptome matrices",
+      "detail": "RNA-Seq Gencode v10 summarized to genes (524 samples) and to exons, RNA-Seq Gencode v3c summarized to genes and to exons, and exon microarray summarized to genes.",
+      "links": [
+        {
+          "label": "brainspan.org",
+          "url": "https://www.brainspan.org/static/download.html"
+        }
+      ]
+    },
+    {
+      "name": "BrainSpan coverage and alignment files",
+      "detail": "22 per-sample bigWig coverage files and 7 MRF alignment archives, and the member lists of all 83 MRF archives in the v3c and v10 directories.",
+      "links": [
+        {
+          "label": "download.alleninstitute.org/brainspan",
+          "url": "https://download.alleninstitute.org/brainspan/"
+        }
+      ]
+    },
+    {
+      "name": "ABAData 1.24.0 (Bioconductor 3.14)",
+      "detail": "The BrainSpan values bundled with the ABAEnrichment package (prenatal per-region means).",
+      "links": [
+        {
+          "label": "bioconductor.org",
+          "url": "https://bioconductor.org/packages/3.14/data/experiment/html/ABAData.html"
+        }
+      ]
+    },
+    {
+      "name": "Gene sets",
+      "detail": "ASC autism exome gene results (q ≤ 0.1), SCHEMA schizophrenia gene results (meta Q < 0.05), SFARI Gene score 1 (list downloaded December 27, 2026), and the HGNC complete set for protein-coding background.",
+      "links": [
+        {
+          "label": "SFARI Gene",
+          "url": "https://gene.sfari.org/"
+        },
+        {
+          "label": "SCHEMA browser",
+          "url": "https://schema.broadinstitute.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Kang et al. 2011, Nature. “Spatio-temporal transcriptome of the human brain.”",
+      "url": "https://doi.org/10.1038/nature10523"
+    },
+    {
+      "n": 2,
+      "text": "Li et al. 2018, Science. “Integrative functional genomic analysis of human brain development and neuropsychiatric risks.”",
+      "url": "https://doi.org/10.1126/science.aat7615"
+    },
+    {
+      "n": 3,
+      "text": "Watanabe et al. 2017, Nature Communications. “Functional mapping and annotation of genetic associations with FUMA.”",
+      "url": "https://doi.org/10.1038/s41467-017-01261-5"
+    },
+    {
+      "n": 4,
+      "text": "FUMA tutorial, section “BrainSpan” (accessed December 27, 2026).",
+      "url": "https://fuma.ctglab.nl/tutorial"
+    },
+    {
+      "n": 5,
+      "text": "Grote et al. 2016, Bioinformatics. “ABAEnrichment: an R package to test for gene set expression enrichment in the adult and developing human brain.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btw392"
+    },
+    {
+      "n": 6,
+      "text": "Satterstrom et al. 2020, Cell. “Large-scale exome sequencing study implicates both developmental and functional changes in the neurobiology of autism.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.12.036"
+    },
+    {
+      "n": 7,
+      "text": "Singh et al. 2022, Nature. “Rare coding variants in ten genes confer substantial risk for schizophrenia.”",
+      "url": "https://doi.org/10.1038/s41586-022-04556-w"
+    },
+    {
+      "n": 8,
+      "text": "Abrahams et al. 2013, Molecular Autism. “SFARI Gene 2.0: a community-driven knowledgebase for the autism spectrum disorders (ASDs).”",
+      "url": "https://doi.org/10.1186/2040-2392-4-36"
+    },
+    {
+      "n": 9,
+      "text": "Xi et al. 2024, Computational and Structural Biotechnology Journal. “Identification of genetic basis of brain imaging by group sparse multi-task learning leveraging summary statistics.”",
+      "url": "https://doi.org/10.1016/j.csbj.2024.08.027"
+    },
+    {
+      "n": 10,
+      "text": "Allen Institute community forum, “RNA expression values on heat map Developmental Transcriptome do not match database,” thread of October 22 to 31, 2025.",
+      "url": "https://community.brain-map.org/t/rna-expression-values-on-heat-map-developmental-transcriptome-do-not-match-database/4727"
+    },
+    {
+      "n": 11,
+      "text": "Allen Institute community forum, “Brain Span bulk RNA-Seq data,” thread of November 14, 2025.",
+      "url": "https://community.brain-map.org/t/brain-span-bulk-rna-seq-data/4767"
+    },
+    {
+      "n": 12,
+      "text": "Waldron et al. 2016, Journal of the National Cancer Institute. “The Doppelgänger effect: hidden duplicates in databases of transcriptome profiles.”",
+      "url": "https://doi.org/10.1093/jnci/djw146"
+    }
+  ],
+  "sketch": "sketches/brainspan-fetal-copies.svg"
+}

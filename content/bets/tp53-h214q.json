@@ -1,0 +1,233 @@
+{
+ "slug": "tp53-h214q",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Oncology",
+ "modality": "Diagnostics",
+ "topics": [
+  "Variant interpretation",
+  "Li-Fraumeni syndrome",
+  "Comparative genomics"
+ ],
+ "title": "The *TP53* variant H214Q may be benign, as its glutamine is wild type in turtles, marsupials, and mustelids",
+ "short": "p53 H214Q across species",
+ "card": "Sharks, turtles, marsupials, and mustelids all carry glutamine at the p53 position where a disputed human *TP53* cancer-gene variant puts it. The variant may be benign, which could spare carriers needless screening.",
+ "significance": "A disputed change in the cancer gene *TP53* may be harmless, because the amino acid it introduces is normal in many other animals. People who inherit a damaging *TP53* change have Li-Fraumeni syndrome and a very high cancer risk, so an unresolved variant can mean years of needless or missed screening. Glutamine, which this variant puts at position 214 of p53, is the normal residue in sharks, most fish, turtles, marsupials, and egg-laying mammals. It reappeared in mustelids such as weasels, badgers, and otters, whose p53 matches ours around this position and uses the codon the human variant creates. A whole family of mammals lives with the exact human change in nearly the same local sequence, which is evidence of lifelong tolerance that cell assays cannot give.",
+ "summary": "We propose that the human germline variant *TP53* c.642T>G (p.His214Gln) may be benign, because glutamine, the amino acid it introduces, is the wild-type p53 residue at this position across much of vertebrate evolution. Inherited loss-of-function variants in *TP53* cause Li-Fraumeni syndrome, and a variant of uncertain significance leaves carriers and their relatives without a clear screening plan. In ClinVar, 8 of 13 submissions call p.His214Gln likely benign and 5 call it uncertain (Fig. 1E). One laboratory keeps it uncertain partly because a different change at the same residue, p.His214Arg, is pathogenic under the *TP53* expert-panel rules [1]. Functional data already point toward benign. In human cells, p.His214Gln was the most wild-type-like of 19 substitutions at residue 214 [2], and in yeast it kept 102.75% of wild-type transactivation [3].\n\nAcross 655 vertebrate p53 orthologs, glutamine is found at the position of human histidine 214 in all 5 sharks and rays, 177 of 264 ray-finned fishes, all 17 turtles, all 12 marsupials, and the echidna, as it is in human p63 and p73, the two relatives of p53 (Fig. 1A). Amphibians, crocodilians, lizards and snakes, birds, and nearly all placental mammals carry histidine, which suggests that glutamine is the older state. Among 256 placental mammals, the 11 with glutamine are all mustelids, while all 39 other carnivores in the set, including the dog and the California sea lion, carry histidine. In every mustelid, residues 209 to 219 match human except at 214, and raw genome sequence from four mustelid assemblies has the codon CAG, the same codon that c.642T>G makes from human CAT (Fig. 1B).\n\nIn a saturation screen that edited the endogenous gene in human cells, c.642T>G scored −1.007 on a scale where the median synonymous change scores −1 and the median nonsense change +1, and all 18 other amino acid changes at this codon scored −0.40 or higher [4] (Fig. 1C). Of 40 tumors with a mutation at residue 214 in a pan-cancer catalog, 35 carried arginine and 2 glutamine [5] (Fig. 1D). Tolerance in distant species is weaker evidence than tolerance in primates [6]. Changes elsewhere in a protein can also make a human disease variant harmless in another species [7], although the matching surroundings in mustelids make this less likely. Data on whether the variant tracks with cancer in carrier families would be the most direct test of a benign classification.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-panel figure: the share of p53 orthologs with glutamine at the position of human histidine 214 by vertebrate clade, all glutamine in sharks, turtles, marsupials, monotremes, and mustelids; an alignment of residues 209 to 219 showing mustelids identical to human except glutamine at 214, with codon CAG; loss-of-function scores of all substitutions at residue 214 in four assays, with H214Q near wild type and H214R near null; tumor counts at residue 214, mostly arginine; and ClinVar submissions, 8 likely benign and 5 uncertain.",
+   "caption": "Glutamine at p53 residue 214, the amino acid introduced by p.His214Gln, is the wild-type residue in many vertebrates, and the variant behaves like wild-type p53. (A) Share of 655 NCBI p53 orthologs with glutamine (magenta), histidine (gray), or another residue (light gray) at the position of human histidine 214, by clade; labels give the number with glutamine. Mustelids are shown apart from other placental mammals. (B) p53 residues 209 to 219 in selected species, with position 214 shaded and other differences from human in light gray; codons at 214 are read from raw genome sequence of human and four mustelid assemblies. (C) Scores of every substitution at residue 214 in four loss-of-function assays, rescaled so that 0 is the median synonymous variant (or full activity in yeast) and 1 the median nonsense variant (or no activity): editing of the endogenous gene in human HCT116 cells (one codon change per amino acid; violet, the second glutamine codon, c.642T>A), p53 expressed in p53-null human cells with nutlin-3 or with etoposide, and transactivation in yeast. Dashed lines at 0 and 1. (D) Tumors with a mutation at residue 214 in cancerhotspots v2, by new amino acid. (E) Germline classifications of p.His214Gln in ClinVar.",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Glutamine is the p53 residue at this position in sharks, most ray-finned fishes, turtles, marsupials, and monotremes, as in the p53 relatives p63 and p73.",
+   "body": "Of 655 NCBI p53 orthologs that passed quality filters, glutamine was found at the position of human histidine 214 in 5 of 5 sharks and rays, 177 of 264 ray-finned fishes (67%), 17 of 17 turtles, 12 of 12 marsupials, and the echidna. The platypus gene model, partial and below the filter, also has glutamine. Human p63 and p73 have glutamine at the matching position, as does an opossum p53 cDNA cloned independently of the genome annotation. Histidine is universal in amphibians (18 of 18), crocodilians (2 of 2), lizards and snakes (37 of 37), and birds (43 of 43), and in 245 of 256 placental mammals (Fig. 1A).",
+   "limitations": "Glutamine in sharks, fishes, turtles, marsupials, and monotremes most likely reflects one ancestral state rather than repeated tolerance of the change. These species also differ from human at residues 209 to 212, so their glutamine is in a different local context (Fig. 1B).",
+   "data": "NCBI TP53 ortholog set (669 genes, December 26, 2026), NCBI Datasets protein sequences and taxonomy; human p63 (NP_003713.3) and p73 (NP_005418.1); opossum p53 cDNA (CAD10682.1)",
+   "method": "Each ortholog's proteins were aligned globally to human p53 (NP_000537.3; BLOSUM62, gap opening −10, extension −0.5, free end gaps) and the best-scoring protein kept. Orthologs entered the counts when at least 90% of the human DNA-binding domain (residues 94 to 292) was aligned and at least 50% of it identical, leaving 655 of 669. Clades follow NCBI taxonomy, with mustelids counted apart from other placental mammals."
+  },
+  {
+   "heading": "All 11 mustelids carry glutamine at residue 214 in a stretch otherwise identical to human, encoded by the codon the human variant creates.",
+   "body": "The 11 placental mammals with glutamine at 214 are all mustelids, among them the ferret, American mink, stoat, pine marten, European badger, Eurasian otter, and sea otter, while all 39 other carnivores in the set carry histidine. In each mustelid, residues 209 to 219 read RNTFRQSVVVP, identical to human RNTFRHSVVVP except at 214. A search of raw genome sequence spanning *TP53* in four mustelid assemblies (ferret, European badger, Eurasian otter, and sea otter) found the codon CAG at this position, the codon that c.642T>G creates from the human CAT (Fig. 1B).",
+   "limitations": "Elsewhere in the DNA-binding domain, mustelid p53 differs from human at up to 11.6% of positions, about as much as dog p53, so compensating changes cannot be excluded. Seven of the 11 mustelids rest on gene models without the raw-sequence check.",
+   "data": "NCBI TP53 ortholog set (669 genes, December 26, 2026), NCBI Datasets protein sequences and taxonomy; human p63 (NP_003713.3) and p73 (NP_005418.1); opossum p53 cDNA (CAD10682.1); NCBI genomic segments of human GRCh38 and of ferret, European badger, Eurasian otter, and sea otter assemblies",
+   "method": "Each genomic segment spanning *TP53* was translated in six frames and searched for the peptide pattern xxTxRxSVxVP, which matches human p53 residues 209 to 219 with any residue at the x positions; exactly one match per segment was required, and the codon under residue 214 was read from it."
+  },
+  {
+   "heading": "In human cells, at the endogenous locus, and in yeast, p.His214Gln behaves like wild-type p53, while the pathogenic p.His214Arg behaves like a null allele.",
+   "body": "When the endogenous *TP53* gene was edited in HCT116 cells, c.642T>G scored −1.007, compared with a median of −1.000 for 377 synonymous changes and 1.000 for 689 nonsense changes. The other glutamine codon (c.642T>A) scored −0.892, every other amino acid change at codon 214 scored −0.397 or higher, and p.His214Arg scored 0.963 [4]. With p53 expressed in p53-null cells and nutlin-3, p.His214Gln scored −0.466, the most wild-type-like of 19 substitutions at residue 214 (median of the others 0.580; p.His214Arg 0.950) [2]. In yeast, it kept 102.75% of wild-type transactivation, compared with a median of 19.4% for the other six substitutions measured. Only p.His214Pro scored higher (135.15%) [3] (Fig. 1C).\n\nIt showed no dominant-negative effect. In cells that also carry wild-type p53, it was again the most wild-type-like substitution at residue 214 (0.260 against a median of 1.276) [2], as it was in a K562 reporter screen (0.045 against 0.387) [8].",
+   "limitations": "These assay results are already published and already support benign evidence in ClinVar. Screens in cell lines do not rule out a mild loss of function, and they do not test whether the variant is more active than wild type.",
+   "data": "MaveDB score sets urn:mavedb:00001213-a-1 and 00001277-a-1 (Funk et al. 2025), 00000068-a-1, 00000068-b-1, and 00000068-c-1 (Giacomelli et al. 2018), 00001235-a-1 (Boettcher et al. 2019), and 00001234-0-1 (yeast transactivation medians)",
+   "method": "Protein-level scores were averaged over codons encoding the same change, and orientation was set by the hotspot mutants R175H, R248Q, and R273H relative to synonymous variants. Ranks count the substitutions at residue 214 that score closer to wild type than p.His214Gln. For Fig. 1C, scores are rescaled so that the median synonymous variant is 0 and the median nonsense variant is 1; yeast activity is rescaled as 1 minus the percent of wild type divided by 100."
+  },
+  {
+   "heading": "Tumors with a mutation at residue 214 mostly carry arginine and rarely glutamine.",
+   "body": "In cancerhotspots v2, which pools 24,592 tumors, 40 carried a mutation at p53 residue 214. Of these, 35 (87.5%) changed histidine to arginine, 2 to leucine, 2 to glutamine, and 1 to proline. One of the two glutamine changes is the same CAT to CAG change as the germline variant [5] (Fig. 1D). Cancers thus carry the arginine change at this residue far more often than the glutamine change, a difference that can reflect mutation rates as well as selection.",
+   "limitations": "Counts are small, and the two tumors with glutamine may carry it as a passenger. Somatic selection in tumors measures loss of tumor suppression, which need not match the risk from a germline allele.",
+   "data": "cancerhotspots.org v2 (hotspots_v2.xls, single-nucleotide hotspot sheet)",
+   "method": "The TP53 rows at amino acid position 214 were read, one per new amino acid, together with their codon changes."
+  }
+ ],
+ "against": [
+  {
+   "heading": "Carriers with cancer have been reported, and data on segregation in families are lacking",
+   "body": "A carrier of p.His214Gln with breast cancer at 62 was reported in a family meeting Li-Fraumeni-like criteria [9], and other carriers with cancer have been reported, without data on whether the variant tracks with disease. A 2026 analysis argues that low-penetrance *TP53* variants are mainly hypomorphic. It lists p.His214Gln among variants found more often in the germline than in tumors, which it proposes as low-penetrance alleles, but it also places p.His214Gln in the yeast-assay cluster of non-defective variants [10]. Species and assay data cannot measure a small increase in risk."
+  },
+  {
+   "heading": "Glutamine in distant species is weaker evidence than in primates, and compensating changes could hide harm",
+   "body": "Variants seen in other primates are well tolerated in humans, but the signal weakens with evolutionary distance. Human missense variants that are common in other primates were benign in ClinVar about 99% of the time, compared with 87% for those common in other placental mammals and 71% for chicken [6]. Changes elsewhere in a protein can make a human disease variant harmless in another species [7]. Sharks, fishes, turtles, marsupials, and monotremes differ from human at residues 209 to 212 (Fig. 1B), and even mustelid p53 differs at up to 11.6% of DNA-binding-domain positions."
+  },
+  {
+   "heading": "One laboratory keeps the variant uncertain under expert-panel rules because another change at the same residue is pathogenic",
+   "body": "One laboratory that classifies p.His214Gln as uncertain applies two pathogenic criteria from the *TP53* expert-panel specifications [1], one for a tumor hotspot and one for a residue where a different missense change, here p.His214Arg, is pathogenic. Five of 13 ClinVar submissions call p.His214Gln uncertain. The species evidence also overlaps with computational evidence already in use, since the same laboratory applies the benign computational criterion from an Align-GVGD score, and the species considered for that alignment include the Tasmanian devil, which carries glutamine at 214 [11]."
+  },
+  {
+   "heading": "The variant may make p53 more active than wild type, which these data do not address",
+   "body": "A 2026 study lists p.His214Gln among p53 variants reported to have enhanced apoptotic activity compared with wild-type p53 [12], and a 2019 modeling study calls it a “super p53” [13]; both cite a 2005 apoptosis screen of 179 mutant p53 proteins [14]. In yeast, p.His214Gln slightly exceeded wild-type transactivation (102.75%) [3]. Hyperactivity would not fit the loss-of-function model of Li-Fraumeni risk, but these reports leave open whether the variant protein is fully normal."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Apply the species evidence formally",
+    "plan": "Score p.His214Gln under the current *TP53* expert-panel specifications with the ortholog and mustelid data added as conservation evidence, alongside the functional evidence, and record how each criterion and the final classification change.",
+    "outcomes": "A shift to likely benign would change care for most carriers. If the rule for a pathogenic change at the same residue still dominates, the case would show where the rules give species data too little weight. If the classification does not change, the burden would fall on family data."
+   },
+   {
+    "title": "Pool carrier families and cohorts",
+    "plan": "Collect carriers of c.642T>G from clinical laboratories, research cohorts, and population databases, test segregation with cancer in families, and compare cancer incidence with matched noncarriers.",
+    "outcomes": "No excess cancer and no segregation would support a benign call. A small excess would suggest a low-penetrance allele, and clear segregation would argue against the species evidence."
+   },
+   {
+    "title": "Swap the residue across species",
+    "plan": "Express human p53 with glutamine at 214 and ferret p53 with histidine at 214, side by side with their wild-type forms, and measure transactivation, apoptosis, and growth suppression in the same cells.",
+    "outcomes": "Equal activity in both directions would show that the residue is interchangeable in both backgrounds. A difference only in the human protein would point to compensation in mustelids, and higher activity with glutamine would support the hyperactivity reports."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Why did mustelids return to glutamine at this position?",
+   "a": "The reason is unknown. All 39 other carnivores in the set, including the dog and the California sea lion, carry histidine, which places the change on the lineage leading to mustelids. The identical surrounding sequence suggests it needed no compensating changes nearby."
+  },
+  {
+   "q": "Could the same check help with other uncertain *TP53* variants?",
+   "a": "Possibly. For any missense variant, one can ask whether the new residue is wild type in other vertebrates and whether the local sequence there matches human. Cases like the mustelids, where the match is close, would carry the most weight."
+  }
+ ],
+ "prior_art": "Several ClinVar submitters call p.His214Gln likely benign, and a laboratory that calls it uncertain applies benign functional evidence from yeast and human-cell assays [2][3]. Two studies describe it as more potent than wild-type p53 at inducing apoptosis [12][13], citing a 2005 screen of 179 mutant p53 proteins [14]. One of them, a 2019 modeling study, called it a “super p53” and described histidine 214 as conserved in p53 orthologs while noting glutamine at the matching position of p63 and p73. It also suggested that p.His214Gln may act as a second-site suppressor, a change that offsets other mutations [13]. A 2026 analysis of low-penetrance variants places it in a non-defective functional class [10]. Interpretation guidelines state that a variant amino acid present in multiple non-human mammals, in an otherwise well-conserved region, can be considered strong evidence for a benign interpretation [15]. The Tasmanian devil, which carries glutamine at 214, was among the species considered for an optimized *TP53* Align-GVGD alignment used in variant classification [11]. We add the finding that glutamine at 214 is the wild-type residue across non-placental vertebrates and, separately, in mustelids, whose surrounding sequence and codon match the human variant.",
+ "data": [
+  {
+   "name": "NCBI TP53 orthologs",
+   "detail": "Protein sequences and gene reports of 669 NCBI orthologs of human TP53 (December 26, 2026) and NCBI taxonomy for their species; 655 passed the alignment filters.",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/datasets",
+     "url": "https://www.ncbi.nlm.nih.gov/datasets/gene/7157/"
+    }
+   ]
+  },
+  {
+   "name": "NCBI Nucleotide and Protein",
+   "detail": "Genomic segments spanning TP53 in human GRCh38 and four mustelid assemblies (ferret, European badger, Eurasian otter, and sea otter); human p63 and p73 and an opossum p53 cDNA.",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/nuccore",
+     "url": "https://www.ncbi.nlm.nih.gov/nuccore/"
+    }
+   ]
+  },
+  {
+   "name": "MaveDB",
+   "detail": "Seven TP53 score sets: two deposits of the endogenous-locus screen, three human-cell screens with p53 expressed in p53-null or wild-type cells, a K562 reporter screen, and yeast transactivation medians.",
+   "links": [
+    {
+     "label": "mavedb.org",
+     "url": "https://www.mavedb.org/"
+    }
+   ]
+  },
+  {
+   "name": "ClinVar",
+   "detail": "Variation record VCV000140943, version 75, with 13 germline submissions.",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/clinvar/variation/140943",
+     "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/140943/"
+    }
+   ]
+  },
+  {
+   "name": "cancerhotspots.org v2",
+   "detail": "Mutation counts by amino acid at TP53 residue 214 across 24,592 tumors.",
+   "links": [
+    {
+     "label": "cancerhotspots.org",
+     "url": "https://www.cancerhotspots.org/"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Fortuno et al. 2021, Human Mutation. “Specifications of the ACMG/AMP variant interpretation guidelines for germline TP53 variants.”",
+   "url": "https://doi.org/10.1002/humu.24152"
+  },
+  {
+   "n": 2,
+   "text": "Giacomelli et al. 2018, Nature Genetics. “Mutational processes shape the landscape of TP53 mutations in human cancer.”",
+   "url": "https://doi.org/10.1038/s41588-018-0204-y"
+  },
+  {
+   "n": 3,
+   "text": "Kato et al. 2003, Proceedings of the National Academy of Sciences. “Understanding the function-structure and function-mutation relationships of p53 tumor suppressor protein by high-resolution missense mutation analysis.”",
+   "url": "https://doi.org/10.1073/pnas.1431692100"
+  },
+  {
+   "n": 4,
+   "text": "Funk et al. 2025, Nature Genetics. “Deep CRISPR mutagenesis characterizes the functional diversity of TP53 mutations.”",
+   "url": "https://doi.org/10.1038/s41588-024-02039-4"
+  },
+  {
+   "n": 5,
+   "text": "Chang et al. 2018, Cancer Discovery. “Accelerating discovery of functional mutant alleles in cancer.”",
+   "url": "https://doi.org/10.1158/2159-8290.CD-17-0321"
+  },
+  {
+   "n": 6,
+   "text": "Gao et al. 2023, Science. “The landscape of tolerated genetic variation in humans and primates.”",
+   "url": "https://doi.org/10.1126/science.abn8197"
+  },
+  {
+   "n": 7,
+   "text": "Jordan et al. 2015, Nature. “Identification of cis-suppression of human disease mutations by comparative genomics.”",
+   "url": "https://doi.org/10.1038/nature14497"
+  },
+  {
+   "n": 8,
+   "text": "Boettcher et al. 2019, Science. “A dominant-negative effect drives selection of TP53 missense mutations in myeloid malignancies.”",
+   "url": "https://doi.org/10.1126/science.aax3649"
+  },
+  {
+   "n": 9,
+   "text": "Silva et al. 2012, Orphanet Journal of Rare Diseases. “Number of rare germline CNVs and TP53 mutation types.”",
+   "url": "https://doi.org/10.1186/1750-1172-7-101"
+  },
+  {
+   "n": 10,
+   "text": "Rodriguez et al. 2026, npj Genomic Medicine. “Low-penetrance TP53 variants are mainly hypomorphic: an underestimated issue with high clinical significance.”",
+   "url": "https://doi.org/10.1038/s41525-026-00568-x"
+  },
+  {
+   "n": 11,
+   "text": "Fortuno et al. 2018, Human Mutation. “Improved, ACMG-compliant, in silico prediction of pathogenicity for missense substitutions encoded by TP53 variants.”",
+   "url": "https://doi.org/10.1002/humu.23553"
+  },
+  {
+   "n": 12,
+   "text": "Kong et al. 2026, Nature Communications. “Suppressor tRNAs restore functionally enhanced tumour suppressor protein to induce tumour regression.”",
+   "url": "https://doi.org/10.1038/s41467-026-78578-7"
+  },
+  {
+   "n": 13,
+   "text": "Pradhan et al. 2019, Nucleic Acids Research. “Simulations of mutant p53 DNA binding domains reveal a novel druggable pocket.”",
+   "url": "https://doi.org/10.1093/nar/gky1314"
+  },
+  {
+   "n": 14,
+   "text": "Kakudo et al. 2005, Cancer Research. “Lack of correlation between p53-dependent transcriptional activity and the ability to induce apoptosis among 179 mutant p53s.”",
+   "url": "https://doi.org/10.1158/0008-5472.CAN-04-2935"
+  },
+  {
+   "n": 15,
+   "text": "Richards et al. 2015, Genetics in Medicine. “Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology.”",
+   "url": "https://doi.org/10.1038/gim.2015.30"
+  }
+ ],
+ "sketch": "sketches/tp53-h214q.svg"
+}

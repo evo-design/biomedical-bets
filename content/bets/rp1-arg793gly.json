@@ -1,0 +1,248 @@
+{
+  "slug": "rp1-arg793gly",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Ophthalmology",
+  "modality": "Diagnostics",
+  "topics": [
+    "Variant classification",
+    "Retinal dystrophy",
+    "Comparative genomics"
+  ],
+  "title": "The retinal variant *RP1* p.Arg793Gly may be overcalled, as glycine is normal in toothed whales and mole-rats",
+  "short": "Overcalled RP1 variant",
+  "card": "*RP1* p.Arg793Gly, listed in ClinVar as likely to cause retinal disease based on one study, may be overcalled. The glycine it creates is normal in toothed whales, the bowhead, and two mole-rats.",
+  "significance": "ClinVar, the main public variant archive, lists a change in the photoreceptor gene *RP1* as a likely cause of inherited retinal degeneration, but the change may have been called harmful on too little evidence. It swaps an arginine for a glycine, yet glycine is the normal residue at this position in most toothed whales, the bowhead whale, the naked mole-rat, the blind mole-rat, and two other rodents, lineages that acquired it independently. The label rests on two patients from one study, both of whom also carried two variants in another retinal gene. This matters because diagnoses, family testing, and trial eligibility follow such labels. Hundreds of public mammal genomes could also flag other disease labels that fall on residues mammals have acquired again and again.",
+  "summary": "We propose that *RP1* c.2377A>G (p.Arg793Gly), listed in ClinVar as likely pathogenic for retinal dystrophy, may be overcalled, because the glycine it introduces is the normal residue at this position in many mammals. RP1 is a photoreceptor protein whose variants cause retinitis pigmentosa [1]. The variant's only ClinVar classification, a research submission evaluated on October 1, 2023, has one star (ClinVar's rating for a single submitter that states its criteria) and comes from a study of 2,325 Japanese patients with retinitis pigmentosa and allied diseases [2]. That study's supplementary tables list the variant on 2 of 4,650 alleles, classified likely pathogenic under the criteria PS4 (more frequent in patients than in controls), PM2 (absent from population databases), and BP4 (computational evidence of no effect, a benign criterion) [3][4]. Both carriers also had two variants in *EYS*, a recessive retinitis pigmentosa gene, and were listed among patients with more than one causative gene [3]. The variant is absent from gnomAD versions 4 and 2.1.1, and one allele appears among 119,168 in ExAC.\n\nReading the residue directly from 441 aligned mammal genomes [5][6] and adding the bowhead whale's own genome [7], we found glycine at position 793 in 17 genomes (Fig. 1A,B). Ten of 12 toothed whale genomes carry it, all except the pygmy sperm whale and the Ganges river dolphin. So do the bowhead, the naked mole-rat, the blind mole-rat, the gundi, and the agouti, each beside close relatives that carry arginine, or glutamine in the case of the blind mole-rat (Fig. 1A). The simplest history on the species tree needs nine changes between glycine and other residues, seven of them outside primates. Two of 240 primate genomes, from Abbott's gray gibbon and the Kinda baboon, also carry glycine, while other members of their genera carry arginine; in the gibbon, the 14 surrounding residues match human exactly. The site varies in general: among the 441 aligned genomes it holds arginine in 356, lysine in 28, glutamine in 17, glycine in 16, and asparagine in 14 (Fig. 1B). It lies in a segment predicted by AlphaFold with very low confidence, outside the two doublecortin domains that hold 6 of the 8 *RP1* missense variants classified pathogenic or likely pathogenic in ClinVar. AlphaMissense scores the change as likely benign (Fig. 1C,D).\n\nResidues that are normal in other species can still cause disease in humans when other substitutions in the same protein compensate [8][9]. The whale and mole-rat proteins differ from human at five to seven of the 14 neighboring positions, so the comparison cannot show that the variant is harmless in people. It does show that the evidence for pathogenicity is thin for a residue that mammals have acquired again and again. That evidence is two alleles in carriers who also carry a likely cause in another gene. If the hypothesis is right, the classification should move toward uncertain significance and the carriers' diagnoses should rest on *EYS*. Segregation in the carriers' families, phasing of their *EYS* variants, and a functional test of the glycine in human photoreceptors would be the most direct tests.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a species tree of 25 mammals with RP1 residues 786 to 800, glycine at 793 highlighted in toothed whales, the bowhead, mole-rats, a gundi, an agouti, a gibbon, and a baboon; stacked bars of the residue at 793 by mammal group; AlphaMissense and AlphaFold confidence along RP1 with disease variants marked; and AlphaMissense scores of disease variants and of changes at 793.",
+      "caption": "Glycine at RP1 position 793 recurs across mammals, at a variable site outside the domains that hold most disease-causing RP1 missense variants. (A) Species tree (pruned UCSC 447-way tree; the bowhead placed beside the right whale) of 25 genomes and their RP1 residues 786 to 800, read from the Cactus 447-way genome alignment (the bowhead from its own genome). Residue 793 is shaded by identity (magenta, glycine) and gray boxes mark other differences from human; magenta terminal branches mark glycine. (B) Residue at 793 in 442 genomes (441 aligned genomes and the bowhead), by group; numbers at right are genome counts, and artiodactyls exclude whales. (C) Along RP1 (2,156 residues), the mean AlphaMissense score of all 19 possible changes at each position and the AlphaFold confidence (pLDDT / 100), as 15-residue running means. Blue shading, the doublecortin domains (residues 36 to 118 and 154 to 233); ticks above, the 8 missense variants classified pathogenic or likely pathogenic in ClinVar (magenta, p.Arg793Gly); dashed line, residue 793. (D) AlphaMissense scores of the 7 other pathogenic or likely pathogenic (P/LP) RP1 missense variants and of all 19 possible changes at residue 793 (magenta, p.Arg793Gly, 0.098). Dashed lines mark the thresholds for likely benign (below 0.34) and likely pathogenic (above 0.564) [10]; the low-scoring disease variant is p.Pro1880Arg.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The likely-pathogenic classification rests on two alleles in one cohort, and both carriers had two variants in another retinal gene.",
+      "body": "The ClinVar record for p.Arg793Gly (VCV003028102, last updated December 14, 2026) holds one research submission, which gives the submitter's own publication as its assertion method. It has review status \"criteria provided, single submitter\" (one star), a classification of likely pathogenic for retinal dystrophy, and no observed data beyond affected status. The study behind it classified variants in 2,325 Japanese patients with retinitis pigmentosa and allied diseases using disease-specific guidelines [2]. Its supplementary Table S5 lists the variant on 2 of 4,650 patient alleles, absent from the Japanese and gnomAD reference panels, with the criteria PS4, PM2, and BP4 [3]. In the ACMG-AMP framework, PS4 counts a higher frequency in patients than in controls, PM2 counts absence from population databases, and BP4 counts computational evidence against an effect [4]. Table S7 lists both carriers as solved with two *EYS* variants and one heterozygous *RP1* p.Arg793Gly, and Table S8 places them among patients with multiple causative genes [3]. In gnomAD the variant is absent from version 4 and version 2.1.1, and ExAC holds one allele among 119,168.",
+      "limitations": "The submitters may hold clinical or family data that are not public. Absence from population databases is expected for a rare pathogenic allele, and two patient alleles against none in controls is weak but not zero evidence. Whether the two *EYS* variants in each carrier lie on different chromosomes is not stated.",
+      "data": "ClinVar VCV003028102 and variant_summary (copy dated December 22, 2026); gnomAD GraphQL API (versions 4 and 2.1.1, ExAC).",
+      "method": "The ClinVar record was read from the variation XML (E-utilities). Allele counts, criteria, and the carriers' diagnoses are cited from the cohort's supplementary tables [3] and are not recomputed here. gnomAD was queried for chr8:54626259 A>G (GRCh38) and chr8:55538819 A>G (GRCh37)."
+    },
+    {
+      "heading": "Glycine is the residue at position 793 in 17 of 442 mammal genomes, in seven separate lineages outside primates and two within them.",
+      "body": "In the UCSC Cactus alignment of 447 mammal genomes [5][6], 441 genomes gave a valid codon at RP1 position 793, and 16 encode glycine. The bowhead whale, absent from that alignment, carries glycine in its 2015 protein models [7], and a tblastn search of its raw genome scaffolds with human residues 762 to 823 found glycine in the best hit (69% identity, E = 2.55 × 10⁻²²). Glycine is carried by 10 of 12 toothed whale genomes, by the bowhead but not the right whale or rorquals, by the naked mole-rat but not the Damaraland mole-rat, by the blind mole-rat, and by the gundi and the agouti, whose relatives carry arginine (Fig. 1A). Fitch parsimony on the 447-way species tree, with the bowhead placed beside the right whale, needs nine changes between glycine and other residues (seven outside primates). A second panel, built from NCBI RefSeq RP1 proteins together with the bowhead's 2015 protein model, gave a valid call in 162 of 237 mammals, 18 of them glycine (14 toothed whales, the bowhead, the naked mole-rat, the blind mole-rat, and the Javan gibbon). Protein and genome calls agreed in 88 of 89 species called both ways.",
+      "limitations": "Each species is represented by one genome, and short-read assemblies can carry errors at single bases. The gibbon and baboon genomes come from single animals and their congeners carry arginine, so glycine there may be a variant of the sequenced individual rather than the species' normal residue. The bowhead call rests on one 2015 draft assembly.",
+      "data": "UCSC Cactus 447-way alignment (bigMaf, chr8:54626238-54626282) and 447-way species tree; NCBI Datasets RefSeq orthologs of human RP1 (Gene ID 6101) in mammals; bowhead-whale.org proteins and scaffolds (2015).",
+      "method": "Codons 786 to 800 were translated from the human coding columns of the alignment. A residue counted when no codon within three positions was missing and at least half of the 14 flanking residues matched human, with at least 8 present. Protein isoforms were aligned locally to human residues 643 to 943 and the best-scoring isoform was kept. Parsimony used Hartigan's generalization of the Fitch algorithm on the pruned tree."
+    },
+    {
+      "heading": "Position 793 is variable, weakly conserved, and predicted to be disordered, unlike the domains that hold most disease-causing RP1 missense variants.",
+      "body": "Across the 441 aligned genomes, position 793 holds eight different residues, and parsimony needs 22 changes among them. Lysine is the residue of all rabbits and pikas and most bats, and glutamine that of mice and rats (Fig. 1B). PhyloP conservation at the three bases of codon 793 is 0.49, 0.63, and 0.46, a codon mean of 0.52 that falls in the lowest 29% of RP1 codons, compared with a mean of 2.95 across the doublecortin domains. AlphaFold predicts residue 793 with very low confidence (pLDDT 38.5), typical of disordered segments [11], whereas the doublecortin domains average 88.7. Six of the 8 RP1 missense variants classified pathogenic or likely pathogenic in ClinVar lie in those domains (residues 36 to 118 and 154 to 233), and they score 0.88 to 0.96 in AlphaMissense (Fig. 1C,D). The predictors score p.Arg793Gly as tolerated or benign: AlphaMissense 0.098 (likely benign) [10], REVEL 0.047 [12], SIFT 0.27 (tolerated), PolyPhen-2 0.001 (benign), and CADD 11.4.",
+      "limitations": "Conservation scores and most predictors draw on the same cross-species variation, so their agreement counts as a single line of evidence. A disordered, variable segment can still carry short motifs whose loss matters, and the other disease variant outside the domains, p.Pro1880Arg, also scores low in AlphaMissense.",
+      "data": "UCSC phyloP447way (hg38); AlphaFold DB model AF-P56715-F1 (v6) and AlphaMissense substitution scores; Ensembl VEP REST (MANE Select NM_006269.2); UniProt P56715; ClinVar variant_summary; GENCODE v44.",
+      "method": "PhyloP values were read at the coding bases of the MANE transcript and averaged per codon. Per-position AlphaMissense means average all 19 substitutions. ClinVar missense variants were single-nucleotide substitutions on NM_006269 with a pathogenic or likely pathogenic aggregate classification."
+    }
+  ],
+  "against": [
+    {
+      "heading": "A residue that is normal in other mammals can still cause disease in humans when nearby residues differ",
+      "body": "Some human disease variants recreate the normal residue of another species, where other substitutions in the same protein compensate [8][9]. The toothed whale, bowhead, naked mole-rat, and blind mole-rat proteins differ from human at five to seven of the 14 positions around residue 793, so glycine may be tolerated only in their context. Two gibbon sequences whose neighboring residues match human exactly, the Abbott's gray gibbon genome and the Javan gibbon RefSeq protein, argue against this, but each comes from a single assembly and other gibbons carry arginine."
+    },
+    {
+      "heading": "The classification may rest on clinical evidence that is not public",
+      "body": "The ClinVar submission reports no observed data beyond affected status, and the study's tables show allele counts and criteria, not pedigrees. The submitters may know of segregation, phase, or phenotypes that support the call. Absence from population databases is what a rare pathogenic allele would show, so the public data do not rule out a real effect, and the comparative evidence argues for review rather than for a benign label."
+    },
+    {
+      "heading": "No shared trait explains why these lineages carry glycine, and a lifespan link rests on whales",
+      "body": "Reduced reliance on vision fits the mole-rats but not the toothed whales. Other subterranean mammals with poor sight (the Damaraland mole-rat, the golden mole, and the tuco-tuco) carry arginine. *RP1* shows positive selection in African mole-rats, pinnipeds, and baleen whales [13][14][15]. In an exploratory regression that accounts for shared ancestry, across the 276 of the 442 genomes with AnAge lifespan and body-mass values, glycine carriers lived longer for their size (t = 4.92, p = 1.5 × 10⁻⁶, 14 carriers). But the association fell to p = 0.047 without the bowhead and to p = 0.12 without cetaceans, which leaves 4 carriers. A smaller panel of 45 eutherians with public annotated proteomes showed the same pattern (p = 1.5 × 10⁻⁵; 0.16 without the bowhead; 0.07 without cetaceans), so any lifespan link rests on whales. Tolerance does not require an adaptive reason, and none is evident."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Recheck carriers and frequencies",
+        "plan": "Ask whether the two carriers' relatives were genotyped, phase the two *EYS* variants in each carrier, and count p.Arg793Gly in other retinal-dystrophy cohorts and in Japanese population panels as they grow.",
+        "outcomes": "*EYS* variants on different chromosomes and an *RP1* allele that does not track with disease would support reclassification. Co-segregation with disease in several relatives, or an excess in further patient cohorts, would weaken the hypothesis, and missing family data would leave the classification resting on frequency alone."
+      },
+      {
+        "title": "Confirm the glycine in more animals",
+        "plan": "Read position 793 in population data and independent assemblies of gibbons, baboons, toothed whales, and mole-rats, and in a new bowhead assembly, to separate fixed residues from polymorphisms and assembly errors.",
+        "outcomes": "Glycine fixed in toothed whales and the mole-rats, and segregating in healthy gibbons or baboons with human-like flanks, would make a compensation story unlikely. Glycine only in the original assemblies would shrink the evidence to fewer lineages, and arginine on re-sequencing would remove the bowhead or primate cases."
+      },
+      {
+        "title": "Test the variant in human photoreceptors",
+        "plan": "Introduce p.Arg793Gly by base editing into human induced pluripotent stem cells, grow retinal organoids, and compare RP1 localization along the photoreceptor axoneme, outer-segment disc stacking, and photoreceptor survival with isogenic controls and a known disease allele.",
+        "outcomes": "No difference from controls, with a clear defect from the known allele, would support a benign reading. A partial defect would suggest a mild or modifying allele, and a defect like the known allele would support the current classification."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "What would reclassification change for the two carriers?",
+      "a": "Both were reported as solved by two *EYS* variants as well, so their diagnosis would rest on *EYS* alone. That would affect recurrence risk for relatives and which gene-specific trials they could join. Relatives who carry only the *RP1* allele would no longer be flagged."
+    },
+    {
+      "q": "Has the cross-species argument been used at this codon before?",
+      "a": "Yes, for a different allele. A clinical laboratory's ClinVar submission for p.Arg793Lys (VCV001998511), classified as of uncertain significance in 2022, notes that \"the lysine amino acid residue is found in multiple mammalian species, which suggests that this missense change does not adversely affect protein function\", while another submission called it likely pathogenic in 2020. No submission for p.Arg793Gly mentions other species."
+    },
+    {
+      "q": "How common are disease labels that recreate another mammal's normal residue?",
+      "a": "Such compensated pathogenic deviations are well documented [8][9], so recurrence in other species alone does not make a variant benign. A systematic pass over one-star pathogenic and likely-pathogenic missense variants in retinal genes, against hundreds of aligned genomes, would show how often the evidence for a label is as thin as here."
+    }
+  ],
+  "prior_art": "Positive selection on *RP1* as a whole has been reported in African mole-rats [13], pinnipeds [14], and baleen whales [15], without reference to residue 793. Reading a human disease residue against other species is established. Compensated pathogenic deviations [8] and their cis-suppression [9] show both its use and its limits. At this codon, a clinical laboratory's ClinVar submission for p.Arg793Lys already notes that lysine is found in multiple mammals. The variant, its allele count, and its classification criteria are public in the cohort's supplementary tables [3], and the residues of many of these species are in public NCBI protein records. We add the observation that glycine, the residue the likely-pathogenic allele creates, is the normal residue in toothed whales, the bowhead, and several rodents and arose repeatedly, and we compare that pattern with the thin evidence behind the classification.",
+  "data": [
+    {
+      "name": "ClinVar",
+      "detail": "Variation records VCV003028102 (p.Arg793Gly) and VCV001998511 (p.Arg793Lys) and the variant_summary table (copy dated December 22, 2026).",
+      "links": [
+        {
+          "label": "VCV003028102",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/3028102/"
+        },
+        {
+          "label": "VCV001998511",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1998511/"
+        }
+      ]
+    },
+    {
+      "name": "UCSC 447-way alignment, species tree, and phyloP",
+      "detail": "Cactus 447-way alignment around RP1 codons 786 to 800 (UCSC API), the 447-way species tree, and phyloP447way base-wise conservation.",
+      "links": [
+        {
+          "label": "hgdownload.soe.ucsc.edu",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/cactus447way/"
+        }
+      ]
+    },
+    {
+      "name": "NCBI RefSeq orthologs of RP1",
+      "detail": "All annotated protein isoforms of the RP1 orthologs of mammals in NCBI RefSeq (NCBI Datasets, Gene ID 6101), with NCBI taxonomy; with the bowhead's 2015 protein model they form a panel of 237 species.",
+      "links": [
+        {
+          "label": "NCBI Datasets",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/gene/6101/"
+        }
+      ]
+    },
+    {
+      "name": "Bowhead whale genome (2015)",
+      "detail": "Predicted proteins and genome scaffolds of the bowhead whale genome project.",
+      "links": [
+        {
+          "label": "bowhead-whale.org",
+          "url": "http://www.bowhead-whale.org/downloads/"
+        }
+      ]
+    },
+    {
+      "name": "AlphaFold DB, AlphaMissense, and Ensembl VEP",
+      "detail": "Model AF-P56715-F1 (v6) confidence and AlphaMissense substitution scores; VEP predictions for chr8:54626259 A>G on NM_006269.2.",
+      "links": [
+        {
+          "label": "AlphaFold DB",
+          "url": "https://alphafold.ebi.ac.uk/entry/P56715"
+        },
+        {
+          "label": "Ensembl VEP",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    },
+    {
+      "name": "gnomAD and AnAge",
+      "detail": "gnomAD versions 4 and 2.1.1 and ExAC (GraphQL API); AnAge build 15 maximum lifespan and adult mass for the lifespan regression.",
+      "links": [
+        {
+          "label": "gnomAD",
+          "url": "https://gnomad.broadinstitute.org/"
+        },
+        {
+          "label": "AnAge",
+          "url": "https://genomics.senescence.info/species/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Pierce et al. 1999, Nature Genetics. “Mutations in a gene encoding a new oxygen-regulated photoreceptor protein cause dominant retinitis pigmentosa.”",
+      "url": "https://doi.org/10.1038/10305"
+    },
+    {
+      "n": 2,
+      "text": "Goto et al. 2024, Journal of Medical Genetics. “Disease-specific variant interpretation highlighted the genetic findings in 2325 Japanese patients with retinitis pigmentosa and allied diseases.”",
+      "url": "https://doi.org/10.1136/jmg-2023-109750"
+    },
+    {
+      "n": 3,
+      "text": "Goto et al. 2023, medRxiv (preprint of [2], supplementary Tables S5, S7, and S8). “Disease-specific variant interpretation highlighted the genetic findings in 2325 Japanese patients with retinitis pigmentosa and allied diseases.”",
+      "url": "https://doi.org/10.1101/2023.11.09.23297953"
+    },
+    {
+      "n": 4,
+      "text": "Richards et al. 2015, Genetics in Medicine. “Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology.”",
+      "url": "https://doi.org/10.1038/gim.2015.30"
+    },
+    {
+      "n": 5,
+      "text": "Zoonomia Consortium 2020, Nature. “A comparative genomics multitool for scientific discovery and conservation.”",
+      "url": "https://doi.org/10.1038/s41586-020-2876-6"
+    },
+    {
+      "n": 6,
+      "text": "Kuderna et al. 2023, Science. “A global catalog of whole-genome diversity from 233 primate species.”",
+      "url": "https://doi.org/10.1126/science.abn7829"
+    },
+    {
+      "n": 7,
+      "text": "Keane et al. 2015, Cell Reports. “Insights into the evolution of longevity from the bowhead whale genome.”",
+      "url": "https://doi.org/10.1016/j.celrep.2014.12.008"
+    },
+    {
+      "n": 8,
+      "text": "Kondrashov et al. 2002, PNAS. “Dobzhansky–Muller incompatibilities in protein evolution.”",
+      "url": "https://doi.org/10.1073/pnas.232565499"
+    },
+    {
+      "n": 9,
+      "text": "Jordan et al. 2015, Nature. “Identification of cis-suppression of human disease mutations by comparative genomics.”",
+      "url": "https://doi.org/10.1038/nature14497"
+    },
+    {
+      "n": 10,
+      "text": "Cheng et al. 2023, Science. “Accurate proteome-wide missense variant effect prediction with AlphaMissense.”",
+      "url": "https://doi.org/10.1126/science.adg7492"
+    },
+    {
+      "n": 11,
+      "text": "Tunyasuvunakool et al. 2021, Nature. “Highly accurate protein structure prediction for the human proteome.”",
+      "url": "https://doi.org/10.1038/s41586-021-03828-1"
+    },
+    {
+      "n": 12,
+      "text": "Ioannidis et al. 2016, American Journal of Human Genetics. “REVEL: an ensemble method for predicting the pathogenicity of rare missense variants.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2016.08.016"
+    },
+    {
+      "n": 13,
+      "text": "Davies et al. 2015, Molecular Biology and Evolution. “Family wide molecular adaptations to underground life in African mole-rats revealed by phylogenomic analysis.”",
+      "url": "https://doi.org/10.1093/molbev/msv175"
+    },
+    {
+      "n": 14,
+      "text": "Yuan et al. 2021, PNAS. “Comparative genomics provides insights into the aquatic adaptations of mammals.”",
+      "url": "https://doi.org/10.1073/pnas.2106080118"
+    },
+    {
+      "n": 15,
+      "text": "McGowen et al. 2020, Molecular Biology and Evolution. “Positive selection and inactivation in the vision and hearing genes of cetaceans.”",
+      "url": "https://doi.org/10.1093/molbev/msaa070"
+    }
+  ],
+  "sketch": "sketches/rp1-arg793gly.svg"
+}

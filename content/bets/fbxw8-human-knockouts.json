@@ -1,0 +1,241 @@
+{
+  "slug": "fbxw8-human-knockouts",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Metabolism",
+  "modality": "Drug targets",
+  "topics": [
+    "Human genetics",
+    "Species differences",
+    "Loss-of-function variants"
+  ],
+  "title": "*FBXW8* loss may be tolerated in people, as frameshift homozygotes occur at expected rates, unlike null mice",
+  "short": "Human FBXW8 knockouts",
+  "card": "People may tolerate losing *FBXW8*, a candidate target for insulin resistance, although most mice lacking it die before birth. Homozygotes for one gene-breaking variant appear as often as expected in two cohorts.",
+  "significance": "People may live without a working copy of *FBXW8*, a gene whose loss kills about two-thirds of mice before birth. The gene's protein helps tag the insulin-signaling protein IRS-1 for destruction, and mice with one copy handle glucose better, which makes blocking it a candidate treatment for insulin resistance. Genes whose loss kills mice are often set aside as drug targets, so people living without such a gene would show that this common warning sign can mislead. In two large cohorts, people carrying two copies of a gene-breaking variant turn up as often as chance predicts. Whether they are healthy, or handle glucose differently, is unknown. People with one broken copy show no change in blood glucose, so the finding argues for tolerability rather than benefit.",
+  "summary": "We propose that complete loss of *FBXW8* may be tolerated in people, although most mice lacking the gene die before birth. In two mouse knockouts, “Two-thirds of Fbxw8-/- embryos die in utero” with abnormal placentas [1], and about 30% of expected null mice survived birth and stayed small [2]. The International Mouse Phenotyping Consortium (IMPC) classes its *Fbxw8* knockout line as subviable [3]. FBXW8 is the substrate receptor of the CUL7 ubiquitin ligase, which marks IRS-1, the main relay of the insulin signal, for degradation [4][5]. Mice with one copy of *Fbxw8* showed enhanced insulin sensitivity and glucose clearance [6], and knockdown of FBXW8 stabilized IRS proteins in mouse liver cells [7]. These findings make FBXW8 a candidate target for insulin resistance. The mouse lethality would count against it, unless people tolerate the loss.\n\nOne high-confidence frameshift, c.1312_1313del (p.Val438GlnfsTer28), in exon 8 of the 11 exons of the main transcript, is carried on 0.41% of alleles in gnomAD v4.1 [8]. Given each ancestry group's allele frequency, Hardy-Weinberg proportions predict 16.7 homozygotes, and gnomAD holds 22 (ratio 1.32, 95% interval 0.83 to 2.00; Fig. 1A). In All of Us [9], an independent cohort, 10 homozygotes were found, compared with 7.9 expected (1.27, 0.61 to 2.33). Together the two cohorts give 32 homozygotes, compared with 24.6 expected (1.30, 0.89 to 1.84), an interval that excludes the roughly one-third survival of null mice. FinnGen [10], which is imputed and may overlap gnomAD's Finnish exomes, holds 27, compared with 22.7 expected. This frameshift is the only one of the 154 high-confidence loss-of-function variants with carriers in gnomAD to have any homozygote, so the human evidence rests on one allele.\n\nThe mouse evidence is weaker than it first appears. The IMPC colony recorded 1 homozygote among 316 pups, but also 193 wild-type and 122 heterozygous pups, compared with 79 and 158 expected (Fig. 1B). This wild-type excess points to a breeding or genotyping problem in that colony, so 1 homozygote against 79 expected probably overstates the lethality. The published null alleles still put survival near one-third, well below the human ratio. What the homozygous people experience is unknown. People with one broken copy show no difference in glucose, HbA1c, or diabetes across UK Biobank exomes [11] (Fig. 1C). The same ligase also degrades the fat-releasing enzyme ATGL [12], so tolerance does not imply benefit. Recalling homozygous carriers in a biobank for glucose tolerance, birth weight, and kidney function would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure: observed over expected homozygotes for the FBXW8 frameshift near 1 in gnomAD, All of Us, both together, and FinnGen, against about one-third for published null mice and about one in a hundred in the IMPC colony; IMPC pup counts by genotype against Mendelian expectation, with too many wild-type and too few heterozygous pups; and a quantile plot of UK Biobank burden tests for FBXW8 lying on the diagonal, with glucose, HbA1c, diabetes, body mass index, and height near the bottom.",
+      "caption": "Homozygotes for an *FBXW8* frameshift occur as often as expected in people, while *Fbxw8*-null mice are depleted. (A) Observed over expected homozygotes for c.1312_1313del, with exact Poisson 95% intervals: gnomAD v4.1 (22 against 16.7), All of Us (10 against 7.9), the two combined (diamond), and FinnGen R12 (imputed, light blue). Mouse values are the published survival of null alleles, about 30% to one-third of expected after birth (counted at weaning or in adulthood), and the IMPC colony (1 homozygote against 79 expected at weaning). Expected counts assume Hardy-Weinberg proportions within each ancestry group (FinnGen as a single group). (B) Genotypes of the 316 pups in the IMPC *Fbxw8* viability colony against Mendelian proportions. (C) Observed against expected p values for the 4,523 UK Biobank phenotypes tested for association with *FBXW8* loss-of-function burden in Genebass; blue points are glucose, HbA1c, diabetes, body mass index, and height.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "gnomAD v4.1 holds 22 people homozygous for an *FBXW8* frameshift, compared with 16.7 expected under Hardy-Weinberg proportions.",
+      "body": "The variant (rs371138207; GRCh38 chr12:117,010,390 CGT>C) deletes two bases in exon 8 of the main transcript and shifts the reading frame at codon 438, placing a stop codon 28 codons into the new frame. It is called a high-confidence loss-of-function variant without warning flags in all three transcripts that gnomAD v4.1 annotates [8]. Among the 807,122 people with an exome or genome call at this position, its allele frequency is 0.41%. Summing each ancestry group's expected homozygotes gives 16.7, and 22 are observed, a ratio of 1.32 (95% interval 0.83 to 2.00) with no sign of depletion (probability of 22 or fewer, 0.92).",
+      "limitations": "gnomAD flags the combined call because its exome and genome frequencies differ. The data do not include the carriers' health, and gnomAD excludes people with severe pediatric disease, so a harmful effect that prevents enrollment would not be seen.",
+      "data": "gnomAD v4.1 (exomes and genomes, through the gnomAD API)",
+      "method": "Expected homozygotes are the sum over ancestry groups of N q², with N individuals and allele frequency q in each group, computed separately for exomes and genomes and added. Intervals are exact Poisson intervals for the observed count divided by the expectation."
+    },
+    {
+      "heading": "All of Us, an independent cohort, shows the same pattern, with 10 homozygotes compared with 7.9 expected.",
+      "body": "In the All of Us public data browser [9] (535,645 genomes), the frameshift has an allele frequency of 0.32% and 10 homozygotes, compared with 7.9 expected (ratio 1.27, 95% interval 0.61 to 2.33). Combining this cohort with gnomAD gives 32 homozygotes, compared with 24.6 expected, a ratio of 1.30 (0.89 to 1.84) whose lower bound is well above the survival of null mice. In FinnGen release 12 [10], where the variant is imputed with high quality (INFO 0.998), 27 homozygotes are present, compared with 22.7 expected (1.19, 0.79 to 1.73).",
+      "limitations": "FinnGen may share participants with gnomAD's Finnish exomes, so only gnomAD and All of Us are combined. The allele frequency in FinnGen varies from 0.30% to 1.61% across its 141 genotyping batches. Summing expectations within batches raises the expected count by 11%, to 26.3, compared with 33 homozygotes in the batch-level counts (ratio 1.26). The batch-level counts do not add up exactly to the release totals. Survival to adulthood is implied by enrollment in adult cohorts but not measured.",
+      "data": "All of Us public data browser (variant details); FinnGen R12 variant annotation",
+      "method": "All of Us expectations use its seven ancestry groups; FinnGen is treated as one population with N = AN / 2 and homozygotes = AC_Hom / 2; in a sensitivity analysis its expectation is summed over genotyping batches. The combined ratio adds observed and expected counts."
+    },
+    {
+      "heading": "The IMPC colony's near-absence of homozygotes comes with a wild-type excess that marks the colony itself as unusual.",
+      "body": "The IMPC viability screen of the *Fbxw8* tm1b allele [3] recorded 316 pups at weaning, 193 wild-type, 122 heterozygous, and 1 homozygous, compared with 79, 158, and 79 expected. No female homozygote was seen among 158 females. Among the non-homozygous pups, 61% were wild-type, whereas Mendelian proportions predict a third (p = 5.1 × 10⁻²⁴). A homozygous lethal allele cannot explain this excess, which suggests a breeding or genotyping problem. The published knockouts, which genotyped embryos as well as offspring at weaning [2] or in adulthood [1], put survival at about 30% [2] to one-third [1] of the expected number.",
+      "limitations": "The published alleles differ from the IMPC allele and from the human frameshift. The null mice died in utero with abnormal placentas [1] or soon after birth with lungs that failed to inflate [2], outcomes that people with the variant may or may not share.",
+      "data": "IMPC viability data (Fbxw8 tm1b(EUCOMM)Hmgu, MARC colony)",
+      "method": "Counts are the colony's totals by genotype. The wild-type excess is a two-sided binomial test of wild-type pups among non-homozygous pups against one-third."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Nothing is known about the health of the homozygous people",
+      "body": "The counts show that people with two copies of the frameshift are born and enroll in adult cohorts at the expected rate. They do not show that these people are healthy. Birth weight, growth, glucose control, and fertility, the traits that mice and the gene's biology point to, have not been reported for any of them, and the evidence rests on a single allele. Kidney function should also be checked. A UK Biobank exome study linked a set of rare damaging *FBXW8* variants to lower kidney function estimated from cystatin C, and this frameshift was the most common variant in that set and gave its strongest single-variant association [13]. The loss-of-function burden test in Genebass shows no association with cystatin C [11]."
+    },
+    {
+      "heading": "Two *FBXW8* transcripts skip the frameshifted exon and might keep some protein",
+      "body": "Of 13 protein-coding *FBXW8* transcripts in Ensembl that span the variant, two skip the exon that carries it (ENST00000917721 and ENST00000971033, encoding 470 and 536 residues). If such forms are made in the relevant tissues, homozygotes could retain partial function, and the variant would not be a complete knockout. Their expression has not been measured."
+    },
+    {
+      "heading": "People with one broken copy show no change in glucose, HbA1c, or diabetes",
+      "body": "In 394,841 UK Biobank exomes [11], the burden of *FBXW8* loss-of-function variants (a set this frameshift dominates in gnomAD v4.1, with 87% of such alleles) gave p = 0.41 for glucose, 0.52 for HbA1c, 0.88 for diabetes diagnosed by a doctor, and 0.79 for height. The smallest p among the 4,523 phenotypes with a burden result for *FBXW8* in Genebass was 3.0 × 10⁻⁴, unremarkable for that many tests. The mouse heterozygote benefit [6] therefore has no human counterpart so far, and tolerance of loss says nothing about efficacy."
+    },
+    {
+      "heading": "The same ligase degrades the lipolysis enzyme ATGL, so blocking it might worsen insulin resistance",
+      "body": "CUL7 and FBXW8 also target ATGL, the enzyme that starts the breakdown of stored fat, and glucose controls lipolysis through this route [12]. Inhibiting FBXW8 could raise lipolysis and free fatty acids, which tend to impair insulin action, offsetting any gain from stabilizing IRS-1. The same study reported that manipulating this route reduced fatty liver in mice, so the net metabolic effect of inhibition is uncertain."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Read the homozygotes' records",
+        "plan": "In biobanks with linked health records, such as UK Biobank, All of Us, and FinnGen, compare people homozygous for c.1312_1313del with noncarriers on birth weight, height, glucose, HbA1c, kidney function, and fertility.",
+        "outcomes": "No differences would strengthen tolerance of complete loss. A growth or birth weight deficit would echo the mouse phenotype in milder form. A glycemic difference in either direction would directly inform the drug idea."
+      },
+      {
+        "title": "Check for residual protein",
+        "plan": "Measure FBXW8 transcripts and protein in cells from homozygous donors, or in edited human cells, including the exon-skipping forms, and test IRS-1 and ATGL levels after insulin stimulation.",
+        "outcomes": "No FBXW8 protein would make the homozygotes true knockouts. Exon-skipped protein would make them partial knockouts and weaken the inference. Higher IRS-1 with unchanged ATGL would support the target logic."
+      },
+      {
+        "title": "Delete the gene in adult mice",
+        "plan": "Delete *Fbxw8* after birth with an inducible allele, bypassing the placental defect, and measure insulin sensitivity, glucose tolerance, and lipolysis.",
+        "outcomes": "Normal health with better insulin sensitivity would suggest that the mouse lethality reflects placental development and would revive the target. No metabolic change, or worse insulin action through lipolysis, would argue against it."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would mice need FBXW8 when people may not?",
+      "a": "In one knockout line the deaths before birth trace to placental development [1], and placental structure differs between mice and people. A gene can be required for the mouse placenta and dispensable for the human one, which would make mouse lethality a poor guide to adult tolerance."
+    },
+    {
+      "q": "How common is this pattern?",
+      "a": "Human loss-of-function carriers have been used to judge drug targets [14], and human and mouse essentiality are known to diverge for some genes [15]. *FBXW8* is one gene-specific case, made testable by a single common frameshift with enough homozygotes to compare against expectation."
+    }
+  ],
+  "prior_art": "Fbxw8-null mice are known to be partly viable, with placental defects and growth retardation [1][2], and heterozygous mice showed better insulin sensitivity [6]. The same frameshift was studied in a breast cancer case-control study, which compared carrier frequencies between cases and controls [16]. Comparing human loss-of-function carriers with mouse knockouts is an established approach [14][15]. The homozygote counts are public in the gnomAD, All of Us, and FinnGen browsers. We add their comparison with Hardy-Weinberg expectation in two independent cohorts, set against the mouse viability data, and we note the wild-type excess in the IMPC colony.",
+  "data": [
+    {
+      "name": "gnomAD v4.1",
+      "detail": "Variant 12-117010390-CGT-C and the FBXW8 gene's loss-of-function variants and constraint, through the public API.",
+      "links": [
+        {
+          "label": "gnomad.broadinstitute.org",
+          "url": "https://gnomad.broadinstitute.org/variant/12-117010390-CGT-C?dataset=gnomad_r4"
+        }
+      ]
+    },
+    {
+      "name": "All of Us public data browser",
+      "detail": "Allele counts and homozygote counts by ancestry group for the same variant.",
+      "links": [
+        {
+          "label": "databrowser.researchallofus.org",
+          "url": "https://databrowser.researchallofus.org/"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen release 12",
+      "detail": "Imputed variant annotation (allele and homozygote counts).",
+      "links": [
+        {
+          "label": "r12.finngen.fi",
+          "url": "https://r12.finngen.fi/variant/12:117010390-CGT-C"
+        }
+      ]
+    },
+    {
+      "name": "IMPC",
+      "detail": "Viability screen of the Fbxw8 tm1b(EUCOMM)Hmgu colony (data release 25.0).",
+      "links": [
+        {
+          "label": "mousephenotype.org",
+          "url": "https://www.mousephenotype.org/data/genes/MGI:1923041"
+        }
+      ]
+    },
+    {
+      "name": "Genebass",
+      "detail": "FBXW8 loss-of-function burden tests across UK Biobank exome phenotypes.",
+      "links": [
+        {
+          "label": "genebass.org",
+          "url": "https://app.genebass.org/gene/ENSG00000174989"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl",
+      "detail": "FBXW8 transcript models (GRCh38, release 116).",
+      "links": [
+        {
+          "label": "ensembl.org",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000174989"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/fbxw8-human-knockouts.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Tsunematsu et al. 2006, Molecular and Cellular Biology. “Fbxw8 is essential for Cul1-Cul7 complex formation and for placental development.”",
+      "url": "https://doi.org/10.1128/MCB.00595-06"
+    },
+    {
+      "n": 2,
+      "text": "Tsutsumi et al. 2008, Molecular and Cellular Biology. “Disruption of the Fbxw8 gene results in pre- and postnatal growth retardation in mice.”",
+      "url": "https://doi.org/10.1128/MCB.01665-07"
+    },
+    {
+      "n": 3,
+      "text": "Groza et al. 2023, Nucleic Acids Research. “The International Mouse Phenotyping Consortium: comprehensive knockout phenotyping underpinning the study of human disease.”",
+      "url": "https://doi.org/10.1093/nar/gkac972"
+    },
+    {
+      "n": 4,
+      "text": "Xu et al. 2008, Molecular Cell. “The CUL7 E3 ubiquitin ligase targets insulin receptor substrate 1 for ubiquitin-dependent degradation.”",
+      "url": "https://doi.org/10.1016/j.molcel.2008.03.009"
+    },
+    {
+      "n": 5,
+      "text": "Kim et al. 2012, Molecular Cell. “mTOR complex 2 regulates proper turnover of insulin receptor substrate-1 via the ubiquitin ligase subunit Fbw8.”",
+      "url": "https://doi.org/10.1016/j.molcel.2012.09.029"
+    },
+    {
+      "n": 6,
+      "text": "Scheufele et al. 2014, Cellular Signalling. “Evidence for a regulatory role of Cullin-RING E3 ubiquitin ligase 7 in insulin signaling.”",
+      "url": "https://doi.org/10.1016/j.cellsig.2013.11.005"
+    },
+    {
+      "n": 7,
+      "text": "Chen et al. 2022, Proceedings of the National Academy of Sciences. “Cullin neddylation inhibitor attenuates hyperglycemia by enhancing hepatic insulin signaling through insulin receptor substrate stabilization.”",
+      "url": "https://doi.org/10.1073/pnas.2111737119"
+    },
+    {
+      "n": 8,
+      "text": "Karczewski et al. 2020, Nature. “The mutational constraint spectrum quantified from variation in 141,456 humans.”",
+      "url": "https://doi.org/10.1038/s41586-020-2308-7"
+    },
+    {
+      "n": 9,
+      "text": "All of Us Research Program Genomics Investigators 2024, Nature. “Genomic data in the All of Us Research Program.”",
+      "url": "https://doi.org/10.1038/s41586-023-06957-x"
+    },
+    {
+      "n": 10,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 11,
+      "text": "Karczewski et al. 2022, Cell Genomics. “Systematic single-variant and gene-based association testing of thousands of phenotypes in 394,841 UK Biobank exomes.”",
+      "url": "https://doi.org/10.1016/j.xgen.2022.100168"
+    },
+    {
+      "n": 12,
+      "text": "Ding et al. 2024, Nature Cell Biology. “Glucose controls lipolysis through Golgi PtdIns4P-mediated regulation of ATGL.”",
+      "url": "https://doi.org/10.1038/s41556-024-01386-y"
+    },
+    {
+      "n": 13,
+      "text": "Wuttke et al. 2023, Nature Communications. “Imputation-powered whole-exome analysis identifies genes associated with kidney function and disease in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41467-023-36864-8"
+    },
+    {
+      "n": 14,
+      "text": "Minikel et al. 2020, Nature. “Evaluating drug targets through human loss-of-function genetic variation.”",
+      "url": "https://doi.org/10.1038/s41586-020-2267-z"
+    },
+    {
+      "n": 15,
+      "text": "Cacheiro et al. 2020, Nature Communications. “Human and mouse essentiality screens as a resource for disease gene discovery.”",
+      "url": "https://doi.org/10.1038/s41467-020-14284-2"
+    },
+    {
+      "n": 16,
+      "text": "Wang et al. 2018, Cancer Genetics. “Assessment of a FBXW8 frameshift mutation, c.1312_1313delGT, in breast cancer patients and controls from Central Europe.”",
+      "url": "https://doi.org/10.1016/j.cancergen.2017.11.006"
+    }
+  ]
+}

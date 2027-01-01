@@ -1,0 +1,240 @@
+{
+  "slug": "rhoq-retrocopy-guides",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "CRISPR screens",
+    "Processed pseudogenes",
+    "Cancer dependencies"
+  ],
+  "title": "*RHOQ* may look essential in human CRISPR screens because its guides also make toxic cuts in three extra copies",
+  "short": "RHOQ guides cut copies",
+  "card": "Nearly every human cancer line seems to need *RHOQ* in CRISPR screens. This may largely reflect guides also cutting three inactive copies of the gene, so essential-gene lists may wrongly include it.",
+  "significance": "The apparent need of nearly every human cancer cell line for the signaling protein RHOQ may be largely an artifact of how CRISPR screens destroy genes. Human DNA carries three inactive copies of the *RHOQ* gene that mice lack. Every guide that strongly depletes cells in public screens can also cut at least one of them, adding DNA breaks that harm cells on their own. The two guides that cannot cut the copies deplete cells only weakly, and RNA interference, which leaves DNA intact, finds little requirement. This would matter because a widely used list of genes that all human cells need would be wrong about *RHOQ*. Copies that mice lack could also make other genes look required by human cells alone.",
+  "summary": "We propose that the near-universal essentiality of *RHOQ* (also called TC10) in human CRISPR knockout screens may largely reflect guides that also cut three processed copies of the gene, copies the mouse genome lacks. DepMap calls *RHOQ* a dependency in 1,116 of 1,178 human cancer lines (94.7%), with a median knockout effect 0.82 times that of a typical essential gene, and lists it among the common essential genes that nearly every line needs [1]. The Sanger Project Score calls it a dependency in 273 of 325 lines (84.0%) [2]. Yet on a matched scale *Rhoq* scores between −0.29 and 0.10 in 12 mouse lines screened genome-wide by 7 laboratories [3][4], and mice lacking it are viable [5]. At face value, this is a gene that human cells need and mouse cells do not. The human genome also holds three unspliced, partial copies of the *RHOQ* mRNA, 96.2% to 97.4% identical to it: two on chromosome 2 (at 130.21 and 131.46 Mb) and one inside the first intron of *LRR1* on chromosome 14. Bonobo has 4 such copies, orangutan 2, and mouse none (Fig. 1A). Cutting several sites in the genome depletes cells by itself, through the damage the breaks cause [6][7].\n\nAcross the three DepMap libraries (Avana and KY, which use the Cas9 enzyme, and Humagne, which uses Cas12a), the seven guides or guide pairs that can cut at least one copy deplete cells by 0.69 to 1.34, and the two that cannot score 0.28 and 0.32 (Fig. 1B). Two KY guides listed by DepMap as single-site reach all three copies through one or two mismatches. All but one of these mismatches lie at the end of the guide far from the PAM (the short DNA motif that Cas9 needs beside its target), where Cas9 tolerates mismatches best [8] (Fig. 1C). In the 196 lines screened with both Cas9 libraries, the first of these scored 1.35 while the Avana guide that cannot cut the copies scored 0.27 (Fig. 1D). DepMap's gene-level model leaves out the two Avana guides with four perfect-match sites and gives the single-site guide an efficacy of 0.50, compared with 0.99 for the guide that also matches the chromosome 14 copy [1]. The published score therefore rests on guides that cut the copies. RNA interference, which lowers RNA without cutting DNA, gives *RHOQ* a median of 0.17 in 710 lines [9] (Fig. 1E). Because 64 of the 65 Cas9 sites in the *RHOQ* coding sequence can also cut a copy, nearly any new knockout guide would inherit the problem.\n\nA smaller real requirement remains possible. The two guides that cannot cut the copies keep a small effect. Guides that cut four harmless sites deplete cells about half as much as the four-site *RHOQ* guides (Fig. 2A), and Cas12a guide pairs with two harmless sites barely deplete cells, so cutting alone may not explain the whole effect. Multi-site cutting is a known source of false essentiality [6][7], and a screen's companion website flags *RHOQ* for multi-site guides [10]. Yet the gene's dependency is already cited as a premise in liver cancer work [11]. Knocking out *RHOQ* with guides or base edits that cannot reach the copies, with rescue by a guide-resistant cDNA, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of the RHOQ gene and its processed copies in human, bonobo, orangutan, and mouse; depletion of each RHOQ guide in three DepMap libraries colored by how many copies it can cut; a grid of mismatches between three guides and the three human copies; a scatter of two guides scored in the same 196 cell lines; and RHOQ depletion by CRISPR and RNA interference in human lines and by CRISPR in mouse lines.",
+      "caption": "*RHOQ* guides that can cut its processed copies deplete human cells, and guides that cannot deplete them much less. (A) The *RHOQ* gene and the unspliced copies of its mRNA found by aligning the mRNA to each genome (at least 15% of the mRNA covered). The human copies are at chr2 130.21 and 131.46 Mb and at chr14 49.60 Mb inside *LRR1*; bonobo has 4, orangutan 2, and mouse none. (B) Depletion of each *RHOQ* guide (Avana and KY, Cas9; Humagne, enhanced Cas12a guide pairs) in DepMap 24Q4, scaled per library so that 0 is the median single-site guide against nonessential control genes and 1 the median against common essential genes. Dots, median over screens; bars, interquartile range over cell lines (Avana 1,040 to 1,043, KY 315, Humagne 37 to 39), cut at the edge of the axis. Color, number of human copies the guide can cut (Cas9, at most 2 mismatches and an NGG PAM; Cas12a, a PAM of the enhanced AsCas12a set and at most one mismatch, outside the seed). Site counts are DepMap's perfect-match counts; the two KY guides listed as unique cut all three copies through near-matches. (C) Mismatches (magenta) between three guides (KY 1 and KY 2, the two KY guides listed as unique in the order of B, and the Avana guide that cannot cut the copies) and the best site in each copy, with the PAM at that site (blue, NGG; tan, not NGG). The KY guides have 19 nucleotides and are aligned at the PAM. (D) Per-line depletion by the Avana guide that cannot cut the copies and by the first KY listed-unique guide in the 196 lines screened with both libraries; values beyond the axes are drawn at the edge. (E) *RHOQ* depletion per line: DepMap CRISPR gene effect (1,178 lines, sign reversed), DEMETER2 RNA interference (710 lines, scaled to the same controls), and 12 mouse lines from 7 laboratories in BioGRID ORCS (scaled to mouse orthologs of the same controls). Bars, medians; values beyond the axis are drawn at the edge.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: depletion of Avana guides that cut only intergenic or nonessential sites, by number of sites, with RHOQ guides overlaid; histograms of single-site guides against essential and nonessential genes with the RHOQ single-site guide marked; RHOQ guide depletion in TP53 wild-type and mutant lines; and RHOQ depletion in liver cancer lines by RNA interference and by Avana guides.",
+      "caption": "Controls for the guide comparison. (A) Avana guides whose every perfect-match site has DepMap's intergenic label (which also covers introns, as for the intronic chr14 copy) or lies in nonessential control genes, by number of sites (boxes, interquartile range; lines, medians; 3,795, 130, 20, 11, and 35 guides). Dots, the four Avana *RHOQ* guides, colored as in Fig. 1B. (B) Avana single-site guides against common essential (4,559) and nonessential control genes, with values beyond the axis counted in the edge bins; the line marks the *RHOQ* guide that cannot cut the copies (0.28). (C) Per-line depletion by the three Avana guides that cut the copies (mean) and by the guide that cannot, in *TP53* wild-type (379) and mutant (664) lines; boxes, interquartile range; lines, medians. (D) *RHOQ* in liver cancer lines (exploratory): DEMETER2 RNA interference (18 lines), the Avana guide that cannot cut the copies, and the mean of the three that can (24 lines); bars, medians.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Every *RHOQ* guide that strongly depletes human cells can cut at least one processed copy, and the two that cannot cut any deplete them weakly.",
+      "body": "We aligned the *RHOQ* mRNA to the human genome and compared every *RHOQ* guide in DepMap's Avana and KY Cas9 libraries and Humagne Cas12a library with the gene and each copy [1]. Six guides scored 0.7 or more, and each can cut at least one copy with at most two mismatches and an NGG PAM. Five of them can cut all three, and the sixth (0.91) matches the chromosome 14 copy perfectly and the two chromosome 2 copies only next to a weaker NAG PAM. The Humagne pair that can cut two copies through one of its guides scored 0.69. The Avana guide that cannot cut any copy scored 0.28 (1,043 lines). Its nearest copy sites carry one mismatch within the three positions next to the PAM (positions 18 to 20) and an AGT PAM. The Humagne pair that cannot cut any copy scored 0.32 (median per line 0.41, 37 lines) (Fig. 1B, C). The copies are a reason to expect this pattern: 64 of the 65 Cas9 sites in the *RHOQ* coding sequence can also cut a copy, and 57 can cut all three.",
+      "limitations": "Only two constructs cannot cut the copies, one per library type, so a poor guide could explain a low score: 11.8% of single-site Avana guides against common essential genes also score below 0.3 (Fig. 2B). Off-target sites elsewhere in the genome were not counted.",
+      "data": "DepMap 24Q4 guide maps and guide-level log fold changes (Avana, KY, Humagne-CD); GENCODE v44 *RHOQ* mRNA; hg38.",
+      "method": "Per-guide median log fold change over screens that pass DepMap's quality control, scaled so that 0 is the median single-site guide against nonessential controls and 1 the median against common essential controls. Copies are unspliced minimap2 alignments of the mRNA covering at least 15% of it. A Cas9 guide counts as cutting a copy at up to 2 mismatches with an NGG PAM; a Cas12a guide needs an enhanced AsCas12a PAM (TTTV, TTYN, VTTV, or TRTV) and at most one mismatch, outside the six-nucleotide seed."
+    },
+    {
+      "heading": "Two KY guides listed by DepMap as single-site reach all three copies through near-matches, and they deplete the same lines that the clean Avana guide spares.",
+      "body": "The KY guides GCGTAGTGGTCGAAGACGG and TGCAGTCAGCGTCACCGTG have one perfect-match site each in DepMap's guide map, but they also match all three copies next to an NGG PAM. The first does so with one mismatch (at position 1, 2, or 3, counted from the end far from the PAM) and the second with two (one at position 1 and the other at position 2, 3, or 16) (Fig. 1C). Cas9 tolerates mismatches at the end far from the PAM well [8]. They scored 1.34 and 0.80 over 315 lines. In the 196 lines screened with both libraries, they scored 1.35 and 0.81, while the Avana guide that cannot cut the copies scored 0.27, so the gap between guides holds within the same lines (Fig. 1D). DepMap's Chronos model, which weights guides by how well they agree, gave the Avana single-site guide an efficacy of 0.50 and the two-site guide that also matches the chromosome 14 copy an efficacy of 0.99, and it left out the two four-site guides [1]. The gene-level score therefore rests on guides that cut the copies.",
+      "limitations": "Mismatch tolerance varies with sequence and position, so the cutting efficiency at each copy is inferred from sequence and has not been measured. The second guide's mismatch at position 16 in the chromosome 2 copy at 130.21 Mb lies near the PAM, where Cas9 is less tolerant. The comparison across libraries mixes guide design and screen conditions.",
+      "data": "DepMap 24Q4 KY and Avana guide-level log fold changes; DepMap guide maps and Chronos guide efficacy; hg38.",
+      "method": "Best site of each guide in each copy (plus 40 nucleotides on each side) on both strands, with mismatch positions and PAM. Per-line scores scale each screen with its own control guides and average replicate screens of a line; the same-line comparison takes the median over the 196 lines in both libraries."
+    },
+    {
+      "heading": "RNA interference, which does not cut DNA, finds little need for *RHOQ* in human cancer lines.",
+      "body": "In DEMETER2, which combines three genome-scale RNA interference screens [9], *RHOQ* had a median score of −0.053 across 710 lines, or 0.17 on the scale where common essential controls sit at 1 (Fig. 1E). On that scale 28.2% of lines scored above 0.5 and 8.7% above 1, and 1.7% fell below a raw score of −0.5, which corresponds to 1.53. RNA interference can miss real dependencies when knockdown is incomplete: 18.0% of the 1,146 common essential controls in DEMETER2 score as low as *RHOQ*. In an exploratory look at the 18 liver cancer lines, the median was 0.16, none fell below a raw score of −0.5, and 6 scored above 0.5 (at most 0.98). In the 24 liver cancer lines screened with Avana, the guide that cannot cut the copies scored 0.26 and the three that can scored 0.83 to 1.07 (Fig. 2D).",
+      "limitations": "Knockdown efficiency of the *RHOQ* hairpins is not reported per line, and RNA interference misses some true dependencies, so this result argues against a strong requirement more than it excludes a weak one.",
+      "data": "DEMETER2 v6 combined gene dependency scores (710 lines); DepMap 24Q4 common essential and nonessential controls.",
+      "method": "DEMETER2 scores scaled so that 0 is the median of nonessential controls and 1 the median of common essential controls (medians of each gene's median over lines). Liver lines by CCLE name in DEMETER2 and by DepMap lineage in the Avana screens."
+    },
+    {
+      "heading": "The copies are present in apes but absent from mouse, and twelve mouse lines show no need for *Rhoq*.",
+      "body": "Aligning the human *RHOQ* mRNA to the mouse genome found only the *Rhoq* gene, while the bonobo and orangutan genomes carry 4 and 2 unspliced copies (Fig. 1A). In 12 mouse lines from genome-wide knockout screens in BioGRID ORCS [4], including six syngeneic tumor lines screened by one laboratory [3], *Rhoq* scored between −0.29 and 0.10 (median −0.06), and no line passed the 95th percentile of nonessential genes. Yet each line, averaging its replicate screens, recovered 80% to 97% of essential genes at that threshold (Fig. 1E). Mice lacking *Rhoq* are viable, with fewer B cells and weaker antibody responses [5]. Human cells therefore differ from mouse cells in the copies that guides can cut, which can make a gene look essential in human but not mouse cells without any difference in what the cells need.",
+      "limitations": "The mouse screens used other libraries and scoring methods, so they show that *Rhoq* is not needed in these lines but cannot show how much depletion a copy-cutting guide would cause in mouse cells.",
+      "data": "GRCm39, NHGRI mPanPan1 v2.1, and mPonAbe1 v2.1 assemblies; BioGRID ORCS 2.0.19 mouse screens; MGI mouse-human homology classes.",
+      "method": "minimap2 splice alignments of the human mRNA to each genome. Each mouse screen's effect-size column (or −log10 of the MaGeCK score where no effect size is given) scaled with mouse one-to-one orthologs of DepMap's controls; the later time point of each line screened twice and the mean of replicate screens otherwise."
+    },
+    {
+      "heading": "Guides that cut the copies deplete *TP53* wild-type lines more than mutant lines, while the guide that cannot does not, as cutting damage would predict.",
+      "body": "Cas9 cuts trigger a p53-dependent damage response [12], so cutting toxicity should be larger in lines with working p53. Across 1,043 Avana-screened lines, the three guides that cut the copies scored 1.12 in 379 *TP53* wild-type lines and 0.95 in 664 mutant lines, and the difference between them and the guide that cannot cut the copies was 0.79 in wild-type and 0.67 in mutant lines (P = 1.2 × 10⁻⁶, Mann-Whitney). The guide that cannot cut the copies scored 0.29 and 0.27 (P = 0.5) (Fig. 2C).",
+      "limitations": "The *TP53* difference is modest (0.13), and *TP53* status also tracks lineage and growth rate, so this is supportive rather than decisive.",
+      "data": "DepMap 24Q4 Avana guide-level log fold changes and damaging or hotspot *TP53* mutation calls.",
+      "method": "Per-line mean of the three copy-cutting Avana guides minus the per-line score of the guide that cannot cut the copies, compared between *TP53* groups with a two-sided Mann-Whitney test."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The two guides that cannot cut the copies still deplete cells slightly, so a smaller real requirement remains possible",
+      "body": "The Avana guide that cannot cut the copies scored 0.28 and the Humagne pair 0.32 (0.41 as a median over 37 lines), above the 0 of nonessential genes. A weak guide against an essential gene is not rare: 11.8% of single-site Avana guides against common essential controls score below 0.3 (Fig. 2B), and 18.2% of Humagne pairs do. With only two constructs that spare the copies, the data cannot separate a mild real requirement from two inefficient guides."
+    },
+    {
+      "heading": "Guides that cut several harmless sites deplete cells less than the *RHOQ* guides that cut the copies",
+      "body": "Avana guides whose four sites all carry DepMap's intergenic label (which includes introns) or lie in nonessential genes scored a median 0.45 (11 guides), and those with three sites 0.47 (20 guides), below the 0.91 to 1.07 of the four-site *RHOQ* guides (Fig. 2A). In the Humagne Cas12a library, pairs with two sites, both harmless, barely deplete cells (median 0.00, 194 pairs), while the *RHOQ* pair whose second site is a copy scored 0.69. Part of the *RHOQ* signal may therefore be real, or the copy sites may be unusually toxic to cut. One lies in an intron of *LRR1*, also listed by DepMap as a common essential gene, and the two chromosome 2 copies are 1.25 Mb apart, so cutting both could delete or rearrange the region between them."
+    },
+    {
+      "heading": "Two 2026 studies report that lowering RHOQ slows liver cancer cells",
+      "body": "One study found that nebivolol slows hepatocellular carcinoma by lowering RHOQ and cited DepMap's dependency scores as showing that RHOQ is essential for these cells [11]. Another found that RHOQ promotes proliferation and metastasis of liver cancer cells [13]. In DEMETER2, the lines Huh7, HepG2, and SNU449 scored −0.02, 0.14, and 0.06 on the scale where common essential controls sit at 1, so the RNA interference screens do not reproduce a strong requirement in these lines. Of 18 liver cancer lines, none fell below a raw score of −0.5, although 6 scored above 0.5 on that scale."
+    },
+    {
+      "heading": "No rescue, CRISPR interference, or copy-sparing knockout has tested the claim directly",
+      "body": "The case rests on comparing existing guides and methods. Nobody has knocked out *RHOQ* with a guide that cannot reach the copies and rescued it with a guide-resistant cDNA, or cut the copies alone, and the *TP53* difference that fits the cutting explanation is modest. Until such an experiment is done, the claim is about how much of the published *RHOQ* essentiality comes from copy cutting, and it leaves room for a smaller role of RHOQ in human cells."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Rescore public screens with near-match maps",
+        "plan": "Map every guide in the Avana, KY, Humagne, and other public libraries to the genome allowing up to two mismatches next to a usable PAM, and recompute gene scores after removing guides that can cut processed copies, starting with genes on DepMap's common essential list.",
+        "outcomes": "If *RHOQ* drops off the common essential list while genes without copies keep their scores, the artifact is specific and general rescoring is worthwhile. If many genes move, the lists need revision. If *RHOQ* stays essential using only copy-sparing guides from other libraries, the claim weakens."
+      },
+      {
+        "title": "Copy-sparing knockout with rescue",
+        "plan": "In three human lines that score as dependent, knock out *RHOQ* with Cas12a guides or base-editor stop codons that cannot reach the copies, cut the copies alone with guides that miss *RHOQ*, and rescue each knockout with a guide-resistant *RHOQ* cDNA; track growth for three weeks.",
+        "outcomes": "Strong support if cutting the copies alone reproduces the growth loss and copy-sparing knockouts do not. Partial support if both cause some loss. Against the claim if copy-sparing knockouts deplete as strongly as current guides and the cDNA rescues them."
+      },
+      {
+        "title": "Knockdown and degradation without DNA breaks",
+        "plan": "Deplete RHOQ by CRISPR interference and by an inducible degron in human and mouse lines with matched knockdown, measuring growth and RHOQ protein.",
+        "outcomes": "Little effect at near-complete protein loss would mean human cells do not need RHOQ. A growth defect in human but not mouse lines would support a real species difference, and a defect in both would point to a requirement that knockout screens in mouse missed."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How many other genes on DepMap's common essential list rest on guides that cut processed copies?",
+      "a": "Processed copies are common in the human genome, and guide maps that count only perfect matches will miss near-match sites, as they did here for two KY guides. A genome-wide rescoring would show whether *RHOQ* is an isolated case or one of a class, and which dependencies used as drug-target premises are affected."
+    },
+    {
+      "q": "Should genes that look essential in human but not mouse screens be checked for copies first?",
+      "a": "Comparisons of human and mouse screens are used to find dependencies that animal models cannot reproduce. Any gene with processed copies in primates but not rodents can look human-specific if guides cut the copies, so a copy census of each human-only hit would be a cheap first filter."
+    }
+  ],
+  "prior_art": "Guides that cut several sites, including processed pseudogenes, are known to inflate essentiality. Cutting toxicity scales with the number of cuts [6], a *MYL12B* guide that also matches two processed pseudogenes depletes cells more than guides unique to the gene, and guides with single-mismatch sites elsewhere can confound gene scores [7]. The companion website of a 2022 imaging screen flags *RHOQ* because two or more of its guides have several target sites [10], and DepMap lists *RHOQ* among common essential genes, a premise a 2026 liver cancer study cites [11]. We add *RHOQ*-specific evidence that the guides able to cut its copies, including two listed as single-site, carry the signal, while copy-sparing guides, RNA interference, and mouse screens show little requirement.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "CRISPR gene effect and dependency (1,178 lines), common essential list, Avana, KY, and Humagne-CD guide maps and guide-level log fold changes, Chronos guide efficacy, TP53 mutation calls.",
+      "links": [
+        {
+          "label": "figshare 27993248",
+          "url": "https://doi.org/10.25452/figshare.plus.27993248"
+        }
+      ]
+    },
+    {
+      "name": "DEMETER2 v6",
+      "detail": "Combined RNA interference gene dependency scores for 710 lines.",
+      "links": [
+        {
+          "label": "figshare 6025238",
+          "url": "https://doi.org/10.6084/m9.figshare.6025238.v6"
+        }
+      ]
+    },
+    {
+      "name": "Sanger Project Score",
+      "detail": "Binary dependency calls and Bayes factors for 325 lines.",
+      "links": [
+        {
+          "label": "cog.sanger.ac.uk",
+          "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+        }
+      ]
+    },
+    {
+      "name": "BioGRID ORCS 2.0.19",
+      "detail": "22 genome-wide mouse knockout screens in 12 lines; MGI mouse-human homology classes for scaling.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org",
+          "url": "https://orcs.thebiogrid.org/"
+        }
+      ]
+    },
+    {
+      "name": "Genome assemblies and GENCODE v44",
+      "detail": "hg38, GRCm39, NHGRI mPanPan1 v2.1 (bonobo), and mPonAbe1 v2.1 (orangutan); GENCODE v44 *RHOQ* MANE Select transcript and gene annotation.",
+      "links": [
+        {
+          "label": "NCBI Datasets",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/"
+        },
+        {
+          "label": "GENCODE",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 2,
+      "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR–Cas9 screens.”",
+      "url": "https://doi.org/10.1038/s41586-019-1103-9"
+    },
+    {
+      "n": 3,
+      "text": "Lawson et al. 2020, Nature. “Functional genomic landscape of cancer-intrinsic evasion of killing by T cells.”",
+      "url": "https://doi.org/10.1038/s41586-020-2746-2"
+    },
+    {
+      "n": 4,
+      "text": "Oughtred et al. 2021, Protein Science. “The BioGRID database: a comprehensive biomedical resource of curated protein, genetic, and chemical interactions.”",
+      "url": "https://doi.org/10.1002/pro.3978"
+    },
+    {
+      "n": 5,
+      "text": "Burbage et al. 2017, Journal of Immunology. “The small Rho GTPase TC10 modulates B cell immune responses.”",
+      "url": "https://doi.org/10.4049/jimmunol.1602167"
+    },
+    {
+      "n": 6,
+      "text": "Aguirre et al. 2016, Cancer Discovery. “Genomic copy number dictates a gene-independent cell response to CRISPR/Cas9 targeting.”",
+      "url": "https://doi.org/10.1158/2159-8290.CD-16-0154"
+    },
+    {
+      "n": 7,
+      "text": "Fortin et al. 2019, Genome Biology. “Multiple-gene targeting and mismatch tolerance can confound analysis of genome-wide pooled CRISPR screens.”",
+      "url": "https://doi.org/10.1186/s13059-019-1621-7"
+    },
+    {
+      "n": 8,
+      "text": "Hsu et al. 2013, Nature Biotechnology. “DNA targeting specificity of RNA-guided Cas9 nucleases.”",
+      "url": "https://doi.org/10.1038/nbt.2647"
+    },
+    {
+      "n": 9,
+      "text": "McFarland et al. 2018, Nature Communications. “Improved estimation of cancer dependencies from large-scale RNAi screens using model-based normalization and data integration.”",
+      "url": "https://doi.org/10.1038/s41467-018-06916-5"
+    },
+    {
+      "n": 10,
+      "text": "Funk et al. 2022, Cell. “The phenotypic landscape of essential human genes.”",
+      "url": "https://doi.org/10.1016/j.cell.2022.10.017"
+    },
+    {
+      "n": 11,
+      "text": "Zhang et al. 2026, International Journal of Biological Sciences. “Nebivolol inhibits hepatocellular carcinoma via RHOQ and enhances the efficacy of lenvatinib.”",
+      "url": "https://doi.org/10.7150/ijbs.127395"
+    },
+    {
+      "n": 12,
+      "text": "Haapaniemi et al. 2018, Nature Medicine. “CRISPR–Cas9 genome editing induces a p53-mediated DNA damage response.”",
+      "url": "https://doi.org/10.1038/s41591-018-0049-z"
+    },
+    {
+      "n": 13,
+      "text": "Zheng et al. 2026, Clinical and Translational Medicine. “ATF6-mediated GTPase RHOQ promotes liver cancer progression via enhancing aerobic glycolysis through PAK1 phosphorylation.”",
+      "url": "https://doi.org/10.1002/ctm2.70871"
+    }
+  ],
+  "sketch": "sketches/rhoq-retrocopy-guides.svg"
+}

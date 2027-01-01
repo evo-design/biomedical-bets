@@ -1,0 +1,255 @@
+{
+ "slug": "stress-gate-margin",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Oncology",
+ "modality": "Gene therapy",
+ "topics": [
+  "Integrated stress response",
+  "Transcriptional targeting",
+  "Target safety"
+ ],
+ "title": "Carcinoma ATF4-target RNA may exceed matched normal tissue only 1.3-fold, a thin margin for stress gates",
+ "short": "Thin stress-gate margin",
+ "card": "Across 15 carcinoma types, ATF4 stress-response genes were expressed a median 1.3-fold higher in tumors than in adjacent normal tissue. That may be too thin a margin for stress-gated cancer therapies alone.",
+ "significance": "Switching a cancer therapy on only where tumors are under metabolic stress may add little selectivity, because most carcinomas appear only slightly more stressed than nearby normal tissue. T-cell, gene therapy, and messenger RNA designs put a therapeutic gene under the control of ATF4, a switch cells turn on when short of nutrients or oxygen. In tumor and normal tissue removed together from the same patients, RNA from ATF4's target genes was a median 1.3-fold higher in the tumor. It reached 2-fold in only 3 of 15 types. Below that, a gate tracking its input gives normal tissue over half the tumor's dose. If the switch follows its targets, stress gating alone cannot spare normal tissue, and designs will need a steep threshold, a second tumor signal, or local delivery.",
+ "summary": "We propose that the integrated stress response, measured by the genes switched on by the transcription factor ATF4, is only modestly stronger in most carcinomas than in the normal tissue next to them, so payloads gated on this response alone may be expressed in normal tissue at levels close to those in the tumor. Stress makes cells phosphorylate the translation factor eIF2α, which slows protein synthesis but lets ATF4 be made from its messenger RNA through upstream open reading frames [1]. ATF4 then switches on genes for amino acid synthesis and transport, among others. This switch and related stress responses have been used to confine therapy to the starved, hypoxic tumor microenvironment. An ATF4-responsive promoter restricted a chimeric antigen receptor (CAR) to tumors in mouse xenografts [2] and was adapted to CAR natural killer cells [3]. Optimized amino acid response elements controlled therapeutic transgenes through diet [4], a stress-inducible GRP78 promoter drove a suicide gene in human tumor xenografts [5], and upstream open reading frames have been proposed for conditional translation of therapeutic messenger RNA [6]. Tumors overexpress ATF4 and show more eIF2α phosphorylation than normal tissue [7], and pan-cancer analyses found ATF4 and unfolded-protein-response scores higher in most tumor types than in normal tissue [8][9]. No study reported how much higher the response is than in the tissue a payload would also reach.\n\nWe scored ten ATF4 targets (*ASNS*, *CHAC1*, *DDIT3*, *TRIB3*, *SESN2*, *PSAT1*, *PHGDH*, *ATF3*, *VEGFA*, and *SLC7A11*) in uniformly processed RNA sequencing from recount3 [10] and compared each tumor with adjacent normal tissue removed from the same patient in the same operation. We took 2-fold as the benchmark because a gate whose output tracks its input passes the tumor-to-normal ratio straight to the payload, so below 2-fold, normal tissue would receive more than half the tumor's dose. Across 683 pairs in 15 carcinoma types, the median tumor-to-normal ratio of the score was 1.32 by type, from 0.64 in papillary kidney cancer to 2.55 in colon cancer (Fig. 1B). Only colon, esophageal (2.19), and squamous lung cancer (2.11) reached 2-fold, whereas five types (the three kidney cancers, thyroid, and breast) were below 1. With a smaller offset in the log2(TPM + 1) score (0.1 or 0.01), the median is 1.35 to 1.49, and only two types (papillary kidney and thyroid) are below 1. A proliferation score rose at least 2-fold in 12 of the same 15 types, so the design detects a 2-fold difference where one exists (Fig. 1C). Four published ATF4 or unfolded-protein-response gene sets put no type at 2-fold (Fig. 1D). Adjacent tissue can carry stress from surgery or changes induced by the nearby tumor (a field effect), either of which would shrink the margin. References from other people carry no field effect from these tumors, and GTEx tissue, taken after death, has no surgical stress. Tumors were a median 1.30-fold above the GTEx samples with the shortest ischemic time [11] and 1.12-fold above surgical tissue from the Human Protein Atlas [12] (Fig. 1E).\n\nThe score is a proxy for the gate. It reads RNA from ATF4's target genes, whereas a gate senses ATF4 protein or, for a translational gate, eIF2α phosphorylation. That phosphorylation was absent from the phosphosite tables of all six tumor proteome cohorts we examined [13]. Bulk samples also average hypoxic pockets with the rest of the tumor. Protein can differ from RNA. In lung adenocarcinoma and squamous lung cancer, ATF4-target proteins were 2.4- and 4.6-fold above adjacent lung (RNA ratios 1.34 and 2.11), although proliferation proteins rose 5.4- and 15.5-fold in the same pairs. In colon cancer the protein margin was 1.1-fold, compared with 2.55 for RNA (Fig. 2D). These comparisons leave the margin at the switch itself untested. One working gate has also confined a CAR to tumors in mouse xenografts [2].\n\nThe normal cells that do reach tumor levels are mostly grown, stimulated, or sorted outside the body. Of 85 normal states from GTEx and 73 public RNA sequencing studies, 13 reached the tumor median in at least half of 22 carcinoma types. Of those, 11 were organoids, cultured, stimulated, sorted, stem-cell-derived, fetal, or adenoma cells, and the only adult tissues were GTEx thyroid and suprapubic skin (Fig. 2A, B). Human Protein Atlas surgical tissues, pooled there as one state, also reach half the types when scored tissue by tissue in thyroid, brain, prostate, esophagus, and stomach (3 to 9 runs each). Activated T cells scored level with the highest carcinoma median, which matters for gates placed inside T-cell products. If the margin holds at the switch, a graded ATF4 gate would give a payload about 1.3-fold selectivity in the typical carcinoma. Colon, esophageal, and squamous lung cancer would offer the most room, and kidney, thyroid, and breast cancers would offer none. Reporter messenger RNA delivered to paired slices of fresh tumor and normal tissue would be the clearest test.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five panels: a schematic of an ATF4-gated payload with graded and steep response curves, the tumor-to-adjacent-normal ratio of an ATF4-target score for each patient in 15 carcinoma types, the same ratio beside a proliferation score, per-type ratios for six gene sets, and tumor-to-normal ratios against five normal references.",
+   "caption": "ATF4-target expression in carcinomas is a median 1.3-fold above matched normal tissue. (A) Schematic of a payload switched on by ATF4. A graded gate passes on the difference between normal (N) and tumor (T) input as it is, and a steep gate amplifies it near its threshold. (B) Tumor-to-adjacent-normal ratio of the ATF4-target score (mean log2 TPM of ten ATF4 targets) for 683 patients in the 15 TCGA carcinoma types with at least 10 pairs (pairs in parentheses). Gray points are patients and magenta bars type medians; the solid line marks equal scores and the dashed line 2-fold. (C) Median ratio per type for the ATF4-target score (magenta) and a ten-gene proliferation score (blue) in the same pairs. (D) Median paired ratio per type (gray points, 15 per row) for the ten-gene score, the score without *ATF3*, and four published gene sets (genes in parentheses); bars are medians across types. (E) Tumor-to-normal ratio per tumor type (gray points; magenta bars, medians) against five references: the same patients' adjacent tissue (paired ratios, as in B), and the tumor median over the normal median for unpaired adjacent tissue, Human Protein Atlas surgical tissue (HPA), the quarter of GTEx samples with the shortest ischemic time, and all GTEx samples; the number of tumor types in each row is at right.",
+   "after": 2
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Four panels: median ATF4-target scores of 22 carcinoma types and 85 normal states, the 16 highest-scoring normal states against the range of carcinoma medians, a heatmap of within-patient changes of the ten ATF4 targets in 15 carcinoma types, and protein and RNA tumor-to-normal ratios in six cancers.",
+   "caption": "The normal states that reach tumor-level ATF4-target scores are mostly cultured, stimulated, sorted, or fetal cells, and protein margins can differ from RNA margins. (A) Median ATF4-target score of 22 carcinoma types (magenta) and 85 normal states: GTEx tissues (blue), GTEx cultured fibroblasts and EBV-transformed lymphocytes (lavender), and classes of samples from 73 public studies, mostly of cultured, stimulated, sorted, fetal, and diseased cells (green; Human Protein Atlas surgical tissues form one pooled class). The dashed line marks the score a state needs to reach the median of half the carcinoma types. (B) The 16 highest-scoring normal states; the shaded band spans the 22 carcinoma medians, and the dashed line is as in (A). (C) Median within-patient log2 fold change of each ATF4 target, tumor over adjacent normal, in the 15 paired carcinoma types. (D) Median tumor-to-adjacent-normal ratio in CPTAC proteomes for the mean of detected ATF4-target proteins (filled magenta) and of MKI67 and TOP2A (blue), with the TCGA ATF4-target RNA ratio (open) where at least 10 pairs exist; pairs per cohort at right. Panel C and the proliferation proteins in D are exploratory, and D is descriptive, with no threshold.",
+   "after": 3
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "In 683 tumor and adjacent-normal pairs from 15 carcinoma types, the ATF4-target score was a median 1.32-fold higher in the tumor and at least 2-fold in three types.",
+   "body": "Tumor and adjacent normal tissue removed in one operation share surgical handling and the time before freezing. Comparing them avoids the post-mortem and culture effects that complicate comparisons with tissue banks or cell collections. We kept one primary tumor and one adjacent normal sample per patient and the 15 carcinoma types with at least 10 pairs [10]. The median paired ratio by type was 1.32. Colon (2.55; 41 pairs), esophageal (2.19; 13), and squamous lung cancer (2.11; 51) reached 2-fold, and endometrial cancer came next at 1.70. Papillary (0.64), chromophobe (0.88), and clear cell kidney cancer (0.97), thyroid cancer (0.83), and breast cancer (0.97) were below 1. Tumors were higher in 8 types and lower in 2 (papillary kidney and thyroid) at Wilcoxon P < 0.05. Over all 683 pairs, 60.5% of tumors exceeded their own normal tissue and 21.4% did so by at least 2-fold. The proliferation score rose at least 2-fold in 12 of 15 types (median 3.97-fold), so the same pairs show a 2-fold difference where one exists.",
+   "limitations": "Adjacent normal tissue can carry field changes from the tumor and stress from surgery, either of which would shrink the margin. The third line of evidence tests this. The score is RNA from ATF4's targets, a proxy for the activity a gate would sense (fifth line of evidence). Bulk RNA averages stressed niches with the rest of the tumor, so local margins inside a tumor could be larger. The offset of 1 in log2(TPM + 1) compresses differences between lowly expressed genes. With offsets of 0.1 and 0.01, the median ratio is 1.35 and 1.49, 4 types reach 2-fold (endometrial cancer joins the three above), and only papillary kidney and thyroid cancer stay below 1.",
+   "data": "recount3 gene sums (GENCODE v26) for 22 TCGA carcinoma projects: 8,121 primary tumors and 728 adjacent normal samples, one per patient",
+   "method": "TPM was rebuilt from recount3 base-pair coverage divided by union-exon gene length. The score is the mean log2(TPM + 1) of the ten genes, each counted once. One sample per patient and sample type was kept (vial A first, then the deepest library). The ratio per type is 2 raised to the median paired difference in the score, and P values are from two-sided Wilcoxon signed-rank tests."
+  },
+  {
+   "heading": "Four published ATF4 and unfolded-protein-response gene sets put no carcinoma type at a 2-fold margin.",
+   "body": "Scored the same way in the same pairs, the MSigDB Hallmark unfolded protein response set (113 genes) [14] gave a median ratio across types of 1.30 and a maximum of 1.69, Reactome's genes activated by ATF4 in endoplasmic reticulum stress (27 genes) [15] 1.14 (maximum 1.80), Reactome's PERK set (32 genes) 1.17 (maximum 1.75), and the genes that fall after ATF4 knockdown in cancer cells (97 genes) [16] 1.01 (maximum 1.37) (Fig. 1D). Within the ten-gene score, *TRIB3* and *ASNS* were higher in tumors of all 15 types and *SLC7A11* in 14, whereas *ATF3*, an immediate-early gene that rises with tissue handling, was lower in tumors in 12 types and at least 2-fold lower in 10 (Fig. 2C). Without *ATF3*, 4 of 15 types reached 2-fold (endometrial cancer joined at 2.09) and the median ratio was 1.52.",
+   "limitations": "Broad gene sets include genes that ATF4 does not control, which dilutes any difference, so they test whether the result depends on the choice of genes and are not better scores. Removing *ATF3* raises the margin but leaves most types below 2-fold.",
+   "data": "MSigDB gene sets HALLMARK_UNFOLDED_PROTEIN_RESPONSE, REACTOME_ATF4_ACTIVATES_GENES_IN_RESPONSE_TO_ENDOPLASMIC_RETICULUM_STRESS, REACTOME_PERK_REGULATES_GENE_EXPRESSION, and IGARASHI_ATF4_TARGETS_DN; the same TCGA pairs",
+   "method": "Symbols were mapped to GENCODE v26 genes on primary chromosomes, protein-coding genes first, with current-name aliases; one symbol of the knockdown set had no match. Each set was scored as the mean log2(TPM + 1) of its genes and compared within pairs as above. Per-gene changes are medians of within-pair log2 fold changes."
+  },
+  {
+   "heading": "Normal tissue from other people, whether surgical or post-mortem with short ischemic time, gives the same small margin.",
+   "body": "If a field effect or surgical stress raised the score in adjacent tissue, normal tissue from other people should give larger margins, and post-mortem tissue with short ischemic time carries no surgical stress at all. Compared with tissue-matched surgical samples from the Human Protein Atlas [12], tumor medians were a median 1.12-fold higher across 19 types, with only colon and rectal cancer at 2-fold (2.42) and thyroid cancer at 0.37 of normal thyroid. GTEx tissue is collected after death [11]. The score rose with the time tissue waited before preservation (Spearman ρ up to 0.56, in suprapubic skin; above 0.3 in 15 of 47 tissue sites, though not in the brain), consistent with the known effects of death and cold ischemia on tissue transcriptomes [17]. In the quarter of GTEx samples with the shortest ischemic time in each matched tissue, the median ratio was 1.30 across 22 types, with colon and rectal cancer (2.88) and uterine carcinosarcoma (2.23) at 2-fold. The unpaired median of TCGA adjacent tissue gave 1.36, and all GTEx samples gave 1.23 (Fig. 1E).",
+   "limitations": "The Human Protein Atlas has 2 to 5 samples per tissue, the tissue matches are approximate (minor salivary gland for head and neck cancer), and these comparisons are between unpaired medians.",
+   "data": "Human Protein Atlas tissue RNA-seq (ERP003613) and GTEx v8 via recount3, with GTEx ischemic time",
+   "method": "Each tumor type was compared with a matched reference tissue. Human Protein Atlas runs were averaged per sample before taking tissue medians. The GTEx quarter holds the samples at or below the 25th percentile of ischemic time in each tissue. Correlations are Spearman coefficients within GTEx tissue sites of at least 50 samples, leaving out cultured fibroblasts and EBV-transformed lymphocytes, which carry the donor's ischemic time without having experienced it."
+  },
+  {
+   "heading": "The normal states that reach tumor-level scores are mostly cultured, stimulated, sorted, or fetal cells, and activated T cells reach the highest carcinoma median.",
+   "body": "We compared the median score of 85 normal states (26,211 samples) with the medians of 22 carcinoma types (8,121 tumors). The states were 51 GTEx tissues, 2 GTEx cell cultures, and 32 classes of samples from 73 public studies, mostly of cultured, stimulated, sorted, fetal, and diseased cells, with a few healthy reference sets such as Human Protein Atlas surgical tissues, which form one pooled state. Thirteen states reached the tumor median in at least half of the types. Eleven of them were intestinal crypt organoids, hepatocytes in long-term culture, cultured fibroblasts, activated T cells, senescent cells, sorted or cultured alveolar epithelial cells, parathyroid adenoma cells, EBV-transformed lymphocytes, cardiomyocytes derived from induced pluripotent stem cells, interferon-stimulated cells, and fetal lung with lung organoids (Fig. 2B). The only adult tissues were GTEx thyroid (12 of 22 types) and suprapubic skin (11 of 22), followed by lung (10 of 22). When scored tissue by tissue, five Human Protein Atlas surgical tissues also reach half the types, thyroid and brain (22 of 22), prostate (20), esophagus (16), and stomach (12), from 3 to 9 runs each. Activated T cells had a median score of 4.49 (408 samples), level with the highest carcinoma median of 4.47 (squamous lung cancer). ATF4 drives the metabolic program that CD4 T cells need to proliferate [18], so an ATF4-responsive promoter in a CAR T-cell product may respond to activation as well as to the tumor microenvironment. Mouse xenografts showed tumor-restricted CAR expression with such a promoter [2]. These data do not test the promoter in T cells.",
+   "limitations": "The cell states are grouped by study into classes a language model assigned from study descriptions, several are cultured or sorted by design, and none has a paired tumor from the same study, so they describe what a payload would meet in cell products and organoids more than in patients' tissues.",
+   "data": "GTEx v8 (19,214 samples) and 76 Sequence Read Archive studies (9,075 runs) via recount3; TCGA primary carcinomas",
+   "method": "Normal states are GTEx tissues with at least 5 samples and study classes with at least 3. The 76 public studies were chosen from keyword searches of study descriptions and assigned to classes by a large language model (Claude Opus 5.5, Anthropic), and the list with its classes is in the analysis files. The GTEx K562 samples, GTEx samples without a tissue label, cancer or immortalized lines found inside the public studies (Jurkat, A549, and an hTERT-immortalized line), and runs with fewer than 2 million input reads were removed (2,074 samples), which left runs from 73 of the 76 studies. GTEx EBV-transformed lymphocytes were kept as a cultured-cell state. A state reaches a tumor type when its median score is at least that type's median."
+  },
+  {
+   "heading": "At the protein level, lung cancers show larger margins than RNA and colon cancer a smaller one, and the input to a translational switch was not in the data.",
+   "body": "In tumor and normal-adjacent proteomes from six cancers [13], the mean of the 3 to 6 detected ATF4-target proteins was a median 2.4-fold higher in lung adenocarcinoma (101 pairs; 83% of tumors higher) and 4.6-fold higher in squamous lung cancer (99 pairs; 98%), compared with RNA ratios of 1.34 and 2.11 in TCGA. Proliferation proteins rose 5.4- and 15.5-fold in the same lung pairs, so part of the protein margin may reflect how far lung tumors differ from alveolar tissue in protein content overall. Endometrial cancer (1.5-fold, against 1.70 in RNA) was close to its RNA value, and ovarian cancer (no paired RNA) was 1.3-fold (10 pairs). Colon cancer was 1.1-fold (96 pairs), compared with 2.55 in RNA. Pancreatic cancer was 0.4-fold (67 pairs; 10% of tumors higher), in line with the normal pancreas's heavy reliance on the stress response [19]. Phosphorylation of eIF2α at serine 51, the input to a gate built from upstream open reading frames, was absent from the phosphosite tables of all six cohorts (Fig. 2D).",
+   "limitations": "This comparison is descriptive, with no threshold. It uses few proteins per cohort and mixes cohorts processed by different laboratories. Immunoblots have found more phosphorylated eIF2α in tumors than in matched normal tissue [7], so the margin at the switch itself remains open.",
+   "data": "CPTAC proteome and phosphosite tables for lung adenocarcinoma, lung squamous, endometrial, ovarian, colon, and pancreatic cancer (LinkedOmics)",
+   "method": "For each patient with tumor and normal columns, the tumor-minus-normal difference in log2 units was taken for each ATF4-target protein detected in both samples and averaged; ratios are 2 raised to the median difference. MKI67 and TOP2A were the proliferation proteins. The phosphosite tables were searched for every EIF2S1 site."
+  }
+ ],
+ "against": [
+  {
+   "heading": "A gate senses ATF4 protein or eIF2α phosphorylation, not target RNA, and in lung cancers the protein margins were well above the RNA margins.",
+   "body": "ATF4-target proteins were 2.4- and 4.6-fold above adjacent lung in lung adenocarcinoma and squamous lung cancer, compared with RNA ratios of 1.34 and 2.11, and immunoblots have found more phosphorylated eIF2α in tumors than in matched normal tissue [7]. The input to a translational gate was absent from every proteome cohort here, so the margin at the switch itself is unmeasured. Part of the lung protein gap may reflect how different lung tumors are from alveolar tissue, since proliferation proteins rose even more. In colon, the protein margin was smaller than the RNA margin. Even so, the margin a real gate sees could be larger than the RNA proxy, which would weaken the claim for some types."
+  },
+  {
+   "heading": "Bulk samples average stressed niches with the rest of the tumor, so local margins inside tumors could be much larger.",
+   "body": "A gate acts cell by cell, and hypoxic or starved regions may hold only part of a tumor. If ATF4 activity is concentrated there, a bulk ratio of 1.3-fold could hide pockets of strong activation beside unstressed tumor cells. A payload made in those pockets, especially one with bystander effects such as a secreted or killing protein, might still act on much of the tumor while normal tissue stays below threshold. None of these data resolve cells or regions, so they cannot show how large local margins are, and such margins could exceed the bulk ratio."
+  },
+  {
+   "heading": "The 2-fold benchmark assumes a gate whose output tracks its input, and working gates need not behave that way.",
+   "body": "A steep or thresholded switch can turn a small input difference into a large output difference, and an ATF4-responsive promoter has already confined a CAR to tumors in mouse xenografts [2]. Xenografts are not human tissue, but they show that the output margin depends on the circuit as well as the input. This does not change the measured input margin. It does mean that a thin input margin rules out simple graded gates rather than stress gating as a whole."
+  },
+  {
+   "heading": "The size of the margin depends on which target genes are scored, and one of them rises with tissue handling.",
+   "body": "*ATF3*, an immediate-early gene that rises with handling, was lower in tumors in 12 of 15 types, and dropping it raised the median ratio from 1.32 to 1.52 and brought endometrial cancer to 2.09. Broad published gene sets include genes not controlled by ATF4 and gave smaller margins. No gene set put most types at 2-fold, so the direction holds. However, 1.3-fold is one estimate among several, and a score built from the genes that best track ATF4 activity could give a modestly larger margin."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Measure gate output in paired slices",
+    "plan": "Take paired slices of fresh tumor and adjacent normal tissue from colorectal, squamous lung, kidney, and breast resections with matched time to processing. Deliver a reporter messenger RNA carrying the ATF4 5′ leader with a cap-dependent control, and a reporter driven by an ATF4-responsive promoter, and measure eIF2α phosphorylation at serine 51 in the same slices by targeted mass spectrometry.",
+    "outcomes": "A median tumor-to-normal reporter ratio below 2 in at least three of the four types, with kidney and breast near 1, would show that the thin margin holds at the switch. Ratios of 4 or more in most patients across three types, including kidney or breast, would show the switch amplifies a small RNA difference. A large phosphorylation excess alone would point to translational gates."
+   },
+   {
+    "title": "Measure the gate in living animals",
+    "plan": "Deliver the same reporter messenger RNAs by lipid nanoparticle to mice carrying patient-derived colon, squamous lung, kidney, and breast tumors, alongside a constitutive control reporter, and measure normalized reporter output in tumor against liver, lung, kidney, and spleen, with tumor hypoxia mapped in the same sections.",
+    "outcomes": "Tumor-to-organ ratios near the RNA margin would show that the thin margin holds for a delivered payload in a living animal. Larger ratios in colon and lung tumors only would confine stress gating to those types. Large ratios in every type would show that tumors drive the switch harder than bulk RNA implies."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Could a steeper gate recover selectivity from a 1.3-fold input?",
+   "a": "In part. A gate whose output rises as the fourth power of its input near threshold would turn the median 1.3-fold input into about 3-fold more payload (Fig. 1A), but the same steepness amplifies variation between patients. In 39.5% of the 683 pairs the normal tissue scored at or above the tumor. A steep gate would need its threshold set for each tumor type, and these per-type margins give a first estimate of where."
+  },
+  {
+   "q": "Do hypoxic or starved niches inside tumors give more room than bulk tissue shows?",
+   "a": "ATF4 and CHOP were found in hypoxic areas of human tumor biopsies [20], and bulk RNA dilutes such regions. Scoring single-cell or spatial tumor data with the same ten genes would show how much stronger the response is in those niches and what share of tumor cells they hold, which would set an upper limit on what a stress gate could reach."
+  },
+  {
+   "q": "Should ATF4-gated cell products be tested during activation?",
+   "a": "Activated T cells scored level with the highest carcinoma median here, and in a reporter mouse the eIF2α-ATF4 pathway switched on in a tissue-specific pattern under amino acid deficiency or endoplasmic reticulum stress and in fibrotic liver [21]. Measuring the gated CAR during CD3 and CD28 stimulation in full medium, and in stressed normal organs such as pancreas and liver, would show whether the gate tracks the tumor or the cell's own state."
+  }
+ ],
+ "prior_art": "Lai et al. found ATF4 signaling scores significantly higher in tumor than in normal tissue in multiple TCGA tumor types, naming nine, and lower in prostate cancer [8]. Yang et al. found unfolded-protein-response scores higher in 9 of 14 tumor types than in matched adjacent tissue and in 22 of 28 against TCGA and GTEx normal tissue [9]. The direction of the difference is therefore published. Stress-gated payloads are a known strategy, including an ATF4-responsive CAR promoter that restricted expression to tumors in mouse xenografts [2] and was induced inside xenograft tumors in CAR-NK-92 cells [3], amino acid response elements [4], the GRP78 promoter [5], and upstream open reading frames proposed for messenger RNA [6]. We add the size of the margin against the same patients' normal tissue (a median 1.3-fold, and at least 2-fold in 3 of 15 types), its stability across gene sets and normal references, the cultured and activated cell states that reach tumor levels, and what this means for gates that rely on ATF4 alone.",
+ "data": [
+  {
+   "name": "recount3 gene sums for TCGA, GTEx v8, and Sequence Read Archive studies",
+   "detail": "Base-pair coverage per gene (GENCODE v26) and sample metadata for 22 TCGA carcinoma projects (8,121 primary tumors, 728 adjacent normal samples), 19,214 GTEx samples (with ischemic time where recorded), and 9,075 runs from 76 public studies, including Human Protein Atlas surgical tissue (ERP003613).",
+   "links": [
+    {
+     "label": "rna.recount.bio",
+     "url": "https://rna.recount.bio/"
+    }
+   ]
+  },
+  {
+   "name": "MSigDB gene sets",
+   "detail": "Hallmark unfolded protein response, two Reactome ATF4 and PERK sets, and genes that fall after ATF4 knockdown.",
+   "links": [
+    {
+     "label": "gsea-msigdb.org",
+     "url": "https://www.gsea-msigdb.org/gsea/msigdb/"
+    }
+   ]
+  },
+  {
+   "name": "CPTAC proteomes (LinkedOmics)",
+   "detail": "Tumor and normal-adjacent proteome and phosphosite tables for six cancers.",
+   "links": [
+    {
+     "label": "linkedomics.org",
+     "url": "https://www.linkedomics.org/"
+    }
+   ]
+  }
+ ],
+ "sketch": "sketches/stress-gate-margin.svg",
+ "references": [
+  {
+   "n": 1,
+   "text": "Vattem and Wek 2004, Proceedings of the National Academy of Sciences of the USA. “Reinitiation involving upstream ORFs regulates ATF4 mRNA translation in mammalian cells.”",
+   "url": "https://doi.org/10.1073/pnas.0400541101"
+  },
+  {
+   "n": 2,
+   "text": "Manchon et al. 2025, Cellular & Molecular Immunology. “Harnessing nutrient scarcity for enhanced CAR-T-cell potency and safety in solid tumors.”",
+   "url": "https://doi.org/10.1038/s41423-025-01290-x"
+  },
+  {
+   "n": 3,
+   "text": "Manchon et al. 2026, Frontiers in Immunology. “Tunable CAR-NK-92 activity in the tumor microenvironment via a dual ATF4-responsive circuit.”",
+   "url": "https://doi.org/10.3389/fimmu.2026.1792164"
+  },
+  {
+   "n": 4,
+   "text": "Chaveroux et al. 2016, Nature Biotechnology. “Regulating the expression of therapeutic transgenes by controlled intake of dietary essential amino acids.”",
+   "url": "https://doi.org/10.1038/nbt.3582"
+  },
+  {
+   "n": 5,
+   "text": "Dong et al. 2004, Human Gene Therapy. “Spontaneous and controllable activation of suicide gene expression driven by the stress-inducible grp78 promoter resulting in eradication of sizable human tumors.”",
+   "url": "https://doi.org/10.1089/104303404323142006"
+  },
+  {
+   "n": 6,
+   "text": "Trepkowska-Mejer 2026, International Journal of Molecular Sciences. “Enhancement of therapeutic mRNA translation in cellular stress conditions.”",
+   "url": "https://doi.org/10.3390/ijms27114663"
+  },
+  {
+   "n": 7,
+   "text": "Ye et al. 2010, EMBO Journal. “The GCN2-ATF4 pathway is critical for tumour cell survival and proliferation in response to nutrient deprivation.”",
+   "url": "https://doi.org/10.1038/emboj.2010.81"
+  },
+  {
+   "n": 8,
+   "text": "Lai et al. 2024, Genes & Diseases. “Integrated analyses reveal the prognostic and immunotherapeutic value of endoplasmic reticulum stress-related genes in cancer.”",
+   "url": "https://doi.org/10.1016/j.gendis.2023.101187"
+  },
+  {
+   "n": 9,
+   "text": "Yang et al. 2026, iMetaOmics. “Comprehensive assessment of unfolded protein response and its association with tumor progression in pan-cancer.”",
+   "url": "https://doi.org/10.1002/imo2.70084"
+  },
+  {
+   "n": 10,
+   "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+   "url": "https://doi.org/10.1186/s13059-021-02533-6"
+  },
+  {
+   "n": 11,
+   "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+   "url": "https://doi.org/10.1126/science.aaz1776"
+  },
+  {
+   "n": 12,
+   "text": "Fagerberg et al. 2014, Molecular & Cellular Proteomics. “Analysis of the human tissue-specific expression by genome-wide integration of transcriptomics and antibody-based proteomics.”",
+   "url": "https://doi.org/10.1074/mcp.M113.035600"
+  },
+  {
+   "n": 13,
+   "text": "Vasaikar et al. 2018, Nucleic Acids Research. “LinkedOmics: analyzing multi-omics data within and across 32 cancer types.”",
+   "url": "https://doi.org/10.1093/nar/gkx1090"
+  },
+  {
+   "n": 14,
+   "text": "Liberzon et al. 2015, Cell Systems. “The Molecular Signatures Database (MSigDB) hallmark gene set collection.”",
+   "url": "https://doi.org/10.1016/j.cels.2015.12.004"
+  },
+  {
+   "n": 15,
+   "text": "Milacic et al. 2024, Nucleic Acids Research. “The Reactome Pathway Knowledgebase 2024.”",
+   "url": "https://doi.org/10.1093/nar/gkad1025"
+  },
+  {
+   "n": 16,
+   "text": "Igarashi et al. 2007, Oncogene. “Clock and ATF4 transcription system regulates drug resistance in human cancer cell lines.”",
+   "url": "https://doi.org/10.1038/sj.onc.1210289"
+  },
+  {
+   "n": 17,
+   "text": "Ferreira et al. 2018, Nature Communications. “The effects of death and post-mortem cold ischemia on human tissue transcriptomes.”",
+   "url": "https://doi.org/10.1038/s41467-017-02772-x"
+  },
+  {
+   "n": 18,
+   "text": "Yang et al. 2018, Cell Reports. “ATF4 regulates CD4+ T cell immune responses through metabolic reprogramming.”",
+   "url": "https://doi.org/10.1016/j.celrep.2018.04.032"
+  },
+  {
+   "n": 19,
+   "text": "Malnassy et al. 2024, Gastroenterology. “The integrated stress response in pancreatic development, tissue homeostasis, and cancer.”",
+   "url": "https://doi.org/10.1053/j.gastro.2024.05.009"
+  },
+  {
+   "n": 20,
+   "text": "Bi et al. 2005, EMBO Journal. “ER stress-regulated translation increases tolerance to extreme hypoxia and promotes tumor growth.”",
+   "url": "https://doi.org/10.1038/sj.emboj.7600777"
+  },
+  {
+   "n": 21,
+   "text": "Chaveroux et al. 2015, Science Signaling. “In vivo imaging of the spatiotemporal activity of the eIF2α-ATF4 signaling pathway: insights into stress and related disorders.”",
+   "url": "https://doi.org/10.1126/scisignal.aaa0549"
+  }
+ ]
+}

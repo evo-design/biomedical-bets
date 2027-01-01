@@ -1,0 +1,19 @@
+number	field	source	note
+109	summary; prior_art	[3]	Cruz et al. 2023 (Respiratory Research) abstract: "in 109 IPF patients from the Lung Tissue Research Consortium (LTRC)"
+47	summary; prior_art	[3]	Cruz et al. 2023 Results: "C#2 included 51 patients (47%) with an overall lower expression of GSVA immune signatures"
+8	summary; card; evidence[2].body; evidence[2].method	parameter	eight genes in the capillary, fibroblast/matrix and random modules (common.py MODULES; 01_score.py random sets of 8); also numbers.json decomp.n_share_half_to_all = 8
+-2	summary; figures[0].caption; figures[1].caption; evidence[0].body; evidence[0].method; evidence[1].body; evidence[3].body; evidence[4].body	parameter	NK-low threshold, module z below -2 (common.py NK_LOW)
+0.1	evidence[0].method	parameter	SD floor for per-gene z (common.py SD_FLOOR)
+500	summary; figures[0].caption; figures[1].caption; evidence[2].body; evidence[4].method; data[2]	parameter	random gene sets per stratum (common.py N_RANDOM) and minimum cells per donor in the single-cell data (03_singlecell.py MIN_CELLS)
+2.5	figures[0].caption	parameter	lower percentile of the random-set interval (02_tests.py)
+97.5	figures[0].caption; evidence[2].body	parameter	upper percentile of the random-set interval (02_tests.py)
+95	figures[0].caption; evidence[0].body; evidence[3].body	parameter	confidence level of intervals
+200	evidence[2].method	parameter	planted-signal draws per stratum (02_tests.py N_PLANT)
+-1.4	evidence[2].method	parameter	planted unadjusted IPF shift in control SD (02_tests.py)
+0.5	evidence[4].method	parameter	pseudocount added to numerator and denominator of single-cell ratios (03_singlecell.py PSEUDO)
+10	figures[1].caption; evidence[4].body; evidence[3].limitations	parameter	capillary-cell threshold for "fewer than 10" (03_singlecell.py n_lt10); also minimum controls for a primary cohort
+20	terms.experiment	parameter	proposed IPF lungs in the decisive experiment
+10	terms.experiment	parameter	proposed HP and donor lungs in the decisive experiment
+1	summary; figures; evidence	identifier	Figure 1 and alveolar type 1 (AT1)
+2	summary; figures	identifier	Figure 2
+8	summary; prior_art	identifier	CD8 (T-cell marker)

@@ -1,0 +1,244 @@
+{
+  "slug": "erk2-mek-proxy",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Biomarkers",
+  "topics": [
+    "Genetic dependencies",
+    "MAPK signaling",
+    "Biomarkers"
+  ],
+  "title": "ERK2 dependency may predict MEK-inhibitor sensitivity only as a proxy for upstream pathway dependence",
+  "short": "ERK2 as a pathway proxy",
+  "card": "ERK2 dependence may predict MEK-inhibitor response only by mirroring upstream pathway dependence. In cancer cell lines it cut prediction error by 5.35% alone and 0.31% once five upstream dependencies were known.",
+  "significance": "A cancer cell's need for the kinase ERK2 may add little to predicting its response to MEK inhibitors beyond what its need for the genes above ERK2 shows. These drugs are approved for cancers driven by the RAS–RAF–MEK–ERK pathway. In gene-knockout screens of several hundred cancer cell lines, those that needed ERK2 responded better than their mutations and pathway activity predicted. But this extra value nearly vanished once dependence on KRAS, BRAF, MEK1, MEK2, and SHOC2 was known, even for drugs that block ERK itself. The reverse also held, so ERK2 dependence may be as good a guide to response as the upstream genes, but measuring both adds little. The preference for ERK2 over its relative ERK1 changes with how the screens are processed, so it weakly supports ERK2-selective drugs.",
+  "summary": "We propose that a cancer cell line's dependence on ERK2, the kinase encoded by *MAPK1*, predicts its sensitivity to MEK inhibitors only as a readout of its dependence on the RAS–RAF–MEK pathway above ERK2. If so, measuring ERK2 dependence adds little once the upstream dependencies are known. MEK inhibitors block the kinases MEK1 and MEK2, which activate ERK1 and ERK2 (Fig. 1A), and they are approved for several cancers driven by this pathway. Drug and CRISPR screens of cancer cell lines have linked *MAPK1* dependence to sensitivity to MAPK-pathway inhibitors [1][2]. Melanoma lines with *BRAF* mutations depend on ERK2 but not on ERK1, a difference that follows ERK2's higher expression [3]. To our knowledge, no one had tested whether ERK2 dependence predicts drug response beyond the genes upstream of it.\n\nIn the CRISPR screens of the Cancer Dependency Map (DepMap) [4], matched to the drug screens of the Genomics of Drug Sensitivity in Cancer (GDSC) project [5], the knockout effect of *MAPK1* tracked sensitivity to four MEK inhibitors within tissue lineages more closely than that of any other of 17,097 genes. *SHOC2*, *RAF1*, and *BRAF*, which act upstream in the same pathway, ranked second, fifth, and seventh, whereas *MAPK3*, which encodes ERK1, ranked 15,872 (Fig. 1B). We then predicted drug response for each lineage from models trained on the other lineages. Adding ERK2 dependence to a model of pathway activity, proliferation, ERK transcripts, and *RAS* and *BRAF* hotspot mutations lowered the prediction error by 5.35%, and adding ERK1 dependence raised it by 0.70%. Once dependence on *KRAS*, *BRAF*, *MAP2K1*, *MAP2K2*, and *SHOC2* was in the model, ERK2 lowered the error by only 0.31% (Fig. 1D). The overlap ran both ways. ERK2 alone did about as well as the five together (6.05%) and no better than single dependencies on *BRAF* (5.37%) or *RAF1* (7.68%). The five added only 1.04% after ERK2. ERK2 dependence is therefore about as informative as the upstream dependencies and largely redundant with them. Even for three drugs that inhibit ERK itself, ERK2 dependence lowered the error by 4.07% alone and by 0.11% after the five (Fig. 1E).\n\nThe preference for ERK2 over ERK1 is also less secure than it looks. After adjustment for lineage, pathway activity, and mutations, ERK2 dependence tracked MEK-inhibitor sensitivity more closely than ERK1 dependence did (a difference of 0.151 in standardized regression coefficients), and RNA interference (RNAi) screens [6] agreed. With the Sanger Project Score's own scores for its CRISPR screens [7], the same difference was 0.040 (95% CI −0.123 to 0.202), compared with 0.178 for DepMap scores of the same 217 lines (Fig. 2A). DepMap's scores for these lines reprocess the same Sanger screens, combined for most lines with Broad screens, so the size of the asymmetry depends on how the screens are combined and processed. ERK1 knockout scores varied less than ERK2 scores across lines and agreed poorly with RNAi (Fig. 2B–D), so part of the asymmetry may reflect measurement error. All of these data come from cultured cell lines whose drug screens overlap, and the comparison with the five upstream genes is exploratory. If the hypothesis is right, a functional assay of ERK2 dependence, for example in patient-derived models, would guide MEK-inhibitor treatment about as well as assays of the upstream genes, though adding one to the other would gain little. The difference between ERK1 and ERK2 in cell-line screens would also be weak support for drugs that inhibit ERK2 selectively. The most direct test is a new panel of models with matched, validated knockouts of all seven genes and measured MEK-inhibitor response.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of the RAS–RAF–MEK–ERK pathway; a ranked curve of 17,097 genes with MAPK1 first and SHOC2, RAF1, and BRAF close behind and MAPK3 near the bottom; the ERK2 coefficient shrinking as upstream dependencies are added; held-out prediction gains for ERK2, ERK1, and each upstream dependency; and control gains for ERK inhibitors, cytotoxic drugs, and shuffled ERK2 values.",
+      "caption": "ERK2 dependence predicts MEK-inhibitor sensitivity, but adds little once upstream pathway dependencies are known. (A) MEK inhibitors block MEK1 and MEK2, which activate ERK1 and ERK2; the upstream genes tested are shaded violet. (B) Partial Spearman correlation, within lineages, between each gene's CRISPR knockout effect (sign reversed, so that higher means more dependent) and mean sensitivity to four MEK inhibitors in GDSC2, for 17,097 genes in 553 lines, against rank. (C) Standardized coefficient for ERK2 dependence (95% CI, HC3) in the adjusted rank regression (base model: lineage, sensitivity to other drugs, pathway activity, proliferation, *MAPK1* and *MAPK3* RNA, hotspot mutations, and ERK1 dependence), with each upstream dependency added alone or all five added (*KRAS*, *BRAF*, *MAP2K1*, *MAP2K2*, and *SHOC2*); filled, GDSC2 (492 lines); open, GDSC1 (484 lines); dashed line, GDSC2 base estimate. (D) Percent lower prediction error for held-out lineages when each dependency is added to a base model of pathway activity, proliferation, ERK transcripts, and hotspot mutations, or when ERK2 is added after the five and the five after ERK2; bars are lineage-bootstrap 95% intervals (GDSC2, 482 lines; GDSC1, 439 lines; 22 lineages each). (E) The same gain for ERK2 in GDSC2 for MEK inhibitors, three ERK inhibitors, and three cytotoxic drugs, alone and after the five; gray bar, central 95% of 1,000 within-lineage shuffles of ERK2 dependence, with the median. These analyses, including the choice of upstream genes, covariates, and control drug panels, are exploratory.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: ERK2-minus-ERK1 coefficient differences that are positive with DepMap CRISPR and RNAi scores but near zero with Sanger Project Score scores; scatter plots of CRISPR against RNAi scores showing clear agreement for MAPK1 and a narrow, uncorrelated cloud for MAPK3; and bars of cross-method correlations, lower for MAPK3.",
+      "caption": "The ERK2-over-ERK1 difference depends on how CRISPR screens are processed, and ERK1 knockout scores agree poorly across methods. (A) Difference between the standardized coefficients for ERK2 and ERK1 dependence (95% CI, HC3) for MEK-inhibitor sensitivity; filled, GDSC2; open, GDSC1; black, DepMap scores; violet, Project Score's own scores. Rows: DepMap Chronos with full adjustment (492 lines in GDSC2), with the five upstream dependencies added, without skin and *BRAF*-hotspot lines, with DEMETER2 RNAi scores in place of CRISPR, and with Chronos restricted to the 217 lines that have Project Score data; then the Sanger Project Score's own scores with full adjustment (the same 217 lines) and with lineage and other-drug sensitivity only (light adjustment, 285 lines). (B, C) Chronos CRISPR against DEMETER2 RNAi scores for *MAPK1* (B) and *MAPK3* (C) in 534 lines, one per donor; more negative means more dependent. (D) Spearman correlation of Chronos with RNAi (534 lines) and with Project Score (308 lines) for each gene. All comparisons are exploratory.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Among 17,097 genes, the *MAPK1* knockout tracks MEK-inhibitor sensitivity most closely, with upstream pathway genes close behind.",
+      "body": "For 553 cell lines with DepMap CRISPR and GDSC2 drug data, we averaged the percentile sensitivity to four MEK inhibitors (trametinib, refametinib, selumetinib, and PD0325901) and correlated it, within lineages, with the knockout effect of every gene. *MAPK1* came first (partial Spearman correlation 0.237) and *SHOC2* second (0.235). *RAF1* (0.214) and *BRAF* (0.200) ranked fifth and seventh, *KRAS* ranked 695 (0.092) and *MAP2K1* 1,037 (0.081), and *MAPK3* ranked 15,872 (−0.077). In a rank regression that also adjusted for sensitivity to all other drugs in the screen, a 10-gene transcriptional score of MAPK pathway activity [8], proliferation transcripts, *MAPK1* and *MAPK3* expression, and *KRAS*, *NRAS*, *HRAS*, and *BRAF* hotspot mutations, the standardized coefficient was 0.134 for ERK2 dependence and −0.017 for ERK1 dependence, a difference of 0.151 (95% CI 0.053 to 0.248; 492 lines, 22 lineages). In GDSC1 the difference was 0.190 (0.084 to 0.295; 484 lines), and without skin lines and *BRAF*-hotspot lines it was 0.167 (0.065 to 0.268; 449 lines). The link between *MAPK1* dependence and sensitivity to MAPK-pathway inhibitors is published [1][2]. The ranking places ERK2 within a cluster of RAF-pathway dependencies.",
+      "limitations": "The GDSC1 and GDSC2 screens share most of their lines, so agreement between them is not independent replication. The genome-wide ranking adjusts for lineage only. The analysis is exploratory, including the choice of drugs, covariates, and ERK2 itself.",
+      "data": "DepMap 24Q4 CRISPR gene effects (Chronos), expression, hotspot mutations, and model annotations; GDSC1 and GDSC2 release 8.5",
+      "method": "Non-engineered cancer models, one per donor, in lineages with at least 3 donors. The 49 donors of the Tahoe-100M perturbation dataset [9], in which the question was first explored, were set aside (including them gave a difference of 0.143 in 530 lines). Sensitivity is the mean percentile of negative area under the dose–response curve over the MEK inhibitors tested (at least two). Regressions used ranked, standardized variables, lineage indicators, and HC3 standard errors; the genome-wide ranking correlates lineage-residualized ranks."
+    },
+    {
+      "heading": "ERK2 dependence improves prediction for held-out lineages by about 5%, but by 0.31% once five upstream dependencies are known.",
+      "body": "We predicted each line's mean response to the four MEK inhibitors from ridge regressions trained on all other lineages, holding out one lineage at a time (482 lines, 22 lineages in GDSC2). The base model held proliferation transcripts, pathway activity, *MAPK1* and *MAPK3* expression, and the four hotspot mutations. Adding ERK2 dependence lowered the prediction error by 5.35% (lineage-bootstrap interval 3.31 to 7.26), and adding ERK1 dependence raised it by 0.70% (0.13 to 1.10). The five upstream dependencies together lowered it by 6.05%, after which ERK2 added 0.31% (−0.46 to 1.43). In GDSC1 (439 lines), ERK2 lowered the error by 4.66%, ERK1 raised it by 0.39%, the five lowered it by 7.42%, and ERK2 after the five raised it by 0.50%. Among single dependencies, *BRAF* (5.37%) and *RAF1* (7.68%) matched or exceeded ERK2, *SHOC2* gave 3.21%, and *KRAS*, *MAP2K1*, and *MAP2K2* gave 1.28% or less.\n\nThe regression gives the same result (Fig. 1C). With the five dependencies added, the ERK2 coefficient fell from 0.134 to 0.073 (−0.001 to 0.146), 46% lower. Added one at a time, *SHOC2*, *RAF1*, and *BRAF* lowered it most (to 0.088, 0.099, and 0.103), while *KRAS*, *MAP2K1*, and *MAP2K2* barely changed it. The ERK2-minus-ERK1 difference fell to 0.089 (−0.013 to 0.192) in GDSC2 and to 0.112 (0.001 to 0.224) in GDSC1, so ERK2 adds little, though perhaps not nothing.",
+      "limitations": "The comparison with the five upstream genes is exploratory. Bootstrap intervals resample lineages with the fitted models held fixed, so they omit selection uncertainty. The redundancy runs both ways (the five added 1.04% after ERK2, interval −3.55 to 3.38), so the data show shared information and cannot say which gene is upstream in a causal sense.",
+      "data": "DepMap 24Q4 CRISPR gene effects, expression, and hotspot mutations; GDSC1 and GDSC2 release 8.5",
+      "method": "Ridge regression with penalty 3, features standardized and the outcome centered within each training fold. The outcome is the mean negative area under the curve over trametinib, refametinib, selumetinib, and PD0325901, for lines with all four. The gain is the percent drop in root mean squared error of the held-out predictions; intervals are the central 95% of 2,000 bootstrap resamples of whole lineages."
+    },
+    {
+      "heading": "Controls behave as expected, and ERK2 adds almost nothing beyond the upstream dependencies even for drugs that inhibit ERK.",
+      "body": "Shuffling ERK2 dependence among lines of the same lineage 1,000 times gave a median gain of 0.49% (central 95% range −0.48 to 1.93); no shuffle reached 5.35%, the largest being 2.82%. Most of the gain therefore comes from differences between lines within lineages. For three cytotoxic drugs (paclitaxel, gemcitabine, and epirubicin; 488 lines), ERK2 dependence raised the prediction error by 0.18% (0.08 to 0.30). For three inhibitors of ERK itself (SCH772984, ulixertinib, and VX-11e; 483 lines), ERK2 dependence lowered it by 4.07% (2.15 to 5.62) alone and by 0.11% (−0.81 to 1.28) after the five upstream dependencies. ERK2 dependence thus marks pathway-dependent lines whether the drug acts on MEK or on ERK, and in either case adds almost nothing to the upstream dependencies.",
+      "limitations": "The comparison with the two control drug panels is exploratory. The ERK inhibitors block both ERK1 and ERK2, so they do not test isoform selectivity.",
+      "data": "GDSC2 release 8.5 fitted dose–response; DepMap 24Q4 as above",
+      "method": "Same hold-out design and base model as for the MEK panel, with the outcome replaced by the mean negative area under the curve of each control panel (lines with all three drugs). Shuffles permuted ERK2 dependence within lineages with a fixed seed."
+    },
+    {
+      "heading": "The ERK2-over-ERK1 difference shrinks from 0.178 to 0.040 with the Sanger Project Score's own CRISPR scores.",
+      "body": "The Sanger Project Score screened its cell lines with the KY guide library and corrected the results with CRISPRcleanR [7]. DepMap's Chronos scores for the 217 lines compared here reprocess those Sanger screens, combined with Broad screens of the Avana library for 168 lines. The other 49 rest on the Sanger screens alone. With Project Score values in place of DepMap's, the fully adjusted ERK2-minus-ERK1 difference for GDSC2 was 0.040 (−0.123 to 0.202; 217 lines, 13 lineages), compared with 0.178 (0.026 to 0.330) for DepMap scores of the same lines. For GDSC1 the values were 0.067 and 0.169. With adjustment for lineage and other-drug sensitivity only, Project Score gave 0.180 (0.024 to 0.336; 285 lines, more than the 217 with all covariates), so the asymmetry appears with light adjustment but not with full adjustment. DEMETER2 RNAi scores gave 0.129 (0.023 to 0.235; 401 lines) in GDSC2 (Fig. 2A).",
+      "limitations": "The Project Score comparison has fewer lines, and its interval includes the DepMap estimate, so it leaves the asymmetry uncertain without showing it to be absent. Because both datasets rest partly on the same raw screens, the comparison tests processing and library mix more than independent biology.",
+      "data": "Sanger Project Score corrected log fold changes (Behan et al. 2019); DEMETER2 combined RNAi scores (McFarland et al. 2018); DepMap 24Q4; GDSC 8.5",
+      "method": "The regression of the first evidence item, with Project Score or DEMETER2 scores for *MAPK1* and *MAPK3* in place of Chronos. Project Score screens were matched to DepMap models by cell-line name, RNAi lines by CCLE name; ambiguous names were dropped."
+    },
+    {
+      "heading": "ERK1 knockout scores vary little across lines and agree poorly with other methods.",
+      "body": "Across 1,126 DepMap lines, one per donor, the standard deviation of the Chronos effect was 0.297 for *MAPK1* and 0.133 for *MAPK3*. Chronos and DEMETER2 RNAi scores agreed for *MAPK1* (Spearman 0.445; 534 lines) but barely for *MAPK3* (0.108), and Chronos and Project Score agreed at 0.701 for *MAPK1* and 0.482 for *MAPK3* (308 lines; Fig. 2B–D). ERK1 and ERK2 have indistinguishable kinase activity in vitro, and their contributions to growth follow their expression levels [10]. ERK1 can rescue ERK2 loss in melanoma cells [3], and in *KRAS*-mutant pancreatic cancer the two share near-identical signaling outputs [11]. A weak ERK1 knockout effect may therefore reflect lower dosage as much as a different function, and a contrast built on it inherits its noise.",
+      "limitations": "Low variation of ERK1 scores could reflect a narrow biological range rather than measurement error, and these data cannot separate the two.",
+      "data": "DepMap 24Q4 CRISPR gene effects; DEMETER2 combined RNAi scores; Sanger Project Score",
+      "method": "Eligible lines as in the first evidence item but with no minimum lineage size, Tahoe-100M lines included, one model per donor among lines with both measurements; Spearman correlations of the raw scores."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The overlap is symmetric, so the data cannot say whether ERK2 dependence mirrors the upstream genes or the reverse.",
+      "body": "ERK2 added 0.31% after the five upstream dependencies, but the five added only 1.04% after ERK2, and ERK2 alone did about as well as all five together. The data show only shared information. ERK2 is called the proxy because of its place in the pathway, not because of these numbers. The upstream dependencies could equally be read as proxies for how much a line needs ERK output. This symmetry does not weaken the practical conclusion that measuring both adds little, but it does weaken the framing."
+    },
+    {
+      "heading": "ERK2 may still add a little beyond the upstream genes, and the intervals understate uncertainty.",
+      "body": "After the five dependencies, the ERK2 coefficient fell to 0.073 with an interval from −0.001 to 0.146, and in GDSC1 the ERK2-minus-ERK1 difference stayed just above zero (0.112, 0.001 to 0.224). The hold-out gain interval reaches 1.43%. The bootstrap holds the fitted models fixed and so omits selection uncertainty. A small independent contribution from ERK2 cannot be excluded, so the result supports “adds little” rather than “adds nothing.”"
+    },
+    {
+      "heading": "The analyses are exploratory, including the choice of the five upstream genes, the drugs, and the control panels.",
+      "body": "Because the comparison set was drawn from dependencies that ranked near *MAPK1*, the analysis favors finding redundancy. GDSC1 and GDSC2 share most of their lines, so their agreement is not replication, and other drug screens were not tested. All data come from cultured cell lines, where dependency and drug response are measured under the same growth conditions. Prediction gains of a few percent may not carry over to patient-derived models or to patients."
+    },
+    {
+      "heading": "The weak ERK1 signal may be real biology, so the ERK2 preference could be sounder than the reprocessing suggests.",
+      "body": "The adjusted ERK2-over-ERK1 difference shrank to 0.040 with Project Score values, but that interval includes the DepMap estimate, and RNAi screens gave 0.129 (0.023 to 0.235). Melanoma lines with *BRAF* mutations depend on ERK2 over ERK1 [3]. Low variation of ERK1 knockout scores could reflect a narrow biological range rather than noise. The data leave the asymmetry uncertain without showing it to be absent, so they neither support nor rule out ERK2-selective drugs."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Build a new panel with matched knockouts",
+        "plan": "Take 30 to 50 cancer models outside DepMap and GDSC, such as new patient-derived lines or organoids from MAPK-driven tumors, and measure their response to two or more MEK inhibitors. Knock out *MAPK1*, *MAPK3*, *KRAS*, *BRAF*, *MAP2K1*, *MAP2K2*, and *SHOC2* with matched, validated guides so that ERK1 and ERK2 are measured with equal precision, and repeat the held-out prediction.",
+        "outcomes": "ERK2 dependence that predicts response on its own but lowers the error by less than 1% after the five upstream dependencies, with an interval that includes zero, would confirm it as a proxy. A gain of 2% or more with an interval excluding zero would give ERK2 information of its own. Measuring ERK1 and ERK2 with equal precision would also show whether the isoform asymmetry holds."
+      },
+      {
+        "title": "Relate dependencies to patient response",
+        "plan": "In patient-derived models from tumors of patients who then receive a MEK inhibitor, measure ERK2 and upstream dependencies by knockout before outcomes are known, and relate each, alone and together, to the patients' responses, with prediction models and thresholds fixed in advance.",
+        "outcomes": "If ERK2 dependence tracks patient response about as well as the upstream dependencies and adds little to them, a single functional assay could guide treatment. If neither tracks response, the cell-line link would not carry over to patients. A clear ERK2 gain in patients would point to a role of its own that cell lines missed."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "What do these data mean for ERK2-selective inhibitors?",
+      "a": "Crowe and colleagues suggested that selective ERK2 inhibition might spare the toxicity of blocking both ERK kinases [3]. The present data do not address toxicity. They show that cell-line evidence for an ERK2-over-ERK1 difference in drug response depends on how CRISPR screens are processed and that ERK1 knockout is measured poorly. A fair test would therefore compare selective and dual inhibitors at matched pathway suppression."
+    },
+    {
+      "q": "Which readout of pathway dependence predicts response best?",
+      "a": "Single dependencies on *RAF1* (7.68%) and *BRAF* (5.37%) did as well as ERK2, and the five upstream genes together gave 6.05%, with wide and overlapping intervals. The base model already included a transcriptional score of pathway activity [8], so knockout dependencies add information beyond that score, but these data cannot rank the individual genes reliably. Transcripts that fall when the pathway is blocked, such as *DUSP6*, answer a different question, since they fall even in insensitive cell lines [12]. They can show that a drug has reached its target, the use that [a separate bet on this site](https://bets.evodesign.org/bets/cfb-ras-inhibitors/) proposes for complement factor B RNA."
+    },
+    {
+      "q": "Does the result hold in other drug screens and newer lines?",
+      "a": "The analysis used the two GDSC screens, which share most of their lines. Repeating it in the PRISM and CTRP drug screens and in lines added to DepMap after the 24Q4 release would test it on partly new data, although those lines are screened with the same CRISPR pipeline."
+    }
+  ],
+  "prior_art": "Sinkala and colleagues reported that CRISPR dependence on *MAPK1* goes with greater sensitivity to 48% of MAPK-pathway inhibitors across cell lines [1], and the DepLink resource clusters MEK inhibitors with *BRAF*, *MAPK1*, and *MAP2K1* knockouts [2]. Crowe and colleagues showed that *BRAF*-mutant melanoma lines depend on ERK2 but not ERK1, a difference that follows expression [3]. Other published work, outside this hypothesis, found that the MEK inhibitor trametinib suppresses *DUSP6* and other feedback transcripts even in insensitive cell lines [12] and that falls in *DUSP6* in patients' tumors did not track response to binimetinib [13]. We add the conditional result. Across lineages, ERK2 dependence and the upstream dependencies carry largely the same information, so ERK2 adds almost nothing to MEK- or ERK-inhibitor prediction once they are known. We also show that the adjusted ERK2-over-ERK1 difference depends on how the CRISPR screens are processed.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos CRISPR gene effects for 1,162 eligible lines, protein-coding expression, hotspot mutation calls, and model annotations.",
+      "links": [
+        {
+          "label": "depmap.org/portal/data_page",
+          "url": "https://depmap.org/portal/data_page/"
+        }
+      ]
+    },
+    {
+      "name": "Genomics of Drug Sensitivity in Cancer, release 8.5",
+      "detail": "Fitted dose–response (area under the curve) from the GDSC1 and GDSC2 screens: four MEK inhibitors, three ERK inhibitors, three cytotoxic drugs, and all other drugs for the background sensitivity.",
+      "links": [
+        {
+          "label": "GDSC1 (release 8.5)",
+          "url": "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC1_fitted_dose_response_27Oct23.xlsx"
+        },
+        {
+          "label": "GDSC2 (release 8.5)",
+          "url": "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC2_fitted_dose_response_27Oct23.xlsx"
+        }
+      ]
+    },
+    {
+      "name": "DEMETER2 combined RNAi scores (McFarland et al. 2018)",
+      "detail": "Gene dependency scores combining the Achilles, DRIVE, and Marcotte RNAi screens; scores for *MAPK1* and *MAPK3*.",
+      "links": [
+        {
+          "label": "figshare 6025238",
+          "url": "https://doi.org/10.6084/m9.figshare.6025238"
+        }
+      ]
+    },
+    {
+      "name": "Sanger Project Score (Behan et al. 2019)",
+      "detail": "Corrected CRISPR log fold changes for *MAPK1* and *MAPK3*; 316 screens matched to DepMap models.",
+      "links": [
+        {
+          "label": "cog.sanger.ac.uk",
+          "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+        }
+      ]
+    },
+    {
+      "name": "Tahoe-100M cell-line list",
+      "detail": "Cellosaurus accessions of the 50 cell lines in the dataset (49 matched to DepMap donors), read from the cell-line list (contexts.yaml) of the PIE release of Tahoe-100M on Hugging Face and used only to set these lines aside.",
+      "links": [
+        {
+          "label": "huggingface.co/datasets/tahoebio/Tahoe-100M",
+          "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M"
+        },
+        {
+          "label": "PIE release, contexts.yaml",
+          "url": "https://huggingface.co/datasets/arcinstitute/PIE_tahoe100m/blob/main/preprocessed/contexts.yaml"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Sinkala et al. 2021, Communications Biology. “Integrated molecular characterisation of the MAPK pathways in human cancers reveals pharmacologically vulnerable mutations and gene dependencies.”",
+      "url": "https://doi.org/10.1038/s42003-020-01552-6"
+    },
+    {
+      "n": 2,
+      "text": "Nayak et al. 2023, Bioinformatics Advances. “DepLink: an R Shiny app to systematically link genetic and pharmacologic dependencies of cancer.”",
+      "url": "https://doi.org/10.1093/bioadv/vbad076"
+    },
+    {
+      "n": 3,
+      "text": "Crowe et al. 2021, Molecular Cancer Research. “RAF-mutant melanomas differentially depend on ERK2 over ERK1 to support aberrant MAPK pathway activation and cell proliferation.”",
+      "url": "https://doi.org/10.1158/1541-7786.MCR-20-1022"
+    },
+    {
+      "n": 4,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 5,
+      "text": "Yang et al. 2013, Nucleic Acids Research. “Genomics of Drug Sensitivity in Cancer (GDSC): a resource for therapeutic biomarker discovery in cancer cells.”",
+      "url": "https://doi.org/10.1093/nar/gks1111"
+    },
+    {
+      "n": 6,
+      "text": "McFarland et al. 2018, Nature Communications. “Improved estimation of cancer dependencies from large-scale RNAi screens using model-based normalization and data integration.”",
+      "url": "https://doi.org/10.1038/s41467-018-06916-5"
+    },
+    {
+      "n": 7,
+      "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR–Cas9 screens.”",
+      "url": "https://doi.org/10.1038/s41586-019-1103-9"
+    },
+    {
+      "n": 8,
+      "text": "Wagle et al. 2018, npj Precision Oncology. “A transcriptional MAPK Pathway Activity Score (MPAS) is a clinically relevant biomarker in multiple cancer types.”",
+      "url": "https://doi.org/10.1038/s41698-018-0051-4"
+    },
+    {
+      "n": 9,
+      "text": "Zhang et al. 2025, bioRxiv. “Tahoe-100M: a giga-scale single-cell perturbation atlas for context-dependent gene function and cellular modeling.”",
+      "url": "https://doi.org/10.1101/2025.02.20.639398"
+    },
+    {
+      "n": 10,
+      "text": "Lefloch et al. 2008, Molecular and Cellular Biology. “Single and combined silencing of ERK1 and ERK2 reveals their positive contribution to growth signaling depending on their expression levels.”",
+      "url": "https://doi.org/10.1128/MCB.00800-07"
+    },
+    {
+      "n": 11,
+      "text": "Klomp et al. 2024, Science. “Determining the ERK-regulated phosphoproteome driving KRAS-mutant cancer.”",
+      "url": "https://doi.org/10.1126/science.adk0850"
+    },
+    {
+      "n": 12,
+      "text": "McFarland et al. 2020, Nature Communications. “Multiplexed single-cell transcriptional response profiling to define cancer vulnerabilities and therapeutic mechanism of action.”",
+      "url": "https://doi.org/10.1038/s41467-020-17440-w"
+    },
+    {
+      "n": 13,
+      "text": "van Herpen et al. 2019, Oncotarget. “Biomarker results from a phase II study of MEK1/2 inhibitor binimetinib (MEK162) in patients with advanced NRAS- or BRAF-mutated melanoma.”",
+      "url": "https://doi.org/10.18632/oncotarget.26753"
+    }
+  ],
+  "sketch": "sketches/erk2-mek-proxy.svg"
+}

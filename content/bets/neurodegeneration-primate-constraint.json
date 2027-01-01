@@ -1,0 +1,140 @@
+{
+  "slug": "neurodegeneration-primate-constraint",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Neurology",
+  "modality": "Gene function",
+  "topics": ["Human genetics", "Evolutionary constraint", "Neurodegeneration"],
+
+  "title": "Alzheimer’s and Parkinson’s risk may sit on primate-only constrained DNA 2 to 4 times less than other traits’",
+  "short": "Neurodegeneration and primate DNA",
+  "card": "Fine-mapped Alzheimer’s and Parkinson’s risk variants may rarely fall on DNA conserved only in primates, two to four times less often than other traits’ variants. They rank lowest of 33 trait classes.",
+
+  "significance": "Of 33 groups of human traits, Alzheimer’s and Parkinson’s disease may be the two whose likely causal variants fall least often on DNA that only primates have conserved. Several recent brain studies argue that regulatory DNA unique to humans and other primates shapes these diseases. Yet among fine-mapped risk variants from more than 18,000 genetic studies, those for Alzheimer’s and Parkinson’s fell on primate-only conserved bases two to four times less often than those for height, metabolic, immune, or psychiatric traits. The result would matter beyond neurology because conservation in primates is increasingly used to rank candidate causal variants, and it may be a weaker guide for these two diseases than for other traits. Searches for their causal variants should then give it less weight.",
+
+  "summary": "We propose that the likely causal variants behind inherited risk of Alzheimer’s disease (AD) and Parkinson’s disease (PD), as fine-mapped from genetic association studies, may fall on DNA bases conserved only in primates two to four times less often than the risk variants of other common traits. Comparing constraint across 239 primate genomes with constraint across mammals separates bases conserved since early mammals from bases conserved only in the primate lineage [1]. Across traits, sites constrained in primates carry more heritability per variant than sites constrained in mammals [2]. Of fine-mapped regulatory variants of UK Biobank traits, 12% lie on sequence constrained only in primates [1], although heritability overall concentrates in old, conserved elements [3]. For brain diseases, the comparative evidence is mixed. A study of brain chromatin across nine mammals found AD heritability largely confined to conserved regulatory elements [4]. Studies of macaque and human brain, by contrast, placed AD risk variants in human- or primate-biased elements [5][6], and PD heritability is enriched in human-lineage constrained regions [7]. No one had measured how often fine-mapped AD and PD variants fall on primate-specific constrained bases, compared with other traits.\n\nWe took every single-nucleotide variant in the credible sets of Open Targets Platform release 26.12 [8], fine-mapped from 18,139 GWAS Catalog studies [9] in 33 trait classes and from FinnGen release 12 [10]. We scored each with mammal-wide and primate-only phyloP, a per-base score of evolutionary conservation, from the 447-way alignment [1]. A base counted as primate-specific constrained when its primate score lay in the genome’s top 5% and its mammal score below the genome median. This holds for 0.86% of the genome (Fig. 1A). AD credible sets placed 0.23% of their fine-mapping probability (PIP) on such bases (95% CI 0.11% to 0.44%) and PD sets 0.16% (0.08% to 0.25%), the two lowest of 33 classes. Immune, psychiatric, height and body mass index, and cardiometabolic traits placed 0.48% to 0.68% (Fig. 1B). AD rates were 0.35 to 0.48 times the four comparator rates and PD rates 0.24 to 0.34 times, with every interval below 1 (Fig. 1C). AD and PD loci lie in 1-Mb regions where these bases are slightly scarcer (0.78% and 0.84% of positions, the two lowest of 33 classes, against 0.87% to 0.92% for the comparators). Most of the depletion is therefore at the variants themselves. The ratio of observed to expected rates was 0.30 for AD and 0.19 for PD, compared with 0.53 to 0.78 for the comparators (Fig. 1D). The depletion held in credible sets from SuSiE-inf, an extension of SuSiE [11], without the HLA and APOE regions, with each locus weighted equally, in studies of at least 100,000 people, and in FinnGen AD sets (Fig. 1E).\n\nThe depletion does not mean that AD and PD risk lies in deeply conserved DNA. AD and PD place 63% and 65% of their PIP on bases with below-median mammal constraint, as the comparators do (62% to 64%; Fig. 2D). Among those bases, primate constraint is rarer for AD and PD than for the comparators. The evidence also has limits (Fig. 2). Among common variants, the gap shrinks to 1.4- to 2.5-fold. AD studies of biomarkers, APOE strata, and multi-trait or pleiotropy designs fall inside the comparator range. The top variant of PD credible sets is also no more often primate-specific constrained than that of psychiatric or immune traits. If the pattern holds, primate-specific constraint is a weak guide to causal AD and PD variants, and variant-ranking methods that weight it should help less for these diseases than for others. A heritability partition with a primate-specific constrained annotation across AD, PD, and comparator summary statistics would be the most direct test.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a density map of mammal against primate phyloP across the genome with the primate-specific constrained corner boxed; dot plots of the share of fine-mapping probability on such bases for 33 trait classes, with Parkinson’s and Alzheimer’s disease lowest; rate ratios of the two diseases against four comparator classes, all below 1; observed against regionally expected rates, with the two diseases far below the other classes; and the two diseases below the comparator range in six alternative analyses.",
+      "caption": "Fine-mapped AD and PD variants fall on primate-specific constrained (psc) bases less often than the variants of any other trait class. (A) Mammal against primate phyloP at 936,717 random autosomal positions (darker, more positions; log scale). Dashed lines mark the genome median of mammal phyloP (0.06) and the 95th percentile of primate phyloP (1.386); the magenta box is the psc corner, 0.86% of positions. (B) Share of PIP on psc bases in each of 33 GWAS Catalog trait classes, with 95% intervals from 1,000 resamples of credible-set loci; the dashed line is the genome rate. (C) Ratios of the AD and PD rates to the four comparator rates, with bootstrap 95% intervals. (D) Observed rate against the rate expected from the psc density of the 1-Mb regions around each class’s variants; the dashed line marks equality. (E) AD and PD rates in all GWAS Catalog sets, SuSiE-inf and PICS sets, sets without the HLA and APOE regions, with credible-set loci weighted equally, in studies of at least 100,000 people, and in FinnGen (PD, only 8 sets); bars span the four comparator classes.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Six-panel figure: Alzheimer’s and Parkinson’s rates on primate-specific constrained bases against the comparator range by allele frequency, with a smaller gap among common variants; Alzheimer’s rates by study type and study size; the share of top variants on such bases, with Parkinson’s level with immune and psychiatric traits; PIP shares on mammal-unconstrained and mammal-constrained bases, similar across classes; FinnGen classes with AD second lowest; and a method check positive in nearly every class.",
+      "caption": "Controls and complications; colors as in Fig. 1 (AD magenta, PD purple, comparator classes blue). (A) AD and PD psc rates in all SNVs, in SNVs with minor allele frequency (MAF) above 5%, and in four MAF bins; bars span the four comparator classes (one bar runs beyond the axis to 2.26%). (B) AD rate by study type (case-control studies of diagnosed AD; studies with family-history or other proxy cases; biomarker, stratified, and multi-trait analyses) and by study size, with bootstrap 95% intervals; the shaded band spans the comparators. (C) Share of credible sets whose highest-PIP variant lies on a psc base. (D) Share of PIP on bases with mammal phyloP below the genome median (dark) and at or above its 95th percentile (light). (E) psc rate in the 20 FinnGen classes with at least 50 credible sets. (F) Within credible sets with at least two SNVs, the PIP-weighted minus the unweighted mean mammal phyloP, averaged per class; it is positive in 31 of 33 classes.",
+      "after": 3
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "Alzheimer’s and Parkinson’s credible sets place the least fine-mapping probability on primate-specific constrained bases of all 33 trait classes.",
+      "body": "PD credible sets from 68 GWAS Catalog studies placed 0.16% of their PIP on primate-specific constrained (psc) bases (545 sets; 95% CI 0.08% to 0.25%), and AD sets from 206 studies placed 0.23% (1,940 sets; 0.11% to 0.44%). The next lowest classes, pigmentation and hair, reproduction, and brain imaging traits, were at 0.46% to 0.47%. The highest, ALS, was at 1.77%, with a wide interval (Fig. 1B). The four comparator classes ranged from 0.48% for immune traits to 0.68% for cardiometabolic traits. The closest AD comparison, with immune traits, gave a ratio of 0.48 (0.23 to 0.97). Compared with cardiometabolic traits, the ratio was 0.35 (0.16 to 0.73). PD ratios ran from 0.24 to 0.34, all with upper limits below 0.6 (Fig. 1C).",
+      "limitations": "Trait classes differ in sample size, ancestry, the mix of fine-mapping methods, and the allele frequencies of their hits, none of which was matched, and overlapping studies of the same loci are not independent. The AD interval against immune traits nearly reaches 1.",
+      "data": "Open Targets Platform 26.12 (study, credible_set, credible_set_variant); UCSC hg38 phyloP447way and phyloP447wayPrimates",
+      "method": "Studies were assigned to classes by regular expressions on the reported trait, first match wins. The thresholds (primate phyloP 1.386, mammal phyloP 0.06) are the genome 95th percentile and median among the 936,717 of 1,000,000 random autosomal positions that have both scores. Rates are PIP-weighted shares of autosomal credible-set SNVs with both scores; intervals resample credible-set loci (the 1-Mb bin of each set’s top variant) 1,000 times, and ratios divide independent draws."
+    },
+    {
+      "heading": "The depletion lies at the variants themselves rather than in the regions around Alzheimer’s and Parkinson’s loci, and it does not reflect a pull toward deeply conserved bases.",
+      "body": "The 1-Mb regions holding AD and PD variants have psc bases at 0.78% and 0.84% of positions, the two lowest of 33 classes, though close to the comparators’ 0.87% to 0.92%. The ratio of observed to expected rates was therefore 0.30 for AD and 0.19 for PD, compared with 0.53 to 0.78 for the comparators (median 0.65; Fig. 1D). AD and PD place 63% and 65% of their PIP on bases with below-median mammal constraint, like the comparators (62% to 64%), and 10% and 5% on bases in the top 5% of mammal constraint, compared with 4% to 9% (Fig. 2D). Among the mammal-unconstrained bases, the share with top-5% primate constraint was 0.37% for AD and 0.25% for PD, compared with 0.75% to 1.07% for the comparators.",
+      "limitations": "A regional expectation corrects for broad differences in sequence content but not for the local mix of coding, promoter, and enhancer sequence around each locus.",
+      "data": "Open Targets Platform 26.12; UCSC hg38 phyloP447way and phyloP447wayPrimates",
+      "method": "For every autosomal 1-Mb bin, the share of all positions with both scores that are psc. A class’s expected rate is the PIP-weighted mean of the bin shares of its variants. Mammal-unconstrained means mammal phyloP below the genome median; mammal-constrained means at or above its 95th percentile (1.844)."
+    },
+    {
+      "heading": "The depletion persists across fine-mapping methods, the HLA and APOE regions, locus weighting, study size, and the FinnGen cohort.",
+      "body": "In credible sets from SuSiE-inf, an extension of SuSiE [11], AD and PD placed 0.11% and 0.04% of their PIP on psc bases, compared with 0.37% to 0.64% for the comparators. In PICS sets [12], they placed 0.29% and 0.19%, compared with 0.52% to 0.72%. Without the HLA and APOE regions, AD stood at 0.26% and PD at 0.16%. Weighting each credible-set locus equally gave 0.23% and 0.15%, and studies of at least 100,000 people gave 0.10% and 0.15%, compared with 0.53% to 0.73% (Fig. 1E). Reweighting the comparators to the allele-frequency profile of AD sets raised them to 0.50% to 0.76%. FinnGen release 12 AD sets, fine-mapped within that single biobank [10], gave 0.15% (106 sets), the second lowest of 20 FinnGen classes with at least 50 sets (Fig. 2E).",
+      "limitations": "FinnGen AD sets cover 35 loci, many shared with GWAS Catalog studies, and earlier FinnGen releases contributed samples to some GWAS Catalog AD meta-analyses. A FinnGen class of other lipid traits was even lower (0.04%), so the replication is partial. PD has only 8 FinnGen sets.",
+      "data": "Open Targets Platform 26.12 (GWAS Catalog and FinnGen release 12 credible sets); UCSC phyloP447way tracks",
+      "method": "Strata use GWAS Catalog sets of the named classes. HLA is chr6:25-34 Mb and APOE chr19:44-46 Mb. Locus-equal weighting averages the PIP-weighted rate within each credible-set locus. Allele-frequency reweighting averages comparator rates in seven minor allele frequency bins with the AD PIP-by-frequency weights."
+    },
+    {
+      "heading": "Fine-mapping probability tracks mammal constraint in nearly every trait class, as expected if the scores and weights behave as intended.",
+      "body": "Within 710,886 credible sets with at least two SNVs, the PIP-weighted mean mammal phyloP exceeded the unweighted mean by 0.075 on average, and the difference was positive in 31 of 33 classes, including AD (0.082) and PD (0.059) (Fig. 2F). The method therefore detects conservation where causal variants are expected to concentrate, and AD and PD sets show this pattern within the range of the other classes. Their depletion is specific to primate-only constraint.",
+      "limitations": "This check shows that the weighting picks up conservation. It does not show that primate-specific constraint marks causal variants in any class.",
+      "data": "Open Targets Platform 26.12 GWAS Catalog credible sets; UCSC phyloP447way",
+      "method": "For each credible set with at least two scored SNVs, the PIP-weighted mean minus the unweighted mean of mammal phyloP, averaged within each class."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The gap shrinks among common variants, and for Parkinson’s disease it disappears at the top variant of each credible set.",
+      "body": "Among SNVs with minor allele frequency above 5%, AD placed 0.33% and PD 0.27% of their PIP on psc bases, compared with 0.48% to 0.67% for the comparators, a 1.4- to 2.5-fold gap. The near-zero rates among rare variants therefore account for much of the overall difference (Fig. 2A). When only the highest-PIP variant of each set was counted, 2 of 545 PD sets (0.37%) had it on a psc base, level with psychiatric (0.36%) and immune (0.41%) sets, while AD stayed low at 2 of 1,940 (0.10%) (Fig. 2C). The whole effect rests on few PIP units. AD has 4.3 where the immune rate predicts 8.9, and PD has 0.84 where it predicts 2.5."
+    },
+    {
+      "heading": "Alzheimer’s analyses other than case-control studies of the disease are not depleted.",
+      "body": "Sets from 68 case-control studies of diagnosed AD placed 0.07% of their PIP on psc bases (95% CI 0.02% to 0.15%), and sets from 49 studies that count family history or other proxy cases placed 0.10%. But sets from 89 studies of biomarkers, APOE strata, age of onset, progression, polygenic-score extremes, and multi-trait or pleiotropy analyses placed 0.53% (0.17% to 1.03%), inside the comparator range. AD studies with fewer than 50,000 people gave 0.60%, mostly from such analyses (410 of 528 sets; Fig. 2B). The AD rate therefore depends on which designs the class pools. Study types were assigned from trait text and sample descriptions, which cannot flag every meta-analysis that reuses summary statistics with proxy cases."
+    },
+    {
+      "heading": "Chromatin studies place part of Alzheimer’s and Parkinson’s risk in human- or primate-biased regulatory elements.",
+      "body": "In macaque cortex, AD risk variants fell in microglial elements with the highest ratio of human- or macaque-biased to conserved elements among the brain diseases examined [5]. A human hippocampus study reported that a substantial fraction of AD-associated regulatory elements are human-specific [6]. AD heritability was nominally enriched in primate rapidly evolving conserved elements (P = 0.036) [13], and PD heritability was enriched in human-lineage constrained, non-conserved regions (P = 4.65 × 10⁻⁵) [7]. These studies measure chromatin activity or other annotations rather than base-level primate constraint, so they do not contradict the depletion. They do argue against interpreting it as AD and PD risk confined to ancient elements."
+    },
+    {
+      "heading": "The comparison is exploratory, the trait classes differ in study design, and only two of seven neurological classes are depleted.",
+      "body": "The AD and PD depletion stood out among many class comparisons and needs a fresh test. ALS (1.77%), epilepsy (0.78%), migraine (0.74%), multiple sclerosis (0.64%), and stroke (0.49%) are not depleted, and a base-level study found no differential heritability enrichment for constraint across nine brain disorders [2]. Traits mediated by the brain have weaker GWAS hits at higher allele frequencies, consistent with stronger selection on their causal variants [14], and primate-timescale constraint models favor highly polygenic traits [15]. Genetic architecture rather than disease biology may therefore set the rates, although the cardiometabolic class, dominated by less polygenic lipid traits, has the highest comparator rate."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Partition heritability with the annotation",
+        "plan": "Run stratified LD score regression with an annotation of psc bases (primate phyloP in the top 5%, mammal phyloP below the median), conditioned on the baseline-LD model and on mammal constraint, using summary statistics of clinically diagnosed AD and PD, schizophrenia, height, LDL cholesterol, and inflammatory bowel disease.",
+        "outcomes": "AD and PD enrichments below the comparators, with intervals that exclude them, would confirm the depletion in an independent framework. Lower but overlapping enrichments would leave it suggestive, and similar enrichments would point to fine-mapping or study design as the source of the credible-set result."
+      },
+      {
+        "title": "Fine-map clinical cohorts of several ancestries",
+        "plan": "Fine-map AD and PD loci with SuSiE in clinically diagnosed case-control cohorts of several ancestries, leaving out family-history proxies, and compare the share of PIP on psc bases with comparator traits fine-mapped the same way in the same biobanks, matched on sample size and allele frequency.",
+        "outcomes": "A rate near 0.2% against matched comparators near 0.5% would show that the depletion belongs to the diseases. A gap confined to rare variants would point to the frequency spectrum of the hits, and no gap would trace the depletion to the proxy studies."
+      },
+      {
+        "title": "Test variant effects by constraint class",
+        "plan": "In massively parallel reporter assays in microglia-like and dopaminergic neuron-like cells, measure allelic effects of AD and PD credible-set variants on psc, mammal-constrained, and unconstrained bases, alongside psychiatric and immune trait variants in matched cell types.",
+        "outcomes": "Fewer active AD and PD variants on psc bases than on mammal-constrained bases, unlike the comparators, would tie the depletion to function. Similar activity across classes would suggest that constraint class does not separate causal from passenger variants for these diseases."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Does this mean mice model Alzheimer’s and Parkinson’s genetic risk well?",
+      "a": "Not on this evidence. Nearly two thirds of AD and PD fine-mapping probability lies on bases with below-median mammal constraint, as for other traits, and only 10% of AD and 5% of PD probability lies on bases constrained across mammals. Mouse regulatory regions that match human AD-associated regions carry AD variant enrichment [16], but whether a given risk variant acts in an element that mice share has to be tested element by element."
+    },
+    {
+      "q": "Which methods would be affected if the claim holds?",
+      "a": "Methods that use conservation to rank candidate causal variants, such as functionally informed fine-mapping and genomic language models trained on primate alignments [15], would gain less from primate-specific signals for AD and PD than for other traits. Whether a disease-specific balance of primate and mammal constraint improves the recovery of experimentally validated AD and PD variants could be tested directly."
+    }
+  ],
+
+  "prior_art": "A study of brain chromatin across nine mammals concluded by LD score regression that neurodegenerative risk was restricted to conserved elements, with AD heritability largely confined to conserved microglial elements [4]. That conclusion partly anticipates our interpretation for AD. A mouse and human epigenomic study argued that the mouse is a useful model for AD regulatory regions [16]. Primate-specific constraint was mapped across 239 primate genomes and linked to fine-mapped variants pooled across UK Biobank traits [1]. Base-level mammal and primate constraint was related to heritability across traits, with no differential pattern in nine brain disorders [2]. We add the base-level comparison of primate-only constraint at fine-mapped AD and PD variants across 33 trait classes, the extension to PD, and the finding that the two diseases rank lowest.",
+
+  "data": [
+    {"name": "Open Targets Platform release 26.12", "detail": "Bulk study, credible_set, and credible_set_variant tables: GWAS Catalog and FinnGen release 12 studies, their credible sets, and per-variant posterior inclusion probabilities.", "links": [{"label": "platform.opentargets.org", "url": "https://platform.opentargets.org/downloads"}]},
+    {"name": "UCSC phyloP, 447-way alignment", "detail": "hg38.phyloP447way.bw (mammal-wide) and hg38.phyloP447wayPrimates.bw (primate subtree), checked against the published checksums.", "links": [{"label": "hgdownload.soe.ucsc.edu", "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/phyloP447way/"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Kuderna et al. 2024, Nature. “Identification of constrained sequence elements across 239 primate genomes.”", "url": "https://doi.org/10.1038/s41586-023-06798-8"},
+    {"n": 2, "text": "Sullivan et al. 2023, Science. “Leveraging base-pair mammalian constraint to understand genetic variation and human disease.”", "url": "https://doi.org/10.1126/science.abn2937"},
+    {"n": 3, "text": "Hujoel et al. 2019, American Journal of Human Genetics. “Disease heritability enrichment of regulatory elements is concentrated in elements with ancient sequence age and conserved function across species.”", "url": "https://doi.org/10.1016/j.ajhg.2019.02.008"},
+    {"n": 4, "text": "Anderson et al. 2026, Cell Genomics. “Single-cell multiomics across nine mammals reveals cell-type-specific regulatory conservation in the brain.”", "url": "https://doi.org/10.1016/j.xgen.2026.101367"},
+    {"n": 5, "text": "Meng et al. 2026, Nature Communications. “Single-cell spatial map of cis-regulatory elements for disease-related genes in the macaque cortex.”", "url": "https://doi.org/10.1038/s41467-026-70497-x"},
+    {"n": 6, "text": "Tao et al. 2026, Science Advances. “Single-nucleus multiomic profiling uncovers epigenetic dysregulation driving hippocampal vulnerability in Alzheimer’s disease.”", "url": "https://doi.org/10.1126/sciadv.aee4760"},
+    {"n": 7, "text": "Chen et al. 2021, Nature Communications. “Human-lineage-specific genomic elements are associated with neurodegenerative disease and APOE transcript usage.”", "url": "https://doi.org/10.1038/s41467-021-22262-5"},
+    {"n": 8, "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”", "url": "https://doi.org/10.1093/nar/gkae1128"},
+    {"n": 9, "text": "Cerezo et al. 2025, Nucleic Acids Research. “The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity.”", "url": "https://doi.org/10.1093/nar/gkae1070"},
+    {"n": 10, "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”", "url": "https://doi.org/10.1038/s41586-022-05473-8"},
+    {"n": 11, "text": "Wang et al. 2020, Journal of the Royal Statistical Society Series B. “A simple new approach to variable selection in regression, with application to genetic fine mapping.”", "url": "https://doi.org/10.1111/rssb.12388"},
+    {"n": 12, "text": "Farh et al. 2015, Nature. “Genetic and epigenetic fine mapping of causal autoimmune disease variants.”", "url": "https://doi.org/10.1038/nature13835"},
+    {"n": 13, "text": "Hu et al. 2024, Molecular Biology and Evolution. “Deciphering the role of rapidly evolving conserved elements in primate brain development and exploring their potential involvement in Alzheimer’s disease.”", "url": "https://doi.org/10.1093/molbev/msae001"},
+    {"n": 14, "text": "Zhu et al. 2026, Proceedings of the National Academy of Sciences. “Genetic architectures of brain-related traits are shaped by strong selective constraints.”", "url": "https://doi.org/10.1073/pnas.2609814123"},
+    {"n": 15, "text": "Ye et al. 2026, Nature. “Predicting genome-wide functional constraints with GPN-Star.”", "url": "https://doi.org/10.1038/s41586-026-11005-5"},
+    {"n": 16, "text": "Gjoneska et al. 2015, Nature. “Conserved epigenomic signals in mice and humans reveal immune basis of Alzheimer’s disease.”", "url": "https://doi.org/10.1038/nature14252"}
+  ],
+
+  "sketch": "sketches/neurodegeneration-primate-constraint.svg"
+}

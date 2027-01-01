@@ -1,0 +1,149 @@
+{
+  "slug": "y-loss-normal-tissue",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Cell therapy",
+  "topics": [
+    "Cell therapy",
+    "Loss of chromosome Y",
+    "Single-cell RNA"
+  ],
+  "title": "T cells gated on loss of the Y chromosome may attack normal epithelium that has already lost Y",
+  "short": "Y loss in normal tissue",
+  "card": "Cell therapies built to kill only tumor cells that lost chromosome Y may also hit normal tissue. In some older men, about 2% of epithelial cells carry no Y transcripts.",
+  "significance": "Engineered T cells meant to kill only tumor cells that have lost the Y chromosome may also kill normal cells that lost it with age. Such designs switch the T cell off when it meets a Y-chromosome protein fragment, which healthy male cells are assumed to display. In public single-cell data, some men in their fifties and sixties had about 2 in 100 epithelial cells without detectable Y-gene activity in the esophagus, bladder, prostate, or salivary gland. Other tissues and other men had almost none. These cells would look like tumor if they also make the antigen that switches the T cell on, which is expected but not yet measured. If tissue sections confirm both, a loss-of-Y switch would need a second safety input or screening of target organs.",
+  "summary": "We propose that the normal epithelium of older men may already contain enough cells without a Y chromosome to break the safety logic of T cells that are switched off by a Y-chromosome antigen. Logic-gated T cells carry an activating receptor for a tumor antigen and a blocking receptor for a second antigen that the tumor has lost, so normal cells, which keep the second antigen, are spared [1][2]. In trials the blocker recognizes an HLA allele lost from the tumor, and the activating antigen is CEA or mesothelin [3][4]. A 2023 patent on such cells lists a further blocker target: peptides from Y-chromosome genes, which tumor cells lose through loss of chromosome Y (LOY) [5]. LOY is common in male cancers [6]. By FISH, 436 of 1,704 urothelial carcinomas (26%) had no Y signal in their tumor nuclei [7]. The design assumes that normal cells keep Y. Yet LOY also accumulates in normal tissue. In one study, 18% of 205 samples of normal bladder mucosa from men with bladder cancer had LOY in more than 10% of cells [8]. By FISH, the Y signal falls from normal tissue of cancer-free men to normal tissue next to cancer to cancer itself [9].\n\nWe counted Y-null cells in public single-cell RNA data from normal epithelium. A cell was called Y-silent when none of its captured RNA molecules came from seven Y genes that are active in nearly every male cell. Single-cell sequencing captures only a small share of each cell's RNA, so some cells that keep Y also show none. We estimated this dropout from the same cells' X-chromosome copies of the same seven genes, sampled down to the Y level, and counted only the excess (Fig. 1B). In the esophagus of two men in their sixties [10], the excess was 2.1% (95% CI 1.6-2.7%) of epithelial cells in one man and 0.4% (0.1-0.7%) in the other (Fig. 1D). In the first man, the excess was present in each of the three tissue pieces with enough cells, including fresh tissue. A stricter dropout model, which lets Y counts vary more from cell to cell, gave 1.8% and 0.2%. Among 2,470 cells sequenced deeply enough that dropout predicted 0.16 Y-silent cells (0.48 under the stricter model), 10 had no Y RNA at all (Fig. 1C). In Tabula Sapiens [11], the same estimate was 1.9% in the bladder, 2.4% in the sublingual gland, and 2.3% in the prostate of men aged 56 to 59, but near zero in the tongue, lung, and parotid gland (Fig. 2A).\n\nThese data leave open whether the Y-null cells also make the activating antigen. In the esophagus, RNA for CEA (*CEACAM5*) is made mainly by the upper, differentiating layers, whose Y genes are expressed too weakly to be read in single cells (Fig. 2C, D). These layers are renewed from the dividing cells below, where Y loss was measured, so a Y-null clone should carry its loss upward into CEA-positive cells. That step is inferred and was not measured. If the claim is right, a T cell gated on loss of Y would need a second safety input, or patients would need screening of the organs that carry its activating antigen. Y-chromosome FISH combined with CEA staining on sections of normal esophagus and bladder from older men would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Schematic of a loss-of-Y gated T cell, and four plots showing that some esophageal epithelial cells carry no Y-gene RNA beyond what dropout explains, at about 2% in one man and 0.4% in another.",
+      "caption": "Some normal esophageal cells of older men carry no Y-gene RNA beyond what dropout explains. (A) A T cell gated on loss of Y is activated by a tumor antigen and switched off by a peptide from a Y-chromosome gene on HLA, so a normal cell that lost Y is treated as tumor. (B) Share of epithelial cells with no UMIs from seven Y genes (points, 95% Wilson intervals) and the share expected from dropout (dashed lines), by the number of Y UMIs expected from the cell's depth. Dropout is estimated from each cell's X-linked copies of the same genes thinned to the Y level, within donor and cell state. (C) Y UMI counts in the 2,470 cells with at least 10 expected Y UMIs (bars) against the dropout expectation (line): 10 cells had none, against 0.16 expected. (D) Y-null share (excess over dropout, bootstrap 95% CI) per tissue piece (open; cold storage 0 to 72 h), per man, and for both men, with the null matched to cell state or, at the bottom, to donor only. The 72-h piece of 367C had too few cells per state. Dashed line, 1%. (E) Positive control: female epithelial cells planted into the male pool at about 0.5%, 1%, and 2% of informative cells raise the estimate by 0.48 to 0.49, 0.95 to 0.96, and 1.79 to 1.85 percentage points.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Forest plot of Y-null cell shares across normal epithelial tissues of men, a bar chart of Y-silent deeply sequenced cells per tissue, and two bar charts of activator RNA and Y-gene expression across esophageal cell states.",
+      "caption": "Y-null cells reach about 2% in some normal epithelia and are near zero in others. (A) Y-null share (bootstrap 95% CI) in each normal epithelial tissue sample from men with at least 500 informative cells, in Tabula Sapiens and a colon dataset (violet; null matched to donor, tissue, and cell type), and in the esophagus (magenta; null matched to donor and cell state). Ages as reported by the datasets. Dashed line, 1%. (B) Y-silent cells per 1,000 cells with at least 10 expected Y UMIs (bars) and the number expected from dropout (ticks), shown where at least 50 such cells exist. Outside the esophagus, 126 of 14,025 such cells had no Y UMIs, against 12.7 expected. (C) Share of esophageal epithelial cells with at least one UMI of *CEACAM5* or *MSLN*, by cell state. (D) Y UMIs per 10,000 UMIs by cell state. Upper-layer cells, 93% of which carry *CEACAM5* or *MSLN* RNA, express Y genes 7.9-fold less than dividing cells.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In normal esophagus, Y-null cells made up about 2% of epithelial cells in one man and 0.4% in the other.",
+      "body": "We analyzed 26,047 epithelial cells from the normal esophagus of two men in their sixties, each sampled as four tissue pieces kept cold for 0 to 72 hours before processing [10]. With the dropout null matched to donor and cell state, the Y-null share was 2.1% (95% CI 1.6-2.7%) in donor 367C and 0.4% (0.1-0.7%) in donor 362C, or 1.2% (0.9-1.5%) for both men together. In 367C, Y-null cells were present in each tissue piece with enough cells: 1.8% (0.8-2.9%) in fresh tissue, 2.9% (1.5-4.3%) at 12 hours, and 1.5% (0.8-2.2%) at 24 hours. In 362C, the two large pieces, fresh and stored for 12 hours, gave 0.3% (0-0.7%) and 0% (0-0.3%). Most of this donor's signal came from the piece stored for 72 hours, 1.6% (0.5-2.6%). With a single dropout null per donor, without matching for cell state, the estimate was 1.8% (1.3-2.4%) for both men, 1.3% in 362C, and 2.7% in 367C. With one random thinning per cell in place of the exact expectation, the estimate ranged from 1.3% to 2.3% over 20 seeds.",
+      "limitations": "Two men, both in their sixties, from one dataset collected for a cold-storage study. RNA cannot separate deletion of Y from silencing of all seven genes, although either would remove the blocker's peptide. In 362C the estimate depends on how the null is matched and is concentrated in one stored sample. A stricter null that lets Y counts vary more from cell to cell, which fits their observed spread better (see below), gives 1.8% (1.3-2.4%) in 367C, 0.2% (0-0.4%) in 362C, and 0.9% (0.6-1.2%) for both.",
+      "data": "Esophagus epithelium (Madissoon et al. 2019), CELLxGENE Census 2023-12-15, raw UMI counts.",
+      "method": "Y-silent cells have zero UMIs from *RPS4Y1*, *DDX3Y*, *KDM5D*, *UTY*, *USP9Y*, *EIF1AY*, and *ZFY*. Within each stratum (donor and author cell state, at least 100 cells), the expected dropout of a cell is (1 - r) raised to its number of UMIs from the X homologs (*RPS4X*, *DDX3X*, *KDM5C*, *KDM6A*, *USP9X*, *EIF1AX*, and *ZFX*), where r is the Y-to-X UMI ratio of the stratum. Cells with at least 5 expected Y UMIs are informative. The Y-null share is the excess of observed over expected zeros divided by one minus the expected rate, with 1,000 bootstrap resamples of cells."
+    },
+    {
+      "heading": "Dropout, contamination by female cells, and the estimator itself do not explain the Y-silent cells.",
+      "body": "Female epithelial cells from the same dataset, scored against male Y levels, were called Y-null at 99.98% (20,157 cells), so the method detects true absence. Female cells planted into the male pool at about 0.5%, 1%, and 2% of informative cells raised the estimate by 0.48 to 0.49, 0.95 to 0.96, and 1.79 to 1.85 percentage points, so the method recovers known fractions (Fig. 1E). Among the 2,470 esophageal cells deep enough to expect at least 10 Y UMIs, 10 had none, 62 times the 0.16 expected from dropout. They came from both men (5 of 303 deep cells in 367C, 5 of 2,167 in 362C). Y counts in these cells vary more than thinning predicts (variance 27.6 against 20.9), so the Y-to-X ratio itself varies between cells. A wider, negative binomial null matches that spread (26.5) and expects 0.48 Y-silent cells, still 21 times fewer than observed. In 367C, the excess stayed between 1.1% and 2.7% across depth bins while expected dropout fell from 41% to 0.03% (Fig. 1B). This is the pattern expected of a distinct population of Y-null cells, since a miscalibrated null would give an excess that shrinks with dropout. None of 788 Y-silent male cells in the esophagus and Tabula Sapiens expressed *XIST*, compared with 71% and 95% of informative female cells, so they are not female cells from another sample.",
+      "limitations": "Ambient RNA from Y-positive cells can give a Y-null cell one or two Y UMIs, so the deep-cell count is a floor. Deep cells come mostly from dividing and suprabasal states and from donor 362C. In 367C all five deep Y-silent cells came from the piece stored for 12 hours (5 of 82; none of 83 from fresh tissue), while three of the five in 362C came from fresh tissue.",
+      "data": "As above; Tabula Sapiens for the *XIST* comparison.",
+      "method": "Deep cells have at least 10 expected Y UMIs (stratum Y UMIs per UMI times the cell's depth). Planted cells were drawn at random (fixed seed) from female cells that would be informative in the receiving stratum and relabeled with that donor; the full estimate was recomputed. *XIST*-positive means at least one UMI. Thinning is exact if every cell of a stratum has the same Y-to-X ratio. Under the stricter null, the chance that a cell with x X-homolog UMIs shows no Y UMI is (1 + r) raised to −(x + 1), the negative binomial prediction for a Poisson Y count at r times an X level with a flat prior given x, which spreads Y counts more widely than thinning."
+    },
+    {
+      "heading": "The same estimate finds Y-null cells at about 2% in bladder, prostate, and salivary gland of some men and almost none in tongue, lung, and colon.",
+      "body": "In Tabula Sapiens [11], 11 male tissue samples had at least 500 informative epithelial cells, as did one colon sample from a separate dataset [12]. With the null matched to donor, tissue, and cell type, the Y-null share was 1.9% (0.4-3.4%) in the bladder, 2.4% (1.8-3.0%) in the sublingual gland, and 1.0% in the liver of a 59-year-old man; 2.3% (1.7-2.9%) in the prostate of a 56-year-old; and 2.6% (2.0-3.2%) in the cornea of a 46-year-old (Fig. 2A). Seven samples had upper bounds below 1%, among them the tongue, lung, parotid gland, and prostate of the 59-year-old, as well as the colon of a man in his seventies. Among cells deep enough to expect at least 10 Y UMIs, 126 of 14,025 had none, compared with 12.7 expected (16.5 under the stricter null), a 10-fold excess that included 22 of 645 in the bladder (Fig. 2B). Because the same code gives near zero in more than half of the samples, it does not produce Y-null cells by construction.",
+      "limitations": "Mostly one donor per tissue, so differences between tissues and between men cannot be separated. The tissues with the highest shares were not all from the oldest donors. Under the stricter null the shares were 1.6% in the bladder, 2.2% in the sublingual gland, 2.1% in the prostate, and 2.5% in the cornea. Matching on the authors' finer cell annotations in place of the CELLxGENE cell type changed no share by more than 0.02 percentage points. The bladder sample, however, has a single annotation, so its null could not be split by cell state, a step that lowered the esophageal estimate.",
+      "data": "Tabula Sapiens (all cells), colon epithelium (Kong et al. 2023, normal donors only), CELLxGENE Census 2023-12-15.",
+      "method": "Strata are donor and tissue (colon: donor and site), split by CELLxGENE cell type with at least 100 cells. Otherwise the method is as above. Only 10x data and primary cells are used."
+    },
+    {
+      "heading": "Whether Y-null cells also carry the activating antigen remains open.",
+      "body": "In the esophagus, 93% of upper-layer cells carry *CEACAM5* or *MSLN* RNA, compared with 24% of stratified and 8% of dividing cells (Fig. 2C). Upper-layer cells express Y genes 7.9-fold less per UMI than dividing cells (Fig. 2D), too little to call Y loss in single cells. Among informative activator-positive cells, the Y-null share was 2.0% (0.9-3.1%) with the null matched to cell state (2,282 cells) and 0.6% (0-1.7%) when the null was also split by activator status (952 cells, all from 362C, the man with fewer Y-null cells; activator-positive cells of 367C were too few or too shallowly sequenced to score). Squamous epithelium renews from its dividing layer, where Y loss was measured, so a Y-null clone should pass its loss to the CEA-positive cells above it.",
+      "limitations": "The activator-positive estimate depends on how the null is stratified, and the inheritance argument is an inference. CEA protein on the cell surface was not measured.",
+      "data": "Esophagus epithelium, as above.",
+      "method": "Activator-positive means at least one UMI of *CEACAM5* or *MSLN*. Cell states are the authors' annotations (basal, dividing, suprabasal, stratified, and upper)."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Whether Y-null cells also make CEA or mesothelin, which the T cell needs in order to attack, was not measured and may be rare.",
+      "body": "In the esophagus, CEA and mesothelin RNA are found mostly in the upper layers, where Y genes are too weakly expressed to read in single cells. Among activator-positive cells, the Y-null estimate was 2.0% with the null matched to cell state. It was 0.6% (0-1.7%), from 362C alone, when the null was also split by activator status, so the true share could be near zero. That Y-null clones pass their loss upward is an inference, and CEA protein on the cell surface was not measured. If Y-null cells rarely display the activating antigen, most of the liability disappears."
+    },
+    {
+      "heading": "The estimates rest on two men from one esophageal study and mostly on single donors for each other tissue.",
+      "body": "The esophageal data come from two men in their sixties, sampled for a study of cold storage. In donor 362C the estimate depended on how the null was matched, and most of its signal came from one piece stored for 72 hours. In Tabula Sapiens, most tissues had one donor. The highest share was, unexpectedly, in the cornea of a 46-year-old, and the tissues with the most Y-null cells were not all from the oldest men. Controls support the direction, but it is unknown how often and how far Y-null cells accumulate across men."
+    },
+    {
+      "heading": "Killing a few percent of scattered cells in a renewing epithelium might cause little clinical harm.",
+      "body": "At about 2 in 100 epithelial cells in some samples, and near zero in more than half of them, Y-null cells may be too sparse for their loss to damage an organ whose basal layer constantly replaces lost cells. Harm would depend on whether they form large clones, how densely they display the activating antigen, and how far inflammation from local killing spreads. These data address none of these questions. Unless clones turn out to be large, the finding may call for organ monitoring more than for a redesign."
+    },
+    {
+      "heading": "Normal Y-positive cells may display too little Y peptide to engage the blocker, which would make the gate fail for a larger reason.",
+      "body": "Peptides from Y-chromosome genes are minor histocompatibility antigens, each presented by one HLA allele, and their density on normal epithelium is not known. If it is too low to switch the T cell off, CEA-positive normal cells would be attacked whether or not they keep Y, and the Y-null fraction measured here would be a minor part of the problem. The liability described on this page matters most if the blocker works well on Y-positive cells, which has not been shown."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Count Y-silent cells in more men",
+        "plan": "Apply the same dropout-corrected estimate to further public single-cell datasets of normal esophagus, bladder, prostate, and salivary gland from men of a range of ages, comparing fresh with stored samples. Where the activating antigen's RNA is read well enough, count Y-silent cells among cells carrying *CEACAM5* or mesothelin RNA.",
+        "outcomes": "An excess of about 2% Y-silent epithelial cells in several older men, rising with age, would show that the first donors were not exceptions. An excess confined to stored samples or single donors would point to artifact or rare clones, and Y-silent cells among antigen-positive cells would move the safety question forward."
+      },
+      {
+        "title": "Combine Y FISH with antigen staining",
+        "plan": "On sections of normal esophagus and bladder from at least 10 men over 60, half cancer-free and half from tissue next to cancer, combine Y-chromosome FISH with CEA or mesothelin immunofluorescence. Count Y-null nuclei among activator-positive epithelial cells, with female tissue and Y-retaining stroma as controls.",
+        "outcomes": "Y-null cells at 0.5% or more of activator-positive epithelial cells in at least 2 of the 10 men would show that normal tissue offers targets to a loss-of-Y gate. Levels between 0.1% and 0.5% would suggest a smaller risk, perhaps confined to tissue next to cancer, and less than 0.1% in every sample would leave the gate's assumption intact for these organs."
+      },
+      {
+        "title": "Test gated T cells on normal epithelium",
+        "plan": "Grow organoids from normal esophagus and bladder of older men with measured Y loss and expose them to T cells carrying a CEA activator and a Y-peptide blocker. Measure killing of Y-null and Y-retaining cells, with T cells gated on HLA loss for comparison. Survey Y loss by FISH across organs and ages in a tissue bank to map where the gate would be used.",
+        "outcomes": "Selective killing of Y-null normal cells, at rates that track their share, would demonstrate the liability directly and argue for a second safety input or organ screening. Killing that is rare or limited to some organs would narrow screening to those organs, and no killing of Y-null normal cells would suggest the gate is safer than the cell counts imply."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Would the blocker see a Y peptide on normal cells at all?",
+      "a": "Peptides from Y-chromosome genes are minor histocompatibility antigens, each presented by one HLA allele, and their density on normal epithelium is not known. If it is too low to engage the blocker, the gate fails on Y-positive cells for a different reason. Measuring that density on normal esophagus and bladder would show whether the liability described here is the one that matters."
+    },
+    {
+      "q": "Could a second input rescue the design?",
+      "a": "Requiring loss of Y together with loss of an HLA allele, or choosing an activating antigen absent from the tissues with the most Y-null cells, would narrow the set of normal cells at risk. Partial deletions of Y recur in cancer [13], so the gene that supplies the blocker's peptide must lie in the deleted segment. The tissue pattern here, near zero in tongue and lung but about 2% in bladder and prostate of some men, suggests that screening would have to be organ-specific."
+    },
+    {
+      "q": "Is the liability largest where such a therapy would be used?",
+      "a": "Y loss in normal tissue is higher next to cancer than in cancer-free men [9], and it is common in the blood of aging men [6]. A loss-of-Y gate would be given to older men with cancer, so the normal tissue it meets may hold more Y-null cells than that of the donors studied here."
+    }
+  ],
+  "prior_art": "Using loss of Y as the off switch is not new. A 2023 patent lists peptides from Y-chromosome genes, lost through LOY, as the ligand of the blocking receptor [5], building on activator-blocker T cells gated on loss of heterozygosity [1][2]. LOY in normal tissue has also been reported, in bladder mucosa of men with bladder cancer [8], by FISH across organs [9], in 17% of healthy proximal tubule cells of donor kidneys before transplant [14], and as cell type-specific LOY across tissues in a biobank study [15]. We found no work that links LOY in normal tissue to the safety of a loss-of-Y gate, or that reports a Y-null share for normal esophageal epithelium. The FISH survey included esophageal samples but did not report them separately [9]. We add that link and an estimate of its size in public single-cell data.",
+  "data": [
+    {
+      "name": "Esophagus epithelium (Madissoon et al. 2019)",
+      "detail": "CELLxGENE dataset b07fb54c, Census release 2023-12-15. Raw UMI counts of 87,947 cells from six donors; 26,047 epithelial cells from two men in their sixties in 8 samples, and epithelial cells of four women for calibration.",
+      "links": [{"label": "cellxgene.cziscience.com", "url": "https://cellxgene.cziscience.com/collections/4d74781b-8186-4c9a-b659-ff4dc4601d91"}]
+    },
+    {
+      "name": "Tabula Sapiens (all cells)",
+      "detail": "CELLxGENE dataset 53d208b0, Census release 2023-12-15. 48,008 male epithelial cells from 10x data; 11 tissue samples from 4 men with at least 500 informative cells, and female epithelial cells for calibration.",
+      "links": [{"label": "cellxgene.cziscience.com", "url": "https://cellxgene.cziscience.com/collections/e5f58829-1a66-40b5-a624-9046778e74f5"}]
+    },
+    {
+      "name": "Colon epithelium (Kong et al. 2023)",
+      "detail": "CELLxGENE dataset 5ce42b38, Census release 2023-12-15. Normal donors only (9,849 male cells from 2 men); Crohn disease samples excluded.",
+      "links": [{"label": "cellxgene.cziscience.com", "url": "https://cellxgene.cziscience.com/collections/5c868b6f-62c5-4532-9d7f-a346ad4b50a7"}]
+    }
+  ],
+  "references": [
+    {"n": 1, "text": "Hamburger et al. 2020, Molecular Immunology. “Engineered T cells directed at tumors with defined allelic loss.”", "url": "https://doi.org/10.1016/j.molimm.2020.09.012"},
+    {"n": 2, "text": "Hwang et al. 2021, Proceedings of the National Academy of Sciences. “Targeting loss of heterozygosity for cancer-specific immunotherapy.”", "url": "https://doi.org/10.1073/pnas.2022410118"},
+    {"n": 3, "text": "ClinicalTrials.gov NCT05736731. Logic-gated CAR T cells for solid tumors that express CEA and have lost HLA-A*02.", "url": "https://clinicaltrials.gov/study/NCT05736731"},
+    {"n": 4, "text": "ClinicalTrials.gov NCT06051695. Logic-gated CAR T cells for solid tumors that express mesothelin and have lost HLA-A*02.", "url": "https://clinicaltrials.gov/study/NCT06051695"},
+    {"n": 5, "text": "Ando et al. US Patent 11,730,764 B2 (2023), assigned to A2 Biotherapeutics. “Compositions and methods for treating HER2 positive cancers.” Column 74: Y-chromosome peptides lost through LoY as inhibitor ligands.", "url": "https://patents.google.com/patent/US11730764B2"},
+    {"n": 6, "text": "Qi et al. 2023, Cell. “Loss of chromosome Y in primary tumors.”", "url": "https://doi.org/10.1016/j.cell.2023.06.006"},
+    {"n": 7, "text": "Plage et al. 2025, BMC Cancer. “Loss of chromosome Y is unrelated to the composition of the tumor microenvironment and patient prognosis in muscle-invasive urothelial bladder cancers.”", "url": "https://doi.org/10.1186/s12885-025-14019-w"},
+    {"n": 8, "text": "Stańkowska et al. 2024, Cancers. “Tumor predisposing post-zygotic chromosomal alterations in bladder cancer: insights from histologically normal urothelium.”", "url": "https://doi.org/10.3390/cancers16050961"},
+    {"n": 9, "text": "Gertych et al. 2026, JCI Insight. “Human Y chromosome pan-organ mapping reveals progressive mosaic loss from normal to cancer.”", "url": "https://doi.org/10.1172/jci.insight.201996"},
+    {"n": 10, "text": "Madissoon et al. 2019, Genome Biology. “scRNA-seq assessment of the human lung, spleen, and esophagus tissue stability after cold preservation.”", "url": "https://doi.org/10.1186/s13059-019-1906-x"},
+    {"n": 11, "text": "Tabula Sapiens Consortium 2022, Science. “The Tabula Sapiens: a multiple-organ, single-cell transcriptomic atlas of humans.”", "url": "https://doi.org/10.1126/science.abl4896"},
+    {"n": 12, "text": "Kong et al. 2023, Immunity. “The landscape of immune dysregulation in Crohn's disease revealed through single-cell transcriptomic profiling in the ileum and colon.”", "url": "https://doi.org/10.1016/j.immuni.2023.01.002"},
+    {"n": 13, "text": "Nguyen et al. 2026, Communications Biology. “Recurrent deletions and regulatory disruption of the Y chromosome in cancer.”", "url": "https://doi.org/10.1038/s42003-026-10875-9"},
+    {"n": 14, "text": "Malone et al. 2025, Annals of Surgery. “Mosaic loss of Y chromosome defines a proximal tubular cell state associated with recovery from DGF and of allograft quality and functional reserve post DCD kidney transplantation.”", "url": "https://doi.org/10.1097/SLA.0000000000006830"},
+    {"n": 15, "text": "Sato et al. 2026, Nature Medicine. “Genetic regulation across germline and somatic variation on the Y chromosome contributes to type 2 diabetes.”", "url": "https://doi.org/10.1038/s41591-026-04213-z"}
+  ],
+  "sketch": "sketches/y-loss-normal-tissue.svg"
+}

@@ -1,0 +1,259 @@
+{
+ "slug": "fibronectin-edb",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Oncology",
+ "modality": "Drug safety",
+ "topics": [
+  "Splicing",
+  "Extracellular matrix",
+  "Target safety"
+ ],
+ "title": "Healthy prostate, colon, and stomach may include fibronectin’s “tumor-specific” EDB exon more than most tumors",
+ "short": "EDB in healthy organs",
+ "card": "Healthy prostate, colon, and stomach splice fibronectin’s “tumor-specific” EDB exon into about a third of fibronectin RNA, more than most tumors, which may limit EDB-directed drugs and imaging there.",
+ "significance": "Drug developers treat EDB, an optional segment of the scaffold protein fibronectin, as a mark of cancer. Yet healthy prostate, colon, and stomach may include it in their RNA more often than most tumors do. Adult tissues were thought to leave it out, so antibodies, drug conjugates, cell therapies, and an imaging agent target it. Public RNA data show that these organs include EDB in about a third of their fibronectin RNA, at least as often as their own cancers. Prostate and stomach still make less EDB-containing RNA in total than most tumors, and antibody stains find little of the protein in most normal adult tissue. If the protein follows the RNA, EDB cannot mark cancer in these organs, and agents aimed at it there need another source of selectivity.",
+ "summary": "We propose that EDB, the fibronectin exon that cancer drugs treat as tumor-specific, is spliced into about a third of fibronectin RNA in healthy prostate, colon, and stomach. That share is higher than in most tumor types and no lower than in the tumors of those organs. EDB is a 91-residue domain that cells can add to fibronectin, a protein of the extracellular matrix, by alternative splicing. Antibody staining found it in fetal and tumor tissue but in only a few sites in normal adults [1], and it became a target. The EDB antibody L19 [2], fused to cytokines, is in a phase 3 trial [3], and antibody–drug conjugates against EDB-fibronectin have been developed [4], one of which is in clinical trials [5]. EDB-directed CAR T cells have been built [6][7], and a peptide-based MRI agent aimed at EDB-fibronectin is being tested in prostate cancer [8]. The premise rests on staining, but it is also stated for RNA. A CAR T study that found no EDB-fibronectin staining in a panel of normal human tissues concluded that it “is not expressed in normal tissues” [6]. A pan-cancer RNA study starts from the premise that oncofetal fibronectin has “little to no expression in normal tissue” [9], an exon-level screen listed EDB among targets with high cancer specificity [7], and the conjugate’s developers reported limited normal-tissue expression in GTEx [4].\n\nWe counted RNA-sequencing reads that join exon 24 of *FN1* to EDB, EDB to exon 26, or exon 24 directly to exon 26, in post-mortem GTEx tissues [10] and TCGA tumors, as aligned by recount3 [11] and served by Snaptron [12] (Fig. 1A). Healthy prostate included EDB in a median 33.3% of these reads (213 samples), transverse colon in 34.2% (378), and stomach in 32.0% (276), compared with 18.5% for 4,322 tumors of ten solid tumor types. Each organ exceeded the median of 27 of 33 tumor types (Fig. 1B). The share was as high in donors kept on a ventilator before death and barely changed with the time tissue waited before preservation (Fig. 1D). The share held in the GTEx consortium’s own alignment and in normal tissue removed at surgery next to tumors, and a small Human Protein Atlas cohort [13] gave somewhat lower values, 23% to 27%, with wide intervals (Fig. 1C). In 114 TCGA patients with tumor and adjacent normal tissue from one of the three organs, tumors did not include EDB more often than the normal tissue beside them. Breast, liver, head and neck, clear cell kidney, lung adenocarcinoma, and thyroid tumors, in which tumor-preferred EDB inclusion was reported [14], exceeded their adjacent normal tissue here by 5.6 to 17.1 points (Fig. 2A).\n\nThe amount of EDB RNA shows a different pattern from the share. Healthy prostate and stomach carry less EDB-containing RNA than most tumors, healthy colon carries more than colon and rectal cancers, and GTEx arteries carry several times more than the tumors (Fig. 2C). The values behind the main result were already visible in published data. In its Fig. 4, a pan-cancer study of TCGA and GTEx shows EDB transcripts at about 0.3 of fibronectin expression across normal tissues, and tumors below their own normal tissue in colon, rectum, bladder, and ovary [9]. Yet it describes EDB as a small share of fibronectin RNA and, citing little to no protein in healthy tissue, concludes that oncofetal fibronectin is a tumor-selective marker. All of this is RNA. Antibody staining finds little EDB-fibronectin in most normal adult tissues [1][4][5], so these organs may make the RNA without depositing much protein, or the stains may miss it. If the RNA result holds in fresh tissue, EDB inclusion cannot separate tumor from normal in prostate, colon, and stomach. Exon-level target screens would then need to compare each tumor with its own organ, and any selectivity of EDB-directed agents in these cancers would have to come from the amount and placement of the protein. Measuring EDB inclusion and EDB-fibronectin protein side by side in fresh normal and tumor tissue from these organs would be the most direct test.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Four-part figure showing the fibronectin junctions that include or skip the EDB exon, the median EDB share of 33 TCGA tumor types and 48 GTEx tissues, the share in prostate, colon, and stomach from GTEx, a second alignment, TCGA adjacent normal tissue, the Human Protein Atlas, and same-organ tumors, and the GTEx share by Hardy scale and ischemic time.",
+   "caption": "Healthy prostate, colon, and stomach include the EDB exon in about a third of fibronectin RNA in GTEx, and in a larger share than most tumor types in every source of tissue. (A) Reads joining *FN1* exon 24 to EDB (exon 25) or EDB to exon 26 mark inclusion; reads joining exon 24 to exon 26 mark skipping. The EDB share is the mean of the two inclusion junctions divided by that mean plus the skip junction. (B) Median EDB share of 33 TCGA primary tumor types (blue) and 48 GTEx tissues (gray; prostate, transverse colon, and stomach in magenta), each with at least 10 samples of at least 20 informative reads; vertical position is jitter. The dashed line is the pooled median of 4,322 tumors of ten solid tumor types (18.5%). (C) Median share with bootstrap 95% CI in each organ from GTEx (recount3 alignment), the GTEx consortium’s own alignment, TCGA normal tissue adjacent to tumors (prostate 49, colon 39, stomach 35 samples), the Human Protein Atlas, and TCGA tumors of the same organ (prostate 404, colon 374, rectum 133, stomach 411). (D) GTEx share in each organ by Hardy scale of death (0, ventilator case; 1 to 2, fast death; 3 to 4, slow death) and by quartile of ischemic time within the organ, with bootstrap 95% CIs.",
+   "after": 2
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Three-panel figure showing, for 15 TCGA tumor types, the tumor-minus-adjacent-normal difference in EDB share and the tumor-to-normal fold change in EDB RNA amount, and the median EDB RNA amount in GTEx prostate, colon, and stomach, the matching TCGA adjacent normal and tumor tissue, and three GTEx arteries split by noted plaque.",
+   "caption": "Tumors of prostate, colon, and stomach show no significant excess over the normal tissue beside them in EDB share or amount, unlike tumors in which tumor-preferred EDB inclusion was reported. (A) Median within-patient difference in EDB share, tumor minus adjacent normal, for TCGA tumor types with at least 10 pairs (number of pairs in parentheses). Magenta, the three organs of this bet; blue, the six tumor types with tumor-preferred EDB inclusion in an earlier matched analysis [14]; gray, others. (B) Median within-patient fold change in EDB RNA amount (inclusion reads per million junction reads), same pairs and order; this comparison is exploratory. (C) Median EDB inclusion reads per million junction reads in GTEx organs (filled magenta), TCGA adjacent normal tissue (open magenta) and tumors (blue) of the same organs, and GTEx arteries without (filled gray) and with (open gray) plaque noted by the pathologist. Dashed lines mark the median tumor type (3.31) and the pooled median of the ten tumor types (6.64). The artery comparison is exploratory.",
+   "after": 3
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "In GTEx, healthy prostate, transverse colon, and stomach include EDB in about a third of fibronectin junction reads, more than 27 of 33 tumor types.",
+   "body": "For each sample we averaged the reads on the two junctions that include EDB and divided by that average plus the reads on the junction that skips it [10][11][12]. Healthy prostate had a median share of 33.3% (95% CI 32.1% to 35.0%; 213 samples), transverse colon 34.2% (33.0% to 35.6%; 378), and stomach 32.0% (30.6% to 33.3%; 276). Ten solid tumor types pooled gave 18.5% (18.2% to 18.9%; 4,322 tumors). Among 33 TCGA tumor types, only uterine carcinosarcoma (65.7%), thyroid cancer (39.5%), testicular germ cell tumors (37.2%), sarcoma (35.6%), glioblastoma (35.1%), and uveal melanoma (34.8%) had higher medians than the three organs.\n\nEDB inclusion was common in healthy tissue, with 41 of 48 GTEx tissues at a median of 10% or more. Most tissues flagged as exceptions by antibody staining ranked high [1][4], although arteries had low shares (aorta 12.0%). Ovary was the highest GTEx tissue at 49.4%, and the muscle layer of the esophagus reached 32.9%, compared with 26.0% for its mucosa. Liver had 2.8% and lung 6.6%, so the measure gives low values where inclusion is rare.",
+   "limitations": "Junction shares measure RNA, and protein was not measured. The share is a ratio within fibronectin RNA and can shift with the mix of cells in a sample. Short-read counts could also misestimate inclusion if reads across the EDB junctions align less or more efficiently than reads across the skip junction. Ranks across 48 tissues were not corrected for multiple comparisons.",
+   "data": "GTEx v8 and TCGA junction counts from recount3 via Snaptron; GENCODE v44 MANE Select",
+   "method": "Junctions were taken from the MANE Select transcript ENST00000354785 (minus strand, GRCh38). A sample was informative with at least 20 reads of mean inclusion plus skip, and TCGA kept one primary tumor per patient (vial A first, then the deepest library). Group medians carry bootstrap 95% CIs (2,000 resamples), and groups with fewer than 10 informative samples were not ranked. The ten pooled tumor types were melanoma, lung adenocarcinoma and squamous carcinoma, clear cell kidney, pancreatic, breast, head and neck, ovarian, sarcoma, and prostate."
+  },
+  {
+   "heading": "The high share does not come from changes around death or from the alignment, and normal tissue removed at surgery shows it too.",
+   "body": "GTEx tissue comes from deceased donors, so we asked whether the share depends on how the donor died. In donors kept on a ventilator before death, the share was 33.4% in prostate (140 samples), 35.7% in transverse colon (285), and 31.9% in stomach (226). The lowest median of any group defined by Hardy scale or by quartile of ischemic time was 29.8%, in 16 stomach samples after slow deaths. In colon the share was slightly lower after fast or slow deaths than in ventilator cases (Fig. 1D). Ischemic time barely correlated with the share (Spearman ρ −0.09 to 0.00).\n\nThe GTEx consortium’s own alignment of the same GTEx samples gave 31.1% in prostate, 32.2% in colon, and 29.8% in stomach, with per-sample correlations of 0.92 to 0.96 against recount3. Normal tissue removed at surgery next to tumors in TCGA gave 31.6% in prostate (49 samples), 28.7% in colon (39), 29.4% in rectum (10), and 24.1% in stomach (35). A small Human Protein Atlas cohort [13], collected and sequenced separately from GTEx, gave 27.4% in prostate (4 samples), 22.8% in colon (5), and 26.5% in stomach (3) (Fig. 1C). These values are above the pooled tumors but, with wide intervals, not clearly above the tumors of the same organs.",
+   "limitations": "Ventilator cases are still deceased donors, and adjacent normal tissue comes from organs with cancer and may share changes with the tumor. The Human Protein Atlas groups are small and their intervals are wide.",
+   "data": "GTEx v8 sample attributes (Hardy scale, ischemic time) via Snaptron; GTEx portal v8 STAR junction table; TCGA adjacent normal samples (recount3); Human Protein Atlas tissue RNA-seq (ERP003613) via Snaptron srav3h",
+   "method": "Hardy groups were ventilator cases (scale 0), fast deaths (1 or 2), and slow deaths (3 or 4); ischemic-time quartiles were formed within each organ. GTEx and Human Protein Atlas samples sequenced in more than one run (lanes of one library, or a resequenced sample) count once, with their reads summed. The consortium table was read for the same three junctions, shares were computed with the same rules, and per-sample shares were compared with recount3 by Spearman correlation. The consortium medians use the 16,704 tissue samples found in both the consortium table and recount3, the recount3 medians all recount3 samples, and each median only samples that pass the read threshold in that alignment, so the two sample sets differ slightly; the correlations use samples that pass in both. TCGA adjacent normal tissue kept one sample per patient."
+  },
+  {
+   "heading": "Tumors of prostate, colon, and stomach include EDB no more often than the normal tissue beside them, unlike tumors of organs where inclusion is tumor-preferred.",
+   "body": "In patients with both a tumor and an adjacent normal sample in TCGA, the tumor-minus-normal difference in EDB share was −2.2 points in prostate (47 pairs; Wilcoxon P = 0.30), −6.2 points in colon (35 pairs; P = 0.0021), and +0.2 points in stomach (32 pairs; P = 0.77). The amount of EDB RNA did not rise significantly either. The median within-pair ratio was 0.82 in prostate (P = 0.024), 1.12 in colon (P = 0.97), and 1.80 in stomach (P = 0.79). Across all tumors, the medians were 28.3% for prostate cancer, 21.7% for colon and 21.3% for rectal cancer, and 23.2% for stomach cancer, each below the healthy organ in GTEx.\n\nAs a positive control, the six tumor types in which tumor-preferred EDB inclusion was reported from matched samples [14] all showed it here (Fig. 2A, B). Breast, liver, head and neck, clear cell kidney, lung adenocarcinoma, and thyroid tumors exceeded their normal tissue by 5.6 to 17.1 points (P ≤ 0.0087), with 6.5- to 53-fold more EDB RNA.",
+   "limitations": "Adjacent normal tissue is not healthy tissue. Each organ has few pairs, and the amount ratio depends on splicing but also on how much fibronectin a sample makes and on its mix of cells.",
+   "data": "TCGA primary tumors and adjacent normal tissue (recount3 junction counts via Snaptron)",
+   "method": "Pairs were matched by TCGA case and needed at least 20 informative reads in both samples. Differences and ratios are within-pair medians, with 0.1 reads per million added to each sample before taking ratios of amount. Two-sided Wilcoxon signed-rank tests compared the paired shares and the paired amounts (reads per million). Tumor types with at least 10 pairs are shown. The comparison of amount within pairs is exploratory."
+  },
+  {
+   "heading": "Healthy prostate and stomach carry less EDB RNA than most tumors, healthy colon does not, and arteries carry several-fold more (exploratory).",
+   "body": "EDB inclusion reads per million junction reads measure how much EDB-containing RNA a sample makes. The pooled ten tumor types had a median of 6.64 and the median tumor type 3.31. GTEx prostate had 1.95 (0.29 times the pooled tumors) and stomach 0.67 (0.10 times), below 22 and 30 of 33 tumor types. Stomach was far below stomach cancer (8.65). Transverse colon had 4.01, more than 19 of 33 tumor types and more than colon (2.80) and rectal (3.04) cancers.\n\nGTEx arteries were the reverse, with low shares (aorta 12.0%) but high amounts: 4.24 times the pooled tumors in aorta, 3.36 in tibial artery, and 2.83 in coronary artery. Because atherosclerotic plaque contains EDB-fibronectin [15], we split arteries by the GTEx pathologist’s notes. Aorta without noted plaque had 4.50 times the pooled tumor median (332 samples) and aorta with plaque 3.68 times (116 samples; P = 0.021). Coronary (2.83 against 2.74) and tibial (3.37 against 3.28) arteries showed no difference (Fig. 2C).",
+   "limitations": "Reads per million measure the RNA a sample makes and say nothing about protein deposited per gram of tissue. GTEx and TCGA libraries were also prepared differently, so amounts compared across the two cohorts are approximate. Protein studies point the other way for arteries. Normal arteries showed “little or essentially no” EDB-fibronectin [15], and adult aortic media makes fibronectin with neither extra domain [16]. The artery comparison is exploratory.",
+   "data": "GTEx v8 and TCGA junction counts and per-sample junction totals (recount3 via Snaptron); GTEx v8 pathology notes",
+   "method": "Amount is the mean of the two inclusion read counts per million junction reads in the sample, using all samples. Plaque counted as noted when the notes mentioned atherosclerosis, plaque, or atheroma without a negation. P values are from two-sided Mann–Whitney tests."
+  }
+ ],
+
+ "against": [
+  {
+   "heading": "Antibody stains find little EDB-fibronectin in most normal adult tissues, so the RNA may not become protein that drugs can bind.",
+   "body": "EDB was adopted as a target because staining found it in fetal and tumor tissue but in few normal adult sites [1], and later stains made for drug development agree [4][5]. In arteries, which carry several times the tumor level of EDB RNA, stains found little or no EDB-fibronectin [15], and adult aortic media makes fibronectin with neither extra domain [16]. If these organs make the RNA without depositing much protein, EDB-directed agents would stay selective there, and the RNA result would matter little in practice."
+  },
+  {
+   "heading": "The headline is a share within fibronectin RNA, and by amount healthy prostate and stomach make less EDB RNA than most tumors.",
+   "body": "A drug binds protein roughly in proportion to how much is made, not to the share of fibronectin that carries EDB. Healthy prostate had 0.29 times and stomach 0.10 times the EDB RNA of the pooled tumors, and stomach was far below stomach cancer (0.67 against 8.65 reads per million junction reads). An earlier RT-PCR study likewise found EDB mRNA in benign prostatic hyperplasia at 3.5-fold lower levels than in carcinoma [18]. By amount, stomach cancers far exceed their healthy organ, healthy prostate matches prostate tumors (1.95 against 2.01), and only healthy colon carries clearly more than its cancers."
+  },
+  {
+   "heading": "The share may reflect each organ's mix of cells, such as smooth muscle, rather than splicing in the cells that tumors arise from.",
+   "body": "A share computed from bulk RNA shifts with the cells in a sample. Colon, stomach, and prostate all contain smooth muscle, EDB has been seen in adult mouse smooth muscle [17], and in the esophagus the muscle layer reached 32.9%, compared with 26.0% for its mucosa. Tumor samples have a different stroma. Which cells include EDB in these organs is unknown, and if they lie mainly in muscle deep in the wall, circulating agents may reach them less readily than tumor vessels and stroma."
+  },
+  {
+   "heading": "Short-read junction counts from post-mortem and surgical tissue have not been checked against long reads or fresh healthy tissue.",
+   "body": "Inclusion was estimated from reads across three junctions, which would misstate the share if reads across the EDB junctions align more or less efficiently than reads across the skip junction. The GTEx consortium's own alignment agreed, but it used the same short reads, and GTEx and TCGA libraries were prepared differently. GTEx tissue is post-mortem, and adjacent normal tissue comes from organs with cancer. The checks on circumstances of death and on surgical tissue argue against an artifact, but neither long reads nor fresh healthy tissue have confirmed the result."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Check inclusion in long reads and fresh tissue",
+    "plan": "Count EDB inclusion in public long-read RNA data from normal tissues and in independent short-read studies of fresh normal prostate, colon, and stomach, comparing each with tumors of the same organ. Align simulated reads across the three junctions to test whether the EDB and skip junctions align equally well.",
+    "outcomes": "Shares near a third in long reads and fresh tissue, with equal alignment across junctions, would remove the main technical doubts. Clearly lower shares in long reads would point to a short-read bias, and high shares in some organs but not others would narrow the claim before new tissue is collected."
+   },
+   {
+    "title": "Measure EDB RNA and protein in surgical tissue",
+    "plan": "In fresh surgical tissue from about ten patients per organ, measure EDB inclusion in normal prostate, colon, and stomach and in tumors from the same patients by junction-specific digital PCR or long-read sequencing of the *FN1* exon 24 to 26 region. Measure EDB-fibronectin protein in the same samples by EDB antibody staining and by targeted mass spectrometry of a peptide unique to EDB.",
+    "outcomes": "If normal tissue in at least two of the three organs includes EDB in more than a fifth of *FN1* transcripts, above the 18.5% tumor reference and no less often than the matched tumor, the RNA claim would be confirmed in fresh tissue. Lower inclusion in most organs would point to post-mortem or alignment effects, and RNA without matching protein would place any selectivity in deposition rather than splicing."
+   },
+   {
+    "title": "Compare agent uptake in normal organs",
+    "plan": "In patients imaged with an EDB-directed agent, such as the MRI agent being tested in prostate cancer, compare signal in normal prostate, colon, and stomach with signal in tumor, and stain matched biopsies or resections for EDB-fibronectin. Map the cells that include EDB in the same tissue by in situ hybridization.",
+    "outcomes": "Normal-organ signal near tumor signal would mean EDB-directed agents need another source of selectivity in these cancers. A clear tumor excess despite similar RNA shares would show that the amount and placement of the protein provide the selectivity, and normal signal in only some organs would point to organ-by-organ use of these agents."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Do healthy prostate, colon, and stomach make EDB-fibronectin protein?",
+   "a": "Staining with the first EDB antibody found the protein in normal adults only in synovium, some vessels, the ovarian interstitium, and myometrium [1]. The developers of an EDB conjugate saw staining in the muscle layers of the gut and in ovary and found no on-target toxicity in monkeys [4], and a recent staining assay found EDB-fibronectin only minimally in normal tissue [5]. Adult visceral smooth muscle stained for fibronectin with the other extra domain, EDA, rather than EDB [16]. If these organs make EDB RNA without much protein, that gap is itself worth explaining. Targeted mass spectrometry of an EDB peptide in the same samples as an RNA assay would show whether the RNA or the stains better reflect the protein present."
+  },
+  {
+   "q": "Which cells include EDB in these organs?",
+   "a": "Bulk RNA cannot say. Smooth muscle is one candidate: the muscle layer of the esophagus had a share of 32.9% (its mucosa 26.0%), the conjugate developers’ staining exceptions were in gut muscle [4], and in adult mice the equivalent segment, EIIIB, was detected in smooth muscle of the gastrointestinal and genitourinary tracts [17]. In situ hybridization with probes for the inclusion and skip junctions would place the RNA in tissue sections."
+  },
+  {
+   "q": "What would this change for EDB-directed drugs and imaging?",
+   "a": "At the RNA level, prostate, colon, and stomach cancers offer no EDB margin over the normal tissue beside them, whereas breast, liver, head and neck, clear cell kidney, lung adenocarcinoma, and thyroid cancers make 6.5- to 53-fold more EDB RNA than theirs. If protein follows the RNA, the second group would be the cleaner first indications, and in the first group an EDB-directed drug or scan would depend on how much matrix a tumor deposits and where. Exon-level target screens that compare tumors with pooled normal tissue would need a same-organ comparison before calling EDB cancer-specific."
+  }
+ ],
+ "prior_art": "A pan-cancer analysis of TCGA and GTEx shows the key values in its Fig. 4: EDB-containing transcripts at about 0.3 of *FN1* expression across 25 normal tissues, and tumors below their own normal tissue for colon, rectum, bladder, and ovary. Its authors interpret the data as tumor overexpression and, citing little to no protein in healthy tissue, conclude that oncofetal fibronectin is a tumor-selective marker [9]. The values are therefore public, but the pattern was not reported. A study of matched tumor and normal RNA found EDB inclusion tumor-preferred in six cancer types [14]. Earlier, RT-PCR detected EDB-containing mRNA in benign prostatic hyperplasia, at 3.5-fold lower levels than in carcinoma [18], and in normal oral mucosa [19]. EDB inclusion was also measured in adult rat tissues [20] and seen in adult mouse smooth muscle [17]. We add the organ-by-organ comparison showing healthy prostate, colon, and stomach above most tumor types and at or above their own tumors, its stability against post-mortem effects and alignment, the paired comparison of amount, and the arterial excess.",
+ "data": [
+  {
+   "name": "GTEx v8 and TCGA junction counts (recount3, via Snaptron)",
+   "detail": "Reads on the three *FN1* junctions around EDB in 19,214 GTEx samples and 11,348 TCGA samples, with GTEx tissue, Hardy scale, ischemic time, and pathology notes, and TCGA sample type and case.",
+   "links": [
+    {
+     "label": "snaptron.cs.jhu.edu",
+     "url": "https://snaptron.cs.jhu.edu/"
+    }
+   ]
+  },
+  {
+   "name": "GTEx portal v8 junction table",
+   "detail": "Junction read counts from the GTEx consortium’s own STAR alignment for 17,382 samples, used as a second alignment.",
+   "links": [
+    {
+     "label": "gtexportal.org",
+     "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+    }
+   ]
+  },
+  {
+   "name": "Human Protein Atlas tissue RNA-seq (ERP003613, via Snaptron srav3h)",
+   "detail": "171 runs from 27 normal tissues, of which prostate, colon, and stomach were used as a separately sequenced check.",
+   "links": [
+    {
+     "label": "ebi.ac.uk/ena (ERP003613)",
+     "url": "https://www.ebi.ac.uk/ena/browser/view/ERP003613"
+    }
+   ]
+  },
+  {
+   "name": "GENCODE v44",
+   "detail": "MANE Select exons of *FN1* (ENST00000354785), used to confirm the junction coordinates.",
+   "links": [
+    {
+     "label": "gencodegenes.org",
+     "url": "https://www.gencodegenes.org/human/release_44.html"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Carnemolla et al. 1989, Journal of Cell Biology. “A tumor-associated fibronectin isoform generated by alternative splicing of messenger RNA precursors.”",
+   "url": "https://doi.org/10.1083/jcb.108.3.1139"
+  },
+  {
+   "n": 2,
+   "text": "Pini et al. 1998, Journal of Biological Chemistry. “Design and use of a phage display library. Human antibodies with subnanomolar affinity against a marker of angiogenesis eluted from a two-dimensional gel.”",
+   "url": "https://doi.org/10.1074/jbc.273.34.21769"
+  },
+  {
+   "n": 3,
+   "text": "ClinicalTrials.gov record NCT02938299, phase 3 trial of neoadjuvant intratumoral L19IL2/L19TNF followed by surgery versus surgery alone in stage III B/C melanoma.",
+   "url": "https://clinicaltrials.gov/study/NCT02938299"
+  },
+  {
+   "n": 4,
+   "text": "Hooper et al. 2022, Molecular Cancer Therapeutics. “Anti-extra domain B splice variant of fibronectin antibody–drug conjugate eliminates tumors with enhanced efficacy when combined with checkpoint blockade.”",
+   "url": "https://doi.org/10.1158/1535-7163.MCT-22-0099"
+  },
+  {
+   "n": 5,
+   "text": "Lewandowski et al. 2026, Laboratory Investigation. “Development of a novel immunohistochemistry assay to characterize extradomain-B of fibronectin (EDB+FN) protein expression in solid tumors.”",
+   "url": "https://doi.org/10.1016/j.labinv.2026.106156"
+  },
+  {
+   "n": 6,
+   "text": "Zhang et al. 2023, Journal for ImmunoTherapy of Cancer. “Treating solid tumors with TCR-based chimeric antigen receptor targeting extra domain B-containing fibronectin.”",
+   "url": "https://doi.org/10.1136/jitc-2023-007199"
+  },
+  {
+   "n": 7,
+   "text": "Shaw et al. 2024, Nature Communications. “Discovery of immunotherapy targets for pediatric solid and brain tumors by exon-level expression.”",
+   "url": "https://doi.org/10.1038/s41467-024-47649-y"
+  },
+  {
+   "n": 8,
+   "text": "ClinicalTrials.gov record NCT06262139, phase 1/2 evaluation of a peptide-based, EDB-fibronectin-targeted MRI contrast agent in patients with prostate cancer scheduled for radical prostatectomy.",
+   "url": "https://clinicaltrials.gov/study/NCT06262139"
+  },
+  {
+   "n": 9,
+   "text": "Hall et al. 2023, Cells. “RNA-Seq analysis of extradomain A and extradomain B fibronectin as extracellular matrix markers for cancer.”",
+   "url": "https://doi.org/10.3390/cells12050685"
+  },
+  {
+   "n": 10,
+   "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+   "url": "https://doi.org/10.1126/science.aaz1776"
+  },
+  {
+   "n": 11,
+   "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+   "url": "https://doi.org/10.1186/s13059-021-02533-6"
+  },
+  {
+   "n": 12,
+   "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+   "url": "https://doi.org/10.1093/bioinformatics/btx547"
+  },
+  {
+   "n": 13,
+   "text": "Fagerberg et al. 2014, Molecular & Cellular Proteomics. “Analysis of the human tissue-specific expression by genome-wide integration of transcriptomics and antibody-based proteomics.”",
+   "url": "https://doi.org/10.1074/mcp.M113.035600"
+  },
+  {
+   "n": 14,
+   "text": "Danan-Gotthold et al. 2015, Nucleic Acids Research. “Identification of recurrent regulated alternative splicing events across human solid tumors.”",
+   "url": "https://doi.org/10.1093/nar/gkv210"
+  },
+  {
+   "n": 15,
+   "text": "Yu et al. 2018, Theranostics. “Nanoparticles targeting extra domain B of fibronectin-specific to the atherosclerotic lesion types III, IV, and V-enhance plaque detection and cargo delivery.”",
+   "url": "https://doi.org/10.7150/thno.24365"
+  },
+  {
+   "n": 16,
+   "text": "Glukhova et al. 1990, Developmental Biology. “Expression of fibronectin variants in vascular and visceral smooth muscle cells in development.”",
+   "url": "https://doi.org/10.1016/0012-1606(90)90114-X"
+  },
+  {
+   "n": 17,
+   "text": "Peters, Chen, and Hynes 1996, Cell Adhesion and Communication. “Fibronectin isoform distribution in the mouse. II. Differential distribution of the alternatively spliced EIIIB, EIIIA, and V segments in the adult mouse.”",
+   "url": "https://doi.org/10.3109/15419069609010767"
+  },
+  {
+   "n": 18,
+   "text": "Albrecht et al. 1999, Histochemistry and Cell Biology. “Fibronectin in human prostatic cells in vivo and in vitro: expression, distribution, and pathological significance.”",
+   "url": "https://doi.org/10.1007/s004180050391"
+  },
+  {
+   "n": 19,
+   "text": "Mighell et al. 1997, Oral Oncology. “RT-PCR investigation of fibronectin mRNA isoforms in malignant, normal and reactive oral mucosa.”",
+   "url": "https://doi.org/10.1016/S0964-1955(96)00074-7"
+  },
+  {
+   "n": 20,
+   "text": "Pagani et al. 1991, Journal of Cell Biology. “Tissue-specific splicing pattern of fibronectin messenger RNA precursor during development and aging in rat.”",
+   "url": "https://doi.org/10.1083/jcb.113.5.1223"
+  }
+ ],
+ "sketch": "sketches/fibronectin-edb.svg"
+}

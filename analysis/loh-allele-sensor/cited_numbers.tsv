@@ -1,0 +1,26 @@
+number	field	source	note
+87	summary; followups[0].a	[6]	Qin et al. 2025 Results: endogenous heterozygous NRAS c.181A>U in HepG2 "with the fold activation up to 87-fold" (Figure 3D), with co-transfected ADAR2 (E488Q)
+203	summary; evidence[4].body	[11]	Borel et al. 2015 abstract: "203 single human primary fibroblasts over 133,633 unique heterozygous single-nucleotide variants"
+133,633	evidence[4].body	[11]	Borel et al. 2015 abstract (as above)
+76.4	summary; evidence[4].body	[11]	Borel et al. 2015 abstract: "76.4% of the hetSNVs displayed stochastic monoallelic expression in single cells"
+1	summary; evidence[4].body; figures; evidence	[12]; parameter	Reinius et al. 2016 abstract: clonal aRME "surprisingly scarce (<1% of genes) and mainly affected the most weakly expressed genes"
+100	summary; evidence[4].body	[13]	Heskett et al. 2026 abstract: "we characterize >100 autosomal loci with allele-specific epigenetic regulation"; "stochastic, yet mitotically stable"
+43	evidence[4].body; followups[2].a	[18]	Ajore et al. 2017 abstract: "hemizygous RPG deletions are common, occurring in about 43% of 10,744 cancer specimens and cell lines"
+10,744	evidence[4].body; followups[2].a	[18]	Ajore et al. 2017 abstract (as above)
+2	title; card; summary; figures; evidence	parameter	the 2:1 allele-ratio threshold (common.py; a cell is beyond 2:1 when |log2 ratio - median| > 1)
+0.0001	figures[0].caption	parameter	display floor of Fig. 1B (values below 1e-6 drawn at 1e-6, i.e. 0.0001%)
+0.001	figures[0].caption	parameter	display floor of Fig. 1D (values below 1e-5 drawn at 1e-5, i.e. 0.001%)
+95	evidence[3].limitations	parameter	a deep cell counts as monoallelic when more than 95% of its allele-informative UMIs come from one allele (03_decide.py diagnostic)
+50	evidence[0].body; evidence[3].limitations	parameter	minimum TPM per tissue for the expression filter (common.H1_TPM); minimum UMIs for a deep cell in the monoallelic diagnostic
+10	evidence[0].body	parameter	minimum number of human tissues at >= 50 TPM (common.H1_NTIS); tenth-highest tissue TPM used for molecule noise
+1.3	evidence[0].body; followups[1].a	parameter	maximum lead-eQTL allelic fold change (common.H2_AFC)
+20	evidence[0].body	parameter	minimum count of quiet genes for a broad design space (at least 20 quiet genes at 6 h); also minimum UMIs per cell for the pooled tail check (02_fit.py)
+5	evidence[0].body; evidence[2].method	parameter	count below which the premise fails outright (fewer than 5 quiet genes at 24 h); minimum allele-informative UMIs for a counted cell
+400	figures[0].caption; evidence[0].body; terms.levels[0].plan	parameter	expression level marking the lowest TPM among quiet genes (dashed line in Fig. 1B; 401.2 TPM observed) and the gene-choice threshold of the proposed experiment
+30	figures[0].caption; evidence[1].body	parameter	minimum cells with >= 100 UMIs for a gene to enter the raw check
+9	figures[1].caption	parameter	fixed mRNA half-life (h) in a sensitivity analysis
+13	figures[1].caption	parameter	fixed mRNA half-life (h) in a sensitivity analysis
+384	terms.levels[0].plan	parameter	number of cells in the proposed experiment
+3	terms.levels[0].outcomes	parameter	number of genes of 5 that must pass in the proposed experiment
+4	terms.levels[1].outcomes	parameter	minimum fold discrimination of a single sensor arm in the proposed experiment
+188	evidence[2].body; data[0]	[10]	Larsson et al. 2019 Results: "We applied the same procedure to 188 mouse embryonic stem cells"; the released C57 mESC table has 94 of them (all 94 also in the 188-cell CAST table), and only those 94 are analyzed

@@ -1,0 +1,137 @@
+{
+  "slug": "fly-mouse-aging-agreement",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Data quality",
+  "topics": ["Brain aging", "Cross-species", "Glia", "Single-cell RNA"],
+
+  "title": "Fly-mouse agreement on glial aging may not measure conservation, as same-species datasets can agree as poorly",
+  "short": "Fly-mouse aging agreement",
+  "card": "Fly and mouse glial age effects barely correlate genome-wide. Two fly datasets, like some mouse and human pairs, agree little better, so the weak correlation need not mean that aging diverged.",
+
+  "significance": "A near-zero genome-wide correlation between fly and mouse age effects in brain glia may say little about whether aging is conserved, because two datasets from one species can correlate just as weakly. Two fly datasets agreed at ρ = 0.18 for glia and 0.04 for neurons, compared with fly-mouse values of 0.00 to 0.10. In mammals the benchmark depended on the pair: for oligodendrocytes, two mouse datasets agreed at 0.07 and two large human cohorts at 0.08, but a better-matched mouse pair agreed at 0.47. This matters because studies of aging across species often treat weak genome-wide agreement as evidence that aging programs diverged. Until two fly datasets agree with each other, a fly-mouse correlation cannot separate such divergence from differences between datasets.",
+
+  "summary": "We propose that genome-wide agreement between fly and mouse age effects in brain glia cannot, on its own, show whether aging is conserved, because two datasets from the same species can agree just as poorly. Comparisons of aging transcriptomes across species report both shared features, such as ribosomal protein genes among the aging clock genes common to fly and mouse [1], and little overlap of individual genes between or within species [2][3]. Recent analyses have taken weak agreement across species as evidence that aging programs diverge [4][5], while a study of more than 11,000 mammalian transcriptomes found age-related changes conserved across species and cell types [6]. A correlation between species is limited by the agreement between independent datasets within each species, and that benchmark is rarely measured for single-cell brain data.\n\nIn each dataset, we summed each animal's or donor's cells of one class into a single profile (pseudobulk) and estimated the age effect on every gene. We then compared datasets by the Spearman correlation of their t statistics (Fig. 1A). Glia from the Aging Fly Cell Atlas (AFCA) [1] agreed with mouse oligodendrocytes from Ximerakis et al. [7] at ρ = 0.098 over 2,396 one-to-one orthologs, and AFCA ensheathing glia at −0.001 (Fig. 1F). Of 63 genes significant in both, 34 changed in the same direction (P = 0.61). Within species, agreement was similarly low. Oligodendrocytes from Ximerakis et al. and from Tabula Muris Senis [8] agreed at 0.073 over 8,502 genes (Fig. 1D), and AFCA and Davie et al. [9] at 0.039 for neurons and 0.18 for glia. Oligodendrocytes from two PsychAD cohorts [10] of 210 and 88 donors agreed at 0.076, while neurons, oligodendrocyte precursor cells (OPCs), astrocytes, and microglia from the same donors agreed at 0.38 to 0.55 (Fig. 1C). Among genes in the top third of expression in both mouse datasets, agreement was still 0.012.\n\nGenes that changed strongly in both datasets did agree in direction within mouse and human: 86 of 114 genes significant in both mouse datasets and 46 of 47 in the two PsychAD cohorts, compared with 34 of 63 between fly and mouse (Fig. 1B). On this test, fly glia and mouse oligodendrocytes agreed no better than chance, although few genes entered it. The two fly datasets shared too few significant genes for a within-species comparison. The within-species benchmark also depends on which datasets are paired. The Allen mouse aging data [11] agreed with the Ximerakis oligodendrocytes at ρ = 0.47 over 10,294 genes, with 658 of 680 jointly significant genes changing in the same direction, and with Tabula Muris Senis at 0.25 (Fig. 1E). Compared with that pair, the fly-mouse values are low, so the claim rests on the fly data. The two fly datasets agree with each other at only 0.04 to 0.18, and within each sex, each AFCA age was sequenced in a different run. With these fly data, a genome-wide fly-mouse correlation cannot separate divergence of aging from differences between datasets. Fly datasets that agree with each other as well as the best mouse pair would be needed first.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: Spearman correlations of glial and neuronal age effects between fly, mouse, and human datasets, near zero for fly-mouse pairs and for several same-species pairs but 0.47 for one mouse pair; fractions of jointly significant genes changing in the same direction, high within species and near one half between fly and mouse; correlations between two human cohorts by cell class, lowest for oligodendrocytes; and gene-level scatter plots of mouse oligodendrocyte age effects against Tabula Muris Senis, Allen, and fly glia.",
+      "caption": "Genome-wide agreement of age effects is as low within some same-species pairs as between fly and mouse. (A) Spearman correlation (ρ) of gene age-effect t statistics between datasets; open circles, fly models that include sequencing run. OLG, oligodendrocytes. (B) Among genes with false discovery rate (FDR) < 0.1 in both datasets, the fraction changing in the same direction (counts at right); the dashed line marks one half. The two fly datasets share too few such genes to be shown. (C) Agreement between the PsychAD-A (210 donors) and PsychAD-B (88 donors) cohorts in each cell class; OPCs, oligodendrocyte precursor cells. (D to F) Ximerakis oligodendrocyte age effects (8 young against 8 old mice) against Tabula Muris Senis oligodendrocytes (12 mice), Allen mature oligodendrocytes (53 mice), and AFCA glia (36 samples, one-to-one orthologs); genes beyond the axis range are drawn at its edge as open circles.",
+      "after": 2
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "Across the genome, fly and mouse glial age effects barely correlate, and genes significant in both species agree in direction at chance.",
+      "body": "AFCA glia agreed with Ximerakis oligodendrocytes at ρ = 0.098 over 2,396 one-to-one orthologs, AFCA ensheathing glia at −0.001 over 1,294, and Davie glia at 0.019 over 2,297. Of 63 genes with FDR < 0.1 in both AFCA glia and mouse oligodendrocytes, 34 changed in the same direction (P = 0.61). For ensheathing glia, it was 10 of 26.",
+      "limitations": "Fly glial classes do not map one to one onto mouse oligodendrocytes, and only genes with one-to-one orthologs through human enter the comparison. In AFCA, within each sex, each age was sequenced in a different run. With run in the model, the AFCA glia value fell to 0.041.",
+      "data": "GEO GSE218661 (AFCA head nuclei, 36 samples aged 30, 50, or 70 days), GSE107451 (Davie et al. whole brain, 57,000 cells), and GSE129788 (Ximerakis et al., 16 mice); Ensembl Compara and BioMart release 116, FlyBase FB2026_04, and HGNC for gene matching",
+      "method": "Counts were summed per sample and cell class (at least 20 cells). Genes with at least 1 count per million in half of the samples were modeled as log2(CPM + 1) ~ age + sex (AFCA), ~ age + genotype (Davie, 6 to 50 days; each library, which holds cells of both sexes, as one sample), or ~ old (Ximerakis) by ordinary least squares. Agreement is the Spearman correlation of t statistics over shared genes; the sign test is a two-sided binomial test against one half."
+    },
+    {
+      "heading": "Two mouse datasets and two large human cohorts agree about oligodendrocyte aging about as poorly as fly and mouse do.",
+      "body": "Ximerakis and Tabula Muris Senis oligodendrocytes agreed at ρ = 0.073 over 8,502 genes, and at 0.012 over the 2,291 genes in the top third of expression in both. PsychAD-A (210 donors) and PsychAD-B (88 donors), which share no donors, agreed at 0.076 over 12,653 genes for oligodendrocytes, compared with 0.55 for neurons, 0.41 for OPCs, 0.39 for astrocytes, 0.38 for microglia, and 0.14 for endothelial cells. For comparison, Ximerakis oligodendrocytes agreed with the four pooled human cohorts [10][12][13] at 0.094 over 8,360 orthologs.",
+      "limitations": "The pairs differ in design: Tabula Muris Senis is plate-based data from 12 mice (7 aged 3 months and 5 aged 18 months or more), and PsychAD-B donors are younger (median 41 against 66.5 years). Pooling helps, since held-out human datasets (66 donors) agreed with the pooled discovery cohorts at 0.38 over 12,500 genes. A better-matched mouse pair, Ximerakis and Allen, agreed at 0.47 (see the first caveat).",
+      "data": "CZ CELLxGENE Discover datasets 98e5ea9f (Tabula Muris Senis brain, Smart-seq2), 37a17b78 and 5c97eeeb (PsychAD), 6f7fd0f1 (SEA-AD), d3cb449b (Parkinson's disease, control donors), and six held-out human brain datasets; CELLxGENE Census 2025-11-08 mouse gene table",
+      "method": "Tabula Muris Senis ~ old (18 or 20 against 3 months) + sex; each PsychAD cohort ~ age + sex; pooled human ~ age + sex + cohort; held-out datasets combined per gene by Stouffer's method weighted by the square root of the donor count. Agreement as in the first item."
+    },
+    {
+      "heading": "In mouse and human, genes that change strongly in two datasets agree in direction; between fly and mouse they do not.",
+      "body": "Of 114 genes with FDR < 0.1 in both Ximerakis and Tabula Muris Senis oligodendrocytes, 86 changed in the same direction (P = 4.8 × 10⁻⁸). In the two PsychAD cohorts, it was 46 of 47. Between fly glia and mouse oligodendrocytes it was 34 of 63, and between mouse oligodendrocytes and the pooled human cohorts 124 of 191.",
+      "limitations": "Genes significant in two datasets have larger effects than most, so this test asks a different question from the genome-wide correlation. The fly-mouse set is small. In the Davie data, no glial gene and only 7 neuronal genes reached FDR < 0.1. The two fly datasets therefore shared 2 significant neuronal genes and no glial ones, too few for this test. The AFCA tests treat the six libraries of each sex and age, which share a sequencing run, as independent samples.",
+      "data": "As in the first two items",
+      "method": "Genes with Benjamini-Hochberg FDR < 0.1 in both datasets; two-sided binomial test of the same-direction count against one half."
+    },
+    {
+      "heading": "The two fly datasets agree poorly with each other, so they cannot yet benchmark a fly-mouse comparison.",
+      "body": "AFCA and Davie agreed at ρ = 0.18 over 7,102 genes for glia and 0.039 over 7,409 genes for neurons. With sequencing run in the AFCA model, the values were −0.11 and 0.038. The AFCA authors reported that their differentially expressed genes were well correlated with those of the Davie study [1], but the genome-wide correlation does not reproduce this. With each Davie library as one sample, too few Davie genes reached FDR < 0.1 to compare the strongest genes.",
+      "limitations": "Davie glia were called from marker expression in clusters, and the two datasets cover different ages (6 to 50 against 30 to 70 days). The run-adjusted AFCA model estimates age only from comparisons between the sexes, so neither fly value is a clean benchmark.",
+      "data": "GEO GSE218661 (series matrix batch labels for runs) and GSE107451",
+      "method": "Davie gene symbols were matched to AFCA symbols through FlyBase identifiers. Every Davie library holds cells of both sexes, so each library is one sample. Agreement as in the first item."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "A well-matched pair of mouse datasets agrees closely, so the weak mouse benchmark reflects the datasets chosen",
+      "body": "Mature oligodendrocytes from 21 adult and 32 aged mice in the Allen mouse aging data [11] agreed with the Ximerakis oligodendrocytes at ρ = 0.47 over 10,294 genes, and 658 of 680 jointly significant genes changed in the same direction. Allen also agreed with Tabula Muris Senis at 0.25. Compared with this pair, the fly-mouse values of 0.00 to 0.10 are low, and the low Ximerakis and Tabula Muris Senis value looks specific to that pair. In human, held-out datasets agreed with the pooled discovery cohorts at 0.38, well above the PsychAD pair. The argument therefore rests on the fly datasets, which agree poorly with each other."
+    },
+    {
+      "heading": "Larger studies find conserved aging changes, so the argument here concerns one statistic only",
+      "body": "A study of more than 11,000 transcriptomes from several mammals found that age-related changes were conserved across species and cell types [6], and 31 of 33 aging clock genes shared by fly and mouse encode ribosomal proteins [1]. These findings point to conservation that a genome-wide correlation between two single datasets may not detect. We argue against reading that correlation as divergence, but we do not show whether aging programs are conserved."
+    },
+    {
+      "heading": "Fly age effects from AFCA are entangled with sequencing run",
+      "body": "In AFCA, within each sex, each age was sequenced in a different run, so run differences enter every age effect. Adding run to the model changed fly glia agreement with Davie from 0.18 to −0.11 and with mouse from 0.098 to 0.041, but that model can estimate age only from contrasts between the sexes. Run-balanced fly data could raise or lower both fly-fly and fly-mouse agreement."
+    },
+    {
+      "heading": "Weak overlap of gene-level aging changes within species was reported before",
+      "body": "A study of cardiac aging found little overlap of individual gene expression changes either between or within species [2], AGEMAP found no overall correlation of age regulation between mouse and human tissues [3], and single-cell differentially expressed genes for some brain diseases reproduce poorly across datasets [14]. We add the calibration in single-cell brain glia of fly, mouse, and human, including the well-matched mouse pair."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Build a fly benchmark from run-balanced data",
+        "plan": "Profile fly heads at two or more adult ages in two independent experiments, with ages balanced across sequencing runs and replicate lines. Compute fly-fly agreement of glial age effects with the same model, then fly-mouse agreement against the Allen and Ximerakis data.",
+        "outcomes": "Fly-fly agreement near the best mouse pair (about 0.4 to 0.5) with fly-mouse agreement near 0.1 would point to real divergence. Fly-fly agreement that stays low would confirm that genome-wide fly-mouse correlations cannot be interpreted, and intermediate values would set a usable ceiling."
+      },
+      {
+        "title": "Compare species on replicated genes",
+        "plan": "Define genes whose age effect replicates in two independent datasets of each species, then test whether their fly and mouse orthologs change in the same direction more often than one half, and whether shared pathways differ from those of non-replicated genes.",
+        "outcomes": "Same-direction rates well above one half would show conservation that the genome-wide correlation hides. Rates near one half among replicated genes would support divergence for those genes, and too few replicated genes would show the data are still underpowered."
+      },
+      {
+        "title": "Find what lowers oligodendrocyte agreement between cohorts",
+        "plan": "Within PsychAD-A and PsychAD-B, match donors on age range and brain region and split oligodendrocytes into subtypes, then recompute agreement of age effects and compare it with neurons.",
+        "outcomes": "Agreement rising toward the neuronal value after matching would point to cohort design. Agreement rising only within subtypes would point to subtype composition, and agreement that stays low would point to a property of oligodendrocyte aging itself or of how it is measured."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Does this mean aging is not conserved between flies and mammals?",
+      "a": "This analysis cannot say. Ribosomal protein genes dominate the aging clock genes that fly and mouse share [1], and a study of more than 11,000 mammalian transcriptomes found conserved changes [6]. Among genes significant in both, fly glia and mouse oligodendrocytes changed in the same direction no more often than chance (34 of 63), but that test rests on few genes. The point is narrower. A genome-wide correlation between two single datasets from different species cannot answer the question while the same statistic can be as low within one species."
+    },
+    {
+      "q": "Why would oligodendrocytes agree so much worse than neurons between two human cohorts?",
+      "a": "The cause is not known. Both cohorts are large, so sample size alone does not explain it, but the PsychAD-B donors are younger (median 41 against 66.5 years), and the cohorts could differ in which oligodendrocyte subtypes they capture. In mouse, oligodendrocyte agreement ranged from 0.073 (Ximerakis against Tabula Muris Senis) to 0.47 (Ximerakis against Allen), so the pairing of datasets matters as well as the cell class."
+    }
+  ],
+
+  "prior_art": "A study of bulk heart tissue reported that individual gene expression changes with age overlap little between or within species [2], and AGEMAP found no overall correlation of age regulation between mouse and human tissues [3]. A recent preprint found weak agreement of age effects between human cohorts and between species and interpreted the cross-species disagreement as biological [4]. Another found no aging-related co-expression modules shared across zebrafish, fly, and nematode and concluded that aging is not governed by a conserved universal program [5]. The AFCA authors reported that their differentially expressed genes correlated well with those of the Davie study [1], and Tabula Muris Senis aging scores were consistent between its two platforms [15]. Poor reproducibility of single-cell differentially expressed genes across datasets has been shown for some brain diseases [14]. We add a calibration for brain glia, comparing fly-mouse genome-wide agreement with same-species agreement in fly, mouse, and human single-cell data, including a well-matched mouse pair that sets a higher benchmark.",
+
+  "data": [
+    {"name": "Aging Fly Cell Atlas (GEO GSE218661)", "detail": "Head nuclei of male and female flies at 30, 50, and 70 days, with per-library batch labels from the series matrix.", "links": [{"label": "GSE218661", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218661"}]},
+    {"name": "Davie et al. 2018 fly brain data (GEO GSE107451)", "detail": "57,000-cell whole-brain 10x data from two genotypes at 0 to 50 days; libraries aged 6 days or more were used.", "links": [{"label": "GSE107451", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107451"}]},
+    {"name": "Ximerakis et al. 2019 mouse brain data (GEO GSE129788)", "detail": "Per-cell normalized values for 8 young and 8 old mice, converted back to counts.", "links": [{"label": "GSE129788", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129788"}]},
+    {"name": "Allen Brain Cell Atlas, Zeng-Aging-Mouse-10Xv3", "detail": "Release 20241130 raw counts; mature oligodendrocytes from unbiased libraries of 53 mice.", "links": [{"label": "Allen Brain Cell Atlas", "url": "https://portal.brain-map.org/atlases-and-data/bkp/abc-atlas"}]},
+    {"name": "CZ CELLxGENE Discover", "detail": "Tabula Muris Senis brain Smart-seq2, four human discovery cohorts, and six held-out human brain datasets, summed per donor and cell class.", "links": [{"label": "cellxgene.cziscience.com", "url": "https://cellxgene.cziscience.com/"}]},
+    {"name": "Gene matching", "detail": "Ensembl Compara 116 human-fly homologies, Ensembl 116 BioMart human-mouse orthologs, FlyBase FB2026_04 symbol and synonym table, and HGNC.", "links": [{"label": "Ensembl", "url": "https://www.ensembl.org/"}, {"label": "FlyBase", "url": "https://flybase.org/"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Lu et al. 2023, Science. “Aging Fly Cell Atlas identifies exhaustive aging features at cellular resolution.”", "url": "https://doi.org/10.1126/science.adg0934"},
+    {"n": 2, "text": "Cannon et al. 2017, Aging Cell. “Expression patterns of cardiac aging in Drosophila.”", "url": "https://doi.org/10.1111/acel.12559"},
+    {"n": 3, "text": "Zahn et al. 2007, PLoS Genetics. “AGEMAP: a gene expression database for aging in mice.”", "url": "https://doi.org/10.1371/journal.pgen.0030201"},
+    {"n": 4, "text": "Alipour 2026, arXiv (preprint). “Disjointed aging-associated transcriptomic changes and local cell-type fraction shifts across mammals and invertebrates.”", "url": "https://arxiv.org/abs/2612.19563"},
+    {"n": 5, "text": "Niu et al. 2024, bioRxiv (preprint). “Cross-species analysis reveals no universal programmed aging mechanism: insights from single-cell transcriptomics in zebrafish, fruit fly, and nematode.”", "url": "https://doi.org/10.1101/2024.10.28.620557"},
+    {"n": 6, "text": "Tyshkovskiy et al. 2026, Nature. “Universal transcriptomic hallmarks of mammalian ageing and mortality.”", "url": "https://doi.org/10.1038/s41586-026-10542-3"},
+    {"n": 7, "text": "Ximerakis et al. 2019, Nature Neuroscience. “Single-cell transcriptomic profiling of the aging mouse brain.”", "url": "https://doi.org/10.1038/s41593-019-0491-3"},
+    {"n": 8, "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”", "url": "https://doi.org/10.1038/s41586-020-2496-1"},
+    {"n": 9, "text": "Davie et al. 2018, Cell. “A single-cell transcriptome atlas of the aging Drosophila brain.”", "url": "https://doi.org/10.1016/j.cell.2018.05.057"},
+    {"n": 10, "text": "Lee et al. 2024, medRxiv (preprint). “Single-cell atlas of transcriptomic vulnerability across multiple neurodegenerative and neuropsychiatric diseases.”", "url": "https://doi.org/10.1101/2024.10.31.24316513"},
+    {"n": 11, "text": "Jin et al. 2025, Nature. “Brain-wide cell-type-specific transcriptomic signatures of healthy ageing in mice.”", "url": "https://doi.org/10.1038/s41586-024-08350-8"},
+    {"n": 12, "text": "Gabitto et al. 2024, Nature Neuroscience. “Integrated multimodal cell atlas of Alzheimer’s disease.”", "url": "https://doi.org/10.1038/s41593-024-01774-5"},
+    {"n": 13, "text": "Prashant N. M. et al. 2024, Scientific Data. “A multi-region single nucleus transcriptomic atlas of Parkinson’s disease.”", "url": "https://doi.org/10.1038/s41597-024-04117-y"},
+    {"n": 14, "text": "Nakatsuka et al. 2025, Nature Communications. “Improving reproducibility of differentially expressed genes in single-cell transcriptomic studies of neurodegenerative diseases through meta-analysis.”", "url": "https://doi.org/10.1038/s41467-025-62579-z"},
+    {"n": 15, "text": "Zhang et al. 2021, eLife. “Mouse aging cell atlas analysis reveals global and cell type-specific aging signatures.”", "url": "https://doi.org/10.7554/eLife.62293"}
+  ],
+
+  "sketch": "sketches/fly-mouse-aging-agreement.svg"
+}

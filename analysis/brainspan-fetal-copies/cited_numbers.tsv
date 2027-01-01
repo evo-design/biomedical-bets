@@ -1,0 +1,27 @@
+number	field	source	note
+25	all	identifier	age label, 25 post-conception weeks (pcw)
+26	all	identifier	age label, 26 pcw
+24	all	identifier	age label, 24 pcw
+37	all	identifier	age label, 37 pcw
+35	prior_art	identifier	age label, 35 pcw
+12	all	identifier	age label, 12 pcw (partner donor of the superior temporal cortex column)
+13	all	identifier	age label, 13 pcw (striatum sample copied by the 26 pcw cerebellum coverage file)
+16	against[2].body	identifier	age label, 16 pcw (start of pooled 16 to 26 pcw bins in some reanalyses)
+3	all	identifier	3-year-old donor; also FUMA's minimum of 3 samples per label [4]
+10	all	identifier	10-kb bins; v10 = Gencode version 10
+22	all	identifier	chromosome 22 (alignment comparison); also 22 columns at 25 pcw or later (numbers.json n_columns_ge25pcw)
+1	all	identifier	chromosome 1; mean RPKM threshold of 1; SFARI score 1; one log2 unit
+0.999	evidence[0].body	parameter	correlation threshold for counting a cross-donor pair as a copy
+0.995	all	parameter	correlation threshold quoted for the absence of near-identical pairs in v3c and the exon array
+1.5	all	parameter	fold-change threshold for ABAData prenatal values
+0.58	evidence[3].method	[4]	FUMA DEG threshold, absolute log fold change >= 0.58
+0.05	all	[4]	FUMA DEG threshold, Bonferroni-corrected P <= 0.05; SCHEMA meta Q < 0.05 gene-set threshold
+50	evidence[3].method	[4]	FUMA caps RPKM at 50 for heat-map values (also 50-fold MBP change, numbers.json aba_A1C_mbp_fold_replaced)
+29	evidence[3].body	[4]	FUMA age labels (also numbers.json fuma_n_age_labels)
+11	evidence[3].body	[4]	FUMA developmental stages
+19601	evidence[3].body	[4]	FUMA's reported gene count for developmental stages
+0.1	data[3]	parameter	ASC gene-set threshold q <= 0.1
+1.24	all	identifier	ABAData version 1.24.0
+3.14	data[2]	identifier	Bioconductor release 3.14
+0.01	evidence[2].method	parameter	pseudocount added to bin coverage before log2
+32	evidence[2].method	identifier	CRC-32 checksum (also 32 schizophrenia genes, numbers.json enrich_SCZ32_n_genes)

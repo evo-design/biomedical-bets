@@ -1,0 +1,16 @@
+number	field	source	note
+0.0001	figures[1].caption	parameter	plotting floor for expected F10 in Fig. 2B (05_fig2.py np.maximum(..., 1e-4))
+75	evidence[0].data; data[0]	identifier	Ensembl release 75, source of the one-to-one orthologs (fetch_data.sh BioMart query to the Feb 2014 archive)
+63	evidence[0].method	parameter	adult mouse stage P63 in the Cardoso-Moreira atlas (01_bulk.py adult_cols)
+42	evidence[0].method	parameter	adult rat stage P42 (01_bulk.py adult_cols)
+112	evidence[0].method	parameter	adult rat stage P112 (01_bulk.py adult_cols)
+84	evidence[0].method	parameter	adult rabbit stage P84 (01_bulk.py adult_cols)
+186	evidence[0].method	parameter	adult rabbit stage P186 (01_bulk.py adult_cols)
+10,000	evidence[3].method	parameter	CP10K scale factor (02_cells.py)
+5,022	against[3].body	[17]	Zannad et al. 2018 abstract: "A total of 5022 patients were followed for a median of 21.1 months"
+2.5	against[3].body	[17]	Zannad et al. 2018 abstract: "rivaroxaban at a dose of 2.5 mg twice daily"
+0.94	against[3].body	[17]	Zannad et al. 2018 abstract: primary end point "hazard ratio, 0.94; 95% confidence interval [CI], 0.84 to 1.05; P=0.27"
+95	against[3].body	[17]	same passage (95% confidence interval)
+0.84	against[3].body	[17]	same passage (lower confidence limit)
+1.05	against[3].body	[17]	same passage (upper confidence limit)
+100,000	evidence[1].method	parameter	minimum library size (counts) for a Tabula Muris Senis bulk sample (01_bulk.py MIN_LIBRARY)

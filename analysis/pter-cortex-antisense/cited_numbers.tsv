@@ -1,0 +1,28 @@
+number	field	source	note
+1	summary, evidence, captions	identifier	exon 1 (C1QL3 or PTER exon numbers)
+3	summary, evidence	identifier	exon 3 of the GTEx PTER collapsed model; also exons 3 to 5; 3′ end
+5	evidence, terms	identifier	PTER exon 5 / exons 3 to 5; 5′ half; also "within 5 bases" (parameter, ONT junction tolerance)
+6	summary, evidence, captions	identifier	GTEx v11 PTER exon 6
+10	evidence	identifier	chromosome 10; also "at least 10 oriented reads" (parameter)
+16484000	data, evidence	parameter	start of the bigWig window read, chr10:16,484,000-16,522,000
+16511046	evidence	identifier	start of GTEx PTER exon 6, chr10:16,511,046-16,513,733 (GRCh38)
+16514708	evidence, captions	identifier	C1QL3 intron chr10:16,514,708-16,520,477
+16484817	evidence	identifier	PTER junction coordinates (recount3 1-based introns)
+16486618	evidence	identifier	PTER junction coordinates
+16505161	evidence	identifier	PTER junction coordinates
+16437048	evidence	identifier	short-isoform junction coordinates
+30	evidence	parameter	library with 30% or more PTER-direction reads (pre-specified falsification share)
+50	summary, evidence	parameter	3′ ends within 50 bases of the cleavage cluster
+80	terms	parameter	win threshold, at least 80% in the C1QL3 orientation (the long-read support threshold)
+100	captions	parameter	100-base histogram bins
+255	evidence	parameter	MAPQ 255, uniquely mapped 10x reads
+10000	evidence	parameter	per 10,000 molecules
+40.6	summary	[4]	Human Protein Atlas brain nTPM for PTER (also parsed in numbers.json)
+116	evidence[0].data	identifier	Ensembl release 116 (gene models fetched from the REST API)
+513733	evidence[1].method	identifier	end of GTEx PTER exon 6, chr10:16,511,046-16,513,733 (the checker reads the end coordinate after the hyphen from its last six digits)
+520477	evidence, captions	identifier	end of the C1QL3 intron, chr10:16,514,708-16,520,477 (same tokenisation as above)
+522000	evidence[1].method; data	parameter	end of the bigWig window read, chr10:16,484,000-16,522,000 (same tokenisation)
+486351	evidence[3].method	identifier	end of PTER intron 3 and of the short-isoform junction (recount3 1-based introns)
+505019	evidence[3].method	identifier	end of PTER intron 4 (recount3 1-based introns)
+511045	evidence[3].method	identifier	end of PTER intron 5 (recount3 1-based introns)
+400	figures[0].caption	parameter	dot-size cap in Fig. 1D, read counts above 400 drawn at the same size (10_fig1.py clip upper=400)

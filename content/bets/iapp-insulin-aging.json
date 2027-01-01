@@ -1,0 +1,143 @@
+{
+  "slug": "iapp-insulin-aging",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Gene function",
+  "topics": ["Amylin", "Beta cells", "Pancreatic aging"],
+
+  "title": "Amylin (*IAPP*) RNA may decline with adult age relative to insulin and other beta-cell RNAs in human pancreas",
+  "short": "Amylin RNA and age",
+  "card": "Aging beta cells may make less RNA for amylin, an appetite-curbing hormone released with insulin, while insulin RNA holds steady. Older adults could then be short of amylin, though secretion data disagree.",
+
+  "significance": "As adults age, human beta cells may make less RNA for amylin, the hormone they release with insulin, while their insulin RNA holds steady. In 328 donors the amylin-to-insulin RNA ratio fell by about 17% per decade while other beta-cell transcripts kept pace, and two islet RNA-seq cohorts showed a similar slope, though islet microarrays did not. Amylin slows stomach emptying and curbs appetite after meals, and drugs that mimic it are given with insulin and are in development for obesity. This would be interesting because it would show aging tilting the balance between two hormones made by the same cells, possibly leaving older adults short of amylin. Secretion studies, however, found the two released in proportion at older ages, so the shift may be limited to RNA.",
+
+  "summary": "We propose that amylin (*IAPP*) RNA declines with adult age relative to insulin (*INS*) RNA and to other transcripts of the beta cells that make both hormones. A study of laser-captured islets from donors aged 1 to 81 years listed *IAPP* among genes that decreased with age, without comparing it with *INS* [1]. A 2026 study of beta-cell DNA methylation showed a borderline fall of *IAPP* RNA with age in beta cells (p = 0.06) [2]. The new finding is that the decline is selective. In GTEx pancreas from 328 donors aged 20 to 79 years [3], *IAPP* fell by 0.32 log2 units per decade after adjustment for sex, RNA integrity, ischemic time, and manner of death, while *INS* changed by −0.05 (P = 0.54). The *IAPP*/*INS* ratio fell by 0.27 log2 units per decade (P = 2.3 × 10⁻⁴), about 17% per decade, and *IAPP* fell by similar amounts relative to the granule transcripts *PCSK1*, *CPE*, and *CHGA*. Four other beta-cell transcripts kept pace with *INS*, with slopes between +0.0006 and +0.024 per decade (Fig. 1).\n\nIslet RNA sequencing points the same way. In 66 donors aged 16 to 69 years [4], *IAPP*/*INS* fell by 0.31 log2 units per decade (P = 0.018), or 0.27 (P = 0.052) without the one donor under 18. Control ratios stayed near zero, and the aging marker *CDKN2A* rose. In 116 HumanIslets donors [5] the slope was −0.30 (P = 0.0022), and in beta-cell pseudobulk of a 48-donor single-cell atlas [6] it was −0.32 (P = 0.027) (Fig. 2A). The HumanIslets and atlas results are fragile. The HumanIslets decline comes mostly from the 33 islet preparations isolated in 2019 (−0.65 per decade; −0.14 in the other 83, P = 0.25), although the two slopes did not differ significantly (interaction P = 0.12 to 0.16). Only in 2019 did *IAPP* also fall relative to other beta-cell transcripts (Fig. 2B). In the atlas, adjustment for the center that procured the islets reduced the slope to −0.20 (P = 0.11).\n\nTwo islet microarray cohorts found no decline, although each detected the rise of *CDKN2A* with age: −0.013 per decade in 89 donors [7] and +0.018 in 103 donors [8]. Microarray signals for *INS*, the most abundant islet transcript, may saturate and compress the ratio, but the disagreement between platforms is unresolved. Secretion data show no matching change. Older and younger adults released amylin and insulin at molar ratios of 1.5% and 1.4% [9], and plasma amylin did not track age in two studies [10][11]. The HumanIslets protein ratio did not fall with age either, but that assay also missed the lower ratio expected in type 2 diabetes [12] (Fig. 2C). Measuring amylin and insulin RNA, peptide, and secretion in islets from the same donors across adult ages would show whether the RNA shift reaches the hormone.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure from GTEx pancreas: the log2 ratio of IAPP to INS RNA in each donor by age decade, with means declining from the twenties to the seventies; IAPP RNA falling with age while INS RNA dips somewhat at middle ages, mostly because of a few samples with almost no INS RNA, without a steady trend; and adjusted changes per decade with confidence intervals, negative for IAPP and for IAPP relative to INS, PCSK1, CPE, and CHGA, and near zero for INS and for four other beta-cell transcripts relative to INS.",
+      "caption": "In GTEx pancreas, *IAPP* RNA falls with age relative to *INS*, while other beta-cell transcripts keep pace. (A) log2 ratio of *IAPP* to *INS* RNA (TPM + 1) in each of 328 donors by 10-year age bin (gray dots), with bin means and 95% confidence intervals; numbers of donors below. (B) *IAPP* and *INS* RNA by age bin relative to the mean of donors aged 20 to 29 (means and 95% confidence intervals); the dip of *INS* at middle ages comes mostly from 9 samples with almost no *INS* RNA, which sit at the top of A. (C) Change per decade of age with 95% confidence intervals, adjusted for sex, RNA integrity, ischemic time, and Hardy death scale, for *IAPP* and *INS* alone, for *IAPP* relative to *INS* and to three granule transcripts, and for four other beta-cell transcripts relative to *INS* (gray).",
+      "after": 1
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: a forest plot of the change in IAPP/INS per decade across cohorts, negative in GTEx pancreas, two islet RNA-seq cohorts, and atlas beta cells, strongest in HumanIslets 2019 isolations and weaker in other years and after center adjustment, and near zero in two islet microarray cohorts; HumanIslets partial correlations with age for IAPP/INS and for IAPP relative to four beta-cell genes, negative overall and in 2019 and near zero in other years; and RNA and protein IAPP/INS partial correlations with age and type 2 diabetes, with RNA negative for both and protein near zero for both.",
+      "caption": "*IAPP*/*INS* RNA against age across cohorts, and the checks that qualify the islet results. (A) Change in log2 *IAPP*/*INS* per decade with 95% confidence intervals. GTEx pancreas is adjusted as in Fig. 1, then also for collection center and expression batch year; GSE152111 islet RNA-seq (deposited normalized values) for sex, in all donors and in those 18 or older; HumanIslets islet RNA-seq (raw counts) for type 2 diabetes, BMI, sex, isolation year (as a linear term), purity, and cold ischemia time, in all donors, the 2019 isolations, and other years (an exploratory split); beta-cell pseudobulk of the single-cell atlas for sex and diabetes status, then also for procurement center, and in donors without type 2 diabetes; and the two islet microarray cohorts for sex, and GSE76894 also for type 2 diabetes. (B) HumanIslets partial rank correlations with age (same adjustments; bootstrap 95% intervals) of *IAPP*/*INS* and of *IAPP* relative to the mean of *PCSK1*, *G6PC2*, *SLC30A8*, and *ABCC8*, in all 116 donors, the 33 isolated in 2019, and the 83 from other years (exploratory). (C) In the 90 HumanIslets donors with both measurements, partial rank correlations of the RNA and protein *IAPP*/*INS* ratios with age and with type 2 diabetes.",
+      "after": 2
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "In 328 GTEx pancreases, *IAPP* RNA fell with age relative to *INS*, and four other beta-cell transcripts did not.",
+      "body": "Adjusted for sex, RNA integrity, ischemic time, and Hardy death scale, *IAPP* RNA fell by 0.32 log2 units per decade and *INS* by 0.05 (P = 0.54). The *IAPP*/*INS* ratio fell by 0.27 per decade (95% confidence interval −0.41 to −0.13; P = 2.3 × 10⁻⁴), and *IAPP* relative to *PCSK1*, *CPE*, and *CHGA* fell by 0.27, 0.31, and 0.29. *PCSK1*, *G6PC2*, *SLC30A8*, and *ABCC8* relative to *INS* changed by +0.0006 to +0.024 per decade (Fig. 1C). The ratio slope was −0.29 with collection center and expression batch year added (327 donors) and −0.27 in donors aged 30 to 69 (294 donors; P = 0.017). Without the 9 samples with almost no *INS* RNA (below 15 TPM, likely sampled without islets), the slope was −0.26 (P = 5.2 × 10⁻⁵), and −0.19 (P = 0.027) in donors aged 30 to 69.",
+      "limitations": "GTEx tissue is post-mortem, and ages are given in 10-year bins with only 5 donors in their seventies. Diabetes status is not in the public annotations, although type 2 diabetes lowered the ratio of IAPP-stained to insulin-stained islet cells in an immunostaining study of 10 pancreases [12] and the *IAPP*/*INS* RNA ratio in GSE76894 [8]. Bulk pancreas is mostly exocrine tissue, which the ratio design cancels only partly.",
+      "data": "GTEx v8 pancreas gene TPM (328 samples), sample attributes, and donor phenotypes",
+      "method": "Ordinary least squares of log2(TPM + 1) differences on age in decades (the lower bound of each 10-year bin), sex, RIN, ischemic time, and Hardy scale (1 merged with 2, and 3 with 4), with HC3 standard errors and t-based P values and intervals. The sensitivity model adds an indicator for the main collection center (against the other two combined) and expression batch year."
+    },
+    {
+      "heading": "An independent islet RNA-seq cohort of 66 donors gives a similar slope, with flat control ratios and a rising aging marker.",
+      "body": "In GSE152111, *IAPP*/*INS* fell by 0.31 log2 units per decade (95% confidence interval −0.57 to −0.06; P = 0.018) and *IAPP*/*PCSK1* by 0.39 (P = 0.0068). Without the one donor younger than 18, the slopes were −0.27 (P = 0.052) and −0.32 (P = 0.021). *PCSK1*, *G6PC2*, *SLC30A8*, and *ABCC8* relative to *INS* changed by −0.05 to +0.07 per decade, and *CDKN2A*, which rises with age in islets, increased by 0.38 per decade (P = 0.0006).",
+      "limitations": "The cohort spans ages 16 to 69, and its youngest donor strengthens the slope. The values are the depositors' normalized table, and the model adjusts for sex only.",
+      "data": "GEO GSE152111 (islet RNA-seq; normalized values in the supplementary workbook, donor age and sex in the series matrix)",
+      "method": "Ordinary least squares of differences of the deposited log2 values on age in decades and sex, with HC3 standard errors. Genes were matched by Ensembl identifier."
+    },
+    {
+      "heading": "In 116 HumanIslets donors the ratio also fell, but its selective part comes from islets isolated in one year.",
+      "body": "*IAPP*/*INS* fell by 0.30 log2 units per decade (95% confidence interval −0.49 to −0.11; P = 0.0022), a partial rank correlation with age of −0.28 (−0.44 to −0.11), and −0.26 (−0.43 to −0.06) with isolation year as a category (slope −0.25, P = 0.012). Leaving out any single year other than 2019 gave −0.26 to −0.35, but leaving out 2019 gave −0.11. The 33 donors isolated in 2019 had a slope of −0.65 and the other 83 one of −0.14 (P = 0.25), but the two slopes did not differ significantly (interaction P = 0.12 and 0.16 in rank and log-scale models, and P = 0.09 for a Fisher z comparison of the two partial correlations). *IAPP* relative to the mean of four other beta-cell transcripts had a partial correlation with age of −0.19 (−0.36 to +0.01) overall, −0.48 in 2019, and −0.01 in other years (Fig. 2B), because those transcripts also fell relative to *INS* (partial correlations −0.14 to −0.22).",
+      "limitations": "The year split is exploratory. The 2019 donors were 8 years younger at the median, and all beta-cell transcripts were higher relative to *INS* in 2019, which looks like a batch shift. The other years still detected the rise of *CDKN2A* with age (partial correlation 0.56).",
+      "data": "HumanIslets portal export (donor, isolation, cell composition, and bulk RNA-seq and proteomics tables)",
+      "method": "Partial Spearman correlations with age after residualizing ranks on type 2 diabetes, BMI, sex, isolation year (a linear term unless stated), purity, and cold ischemia time, with seeded bootstrap 95% intervals, and OLS slopes per decade with HC3 intervals. Ratios use raw counts plus 0.5."
+    },
+    {
+      "heading": "Within beta cells of a 48-donor single-cell atlas the ratio falls too, though procurement center absorbs part of it.",
+      "body": "In beta-cell pseudobulk, *IAPP*/*INS* fell by 0.32 log2 units per decade (95% confidence interval −0.61 to −0.04; P = 0.027), *IAPP*/*PCSK1* by 0.35 (P = 0.0009), and *IAPP*/*INS* by 0.34 in the 31 donors without type 2 diabetes (P = 0.016). *CDKN2A* rose by 0.30 per decade (P = 0.014), and *PCSK1*, *G6PC2*, *SLC30A8*, and *ABCC8* relative to *INS* changed by −0.13 to +0.02. With procurement center added, *IAPP*/*INS* fell by 0.20 (P = 0.11) and *IAPP*/*PCSK1* by 0.24 (P = 0.0048).",
+      "limitations": "The donors were aged 21 to 66, and the model cannot tell whether the center effect reflects islet handling or the ages of the donors each center received. Summing cells cannot separate a change within each beta cell from a shift between beta-cell states.",
+      "data": "CZ CELLxGENE Discover dataset 464a2c70-ebab-48c2-818d-be44c0a9c29e (245,878 islet cells from 48 donors; raw UMI counts)",
+      "method": "Raw UMI counts summed per donor over beta cells (donors with at least 10), log2 counts per million with 0.5 added, and OLS on age in decades, sex, and diabetes status (normal, prediabetes, type 2 diabetes), then with procurement center (8 donors without a label formed their own category). HC3 standard errors."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Two islet microarray cohorts show no decline, although both detect a known marker of islet aging",
+      "body": "In 103 donors of GSE76894, *IAPP*/*INS* changed by +0.018 log2 units per decade (95% confidence interval −0.040 to +0.076), while *CDKN2A* rose by 0.18 per decade (P = 1.2 × 10⁻⁶) and the ratio was 0.56 lower in type 2 diabetes (P = 5.3 × 10⁻⁵) [8]. In 89 donors of GSE50397 the slope was −0.013 (P = 0.81) and *CDKN2A* rose by 0.12 (P = 0.0003) [7]. Every positive result comes from RNA sequencing. The same 89 donors were also RNA-sequenced [7], but the deposited gene table (GEO GSE50244) merges *INS* with *IGF2* and *INS-IGF2* into one locus, so it is not analyzed here. Saturated *INS* probes could compress the ratio, and GSE50397 measures *INS* with a probe set shared with *INS-IGF2*, but the platforms could also differ for other reasons. Two further microarray cohorts (GSE76895 and GSE38642) were set aside because the rise of *CDKN2A* with age was borderline or absent in them, and neither showed a decline."
+    },
+    {
+      "heading": "Secretion and plasma studies find amylin and insulin released in proportion at older ages",
+      "body": "In a study of 19 adults, older and younger subjects released amylin and insulin at molar ratios of 1.5% and 1.4%, and the authors described parallel reductions in both hormones with age [9]. Basal and glucose-stimulated plasma amylin did not differ with age in another study [10], and in adults aged 60 and older plasma insulin fell with age while amylin did not [11]. RNA is not secretion, so the RNA ratio could fall while the released hormones stay in proportion."
+    },
+    {
+      "heading": "The HumanIslets islet protein ratio did not fall with age, though that assay looks insensitive",
+      "body": "In 90 donors with both measurements, the RNA ratio had a partial correlation with age of −0.27 (−0.45 to −0.08) and the protein ratio one of +0.03 (−0.19 to +0.27), a difference of −0.30 (−0.58 to −0.02). The protein assay missed the lower ratio in type 2 diabetes (−0.04, against −0.32 for RNA), and insulin protein did not track insulin RNA (rank correlation 0.04). The flat protein ratio is therefore inconclusive."
+    },
+    {
+      "heading": "Undiagnosed diabetes, tissue handling, and beta-cell states could mimic an age effect",
+      "body": "Type 2 diabetes lowered the ratio of IAPP-stained to insulin-stained islet cells in an immunostaining study of 10 pancreases [12] and the *IAPP*/*INS* RNA ratio in GSE76894 [8]. Its prevalence rises with age, and it is not recorded in the public GTEx annotations. Procurement center and isolation batch shifted the islet estimates. A 2026 single-cell meta-analysis preprint describes an aging-associated beta-cell trajectory and a metabolic-stress program in donors with a high metabolic burden, along which beta-cell identity programs erode [13]. A shift in the mix of beta-cell states could therefore explain part of the bulk signal."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Recheck in RNA-seq cohorts with diabetes status",
+        "plan": "Fit the same ratio models in further public pancreas and islet RNA-seq sets that record HbA1c, isolation batch, and purity, with *CDKN2A* as the positive control and the four beta-cell control ratios as negative controls.",
+        "outcomes": "A slope near −0.3 per decade with flat control ratios after HbA1c adjustment would strengthen the selective decline. A slope confined to single batches would point to a technical source, and a slope that disappears with HbA1c adjustment would point to diabetes."
+      },
+      {
+        "title": "Measure peptide and secretion by age",
+        "plan": "In islets from at least 40 donors aged 20 to 80, matched for HbA1c and center, measure *IAPP* and *INS* RNA, amylin and insulin peptide with an assay that detects the lower ratio in type 2 diabetes, and glucose-stimulated amylin and insulin release.",
+        "outcomes": "A fall in the peptide and release ratios that tracks the RNA would make the decline physiological. A fall in RNA alone would suggest compensation at translation or storage, and no fall in RNA would weaken the RNA result itself."
+      },
+      {
+        "title": "Resolve the change within beta cells",
+        "plan": "Count *IAPP* and *INS* transcripts per beta cell with in situ hybridization or single-cell RNA sequencing in pancreas sections from donors across adult ages, scoring beta-cell states alongside.",
+        "outcomes": "A uniform drop per cell would indicate a change in beta-cell programming, a growing low-*IAPP* subset would indicate a shift between states, and no difference per cell would point to composition or handling as the source of the bulk signal."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Is this a loss of beta cells?",
+      "a": "Probably not. In GTEx, *INS* and four other beta-cell transcripts held steady relative to one another while *IAPP* fell, which fewer beta cells would not produce. The change lies in what beta cells transcribe, or in the mix of beta-cell states."
+    },
+    {
+      "q": "Why might microarrays and RNA sequencing disagree?",
+      "a": "*INS* is by far the most abundant islet transcript, so microarray signals for it may saturate and hide changes in the ratio, and one array measures *INS* with a probe set shared with a readthrough transcript. RNA-seq ratios are sensitive to how much *INS* dominates a library, which varied between HumanIslets batches. Either platform could be misleading, and the data do not yet say which."
+    },
+    {
+      "q": "Why would it matter for patients?",
+      "a": "Only if the change reaches the hormone. Amylin analogs are given with insulin in diabetes and are being developed for obesity, and an age-related amylin deficit relative to insulin would affect who might benefit. The secretion studies [9][10][11] argue against such a deficit, so the peptide and release measurements above come first."
+    }
+  ],
+
+  "prior_art": "Seiron and colleagues listed *IAPP* among genes that decreased with age in laser-captured islets from donors aged 1 to 81 years, without comparing it with *INS* [1], and Manduchi and colleagues showed a borderline fall of *IAPP* RNA with age in beta-cell pseudobulk (p = 0.06) [2]. Dechenes and colleagues found amylin and insulin released in proportion at older ages [9], and Mitsukawa and colleagues [10] and Li and colleagues [11] found plasma amylin unchanged with age. Iki and Pour found a lower ratio of IAPP-stained to insulin-stained islet cells in 6 pancreases with type 2 diabetes than in 4 without [12], and a 2026 preprint describes aging-associated and metabolic-stress trajectories of beta-cell states along which beta-cell identity programs erode [13]. We show that the decline is selective: *IAPP* falls relative to *INS* and to other beta-cell transcripts in adult pancreas, with flat control ratios, and by a similar amount in two islet RNA-seq cohorts.",
+
+  "data": [
+    {"name": "GTEx v8", "detail": "Pancreas gene TPM for 328 donors with the public sample attributes and donor phenotypes (10-year age bins, sex, Hardy scale, RIN, ischemic time, center, and batch).", "links": [{"label": "gtexportal.org", "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"}]},
+    {"name": "GEO GSE152111, GSE50397, and GSE76894", "detail": "Islet RNA-seq of 66 donors (normalized values) and islet microarrays of 89 donors (read from the matrix of SuperSeries GSE50398, which holds the same arrays) and 103 donors, with donor age, sex, and diabetes status.", "links": [{"label": "GSE152111", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152111"}, {"label": "GSE50397", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50397"}, {"label": "GSE76894", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76894"}]},
+    {"name": "HumanIslets", "detail": "Portal export of donor, isolation, and cell composition tables with bulk islet RNA-seq counts and proteomics intensities.", "links": [{"label": "humanislets.com", "url": "https://www.humanislets.com/"}]},
+    {"name": "CZ CELLxGENE Discover", "detail": "Single-cell islet atlas of 48 donors (dataset 464a2c70-ebab-48c2-818d-be44c0a9c29e), raw UMI counts summed over beta cells per donor.", "links": [{"label": "cellxgene.cziscience.com", "url": "https://cellxgene.cziscience.com/"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Seiron et al. 2021, PLoS One. “Transcriptional analysis of islets of Langerhans from organ donors of different ages.”", "url": "https://doi.org/10.1371/journal.pone.0247888"},
+    {"n": 2, "text": "Manduchi et al. 2026, Nature Metabolism. “Epigenetic adaptation of beta cells across lifespan and disease.”", "url": "https://doi.org/10.1038/s42255-026-01495-y"},
+    {"n": 3, "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”", "url": "https://doi.org/10.1126/science.aaz1776"},
+    {"n": 4, "text": "Wong et al. 2026, Acta Physiologica. “Human islet miR-199a-5p and miR-214-3p associate with donor age, BMI, and sex and mediate cellular aging in islet-derived cells.”", "url": "https://doi.org/10.1111/apha.70277"},
+    {"n": 5, "text": "Ewald et al. 2025, Cell Metabolism. “HumanIslets.com: improving accessibility, integration, and usability of human research islet data.”", "url": "https://doi.org/10.1016/j.cmet.2024.09.001"},
+    {"n": 6, "text": "Bandesh et al. 2026, EMBO Journal. “Deep single-cell decoding of human pancreatic islets reveals T2D β-cell gene expression defects.”", "url": "https://doi.org/10.1038/s44318-026-00744-w"},
+    {"n": 7, "text": "Fadista et al. 2014, Proceedings of the National Academy of Sciences of the USA. “Global genomic and transcriptomic analysis of human pancreatic islets reveals novel genes influencing glucose metabolism.”", "url": "https://doi.org/10.1073/pnas.1402665111"},
+    {"n": 8, "text": "Solimena et al. 2018, Diabetologia. “Systems biology of the IMIDIA biobank from organ donors and pancreatectomised patients defines a novel transcriptomic signature of islets from individuals with type 2 diabetes.”", "url": "https://doi.org/10.1007/s00125-017-4500-3"},
+    {"n": 9, "text": "Dechenes et al. 1998, American Journal of Physiology. Endocrinology and Metabolism. “Human aging is associated with parallel reductions in insulin and amylin release.”", "url": "https://doi.org/10.1152/ajpendo.1998.275.5.E785"},
+    {"n": 10, "text": "Mitsukawa et al. 1992, Diabetes Research and Clinical Practice. “Effects of aging on plasma islet amyloid polypeptide basal level and response to oral glucose load.”", "url": "https://doi.org/10.1016/0168-8227(92)90016-K"},
+    {"n": 11, "text": "Li et al. 2016, Journal of Alzheimer's Disease. “Age and its association with low insulin and high amyloid-β peptides in blood.”", "url": "https://doi.org/10.3233/JAD-150428"},
+    {"n": 12, "text": "Iki and Pour 2007, Journal of Histochemistry and Cytochemistry. “Distribution of pancreatic endocrine cells including IAPP-expressing cells in non-diabetic and type 2 diabetic cases.”", "url": "https://doi.org/10.1369/jhc.6A7024.2006"},
+    {"n": 13, "text": "Iich 2026, bioRxiv (preprint). “Integrated meta-analysis of public human pancreatic single-cell transcriptomes reveals distinct beta-cell state trajectories across aging and diabetes.”", "url": "https://doi.org/10.64898/2026.01.27.701674"}
+  ],
+
+  "sketch": "sketches/iapp-insulin-aging.svg"
+}

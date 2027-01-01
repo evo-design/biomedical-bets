@@ -1,0 +1,309 @@
+{
+  "slug": "dll3-opcs",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug safety",
+  "topics": [
+    "On-target, off-tumor toxicity",
+    "Glioma",
+    "Single-cell RNA"
+  ],
+  "title": "Adult oligodendrocyte precursors may be an unexamined off-tumor site for DLL3-directed T-cell therapies",
+  "short": "DLL3 in brain precursors",
+  "card": "Oligodendrocyte precursors may be an unexamined off-tumor target of DLL3-directed T-cell therapies now entering brain-tumor trials. In healthy adult brains, they carry more *DLL3* RNA than any other cell type.",
+  "significance": "Oligodendrocyte precursors, dividing cells that persist through adult life and can replace myelin-making cells, may be the brain cells most exposed to DLL3-directed T-cell therapies outside a tumor. These treatments, which turn T cells against cells displaying the protein DLL3, are now in brain-tumor trials, one open from age 12. Their safety assessments found DLL3 in some neurons and do not mention other brain cells. Yet in healthy adult brains, the precursors carry 11 times more *DLL3* RNA per cell than neurons, the most of any cell type. If they also carry the protein on their surface, treatment could deplete them, and the white-matter damage would be easy to blame on radiotherapy or the tumor. A stain of normal brain could test this before many patients, children included, are treated.",
+  "summary": "We propose that oligodendrocyte precursor cells (OPCs), the dividing glial cells that generate new oligodendrocytes in the adult brain, are the cells of the healthy adult human brain with the most *DLL3* RNA, and that they may be an on-target, off-tumor site for the DLL3-directed T-cell therapies now entering glioma trials. DLL3 is a Notch ligand displayed on the surface of small-cell lung cancers, where the T-cell engager tarlatamab is active [1]. IDH-mutant gliomas stain intensely and uniformly for DLL3 [2], and their cells resemble OPCs and early committed oligodendrocyte progenitors [3]. DLL3 may therefore also mark normal cells of that lineage. Tarlatamab, a second engager (obrixtamig), and a DLL3-directed CAR-T product are in or about to enter brain-tumor trials, one of them open to patients from age 12 and another planned from age 2 [4][5][6][7]. The European regulator's assessment of tarlatamab reported *DLL3* transcripts in human brain at one or more per cell and generally weak, cytoplasmic DLL3 staining in neurons of four brain regions. It concluded that the data support a low risk of on-target, off-tumor toxicity in normal tissues [8]. That text does not mention glia, and a study of 20 non-tumor brains found DLL3 only in scattered neurons of one [2].\n\nWe pooled every healthy adult brain cell with raw counts in CZ CELLxGENE Discover [9]. The pool held 155,047 OPCs from 113 datasets, 102,941 of them from the Human Brain Cell Atlas [10]. Of these OPCs, 22.2% carried at least one *DLL3* transcript, at a pooled 0.49 counts per 10,000 (CP10K). That is 11.1 times the level in 4.6 million neurons (Fig. 1B). OPCs ranked first of 38 adult brain cell types with at least 1,000 cells, and the four highest of 61 central nervous system contexts all belonged to the OPC lineage. OPCs exceeded the other cells of their own dataset in all 112 datasets with enough of both (Fig. 1C, E). Marker genes ranked their own cell types first, and OPC nuclei had fewer counts than neuronal nuclei, so the excess is not a sequencing-depth effect (Fig. 1D, F). The OPC values are public in the Human Protein Atlas, which classifies *DLL3* as enhanced in OPCs [11], and *DLL3* has been listed among markers of early OPC-lineage cells [3]. No one has ranked OPCs against every other adult brain cell or considered what the ranking means for DLL3-directed therapy.\n\nTwo brain studies outside the collection, re-typed here without using *DLL3*, reproduce the excess at lower levels. In one, 6.45% of OPCs were positive, compared with 1.03% of other parenchymal nuclei [12]. In the other, the figures were 2.48% and 0.044% [13]. The odds ratios at matched sequencing depth were 7.23 and 36.9 (Fig. 2A–C). In two glioblastoma datasets, malignant cells carried 1.19 and 0.11 times the *DLL3* RNA of OPC-labeled cells of the same dataset [14][15] (Fig. 2D). Several facts argue against a liability. The regulator describes DLL3 as typically intracellular in normal cells [8], and in mouse embryos it lies mostly in the Golgi apparatus [16]. In mice, DLL3-directed CAR-T cells that also recognize mouse DLL3 caused no tissue damage in the brain [17]. The same OPCs carry more *EGFR* RNA than *DLL3* RNA (Fig. 2E, F), yet CAR-T cells that secrete an engager against wild-type EGFR, infused into the brain's ventricles, caused no dose-limiting toxicity in 3 patients [18]. DLL3 protein on the surface of adult human OPCs, which would decide the question, has not been measured, and a recent review notes that accessible surface DLL3 has not been quantified in any normal human tissue [19]. Chemotherapy that depletes oligodendrocyte-lineage cells leaves lasting deficits in myelin and cognition [20], so a positive stain would argue for white-matter imaging and cognitive follow-up in these trials, above all in children.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of a DLL3-directed engager linking a T cell to a glioma cell beside an OPC with DLL3 RNA; bars ranking adult brain and spinal cord cell types by DLL3 RNA with OPC-lineage cells on top; per-collection DLL3 detection in OPCs and in all other cells; a marker heatmap in which each marker peaks in its own cell type; a scatter of 112 datasets in which OPCs exceed other cells in every one; and mean counts per nucleus, lower in OPCs than in neurons.",
+      "caption": "In the healthy adult human brain, OPCs carry more *DLL3* RNA than any other cell type. (A) The question. A DLL3-directed engager links a T cell to a DLL3-positive glioma cell; adult OPCs contain *DLL3* RNA, but whether DLL3 reaches their surface is untested. (B) Pooled *DLL3* level (CP10K, log scale) in the ten highest of 61 adult central nervous system contexts (cell type by tissue, at least 200 cells), with four reference cell types and all brain neurons (magenta, OPC lineage; blue, neurons; gray, other cells). The pale bar is a progenitor population with OPC markers; the dashed line marks adult brain OPCs (0.49). (C) Fraction of cells with at least one *DLL3* count in each of the 7 collections with adult brain OPCs (number of OPCs in parentheses), OPCs against all other cells of the collection, with Wilson 95% intervals. (D) Pooled marker levels in adult brain cell types and neurons, scaled to each row's maximum; boxes mark the highest column. (E) Pooled *DLL3* in OPCs against all other cells of the same dataset for 112 datasets with at least 50 of each; dashed line, equality; one value below 0.003 is drawn at 0.003. (F) Mean counts per nucleus in adult brain OPCs (7,331) and neurons (26,778).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Seven-panel figure: DLL3 detection by cell type in two outside brain studies, highest in OPCs; DLL3 detection in OPCs and other nuclei across sequencing-depth deciles; DLL3 RNA in malignant, OPC-labeled, and other cells of two glioblastoma datasets; DLL3, EGFR, and PDGFRA RNA in healthy adult OPCs; and per-donor and per-sample OPC detection.",
+      "caption": "Outside cohorts reproduce the OPC excess, and *DLL3* RNA gives no window between glioblastoma cells and OPCs. (A) Nuclei with at least one *DLL3* count by marker-typed cell type in temporal-lobe tissue resected from 17 patients with epilepsy (Garcia); Wilson 95% intervals. (B) The same for 12 control samples typed by clustering (Yang). (C) *DLL3* detection in OPCs and in other parenchymal nuclei within each total-count decile of each study (deciles of all nuclei for Garcia and of OPC and other parenchymal nuclei for Yang). (D) Pooled *DLL3* in malignant, OPC-labeled, and other cells of two glioblastoma datasets; the dashed line marks healthy adult brain OPCs. (E, F) Fraction of healthy adult brain OPCs with *DLL3*, *EGFR*, and *PDGFRA* RNA, and the pooled level of each. (G) OPC *DLL3* detection per donor (Garcia, 17 donors) and per sample with at least 50 OPCs (Yang, 8 samples); bars, medians.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In healthy adult brains, OPCs carry more *DLL3* RNA per cell than any other common cell type, about 11 times the neuronal level.",
+      "body": "Across CZ CELLxGENE Discover [9], 34,399 of 155,047 adult brain OPCs (22.2%) had at least one *DLL3* count, at a pooled 0.49 CP10K, compared with 7.3% and 0.045 CP10K in 4,552,121 neurons. The ratio of pooled levels was 11.1 (95% interval 9.4 to 12.6 when datasets were resampled). Among 38 cell types with at least 1,000 adult brain cells, OPCs ranked first. The runner-up, interneurons derived from the caudal ganglionic eminence, was 7.6 times lower, and few astrocytes (0.43%), microglia (0.29%), or oligodendrocytes (0.27%) had any *DLL3* count. When cells were split by tissue as well, the four highest of 61 contexts with at least 200 cells were differentiation-committed OPCs of brain (1.20 CP10K), a brain progenitor population whose *PDGFRA*, *OLIG2*, and *GPR17* levels mark it as OPC lineage, and OPCs of spinal cord and brain. The first neuronal context, spinal GABAergic neurons, came fifth at 0.085 (Fig. 1B). OPC nuclei averaged 7,331 counts, compared with 26,778 for neurons, so their higher detection is not explained by deeper sequencing (Fig. 1F).",
+      "limitations": "Single-nucleus RNA data report transcripts, and RNA cannot show surface protein. The regulator reported that brain *DLL3* transcripts appear restricted to the cytoplasm [8]. The regulator also found *DLL3* transcript variants lacking certain exons, some more abundant than the canonical transcript in several tissues [8], and gene-level counts cannot show whether OPC transcripts include the drug's binding region. Two thirds of the OPCs come from one collection, and one count per nucleus is a low bar for detection. The interval for the ratio resamples datasets. It therefore treats the 101 Human Brain Cell Atlas datasets, dissections of three donors [10], as independent, which makes it too narrow. Across the 6 collections with neurons, the ratio ranged from 2.1 to 19.0.",
+      "data": "CZ CELLxGENE Discover: 124 datasets (119 as Census 2023-12-15 source files, 5 as the matching Discover versions); Cell Ontology 2026-11-13; Uberon 2026-11-05",
+      "method": "Cells were kept if they were primary data, from a brain tissue by Uberon, labeled normal, adult (18 years or older, or an adult stage term), and from an RNA assay. Fraction positive counts cells with at least one *DLL3* count; pooled CP10K is the mean over cells of *DLL3* counts divided by total counts, times 10,000. Neurons are all Cell Ontology descendants of neuron, with obsolete terms mapped to their replacements; the ratio interval comes from 2,000 resamples of datasets (seed 1)."
+    },
+    {
+      "heading": "The excess holds in every collection and every dataset, and marker genes recover their own cell types.",
+      "body": "In each of the 7 collections with adult brain OPCs, the fraction of OPCs with *DLL3* (4.4% to 23.8%) exceeded that of all other cells, and it exceeded the neuronal fraction in all 6 collections with neuron labels (Fig. 1C). The three largest, including the Human Brain Cell Atlas [10] and a neocortex study [21], gave 19.0% to 23.8%. The lowest values came from two studies of cortical development, 7.5% compared with 2.3% of other cells and 4.4% compared with 0.8%. Within each of 112 datasets with at least 50 OPCs and 50 other cells, OPCs had the higher pooled level. In all 110 of these with at least 50 neurons, OPCs exceeded neurons, by a median of 10.3-fold (Fig. 1E). As a check on the ranking, *PDGFRA*, *OLIG2*, and *GPR17* ranked OPCs first, *MOG* oligodendrocytes, *AQP4* astrocytes, *CLDN5* capillary endothelial cells, and *SNAP25* GABAergic neurons. *P2RY12* ranked central nervous system macrophages first and microglia second; most datasets file microglia under the broader macrophage term (Fig. 1D).",
+      "limitations": "Datasets within a collection share methods and often donors, so they are not independent replicates. The Human Brain Cell Atlas supplies 101 of the 112 datasets, and some of its donors also appear in the SEA-AD and neocortex collections. Absolute detection differs more than fivefold between collections, which may reflect study design as much as biology.",
+      "data": "CZ CELLxGENE Discover, 7 collections with adult brain OPCs (listed in the analysis README)",
+      "method": "OPCs were compared with all other adult brain cells of the same collection or dataset, and with neurons where at least 50 were present. Intervals are Wilson 95% intervals. Marker controls ranked the 38 cell types with at least 1,000 cells by each marker's pooled CP10K."
+    },
+    {
+      "heading": "Two brain studies outside the collection reproduce the OPC excess at matched sequencing depth, at lower levels.",
+      "body": "Neither study is in our CELLxGENE set, and we typed nuclei with marker genes that exclude *DLL3*. In temporal-lobe tissue resected away from the epileptic focus in 17 patients aged 11 to 22 [12], 491 of 7,618 OPC nuclei (6.45%) had a *DLL3* count, compared with 1,274 of 123,356 other parenchymal nuclei (1.03%), with neurons at 1.66%. Stratified by total-count decile, the Mantel–Haenszel odds ratio was 7.23 (donor bootstrap 95% interval 5.41 to 9.75), and 5.24 by quintile (Fig. 2A, C). In 12 control samples from a second study [13], typing by clusters gave 59 of 2,375 OPCs (2.48%) against 0.044% of other parenchymal nuclei, an odds ratio of 36.9 (95% interval 22.3 to 61.3). Typing by marker fractions gave 2.77% against 0.036%, or 50.2 (25.6 to 98.8) (Fig. 2B). OPCs had the higher fraction in each of the 7 deepest deciles of the first study and the 8 deepest of the second. Per donor, the OPC fraction ranged from 0.8% to 24.2% in the first study, and per sample with at least 50 OPCs, from 0% to 6.1% in the second (Fig. 2G).",
+      "limitations": "Both studies enriched for vascular nuclei, so their parenchymal nuclei are fewer and shallower than in the large collections, and absolute fractions are lower. The first study's file has no author cell-type labels, so its typing rests on our marker panel alone.",
+      "data": "GEO GSE173731 (Garcia et al. 2022, counts and metadata of the epilepsy resections); GEO GSE163577 (Yang et al. 2022, 12 control samples)",
+      "method": "In the first study, each nucleus was assigned the highest-scoring of ten marker sets (mean log1p CP10K). In the second, nuclei with at least 300 counts and 200 genes were typed by marker fractions (top set at least 0.4 and 0.15 ahead of the next) and separately by k-means (40 clusters on 30 principal components of 3,000 variable genes, *DLL3* excluded). Odds ratios are Mantel–Haenszel across total-count deciles, cut over all nuclei in the first study and over OPC and other parenchymal nuclei in the second. Intervals in the first study come from 300 donor resamples, and the interval in the second treats nuclei as independent, so it understates the uncertainty."
+    },
+    {
+      "heading": "In glioblastoma datasets, *DLL3* RNA gives no window between tumor cells and OPCs, and the same OPCs carry more *EGFR* RNA.",
+      "body": "In GBmap, a harmonized glioblastoma collection [14], 390,761 malignant cells carried 1.33 CP10K and 21,589 OPC-labeled cells 1.11, a ratio of 1.19. In a study of infiltrating glioblastoma cells [15], 1,091 malignant cells carried 0.45 and 406 OPC-labeled cells 4.14, a ratio of 0.11. Other cells of the two datasets carried 0.026 and 0.005 (Fig. 2D). In the same healthy adult brain OPCs as above, *EGFR* was detected in 54.5% at 1.89 CP10K, 3.8 times the *DLL3* level, and *PDGFRA* in 76.1% (Fig. 2E, F). CAR-T cells that secrete an engager against wild-type EGFR caused no dose-limiting toxicity in 3 patients after infusion into the ventricles [18], so RNA in OPCs does not by itself predict harm.",
+      "limitations": "Both datasets are of glioblastoma, which carries less DLL3 than the IDH-mutant gliomas [2], so a window may exist for those tumors. RNA ratios say nothing about surface density, which governs T-cell killing, and the EGFR experience comes from 3 patients.",
+      "data": "CZ CELLxGENE Discover glioblastoma datasets (GBmap; Darmanis et al. 2017)",
+      "method": "Malignant and OPC labels are the authors' annotations; pooled CP10K as in the first item, within each dataset. *EGFR* and *PDGFRA* were measured in the same adult brain OPCs."
+    },
+    {
+      "heading": "The safety record of DLL3-directed therapies describes neurons and is silent on OPCs.",
+      "body": "The regulator's assessment of tarlatamab reported transcripts containing the drug's binding region at one or more per cell in human brain, and DLL3 staining in neurons of the cerebrum, cerebellum, hypothalamus, and hippocampus, generally weak (1+) and occasionally mild (2+) and cytoplasmic (p. 33). It concluded that the data support a low risk of on-target, off-tumor toxicity in normal tissues, while noting that inconsistencies between RNA-based methods introduce uncertainty (pp. 37–38) [8]. Its text has no match for oligodendrocyte, glia, astrocyte, myelin, white matter, or OPC. A stain of 20 non-tumor brains found DLL3 in scattered neurons of only 1 [2]. A study of DLL3-directed CAR-T cells tested two binders on 36 normal human tissues from 3 donors and reported staining in pituitary, skin, ovary, pancreas, placenta, and testis, with none reported in brain. In mice, its CAR-T cells caused no tissue damage in the brain on standard histology [17]. The Human Protein Atlas classifies *DLL3* as enhanced in OPCs in its brain single-nucleus data, at 68.7 normalized counts per million [11], so the observation was available. The documents above do not connect it to these therapies.",
+      "limitations": "We read public documents and published studies; sponsors may hold glial stains that are not public. Silence about OPCs is not evidence that OPCs display DLL3.",
+      "data": "EMA public assessment report EMA/144164/2026; US prescribing information of tarlatamab (openFDA, effective September 11, 2026); Human Protein Atlas release 26",
+      "method": "We searched the full text of the assessment report for oligodendro, glia, astrocyt, myelin, white matter, and OPC (no matches) and read its passages on normal-tissue expression in full."
+    }
+  ],
+  "against": [
+    {
+      "heading": "OPCs carry very little *DLL3* RNA in absolute terms, and DLL3 in normal cells may never reach the surface.",
+      "body": "The pooled level in OPCs was 0.49 CP10K, and most OPCs had no *DLL3* count at all. In the two outside studies, only 6.45% and 2.48% did. In mouse embryos, DLL3 lies mostly in the Golgi apparatus [16]. The regulator described DLL3 as typically intracellular in normal cells, brain *DLL3* transcripts as cytoplasmic, and neuronal staining as weak and cytoplasmic [8]. The gliomas these drugs target, by contrast, stain intensely [2]. If OPC DLL3 stays inside the cell, T cells cannot see it, and this alone would remove the risk the claim describes."
+    },
+    {
+      "heading": "Stains of normal brain have not found DLL3 in glia, and a cross-reactive CAR-T study in mice saw no brain damage.",
+      "body": "A stain of 20 non-tumor brains found DLL3 only in scattered neurons of one [2], and cross-reactivity tests of two DLL3 binders on 36 normal human tissues reported no brain staining [17]. In mice, CAR-T cells that also recognize mouse DLL3 caused no brain damage on standard histology [17]. None of these studies looked for OPCs, which are sparse and easy to miss, but a protein abundant enough to make OPCs a target might have been expected to show up in at least one."
+    },
+    {
+      "heading": "OPCs carry more *EGFR* RNA than *DLL3* RNA, yet an EGFR-directed therapy given into the brain caused no dose-limiting toxicity.",
+      "body": "In the same healthy OPCs, *EGFR* was detected at 3.8 times the *DLL3* level. CAR-T cells secreting an engager against wild-type EGFR, infused into the ventricles, caused no dose-limiting toxicity in 3 patients [18]. Three patients followed briefly cannot rule out slow white-matter loss, and EGFR and DLL3 may differ in surface density. Still, this is the closest clinical test available, and it shows that RNA in OPCs does not by itself predict harm."
+    },
+    {
+      "heading": "The RNA case rests largely on one collection, and detection in OPCs varies severalfold between studies.",
+      "body": "Two thirds of the OPCs come from the Human Brain Cell Atlas, which also supplies 101 of the 112 datasets, so agreement across datasets is not independent replication. Detection in OPCs ranged from 4.4% to 23.8% across collections and from 0.8% to 24.2% across donors in one outside study. In glioblastoma, tumor cells carried at most 1.19 times the *DLL3* RNA of OPC-labeled cells, but IDH-mutant gliomas carry more DLL3 [2] and may leave a window for the trials that enroll them. The relative excess in OPCs looks reliable, but its size is uncertain."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Stain adult brain for DLL3 on OPCs",
+        "plan": "Stain sections of normal adult human brain, white and gray matter from several regions and donors, for DLL3 together with PDGFRA or OLIG2, using an antibody validated on DLL3-positive small-cell lung cancer and run with that cancer as a positive control. Score membrane and cytoplasmic DLL3 separately in OPCs and neurons, blinded to cell type.",
+        "outcomes": "Membrane DLL3 on PDGFRA-positive cells above isotype background would make OPCs a likely off-tumor site and call for the killing test. Staining that is cytoplasmic or in the Golgi only would lower the concern without ruling out killing at low surface density, and no OPC staining in runs where the control stains would suggest the RNA reflects an intracellular pool, as described for neurons."
+      },
+      {
+        "title": "Test surface DLL3 and OPC killing",
+        "plan": "Measure surface DLL3 by flow cytometry on freshly isolated adult OPCs, for example from epilepsy or tumor surgery, and on human OPCs from primary or stem-cell sources. Expose those OPCs to T cells and a DLL3-directed engager at drug concentrations reached in patients, with DLL3-knockout OPCs as the negative control and small-cell lung cancer cells as the positive control.",
+        "outcomes": "Surface DLL3 above isotype background, or engager-dependent killing of OPCs that DLL3 knockout abolishes, would show OPCs can be hit at clinical exposures. Killing only above patient concentrations would point to a narrow margin worth monitoring, and no surface DLL3 or killing while the control is killed would mean the RNA does not lead to a protein target."
+      },
+      {
+        "title": "Measure OPC loss in vivo and trials",
+        "plan": "Engraft human OPCs into the brains of immunodeficient mice and treat them with a DLL3-directed engager plus human T cells, or DLL3-directed CAR-T cells, at clinical exposures, and count human OPCs and new myelin relative to untreated mice. In brain-tumor trials of these therapies, add white-matter imaging and cognitive follow-up, compared with matched patients given radiotherapy alone, with children followed separately.",
+        "outcomes": "Loss of human OPCs and myelin in mice, with white-matter change in patients beyond matched controls, would make OPCs a real off-tumor site and argue for designs that spare them. Loss in mice without change in patients would point to limits on dose or access in the brain, and no loss in either would close the question for current doses."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Are children's OPCs exposed too?",
+      "a": "Our main analysis covered adults. In 24,051 OPCs from donors aged from birth to 17 years (4 datasets), the pooled level was 0.38 CP10K, 3.6 times that of neurons of the same ages (from 3 datasets), and prenatal OPCs carried 1.24 CP10K. The number of oligodendrocytes in the human corpus callosum is set in childhood and then stays stable, with about 1 in 300 white-matter oligodendrocytes replaced each year in adults [22], so precursor loss in a child could leave a lasting deficit. One trial enrolls patients from age 12 and another plans to enroll from age 2 [5][7]."
+    },
+    {
+      "q": "Would white-matter injury from these therapies be recognized?",
+      "a": "It could be attributed to other causes. The US prescribing information for tarlatamab lists leukoencephalopathy in 0.2% of its pooled safety population among events consistent with immune effector cell-associated neurotoxicity syndrome [23], and one published case of rapid brain atrophy and periventricular leukoencephalopathy after whole-brain radiotherapy and tarlatamab was attributed to the two together [24]. In glioma patients, white-matter change is also expected from radiotherapy and the tumor. Serial white-matter MRI and cognitive testing against a pre-treatment baseline would be the clinical readout if a stain is positive."
+    },
+    {
+      "q": "If OPCs do display DLL3, could a therapy spare them?",
+      "a": "Logic-gated CAR-T cells offer one route: a NOT gate keyed to PLP1 protected human oligodendrocytes from a PSMA-directed CAR in culture [25]. A gate for DLL3 would need a protein on OPCs that glioma cells lack, which is hard to find when IDH-mutant glioma cells resemble OPCs [3]. A first step would be to test whether a DLL3-directed engager kills human OPCs at all."
+    }
+  ],
+  "prior_art": "The OPC values themselves are public. The Human Protein Atlas classifies *DLL3* as enhanced in OPCs in its brain single-nucleus data [11], and a study of stalled oligodendrocyte differentiation in gliomas lists *DLL3* among markers of pre-OPCs [3]. A ligand–receptor analysis of brain cell markers names DLL3 as an OPC ligand in passing [26], and a review of glioma cell states lists DLL3 in the progenitor program of OPC-like tumor cells [27]. The regulator's assessment and a preclinical DLL3 CAR-T study raised the question of on-target toxicity in the brain and judged it low without naming glia [8][17]. Single-cell data have been used before to flag off-tumor sites for T-cell therapies, most clearly CD19 on brain mural cells [28], and a logic gate has been built to spare oligodendrocytes [25]. We rank *DLL3* across every adult brain cell type, replicate the ranking in two outside cohorts, name OPCs as a possible off-tumor site for DLL3-directed therapies, and point out the resulting gap in their safety record.",
+  "data": [
+    {
+      "name": "CZ CELLxGENE Discover",
+      "detail": "Source h5ad files of 124 datasets with healthy CNS or glioma cells (119 from Census release 2023-12-15, 5 as the matching Discover versions), read directly for raw counts of *DLL3* and nine marker genes.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "Cell Ontology and Uberon",
+      "detail": "Releases of November 13, 2026 (Cell Ontology) and November 5, 2026 (Uberon), used to classify cell types as neurons and tissues as brain, spinal cord, or central nervous system.",
+      "links": [
+        {
+          "label": "obofoundry.org/ontology/cl",
+          "url": "https://obofoundry.org/ontology/cl.html"
+        },
+        {
+          "label": "obofoundry.org/ontology/uberon",
+          "url": "https://obofoundry.org/ontology/uberon.html"
+        }
+      ]
+    },
+    {
+      "name": "Garcia et al. 2022 (GEO GSE173731)",
+      "detail": "Single-nucleus counts and metadata of temporal-lobe tissue resected from 17 patients with epilepsy, all with OPC nuclei.",
+      "links": [
+        {
+          "label": "GSE173731",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173731"
+        }
+      ]
+    },
+    {
+      "name": "Yang et al. 2022 (GEO GSE163577)",
+      "detail": "10x filtered matrices of the 12 control samples.",
+      "links": [
+        {
+          "label": "GSE163577",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163577"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Ahn et al. 2023, New England Journal of Medicine. “Tarlatamab for patients with previously treated small-cell lung cancer.”",
+      "url": "https://doi.org/10.1056/NEJMoa2307980"
+    },
+    {
+      "n": 2,
+      "text": "Spino et al. 2019, Clinical Cancer Research. “Cell surface Notch ligand DLL3 is a therapeutic target in isocitrate dehydrogenase-mutant glioma.”",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-18-2312"
+    },
+    {
+      "n": 3,
+      "text": "Wei et al. 2023, Genome Medicine. “Stalled oligodendrocyte differentiation in IDH-mutant gliomas.”",
+      "url": "https://doi.org/10.1186/s13073-023-01175-6"
+    },
+    {
+      "n": 4,
+      "text": "ClinicalTrials.gov NCT06776250. “Study of how safe and effective tarlatamab is in brain cancers.” Registry record accessed 24 December 2026.",
+      "url": "https://clinicaltrials.gov/study/NCT06776250"
+    },
+    {
+      "n": 5,
+      "text": "ClinicalTrials.gov NCT07243470. “Combination of tarlatamab and temozolomide in patients with central nervous system tumors.” Registry record accessed 24 December 2026.",
+      "url": "https://clinicaltrials.gov/study/NCT07243470"
+    },
+    {
+      "n": 6,
+      "text": "ClinicalTrials.gov NCT05916313. “A study to test how well different doses of BI 764532 are tolerated by people with a tumour in the brain that is positive for DLL3.” Registry record accessed 24 December 2026.",
+      "url": "https://clinicaltrials.gov/study/NCT05916313"
+    },
+    {
+      "n": 7,
+      "text": "ClinicalTrials.gov NCT07180927. “DLL3 CAR-T therapy targeting brain tumors.” Registry record accessed 24 December 2026.",
+      "url": "https://clinicaltrials.gov/study/NCT07180927"
+    },
+    {
+      "n": 8,
+      "text": "European Medicines Agency 2026. Public assessment report for tarlatamab, EMA/144164/2026, section 4.2.1.2 (p. 33) and nonclinical discussion (pp. 37–38).",
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/imdylltra-epar-public-assessment-report_en.pdf"
+    },
+    {
+      "n": 9,
+      "text": "CZI Cell Science Program et al. 2025, Nucleic Acids Research. “CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data.”",
+      "url": "https://doi.org/10.1093/nar/gkae1142"
+    },
+    {
+      "n": 10,
+      "text": "Siletti et al. 2023, Science. “Transcriptomic diversity of cell types across the adult human brain.”",
+      "url": "https://doi.org/10.1126/science.add7046"
+    },
+    {
+      "n": 11,
+      "text": "Human Protein Atlas, release 26. DLL3 (ENSG00000090932), single-nucleus brain and single-cell type data.",
+      "url": "https://www.proteinatlas.org/ENSG00000090932-DLL3"
+    },
+    {
+      "n": 12,
+      "text": "Garcia et al. 2022, Nature. “Single-cell dissection of the human brain vasculature.”",
+      "url": "https://doi.org/10.1038/s41586-022-04521-7"
+    },
+    {
+      "n": 13,
+      "text": "Yang et al. 2022, Nature. “A human brain vascular atlas reveals diverse mediators of Alzheimer’s risk.”",
+      "url": "https://doi.org/10.1038/s41586-021-04369-3"
+    },
+    {
+      "n": 14,
+      "text": "Ruiz-Moreno et al. 2022, bioRxiv. “Harmonized single-cell landscape, intercellular crosstalk and tumor architecture of glioblastoma.”",
+      "url": "https://doi.org/10.1101/2022.08.27.505439"
+    },
+    {
+      "n": 15,
+      "text": "Darmanis et al. 2017, Cell Reports. “Single-cell RNA-seq analysis of infiltrating neoplastic cells at the migrating front of human glioblastoma.”",
+      "url": "https://doi.org/10.1016/j.celrep.2017.10.030"
+    },
+    {
+      "n": 16,
+      "text": "Geffers et al. 2007, Journal of Cell Biology. “Divergent functions and distinct localization of the Notch ligands DLL1 and DLL3 in vivo.”",
+      "url": "https://doi.org/10.1083/jcb.200702009"
+    },
+    {
+      "n": 17,
+      "text": "Zhang et al. 2023, Clinical Cancer Research. “Allogeneic CAR T cells targeting DLL3 are efficacious and safe in preclinical models of small cell lung cancer.”",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-22-2293"
+    },
+    {
+      "n": 18,
+      "text": "Choi et al. 2024, New England Journal of Medicine. “Intraventricular CARv3-TEAM-E T cells in recurrent glioblastoma.”",
+      "url": "https://doi.org/10.1056/NEJMoa2314390"
+    },
+    {
+      "n": 19,
+      "text": "Al Khatib et al. 2026, Frontiers in Oncology. “Supply and demand in antigen-directed therapy: DLL3 as a model lineage-state target.”",
+      "url": "https://doi.org/10.3389/fonc.2026.2003269"
+    },
+    {
+      "n": 20,
+      "text": "Gibson et al. 2019, Cell. “Methotrexate chemotherapy induces persistent tri-glial dysregulation that underlies chemotherapy-related cognitive impairment.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.10.049"
+    },
+    {
+      "n": 21,
+      "text": "Jorstad et al. 2023, Science. “Transcriptomic cytoarchitecture reveals principles of human neocortex organization.”",
+      "url": "https://doi.org/10.1126/science.adf6812"
+    },
+    {
+      "n": 22,
+      "text": "Yeung et al. 2014, Cell. “Dynamics of oligodendrocyte generation and myelination in the human brain.”",
+      "url": "https://doi.org/10.1016/j.cell.2014.10.011"
+    },
+    {
+      "n": 23,
+      "text": "US Food and Drug Administration. Prescribing information for tarlatamab, section 5.2 (label version effective 11 September 2026, via openFDA).",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:tarlatamab"
+    },
+    {
+      "n": 24,
+      "text": "Onishi et al. 2025, Respirology Case Reports. “Brain atrophy and leukoencephalopathy following tarlatamab: case report.”",
+      "url": "https://doi.org/10.1002/rcr2.70383"
+    },
+    {
+      "n": 25,
+      "text": "Shafaattalab et al. 2026, Journal for ImmunoTherapy of Cancer. “PLP1-triggered NOT gate to address neurotoxicity risk of PSMA-targeted prostate cancer therapy.”",
+      "url": "https://doi.org/10.1136/jitc-2026-015068"
+    },
+    {
+      "n": 26,
+      "text": "Mishra and Kumar 2025, Annals of Neurosciences. “Ligand–receptor analysis of brain cell type marker data reveals intricate endothelial interaction.”",
+      "url": "https://doi.org/10.1177/09727531251343254"
+    },
+    {
+      "n": 27,
+      "text": "Khuzina and Turubanova 2026, Cells. “Cellular plasticity of glioma stem cells: a small population that poses a major therapeutic challenge.”",
+      "url": "https://doi.org/10.3390/cells15232156"
+    },
+    {
+      "n": 28,
+      "text": "Parker et al. 2020, Cell. “Single-cell analyses identify brain mural cells expressing CD19 as potential off-tumor targets for CAR-T immunotherapies.”",
+      "url": "https://doi.org/10.1016/j.cell.2020.08.022"
+    }
+  ],
+  "sketch": "sketches/dll3-opcs.svg"
+}

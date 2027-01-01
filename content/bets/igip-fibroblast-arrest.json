@@ -1,0 +1,214 @@
+{
+  "slug": "igip-fibroblast-arrest",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Gene function",
+  "topics": [
+    "Cellular senescence",
+    "Quiescence",
+    "IgA"
+  ],
+  "title": "Quiescent and senescent human fibroblasts may raise *IGIP* RNA, though its IgA-inducing peptide is unconfirmed",
+  "short": "IGIP in arrested fibroblasts",
+  "card": "Human fibroblasts that stop dividing, temporarily or for good, may raise RNA of *IGIP*, whose peptide pushes B cells toward IgA, the main mucosal antibody. Whether they release the peptide is unknown.",
+  "significance": "Human fibroblasts that stop dividing, whether temporarily (quiescence) or permanently (senescence), may make more RNA from *IGIP*, a gene for a short secreted peptide that pushes B cells toward making IgA antibodies. In public data from seven studies, *IGIP* RNA rose in all 19 comparisons of senescent with control fibroblasts, including three series that played no part in choosing the gene. Quiescence alone raised it in both studies that measured it. Two fibroblast proteomes did not detect the peptide, so whether these cells secrete it is unknown. The result matters because fibroblasts form the supporting tissue of most organs, and those that stop dividing could have a way to steer nearby B cells toward IgA, the main antibody at mucosal surfaces.",
+  "summary": "We propose that human fibroblasts raise RNA of *IGIP* when they leave the cell cycle, whether they become quiescent or senescent. *IGIP* encodes a 53-amino-acid precursor of IgA-inducing protein, first described in cattle as a factor that drives IgA production by B cells and is expressed in lymphoid and nonlymphoid tissues [1]. In human dendritic cells, *IGIP* RNA rises on stimulation, and recombinant human IGIP induces IgA production and class switching in naive B cells [2]. UniProt still rates the human protein as inferred from homology, and the Human Protein Atlas lists evidence at the transcript level only. Three sources already list the gene in senescence: a study of LF1 fibroblasts named *IGIP* among 12 genes whose expression was linked to promoter repeats, with no direction given [3]; the CellAge database marks it as over-expressed among 1,259 gene expression changes [4]; and a patent table of more than 3,000 entries lists it without a direction [5]. Beyond these listings, a consistent rise across senescent fibroblasts and its relation to quiescence have not been described, although the values are available in public datasets [6][7][8].\n\n*IGIP* RNA rose in all 19 comparisons of senescent with control fibroblasts from seven public studies, by 0.22 to 2.69 log2 units (median 0.94; Fig. 1A). The comparisons covered replicative exhaustion, irradiation, doxorubicin, etoposide, and oncogenic RAS in six strains. In three series that played no part in choosing the gene, the rise was 0.88, 0.90, and 0.30. Quiescence alone raised it, by 2.16 in LF1 lung fibroblasts and by 0.58 in contact-inhibited IMR-90 cells (Fig. 1B). In IMR-90 cells, irradiation and etoposide added 0.94 and 0.75 beyond quiescence, whereas in LF1 cells senescence added only 0.22. Old IMR-90 cells that had not senesced showed no rise (−0.20). Through four stages of IMR-90 replicative senescence, *IGIP* rose step by step, from 0.60 to 1.72 FPKM (Fig. 1C) [8].\n\nIt is not known whether this RNA is translated into peptide. In GTEx, *IGIP* reaches a median of 9.4 transcripts per million in cultured fibroblasts, compared with 87 in the cerebellar hemisphere (Fig. 1F) [9]. Ribosome profiling of IMR-90 cells captured only 1 to 13 footprint reads per library, too few to measure translation (Fig. 1D). No IGIP peptide appears in proteomes of senescent IMR-90 cells or of fibroblasts from 82 donors [8][10]. Peptides this short are often missed, but the absence leaves production of the peptide unconfirmed. In dermal fibroblast lines from 82 donors aged 22 to 89, *IGIP* RNA showed no clear trend with donor age (Fig. 1E) [11], so donor age is not part of the claim. If quiescent and senescent fibroblasts do secrete the peptide, stromal cells could push nearby B cells toward IgA. Detecting the peptide in medium conditioned by arrested fibroblasts, and testing that medium on naive B cells, would be the direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Dot plot of the IGIP RNA change in 19 fibroblast and 2 endothelial comparisons, bars for quiescence and senescence steps, a line of IGIP FPKM across four IMR-90 stages, dots of IGIP reads per RNA-seq and ribosome-profiling library, a scatter of IGIP RNA against donor age in 82 donors, and bars of GTEx median expression by tissue.",
+      "caption": "*IGIP* RNA rises in quiescent and senescent human fibroblasts, but its translation and peptide output are unmeasured. (A) Change in log2 *IGIP* RNA, senescent minus control, in 19 fibroblast comparisons (blue) and 2 irradiated endothelial comparisons (green): seven senescence models in IMR-90 and WI-38 (GSE130727), five strains in replicative senescence (GSE63577), LF1 replicative senescence against proliferating and against quiescent cells (GSE268487), irradiated and etoposide-treated IMR-90 against quiescent cells (GSE227766; Q, quiescent), and three held-out series (BJ, GSE56293; IMR-90 with oncogenic RAS, GSE61130; IMR-90 on microarrays, GSE19018). (B) Quiescence steps (gray) and senescence steps (blue) in LF1 and IMR-90 RNA, and old IMR-90 cells that had not senesced, grown at 3% oxygen, against young cells (GSE19018; light gray). P, proliferating; S, senescent; C, cycling; IR, irradiated; Etop, etoposide. (C) Mean *IGIP* FPKM at four stages of IMR-90 replicative senescence, 3 samples per stage [8]. (D) *IGIP* reads in each RNA-seq (circles, 11 libraries) and ribosome-profiling library (squares, 12 libraries) of GSE227766, log scale. (E) *IGIP* RNA in dermal fibroblast lines from 82 donors (GSE226189) [11] against age; the line shows the age slope of a regression on age and sex, drawn through the mean of the points. (F) GTEx v8 median expression in the five highest tissues, sun-exposed skin, and cultured fibroblasts [9].",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "*IGIP* RNA rose in all 19 comparisons of senescent with control fibroblasts, including three held-out series.",
+      "body": "*IGIP* rose by 0.22 to 1.24 log2 units in the seven fibroblast models of GSE130727 [6] (replicative exhaustion, irradiation, doxorubicin twice, and oncogenic RAS in IMR-90 and WI-38 cells) and by 0.86 to 2.69 in five strains driven to replicative senescence in GSE63577 [7] (BJ, IMR-90, WI-38, HFF, and MRC-5). It rose by 2.38 and 0.22 in LF1 lung fibroblasts compared with proliferating and quiescent cells, and by 0.94 and 0.75 in irradiated and etoposide-treated IMR-90 cells compared with quiescent cells. Three series that played no part in choosing the gene gave rises of 0.88 (BJ, replicative), 0.90 (IMR-90, oncogenic RAS), and 0.30 (IMR-90, replicative, microarray). The rise was smaller in irradiated aortic and umbilical vein endothelial cells, at 0.35 and 0.12, and old IMR-90 cells that had not senesced showed a slight fall (−0.20).",
+      "limitations": "IMR-90 and WI-38 recur across studies, and comparisons within a study share samples, so the 19 are not 19 independent strains. Groups have two or three replicates. On the GSE19018 microarray the two *IGIP* probes rose by 0.49 and 0.12, and the value shown is their mean. A single gene's change depends on library normalization. CPM here uses gene rows only, which gives a smaller LF1 quiescence step than counting summary rows as well.",
+      "data": "GEO GSE130727, GSE63577, GSE268487, GSE227766, GSE56293, GSE61130, GSE19018",
+      "method": "For each comparison, log2(CPM + 0.2) was averaged per group and the control mean subtracted; CPM used all gene rows of each library, with HTSeq and STAR summary rows dropped. GSE61130 was read as FPKM. GSE19018 series-matrix values, which the submitters centered on each probe's median, were averaged over all probes annotated to the gene alone (two for *IGIP* and four for *MKI67*)."
+    },
+    {
+      "heading": "Quiescence alone raised *IGIP* in both studies that measured it, and in IMR-90 cells senescence added more.",
+      "body": "In LF1 lung fibroblasts, quiescence raised *IGIP* by 2.16 log2 units, 91% of the rise at senescence, and senescence added 0.22 (Fig. 1B). In contact-inhibited IMR-90 cells, quiescence raised it by 0.58, and irradiation and etoposide added 0.94 and 0.75 beyond the quiescent level. Across the 19 senescence and 2 quiescence comparisons, a larger rise of *IGIP* was loosely correlated with a larger fall of the proliferation marker *MKI67* (Spearman −0.42, P = 0.06). The rise accompanies exit from the cell cycle, and in IMR-90 cells senescence adds to it. The claim therefore names both states.",
+      "limitations": "Two studies with three libraries per group, except two cycling IMR-90 libraries. Quiescence was induced by contact inhibition in IMR-90 cells, and other routes into quiescence were not available. Unlike the three held-out series, both studies were among the data in which the gene was found. The correlation with *MKI67* is weak and uses comparisons that share samples.",
+      "data": "GEO GSE268487 (HTSeq counts), GSE227766 (STAR gene counts)",
+      "method": "Changes as in the first item. The correlation is a Spearman rank correlation between the *IGIP* and *MKI67* changes over the 19 senescence and 2 quiescence comparisons."
+    },
+    {
+      "heading": "Through replicative senescence of IMR-90 cells, *IGIP* RNA rose stage by stage.",
+      "body": "Da Silva Fernandes and colleagues profiled IMR-90 cells at four stages from early passage to replicative senescence [8]. *IGIP* averaged 0.60, 0.68, 1.02, and 1.72 FPKM across the stages (Fig. 1C), a change of 1.28 log2 units from the first to the last stage. The authors' own model gave 1.53, with an adjusted p-value of 8.7 × 10⁻⁶. The steady climb fits a gene that rises as more cells in the culture stop dividing.",
+      "limitations": "One study with three samples per stage, and *IGIP* is weakly expressed in these cells (around 1 FPKM). The proteome of the same study did not detect IGIP.",
+      "data": "Da Silva Fernandes et al. 2026, Supplementary Data 2 (FPKM and differential expression)",
+      "method": "Means of the published FPKM per stage; the log2 change is the difference between stage means of log2(FPKM + 0.2) over the three samples. The published fold change and adjusted p-value are the authors' stage 4 against stage 1 values."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Two fibroblast proteomes did not detect IGIP peptide, and translation of the RNA is unmeasured",
+      "body": "IGIP was absent from proteomes of senescent IMR-90 cells, including one counted on equal numbers of cells, and from the proteome of fibroblasts from 82 donors [8][10]. Ribosome profiling of IMR-90 cells gave only 1 to 13 *IGIP* footprint reads per library, compared with 179 to 800 reads in the matched RNA libraries, so translation cannot be judged. UniProt rates the human protein as inferred from homology, and its IgA-inducing activity has been shown with recombinant peptide [2], not with peptide made by fibroblasts. The consequence proposed here is therefore untested."
+    },
+    {
+      "heading": "Most of the rise in LF1 cells comes with quiescence, so *IGIP* may mark growth arrest in general",
+      "body": "Quiescence alone gave 91% of the LF1 rise at senescence, and the further step to senescence was 0.22 log2 units. In IMR-90 cells, senescence added more than quiescence, so the balance differs between strains. Still, a gene that rises in any arrested fibroblast cannot by itself pick out senescent cells. The claim names both states for this reason."
+    },
+    {
+      "heading": "*IGIP* RNA showed no clear trend with donor age in fibroblast lines from 82 donors",
+      "body": "In dermal fibroblast lines from 82 donors aged 22 to 89 [11], *IGIP* RNA changed by +0.017 log2 units per decade (95% interval −0.052 to +0.086) after adjustment for sex. The rise seen when cultures stop dividing therefore does not appear as a trend with donor age in these lines, and donor age is not part of this claim. The share of arrested cells in each line was not measured, so this result cannot tell whether *IGIP* fails to track arrest in donor cultures or whether arrest varies little with donor age."
+    },
+    {
+      "heading": "*IGIP* is mainly a nervous-system transcript and is weakly expressed in fibroblasts",
+      "body": "In GTEx, median *IGIP* expression is highest in the cerebellar hemisphere (87 transcripts per million) and other brain regions, with tibial nerve (52) fifth, while cultured fibroblasts rank 46th of 54 tissues at 9.4 (Fig. 1F) [9]. In IMR-90 cells it stays near 1 FPKM even at senescence. A rise from a low level may not yield enough peptide to act on B cells. Only measurement in conditioned medium can answer this question of dose."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Find the peptide",
+        "plan": "Measure IGIP peptide in cells and conditioned medium of proliferating, quiescent, and senescent fibroblasts by targeted mass spectrometry with a synthetic standard, and by immunoassay with validated antibodies, alongside *IGIP* RNA.",
+        "outcomes": "Peptide that rises with the RNA in quiescent and senescent cells would show that arrested fibroblasts make and release it. Peptide inside cells but not in medium would point to retention, and no peptide at any stage would leave the RNA change without a product."
+      },
+      {
+        "title": "Test the effect on B cells",
+        "plan": "Culture naive human B cells with CD40 stimulation in medium conditioned by proliferating, quiescent, or senescent fibroblasts, with and without *IGIP* knockdown in the fibroblasts or a neutralizing antibody, and measure IgA secretion and class switching.",
+        "outcomes": "More IgA with senescent or quiescent medium, removed by knockdown or neutralization, would link the fibroblast rise to IgA induction. More IgA that persists without IGIP would point to other factors, and no change would leave IGIP as a marker of arrest."
+      },
+      {
+        "title": "Look in tissue",
+        "plan": "Map *IGIP* RNA in fibroblasts of aged, irradiated, or wounded tissue using public single-cell and spatial data, scoring arrest and senescence markers in the same cells and the distance to IgA plasma cells, for example in gut lamina propria and salivary glands.",
+        "outcomes": "Higher *IGIP* in arrested stromal cells near IgA plasma cells would support a role in tissue. Higher *IGIP* in arrested cells without proximity to plasma cells would keep it as an arrest marker, and no rise in tissue would confine the finding to culture."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would arrested fibroblasts make a factor for B cells?",
+      "a": "Fibroblasts in lymphoid organs and mucosa build niches that support lymphocytes and plasma cells, and IgA is the main antibody at mucosal surfaces. If arrested fibroblasts release IGIP, stromal cells that stop dividing, as after injury or with age, could push local B cells toward IgA. The idea is untested, and it depends on the peptide being made at all [2]."
+    },
+    {
+      "q": "Is *IGIP* the same gene as the C5orf53 listed in older tables?",
+      "a": "Yes. C5orf53 is the earlier name of *IGIP*, and the patent table that lists it gives the description “IgA-inducing protein precursor” [5]. Older array annotations and gene lists may use either name, which matters when searching for prior results."
+    }
+  ],
+  "prior_art": "Austin and colleagues identified IgA-inducing protein in cattle [1], and Endsley and colleagues showed that human IGIP from dendritic cells induces IgA in naive B cells [2]. Karakülah and Yandim named *IGIP* among 12 genes whose expression in senescing LF1 fibroblasts was linked to promoter repeats, without stating a direction [3]. CellAge marks it as over-expressed in senescence [4], and a patent lists it, under its earlier name C5orf53, as one row without a direction among more than 3,000 [5]. The source datasets [6][7][8] do not discuss *IGIP*. We add the rise across 19 senescent-fibroblast comparisons and inducers, its quiescence component, and the proposal that arrested stroma could signal to B cells.",
+  "data": [
+    {
+      "name": "GEO fibroblast senescence series",
+      "detail": "GSE130727 (IMR-90, WI-38, HAEC, and HUVEC, eight models), GSE63577 (five strains, replicative), GSE268487 (LF1 proliferating, quiescent, and senescent), GSE227766 (IMR-90 RNA-seq and ribosome profiling), and the held-out GSE56293, GSE61130, and GSE19018.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/geo",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/"
+        }
+      ]
+    },
+    {
+      "name": "IMR-90 replicative senescence (Da Silva Fernandes et al. 2026)",
+      "detail": "Supplementary Data 1 (proteomes) and 2 (FPKM and differential expression at four stages).",
+      "links": [
+        {
+          "label": "doi.org/10.1038/s41467-026-77686-8",
+          "url": "https://doi.org/10.1038/s41467-026-77686-8"
+        }
+      ]
+    },
+    {
+      "name": "Donor fibroblast proteome and RNA (Tsitsipatis et al. 2022 and 2023)",
+      "detail": "Protein table (2022, Table S2) and RNA counts (2023, GEO GSE226189) of dermal fibroblasts from 82 donors aged 22 to 89.",
+      "links": [
+        {
+          "label": "doi.org/10.1111/acel.13609",
+          "url": "https://doi.org/10.1111/acel.13609"
+        },
+        {
+          "label": "doi.org/10.1111/acel.13915",
+          "url": "https://doi.org/10.1111/acel.13915"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 median expression",
+      "detail": "Median TPM per tissue.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/"
+        }
+      ]
+    },
+    {
+      "name": "Protein annotation",
+      "detail": "UniProt entry A6NJ69 (protein existence, function by similarity) and the Human Protein Atlas entry for IGIP (evidence level).",
+      "links": [
+        {
+          "label": "uniprot.org/uniprotkb/A6NJ69",
+          "url": "https://www.uniprot.org/uniprotkb/A6NJ69/entry"
+        },
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/ENSG00000182700-IGIP"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Austin et al. 2003, Journal of Immunology. “Identification and characterization of a novel regulatory factor: IgA-inducing protein.”",
+      "url": "https://doi.org/10.4049/jimmunol.171.3.1336"
+    },
+    {
+      "n": 2,
+      "text": "Endsley et al. 2009, Journal of Immunology. “Human IgA-inducing protein from dendritic cells induces IgA production by naive IgD+ B cells.”",
+      "url": "https://doi.org/10.4049/jimmunol.0801973"
+    },
+    {
+      "n": 3,
+      "text": "Karakülah and Yandim 2020, Turkish Journal of Biology. “Signature changes in the expressions of protein-coding genes, lncRNAs, and repeat elements in early and late cellular senescence.”",
+      "url": "https://doi.org/10.3906/biy-2005-21"
+    },
+    {
+      "n": 4,
+      "url": "https://genomics.senescence.info/cells/signatures.php",
+      "text": "CellAge, Build 3 (2023), Human Ageing Genomic Resources. “Cellular senescence gene expression changes.”"
+    },
+    {
+      "n": 5,
+      "url": "https://patentimages.storage.googleapis.com/01/d9/20/44c39a50bf0eab/US10279018.pdf",
+      "text": "Vasserot et al. 2019, US Patent 10,279,018 B2. “Immunogenic compositions for inducing an immune response for elimination of senescent cells.”"
+    },
+    {
+      "n": 6,
+      "text": "Casella et al. 2019, Nucleic Acids Research. “Transcriptome signature of cellular senescence.”",
+      "url": "https://doi.org/10.1093/nar/gkz555"
+    },
+    {
+      "n": 7,
+      "text": "Marthandan et al. 2016, PLOS ONE. “Conserved senescence associated genes and pathways in primary human fibroblasts detected by RNA-seq.”",
+      "url": "https://doi.org/10.1371/journal.pone.0154531"
+    },
+    {
+      "n": 8,
+      "text": "Da Silva Fernandes et al. 2026, Nature Communications. “Quantitative proteomics reveals coordinated changes in the proteome during replicative senescence.”",
+      "url": "https://doi.org/10.1038/s41467-026-77686-8"
+    },
+    {
+      "n": 9,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 10,
+      "text": "Tsitsipatis et al. 2022, Aging Cell. “Proteomes of primary skin fibroblasts from healthy individuals reveal altered cell responses across the life span.”",
+      "url": "https://doi.org/10.1111/acel.13609"
+    },
+    {
+      "n": 11,
+      "text": "Tsitsipatis et al. 2023, Aging Cell. “Transcriptomes of human primary skin fibroblasts of healthy individuals reveal age-associated mRNAs and long noncoding RNAs.”",
+      "url": "https://doi.org/10.1111/acel.13915"
+    }
+  ],
+  "sketch": "sketches/igip-fibroblast-arrest.svg"
+}

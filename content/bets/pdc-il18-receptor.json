@@ -1,0 +1,263 @@
+{
+  "slug": "pdc-il18-receptor",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Drug action",
+  "topics": [
+    "Species differences",
+    "Plasmacytoid dendritic cells",
+    "Cytokine therapy"
+  ],
+  "title": "Mouse plasmacytoid dendritic cells may lack the IL-18Rα of human ones, hiding direct IL-18 drug effects",
+  "short": "IL-18 receptor on pDCs",
+  "card": "Human plasmacytoid dendritic cells carry the IL-18 receptor α chain, but mouse ones show background RNA in four datasets. Mouse studies of IL-18 cancer immunotherapies may miss direct effects on these cells.",
+  "significance": "Plasmacytoid dendritic cells, the blood cells that release bursts of interferon early in a viral infection, may respond directly to the cytokine IL-18 in people but not in mice. Human cells of this type carry the receptor chain that binds IL-18, whereas mouse ones show almost none of its RNA. IL-18 is being developed as a cancer immunotherapy, including engineered forms that escape its natural inhibitor, and such drugs are first studied in mice. A direct action on these interferon-making cells, such as drawing them into tissues or restraining their interferon, could not appear in those studies. Because the mouse is the standard model for immune drugs, effects confined to these cells would escape preclinical testing and first show up in patients, where trials could measure them.",
+  "summary": "We propose that mouse plasmacytoid dendritic cells (pDCs) lack the α chain of the IL-18 receptor (IL-18Rα, encoded by *IL18R1*) that human pDCs carry, so mouse studies of IL-18 agonists cannot show direct effects these drugs may have on pDCs in patients. On the human side, the receptor is well documented. Human pDCs carry both receptor chains and migrate toward IL-18 [1], express the receptor as RNA and protein [2], and were the only blood dendritic cells with it in a lupus study [3]. Signaling through the receptor restrains their production of interferon-α [4]. To our knowledge, no one has reported whether mouse pDCs carry it, although the values are available in public mouse immune-cell resources [5][6][7]. IL-18 agonists are in development as cancer immunotherapies. A decoy-resistant form, engineered to escape the natural inhibitor IL-18BP, was first tested in mouse tumor models [8], and CAR T cells that secrete IL-18 are in a phase 1 trial [9].\n\nRanked among one-to-one human-mouse orthologs, *IL18R1* fell between the 77th and 89th percentile of genes in human pDCs in six datasets [7][10][11][12][13][14], including single-cell data from two population cohorts (Fig. 1D). In mouse pDCs, it fell below the median in all 13 sorted populations from four datasets. ImmGen splenic pDCs had 0.53 counts per million (CPM), compared with 248 to 333 CPM in NK cells of the same dataset (Fig. 1D). In a resource that profiled both species with one pipeline, pDCs differed between species more than any of eight other matched cell types (Fig. 1B). The second chain, *IL18RAP*, was low in pDCs of both species and high in NK cells of both (Fig. 1C, E), so the difference lies in the α chain of pDCs (Fig. 1A). In mice given IL-18, NK cells responded substantially [15], consistent with this receptor pattern. The mouse data are RNA from resting cells, so staining mouse pDCs for IL-18Rα before and after activation, and testing their response to IL-18, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of the two IL-18 receptor chains on human and mouse plasmacytoid dendritic cells; IL18R1 percentile ranks in nine matched human and mouse cell types, with the largest gap in pDCs; per-donor IL18R1 and IL18RAP levels in human pDCs and NK cells; and IL18R1 and IL18RAP ranks in pDCs across six human and four mouse datasets, with NK cells as controls.",
+      "caption": "Human pDCs carry *IL18R1* RNA among the top quarter of their genes, whereas mouse pDCs carry background levels. (A) The IL-18 receptor pairs IL-18Rα (*IL18R1*), which binds IL-18, with IL-18Rβ (*IL18RAP*). Mouse pDCs lack α-chain RNA (dashed outline), and β-chain RNA is low in both species (pale). (B) Haemopedia RNA-seq, processed with one pipeline in both species: percentile rank of *IL18R1* among one-to-one orthologs within each of nine matched cell types (human myeloid DCs against mouse splenic cDC2; human naive B cells against mouse follicular B cells). (C) *IL18R1* and *IL18RAP* CPM in pDCs (blue) and CD56dim NK cells (gray) of each of 8 donors in a PBMC single-cell dataset (Hao et al.); each donor contributed at least 40 pDCs. (D) *IL18R1* rank in pDCs of six human datasets and of 13 pDC populations from four mouse datasets, with NK cells (open circles, where the dataset was scored for them) or lung-draining lymph node migratory cDC2 (open triangle) of the same dataset as positive controls; the vertical line marks the median gene. (E) The same for *IL18RAP*.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Resting mouse pDCs carry *Il18r1* RNA at background levels in four datasets, while NK cells or migratory dendritic cells in the same datasets rank near the top.",
+      "body": "In ImmGen low-input RNA-seq [5], splenic pDCs had 0.53 CPM of *Il18r1* (percentile rank 0.325), compared with 248 to 333 CPM in six NK populations (ranks of at least 0.96), a difference of at least 470-fold. In the ImmGen microarray compendium [6], four pDC populations from spleen and lymph nodes ranked 0.067 to 0.111, while 12 NK populations ranked at least 0.892. In ImmGen RNA-seq of mononuclear phagocytes, seven pDC populations from bone marrow, spleen, and liver carried 0 to 9.25 CPM (ranks 0.096 to 0.481), while migratory cDC2 from lung-draining lymph nodes carried 108 CPM (rank 0.919). In Haemopedia [7], splenic pDCs had 0.59 TPM (rank 0.372) and splenic NK cells 639.7 TPM (rank 0.994). All 13 pDC populations ranked below the median gene (Fig. 1D). The pDC marker *Bst2*, which is also high in some other cells, ranked at least 0.998 in nine of them, above all 525 other mouse populations, and 0.928 to 0.996 in the four subsets that may be less pure (below).",
+      "limitations": "These are RNA measurements of steady-state cells. No dataset measured IL-18Rα protein on mouse pDCs or their response to IL-18. Three of the four datasets come from one consortium. Four of the seven pDC populations in the phagocyte dataset, sorted as double-negative or SiglecH-negative, carry less of the pDC marker *Siglech* than the other three and may be less pure. The two double-negative subsets also carry the NK-cell transcript *Nkg7* (ranks 0.828 and 0.936).",
+      "data": "ImmGen ULI RNA-seq (GEO GSE109125); ImmGen mononuclear phagocyte RNA-seq (GSE122108); ImmGen microarray (GSE15907, GPL6246); Haemopedia mouse RNA-seq (GSE116177).",
+      "method": "RNA-seq counts were scaled to CPM per sample and averaged over replicates; microarray values were averaged over probes of each gene. Within each population, genes were ranked among those of the 16,108 one-to-one orthologs (pairs on which Ensembl and MGI agree) measured in the dataset, with ties (including zeros) given their mean rank."
+    },
+    {
+      "heading": "Human pDCs rank *IL18R1* in the top quarter of their genes in six datasets and carry it in all 8 donors of a single-cell set, matching published protein and function.",
+      "body": "*IL18R1* in pDCs reached 10.4 nTPM in the Human Protein Atlas blood atlas [10] (rank 0.766), 55.2 nTPM in sorted cells from Monaco et al. [11] (0.825), and 73.7 RPKM in Haemopedia [7] (0.845). In single-cell data from 8 donors [12], 50.6% of 861 pDCs had at least one *IL18R1* count, at 67.6 CPM (rank 0.89), and every donor fell between 48.5 and 94.2 CPM (Fig. 1C). In AIDA [13], the 2,277 pDCs of the 121 donors with at least 10 pDCs gave a mean of 60.3 CPM (rank 0.855). In OneK1K [14], the 196 pDCs of 12 such donors gave 30.4 CPM (rank 0.83; 1,897 pDCs in all). NK cells, scored in the first four datasets, ranked 0.791 to 0.903. These RNA levels agree with earlier work showing both receptor chains on human pDCs by staining, chemotaxis toward IL-18, and enhanced T-cell priming [1][2][3].",
+      "limitations": "OneK1K has few donors with 10 or more pDCs (12, holding 196 of its 1,897 pDCs), and the Human Protein Atlas gives a lower level than the other sets. The Hao et al. donors were sampled before and in the week after a viral-vectored HIV vaccine, and most of their pDCs come from the samples after vaccination, although the other five datasets give similar ranks. All human samples are blood, and RNA does not measure surface receptor.",
+      "data": "HPA v26 blood atlas and Monaco et al. (via HPA v26); Haemopedia human RNA-seq (GSE115736); Hao et al. 2021 PBMC CITE-seq, 3′ RNA (GSE164378); AIDA data freeze v1 and OneK1K (CZ CELLxGENE Discover).",
+      "method": "Single-cell counts were summed per cell type (Hao et al., authors' level-2 labels) or per donor and cell type with at least 10 cells (AIDA, OneK1K; mean CPM over donors). Ranks as in the mouse data, among one-to-one orthologs in each file."
+    },
+    {
+      "heading": "The species difference lies in the α chain and is largest in pDCs among matched cell types.",
+      "body": "*IL18RAP* was low in human pDCs (0.8 to 9.39 in each dataset's unit; ranks 0.41 to 0.587) and in mouse pDCs (ranks 0.141 to 0.500 outside the four less pure subsets; 1.59 CPM in ImmGen splenic pDCs), reaching 0.751 (61.1 CPM) only in double-negative bone-marrow cells. NK cells carried both chains in both species (human *IL18RAP* 70.3 to 448.9; Fig. 1E). In Haemopedia, where one pipeline processed both species, the human-mouse difference in *IL18R1* rank was 0.47 in pDCs, compared with 0.36 in eosinophils and at most 0.24 in seven other matched cell types (Fig. 1B). Human blood cDC2 carried moderate *IL18R1* (17.5 CPM in AIDA, rank 0.661), mouse splenic cDC2 little (1.7 TPM, rank 0.408), and mouse migratory cDC2 high levels (108 CPM). The gap therefore concerns pDCs rather than dendritic cells in general. Human pDCs express a truncated decoy form of IL-18Rα (IL-18Rα2) at higher levels than NK cells do, beside the full-length receptor [4].",
+      "limitations": "Short-read RNA does not separate the full-length and decoy α isoforms. Despite low *IL18RAP* RNA in human pDCs, a published report found the β chain expressed on these cells [1], so RNA may understate β-chain levels.",
+      "data": "As in the two items above.",
+      "method": "Haemopedia cell types were paired by identity (human myeloid DCs with mouse splenic cDC2, naive B cells with follicular B cells, monocytes and neutrophils with blood populations); the gap is the absolute difference of within-cell-type ranks."
+    },
+    {
+      "heading": "In mice, IL-18 acts substantially on NK cells, while in human pDCs it triggers migration and its receptor restrains interferon, responses mouse studies may be unable to detect.",
+      "body": "A dictionary of in vivo responses to 86 cytokines in mouse lymph nodes found that IL-18 induced substantial changes in NK cells and changed gene expression in nearly all cell types, some of it probably through interferon-γ made by NK cells [15]. In human pDCs, IL-18 induces chemotaxis and Th1 priming [1], and blocking the receptor raises interferon-α and IP-10 release after influenza exposure [4]. In lupus nephritis, glomerular IL-18 accompanies pDC accumulation [3]. A decoy-resistant IL-18 acted through CD8 T cells and NK cells in mouse tumor models [8]. The registry record of the phase 1 trial of IL-18-secreting CAR T cells lists outcomes for safety, dose, response, and B cells, with none for pDCs or interferon [9].",
+      "limitations": "That mouse pDCs fail to respond to IL-18 is inferred from receptor RNA and has not been tested directly. The registry record lists planned outcomes; exploratory analyses may still include pDCs or interferon.",
+      "data": "Published studies [1][3][4][8][15]; ClinicalTrials.gov NCT04684563 (record last updated November 12, 2026).",
+      "method": "Statements are taken from the cited papers and the registry record, read December 27, 2026."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The mouse evidence is RNA from resting cells, and activation or infection could induce the receptor",
+      "body": "No dataset measured IL-18Rα protein on mouse pDCs or their response to IL-18, and none of the mouse populations came from inflamed or infected animals. Influenza exposure raises full-length IL-18Rα in human pDCs [4], so induction in mouse pDCs is plausible. One marrow population in the phagocyte dataset reached 9.25 CPM (rank 0.481). If activated mouse pDCs gain the receptor, mouse models could capture part of the effect in inflamed settings."
+    },
+    {
+      "heading": "Human pDCs carry little of the signaling β chain and a decoy α isoform, so their direct response may be weak or inhibitory",
+      "body": "*IL18RAP* RNA in human pDCs was 0.8 to 9.39 in each dataset's unit, compared with 70.3 to 448.9 in NK cells. Human pDCs also carry more of the decoy isoform IL-18Rα2 than NK cells do [4]. IL-18 did not promote human pDC survival or differentiation in a systematic receptor screen [2]. Human pDCs do migrate toward IL-18 and change their T-cell priming [1]. It is unknown how large the direct effect is at drug doses and whether it raises or lowers interferon."
+    },
+    {
+      "heading": "Mouse studies already capture indirect effects of IL-18 on pDCs, so only direct signaling is missing",
+      "body": "In mice, IL-18 changed gene expression in nearly all immune cell types, in part probably through interferon-γ released by NK cells, which the authors suggest then acts on B cells, dendritic cells, and macrophages [15]. Mouse pDCs would receive these secondary signals in any IL-18 agonist study. A direct pDC effect in patients would add to this background and could be small by comparison."
+    },
+    {
+      "heading": "Three of the four mouse datasets share one consortium, and pDCs are scarce in most tumors",
+      "body": "The ImmGen datasets share sorting and processing conventions, so their agreement is not fully independent, although Haemopedia, from a different group, agrees. pDCs are a small population at most tumor sites. A direct effect would therefore matter most where they gather, in blood, lymphoid organs, and inflamed tissue such as lupus kidney [3], and might change toxicity or antiviral defense more than tumor control."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check activated mouse pDCs in public data",
+        "plan": "Score *Il18r1* and *Il18rap* in mouse pDCs from public single-cell and sorted datasets of infected or stimulated mice (CpG, influenza, or viral infection), with NK cells in the same data as controls, and score *IL18R1* in macaque pDCs to place the change in mammalian evolution.",
+        "outcomes": "Background levels in activated mouse pDCs would extend the gap beyond resting cells, and induction to NK-like ranks would narrow it to steady state. Macaque pDCs that carry the receptor would make macaques a model for the effect, while macaque pDCs without it would place the change after the human and macaque lineages split."
+      },
+      {
+        "title": "Measure receptor protein and signaling",
+        "plan": "Stain human and mouse pDCs for IL-18Rα and IL-18Rβ by flow cytometry, resting and after CpG stimulation, and expose them to IL-18 while measuring NF-κB and p38 activation, chemotaxis, and interferon-α release, with NK cells of each species as positive controls.",
+        "outcomes": "Receptor and signaling in human but not mouse pDCs, with NK cells responding in both, would confirm the gap at the level that matters for drugs. A weak but real mouse response would shrink it, and equal responses would remove it."
+      },
+      {
+        "title": "Read out pDCs in human-immune-system mice and trials",
+        "plan": "Treat mice reconstituted with a human immune system with an IL-18 agonist active on human receptors and measure human pDC numbers, location, and interferon-stimulated genes. Add blood pDC counts and interferon signatures to trials of IL-18 agonists.",
+        "outcomes": "pDC changes in reconstituted mice and patients that wild-type mice do not show would make pDCs a drug target missed by standard models. Changes only in reconstituted mice would point to effects too small to see in patients, and no change in either would leave the gap without consequence at current doses."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Would a direct IL-18 effect on pDCs help or harm patients?",
+      "a": "It depends on which response dominates. Signaling through the receptor restrains interferon-α release by human pDCs [4], which could blunt antiviral defense or an interferon contribution to antitumor immunity. IL-18-driven migration of pDCs into tissue [1] could feed inflammation, as proposed for lupus nephritis [3]. Either would need to be measured in patients, because mouse models would show neither."
+    },
+    {
+      "q": "Are other dendritic cells affected in the same way?",
+      "a": "Not in our data. Human blood cDC2 carried moderate *IL18R1*, and mouse migratory cDC2 from lung-draining lymph nodes carried high levels (108 CPM), while mouse splenic cDC2 carried little. The species difference that holds across datasets concerns pDCs."
+    },
+    {
+      "q": "Does the gap affect IL-18 blockade as well as IL-18 agonists?",
+      "a": "Possibly. If IL-18 is blocked to treat an inflammatory disease and human pDCs respond to IL-18 directly, blocking it could raise their interferon output, as receptor blockade did in cultured human pDCs [4]. Mouse models of the disease could not reproduce that effect if mouse pDCs lack the receptor."
+    }
+  ],
+  "prior_art": "Human pDCs are known to carry a functional IL-18 receptor. Kaser et al. showed both receptor chains on the pDC lineage, chemotaxis toward IL-18, and Th1 priming [1]; Ghirelli et al. found the receptor on primary human pDCs as RNA and protein [2]; Tucci et al. found it on pDCs but not myeloid DCs in lupus [3]; and Chao et al. showed that it restrains interferon-α, described a decoy isoform, and suggested IL-18R signaling as a therapeutic target [4]. The mouse values are public in ImmGen and Haemopedia [5][6][7], and a mouse in vivo cytokine dictionary found that IL-18 acts substantially on NK cells and changes gene expression in nearly all immune cell types [15]. We add the species contrast for pDCs across four mouse and six human datasets, its location in the α chain, and its consequence for testing IL-18 agonists in mice.",
+  "data": [
+    {
+      "name": "ImmGen (GEO GSE109125, GSE122108, GSE15907)",
+      "detail": "Low-input RNA-seq of 127 mouse immune populations, RNA-seq of 137 mononuclear phagocyte populations, and Affymetrix microarrays of 217 populations.",
+      "links": [
+        {
+          "label": "GSE109125",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109125"
+        },
+        {
+          "label": "GSE122108",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122108"
+        },
+        {
+          "label": "GSE15907",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE15907"
+        }
+      ]
+    },
+    {
+      "name": "Haemopedia RNA-seq (GEO GSE116177, GSE115736)",
+      "detail": "Mouse (57 cell types, TPM) and human (12 cell types, RPKM) blood and marrow cell types.",
+      "links": [
+        {
+          "label": "GSE116177",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116177"
+        },
+        {
+          "label": "GSE115736",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115736"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas v26",
+      "detail": "Blood atlas of 18 immune cell types and the Monaco et al. sorted-cell dataset (nTPM).",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/about/download"
+        }
+      ]
+    },
+    {
+      "name": "Hao et al. 2021 PBMC CITE-seq (GEO GSE164378)",
+      "detail": "3′ RNA counts of 161,764 cells from 8 donors with the authors' cell type labels.",
+      "links": [
+        {
+          "label": "GSE164378",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164378"
+        }
+      ]
+    },
+    {
+      "name": "AIDA and OneK1K (CZ CELLxGENE Discover)",
+      "detail": "Raw counts of pDCs and cDC2 from AIDA data freeze v1 (dataset version a4be8aed, 508 donors) and OneK1K (version a3f5651f, 981 donors).",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl BioMart and MGI homology",
+      "detail": "Human-mouse one-to-one orthologs (Ensembl release 116, confirmed by MGI homology classes).",
+      "links": [
+        {
+          "label": "ensembl.org",
+          "url": "https://www.ensembl.org/biomart"
+        },
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Kaser et al. 2004, Blood. “Interleukin-18 attracts plasmacytoid dendritic cells (DC2s) and promotes Th1 induction by DC2s through IL-18 receptor expression.”",
+      "url": "https://doi.org/10.1182/blood-2002-07-2322"
+    },
+    {
+      "n": 2,
+      "text": "Ghirelli et al. 2010, Blood. “Systematic cytokine receptor profiling reveals GM-CSF as a novel TLR-independent activator of human plasmacytoid predendritic cells.”",
+      "url": "https://doi.org/10.1182/blood-2010-01-266932"
+    },
+    {
+      "n": 3,
+      "text": "Tucci et al. 2008, Arthritis & Rheumatism. “Glomerular accumulation of plasmacytoid dendritic cells in active lupus nephritis: role of interleukin-18.”",
+      "url": "https://doi.org/10.1002/art.23186"
+    },
+    {
+      "n": 4,
+      "text": "Chao et al. 2014, Journal of Leukocyte Biology. “Human plasmacytoid dendritic cells regulate IFN-α production through activation-induced splicing of IL-18Rα.”",
+      "url": "https://doi.org/10.1189/jlb.2A0813-465RR"
+    },
+    {
+      "n": 5,
+      "text": "Yoshida et al. 2019, Cell. “The cis-regulatory atlas of the mouse immune system.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.036"
+    },
+    {
+      "n": 6,
+      "text": "Heng, Painter, and the Immunological Genome Project Consortium 2008, Nature Immunology. “The Immunological Genome Project: networks of gene expression in immune cells.”",
+      "url": "https://doi.org/10.1038/ni1008-1091"
+    },
+    {
+      "n": 7,
+      "text": "Choi et al. 2019, Nucleic Acids Research. “Haemopedia RNA-seq: a database of gene expression during haematopoiesis in mice and humans.”",
+      "url": "https://doi.org/10.1093/nar/gky1020"
+    },
+    {
+      "n": 8,
+      "text": "Zhou et al. 2020, Nature. “IL-18BP is a secreted immune checkpoint and barrier to IL-18 immunotherapy.”",
+      "url": "https://doi.org/10.1038/s41586-020-2422-6"
+    },
+    {
+      "n": 9,
+      "text": "ClinicalTrials.gov NCT04684563. “Phase I Trial of huCART19-IL18 Cells in Patients With Relapsed or Refractory CD19+ Cancers”, record read December 27, 2026.",
+      "url": "https://clinicaltrials.gov/study/NCT04684563"
+    },
+    {
+      "n": 10,
+      "text": "Uhlen et al. 2019, Science. “A genome-wide transcriptomic analysis of protein-coding genes in human blood cells.”",
+      "url": "https://doi.org/10.1126/science.aax9198"
+    },
+    {
+      "n": 11,
+      "text": "Monaco et al. 2019, Cell Reports. “RNA-Seq signatures normalized by mRNA abundance allow absolute deconvolution of human immune cell types.”",
+      "url": "https://doi.org/10.1016/j.celrep.2019.01.041"
+    },
+    {
+      "n": 12,
+      "text": "Hao et al. 2021, Cell. “Integrated analysis of multimodal single-cell data.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.04.048"
+    },
+    {
+      "n": 13,
+      "text": "Kock et al. 2025, Cell. “Asian diversity in human immune cells.”",
+      "url": "https://doi.org/10.1016/j.cell.2025.02.017"
+    },
+    {
+      "n": 14,
+      "text": "Yazar et al. 2022, Science. “Single-cell eQTL mapping identifies cell type-specific genetic control of autoimmune disease.”",
+      "url": "https://doi.org/10.1126/science.abf3041"
+    },
+    {
+      "n": 15,
+      "text": "Cui et al. 2024, Nature. “Dictionary of immune responses to cytokines at single-cell resolution.”",
+      "url": "https://doi.org/10.1038/s41586-023-06816-9"
+    }
+  ],
+  "sketch": "sketches/pdc-il18-receptor.svg"
+}

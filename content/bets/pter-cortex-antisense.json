@@ -1,0 +1,249 @@
+{
+  "slug": "pter-cortex-antisense",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Metabolism",
+  "modality": "Data quality",
+  "topics": [
+    "RNA atlases",
+    "Antisense transcription",
+    "Obesity targets"
+  ],
+  "title": "Most of the *PTER* RNA that atlases report in human cortex may be *C1QL3* RNA from the opposite strand",
+  "short": "PTER RNA in cortex",
+  "card": "Most *PTER* RNA reported by atlases in human cortex may come from *C1QL3* on the opposite strand. That matters for brain-safety work on PTER inhibitors, which reduce body weight in obese mice.",
+  "significance": "The human cerebral cortex may make far less of the enzyme PTER than public RNA atlases suggest. PTER breaks down two appetite-curbing molecules, and a PTER inhibitor reduces food intake and body weight in obese mice. Its developers cited high PTER RNA in cortical support cells as a reason to watch for psychiatric side effects. GTEx, the largest atlas, counts RNA without recording which strand it came from. The stretch it assigns to PTER’s last exon is also the end of a neuronal gene, *C1QL3*, read from the other strand. Long reads, often spanning whole molecules, trace most of that RNA in adult cortex to *C1QL3*. If so, the brain-enhanced label and brain studies built on PTER RNA levels need strand-aware counts before they guide the inhibitor’s safety work.",
+  "summary": "We propose that most of the RNA assigned to *PTER* by public atlases in the human cerebral cortex may be transcribed from *C1QL3*, the neighboring gene on the opposite DNA strand, whose last exon covers the interval that the atlases count as PTER’s last exon. PTER hydrolyzes N-acetyltaurine [1] and N-acetyl-β-alanine [2]. Mice lacking it eat less and resist diet-induced obesity when taurine is raised [1], and a selective PTER inhibitor reduces food intake and body weight in obese mice [3]. Human atlases place PTER RNA highest in brain. The Human Protein Atlas (v26) labels it tissue enhanced in brain (40.6 normalized transcripts per million) [4], and GTEx v11 [5] reports a median of 23.6 transcripts per million in cortex, compared with 0.65 in caudate. The inhibitor’s developers wrote that “PTER mRNA is highly expressed in microglia and astrocytes of the human cerebral cortex” and went on to weigh psychiatric side effects [3]. Mouse data point the other way: PTER protein “was detected in the brainstem but not hypothalamus or cerebral cortex” [1], and brains of knockout mice kept full capacity to hydrolyze N-acetyl-β-alanine [2]. GTEx sequenced unstranded libraries, and unstranded counts cannot separate genes whose exons overlap on opposite strands [6][7]. The 2,688 bases called *PTER* exon 6 by the GTEx gene model lie entirely within the last exon of a current *C1QL3* transcript (Fig. 1A). Older gene models, such as GENCODE v26, end *C1QL3* just short of this stretch, so in unstranded data the reads on it count toward *PTER* alone.\n\nIn GTEx medians, reads over exon 6 were 130.6 times as dense as over PTER’s exon 3 in cortex, compared with 2.35 in caudate and 0.65 to 1.40 in 41 tissues outside the brain (Fig. 1B). In 54 of ENCODE’s 120 stranded total RNA-seq experiments from adult dorsolateral prefrontal cortex [8], a median 98.2% of the signal over exon 6 lay on the strand of *C1QL3*, whereas the same exon was dominated by the PTER strand in all 61 adult tissues outside the brain (Fig. 1C). Long reads can span whole molecules. In 12 ENCODE long-read libraries from adult cortex, eight PacBio and four nanopore direct-RNA libraries, a median 94.3% of reads over exon 6 ran in the *C1QL3* direction (1,939 against 47 pooled). The PacBio reads in that direction were mostly spliced to *C1QL3* exon 1 (268 of 339), and most ended at one site inside the exon (Fig. 1D, E). In 13 libraries from tissues outside the brain, the same rules called 138 reads PTER-direction and 3 *C1QL3*-direction. In GTEx samples realigned by recount3 [9], cortex exceeded caudate in PTER TPM in 191 of 194 donors but in reads on PTER’s own splice junctions in only 65. Across 284 cortex samples, PTER TPM correlated with a *C1QL3* splice junction (Spearman ρ 0.80) and not with PTER’s junctions (ρ −0.02) (Fig. 2A–C).\n\nStrand-aware single-nucleus data place the antisense RNA in neurons and find few PTER molecules in glia. In 3,332 brain nuclei, 161 of 169 molecules over the shared exons ran in the *C1QL3* direction, 137 of them from neurons (Fig. 2D). In 102,493 cortical nuclei from five donors of the SEA-AD study [10], 99.5% of *C1QL3* molecules came from neurons. Microglia and other immune cells carried 2.6 times the average number of PTER molecules per nucleus, about 0.17 each, and astrocytes 1.1 times (Fig. 2E). Because glial nuclei hold less RNA, these are 12.6 and 3.2 times the average per 10,000 molecules, so glial PTER is real and relatively enriched but sparse. Of the Human Protein Atlas’s two PTER antibodies, the one that bound only its own antigen on protein arrays stained nothing in cerebral cortex and stained kidney tubules strongly [4]. In ProteomicsDB [11], cortical PTER protein was about 44-fold below kidney (Fig. 2F). If the claim holds, the brain-enhanced label and the glial premise of the inhibitor’s safety discussion are partly undercut. Whole-gene measures of PTER RNA in cortex, including expression quantitative trait loci, would then mostly measure *C1QL3* transcription. The genetic effect of a common *PTER* haplotype on N-acetyl-β-alanine in spinal fluid ([a separate bet on this site](https://bets.evodesign.org/bets/pter-csf-plasma/)) is a metabolite result and is unaffected, although any brain-expression arm of such work needs exons outside the overlap. Strand-specific in situ hybridization of adult cortex would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-part figure showing the PTER and C1QL3 genes overlapping on opposite strands, the GTEx exon 6 to exon 3 read density against C1QL3 expression across tissues, the minus-strand share of stranded RNA signal over the shared exon in cortex, other brain samples, and non-brain tissues, the C1QL3-direction share of long reads per library, and the 3′ ends of cortical long reads.",
+      "caption": "Over the exon that atlases call PTER’s last exon, cortical RNA runs in the *C1QL3* direction. (A) The locus on chromosome 10, drawn to scale. GTEx exon 6 of *PTER* (plus strand, 2,688 bases, shaded) lies inside the last exon of *C1QL3* (minus strand); the tick marks the main 3′ end of *C1QL3*-direction long reads, chr10:16,511,980. (B) GTEx v11 median read density on *PTER* exon 6 divided by that on exon 3, against the median TPM of *C1QL3*, for 13 brain regions (magenta) and 41 other tissues (gray); the dashed line marks equal density. (C) Share of ENCODE stranded RNA-seq signal over exon 6 on the minus strand, in 54 adult dorsolateral prefrontal cortex (DLPFC) experiments, 11 other brain samples (mostly fetal), and 61 adult tissues outside the brain; bars mark medians. (D) Share of long reads over exon 6 that run in the *C1QL3* direction, per library with at least 10 oriented reads: 8 PacBio and 4 nanopore direct-RNA (ONT RNA) libraries from adult DLPFC and 6 PacBio libraries from heart, adrenal gland, kidney, and liver; dot size grows with read count up to 400 reads; bars mark medians. (E) 3′ ends of the 339 *C1QL3*-direction and 32 *PTER*-direction PacBio reads over exon 6 pooled from 9 cortical libraries, in 100-base bins (ends outside the window fall in the edge bins); the shaded band is exon 6.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Six-part figure showing, for GTEx donors with cortex and caudate samples, how often cortex was higher for PTER TPM, a C1QL3 junction, and PTER junctions; scatter plots of PTER TPM against C1QL3 and PTER junction reads in cortex; strand of single-nucleus molecules over the shared exons by cell class; PTER molecules per nucleus by cell group in SEA-AD; and PTER protein across ProteomicsDB tissues.",
+      "caption": "Within GTEx the cortical PTER excess follows *C1QL3* splicing, the antisense RNA is neuronal, and cortical PTER protein is low. (A) For 194 GTEx donors with cortex and caudate samples (recount3 alignment), the number whose cortex median exceeded, equaled, or fell below their caudate median for *PTER* TPM, reads on the *C1QL3* junction chr10:16,514,708-16,520,477, and summed reads on *PTER* junctions between exons 3 and 6. (B, C) *PTER* TPM against reads on the *C1QL3* junction (B; Spearman ρ 0.80) and on the *PTER* junctions (C; ρ −0.02) in 284 GTEx cortex samples. (D) Unique molecules over the union of the two last exons in 3,332 nuclei from frozen human brain (10x Genomics multiome), by strand and marker-typed cell class; OPCs, oligodendrocyte precursor cells. Two *C1QL3*-direction molecules from nuclei without a class are not drawn, and endothelial nuclei had none. (E) Strand-aware *PTER* molecules per nucleus relative to all nuclei in 102,493 SEA-AD prefrontal nuclei from five donors; blue, non-neuronal groups (VLMC, vascular leptomeningeal cells); magenta, neurons; the dashed line marks the average. (F) PTER protein (log10 normalized MS1 intensity) in 57 ProteomicsDB tissues ranked from highest to lowest; cerebral cortex is a single sample.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In GTEx, the brain excess of PTER RNA lies almost entirely on the exon that PTER shares with C1QL3.",
+      "body": "GTEx v11 reports *PTER* at a median 23.6 TPM in cortex and 0.65 TPM in caudate, about 37-fold [5]. Divided by exon length, median reads on exon 6 were 130.6 times those on exon 3 in cortex and 207.9 times in frontal cortex (BA9), compared with 2.35 in caudate and 0.65 to 1.40 in all 41 tissues outside the brain. In cortex, exon 6 held 99.7% of the reads summed over PTER’s exons. Across the 13 GTEx brain regions, this excess rose with the expression of *C1QL3* (Spearman ρ 0.91), from cortical regions, where *C1QL3* is most expressed, down to caudate and putamen, where it is nearly silent (Fig. 1B). The 2,688-base exon 6 lies inside the last exon of the *C1QL3* transcript ENST00000718439.2 in current Ensembl annotation, while in GENCODE v26, the annotation used by recount3, *C1QL3* stopped just short of the interval.",
+      "limitations": "These are tissue medians of unstranded reads, so they show where the excess lies but not which strand it comes from. The brain-only correlation is exploratory. The primary correlation, across all 54 tissues, was weak (ρ 0.12) because the density ratio stays near 1 outside the brain whatever the low *C1QL3* level. Those small *C1QL3* values may themselves be PTER reads counted toward *C1QL3*, since stranded data outside the brain show almost no signal on its strand.",
+      "data": "GTEx portal API v2, dataset gtex_v11 (collapsed gene model exons, median exon reads, median gene TPM); Ensembl release 116; recount3 GENCODE v26 annotation",
+      "method": "For each tissue, median reads on each collapsed-model exon of *PTER* (ENSG00000165983.15) were divided by exon length, and the exon 6 density was divided by the exon 3 density. Spearman correlations used the median *C1QL3* TPM of each tissue."
+    },
+    {
+      "heading": "Stranded RNA from adult cortex over the shared exon runs on the C1QL3 strand, and outside the brain it runs on the PTER strand.",
+      "body": "In 54 of the 120 ENCODE total RNA-seq experiments from adult dorsolateral prefrontal cortex [8], the minus strand carried a median 98.2% of the unique-read signal over exon 6 (range 87.0% to 99.4%), and every experiment was minus-dominant. A first panel of 24 experiments gave a median of 98.1%, and a replication on 30 further experiments, taken in accession order, 98.2%. PTER’s upstream exons 3 to 5 were plus-dominant in all 54, so strand labels were not inverted. In 61 adult tissues outside the brain, exon 6 was plus-dominant in all 61 (median minus share 0.19%, highest 2.7%). Among 11 other brain samples, most of them fetal, the minus share followed the ratio of *C1QL3* exon 1 to *PTER* exon signal (Spearman ρ 0.85): adult brain gave 94.9%, two fetal spinal cord samples 72.4% and 32.9%, and two fetal cerebellum samples 20.0% and 96.0%, the second with far more *C1QL3* exon 1 signal relative to *PTER*. That second cerebellum library and a fetal germinal matrix library (97.0%) were forward-stranded, and both were minus-dominant, as were most reverse-stranded brain samples.",
+      "limitations": "Signal tracks describe coverage on each strand and cannot give the share of GTEx reads that were misassigned. The cortex experiments come from one laboratory and one library protocol, and the other brain samples are mostly fetal.",
+      "data": "ENCODE GRCh38 plus- and minus-strand signal of unique reads (bigWig) for 126 experiments: 54 of the 120 released adult DLPFC total RNA-seq experiments, 11 other brain, 61 adult non-brain tissues (one per tissue term)",
+      "method": "Absolute signal was summed over exon 6 (chr10:16,511,046-16,513,733) on each strand, and the minus share is minus over minus plus plus. Controls were PTER exons 3 to 5 and *C1QL3* exon 1. For the other brain samples, the *C1QL3* exon 1 to PTER ratio divided the mean minus-strand signal over *C1QL3* exon 1 by the mean plus-strand signal over PTER exons 3 to 5, after adding 0.01 to each. Tracks were read by HTTP range requests over the window chr10:16,484,000-16,522,000."
+    },
+    {
+      "heading": "Long reads from adult cortex over the shared exon are C1QL3 transcripts, spliced to C1QL3 exon 1 and ending inside the exon.",
+      "body": "In 12 ENCODE long-read libraries from adult dorsolateral prefrontal cortex with at least 10 oriented reads over exon 6, the median share in the *C1QL3* direction was 94.3% (lowest 76.5%), and no library had 30% or more in the PTER direction. The 8 PacBio libraries gave a median of 90.7%. The 4 nanopore libraries sequence RNA directly, without copying it to DNA, and gave 98.6% to 100% (1,606 against 15 reads). Of the 339 *C1QL3*-direction PacBio reads, 268 were spliced to *C1QL3* exon 1, and 241 ended within 50 bases of chr10:16,511,980, inside exon 6 (Fig. 1E). Only 9 full-length PTER reads, from exon 1 through the annotated exons into exon 6, were found in the 9 cortical PacBio libraries. In 13 PacBio libraries from heart, ovary, kidney, adrenal gland, and liver, where *C1QL3* is silent, the same rules called 138 reads PTER-direction and 3 *C1QL3*-direction, and found 87 full-length PTER reads, 32 of them in one adrenal library.",
+      "limitations": "The libraries come from one consortium. The PacBio libraries hold few reads in the region (6 to 84 over exon 6), and one cortical PacBio library with 6 reads was not evaluable. Long-read libraries select polyadenylated RNA, so they say little about unspliced nascent RNA.",
+      "data": "ENCODE long-read RNA-seq GRCh38 alignments: 9 PacBio and 4 nanopore direct-RNA libraries from adult DLPFC, 13 PacBio libraries from adult heart, ovary, kidney, adrenal gland, and liver",
+      "method": "Each primary alignment with an aligned base in exon 6 was oriented by a junction matching a PTER intron of any current Ensembl transcript, by the *C1QL3* intron chr10:16,514,708-16,520,477, by the splice motifs of other junctions, and otherwise by alignment strand, which agreed with motif strand for at least 98.5% of spliced reads in every library. Junctions matched exactly for PacBio and within 5 bases for nanopore reads. Libraries with at least 10 oriented reads were evaluable."
+    },
+    {
+      "heading": "Within GTEx, the cortical PTER excess follows a C1QL3 splice junction, while PTER’s own junctions show no cortical excess.",
+      "body": "In recount3’s alignment of GTEx [9], 194 donors had both cortex and caudate samples. Cortex had the higher *PTER* TPM in 191 of them (medians 18.8 against 0.51) and more reads on the *C1QL3* junction in 183, but more reads on PTER’s junctions between exons 3 and 6 in only 65, with 27 equal and 102 lower (Fig. 2A). Across 284 cortex samples, *PTER* TPM correlated with the *C1QL3* junction (Spearman ρ 0.80) and not with the PTER junctions (ρ −0.02) (Fig. 2B, C), and frontal cortex (BA9) gave the same pattern in 224 samples (ρ 0.78 and −0.18). The junction specific to a short PTER isoform was absent from 265 of the 284 cortex samples, so that isoform does not explain the exon 6 reads either.",
+      "limitations": "Junction counts are small (a median of 2 to 3 reads on the PTER junctions per donor) and depend on sequencing depth, but per million mapped reads the pattern holds: cortex exceeded caudate on PTER’s junctions in 73 of 193 donors and on the *C1QL3* junction in 183, and in 280 cortex samples the correlations were 0.80 and −0.06. recount3 realigned GTEx v8 with GENCODE v26 and is not the GTEx v11 quantification behind the portal medians.",
+      "data": "recount3 GTEx v8 BRAIN project: gene sums (GENCODE v26), junction counts, and sample attributes (2,931 entries for 2,897 samples)",
+      "method": "TPM was computed from recount3 gene coverage divided by union-exon length and scaled to sum to a million in each sample. Junctions are 1-based intron coordinates on chromosome 10: PTER 16,484,817-16,486,351, 16,486,618-16,505,019, and 16,505,161-16,511,045, summed; *C1QL3* 16,514,708-16,520,477; short isoform 16,437,048-16,486,351. Donor values are medians of their samples. recount3 lists some GTEx samples more than once (one sample ID with suffixes .1 to .3 and the same counts, apart from differences of a few parts per million in one sample); each sample was counted once, keeping the entry with the lowest rail_id, which removed 34 repeated entries, 2 of them from cortex."
+    },
+    {
+      "heading": "Strand-aware single-nucleus counts place the antisense RNA in neurons, glial nuclei hold few genuine PTER molecules, and cortical PTER protein is scarce.",
+      "body": "In the 10x Genomics multiome sample of frozen human brain, 3,332 nuclei were typed by marker genes. Over the union of the two last exons, 161 of 169 unique molecules (95.3%) ran in the *C1QL3* direction and 137 of those 161 came from neurons. Of the 202 minus-strand molecules from neurons anywhere in the locus, the 10x pipeline assigned none to *PTER*, and all 7 PTER molecules from the 74 microglia lay in the 5′ half of PTER, far from the overlap. In 102,493 SEA-AD nuclei [10], 99.5% of *C1QL3* molecules came from neurons. Vascular leptomeningeal and perivascular cells (336 nuclei) carried 2.9 times the average PTER per nucleus, microglia and other immune cells 2.6 times (12.6 times per 10,000 molecules), astrocytes 1.1 times (3.2 times per 10,000 molecules), endothelial cells 1.0 times, and oligodendrocytes 0.04 times, while excitatory neurons carried 78% of all PTER molecules (Fig. 2E). For protein, the Human Protein Atlas antibody HPA038045, which bound a single antigen on protein arrays, detected PTER in no cell type of cerebral cortex but strongly in kidney tubules. The second antibody, with lower array specificity, stained neurons in cortex and caudate alike [4]. In ProteomicsDB [11], cerebral cortex ranked 49th of 57 tissues, about 44-fold below kidney (Fig. 2F).",
+      "limitations": "The 10x data are one sample, with only 2 molecules over the shared exons in microglia and astrocytes. SEA-AD donors are older adults from an Alzheimer’s disease study, and its counts are not corrected for the smaller RNA content of glial nuclei. The ProteomicsDB cortex value comes from one sample, and antibody calls are qualitative.",
+      "data": "10x Genomics “Frozen human healthy brain tissue (3k)” multiome gene-expression BAM and filtered matrix; SEA-AD dorsolateral prefrontal cortex objects of 5 donors; Human Protein Atlas v26; ProteomicsDB MS1 protein expression",
+      "method": "In the 10x data, nuclei were assigned to the class with the highest mean log-normalized marker score, and unique molecules (cell barcode and UMI, MAPQ 255) were counted by alignment strand, which in this 3′ chemistry is the strand of the RNA. SEA-AD counts are the raw strand-aware UMI layer, summarized by the study’s class and subclass labels. ProteomicsDB values are normalized MS1 intensities on a log10 scale."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Real PTER RNA is present in cortex, so the claim concerns how much there is rather than whether there is any.",
+      "body": "In the SEA-AD nuclei, microglia and other immune cells carried 2.6 times the average PTER per nucleus and astrocytes 1.1 times (12.6 and 3.2 times per 10,000 molecules), and excitatory neurons held 78% of all PTER molecules. A second antibody, of lower specificity, stained cortical neurons [4], and 9 full-length PTER reads were found in cortical long-read libraries. The atlases may overstate cortical PTER many times over, but the expression that remains could still matter for an inhibitor that reaches the brain."
+    },
+    {
+      "heading": "Less cortical PTER does not remove the reason to watch for brain effects of a PTER inhibitor.",
+      "body": "Mouse PTER protein was detected in brainstem [1], and a common *PTER* haplotype appears to affect N-acetyl-β-alanine in spinal fluid, which suggests that PTER activity reaches brain chemistry by some route. An inhibitor that changes N-acetyltaurine or N-acetyl-β-alanine in blood or spinal fluid could act on the brain without cortical PTER. The claim undercuts one premise of the published safety discussion, not the case for having one."
+    },
+    {
+      "heading": "The strand evidence comes from one laboratory's stranded libraries, few long reads, and a single 10x sample.",
+      "body": "The 54 stranded experiments share one laboratory and protocol, the PacBio libraries hold only 6 to 84 reads over the shared exon, and the 10x data are one sample with only 2 molecules over the shared exons in microglia and astrocytes. SEA-AD donors are older adults from an Alzheimer's disease study, and glial counts are not corrected for smaller RNA content. Every source points the same way, so the main finding is unlikely to reverse, but the exact share of misassigned RNA, and the glial figures in particular, are uncertain."
+    },
+    {
+      "heading": "Whether the Human Protein Atlas value is affected in the same way has not been checked.",
+      "body": "The strandedness of the libraries behind the atlas's brain-enhanced label (40.6 nTPM) was not verified, so misassignment is shown for GTEx, not for that atlas. If its libraries were stranded, or its gene model ended *C1QL3* differently, its label could rest partly on genuine PTER. The lack of cortical staining with its specific antibody and the low cortical protein in ProteomicsDB argue against high PTER in cortex, but antibody calls are qualitative and the ProteomicsDB value comes from one sample."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Count by strand in other cortex data",
+        "plan": "In other stranded RNA-seq and long-read datasets from adult human cortex and caudate, measure the share of reads over the shared exon in each orientation, and compare cortex with caudate using only PTER exons 3 to 5. Re-quantify a set of GTEx cortex samples with a current *C1QL3* model and junction-based assignment of reads.",
+        "outcomes": "A *C1QL3* share near the ENCODE values, with no cortical excess on PTER-only exons, would confirm the misassignment outside one consortium. A smaller share would mean some cortical PTER RNA is real. A shared exon dominated by the PTER strand in other cortex data would point to a laboratory or protocol effect in the ENCODE libraries."
+      },
+      {
+        "title": "Stain cortex with strand-specific probes",
+        "plan": "In adult human cortex from several donors, hybridize sections with strand-specific probes for PTER exons 3 to 5 and for each orientation of the shared exon, together with neuronal, microglial, and astrocyte markers, and measure the shared exon relative to PTER's coding exons by strand-specific reverse transcription and PCR. Measure PTER peptides by targeted mass spectrometry in cortex and kidney from the same donors.",
+        "outcomes": "At least 80% of the RNA over the shared exon in the *C1QL3* orientation, lying in neurons, with no cortical excess on PTER-only exons, would confirm the claim in tissue. A *C1QL3* share between half and 80% would leave a real glial PTER component. More than half in the PTER orientation, or a cortical excess on PTER-only exons, would count against it."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Where in the human brain is there real PTER?",
+      "a": "Strand-aware counts find some in microglia, at about 0.17 molecules per nucleus, and most PTER molecules in excitatory neurons. In mice the protein is found in brainstem [1]. Mouse brain without PTER still hydrolyzes N-acetyl-β-alanine fully [2], so other enzymes may carry this activity in brain. Strand-aware mapping across brain regions, including brainstem and hypothalamus, would show whether any region has enough PTER for an inhibitor to matter there."
+    },
+    {
+      "q": "Which analyses of brain PTER would change?",
+      "a": "Any that sum reads over PTER’s annotated exons in brain: expression quantitative trait loci, transcriptome-wide association studies that impute PTER in cortex, and co-expression networks. In GTEx cortex, PTER TPM follows *C1QL3* splicing, so a variant that changes *C1QL3* expression or its 3′ end would appear as a PTER effect. Counting only reads on PTER-only exons, or using stranded data, would avoid this."
+    },
+    {
+      "q": "Do other genes have the same problem?",
+      "a": "Any gene pair whose ends overlap on opposite strands is exposed when one partner is expressed far more than the other in a tissue. Newer annotations that extend a neuronal gene’s last exon into a neighbor can reveal overlaps that older gene models do not show. Listing the collapsed-model exons in GTEx that a current opposite-strand exon covers, and checking their stranded signal in brain, would find candidates."
+    }
+  ],
+  "prior_art": "Unstranded RNA-seq is well known to misassign reads between genes overlapping on opposite strands [6][7], and reads that span exon junctions have been used to correct this [7]. Neither study mentions *PTER* or *C1QL3*. The overlap is visible in current Ensembl annotation, and the stranded tracks, long reads, and GTEx and Human Protein Atlas values used here are public. In the published peer review file of a 2023 study of paired plasma and urine metabolomes, weighting gene prioritization toward kidney changed the top-ranked gene for urinary N-acetyl-β-alanine and N-acetyltaurine from *PTER* to *C1QL3*, without discussion of strand [12]. Mouse studies found PTER protein in brainstem but not cortex [1] and full N-acetyl-β-alanine hydrolysis in knockout brain [2]. We add evidence that the cortical PTER signal in atlases is mostly antisense *C1QL3* transcription, an estimate of its size, its neuronal source, and what it means for interpreting brain PTER, including the premise of a published inhibitor’s safety discussion [3].",
+  "data": [
+    {
+      "name": "GTEx portal API v2 (gtex_v11)",
+      "detail": "Collapsed gene model exons and median exon reads for *PTER*, and median gene TPM for *PTER* and *C1QL3*, in 54 tissues.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/"
+        }
+      ]
+    },
+    {
+      "name": "ENCODE stranded RNA-seq signal tracks",
+      "detail": "Plus- and minus-strand signal of unique reads for 54 of the 120 released adult DLPFC total RNA-seq experiments, 11 other brain samples, and 61 adult non-brain tissues, read over chr10:16,484,000-16,522,000.",
+      "links": [
+        {
+          "label": "encodeproject.org",
+          "url": "https://www.encodeproject.org/"
+        }
+      ]
+    },
+    {
+      "name": "ENCODE long-read RNA-seq",
+      "detail": "GRCh38 alignments of 9 PacBio and 4 nanopore direct-RNA libraries from adult DLPFC and 13 PacBio libraries from five adult non-brain tissues.",
+      "links": [
+        {
+          "label": "encodeproject.org",
+          "url": "https://www.encodeproject.org/"
+        }
+      ]
+    },
+    {
+      "name": "recount3 GTEx v8 brain",
+      "detail": "Gene coverage (GENCODE v26), junction counts, and sample attributes for 2,897 GTEx brain samples (2,931 entries).",
+      "links": [
+        {
+          "label": "rna.recount.bio",
+          "url": "https://rna.recount.bio/"
+        }
+      ]
+    },
+    {
+      "name": "10x Genomics frozen human brain (3k) and SEA-AD",
+      "detail": "Single-nucleus multiome reads from 3,332 brain nuclei, and strand-aware UMI counts of 102,493 prefrontal nuclei from five SEA-AD donors.",
+      "links": [
+        {
+          "label": "10xgenomics.com",
+          "url": "https://www.10xgenomics.com/datasets"
+        },
+        {
+          "label": "sea-ad.org",
+          "url": "https://portal.brain-map.org/explore/seattle-alzheimers-disease"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas v26 and ProteomicsDB",
+      "detail": "PTER RNA and protein labels and antibody staining calls (HPA038044, HPA038045), and MS1 protein intensities in 57 tissues (UniProt Q96BW5).",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/ENSG00000165983-PTER"
+        },
+        {
+          "label": "proteomicsdb.org",
+          "url": "https://www.proteomicsdb.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Wei et al. 2024, Nature. “PTER is a N-acetyltaurine hydrolase that regulates feeding and obesity.”",
+      "url": "https://doi.org/10.1038/s41586-024-07801-6"
+    },
+    {
+      "n": 2,
+      "text": "Li et al. 2026, Journal of Biological Chemistry. “Tissue-dependent enzymatic control of N-acetyl-β-alanine by PTER.”",
+      "url": "https://doi.org/10.1016/j.jbc.2026.113191"
+    },
+    {
+      "n": 3,
+      "text": "Fu et al. 2026, Cell Chemical Biology. “A small molecule PTER-selective inhibitor reduces food intake and body weight.”",
+      "url": "https://doi.org/10.1016/j.chembiol.2026.02.005"
+    },
+    {
+      "n": 4,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.” Human Protein Atlas v26 entry for PTER.",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 5,
+      "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 6,
+      "text": "Zhao et al. 2015, BMC Genomics. “Comparison of stranded and non-stranded RNA-seq transcriptome profiling and investigation of gene overlap.”",
+      "url": "https://doi.org/10.1186/s12864-015-1876-7"
+    },
+    {
+      "n": 7,
+      "text": "Pomaznoy et al. 2019, Scientific Reports. “Identifying inaccuracies in gene expression estimates from unstranded RNA-seq data.”",
+      "url": "https://doi.org/10.1038/s41598-019-52584-w"
+    },
+    {
+      "n": 8,
+      "text": "The ENCODE Project Consortium 2020, Nature. “Expanded encyclopaedias of DNA elements in the human and mouse genomes.”",
+      "url": "https://doi.org/10.1038/s41586-020-2493-4"
+    },
+    {
+      "n": 9,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 10,
+      "text": "Gabitto et al. 2024, Nature Neuroscience. “Integrated multimodal cell atlas of Alzheimer’s disease.”",
+      "url": "https://doi.org/10.1038/s41593-024-01774-5"
+    },
+    {
+      "n": 11,
+      "text": "Lautenbacher et al. 2021, Nucleic Acids Research. “ProteomicsDB: toward a FAIR open-source resource for life-science research.”",
+      "url": "https://doi.org/10.1093/nar/gkab1026"
+    },
+    {
+      "n": 12,
+      "text": "Schlosser et al. 2023, Nature Genetics. “Genetic studies of paired metabolomes reveal enzymatic and transport processes at the interface of plasma and urine.” Peer review file.",
+      "url": "https://doi.org/10.1038/s41588-023-01409-8"
+    }
+  ],
+  "sketch": "sketches/pter-cortex-antisense.svg"
+}

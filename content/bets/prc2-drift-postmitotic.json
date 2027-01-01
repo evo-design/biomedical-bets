@@ -1,0 +1,217 @@
+{
+ "slug": "prc2-drift-postmitotic",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Aging",
+ "modality": "Biomarkers",
+ "topics": [
+  "DNA methylation",
+  "Epigenetic clocks",
+  "Comparative biology"
+ ],
+ "title": "PRC2-target methylation may drift about half as fast in post-mitotic as in mitotic tissues of the same species",
+ "short": "PRC2 drift in post-mitotic tissue",
+ "card": "Methylation at PRC2-target CpGs, which anchors several epigenetic clocks, may rise about half as fast with age in post-mitotic as in mitotic tissues. All nine mammal species examined agreed.",
+ "significance": "Within a mammal species, the age-related rise in methylation at DNA sites targeted by the gene-silencing complex PRC2 may run about half as fast in post-mitotic tissues, whose cells rarely divide (brain, heart, and skeletal muscle), as in mitotic tissues that keep dividing, such as blood and skin. In nine species with both tissue types profiled, the post-mitotic rate was lower in every one, at a median 0.55 of the mitotic rate. This is interesting because this rise anchors several epigenetic clocks and is often interpreted as a record of cell divisions. A slower but clearly nonzero rate in non-dividing tissue would suggest that much of the rise does not need replication, so these clocks may combine a division-linked process with one that runs without division.",
+ "summary": "We propose that within a mammal species, methylation at CpGs targeted by Polycomb repressive complex 2 (PRC2) drifts upward with age about half as fast in post-mitotic tissues, made mostly of cells that no longer divide (brain, heart, and skeletal muscle), as in mitotic ones (blood, skin, liver, and others). Age-associated CpGs conserved across mammals are highly enriched at PRC2-binding sites [1], and Polycomb-target CpGs gain methylation with age in human brain and blood [2]. Moqri et al. reported that this gain is amplified in mitotic cells and found no significant gain in post-mitotic oligodendrocytes [3]. In the same multi-species data used here, Horvath et al. noted slightly lower age correlations in non-proliferating tissues such as cerebellum, cerebral cortex, skeletal muscle, and heart [4]. In single cells, faster-proliferating cells gain methylation at Polycomb CpG islands faster [5]. Replication-independent processes have also been reported, for gains at Polycomb-marked promoters [6] and for methylation noise in tissues that divide little, such as brain [7]. No study had measured, across mammals, how fast post-mitotic tissues drift relative to mitotic tissues of the same species.\n\nIn the Mammalian Methylation Consortium array data (GEO series GSE223748, 15,043 samples) [1], we selected 2,977 PRC2-target CpGs. These are probes in bivalent-promoter or Polycomb-repressed chromatin states [8] that are mapped in at least 90% of species and largely unmethylated in young humans and mice. For each species and tissue with at least 12 samples spanning at least a tenth of the species' maximum lifespan, we regressed their mean methylation on the logarithm of age plus gestation. Nine species (three primates, five rodents, and the pig) had both mitotic and post-mitotic tissues. In all nine, the median post-mitotic slope over strata in which methylation rose was lower than the median mitotic slope, at a median ratio of 0.55 (range 0.03 to 0.79; Wilcoxon p = 0.0039) (Fig. 1A, B). The ratio was 0.52 with all strata, 0.49 with liver and fibroblasts left out of the mitotic set, and 0.54 when each species was restricted to the ages covered by both tissue classes. A linear rate over adult ages gave 0.31 (Fig. 1C). Post-mitotic methylation still rose with age, with a median Spearman rho of +0.32 across post-mitotic cohorts, compared with +0.57 for mitotic ones.\n\nThe tissues also differed in how variation between individuals changed with age. Across 68 adult cohorts from 37 species, the spread of PRC2-target methylation rose with age in mitotic cohorts (median rho +0.126) but not in post-mitotic ones (−0.069; Mann–Whitney p = 7.4 × 10⁻⁴). The post-mitotic null came from brain cohorts, while the three heart and three muscle cohorts had small positive medians (Fig. 1D, E). This contrast is weaker than the drift result. The post-mitotic cohorts come from 4 species, low-baseline CpGs outside PRC2 states rose almost as much in mitotic cohorts, and a meta-analysis of 17 human tissues found age-variable CpGs in brain [9]. For the drift ratio, significance depends on the phylogenetic model (p = 0.0052 with phylogenetic signal estimated near zero, 0.21 under Brownian motion). Tissues of one species also often come from different studies and ages, and bulk post-mitotic tissue contains dividing glial, vascular, and stem cells. Paired tissues from the same animals in more mammalian orders, and methylation of sorted neurons and cardiomyocytes compared with their dividing neighbors, would be the most direct tests.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-panel figure: a scatter of mean PRC2-target methylation against log age in mouse blood and cerebral cortex, with a steeper line for blood; a scatter of post-mitotic against mitotic slopes for nine species, all below the identity line and near the half line; a dot chart of post-mitotic to mitotic ratios under seven definitions, between about 0.3 and 0.55; strips of dispersion-age correlations for PRC2 and other low-baseline CpGs in mitotic and post-mitotic cohorts; and strips of PRC2 dispersion-age correlations by tissue, lowest in brain.",
+   "caption": "Within species, PRC2-target methylation drifts more slowly in post-mitotic than in mitotic tissues, and its spread between individuals rises with age in mitotic but not in brain cohorts. (A) Mean beta (methylated fraction) over 2,977 PRC2-target CpGs against age plus gestation (log scale) in mouse blood and cerebral cortex; lines, least-squares fits whose slopes are the drift rates. (B) For each species with both tissue classes, the median slope of its post-mitotic strata against the median slope of its mitotic strata (strata with rising methylation); dashed line, identity; dotted line, half. (C) Median post-mitotic to mitotic ratio of slopes with rising strata only (main), all strata, liver and fibroblasts excluded from the mitotic set, ages restricted to the window shared by both classes, and linear rates over adult ages, with the number of species in which the post-mitotic rate was lower; and the geometric-mean ratio from phylogenetic generalized least squares with Pagel's lambda fitted by maximum likelihood or fixed at 1 (Brownian motion). (D) Spearman rho of dispersion with age in 68 adult cohorts (52 mitotic, 16 post-mitotic), for PRC2-target CpGs and for other CpGs with the same low baseline; dispersion is the mean absolute residual of M values (log ratio of methylated to unmethylated signal) after regression on age, age squared, and array chip; bars, medians. (E) The PRC2 values of (D) by tissue group (brain pools cerebellum, cerebral cortex, neocortex, hippocampus, and striatum; other mitotic pools ear, tail, spleen, and fibroblasts); n, cohorts; bars, medians.",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "In each of nine mammal species with both tissue classes, PRC2-target methylation rose more slowly with age in post-mitotic than in mitotic tissues.",
+   "body": "The species were human, baboon, vervet, mouse, rat, prairie vole, deer mouse, naked mole-rat, and pig. Per species, the median post-mitotic slope divided by the median mitotic slope ranged from 0.03 in the deer mouse to 0.79 in humans, with a median of 0.55 (Wilcoxon signed-rank p = 0.0039) (Fig. 1B). Across species, the median mitotic slope was 0.012 and the median post-mitotic slope 0.0050 in mean beta per unit of log time. In mice, for example, blood rose at 0.010 and cerebral cortex at 0.0066 (Fig. 1A).",
+   "limitations": "With nine species the signed-rank test cannot go below p = 0.0039, and the species-level medians pool tissues that were often sampled in different studies and over different ages.",
+   "data": "GEO GSE223748 normalized beta values and sample characteristics; Ernst-lab hg19 chromatin-state annotation of the array probes; AnAge gestation times.",
+   "method": "Samples without intervention (or controls) and with known age; 12,918 of 15,043. Mitotic tissues: blood, skin, ear, liver, tail, spleen, fibroblasts, and bone marrow. Post-mitotic: brain regions, heart, and skeletal muscle. A stratum (species and tissue) needs at least 12 samples spanning at least 10% of maximum lifespan; slope k0 is the least-squares slope of mean PRC2 beta on log(age + gestation). The main analysis keeps strata with a positive slope and takes per species the median over strata of each class."
+  },
+  {
+   "heading": "The ratio stays near one half under other tissue classes and age windows, and is lower for linear rates over adult ages.",
+   "body": "Keeping strata with negative slopes gave a median ratio of 0.52 (9 of 9 species lower; p = 0.0039). Treating liver and fibroblasts as uncertain and leaving them out of the mitotic set gave 0.49 (8 of 8; p = 0.0078). Restricting each species to the ages covered by both its mitotic and its post-mitotic samples, so that the classes are compared over the same part of life, gave 0.54 (9 of 9; p = 0.0039). A linear slope of methylation on age over adult samples gave 0.31 (8 of 8; p = 0.0078), so on a linear scale the post-mitotic rate is closer to a third (Fig. 1C).",
+   "limitations": "These variants reuse the same samples and are not independent tests. Keeping negative-slope strata in the last three variants as well gave 0.48, 0.51, and 0.36 (7 of 8, 8 of 9, and 7 of 8 species lower), with humans reversed in each, because human blood and bone-marrow slopes are near zero or negative. The log-time and linear rates weight early and late life differently, so the exact ratio depends on the scale.",
+   "data": "GEO GSE223748.",
+   "method": "Shared window: per species, ages from the larger of the two class minima to the smaller of the two maxima, with the stratum rules reapplied. Linear rate: slope of mean PRC2 beta on age in samples at or above the species' age at sexual maturity (at least 8 samples)."
+  },
+  {
+   "heading": "Post-mitotic tissues drift more slowly but at a rate clearly above zero, and their rate scales with lifespan in the same direction as the mitotic rate.",
+   "body": "In the 16 adult post-mitotic cohorts with at least 30 samples, mean PRC2-target methylation correlated with age at a median Spearman rho of +0.32 (p = 3 × 10⁻⁵ against zero), compared with +0.57 in 52 mitotic cohorts. Across species, the adult post-mitotic rate fell with maximum lifespan with an exponent of −1.00 ± 0.46 (8 species; p = 0.074), similar to the mitotic exponent of −1.08 ± 0.12 (63 species). This scaling agrees with that reported for pooled tissues [4] and for blood and skin [10].",
+   "limitations": "The post-mitotic exponent rests on 8 species and is not significant. Bulk post-mitotic tissue contains dividing cells, which could produce part of its drift.",
+   "data": "GEO GSE223748; AnAge maximum lifespan and adult mass; Upham et al. mammal tree [11].",
+   "method": "Directional drift: Spearman rho of mean PRC2 beta with age per adult cohort (rules as for dispersion below). Lifespan exponent: phylogenetic generalized least squares of log species median adult linear rate (positive strata) on log maximum lifespan, with Pagel's lambda by maximum likelihood on the Upham tree rooted at the common ancestor of the included species."
+  },
+  {
+   "heading": "The spread of PRC2-target methylation between individuals rises with age in mitotic cohorts but not in brain cohorts.",
+   "body": "In 52 mitotic cohorts, dispersion rose with age (median rho +0.126; p = 1.0 × 10⁻⁴ against zero), while in 16 post-mitotic cohorts it did not (−0.069; p = 0.14), a difference with Mann–Whitney p = 7.4 × 10⁻⁴ (Fig. 1D). The contrast held without blood cohorts (31 mitotic cohorts, +0.098; p = 0.0034) and for 12 mitotic cohorts whose directional drift lay between the 10th and 90th percentiles of the post-mitotic cohorts (+0.219; p = 0.005). By tissue, the post-mitotic null came from brain, while the medians of the three heart (+0.058) and three muscle (+0.079) cohorts were small and positive (Fig. 1E).",
+   "limitations": "The post-mitotic cohorts come from human, mouse, baboon, and rat only, and the cohort-level tests treat cohorts of one species as independent. Without the chip terms the contrast was smaller (+0.051 against −0.048; Mann–Whitney p = 0.042), and the three mouse brain cohorts rose (rho +0.071 to +0.211), so the brain null depends on that adjustment. Residuals scaled for leverage gave +0.158 against −0.038 (p = 6.3 × 10⁻⁴). Low-baseline CpGs outside PRC2 states also rose in mitotic cohorts (+0.117), and the PRC2 excess over them was modest (median paired difference +0.052).",
+   "data": "GEO GSE223748.",
+   "method": "Cohorts: species and tissue, samples at or above age at sexual maturity, at least 30 samples spanning at least 25% of maximum lifespan. Each CpG's M value is regressed on age, age squared, and indicators for array chips with at least 3 samples; dispersion is the sample's mean absolute residual over the CpG set (species-unmapped probes removed), and rho is its Spearman correlation with age."
+  }
+ ],
+ "against": [
+  {
+   "heading": "The drift result rests on nine species from three orders, and its significance depends on the phylogenetic model",
+   "body": "Three primates, five rodents, and the pig had both tissue classes, so related species may share a ratio for reasons of descent. In phylogenetic generalized least squares, the post-mitotic minus mitotic difference was significant with phylogenetic signal estimated near zero (p = 0.0052), but not under Brownian motion (p = 0.21). The geometric-mean ratio was 0.32 and 0.38 under the two models. Every species pointed the same way, but more orders, such as bats, carnivores, and marsupials, are needed."
+  },
+  {
+   "heading": "Post-mitotic organs contain dividing cells, which could account for part of their drift",
+   "body": "Brain contains oligodendrocyte precursors, microglia, and vascular cells, heart contains fibroblasts and endothelial cells, and muscle contains satellite cells. If the drift in these organs came from their dividing minority, the half rate would reflect cell composition, with no drift in neurons or cardiomyocytes themselves. Moqri et al. found no significant gain in post-mitotic oligodendrocytes [3], and a mitotic-age counter built on promoter CpGs that gain methylation with cell division mostly did not track age in sorted neurons [12]. Replication-independent methylation gains at Polycomb-marked promoters [6] and replication-independent methylation noise in brain [7] have also been reported, so the cell-type source of post-mitotic drift is open."
+  },
+  {
+   "heading": "Tissues of one species often come from different studies, ages, and array batches",
+   "body": "In humans, for example, blood samples span 11 to 92 years while brain samples span 53 to 101, and the log-time slope depends on which part of life a stratum covers. Restricting each species to the shared age window left the ratio at 0.54, but study and batch differences between tissues remain. Liver, counted as mitotic, consists mostly of quiescent hepatocytes, although leaving it out gave a similar ratio."
+  },
+  {
+   "heading": "The direction of the effect, less drift in post-mitotic tissues, was known, and some data partly disagree",
+   "body": "Moqri et al. described the gain at PRC2 targets as amplified in mitotic cells [3]. Horvath et al. reported lower age correlations in non-proliferating tissues of the same data, though their tissue coefficients for brain and muscle were not significant [4]. An early study of three loci found no gain after infancy in non-mitotic organs [13]. For dispersion, a meta-analysis of 17 human tissues found age-variable CpGs in brain but none in heart or skeletal muscle [9], the opposite of the tissue pattern here."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Paired tissues from the same animals in more orders",
+    "plan": "Profile blood, skin, cerebral cortex, heart, and skeletal muscle from the same individuals across ages in species from orders not yet covered, such as bats, carnivores, and marsupials, on the same array, and repeat the paired slope comparison with tissues processed together.",
+    "outcomes": "Post-mitotic rates near half the mitotic rate across orders would make the ratio a general mammalian feature. Ratios that vary widely by order would tie it to particular lineages, and ratios near one once tissues are processed together would point to study and batch effects in the current data."
+   },
+   {
+    "title": "Sorted non-dividing and dividing cells",
+    "plan": "Measure PRC2-target methylation in sorted neuronal and non-neuronal nuclei from brain, and in cardiomyocyte and non-myocyte nuclei from heart, in young and old mice and in human postmortem tissue, alongside blood from the same individuals.",
+    "outcomes": "Neurons and cardiomyocytes drifting at a substantial fraction of the blood rate would show replication-independent drift. Flat profiles in these cells with drift confined to their dividing neighbors would show that the post-mitotic signal comes from cell composition, and intermediate results would point to a mix of the two."
+   },
+   {
+    "title": "Change division rates and track the drift",
+    "plan": "In mice, increase division in a tissue for a defined period, for example by liver regeneration or hematopoietic stress, or block it, and compare PRC2-target methylation gains with matched controls over the following months.",
+    "outcomes": "A gain that scales with the number of extra divisions would quantify the division-linked component. Little change in the gain despite altered division would favor a replication-independent process, and a mix would estimate how much of the drift each component carries."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "What does this mean for epigenetic clocks built on PRC2 targets?",
+   "a": "Clocks or indices built on PRC2-target CpGs, such as the PRC2-AgeIndex [3], would tick at different rates in dividing and non-dividing tissues of the same animal. Comparing ages across tissues, or interpreting a change after treatment as rejuvenation, would then need tissue-specific calibration, and the replication-independent part might be measured separately in post-mitotic tissue."
+  },
+  {
+   "q": "Is the dispersion contrast specific to PRC2 targets?",
+   "a": "Not clearly. Other CpGs with the same low baseline also became more variable with age in mitotic cohorts when array chips were adjusted for (+0.117), and the PRC2 excess over them was modest. Without chip adjustment, the PRC2 rise in mitotic cohorts was smaller (+0.051) and the other CpGs showed none, so batch handling affects this part of the result."
+  }
+ ],
+ "prior_art": "Polycomb-target CpGs gain methylation with age in human brain and blood [2], age-associated CpGs conserved across mammals are enriched at PRC2 sites [1], and the gain has been described as amplified in mitotic cells [3, 5], with lower age correlations in non-proliferating tissues of the same multi-species data [4]. Replication-independent processes have been reported for Polycomb-marked promoter gains [6] and for methylation noise in brain [7], and rising variability at Polycomb-repressed and bivalent CpGs with age has been reported in human blood [14, 15]. We add the size of the post-mitotic drift relative to mitotic tissue within species across mammals (lower in 9 of 9 species, median ratio 0.55), and the contrast in the age-related rise of dispersion between mitotic and brain cohorts across species.",
+ "data": [
+  {
+   "name": "GEO GSE223748 (Mammalian Methylation Consortium)",
+   "detail": "Normalized beta values of 37,554 array CpGs in 15,043 samples from 346 species, with species, tissue, age, intervention, maximum lifespan, age at sexual maturity, and adult weight per sample.",
+   "links": [
+    {
+     "label": "GSE223748",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223748"
+    }
+   ]
+  },
+  {
+   "name": "Chromatin-state annotation of the array probes (Ernst lab, hg19, version 3)",
+   "detail": "Universal chromatin state of each probe in the human genome, used to select bivalent-promoter and Polycomb-repressed probes.",
+   "links": [
+    {
+     "label": "MammalianMethylationConsortium",
+     "url": "https://github.com/shorvath/MammalianMethylationConsortium"
+    }
+   ]
+  },
+  {
+   "name": "AnAge table of the universal pan-mammalian clock and the Upham et al. mammal tree",
+   "detail": "Gestation times per species (anage49.csv), and the 5,911-species node-dated maximum clade credibility tree.",
+   "links": [
+    {
+     "label": "anage49.csv",
+     "url": "https://github.com/shorvath/MammalianMethylationConsortium/tree/main/UniversalPanMammalianClock/ClockParameters"
+    },
+    {
+     "label": "MamPhy_v1",
+     "url": "https://github.com/n8upham/MamPhy_v1"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Lu et al. 2023, Nature Aging. “Universal DNA methylation age across mammalian tissues.”",
+   "url": "https://doi.org/10.1038/s43587-023-00462-6"
+  },
+  {
+   "n": 2,
+   "text": "Horvath et al. 2012, Genome Biology. “Aging effects on DNA methylation modules in human brain and blood tissue.”",
+   "url": "https://doi.org/10.1186/gb-2012-13-10-r97"
+  },
+  {
+   "n": 3,
+   "text": "Moqri et al. 2024, Nature Communications. “PRC2-AgeIndex as a universal biomarker of aging and rejuvenation.”",
+   "url": "https://doi.org/10.1038/s41467-024-50098-2"
+  },
+  {
+   "n": 4,
+   "text": "Horvath et al. 2024, Nature Communications. “Fundamental equations linking methylation dynamics to maximum lifespan in mammals.”",
+   "url": "https://doi.org/10.1038/s41467-024-51855-z"
+  },
+  {
+   "n": 5,
+   "text": "Masika et al. 2026, Nature Communications. “Cell-to-cell variability and gain of methylation at polycomb CpG islands as a hallmark of aging.”",
+   "url": "https://doi.org/10.1038/s41467-026-74118-5"
+  },
+  {
+   "n": 6,
+   "text": "Thursby et al. 2026, bioRxiv. “Polycomb marked promoter methylation gains in aging and cancer are independent of replication.”",
+   "url": "https://doi.org/10.64898/2026.10.30.763235"
+  },
+  {
+   "n": 7,
+   "text": "Peñarroya et al. 2026, bioRxiv. “Replicative history as a major determinant of epigenetic noise across human tissues.”",
+   "url": "https://doi.org/10.64898/2026.08.19.745715"
+  },
+  {
+   "n": 8,
+   "text": "Vu and Ernst 2022, Genome Biology. “Universal annotation of the human genome through integration of over a thousand epigenomic datasets.”",
+   "url": "https://doi.org/10.1186/s13059-021-02572-z"
+  },
+  {
+   "n": 9,
+   "text": "Jacques et al. 2026, Nature Aging. “Meta-analysis of DNA methylation aging signatures in 17 human tissues.”",
+   "url": "https://doi.org/10.1038/s43587-026-01164-5"
+  },
+  {
+   "n": 10,
+   "text": "Crofts et al. 2024, Nature Aging. “DNA methylation rates scale with maximum lifespan across mammals.”",
+   "url": "https://doi.org/10.1038/s43587-023-00535-6"
+  },
+  {
+   "n": 11,
+   "text": "Upham et al. 2019, PLOS Biology. “Inferring the mammal tree: species-level sets of phylogenies for questions in ecology, evolution, and conservation.”",
+   "url": "https://doi.org/10.1371/journal.pbio.3000494"
+  },
+  {
+   "n": 12,
+   "text": "Zhu et al. 2024, Nature Communications. “An improved epigenetic counter to track mitotic age in normal and precancerous tissues.”",
+   "url": "https://doi.org/10.1038/s41467-024-48649-8"
+  },
+  {
+   "n": 13,
+   "text": "Chu et al. 2007, BMC Medical Genetics. “Lack of increases in methylation at three CpG-rich genomic loci in non-mitotic adult tissues during aging.”",
+   "url": "https://doi.org/10.1186/1471-2350-8-50"
+  },
+  {
+   "n": 14,
+   "text": "Slieker et al. 2016, Genome Biology. “Age-related accrual of methylomic variability is linked to fundamental ageing mechanisms.”",
+   "url": "https://doi.org/10.1186/s13059-016-1053-6"
+  },
+  {
+   "n": 15,
+   "text": "Seale et al. 2024, Genome Biology. “A comprehensive map of the aging blood methylome in humans.”",
+   "url": "https://doi.org/10.1186/s13059-024-03381-w"
+  }
+ ],
+ "sketch": "sketches/prc2-drift-postmitotic.svg"
+}

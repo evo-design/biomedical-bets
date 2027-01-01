@@ -1,0 +1,171 @@
+{
+  "slug": "zoo-necropsy-names",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Data quality",
+  "topics": [
+    "Comparative oncology",
+    "Species names",
+    "Errors in public data"
+  ],
+  "title": "Zoo common-name translation may misfile about 7% of public records in a vertebrate cancer dataset",
+  "short": "Zoo necropsy names",
+  "card": "About 7% of the public necropsy records behind a widely reused table of cancer across vertebrates carry another species' common name. All 29 public ringed-seal records are ringed teals, a duck.",
+  "significance": "About 7% of the public records in a widely reused zoo necropsy dataset may be filed under the wrong species, because software converted zoo common names into scientific names. All 29 public records of the ringed seal row, including 3 tumors matching the row's tumor count, come from a small duck, while the row carries a seal's body mass. This matters beyond one paper. The dataset, released with a 2025 study of cancer across vertebrates, is reused to test whether large animals get more cancer and to pick out cancer-prone or cancer-resistant species, and a misfiled row pairs one animal's tumors with another's biology. Dropping the clearly affected species leaves the main link between body size and tumors intact and weakens a secondary link with malignancy without removing it.",
+  "summary": "We propose that about 7% of the public necropsy records behind the Compton et al. 2025 table of cancer across vertebrates were filed under species other than the animals examined, an error introduced when zoo common names were converted into scientific names. Zoo records name animals by common name, and the study translated these names with its own tool, kestrel [1]. The released record-level file (repository commit 4819e09, September 2024) keeps the zoo's name next to the assigned species for 5,342 records from 219 species. We normalized the zoo names, and a large language model (Claude Opus 5.5, Anthropic) classified all 733 combinations of name and assigned species. In 370 records (6.9%), the zoo name is the established common name of a different species. The GBIF taxonomy's vernacular-name index supports 296 of them (5.5%), matching the zoo name exactly to another species and not to the assigned one. Another 206 records carry names whose status is debatable, such as red wolf under the gray wolf or black leopard under the jaguar.\n\nThe misfilings are concentrated in a few rows. Nineteen species have at least 10% misfiled records, and eight have at least 50% (Fig. 1A). All 29 public records of the ringed seal (*Pusa hispida*) are ringed teals, while the species table gives the row a seal's adult mass of 90 kg and a gestation of 8.25 months. The table counts 3 neoplasias in 42 records for the row, the same number found among the teals. All 9 public neoplasias of the chameleon forest dragon (*Gonocephalus chamaeleontinus*) come from 17 records named iguana. Other rows include close relatives, such as golden lion tamarins under the golden-headed tamarin (50 of 67 records), Virginia opossums under the common opossum (40 of 59), and other whistling ducks under the black-bellied whistling duck (76 of 86). At least six rows of the species table also carry another species' common name, for example Edwards's pheasant (*Lophura edwardsi*), labeled superb fruit dove (110 records).\n\nTo see what the misfilings do to the study's conclusions, we refit its phylogenetic regressions with a Python version of its method (pglsSEyPagel). The two fits that matter are neoplasia against body mass and the abstract's malignancy result. The neoplasia fit (slope 0.02088, P = 0.0072, 229 species) matches the paper's printed 2.1% per tenfold increase in mass (P = 0.007). The malignancy result appears only after adjusting for gestation (mass slope 0.01987, P = 0.0200, 140 species) and is printed in the paper as 1.9% (P = 0.02) [1]. In the primary test, dropping the species with at least 50% misfiled records raises the malignancy P to 0.0244. An exploratory broader drop, of species with at least 10% misfiled records, raises it to 0.0410, with the mass slope 8.5% lower (Fig. 1B). P passes 0.05 only if the jaguar is also dropped, although its only questionable records are 2 of 20 named black leopard. The neoplasia result holds in every set (P at most 0.0137). The misfilings therefore change individual species' values far more than the study's conclusions. A corrected name table released with the data would help everyone who reuses it, and rerunning the name check on the full record file would be the most direct test of the rate.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Bar chart of 19 species whose public necropsy records are partly or wholly filed under another species' common name, led by the ringed seal with 29 of 29 ringed teal records, beside dot plots of regression P values after dropping these species and a histogram of P values after random drops.",
+      "caption": "Misfiled zoo names in the public record-level file of Compton et al. 2025, and their effect on the study's body-mass regressions. (A) The 19 species with at least 10% of public records whose zoo name is the established common name of a different species. Numbers give misfiled and all public records, followed by the most frequent misfiled name and the count of further misfiled name forms, with spelling variants counted separately. (B) P value for the body-mass term in phylogenetic regressions of malignancy prevalence on log10 gestation and log10 adult mass (filled; 140 species with nothing dropped) and of neoplasia prevalence on log10 adult mass (open; 229 species), after dropping no species, the ringed seal only, species with at least 50% misfiled records (the primary test), or, in exploratory drops, species with at least 10% misfiled records, alone or together with the jaguar. (C) Exploratory check: P values for the malignancy model after dropping 10 random species (the number of 10% species in that model), 300 times; the colored line marks the 10% set. Dashed lines, P = 0.05.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In 6.9% of public records, the zoo's own name is the common name of a different species from the one assigned.",
+      "body": "Of 5,342 public records from 219 species, 370 carry a zoo name that is the established English common name of another species, across 59 combinations of name and species in 28 assigned species. These records hold 71 of the 1,047 public neoplasias. The errors range from close relatives (Matschie's tree kangaroo under Goodfellow's tree kangaroo, guanaco under llama) to unrelated animals (ringed teal under ringed seal, Timor zebra finch and fer-de-lance under Seba's short-tailed bat). A GBIF search matched the zoo name exactly to another species, and not to the assigned one, for 38 combinations covering 296 records (5.5%). The assigned species appeared among GBIF's matches only for guanaco under llama (10 records).",
+      "limitations": "Names were labeled once, unblinded, by a large language model, and only the GBIF check (296 records) is independent of those labels. The 206 records with debatable names (subspecies, recent splits, color forms, and domestic forms) are not counted, and a few counted names could be zoo shorthand, so the true rate could be somewhat lower or higher.",
+      "data": "Public record-level file cleanPath.species-cancer-prevalence-data.csv from the study's GitHub repository (commit 4819e09); GBIF Backbone Taxonomy species search.",
+      "method": "Zoo names were upper-cased and stripped of punctuation and of sex and age words (male, juvenile, and similar), then grouped by assigned species. Each combination of name and species was labeled clear, debatable, or same species by a large language model (Claude Opus 5.5, Anthropic); the labels are listed in the code, with black leopard under the jaguar counted as debatable. GBIF check: species-rank search of English vernacular names in the GBIF Backbone, top 10 hits per name."
+    },
+    {
+      "heading": "All 29 public ringed seal records are ringed teals, and eight rows draw at least half of their public records from other species.",
+      "body": "All 29 public *Pusa hispida* records carry the zoo name ringed teal, including all 3 public neoplasias, while the table gives the row a seal's adult mass (90 kg) and gestation (8.25 months). The table lists 3 neoplasias in 42 records for this species (7.1%), the same number found among the teals. Eight species have at least half of their public records misfiled. Besides the ringed seal, these are the coastal tailed frog (*Ascaphus truei*, 5 of 5 named American toad), the black-bellied whistling duck (*Dendrocygna autumnalis*, 76 of 86), the chameleon forest dragon (17 of 21 named iguana, carrying all 9 public neoplasias), the golden-headed tamarin (*Leontopithecus chrysomelas*, 50 of 67), the common opossum (*Didelphis marsupialis*, 40 of 59), Goodfellow's tree kangaroo (*Dendrolagus goodfellowi*, 11 of 18), and the red lory (*Eos bornea*, 23 of 40).",
+      "limitations": "The species table holds more records than the public file, so the misfiled share of each table row is unknown. For the chameleon forest dragon, the table lists no neoplasias at all, so its row may not use these records.",
+      "data": "Public record-level file and species table species-cancer-prevalence-data.csv (same repository).",
+      "method": "Per-species counts of clear misfilings among public records. Neoplasias are records with a tumor mass recorded (Masspresent = 1); table values are read from the species table."
+    },
+    {
+      "heading": "At least six rows of the species table carry another species' common name.",
+      "body": "Some rows of the species table are labeled with the wrong common name. *Lophura edwardsi* (Edwards's pheasant, 110 records) is labeled superb fruit dove, *Ptilinopus superbus* (the superb fruit dove, 48) Mount Apo lorikeet, *Cavia fulgida* (shiny guinea pig, 109) guinea pig, *Chrotopterus auritus* (big-eared woolly bat, 48) vampire bat, *Cynomys ludovicianus* (black-tailed prairie dog, 137) Gunnison prairie dog, and *Ciconia ciconia* (white stork, 41) Abdim's stork. These labels suggest errors in the same name-matching step and could mislead anyone who joins the table to other data by common name.",
+      "limitations": "A wrong label does not show that the records or life-history values of the row are wrong, and the records behind these rows are not all public.",
+      "data": "Species table species-cancer-prevalence-data.csv (same repository).",
+      "method": "The six rows were identified by the same language model, and each label was checked against the table's common_name and Species columns in code. The table was not scanned systematically, so six is a minimum."
+    },
+    {
+      "heading": "Dropping the misfiled species weakens the gestation-adjusted malignancy result and leaves the neoplasia result intact.",
+      "body": "A Python implementation of the study's pglsSEyPagel matched the values printed in the paper for the neoplasia fit (2.1% per tenfold increase in mass, P = 0.007, lambda 0.46) and the P values of the malignancy fit (0.02 for mass and 0.0002 for gestation) [1], although its malignancy mass slope of 0.01987 is slightly above the printed 1.9%. The primary test drops species with at least 50% misfiled records (4 of them in the malignancy model) and gives P = 0.0244 for the mass term. In exploratory drops, removing species with at least 10% misfiled records (10 in the model) gives P = 0.0410 and a mass slope of 0.01817, 8.5% below the full-data value of 0.01987. Adding the jaguar, whose only questionable records are 2 of 20 named black leopard, gives P = 0.0591 (slope 18.6% lower). Dropping the ringed seal alone leaves P at 0.0200. Neoplasia against mass stays significant in every set, with P from 0.0044 to 0.0137 (Fig. 1B).",
+      "limitations": "Dropping a species removes its true records along with the misfiled ones, and the table rows cannot be corrected record by record from the public file. Which drop set is right depends on how strictly misfilings are defined.",
+      "data": "Species table with its SE_simple standard errors, and the study's phylogeny min20Fixed516.nwk (same repository).",
+      "method": "Phylogenetic generalized least squares with Pagel's lambda and measurement error, as in the study (maximum likelihood; lambda between 0 and 1 and the scale of the phylogenetic variance relative to the standard errors between 0 and 1,000, each by bounded Brent search; as with the original code, the scale reached its upper bound in every fit), with log10 regressors and the study's inclusion rules (species with nonmissing values that are in the tree). P values are two-sided t tests of the mass coefficient, with standard errors computed as in R's gls (residual variance divided by the number of species minus the number of coefficients)."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Dropping 10 species at random can weaken the malignancy result about as much",
+      "body": "In an exploratory check of 300 random drops of 10 species from the malignancy model, the median P was 0.0235. Of these drops, 11.0% gave P at least as high as the 0.0410 seen after dropping the misfiled species, and 5.0% gave P above 0.05 (Fig. 1C). In general, the secondary result is sensitive to which species are included, and the shift caused by the misfiled species lies within the range that removing any 10 species can produce. The misfilings are real either way, but their effect on the published conclusion is modest."
+    },
+    {
+      "heading": "Counting debatable names as errors would push the malignancy result past P = 0.05",
+      "body": "Adding the jaguar, with 2 of 20 records named black leopard (a name usually given to melanistic leopards), to the 10% set gives P = 0.0591. Red wolf records under the gray wolf, rainbow lorikeets under the coconut lorikeet, and kingsnake names that follow recent splits are other debatable cases, 206 records in all. A stricter or looser treatment of these names moves the secondary result across the conventional threshold, so it is best reported together with that sensitivity."
+    },
+    {
+      "heading": "The public file is about a third of the data behind the table, so the table's own error rate is unknown",
+      "body": "The public file holds 5,342 records compared with 17,536 in the species table (30.5%), and the two only partly overlap. Seventeen species appear only in the public file and 125 only in the table. For the 202 species in both, public and table neoplasia rates correlate at r = 0.669, and the chameleon forest dragon row lists no neoplasias although its public records include 9. Misfiling in the unreleased records could be more or less common, and the table cannot be corrected from the public file alone."
+    },
+    {
+      "heading": "Some apparent misfilings may reflect older taxonomy or a wild ancestor rather than translation errors",
+      "body": "Older literature called the Virginia opossum *Didelphis marsupialis*, and the study's own text refers to *D. marsupialis* as both opossums and Virginia opossums [1]. Matschie's tree kangaroo was once treated as a subspecies of Goodfellow's tree kangaroo, and the llama was domesticated from the guanaco. Whether such records belong in the assigned row is a judgment call. These three cases account for 61 of the 370 misfiled records."
+    },
+    {
+      "heading": "Other work had already found the mass-malignancy link fragile for different reasons",
+      "body": "A 2026 reanalysis found that controlling for how popular each species is with scientists and the public eliminated the weak positive associations between body mass and both tumor and malignancy prevalence in captive animals [2], and a 2026 preprint found gestation unrelated to neoplasia prevalence, cancer prevalence, and cancer mortality risk across vertebrates [3]. The weakness of the secondary result was therefore already known. We add the record-level naming error and its size."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check the full record file",
+        "plan": "Run the same name check on all records behind the species table, ideally with the study's authors, who hold the unreleased records. List for each row the zoo names it pools, and flag names that belong to a different species.",
+        "outcomes": "A misfiled share near 7% in the full file would confirm the public estimate. A much lower share would confine the problem to the public subset, and a higher one would call for rebuilding every affected row."
+      },
+      {
+        "title": "Re-translate the names and refit",
+        "plan": "Map every zoo name to a species with a curated synonym list, such as the GBIF Backbone or the zoos' own taxon identifiers, rebuild the per-species counts, and refit the study's mass, gestation, and longevity models on the corrected table.",
+        "outcomes": "Unchanged estimates would show that the conclusions tolerate the errors. A malignancy-mass P rising above 0.05 would make the secondary result conditional on the name table, and any real shift in the neoplasia result would be a larger correction."
+      },
+      {
+        "title": "Recheck studies that reuse the table",
+        "plan": "Rerun published reanalyses of the table, including the 2025 tests of Peto's paradox, with the corrected rows, and check whether species named as cancer-resistant or cancer-prone change rank.",
+        "outcomes": "Stable results and rankings would leave those conclusions in place. Species that move away from the top or bottom of the prevalence ranking would need to come off lists of candidate cancer-resistant or cancer-prone animals."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How could a translation tool file ringed teals under the ringed seal?",
+      "a": "The study translated zoo names with kestrel, a tool its authors built to look up scientific names for common names [1]. Kestrel's source code includes spelling-correction and fuzzy-matching steps, and ringed teal differs from ringed seal by one letter, so a near-match is one plausible route. Other cases, such as iguana under a forest dragon, have no such spelling link. We did not run kestrel, so the mechanism is not shown."
+    },
+    {
+      "q": "Does this affect studies that reuse the table?",
+      "a": "Probably for species-level work. Reanalyses of Peto's paradox [4] [5] and the popularity study [2] use the same species values, and none reports the naming errors. Analyses that single out individual species as cancer-resistant or cancer-prone are the most exposed, since one misfiled row can place a species at either end of the ranking. Regressions across hundreds of species are less sensitive, as the refits here show."
+    },
+    {
+      "q": "Why does the ringed seal row matter if dropping it changes nothing?",
+      "a": "The row matters because it is wrong at the species level, even though the regressions are barely affected. Its 3 neoplasias in 42 records (7.1%) appear in the table as a seal's prevalence, and anyone comparing marine mammals or ranking species by cancer rate would take that figure as the ringed seal's. Dropping the row moves the neoplasia-mass P from 0.0072 to 0.0056 and leaves the malignancy result at 0.0200."
+    }
+  ],
+  "prior_art": "The study itself states that common names were translated into scientific names with kestrel and refers to *Didelphis marsupialis* as both opossums and Virginia opossums without comment [1]. As of December 2026, no erratum has been issued, the data repository's last change was in September 2024, and reuse studies, including two 2025 reanalyses of Peto's paradox [4] [5], report no naming errors. A 2026 study found that controlling for species' scientific and public popularity removes the weak associations between body mass and tumor and malignancy prevalence [2], and a 2026 preprint found gestation unrelated to cancer prevalence [3]. These challenge the same secondary result for other reasons. We add the record-level count of misfiled names, the ringed seal row, the mislabeled table rows, and the size of their effect on the published regressions.",
+  "data": [
+    {
+      "name": "Compton et al. 2025 data release",
+      "detail": "Public record-level necropsy file (5,342 records with zoo names), species table, column legend, and phylogeny, from the study's GitHub repository at commit 4819e09.",
+      "links": [
+        {
+          "label": "github.com/zacharycompton/cancerAcrossVertebrates",
+          "url": "https://github.com/zacharycompton/cancerAcrossVertebrates/tree/4819e0933358c5fc7eab483a0c05161ea8c074b7"
+        }
+      ]
+    },
+    {
+      "name": "GBIF Backbone Taxonomy",
+      "detail": "Species search on English vernacular names, used to check each misfiled zoo name.",
+      "links": [
+        {
+          "label": "gbif.org/species",
+          "url": "https://www.gbif.org/species/search"
+        }
+      ]
+    },
+    {
+      "name": "kestrel source code",
+      "detail": "The study's common-name translation tool, read for its spelling-correction and fuzzy-matching steps; not run here.",
+      "links": [
+        {
+          "label": "github.com/icwells/kestrel",
+          "url": "https://github.com/icwells/kestrel"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/zoo-necropsy-names.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Compton et al. 2025, Cancer Discovery. “Cancer prevalence across vertebrates.”",
+      "url": "https://doi.org/10.1158/2159-8290.CD-24-0573"
+    },
+    {
+      "n": 2,
+      "text": "Dujon et al. 2026, Proceedings of the Royal Society B. “The cost of fame for popular species: strong risk of biases in comparative oncology of captive species.”",
+      "url": "https://doi.org/10.1098/rspb.2026.0504"
+    },
+    {
+      "n": 3,
+      "text": "Mishra et al. 2026, bioRxiv. “Sleep and gestation duration are correlated, but not with cancer risk or prevalence across vertebrates.”",
+      "url": "https://doi.org/10.64898/2026.06.12.731839"
+    },
+    {
+      "n": 4,
+      "text": "Butler et al. 2025, Proceedings of the National Academy of Sciences. “No evidence for Peto’s paradox in terrestrial vertebrates.”",
+      "url": "https://doi.org/10.1073/pnas.2422861122"
+    },
+    {
+      "n": 5,
+      "text": "Dujon et al. 2025, Royal Society Open Science. “Towards a more robust comparative oncology: a Bayesian reanalysis of Peto’s paradox and discussion of comparative cancer risk studies in vertebrates.”",
+      "url": "https://doi.org/10.1098/rsos.250840"
+    }
+  ]
+}

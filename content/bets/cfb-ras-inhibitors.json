@@ -1,0 +1,257 @@
+{
+  "slug": "cfb-ras-inhibitors",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug action",
+  "topics": [
+    "RAS-MAPK inhibitors",
+    "Complement",
+    "Pancreatic cancer"
+  ],
+  "title": "Blocking RAS-MAPK signaling may raise complement factor B RNA in most cancer cell lines",
+  "short": "Factor B after RAS blockade",
+  "card": "RAS-pathway inhibitors may raise complement factor B RNA in most cancer cell lines, especially pancreatic ones. Though some other drugs do too, factor B could show that such drugs hit their target.",
+  "significance": "Drugs that block the RAS-MAPK growth pathway may make most cancer cells produce more RNA for complement factor B, an enzyme of the complement system. In a screen of 50 cell lines, the rise tracked the loss of pathway signaling more closely than slower cell division. It appeared with or without a KRAS mutation and was largest in lines from pancreatic cancer, where KRAS-targeted drugs are in development. Three other studies show the same rise. It is not unique to these drugs. Some other drug classes and a longer cell-cycle arrest raise it too, and a non-cancer pancreatic line responds. If the protein rises too, factor B could show that a RAS-pathway drug has reached its target in a tumor. The evidence so far is RNA from cultured cells.",
+  "summary": "We propose that drugs which lower the output of the RAS-MAPK pathway raise the RNA of complement factor B (*CFB*) in most cancer cells, whether or not the cells carry a KRAS mutation, and most of all in pancreatic cancer cells. Some drugs outside the pathway raise it too, so *CFB* is at best a candidate readout of RAS-pathway inhibition. What the extra factor B does is untested. Factor B is the zymogen of the alternative complement pathway. Once cleaved by factor D, its Bb fragment forms the C3 convertase that amplifies complement activation [1]. Cancer cells can make and secrete it [2]. In pancreatic cancer lines, *CFB* knockdown slowed growth and induced senescence [2], and the factor B inhibitor iptacopan slowed orthotopic pancreatic tumors in mice [3]. Blocking KRAS signaling raises interferon-responsive genes in tumor cells [4][5], and ERK2 can repress interferon-γ-induced genes directly [6]. But to our knowledge, no one has reported a rise in *CFB* after RAS-pathway inhibition.\n\nWe analyzed the raw single-cell counts of Tahoe-100M, a screen that pooled 50 cell lines in each well, exposed each well to one of 379 drugs, and sequenced 95.6 million cells [7]. On one plate, the MEK inhibitor trametinib at 0.5 µM raised *CFB* in 44 of 49 lines compared with the plate's DMSO wells, with a median rise of 2.3-fold (95% CI 1.6 to 2.6). *DUSP6*, a gene that falls when ERK activity falls, dropped in all 49 (Fig. 1B). The rise was similar in lines with a KRAS mutation (median 2.6-fold, 22 of 24) and without one (2.0-fold, 22 of 25). All six pancreatic cancer lines lay above the median, at 2.6- to 9.7-fold. Five of the six MEK, pan-RAS, and SOS1 inhibitors in the screen raised *CFB* by at least 0.5 log2 units at 5 µM, with larger rises at higher doses (Fig. 1C). The KRAS-G12C inhibitor adagrasib raised it in 4 of 5 G12C lines but barely changed other lines (Fig. 1D). Across 1,303 drug wells, *CFB* and *DUSP6* were not correlated overall. In exploratory comparisons, however, 23 of the 37 wells in which *DUSP6* fell by at least 1 log2 unit raised *CFB* by at least 0.5 (Fig. 1E), compared with none of the 22 wells in which proliferation genes fell by at least 0.5 (Fig. 1F). Yet 38 of the 60 wells with a rise of at least 0.5 held drugs outside the pathway.\n\nBulk RNA from three other studies shows the same rise in 13 of 16 comparisons. Trametinib for 8 days raised *CFB* in 6 of 6 KRAS-mutant pancreatic and lung cancer lines [8], the KRAS-G12D inhibitor MRTX1133 for 24 hours raised it in 3 of 5 lines [9], and a KRAS inhibitor for 2 weeks raised it in 4 of 5 pancreatic cancer lines [5] (Fig. 2A, B). In the pooled single-cell screen MIX-Seq [10], *CFB* was too rarely detected for the primary test, which failed. In an exploratory count among lines with any reads, it rose in 36 of 48 (Fig. 2C). The rise is not confined to RAS-pathway drugs or to cancer cells: palbociclib, which halts the cell cycle, raised it in all six lines of the 8-day study, and the immortalized pancreatic duct line hTERT-HPNE rose 1.6-fold with trametinib in Tahoe-100M. Whether factor B protein follows, and what it does in a treated tumor, is untested. The most direct test of the first question would be a cell-line experiment that compares secreted factor B after RAS-pathway inhibition and after a matched cell-cycle arrest.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of the RAS-MAPK pathway and the drugs used; CFB change with trametinib in 49 Tahoe-100M cell lines, ranked; median CFB change against dose for RAS-MAPK pathway drugs, RAF inhibitors, and palbociclib; CFB change with adagrasib in KRAS-G12C and other lines; and median CFB change against median DUSP6 change and against proliferation-gene change for every drug well.",
+      "caption": "In Tahoe-100M, RAS-MAPK pathway inhibitors raised *CFB* RNA in most cell lines as *DUSP6* fell. (A) The pathway and the drug classes used. *DUSP6* falls when ERK activity falls; the link to *CFB* (dashed) is the hypothesis. (B) Change in *CFB* (log2, against the pooled DMSO wells of the same plate) with trametinib at 0.5 µM for each of 49 lines on plate 8. Magenta, pancreatic cancer lines; blue, other KRAS-mutant lines; gray, lines without a KRAS mutation; open bar, the immortalized pancreatic duct line hTERT-HPNE; dashed line, median (1.21). (C) Median change over lines at 0.05, 0.5, and 5 µM for eight dose series of MEK, pan-RAS(ON), and SOS1 inhibitors (trametinib on three sets of plates, cobimetinib, binimetinib on two sets, RMC-6236, and BI-3406), three RAF inhibitors, and palbociclib. TAK-733, the one MEK inhibitor that raised *CFB* little (0.08, 0.35, and 0.23), is not drawn. (D) Adagrasib at 0.5 µM in 5 KRAS-G12C lines and 43 other lines; bars, medians (1.06 and 0.10). (E, F) Median change in *CFB* against median change in *DUSP6* (E) or in the proliferation genes *MKI67*, *TOP2A*, and *CCNB1* (F) for each of 1,303 drug wells with at least 20 lines. Magenta, MEK, pan-RAS(ON), and SOS1 inhibitors; blue squares, CDK4/6 inhibitors; gray, all other drugs, including adagrasib and the RAF and ERK inhibitors. Dashed line in E, a fall of 1 log2 unit; this threshold and the comparisons built on it are exploratory.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: CFB expression in six KRAS-mutant lines after vehicle, trametinib, or palbociclib; CFB change after MRTX1133 for 24 hours and after 2 weeks of KRAS inhibition; the share of MIX-Seq lines with a CFB rise after trametinib or dabrafenib; and the trametinib share of CFB reads against the expected share for 11 MIX-Seq lines.",
+      "caption": "Outside Tahoe-100M, *CFB* rose after RAS-MAPK pathway inhibition in three bulk RNA studies and, where it was detected, in the MIX-Seq screen. (A) *CFB* in GSE110397 after 8 days of vehicle, trametinib (25 nM), or palbociclib (500 nM) in three pancreatic and three lung cancer lines with KRAS mutations. Bars, geometric means of two replicates (dots), as FPKM + 0.1 on a log scale. (B) Change in *CFB* (log2) after 24 hours of MRTX1133 at 100 nM in five KRAS-G12D lines (GSE201412) and after 2 weeks of a KRAS-G12D or G12C inhibitor in five pancreatic cancer lines (GSE303051). Magenta, pancreatic lines; gray, other lines. (C, D) Exploratory analyses; the primary MIX-Seq test failed. (C) MIX-Seq: among lines with any *CFB* reads, the share whose *CFB* rose with trametinib in experiments 3, 1, and 10 (36 of 48, 14 of 16, and 19 of 23) or with dabrafenib in experiment 3 (10 of 29). Dashed line, one half. (D) MIX-Seq experiment 3: for each of 11 lines with at least 5 *CFB* UMIs in the two arms, the share of *CFB* UMIs from the trametinib arm against the share expected from sequencing depth. Point area scales with the number of *CFB* UMIs; magenta, pancreatic lines; blue, other lines; dashed line, equal shares.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "On one Tahoe-100M plate, trametinib raised *CFB* RNA in 44 of 49 cell lines, with or without a KRAS mutation, and most in pancreatic cancer lines.",
+      "body": "Compared with the two DMSO wells of plate 8, trametinib at 0.5 µM raised *CFB* by a median of 1.21 log2 units (95% CI 0.71 to 1.38; Wilcoxon P = 6.8 × 10⁻¹⁴), with 44 of 49 lines (89.8%) above 0.2. *DUSP6* fell in all 49 lines (median −2.64), while proliferation genes barely moved (median 0.10). Cobimetinib on the same plate gave 0.81 (41 of 48 lines above 0.2; P = 9.0 × 10⁻¹²). Lines with a KRAS mutation rose by 1.38 (22 of 24) and the others by 1.00 (22 of 25; Mann-Whitney P = 0.19). The six pancreatic cancer lines, all KRAS-mutant, rose by 1.38 to 3.28, with MIA PaCa-2 highest, and all lay above the median of all lines (rank-sum P = 0.0028). The immortalized pancreatic duct line hTERT-HPNE rose by 0.64 with trametinib and 0.73 with cobimetinib.\n\nThe result did not depend on the controls or the pseudocount. Comparing one DMSO well with the other shifted *CFB* by −0.08 on this plate and by at most 0.21 on any plate. Using each DMSO well alone gave medians of 1.28 and 1.19. A pseudocount of 0.01 gave 1.37 and one of 0.2 gave 0.78. Baseline *CFB* was low, a median of 0.12 counts per 10,000 in DMSO, detected in a median of 2.0% of DMSO cells per line. The membrane complement regulators *CD55* and *CD59* fell slightly with trametinib (−0.23 each), compared with DMSO-only shifts of −0.11 and −0.09.",
+      "limitations": "*CFB* counts are sparse at baseline, so the size of the rise depends on the pseudocount (0.78 to 1.37 log2 units across the values tried), although its direction does not. The P values treat the lines in one drug well as replicates, so they measure agreement across lines. Replication across wells comes from the other trametinib wells. This is RNA from cultured cells after one exposure, with no protein measured. The immortalized duct line rose too, so the rise is not confined to cancer cells.",
+      "data": "Tahoe-100M single-cell counts (HuggingFace tahoebio/Tahoe-100M, pinned revision), plate 8.",
+      "method": "UMIs were summed per well and cell line, scaled to counts per 10,000, and compared with the two pooled DMSO wells of the same plate as log2((drug + 0.05) / (DMSO + 0.05)), keeping lines with at least 25 cells in both arms. Medians were tested with the Wilcoxon signed-rank test and bootstrapped over lines (10,000 resamples). Groups were compared with the Mann-Whitney test; KRAS status comes from the Tahoe cell-line annotation. Proliferation genes are *MKI67*, *TOP2A*, and *CCNB1*."
+    },
+    {
+      "heading": "Other MEK, pan-RAS, and SOS1 inhibitors raised *CFB* more at higher doses, and adagrasib raised it only in KRAS-G12C lines.",
+      "body": "Across the 9 trametinib wells on three sets of plates, the median rise ranged from 0.64 to 1.84 log2 units. At 0.05, 0.5, and 5 µM, cobimetinib gave 0.49, 0.81, and 1.41; binimetinib gave 0.81, 1.16, and 1.81 on one set of plates and 0.58, 1.10, and 1.42 on another; the pan-RAS(ON) inhibitor RMC-6236 gave 0.35, 0.75, and 1.23; and the SOS1 inhibitor BI-3406 gave 0.51, 0.69, and 1.07. The exception was the MEK inhibitor TAK-733 (0.08, 0.35, and 0.23), which lowered *DUSP6* by 1.65 only at 5 µM. With adagrasib at 0.5 µM, 4 of 5 KRAS-G12C lines rose by more than 0.2 (MIA PaCa-2 2.91, NCI-H1792 1.26, HOP62 1.06, NCI-H23 0.98; NCI-H2030 −0.03). Their median rise was 1.06, compared with 0.10 in 43 other lines (Mann-Whitney P = 0.0071).\n\nPathway drugs that left *DUSP6* nearly unchanged did not raise *CFB*. The RAF inhibitors dabrafenib, encorafenib, and vemurafenib lowered *DUSP6* by at most 0.73 and changed *CFB* by −0.15 to 0.32. The ERK inhibitors MK-8353 and temuterkib lowered *DUSP6* by at most 0.06 and raised *CFB* by at most 0.22. Palbociclib at 0.5 µM lowered proliferation genes by 0.71 without raising *CFB* (−0.11), and abemaciclib and ribociclib raised it by at most 0.06. At 5 µM, palbociclib raised *CFB* by 0.71 while lowering *DUSP6* by 0.53.",
+      "limitations": "The ERK inhibitors did not lower *DUSP6* here, so these data cannot say whether blocking ERK itself is enough. Each dose was on a different plate with its own DMSO wells, and doses are nominal. The adagrasib result rests on five G12C lines.",
+      "data": "Tahoe-100M plates 1 to 3 and 7 to 13; 47 to 50 lines per well.",
+      "method": "The same per-line ratios as above for every well of the RAS-MAPK pathway drugs and the CDK4/6 inhibitors, summarized as medians over lines. Drug classes follow the Tahoe drug annotation. NCI-H2122, a sixth G12C line, had fewer than 25 cells in the adagrasib well and was left out."
+    },
+    {
+      "heading": "Across 1,303 Tahoe drug wells, *CFB* rose where *DUSP6* fell and did not rise where proliferation genes fell, but many other drugs raised it as well.",
+      "body": "*CFB* rose by at least 1 log2 unit in 18 wells. Thirteen held RAS-MAPK pathway drugs, and five held four other drugs: the ATR inhibitor elimusertib (two doses), the MET inhibitor capmatinib, the PI3K-mTOR inhibitor bimiralisib, and the DNA-PK inhibitor AZD-7648. At a threshold of 0.5, 60 wells qualified, and 38 of them held other drugs. Trametinib's plate-8 well ranked 13th. *DUSP6* fell by at least 1 log2 unit in 37 wells, and 23 of these raised *CFB* by at least 0.5 (15 of 17 RAS-MAPK wells and 8 of 20 others), compared with 37 of the remaining 1,266 wells (Fisher P = 6.9 × 10⁻²⁴). By contrast, none of the 22 wells in which proliferation genes fell by at least 0.5 raised *CFB* by 0.5 (maximum 0.22). The MEK, pan-RAS, and SOS1 wells changed proliferation genes only by −0.32 to 0.37. In a regression over wells, *CFB* rose by 0.27 per unit fall in *DUSP6* and by 0.26 per unit rise in proliferation genes, so if anything it went with more proliferation-gene RNA.",
+      "limitations": "*CFB* is not a specific marker of RAS-MAPK drugs. The link with *DUSP6* appears only in the tail. Most wells changed neither gene, and the rank correlation over all wells was near zero (−0.013). The *DUSP6* tail test is exploratory and treats the 1,303 wells as independent. Most of the 379 drugs fill three or more wells at different doses, so its P value overstates the evidence. The count of wells with falling proliferation genes is an exploratory stand-in for a comparison at matched arrest. That comparison was not possible because the MEK, pan-RAS, and SOS1 wells barely lowered proliferation genes.",
+      "data": "Tahoe-100M, all 14 plates; wells with at least 20 lines.",
+      "method": "For each drug well, medians over lines of the log2 changes in *CFB*, *DUSP6*, and the summed proliferation genes. RAS-MAPK pathway drugs are the MEK, pan-RAS(ON), SOS1, KRAS-G12C, RAF, and ERK inhibitors. Fisher's exact test on the 2 × 2 table of *DUSP6* fall and *CFB* rise; ordinary least squares of the well median *CFB* change on the *DUSP6* and proliferation medians."
+    },
+    {
+      "heading": "In bulk RNA from three other studies, trametinib or KRAS inhibitors raised *CFB* in 13 of 16 cell-line comparisons.",
+      "body": "In GSE110397 [8], 8 days of trametinib at 25 nM raised *CFB* in all six KRAS-mutant lines, by a median of 3.72 log2 units, or 13-fold (Wilcoxon P = 0.031, the smallest possible with six lines). Mean FPKM went from 0.11 to 190.6 in PU-8988T, 2.85 to 108.5 in PANC-1, 1.08 to 33.2 in A549, and 1.72 to 3.39 in MIA PaCa-2, and *DUSP6* fell in all six. Palbociclib at 500 nM also raised *CFB* in 6 of 6 lines (median 1.21), but less than trametinib did in 5 of 6.\n\nIn GSE201412 [9], MRTX1133 at 100 nM for 24 hours raised *CFB* 3.8-fold in AsPC-1 (1.09 to 4.08 counts per million; P = 9.1 × 10⁻⁵), by 1.21 log2 units in SNU-1033 (P = 0.023), and by 1.00 in AGS (P = 0.12), with no rise in LS180 (0.09) or A-427 (−0.78, from a baseline of 0.13 counts per million). In GSE303051 [5], 2 weeks of a KRAS inhibitor raised *CFB* in MIA PaCa-2 (3.65; 0.03 to 1.49 counts per million), Pa01C (3.14; 4.83 to 43.4), Pa14C (2.41), and HPAC (2.21), but not Pa03C (−0.11), while *DUSP6* fell by at least 3.21 in all five.",
+      "limitations": "Each study has three to six lines, chosen by the original authors for other questions. Because palbociclib also raised *CFB* over 8 days, longer arrest or senescence may add to the rise, and that experiment cannot separate arrest from pathway inhibition.",
+      "data": "GEO GSE110397, GSE201412, and GSE303051.",
+      "method": "Log2 ratios of mean expression with a pseudocount of 0.1 (FPKM as deposited for GSE110397; counts per million from deposited counts for the others); a pseudocount of 1 gave a median of 2.62 in GSE110397. Per-line P values are Welch t-tests on log2(value + 0.1) across triplicates. A rise is a change above 0.2 log2 units."
+    },
+    {
+      "heading": "In the pooled MIX-Seq screen, *CFB* was too sparse for the primary test, which failed, but most lines with any reads rose with trametinib, compared with a third with dabrafenib.",
+      "body": "In MIX-Seq experiment 3 [10], 42 of 90 lines (47%) had no *CFB* reads in either arm, the median change was 0, and 40% of lines were above 0. The primary rule (median above 0, P < 0.01, and at least 60% of lines above 0) was therefore not met, although *DUSP6* fell (median −2.20). Among the 48 lines with any reads, 36 rose (sign test P = 0.0007), and in two smaller trametinib experiments 14 of 16 and 19 of 23 did. Pooled over lines, *CFB* per 10,000 UMIs was 4.2 times higher with trametinib than with DMSO (134 against 60 UMIs). Dabrafenib in the same experiment raised *CFB* in 10 of 29 lines with reads, with *DUSP6* unchanged (0.21). Among 11 lines with at least 5 *CFB* UMIs, 9 had a higher trametinib share than expected from sequencing depth (P = 0.065), led by MIA PaCa-2 with 30 against 4 UMIs (binomial P = 1.4 × 10⁻¹¹). Trametinib exceeded dabrafenib in 8 of 8 (P = 0.0078).",
+      "limitations": "The tests that support a rise are exploratory, and the primary test failed. Restricting to lines with reads favors lines that express *CFB* at baseline.",
+      "data": "MIX-Seq (figshare 10298696), experiments 1, 3, and 10.",
+      "method": "Cells assigned to lines by the authors' classifier were summed per line, and drug was compared with DMSO from the same experiment as in Tahoe (at least 25 cells per arm, pseudocount 0.05). Sign tests are two-sided. The count test compares each line's share of *CFB* UMIs in the drug arm with that arm's share of all UMIs (binomial test). It keeps every line with at least 5 *CFB* UMIs in the two arms and drops the cell minimum, which admits one line (HEP3B217) with fewer than 25 cells in an arm. The pooled ratio sums all cells."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Many drugs outside the RAS-MAPK pathway raise *CFB* too, so it may be a general stress response rather than a pathway readout.",
+      "body": "Of the 60 wells that raised *CFB* by at least 0.5 log2 units, 38 held drugs outside the pathway, including ATR, MET, PI3K-mTOR, and DNA-PK inhibitors, and 8 days of palbociclib raised it in all six lines of one study. Over all wells the rank correlation between *CFB* and *DUSP6* was near zero (−0.013), and the link appears only in the tail. If the rise reflects stress, longer arrest, or senescence, much of the signal would not be specific to RAS-pathway drugs. That would undercut its use as a marker of target engagement."
+    },
+    {
+      "heading": "Baseline *CFB* counts are sparse, so the size of the rise is uncertain, and the independent screen failed its main test.",
+      "body": "In DMSO wells, *CFB* was detected in a median of 2.0% of cells, and the plate-8 rise ranged from 0.78 to 1.37 log2 units depending on the pseudocount. In MIX-Seq, 42 of 90 lines had no reads in either arm and the main test failed. The supporting counts are exploratory and favor lines that already express the gene. The tail comparison with *DUSP6* is also exploratory. The direction of the rise looks consistent, but its size and breadth across lines may be overstated."
+    },
+    {
+      "heading": "Even if tumor cells make more factor B, it may be hard to measure as a sign that a drug has reached its target.",
+      "body": "All of the evidence is RNA from cultured cells, and no one has shown that factor B protein follows. The liver already secretes large amounts of factor B into plasma, so extra protein from a tumor would be hard to see in blood, and a biopsy would be needed. The immortalized pancreatic duct line rose as well, so normal tissue in a sample could respond too. Whether the extra factor B helps or harms the tumor is also unknown, since *CFB* knockdown slowed pancreatic cancer growth [2]."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure secreted factor B against matched arrest",
+        "plan": "Treat five KRAS-mutant pancreatic cancer lines and hTERT-HPNE with trametinib, a RAS(ON) inhibitor such as RMC-6236, palbociclib at a dose that arrests the cells to a similar degree, or vehicle for 1 and 7 days. Measure *CFB* RNA by qPCR and secreted factor B by ELISA of the medium, with *DUSP6* as the readout of pathway inhibition, and add an ERK inhibitor at a dose that lowers *DUSP6*.",
+        "outcomes": "*CFB* RNA and secreted factor B rising at least 2-fold with both RAS-pathway inhibitors in at least 3 of 5 lines, more than with palbociclib and in step with *DUSP6*, would support factor B as a readout. A rise matched by palbociclib would point to arrest. No rise in secreted factor B would mean the RNA change yields no usable protein marker."
+      },
+      {
+        "title": "Follow factor B in treated tumors",
+        "plan": "Grow pancreatic cancer xenografts and patient-derived models in mice, treat them with a RAS-pathway inhibitor, palbociclib, or vehicle, and measure factor B, its Bb fragment, and C3 deposition in tumor tissue alongside phosphorylated ERK and *DUSP6* at several doses and times. Where biopsies are taken in early trials of KRAS inhibitors, add factor B staining before and on treatment.",
+        "outcomes": "A dose-related rise in tumor factor B that tracks pathway inhibition, and not arrest, would make it a candidate marker that a drug has reached its target. A rise with complement activation would also point to effects on the tumor. A rise that follows arrest as closely as pathway inhibition, or no rise in tumors, would limit its use as a marker."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does factor B protein rise, and does it change complement activity at the tumor cell?",
+      "a": "Everything here is RNA. Factor B is secreted, so the first test is factor B and its Bb fragment in the medium of treated cells, with C3 fragments deposited on the cells as a readout of alternative-pathway activity [1]. Bulle and colleagues sequenced paired pancreatic tumor biopsies taken before and after a course of the ERK inhibitor ulixertinib [5]. *CFB* RNA and factor B staining in samples like these could show whether the rise occurs in patients."
+    },
+    {
+      "q": "What links MAPK output to *CFB*?",
+      "a": "We do not know. ERK2 can bind DNA and repress interferon-γ-induced genes [6], KRAS-G12C inhibition raises interferon signaling through MYC [4], and the response of pancreatic cancer organoids to KRAS-G12D inhibitors has been tied to interferon signaling [11]. In the plate-8 trametinib well, however, the interferon-responsive gene *STAT1* barely moved (median 0.04 log2 units) while *CFB* rose, so a broad interferon response does not explain the rise in that screen. Blocking JAK-STAT or NF-κB signaling during RAS-pathway inhibition would test other routes."
+    },
+    {
+      "q": "Would the rise help or hinder treatment?",
+      "a": "The direction is unknown, and this page makes no claim about it. Factor B made by tumor cells supported growth of pancreatic cancer and cutaneous squamous cell carcinoma lines [2][12] but restrained lung adenocarcinoma cells [13], and iptacopan slowed orthotopic pancreatic tumors in mice while raising CD8 T-cell infiltration [3]. Iptacopan is an oral factor B inhibitor already tested in two phase 3 trials in paroxysmal nocturnal hemoglobinuria [14]. Adding it to a RAS inhibitor in mouse pancreatic tumors is therefore a practical test of whether the rise matters."
+    }
+  ],
+  "prior_art": "We are not aware of a report that RAS-MAPK pathway inhibitors raise *CFB* in cancer cells. The studies that deposited the bulk data used here [8][9][5] and the two screens [7][10] did not report it, although the values are public. Related work links RAS-pathway inhibition to interferon-responsive genes [4][5][6] and to resistance to MEK inhibitors through interferon genes [15]. Other studies show that chemotherapy-induced senescence changes complement gene expression [16] and that CDK9 inhibition, which reactivates ERK, stimulates a C1r-C3 complement cascade in KRAS-mutant cancers [17]. Two studies address complement after KRAS inhibition. In one, a complement gene set was among several immune pathways raised in mouse lung tumors treated with a KRAS-G12C inhibitor [4]. The other reported that KRAS inhibition activates a CD59-JAK2-STAT3 axis, built on a membrane complement regulator, in pancreatic cancer [18]. *CFB* itself has been studied as a growth factor and drug target in pancreatic cancer [2][3]. We add the rise in *CFB* across drug classes and cell lines, its link to the fall in MAPK output, and its replication in three independent studies.",
+  "data": [
+    {
+      "name": "Tahoe-100M (HuggingFace tahoebio/Tahoe-100M)",
+      "detail": "Raw single-cell counts at a pinned revision: 95.6 million cells from 50 cell lines in 1,344 wells on 14 plates, streamed shard by shard, with the sample, cell-line, drug, and gene annotation.",
+      "links": [
+        {
+          "label": "huggingface.co/datasets/tahoebio/Tahoe-100M",
+          "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M"
+        }
+      ]
+    },
+    {
+      "name": "Trametinib and palbociclib in KRAS-mutant lines (GEO GSE110397)",
+      "detail": "FPKM for three pancreatic and three lung cancer lines after 8 days of vehicle, trametinib (25 nM), palbociclib (500 nM), or both; two replicates each.",
+      "links": [
+        {
+          "label": "GSE110397",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110397"
+        }
+      ]
+    },
+    {
+      "name": "MRTX1133 in KRAS-G12D lines (GEO GSE201412)",
+      "detail": "Read counts for five lines after 3 or 24 hours of MRTX1133 (100 nM) or DMSO; three replicates each.",
+      "links": [
+        {
+          "label": "GSE201412",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE201412"
+        }
+      ]
+    },
+    {
+      "name": "Two weeks of KRAS inhibition in pancreatic cancer lines (GEO GSE303051)",
+      "detail": "Gene counts for five lines after 2 weeks of a KRAS-G12D or G12C inhibitor or vehicle; three replicates each.",
+      "links": [
+        {
+          "label": "GSE303051",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE303051"
+        }
+      ]
+    },
+    {
+      "name": "MIX-Seq (McFarland et al. 2020; figshare 10298696)",
+      "detail": "Pooled single-cell RNA-seq of cancer cell lines treated with trametinib, dabrafenib, or DMSO; experiments 1, 3, and 10.",
+      "links": [
+        {
+          "label": "figshare 10298696",
+          "url": "https://doi.org/10.6084/m9.figshare.10298696"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Ricklin et al. 2010, Nature Immunology. “Complement: a key system for immune surveillance and homeostasis.”",
+      "url": "https://doi.org/10.1038/ni.1923"
+    },
+    {
+      "n": 2,
+      "text": "Shimazaki et al. 2021, Cellular Oncology. “Complement factor B regulates cellular senescence and is associated with poor prognosis in pancreatic cancer.”",
+      "url": "https://doi.org/10.1007/s13402-021-00614-z"
+    },
+    {
+      "n": 3,
+      "text": "Zhou et al. 2026, American Journal of Pathology. “Complement factor B blockade by iptacopan drives antitumor complement-based immunomodulation in pancreatic cancer microenvironment.”",
+      "url": "https://doi.org/10.1016/j.ajpath.2026.08.005"
+    },
+    {
+      "n": 4,
+      "text": "Mugarza et al. 2022, Science Advances. “Therapeutic KRASG12C inhibition drives effective interferon-mediated antitumor immunity in immunogenic lung cancers.”",
+      "url": "https://doi.org/10.1126/sciadv.abm8780"
+    },
+    {
+      "n": 5,
+      "text": "Bulle et al. 2026, Cancer Research. “Prolonged KRAS-MAPK inhibition induces interferon signaling that promotes cell state transition and confers therapeutic vulnerabilities.”",
+      "url": "https://doi.org/10.1158/0008-5472.CAN-25-4114"
+    },
+    {
+      "n": 6,
+      "text": "Hu et al. 2009, Cell. “Profiling the human protein-DNA interactome reveals ERK2 as a transcriptional repressor of interferon signaling.”",
+      "url": "https://doi.org/10.1016/j.cell.2009.08.037"
+    },
+    {
+      "n": 7,
+      "text": "Zhang et al. 2026, Cell. “Tahoe-100M: mapping drug-induced molecular phenotypes at single-cell resolution.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.08.035"
+    },
+    {
+      "n": 8,
+      "text": "Ruscetti et al. 2018, Science. “NK cell-mediated cytotoxicity contributes to tumor control by a cytostatic drug combination.”",
+      "url": "https://doi.org/10.1126/science.aas9090"
+    },
+    {
+      "n": 9,
+      "text": "Hallin et al. 2022, Nature Medicine. “Anti-tumor efficacy of a potent and selective non-covalent KRASG12D inhibitor.”",
+      "url": "https://doi.org/10.1038/s41591-022-02007-7"
+    },
+    {
+      "n": 10,
+      "text": "McFarland et al. 2020, Nature Communications. “Multiplexed single-cell transcriptional response profiling to define cancer vulnerabilities and therapeutic mechanism of action.”",
+      "url": "https://doi.org/10.1038/s41467-020-17440-w"
+    },
+    {
+      "n": 11,
+      "text": "Zhang et al. 2026, Cancer Cell. “KRASG12D-targeted therapy sensitivity depends on interferon signaling activation in pancreatic cancer.”",
+      "url": "https://doi.org/10.1016/j.ccell.2026.10.003"
+    },
+    {
+      "n": 12,
+      "text": "Riihilä et al. 2017, American Journal of Pathology. “Complement component C3 and complement factor B promote growth of cutaneous squamous cell carcinoma.”",
+      "url": "https://doi.org/10.1016/j.ajpath.2017.01.006"
+    },
+    {
+      "n": 13,
+      "text": "He et al. 2024, Archives of Biochemistry and Biophysics. “Complement factor B (CFB) inhibits the malignant progression of lung adenocarcinoma by downregulating the Ras/MAPK signaling pathway.”",
+      "url": "https://doi.org/10.1016/j.abb.2024.110130"
+    },
+    {
+      "n": 14,
+      "text": "Peffault de Latour et al. 2024, New England Journal of Medicine. “Oral iptacopan monotherapy in paroxysmal nocturnal hemoglobinuria.”",
+      "url": "https://doi.org/10.1056/NEJMoa2308695"
+    },
+    {
+      "n": 15,
+      "text": "Wagner et al. 2019, Oncogene. “Suppression of interferon gene expression overcomes resistance to MEK inhibition in KRAS-mutant colorectal cancer.”",
+      "url": "https://doi.org/10.1038/s41388-018-0554-z"
+    },
+    {
+      "n": 16,
+      "text": "Abu-Humaidan et al. 2024, Immunology and Cell Biology. “Therapy-induced senescent cancer cells exhibit complement activation and increased complement regulatory protein expression.”",
+      "url": "https://doi.org/10.1111/imcb.12727"
+    },
+    {
+      "n": 17,
+      "text": "Wang et al. 2024, Advanced Science. “Unraveling the CDK9/PP2A/ERK network in transcriptional pause release and complement activation in KRAS-mutant cancers.”",
+      "url": "https://doi.org/10.1002/advs.202404926"
+    },
+    {
+      "n": 18,
+      "text": "Li et al. 2026, Biochemical and Biophysical Research Communications. “CD59 promotes pancreatic cancer progression via a tumor cell-intrinsic JAK2-STAT3 signaling axis.”",
+      "url": "https://doi.org/10.1016/j.bbrc.2026.153609"
+    }
+  ],
+  "sketch": "sketches/cfb-ras-inhibitors.svg"
+}

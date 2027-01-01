@@ -1,0 +1,407 @@
+{
+ "ages": {
+  "max": 79,
+  "min": 20,
+  "pre_max": 49,
+  "sixties": 60,
+  "split": 50,
+  "twenties": 20
+ },
+ "bracket_n": {
+  "20-29": 22,
+  "30-39": 14,
+  "40-49": 36,
+  "50-59": 60,
+  "60-69": 42,
+  "70-79": 4
+ },
+ "decade_bounds": [
+  20,
+  29,
+  30,
+  39,
+  40,
+  49,
+  50,
+  59,
+  60,
+  69,
+  70,
+  79
+ ],
+ "donors": 178,
+ "follicle": {
+  "granulosa_all": {
+   "p": 0.189,
+   "p_sci": {
+    "exponent": -1,
+    "mantissa": 1.9,
+    "p": 0.1889734503176465
+   },
+   "rho": -0.1
+  },
+  "granulosa_post": {
+   "p": 0.747,
+   "p_sci": {
+    "exponent": -1,
+    "mantissa": 7.5,
+    "p": 0.746849996242172
+   },
+   "rho": 0.03
+  },
+  "granulosa_pre": {
+   "p": 0.018,
+   "p_sci": {
+    "exponent": -2,
+    "mantissa": 1.8,
+    "p": 0.017564916960320396
+   },
+   "rho": -0.28
+  },
+  "oocyte_all": {
+   "p": 0.011,
+   "p_sci": {
+    "exponent": -2,
+    "mantissa": 1.1,
+    "p": 0.011379636396241307
+   },
+   "rho": -0.19
+  },
+  "oocyte_post": {
+   "p": 0.058,
+   "p_sci": {
+    "exponent": -2,
+    "mantissa": 5.8,
+    "p": 0.05787081838061754
+   },
+   "rho": 0.18
+  },
+  "oocyte_pre": {
+   "p": 0.0,
+   "p_sci": {
+    "exponent": -6,
+    "mantissa": 3.2,
+    "p": 3.1622482451914087e-06
+   },
+   "rho": -0.52
+  },
+  "theca_all": {
+   "p": 0.801,
+   "p_sci": {
+    "exponent": -1,
+    "mantissa": 8.0,
+    "p": 0.8009761218527357
+   },
+   "rho": 0.02
+  },
+  "theca_post": {
+   "p": 0.214,
+   "p_sci": {
+    "exponent": -1,
+    "mantissa": 2.1,
+    "p": 0.21433804798856024
+   },
+   "rho": 0.12
+  },
+  "theca_pre": {
+   "p": 0.124,
+   "p_sci": {
+    "exponent": -1,
+    "mantissa": 1.2,
+    "p": 0.12378571378930402
+   },
+   "rho": -0.18
+  }
+ },
+ "follicle_n_genes": {
+  "granulosa": 5,
+  "oocyte": 8,
+  "theca": 3
+ },
+ "min_batch_samples": 5,
+ "min_median_tpm": 1,
+ "n_compartments": 10,
+ "n_named": 4,
+ "n_perm": 10000,
+ "named": {
+  "ACADL": {
+   "comp_post": 2.14,
+   "comp_post_p1": 0.02,
+   "comp_post_rank": 404,
+   "comp_pre": 3.87,
+   "comp_pre_rank": 11,
+   "cov_post": 3.05,
+   "cov_post_p1": 0.001,
+   "cov_post_rank": 42,
+   "cov_pre": 4.01,
+   "cov_pre_rank": 6,
+   "fold_60s_vs_20s": 3.8,
+   "median_tpm": 29.1,
+   "median_tpm_20s": 13.5,
+   "median_tpm_60s": 50.9,
+   "nocov_post": 3.41,
+   "nocov_post_p1": 0.0005,
+   "nocov_post_rank": 77,
+   "nocov_pre": 4.03,
+   "nocov_pre_rank": 7
+  },
+  "LINC00954": {
+   "comp_post": 2.24,
+   "comp_post_p1": 0.01,
+   "comp_post_rank": 340,
+   "comp_pre": 4.5,
+   "comp_pre_rank": 3,
+   "cov_post": 3.34,
+   "cov_post_p1": 0.0006,
+   "cov_post_rank": 19,
+   "cov_pre": 3.94,
+   "cov_pre_rank": 9,
+   "fold_60s_vs_20s": 4.9,
+   "median_tpm": 1.9,
+   "median_tpm_20s": 0.8,
+   "median_tpm_60s": 4.1,
+   "nocov_post": 4.07,
+   "nocov_post_p1": 5e-05,
+   "nocov_post_rank": 7,
+   "nocov_pre": 3.89,
+   "nocov_pre_rank": 10
+  },
+  "LMO3": {
+   "comp_post": 3.81,
+   "comp_post_p1": 0.0001,
+   "comp_post_rank": 16,
+   "comp_pre": 5.97,
+   "comp_pre_rank": 1,
+   "cov_post": 3.04,
+   "cov_post_p1": 0.002,
+   "cov_post_rank": 44,
+   "cov_pre": 5.14,
+   "cov_pre_rank": 1,
+   "fold_60s_vs_20s": 9.5,
+   "median_tpm": 2.2,
+   "median_tpm_20s": 0.5,
+   "median_tpm_60s": 4.4,
+   "nocov_post": 3.47,
+   "nocov_post_p1": 0.0004,
+   "nocov_post_rank": 62,
+   "nocov_pre": 4.85,
+   "nocov_pre_rank": 1
+  },
+  "PLAG1": {
+   "comp_post": 1.78,
+   "comp_post_p1": 0.04,
+   "comp_post_rank": 763,
+   "comp_pre": 4.85,
+   "comp_pre_rank": 2,
+   "cov_post": 2.83,
+   "cov_post_p1": 0.003,
+   "cov_post_rank": 80,
+   "cov_pre": 4.37,
+   "cov_pre_rank": 4,
+   "fold_60s_vs_20s": 4.7,
+   "median_tpm": 4.8,
+   "median_tpm_20s": 1.7,
+   "median_tpm_60s": 8.2,
+   "nocov_post": 3.53,
+   "nocov_post_p1": 0.0003,
+   "nocov_post_rank": 51,
+   "nocov_pre": 4.52,
+   "nocov_pre_rank": 4
+  }
+ },
+ "named_all_positive": true,
+ "named_genes": [
+  "LMO3",
+  "PLAG1",
+  "ACADL",
+  "LINC00954"
+ ],
+ "named_k": 15,
+ "named_max_post_t": 4.07,
+ "named_min_post_t": 1.78,
+ "named_min_tpm": 1.8,
+ "ovary_samples_with_tpm": 180,
+ "post": 106,
+ "pre": 72,
+ "selection": {
+  "comp": {
+   "background_pct": 43,
+   "genomewide_rho": 0.21,
+   "reverse_background_pct": 54,
+   "reverse_top15_p": 0.0,
+   "reverse_top15_perm_p": 0.024,
+   "reverse_top15_pos": 14,
+   "reverse_top200_perm_p": 0.054,
+   "reverse_top200_pos": 153,
+   "reverse_top50_perm_p": 0.054,
+   "reverse_top50_pos": 40,
+   "top15_negative": [
+    "CES1"
+   ],
+   "top15_p": 0.0,
+   "top15_p_sci": {
+    "exponent": -5,
+    "mantissa": 5.7,
+    "p": 5.701575733594786e-05
+   },
+   "top15_pct": 93,
+   "top15_perm_p": 0.015,
+   "top15_pos": 14,
+   "top15_symbols": [
+    "LMO3",
+    "PLAG1",
+    "LINC00954",
+    "MCOLN3",
+    "RP11-400K9.4",
+    "RP1-95L4.4",
+    "EML1",
+    "APOOL",
+    "FOXP2",
+    "LDAH",
+    "ACADL",
+    "FITM2",
+    "SORL1",
+    "ZNF676",
+    "CES1"
+   ],
+   "top200_p_sci": {
+    "exponent": -19,
+    "mantissa": 6.5,
+    "p": 6.482885560400116e-19
+   },
+   "top200_pct": 74,
+   "top200_perm_p": 0.022,
+   "top200_pos": 147,
+   "top50_p_sci": {
+    "exponent": -8,
+    "mantissa": 1.2,
+    "p": 1.196087455218742e-08
+   },
+   "top50_pct": 82,
+   "top50_perm_p": 0.02,
+   "top50_pos": 41
+  },
+  "cov": {
+   "background_pct": 49,
+   "genomewide_rho": -0.03,
+   "reverse_background_pct": 34,
+   "reverse_top15_p": 0.42,
+   "reverse_top15_perm_p": 0.515,
+   "reverse_top15_pos": 6,
+   "reverse_top200_perm_p": 0.511,
+   "reverse_top200_pos": 72,
+   "reverse_top50_perm_p": 0.453,
+   "reverse_top50_pos": 20,
+   "top15_negative": [
+    "ZMAT3",
+    "PCDHGA12",
+    "PHLDA3"
+   ],
+   "top15_p": 0.014,
+   "top15_p_sci": {
+    "exponent": -2,
+    "mantissa": 1.4,
+    "p": 0.013847736775378067
+   },
+   "top15_pct": 80,
+   "top15_perm_p": 0.136,
+   "top15_pos": 12,
+   "top15_symbols": [
+    "LMO3",
+    "ZMAT3",
+    "FAM134B",
+    "PLAG1",
+    "MYL3",
+    "ACADL",
+    "PCDHGA12",
+    "EDA",
+    "LINC00954",
+    "RSPO1",
+    "TENM3",
+    "SPATA18",
+    "RP11-341G23.4",
+    "FOXP2",
+    "PHLDA3"
+   ],
+   "top200_p_sci": {
+    "exponent": -3,
+    "mantissa": 1.5,
+    "p": 0.0014804423281085692
+   },
+   "top200_pct": 60,
+   "top200_perm_p": 0.288,
+   "top200_pos": 119,
+   "top50_p_sci": {
+    "exponent": -6,
+    "mantissa": 5.5,
+    "p": 5.519899018969598e-06
+   },
+   "top50_pct": 80,
+   "top50_perm_p": 0.057,
+   "top50_pos": 40
+  },
+  "nocov": {
+   "background_pct": 58,
+   "genomewide_rho": 0.01,
+   "reverse_background_pct": 33,
+   "reverse_top15_p": 0.09,
+   "reverse_top15_perm_p": 0.242,
+   "reverse_top15_pos": 8,
+   "reverse_top200_perm_p": 0.342,
+   "reverse_top200_pos": 82,
+   "reverse_top50_perm_p": 0.137,
+   "reverse_top50_pos": 28,
+   "top15_negative": [
+    "PCDHGA12"
+   ],
+   "top15_p": 0.004,
+   "top15_p_sci": {
+    "exponent": -3,
+    "mantissa": 3.6,
+    "p": 0.0036104237145325084
+   },
+   "top15_pct": 93,
+   "top15_perm_p": 0.073,
+   "top15_pos": 14,
+   "top15_symbols": [
+    "LMO3",
+    "ZMAT3",
+    "FAM134B",
+    "PLAG1",
+    "MYL3",
+    "TENM3",
+    "ACADL",
+    "PCDHGA12",
+    "EDA",
+    "LINC00954",
+    "SPATA18",
+    "TPD52L1",
+    "FGF10",
+    "RSPO1",
+    "ZNF676"
+   ],
+   "top200_p_sci": {
+    "exponent": -2,
+    "mantissa": 1.1,
+    "p": 0.010955999652891799
+   },
+   "top200_pct": 66,
+   "top200_perm_p": 0.316,
+   "top200_pos": 133,
+   "top50_p_sci": {
+    "exponent": -4,
+    "mantissa": 3.4,
+    "p": 0.00033550874907182083
+   },
+   "top50_pct": 82,
+   "top50_perm_p": 0.134,
+   "top50_pos": 41
+  }
+ },
+ "top_k": [
+  15,
+  50,
+  200
+ ],
+ "universe": 17566
+}

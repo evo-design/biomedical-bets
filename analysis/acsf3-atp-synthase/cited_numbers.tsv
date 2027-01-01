@@ -1,0 +1,25 @@
+number	field	source	note
+2.0.19	evidence[0..4].data; data	identifier	BioGRID ORCS release
+2548	evidence[0].data	identifier	BioGRID ORCS screen ID, HAP1 wild type (Billmann et al. 2026)
+2695	evidence[0].data	identifier	BioGRID ORCS screen ID, first Billmann query screen
+2698	evidence[0].data	identifier	BioGRID ORCS screen ID range start
+2918	evidence[0].data	identifier	BioGRID ORCS screen ID range end
+1203	evidence[2].data	identifier	BioGRID ORCS screen ID, Arroyo et al. 2016 galactose screen
+2720	evidence[3].data	identifier	BioGRID ORCS screen ID, ATP5L query screen
+1364	evidence[4].data	identifier	BioGRID ORCS screen ID, To et al. 2019 antimycin screen
+1367	evidence[4].data	identifier	BioGRID ORCS screen ID range start, To et al. 2019
+1372	evidence[4].data	identifier	BioGRID ORCS screen ID range end, To et al. 2019
+3.0	data; evidence	identifier	MitoCarta3.0 release name
+0.05	evidence; figures	parameter	FDR threshold for a significant interaction (01_compute.py)
+-0.5	evidence[2].body; figures[0].caption	parameter	wild-type fitness cut-off (log2 fold change) for the tolerable-gene ranking (01_compute.py)
+-0.45	evidence[2].method; figures[1].caption	parameter	lower bound of wild-type fitness for the comparison genes (01_compute.py)
+-0.30	evidence[2].method; figures[1].caption	parameter	upper bound of wild-type fitness for the comparison genes (01_compute.py)
+90	evidence[3].method	parameter	minimum percentage of screens in which a gene must be measured for profile correlation (01_compute.py)
+2	evidence[4].body	parameter	z-score cut-off used to count buffering complex I genes (01_compute.py)
+4.8	evidence[4].method; figures[1].caption	parameter	BioGRID ORCS hit criterion for the To et al. 2019 screens (screen index SIGNIFICANCE_CRITERIA)
+-2.4	evidence[4].method	parameter	BioGRID ORCS hit criterion for the To et al. 2019 screens (screen index SIGNIFICANCE_CRITERIA)
+60	figures[1].caption	parameter	counts above this value are pooled in the last histogram bar of Fig. 2D (04_fig2.py)
+20	terms.levels[1].outcomes	parameter	growth threshold stated for the proposed experiment
+-0.9	summary; prior_art	[7]	Billmann et al. 2026 STAR Methods: suppression score is set to 0 unless the less fit single mutant has fitness below -0.9
+1,843	prior_art	[7]	Billmann et al. 2026 Results: about 4% (1,843/41,881) of positive interactions classified as potential suppression; equals the Data S17 count with score > 0.5 (numbers.json s17_n_suppression_gt0p5)
+0.5	summary; prior_art	[7]	Billmann et al. 2026 STAR Methods and Results: positive interactions with suppression score > 0.5 are defined as genetic suppression interactions (1,843)

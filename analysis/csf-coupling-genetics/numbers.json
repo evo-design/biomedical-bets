@@ -1,0 +1,490 @@
+{
+ "classes": {
+  "APOA1": {
+   "label": "permeable",
+   "r": {
+    "GNPC": 0.14,
+    "Knight": 0.12,
+    "Stanford": 0.12
+   },
+   "r_range": [
+    0.12,
+    0.14
+   ]
+  },
+  "COL6A1": {
+   "label": "retained",
+   "mean_r": 0.9,
+   "mean_r_adj": 0.716,
+   "rank_r": 1,
+   "rank_r_adj": 4,
+   "ranks": {
+    "GNPC": 2,
+    "Knight": 1,
+    "Stanford": 2
+   }
+  },
+  "VTN": {
+   "label": "retained",
+   "mean_r": 0.897,
+   "mean_r_adj": 0.533,
+   "rank_r": 2,
+   "rank_r_adj": 18,
+   "ranks": {
+    "GNPC": 1,
+    "Knight": 2,
+    "Stanford": 1
+   }
+  },
+  "auc_GNPC": {
+   "auc": 0.629,
+   "hi": 0.75,
+   "lo": 0.51,
+   "mw_p": 0.053,
+   "n_perm": 41,
+   "n_ret": 36
+  },
+  "auc_Knight": {
+   "auc": 0.523,
+   "hi": 0.65,
+   "lo": 0.39,
+   "mw_p": 0.732,
+   "n_perm": 41,
+   "n_ret": 36
+  },
+  "auc_Stanford": {
+   "auc": 0.542,
+   "hi": 0.67,
+   "lo": 0.41,
+   "mw_p": 0.53,
+   "n_perm": 41,
+   "n_ret": 36
+  },
+  "auc_mean_r": {
+   "auc": 0.608,
+   "hi": 0.73,
+   "lo": 0.48,
+   "mw_p": 0.103,
+   "n_perm": 41,
+   "n_ret": 36
+  },
+  "auc_mean_r_adj": {
+   "auc": 0.613,
+   "hi": 0.74,
+   "lo": 0.48,
+   "mw_p": 0.089,
+   "n_perm": 41,
+   "n_ret": 36
+  },
+  "auc_mean_r_interacting_vs_other": {
+   "auc": 0.502,
+   "hi": 0.57,
+   "lo": 0.43,
+   "mw_p": 0.965,
+   "n_perm": 77,
+   "n_ret": 263
+  },
+  "auc_mean_r_without_VTN_COL6A1": {
+   "auc": 0.644,
+   "hi": 0.77,
+   "lo": 0.5,
+   "mw_p": 0.033,
+   "n_perm": 41,
+   "n_ret": 34
+  },
+  "auc_plasma": {
+   "auc": 0.668,
+   "hi": 0.78,
+   "lo": 0.54,
+   "mw_p": 0.012,
+   "n_perm": 41,
+   "n_ret": 36
+  },
+  "logistic_n": 77,
+  "logistic_p_mean_r": 0.87,
+  "logistic_p_plasma": 0.014,
+  "median_other": 0.14,
+  "median_perm": 0.18,
+  "median_ret": 0.11,
+  "mouse_class_sizes": {
+   "other": 670,
+   "permeable": 92,
+   "retained": 99
+  },
+  "n_genes": 340,
+  "n_other": 263,
+  "n_perm": 41,
+  "n_ret": 36,
+  "n_unrestricted": 342,
+  "n_with_cis": 88
+ },
+ "farinas": {
+  "n_assays": 2304,
+  "n_peripheral": 742
+ },
+ "ms": {
+  "COL6A1": {
+   "allele": "A",
+   "ms_beta": 0.013,
+   "ms_n": 1255,
+   "ms_p": 0.76,
+   "ms_se": 0.043,
+   "pep_beta": 0.01,
+   "pep_n": 37,
+   "pep_p": 0.501821,
+   "pep_se": 0.009,
+   "pep_support": 1,
+   "ratio": 96.3,
+   "ratio_pct": 99.3,
+   "soma_beta": -1.23,
+   "var_expl": 0.691,
+   "variant": "rs1053312"
+  },
+  "VTN": {
+   "allele": "G",
+   "ms_beta": 0.035,
+   "ms_n": 1257,
+   "ms_p": 0.38,
+   "ms_se": 0.04,
+   "pep_beta": 0.14,
+   "pep_n": 47,
+   "pep_p": 2.4842499999999998e-21,
+   "pep_se": 0.015,
+   "pep_support": 24,
+   "ratio": 36.8,
+   "ratio_pct": 94.7,
+   "soma_beta": -1.28,
+   "var_expl": 0.708,
+   "variant": "rs704"
+  },
+  "big_ms_p": {
+   "ACP1": 1.2201e-07,
+   "COL6A1": 0.764714,
+   "FCGR2A": 0.499244,
+   "ICAM1": 0.0018653,
+   "TCN2": 1.71449e-26,
+   "VTN": 0.38319
+  },
+  "big_not_replicated": [
+   "ACP1",
+   "COL6A1",
+   "FCGR2A",
+   "VTN"
+  ],
+  "big_opposite_sign_p05": [
+   "ACP1"
+  ],
+  "n_big": 6,
+  "n_big_replicated": 2,
+  "n_big_st9": 8,
+  "n_calibration": 283,
+  "n_st9": 319,
+  "ratio_median": 2.34,
+  "ratio_q95": 36.4
+ },
+ "peripheral": {
+  "genes_share_ge05": [
+   "ABO",
+   "CD33",
+   "CLEC12A",
+   "COL6A1",
+   "FCGR2B",
+   "FCGR3A",
+   "ICAM1",
+   "PNLIPRP2",
+   "SIGLEC9",
+   "TCN2",
+   "TDGF1",
+   "VTN"
+  ],
+  "n_r_gt07": 40,
+  "n_share_ge05": 12,
+  "n_with_cis": 22
+ },
+ "pqtl": {
+  "GNPC": {
+   "ctrl_median_share": 0.0218,
+   "median_r_proxy_ge025": 0.6068,
+   "median_r_proxy_lt005": 0.1168,
+   "median_share_proxy_ge025": 0.7767,
+   "median_share_r_gt07": 0.6589,
+   "median_within_r_gt07": 0.6928,
+   "n": 500.0,
+   "n_ctrl": 119.0,
+   "n_proxy_ge025": 57.0,
+   "n_proxy_lt005": 297.0,
+   "n_r_gt07": 32.0,
+   "n_within_gt1_r_gt07": 2.0,
+   "ols_intercept": 0.1428,
+   "ols_slope": 1.026,
+   "rho": 0.567,
+   "rho_hi": 0.6289,
+   "rho_lo": 0.4982,
+   "rho_within_vs_proxy": 0.2555,
+   "summed_share": 0.3848
+  },
+  "Knight": {
+   "ctrl_median_share": 0.0131,
+   "median_r_proxy_ge025": 0.6438,
+   "median_r_proxy_lt005": 0.1155,
+   "median_share_proxy_ge025": 0.734,
+   "median_share_r_gt07": 0.6352,
+   "median_within_r_gt07": 0.6857,
+   "n": 500.0,
+   "n_ctrl": 119.0,
+   "n_proxy_ge025": 57.0,
+   "n_proxy_lt005": 297.0,
+   "n_r_gt07": 32.0,
+   "n_within_gt1_r_gt07": 2.0,
+   "ols_intercept": 0.1402,
+   "ols_slope": 1.0873,
+   "rho": 0.5806,
+   "rho_hi": 0.6445,
+   "rho_lo": 0.5132,
+   "rho_within_vs_proxy": 0.3256,
+   "summed_share": 0.38
+  },
+  "Stanford": {
+   "ctrl_median_share": 0.02,
+   "median_r_proxy_ge025": 0.6205,
+   "median_r_proxy_lt005": 0.1016,
+   "median_share_proxy_ge025": 0.8154,
+   "median_share_r_gt07": 0.6745,
+   "median_within_r_gt07": 0.6703,
+   "n": 500.0,
+   "n_ctrl": 119.0,
+   "n_proxy_ge025": 57.0,
+   "n_proxy_lt005": 297.0,
+   "n_r_gt07": 31.0,
+   "n_within_gt1_r_gt07": 2.0,
+   "ols_intercept": 0.129,
+   "ols_slope": 1.0532,
+   "rho": 0.6088,
+   "rho_hi": 0.6679,
+   "rho_lo": 0.5426,
+   "rho_within_vs_proxy": 0.2973,
+   "summed_share": 0.4042
+  },
+  "concordant_rows": {
+   "n": 233,
+   "rho": {
+    "GNPC": 0.5635,
+    "Knight": 0.5731,
+    "Stanford": 0.591
+   },
+   "rho_range": [
+    0.56,
+    0.59
+   ]
+  },
+  "ctrl_median_share_range": [
+   0.013,
+   0.022
+  ],
+  "median_share_proxy_ge025_range": [
+   0.73,
+   0.82
+  ],
+  "median_share_r_gt07_range": [
+   0.64,
+   0.67
+  ],
+  "median_within_r_gt07_range": [
+   0.67,
+   0.69
+  ],
+  "n_cis_rows": 624,
+  "n_matched": 500,
+  "n_proteins": 485,
+  "n_table29": 954,
+  "ols_slope_range": [
+   1.03,
+   1.09
+  ],
+  "proxy_bins": [
+   {
+    "hi": 0.05,
+    "lo": 0.0,
+    "n": 297
+   },
+   {
+    "hi": 0.1,
+    "lo": 0.05,
+    "n": 70
+   },
+   {
+    "hi": 0.25,
+    "lo": 0.1,
+    "n": 76
+   },
+   {
+    "hi": 0.5,
+    "lo": 0.25,
+    "n": 37
+   },
+   {
+    "hi": 1.0,
+    "lo": 0.5,
+    "n": 20
+   }
+  ],
+  "rho_range": [
+   0.57,
+   0.61
+  ],
+  "rho_within_vs_proxy_range": [
+   0.26,
+   0.33
+  ],
+  "share_by_stanford_r_bin": [
+   {
+    "hi": 0.3,
+    "lo": -1.0,
+    "median_within": 0.0813,
+    "n": 364,
+    "share": 0.3101
+   },
+   {
+    "hi": 0.5,
+    "lo": 0.3,
+    "median_within": 0.3121,
+    "n": 76,
+    "share": 0.3608
+   },
+   {
+    "hi": 0.7,
+    "lo": 0.5,
+    "median_within": 0.486,
+    "n": 29,
+    "share": 0.4309
+   },
+   {
+    "hi": 1.01,
+    "lo": 0.7,
+    "median_within": 0.6703,
+    "n": 31,
+    "share": 0.5813
+   }
+  ],
+  "summed_share_pct_range": [
+   38,
+   40
+  ],
+  "summed_share_range": [
+   0.38,
+   0.4
+  ]
+ },
+ "top_two": {
+  "COL6A1": {
+   "r_csf": -0.813,
+   "r_g": 0.649,
+   "r_obs": {
+    "GNPC": 0.884,
+    "Knight": 0.933,
+    "Stanford": 0.884
+   },
+   "r_plasma": -0.799,
+   "r_plasma_decode": -0.831,
+   "rank_rg": 11,
+   "share": {
+    "GNPC": 0.735,
+    "Knight": 0.696,
+    "Stanford": 0.734
+   },
+   "share_decode": {
+    "GNPC": 0.764,
+    "Knight": 0.724,
+    "Stanford": 0.764
+   },
+   "share_decode_range": [
+    0.72,
+    0.76
+   ],
+   "share_pct_range": [
+    70,
+    73
+   ],
+   "share_range": [
+    0.7,
+    0.73
+   ],
+   "variant": "rs1053312",
+   "within": {
+    "GNPC": 0.67,
+    "Knight": 0.81,
+    "Stanford": 0.67
+   },
+   "within_range": [
+    0.67,
+    0.81
+   ]
+  },
+  "VTN": {
+   "r_csf": 0.871,
+   "r_g": 0.782,
+   "r_obs": {
+    "GNPC": 0.887,
+    "Knight": 0.913,
+    "Stanford": 0.893
+   },
+   "r_plasma": 0.898,
+   "r_plasma_decode": 0.841,
+   "rank_rg": 6,
+   "share": {
+    "GNPC": 0.882,
+    "Knight": 0.857,
+    "Stanford": 0.876
+   },
+   "share_decode": {
+    "GNPC": 0.827,
+    "Knight": 0.803,
+    "Stanford": 0.821
+   },
+   "share_decode_range": [
+    0.8,
+    0.83
+   ],
+   "share_pct_range": [
+    86,
+    88
+   ],
+   "share_range": [
+    0.86,
+    0.88
+   ],
+   "variant": "rs704",
+   "within": {
+    "GNPC": 0.48,
+    "Knight": 0.6,
+    "Stanford": 0.51
+   },
+   "within_range": [
+    0.48,
+    0.6
+   ]
+  },
+  "comparator": {
+   "median_share_range": [
+    0.61,
+    0.63
+   ],
+   "median_within_range": [
+    0.69,
+    0.7
+   ],
+   "n_range": [
+    29,
+    30
+   ]
+  },
+  "r_obs_range": [
+   0.884,
+   0.933
+  ],
+  "share_pct_range_all": [
+   70,
+   88
+  ]
+ }
+}

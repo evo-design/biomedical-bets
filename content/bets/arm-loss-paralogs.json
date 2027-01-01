@@ -1,0 +1,215 @@
+{
+  "slug": "arm-loss-paralogs",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug targets",
+  "topics": [
+    "Synthetic lethality",
+    "Paralogs",
+    "Aneuploidy"
+  ],
+  "title": "One-copy loss of 22q, 1p, or 13q may make cancer cell lines depend on paralogs *CRK*, *RBBP7*, *CUL4B*, and *RBM27*",
+  "short": "Paralogs after arm loss",
+  "card": "Cancer cells missing one copy of *CRKL*, *RBBP4*, *CUL4A*, or *RBM26* with its chromosome arm may rely on paralogs *CRK*, *RBBP7*, *CUL4B*, and *RBM27*. These common losses could mark tumors for drugs.",
+  "significance": "Cancer cells that have lost one of their copies of certain chromosome arms may come to rely on four proteins, CRK, RBBP7, CUL4B, and RBM27, whose close relatives lie on the lost arms. Drugs aimed at a gene's relative are usually reserved for tumors that have deleted the gene outright, which is rare. Losing one copy of an arm is common. Among cancer cell lines, 13q is lost in a quarter and 22q in a fifth. If these four dependencies hold, a routine copy-number test could select tumors for future drugs against these proteins. The effects in public screens are modest, they come from cell lines alone, and neighboring genes on the same arms may be responsible, so cells engineered to lose one copy are the next test.",
+  "summary": "We propose that cancer cells that have lost one copy of the chromosome arm carrying *CRKL* (22q), *RBBP4* (1p), or *CUL4A* and *RBM26* (13q) may depend more on the paralogs of those genes, *CRK*, *RBBP7*, *CUL4B*, and *RBM27*. Paralogs are related genes that can stand in for each other, so a cancer that has lost one may need the other. A single lost copy can be enough. Cells with a one-copy deletion of *MAGOH*, often through loss of 1p, need its paralog *MAGOHB* [1], and cells that have lost *VPS4B* with 18q need *VPS4A* [2]. Such one-copy losses of whole arms are common. Bei and colleagues analyzed them systematically, reporting dependence on PPP2CA after 8p loss among others and noting that only a subset of paralog pairs gives rise to such dependencies [3]. Dependence on NDE1 after 17p loss has been described separately [4]. Which further pairs behave this way is open.\n\nWe tested paralog pairs split across two chromosomes in 1,103 cancer cell lines from the DepMap CRISPR screens, in which a gene's Chronos score [5] is more negative the more the cells need it. We compared lines that had lost one copy of the first gene's arm with lines that had not, after adjusting for lineage, proliferation, ploidy, whole-genome doubling, and aneuploidy (Fig. 1A). Of 42,738 directed pairs, 218 already showed signs of a dependency, in that low mRNA or deletion of the first gene went with stronger dependency on the second. Of these, 25 passed a significance and effect-size rule after one-copy loss (Fig. 1B). The published cases were among them. Dependency on PPP2CA, NDE1, VPS4A, and FBXW11 rose by between 0.18 and 0.33 Chronos units. PRMT5 after loss of one copy of *MTAP* and PELO after loss of one copy of *FOCAD*, dependencies known only after deep deletion, did not change (Fig. 1C). Ten of the 25 passing pairs are arm-loss dependencies already stated in published main text (three of them TUBB4B after 6p loss), and 15 are not. The bet concerns four of these 15. Lines that had lost one copy of *CRKL* depended more on CRK (a change of −0.148), *RBBP4* on RBBP7 (−0.143), *RBM26* on RBM27 (−0.121), and *CUL4A* on CUL4B (−0.085) (Fig. 1D). The shift appeared in most lineages (Fig. 2A). In an exploratory check, RNA interference screens [6] agreed for the three of the four pairs they covered (Fig. 1E).\n\nThe shifts are smaller than in 8 of the 10 published pairs that pass. The other two, MAGOHB after *MAGOH* loss and SLC25A28 after *SLC25A37* loss, changed by −0.096 and −0.079. The partner's mRNA falls to 56% to 59% of its level in diploid lines, in line with the copies lost. Lower partner mRNA goes with stronger dependency across all lines, as the choice of reference pairs required (Fig. 2B, C). The named partner may still not be the cause. *HDAC1* lies next to *RBBP4* on 1p, and its pair with RBBP7 passes too. *CUL4A*, *UPF3A*, and *RBM26* are lost together on 13q. *RBBP7* and *CUL4B* lie on the X chromosome, and adding sex to the model left their shifts unchanged (−0.143 and −0.085). Heterozygous knockouts of the four partner genes in a near-diploid cell line, with *HDAC1* and *UPF3A* heterozygotes as controls, would show whether each partner drives its dependency. If they do, tumors with these common losses would form a defined population for any future drug against CRK, RBBP7, CUL4B, or RBM27.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of one-copy loss of the CRKL arm and dependency on CRK; a volcano plot of 218 paralog pairs with 25 passing and the four bet pairs marked; changes with confidence intervals for the four bet pairs, four published pairs, and two null controls; per-line dependency scores in diploid and one-copy-loss lines for the four pairs; and RNAi against CRISPR changes for the passing pairs.",
+      "caption": "One-copy loss of the arm carrying *CRKL*, *RBBP4*, *RBM26*, or *CUL4A* goes with stronger dependency on the paralog in DepMap cell lines. (A) The comparison. Lines that have lost one copy of the partner gene's arm (here *CRKL* on 22q) are compared with diploid lines for their dependency on the paralog on another chromosome (here *CRK*). (B) Change in the adjusted Chronos score of the paralog (one-copy loss minus diploid) against the false discovery rate for the 218 reference pairs; negative changes mean stronger dependency, and dashed lines mark the pass rule (FDR below 0.05 and change below −0.05). Blue, passing pairs whose dependency after loss of that arm is stated in published main text (TUBB4B after 6p loss counts for all three of its 6p partners); violet, other passing pairs; gray, pairs that do not pass; magenta, the four pairs of this bet. (C) Change with 95% confidence interval for the four pairs (magenta), four published pairs (blue), and two dependencies known only after deep deletion (gray). (D) Adjusted Chronos score of each paralog in diploid and one-copy-loss lines; boxes mark quartiles and medians. (E) Change in RNAi (DEMETER2) against change in CRISPR for the 22 passing pairs with RNAi data, an exploratory check; *RBM27* is not in the RNAi data.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-part figure: within-lineage changes for the four pairs, mostly negative; scatter plots of partner mRNA against dependency on the paralog with one-copy-loss lines at the low end; and a histogram of mRNA left after one-copy loss across genes, centered near the copy-number expectation, with the four partners marked.",
+      "caption": "The shift holds within lineages and follows partner mRNA, lowered by one-copy loss in proportion to the copies lost. (A) Change in adjusted Chronos score within each lineage with at least 3 one-copy-loss and 5 diploid lines (magenta, negative; gray, positive); bars mark medians. (B) Adjusted partner mRNA against adjusted dependency on the paralog in all 1,103 lines (magenta, one-copy loss; blue, diploid; gray, other copy states), with least-squares lines; three *CRKL* values above 2.9 are drawn at the edge. (C) mRNA left in one-copy-loss lines, as a percentage of diploid lines, for 1,653 expressed genes on 8 commonly lost arms, with values above 130% in the last bin. The dashed line marks the median expected from copy number (60.6%), and dots above the bars mark the four partner genes.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Of 218 paralog pairs with prior signs of a dependency, 25 pass after one-copy loss of the partner, and the published arm-loss cases are among them.",
+      "body": "Of 42,738 directed paralog pairs that could be tested, 218 formed the reference set because lower mRNA of the first gene went with stronger dependency on the second across all lines, or because deep deletion of the first gene did. After one-copy loss of the first gene's arm, 25 passed and 193 (88.5%) did not. Most failures leaned the same way: 149 of 193 had a negative change (sign test P = 1.5 × 10⁻¹⁴, which treats pairs that share a gene or an arm as independent; median −0.025). These pairs therefore fall short of the threshold rather than showing no effect, as the mRNA criterion used to choose them would predict. The count depends on the test. A Mann–Whitney test passes 31 pairs, and a correction within the 218 pairs passes 60.\n\nPublished cases served as positive controls. Dependency rose on PPP2CA after one-copy loss of *PPP2CB* (−0.327) [3], on NDE1 after *NDEL1* loss (−0.219) [4], on VPS4A after *VPS4B* loss (−0.191) [2], and on FBXW11 after *BTRC* loss (−0.180) [3], in every lineage tested for each. Two dependencies known only after deep deletion served as negative controls and did not move after one-copy loss: PRMT5 after *MTAP* loss (−0.002, P = 0.92) and PELO after *FOCAD* loss (−0.014, P = 0.63) (Fig. 1C).",
+      "limitations": "The pass rule sets the count of 25. The reference set rests mostly on mRNA correlation. Only 3 of the 218 pairs had support from deep deletions, and none of those 3 passed. One-copy calls (relative copy number 0.30 to 0.78) mix true one-copy losses with subclonal and polyploid ones. The diploid group has no upper bound and includes lines with extra copies of the partner (mean relative copy number 1.06 to 1.16 for the four bet pairs). Capping it at 1.15 on arms with a median of at most 1.12 gave changes of −0.135, −0.134, −0.105, and −0.077.",
+      "data": "DepMap Public 24Q4 (CRISPR gene effect, expression, copy number, mutations, model annotations); Ensembl BioMart human paralogs and HGNC gene groups, retrieved December 22, 2026",
+      "method": "An arm was lost when the median relative copy number of its protein-coding genes was below 0.78 and at least half of them were below 0.78, and neutral when the median was at least 0.88. One-copy-loss lines had the partner at 0.30 to below 0.78 on a lost arm, diploid lines had it at 0.85 or more on a neutral arm, and lines with a damaging mutation in the partner were dropped; pairs needed at least 15 and 50 such lines. Chronos scores [5] were adjusted for lineage, a 15-gene proliferation score, ploidy, whole-genome doubling, and aneuploidy. Pairs came from Ensembl paralogs (mean identity at least 20%, in families of at most 20 genes or the two closest paralogs in a larger family) and HGNC gene groups of 2 to 20 genes, with the two genes on different chromosomes and the partner expressed (median log2(TPM + 1) at least 0.5), leaving out paralogs that most lines need (median Chronos score −0.5 or below) or that no line needs (no score below −0.35). Six well-known pairs whose paralog most lines need were added as controls without that rule, namely PPP2CA after *PPP2CB* loss, PELO after *FOCAD* loss, and PRMT5, WDR77, MAT2A, and RIOK1 after *MTAP* loss. A pair passed with a one-sided Welch test FDR below 0.05 across all 42,738 pairs and a change below −0.05."
+    },
+    {
+      "heading": "Lines that lost one copy of *CRKL*, *RBBP4*, *RBM26*, or *CUL4A* depend more on CRK, RBBP7, RBM27, and CUL4B, in most lineages.",
+      "body": "Dependency on CRK changed by −0.148 (95% CI −0.193 to −0.103) in 163 lines with one-copy loss of *CRKL*, compared with 706 diploid lines (FDR 1.2 × 10⁻⁶), and fell in 16 of 17 lineages. RBBP7 changed by −0.143 (−0.203 to −0.082; 95 against 838 lines; FDR 0.0057; 9 of 10 lineages) after loss of *RBBP4*, RBM27 by −0.121 (−0.150 to −0.093; 229 against 636; FDR 4.8 × 10⁻¹²; 20 of 21) after loss of *RBM26*, and CUL4B by −0.085 (−0.115 to −0.055; 207 against 623; FDR 6.0 × 10⁻⁵; 17 of 21) after loss of *CUL4A* (Fig. 1D, Fig. 2A). In each pair, lower partner mRNA went with stronger dependency on the paralog across all lines (correlations of 0.29, 0.33, 0.25, and 0.27; Fig. 2B), the criterion by which the reference pairs were chosen. The losses behind them are common. Among the 1,103 lines, 22q was lost in 231 (20.9%), 13q in 279 (25.3%), and 1p in 100 (9.1%).",
+      "limitations": "The evidence comes from cancer cell lines, with no engineered one-copy loss. *RBBP7* and *CUL4B* lie on the X chromosome. Adding recorded sex to the model gave changes of −0.148, −0.143, −0.121, and −0.085 for the four pairs, but recorded sex does not capture X loss or reactivation within a line. Each change is smaller than in 8 of the 10 published pairs that pass (−0.180 to −0.423), including the four in Fig. 1C. MAGOHB after *MAGOH* loss and SLC25A28 after *SLC25A37* loss changed by only −0.096 and −0.079.",
+      "data": "DepMap Public 24Q4",
+      "method": "Changes are differences in mean adjusted Chronos score with Welch 95% confidence intervals. A lineage counted when it had at least 3 one-copy-loss and 5 diploid lines. Correlations are Pearson coefficients between adjusted partner mRNA and adjusted dependency score across all lines, signed so that a positive value means lower mRNA goes with stronger dependency."
+    },
+    {
+      "heading": "RNA interference screens agree for CRK, RBBP7, and CUL4B, in an exploratory check.",
+      "body": "In DEMETER2 scores, which combine three RNA interference screening projects [6], lines with one-copy loss of *CRKL* depended more on CRK (change −0.149, P = 1.3 × 10⁻⁵; 78 against 339 lines), lines with loss of *RBBP4* more on RBBP7 (−0.118, P = 8.9 × 10⁻⁵; 44 against 406), and lines with loss of *CUL4A* more on CUL4B (−0.081, P = 3.0 × 10⁻⁴; 83 against 221). *RBM27* is not in the RNAi data. Among the other passing pairs that RNAi covered and published main text does not state, RNAi agreed for FUBP1, CFL1, TRA2B, UPF3B, and IREB2 (P = 3.9 × 10⁻¹⁴, 0.012, 0.043, 0.026, and 0.039) and was null for EPC2, ASF1B, VPS26A, and DYNC1LI2 (P = 0.10, 0.14, 0.87, and 0.56). RBBP7 after loss of *HDAC1*, the neighbor of *RBBP4*, agreed as well (P = 6.5 × 10⁻⁵) (Fig. 1E). Of the 9 published passing pairs that RNAi covered, 7 agreed, for instance PPP2CA (−0.197) and VPS4A after *VPS4B* loss (−0.151). The other 2, VPS4B after *VPS4A* loss (−0.085, P = 0.052) and SLC25A28 after *SLC25A37* loss (+0.024, P = 0.19), did not. The two deep-deletion controls stayed null (PRMT5 +0.034, P = 0.11; PELO −0.010, P = 0.60).",
+      "limitations": "The check is exploratory and was run once. It used unadjusted RNAi scores, and all of its lines were also screened by CRISPR, so it adds a second technology but no new cell lines.",
+      "data": "DEMETER2 combined RNAi gene dependency scores (figshare 6025238, version 6)",
+      "method": "Lines kept their one-copy-loss or diploid group from the CRISPR analysis and were matched to DEMETER2 by cell line name. Groups were compared by two-sided Welch tests, and a pair agreed when its change was negative with P below 0.05."
+    },
+    {
+      "heading": "Partner mRNA falls in proportion to the copies lost, but co-deleted neighbors could explain part of the effect.",
+      "body": "In one-copy-loss lines, *CRKL* mRNA was 56.9% of its level in diploid lines (57.9% expected from copy number), *RBBP4* 55.9% (63.5% expected), *RBM26* 58.6% (56.6%), and *CUL4A* 58.0% (55.4%). Across 1,653 expressed genes on 8 commonly lost arms, the median was 61.1%, compared with 60.6% expected (Fig. 2C), so the cells do not make up the lost copy at the RNA level. Which lost gene matters is less certain. *HDAC1* lies near *RBBP4* on 1p, and its pair with RBBP7 also passes (−0.144), although *RBBP4* mRNA tracks RBBP7 dependency more closely than *HDAC1* mRNA does (0.33 against 0.17). On 13q, *CUL4A*, *UPF3A*, and *RBM26* are lost together, and dependency on UPF3B, the paralog of *UPF3A*, also rises (−0.058). As a group, passing pairs had stronger mRNA–dependency correlations than failing ones (median 0.29 against 0.20) and more one-copy-loss lines (median 163 against 92).",
+      "limitations": "Correlation with partner mRNA favors the named partners but cannot exclude their neighbors. Cell lines whose breakpoints separate them, or engineered cells, are needed to tell them apart. Copy number and mRNA are bulk measurements of each line.",
+      "data": "DepMap Public 24Q4 expression (log2 of TPM + 1) and copy number",
+      "method": "mRNA left is the mean TPM of one-copy-loss lines divided by that of diploid lines; the expectation is the ratio of their mean relative copy numbers. Genes needed a median log2(TPM + 1) of at least 1 and at least 15 one-copy-loss and 50 diploid lines."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Neighboring genes lost on the same arm could cause the dependencies instead of the named partners.",
+      "body": "*HDAC1* lies next to *RBBP4* on 1p, and its pair with RBBP7 passes just as strongly (−0.144). On 13q, *CUL4A*, *UPF3A*, and *RBM26* are lost together, and dependency on UPF3B, the paralog of *UPF3A*, rises too. Partner mRNA tracks dependency somewhat better than neighbor mRNA, but that does not separate genes that are almost always lost as a unit. The dependencies could be real even if the named partner pairings, on which a drug strategy would rely, are wrong for one or more of the four."
+    },
+    {
+      "heading": "The four shifts are small, smaller than most published cases, and may not give a usable therapeutic window.",
+      "body": "The changes run from −0.085 to −0.148 Chronos units, smaller than in 8 of the 10 published pairs that pass (−0.180 to −0.423) and close to the other two (−0.096 and −0.079). One-copy loss leaves a median 61.1% of a gene's mRNA, which may be enough for the lost paralog to keep working. Tumor cells with one-copy loss still keep a working copy of the partner, so a drug against CRK, RBBP7, CUL4B, or RBM27 would have to rely on a modest difference to hit tumor cells harder than normal cells. No such drugs exist yet, and the dependencies have been seen only in cell lines."
+    },
+    {
+      "heading": "The count of passing pairs depends on the test chosen, and the mRNA support is partly built into how pairs were picked.",
+      "body": "A different test passes 31 pairs and a correction within the reference set passes 60, so the count of 25 depends on the rule. The reference pairs were chosen because partner mRNA tracked dependency, so the same correlation cannot count as independent support. Only 3 of 218 reference pairs had support from deep deletions, and none passed. One-copy calls mix true losses with subclonal and polyploid ones. The RNAi check is exploratory, used unadjusted scores, and drew only on lines already screened by CRISPR."
+    },
+    {
+      "heading": "X-chromosome dosage could still bias the two pairs whose paralogs lie on the X chromosome.",
+      "body": "*RBBP7* and *CUL4B* lie on the X chromosome, so lines from female and male donors differ in their active copies of both, and cancer lines often lose or reactivate an X. Adding recorded sex to the model left the RBBP7 and CUL4B shifts at −0.143 and −0.085. Recorded sex does not capture loss or reactivation of an X within a line, so the two results could still partly reflect X dosage rather than the lost partner. Agreement in RNAi screens rules out a CRISPR artifact but not this confounder."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check combinatorial screens, sex, and breakpoints",
+        "plan": "Look up the four pairs in published combinatorial paralog screens [12], and test RBBP7 and CUL4B against X copy number and *XIST* expression within each sex. Use cell lines whose breakpoints separate *RBBP4* from *HDAC1*, and *CUL4A* from *UPF3A* and *RBM26*, to ask which deleted gene tracks each dependency.",
+        "outcomes": "Pairs that are synthetic lethal in combinatorial screens, keep their shift within each X state, and follow the named partner across breakpoints would be worth engineering. Mixed results would narrow the list. Dependencies that follow *HDAC1* or *UPF3A*, or vanish once X state is modeled, would move the claim away from the named partners."
+      },
+      {
+        "title": "Engineer one-copy loss in diploid cells",
+        "plan": "Make heterozygous knockouts of *CRKL*, *RBBP4*, *CUL4A*, and *RBM26* in a near-diploid human cell line such as RPE1, with *HDAC1* and *UPF3A* heterozygotes as co-deletion controls. Run competitive growth assays with guides against CRK, RBBP7, CUL4B, and RBM27, and confirm partner protein levels in each clone.",
+        "outcomes": "If guides against the paralog deplete heterozygotes clearly faster than the parental line for at least two pairs, but not the matching co-deletion controls, that would show that one copy of the partner drives the dependency. An effect in one pair would keep only that pair. No effect in any of the four, or the same effect in the co-deletion controls, would place the dependency elsewhere."
+      },
+      {
+        "title": "Deplete the paralogs in tumors",
+        "plan": "Delete one copy of the whole arm (22q, 1p, or 13q) in near-diploid cells. In xenografts of cancer lines with and without the natural arm loss, deplete each confirmed paralog with an inducible degron or knockdown. Compare tumor growth with lines of the same lineage, and test whether partner mRNA in the tumors predicts the size of the effect.",
+        "outcomes": "Slower growth after paralog depletion, larger in tumors with the arm loss, would define a population that a routine copy-number test could select for future drugs. Effects in culture but not in tumors would suggest the modest shifts are too small in vivo. No difference would leave these pairs as associations in screens."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why do most paralog pairs miss the threshold after one-copy loss?",
+      "a": "Most do not miss it by much: 149 of the 193 pairs that failed leaned the same way, with a median change of −0.025. Passing pairs had stronger links between partner mRNA and dependency and more lines with one-copy loss, so both statistical power and the size of the dosage effect matter. One-copy loss leaves a median 61.1% of a gene's mRNA, which may be enough for many paralogs to keep working."
+    },
+    {
+      "q": "Could sex confound the RBBP7 and CUL4B results?",
+      "a": "Both genes lie on the X chromosome, so lines from female and male donors differ in their active copies. Adding recorded sex to the model left the shifts at −0.143 and −0.085, so sex as recorded does not explain them. X loss or reactivation within lines could, and testing the pairs against X copy number and *XIST* expression would address that possibility. Agreement in RNAi screens argues against an artifact of CRISPR but not against an effect of sex."
+    }
+  ],
+  "prior_art": "Paralog dependency after one-copy loss of a chromosome arm is published for MAGOHB after 1p loss [1] and for VPS4A and VPS4B after 18q and 16q loss [2]. Bei and colleagues analyzed it across arms, naming PPP2CA after 8p loss, FBXW11 after 10q loss, and TUBB4B after 6p loss in their main text and figures and noting that only a subset of paralog pairs gives rise to it [3]. NDE1 after 17p loss [4] and SLC25A28 after 8p loss [7] are published as well, and an earlier analysis linked paralog copy number to synthetic lethality across cell lines [8]. For RBBP4 and RBBP7 the reverse direction is known, since RBBP7 expression predicts RNAi dependency on RBBP4 [9]. TRA2A dependency after partial loss of *TRA2B* is also known [10], and RBM26 and RBM27 are a known synthetic-lethal pair when both are depleted [11]. We know of no published main text stating that one-copy loss of *CRKL*, *RBBP4*, *CUL4A*, or *RBM26* makes cells depend on CRK, RBBP7, CUL4B, or RBM27, although the underlying values are public in DepMap. We add these four arm-loss instances and their place in the census of 218 reference pairs.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "CRISPR gene effect (Chronos), protein-coding expression, gene-level relative copy number, somatic mutations, genomic signatures, and model annotations for 1,103 cell lines with all three measurements.",
+      "links": [
+        {
+          "label": "figshare+ 27993248",
+          "url": "https://plus.figshare.com/articles/dataset/DepMap_24Q4_Public/27993248"
+        }
+      ]
+    },
+    {
+      "name": "DEMETER2 RNAi dependency scores",
+      "detail": "Combined gene dependency scores from three RNAi screening projects (version 6).",
+      "links": [
+        {
+          "label": "figshare 6025238",
+          "url": "https://figshare.com/articles/dataset/DEMETER2_data/6025238"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl BioMart human paralogs",
+      "detail": "Paralog pairs with percent identities, retrieved December 22, 2026, used to build the pair catalog.",
+      "links": [
+        {
+          "label": "ensembl.org/biomart",
+          "url": "https://www.ensembl.org/biomart/martview"
+        }
+      ]
+    },
+    {
+      "name": "HGNC complete set",
+      "detail": "Chromosome bands for arm assignment, Entrez identifiers, and gene groups, retrieved December 22, 2026.",
+      "links": [
+        {
+          "label": "genenames.org",
+          "url": "https://www.genenames.org/download/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Viswanathan et al. 2018, Nature Genetics. “Genome-scale analysis identifies paralog lethality as a vulnerability of chromosome 1p loss in cancer.”",
+      "url": "https://doi.org/10.1038/s41588-018-0155-3"
+    },
+    {
+      "n": 2,
+      "text": "Neggers et al. 2020, Cell Reports. “Synthetic lethal interaction between the ESCRT paralog enzymes VPS4A and VPS4B in cancers harboring loss of chromosome 18q or 16q.”",
+      "url": "https://doi.org/10.1016/j.celrep.2020.108493"
+    },
+    {
+      "n": 3,
+      "text": "Bei et al. 2026, bioRxiv. “Systematic analysis of genetic vulnerabilities caused by chromosome loss events in cancer.”",
+      "url": "https://doi.org/10.64898/2026.10.26.762060"
+    },
+    {
+      "n": 4,
+      "text": "Teddy et al. 2026, bioRxiv. “Chromosomal instability and chromosome 17p loss drive convergent NDE1 synthetic lethality in metastatic cancer cells.”",
+      "url": "https://doi.org/10.64898/2026.02.10.704921"
+    },
+    {
+      "n": 5,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 6,
+      "text": "McFarland et al. 2018, Nature Communications. “Improved estimation of cancer dependencies from large-scale RNAi screens using model-based normalization and data integration.”",
+      "url": "https://doi.org/10.1038/s41467-018-06916-5"
+    },
+    {
+      "n": 7,
+      "text": "Krieg et al. 2024, Genome Medicine. “Mitoferrin2 is a synthetic lethal target for chromosome 8p deleted cancers.”",
+      "url": "https://doi.org/10.1186/s13073-024-01357-w"
+    },
+    {
+      "n": 8,
+      "text": "De Kegel and Ryan 2019, PLOS Genetics. “Paralog buffering contributes to the variable essentiality of genes in cancer cell lines.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1008466"
+    },
+    {
+      "n": 9,
+      "text": "Krill-Burger et al. 2023, Genome Biology. “Partial gene suppression improves identification of cancer vulnerabilities when CRISPR-Cas9 knockout is pan-lethal.”",
+      "url": "https://doi.org/10.1186/s13059-023-03020-w"
+    },
+    {
+      "n": 10,
+      "text": "Lee et al. 2025, PLOS Genetics. “Incomplete paralog compensation generates selective dependency on TRA2A in cancer.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1011685"
+    },
+    {
+      "n": 11,
+      "text": "Xin and Zhang 2023, Frontiers in Oncology. “Paralog-based synthetic lethality: rationales and applications.”",
+      "url": "https://doi.org/10.3389/fonc.2023.1168143"
+    },
+    {
+      "n": 12,
+      "text": "Harle et al. 2025, Genome Biology. “A compendium of synthetic lethal gene pairs defined by extensive combinatorial pan-cancer CRISPR screening.”",
+      "url": "https://doi.org/10.1186/s13059-025-03737-w"
+    }
+  ],
+  "sketch": "sketches/arm-loss-paralogs.svg"
+}

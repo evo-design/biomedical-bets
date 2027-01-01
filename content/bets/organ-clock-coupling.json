@@ -1,0 +1,158 @@
+{
+ "slug": "organ-clock-coupling",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Aging",
+ "modality": "Biomarkers",
+ "topics": [
+  "Aging clocks",
+  "Multi-organ aging",
+  "Gene expression"
+ ],
+ "title": "Within GTEx donors, transcriptomic age gaps of different organs may be weakly coupled beyond cell composition",
+ "short": "Coupled organ age gaps",
+ "card": "Within one person, organs whose expression looks older than expected may look older together, weakly but beyond shared cells. A small part of organ aging may thus act on the whole body.",
+ "significance": "Within one person, organs whose gene expression looks older than the person's age may tend to look older together, though weakly, even after accounting for the cells all organs share and for how the person died. In 948 tissue donors, the age gaps of 44 tissues correlated across organs by about 0.1 on average, and the link held after adjusting for immune, vascular, and connective-tissue cells, death circumstances, and sample processing. This would matter because it suggests that a small part of what makes organs look old acts on the whole body and is not explained by the immune and vascular cells every organ contains or by the stress of dying. Most of each organ's deviation is still its own, so one organ's age says little about another's.",
+ "summary": "We propose that within a person, the transcriptomic age gaps of different organs may be weakly coupled, beyond what shared cell types, death circumstances, and sample processing explain. An organ's age gap is how much older or younger its gene expression looks than the donor's actual age. In GTEx donors [1], ORANGE, a machine-learning model of tissue ages, found that the age gaps of a subject's tissues correlated weakly, with an average pairwise Pearson correlation of 0.21 among 531 subjects with more than five tissues sampled, without adjustment for cell composition [2]. Within-person coupling has also been reported for organ ages estimated from plasma proteins (mean pairwise r 0.29) [3], for histology-based tissue ages in GTEx [4, 5], and for imaging and physiological measures of organ systems [6]. No one has shown how much of the transcriptomic coupling remains once shared cells are taken out. Every organ contains blood, immune cells, vessels, and fibroblasts, whose amounts change with age and with the circumstances of death. These shared cells could make organ clocks agree even if the organs themselves did not age together.\n\nWe fitted a separate ridge-regression clock for each of 44 GTEx tissues with at least 150 donors (948 donors in all). Genes were adjusted for sex, the Hardy death-circumstance scale, ischemic and fixative times, RNA quality, autolysis, sequencing metrics, collection center, and batch. Each donor's age gap was the out-of-fold prediction, corrected for age bracket and the same covariates. Across 632 pairs of tissues from different organs, age gaps correlated with a mean r of +0.115 (median +0.120; positive in 88.4% of pairs), about 8.7 times the mean of +0.013 that 10-year age brackets alone would produce (Fig. 1B). Adding marker-based scores for seven compartments (myeloid, T and NK, B and plasma, neutrophil, endothelial, smooth muscle and pericyte, and fibroblast) left a mean of +0.105, 91% of the original (Fig. 1C). Coupling was similar in donors who died quickly (+0.122) or slowly (+0.124), in ventilator cases (+0.123), and among donors whose two samples went through different expression and RNA-isolation batches (+0.114) (Fig. 1E).\n\nThe coupling is weak, so most of each organ's age gap is its own, and the coupling is not clearly specific to aging. Clocks built from 250 random expressed genes coupled at 45% of the strength of the full clocks (+0.052). Clocks built from 250 organ-enriched genes only weakly correlated with compartment scores did only modestly better (+0.066), and they also predicted age more accurately (Fig. 1D). A donor-level state such as body size, chronic disease, medication, or inherited differences in expression could produce part of the signal. The donors were also deceased, with ages known only to the decade. These data could not test whether the coupling strengthens with age. Adding donor health and lifestyle variables in GTEx, and repeating the analysis in living people sampled in several tissues with exact ages, would be the most direct tests.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-panel figure: a schematic of three organs from the same donors, each with its own clock and age gap, and a scatter of two organs' age gaps; a histogram of 632 cross-organ correlations centered near 0.115 beside a narrow histogram of binning floors near zero; a scatter of pair correlations before and after compartment adjustment, close to the diagonal; bars of mean coupling for four clock models with their floors and clock accuracy; and bars of mean coupling in donor subsets by death circumstance and batch, all near 0.11 to 0.12.",
+   "caption": "Transcriptomic age gaps of different organs correlate weakly within GTEx donors, well above the binning floor, and the correlation survives compartment, death-circumstance, and batch adjustment. (A) Design, with a schematic scatter. For each of 44 tissues, a clock is fitted by 5-fold cross-validation, and the out-of-fold prediction, residualized on age bracket and covariates, is the age gap; tissues from different organs are compared by the Pearson r of their age gaps over shared donors. (B) Pair correlations for model T (technical covariates; 632 pairs) and each pair's decade-binning floor, the correlation that 10-year age brackets alone would induce; dashed line, mean. (C) Pair correlations for model T against model TC, which adds seven compartment scores; dashed line, identity. (D) Mean pair correlation and mean floor for models T and TC and for clocks restricted to 250 organ-enriched genes only weakly correlated with compartment scores (|r| < 0.3) or to 250 random expressed genes, with each model's median clock accuracy (Pearson r of out-of-fold prediction with age bracket). (E) Mean pair correlation for models T and TC in all donors (all 632 pairs) and in donors with fast deaths (Hardy 1-2), slow deaths (Hardy 3-4), or ventilator cases (Hardy 0), and in donors whose two samples differ in both expression and RNA-isolation batch; black ticks, model T in all donors over the same pairs as each subset; pairs with at least 40 donors in the subset.",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Age gaps of different organs from the same donor correlate weakly but consistently, far above what 10-year age brackets alone produce.",
+   "body": "The 44 tissues came from 25 organs and had 152 to 803 donors each, and the 632 cross-organ pairs shared 80 to 645 donors (median 167). Clock accuracy varied widely, with a median Pearson r of 0.38 between prediction and age bracket (range 0.04 to 0.69). Age gaps correlated with a mean r of +0.115 and a median of +0.120, and 88.4% of pairs were positive. Because donors' ages are known only to the decade, part of any correlation could come from the brackets themselves. The analytical floor for this effect averaged +0.013, and 86.4% of pairs exceeded their own floor (Wilcoxon signed-rank p = 4 × 10⁻⁸⁰ for r minus floor). The strongest pair was spleen and whole blood (r 0.50), two organs that share immune cells.",
+   "limitations": "Pairs reuse the same donors and tissues, so they are not independent, and the signed-rank p overstates the precision. Pairs also count equally, so the 12 brain regions take part in 194 of the 632 pairs. These pairs couple less (+0.091 against +0.125), and averaging within each of the 254 organ pairs first gives +0.124. Clocks of modest accuracy dilute correlations, so the mean r describes these clocks, and better clocks could give higher values.",
+   "data": "GTEx v8 gene TPM, sample attributes, and subject phenotypes (sex, 10-year age bracket, Hardy scale).",
+   "method": "Tissues are GTEx tissue types with at least 150 donors (cultured cells excluded), one sample per donor (highest RIN). Genes enter only if their TPM is at least 0.5 in at least 5% of all 17,382 GTEx RNA-seq samples, so genes expressed in only one or a few tissue types can be lost. For each tissue, genes with mean log2(TPM + 1) of at least 1 are adjusted for covariates inside each of 5 cross-validation folds, the 5,000 most variable are standardized, and ridge regression predicts the age-bracket midpoint (missing covariate values are set to the tissue median). Floor = slope₁ × slope₂ × (100/12) / (SD₁ × SD₂), where slope is the regression of prediction on bracket midpoint and SD is that of the age gap."
+  },
+  {
+   "heading": "Adjusting for seven cell compartments keeps 91% of the average coupling, although individual pairs shift in both directions.",
+   "body": "Adding scores for myeloid, T and NK, B and plasma, neutrophil, endothelial, smooth muscle and pericyte, and fibroblast content as covariates of both the genes and the age gaps lowered the mean pair correlation from +0.115 to +0.105 (median +0.116; positive in 86.2% of pairs), compared with a floor of +0.009 (Fig. 1C). The adjusted clocks remained informative (median clock r 0.33). Individual pairs moved in both directions, so pair-level values before and after adjustment correlated only at r 0.65 across pairs. The spleen and whole blood pair, two organs dominated by immune cells, fell from 0.50 to 0.35.",
+   "limitations": "Marker scores are proxies for cell abundance, and states such as immune activation or fibrosis are not captured by abundance. A compartment absent from the panel, such as adipocytes or a tissue's resident immune subtypes, could still contribute.",
+   "data": "GTEx v8 gene TPM and sample attributes.",
+   "method": "Each compartment score is the mean of per-gene z-scores of 6 to 11 marker genes within a tissue, then standardized; markers include *CD68*, *C1QA*, and *CD163* (myeloid), *CD3E* and *NKG7* (T and NK), *CD79A* and *MZB1* (B and plasma), *FCGR3B* and *CSF3R* (neutrophil), *PECAM1* and *VWF* (endothelial), *ACTA2* and *RGS5* (smooth muscle and pericyte), and *DCN* and *COL1A2* (fibroblast). The seven scores join the technical covariates in model TC."
+  },
+  {
+   "heading": "The coupling is about the same in donors who died quickly, slowly, or on a ventilator, and in donors whose samples went through different batches.",
+   "body": "Death circumstances could give all of a donor's organs a shared stress or hypoxia signature. The age gaps already adjust for the Hardy scale, and the coupling was also similar within each kind of death. Across 426 pairs with enough fast-death donors (Hardy 1-2), the mean r was +0.122, compared with +0.117 for all donors in the same pairs. Across 197 pairs of slow-death donors (Hardy 3-4) it was +0.124 (against +0.131), and across 417 pairs of ventilator cases (Hardy 0) +0.123 (against +0.124) (Fig. 1E). Shared processing could also make two samples from one donor agree. Pooled over all pairs, the two samples of a shared donor went through different expression and RNA-isolation batches in 74% of cases. In pairs restricted to these donors, the mean r was +0.114, compared with +0.115 for all donors.",
+   "limitations": "The subsets reuse clocks fitted on all donors and are smaller, so they test which donors carry the coupling more than they replicate it. No brain pair enters the ventilator subset, since none has 40 ventilator donors. Agonal differences within a Hardy category remain possible.",
+   "data": "GTEx v8 sample attributes (expression batch, nucleic acid isolation batch) and subject phenotypes (Hardy scale).",
+   "method": "The age gaps from the full models are correlated within each subset for pairs with at least 40 subset donors. A donor counts as different-batch for a pair if the two samples differ in both expression batch and nucleic acid isolation batch."
+  },
+  {
+   "heading": "Clocks built from organ-enriched genes couple more than random-gene clocks, but only modestly, and random-gene clocks still couple.",
+   "body": "If the coupling reflected each organ's own tissue aging, clocks built from genes specific to that organ should couple more than clocks built from arbitrary genes. With 250 genes each, organ-enriched clocks gave a mean pair correlation of +0.066, compared with +0.052 for random-gene clocks (paired t-test p = 2 × 10⁻⁴; Wilcoxon p = 4 × 10⁻⁴), both well above their floors (+0.008 and +0.004) (Fig. 1D). Measured as each clock's excess over its own floor, the difference was smaller, +0.058 against +0.048 (paired t-test p = 0.007; Wilcoxon p = 0.01). The organ-enriched clocks were also more accurate (median clock r 0.32 against 0.23).",
+   "limitations": "The two clock types were not matched for accuracy, and more accurate clocks would be expected to couple more, so this comparison cannot show that organ-specific aging carries the coupling. Random-gene clocks couple at 45% of the full-clock strength, which points to a shared donor-level component.",
+   "data": "GTEx v8 gene TPM.",
+   "method": "Organ-enriched genes: expressed genes ranked by the tissue's median log2(TPM + 1) minus the median over tissues of other organs, excluding compartment markers and genes correlated with any compartment score at |r| of 0.3 or more in that tissue; the top 250 are used. Random genes: 250 expressed genes drawn with a fixed seed. Both use the technical covariates."
+  }
+ ],
+ "against": [
+  {
+   "heading": "Part of the coupling may come from a donor-level state that has little to do with aging",
+   "body": "Random-gene clocks coupled at 45% of the strength of full clocks, so any feature that shifts expression in all of a donor's organs, and correlates with age within a decade bracket, could create coupling. Body mass, smoking, diabetes, medications, chronic illness, and inherited differences in gene expression are candidates, and none were included here, because they are in the controlled-access GTEx files. If such factors explain the coupling, it would still describe shared physiology but would make a weaker case for a body-wide aging process."
+  },
+  {
+   "heading": "That organ age gaps co-vary within people has been reported before, including in the same GTEx transcriptomes",
+   "body": "ORANGE reported an average pairwise correlation of 0.21 between tissue age gaps of GTEx subjects [2], plasma proteomic organ ages correlate within people (mean pairwise r 0.29) [3], and histology clocks in GTEx find coordinated aging across a donor's tissues [4, 5]. Our contribution is narrower. It is the size of the transcriptomic coupling after compartment, death-circumstance, and batch adjustment, measured against the floor that decade-binned ages imply."
+  },
+  {
+   "heading": "Postmortem tissue and ages known only to the decade limit what the clocks can resolve",
+   "body": "The clocks predict a bracket midpoint, so a donor's true age within the bracket adds noise and the clocks reach a median accuracy of only r 0.38. The floor assumes ages spread evenly within each bracket. This overstates the spread in the top bracket, which is labeled 70-79 although GTEx donors were at most 70 years old [4], so the floor errs high there. All donors were deceased, many after illness, and postmortem changes in expression may differ by organ in ways the covariates miss. A cohort of living people sampled in several tissues, with exact ages, would avoid all three issues."
+  },
+  {
+   "heading": "Whether the coupling grows stronger with age could not be tested in these donors",
+   "body": "A shared aging process might be expected to couple organs more strongly late in life, but this analysis does not test it. GTEx donors were 21 to 70 years old [4], with ages released in decade brackets, which leaves little room to test a change with age. Profiles of several organs from people or animals across a wide range of exact ages, collected within one study, would allow that test."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Add donor health and lifestyle variables in GTEx",
+    "plan": "Using the controlled-access GTEx phenotypes and genotypes, add body mass index, smoking, diabetes, medical history, and medications as donor covariates, and genetically predicted expression as a gene-level covariate, then recompute the coupling with the same clocks, floors, and compartment scores.",
+    "outcomes": "Coupling that stays near +0.1 would point to a shared component beyond these donor traits. A drop toward the floor would mean the coupling mostly reflects donor health or genetics. A partial drop would apportion it between the two."
+   },
+   {
+    "title": "Repeat in living people with exact ages",
+    "plan": "In a cohort with RNA sequencing of several tissues from the same living volunteers, such as fat, skin, and blood in twin cohorts, fit within-tissue clocks on exact ages with cell-composition covariates and measure cross-tissue correlation of age gaps.",
+    "outcomes": "A correlation near or above the GTEx value would show that the coupling is not a postmortem effect, and a higher value would suggest decade brackets diluted it in GTEx. A correlation near zero would point to death-related or postmortem processes."
+   },
+   {
+    "title": "Separate inherited from shared environmental coupling",
+    "plan": "In twin cohorts, compare cross-tissue, cross-twin correlations of age gaps in identical and fraternal pairs, and test whether the coupled component predicts later health outcomes in longitudinal follow-up.",
+    "outcomes": "Higher cross-twin coupling in identical twins would indicate an inherited component, and equal coupling in both twin types would favor shared environment. Prediction of outcomes beyond each tissue's own age gap would indicate that the shared component matters for health."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Which organ pairs are most coupled?",
+   "a": "The strongest pair was spleen and whole blood (r 0.50 before and 0.35 after compartment adjustment), two immune organs. Pair-level values are noisy, because each pair shares a few hundred donors at most and the clocks are of modest accuracy, so rankings of individual pairs should be read with caution. A pair-by-pair analysis with confidence intervals and correction for multiple testing would show whether particular organ axes stand out."
+  },
+  {
+   "q": "Would multi-organ clocks from blood capture the same thing?",
+   "a": "Not necessarily. Plasma proteomic organ ages are all measured in one blood sample [3], so part of their correlation can come from shared blood factors, whereas the clocks here are measured in each organ's own tissue. Comparing the two in the same people would show whether the shared component seen in tissue is visible in blood."
+  }
+ ],
+ "prior_art": "ORANGE modeled tissue ages from GTEx transcriptomes and reported an average pairwise correlation of 0.21 between the age gaps of a subject's tissues, without adjustment for cell composition [2]. Within-person coupling of organ ages has also been described for plasma proteomic clocks [3], histology clocks in GTEx [4, 5], and imaging and physiological measures of organ systems [6]. We add the size of the transcriptomic coupling after technical, compartment, death-circumstance, and batch adjustment, measured against the analytical floor implied by decade-binned ages, and the comparison with organ-enriched and random-gene clocks.",
+ "data": [
+  {
+   "name": "GTEx v8 gene expression (GTEx Analysis 2017-06-05, RNA-SeQC 1.1.9)",
+   "detail": "Gene TPM for 17,382 RNA-seq samples of the analysis freeze, with the sample attributes file (tissue, RIN, ischemic time, batches, collection center, and sequencing metrics).",
+   "links": [
+    {
+     "label": "GTEx downloads",
+     "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+    }
+   ]
+  },
+  {
+   "name": "GTEx v8 subject phenotypes (open access)",
+   "detail": "Sex, 10-year age bracket, and Hardy death-circumstance scale for each donor.",
+   "links": [
+    {
+     "label": "GTEx downloads",
+     "url": "https://gtexportal.org/home/downloads/adult-gtex/metadata"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+   "url": "https://doi.org/10.1126/science.aaz1776"
+  },
+  {
+   "n": 2,
+   "text": "Jalal et al. 2026, Briefings in Bioinformatics. “ORANGE: a machine learning approach for modeling tissue-specific aging from transcriptomic data.”",
+   "url": "https://doi.org/10.1093/bib/bbag093"
+  },
+  {
+   "n": 3,
+   "text": "Oh et al. 2023, Nature. “Organ aging signatures in the plasma proteome track health and disease.”",
+   "url": "https://doi.org/10.1038/s41586-023-06802-1"
+  },
+  {
+   "n": 4,
+   "text": "Yadav et al. 2026, Nature Aging. “Mapping structural aging across human tissues reveals tissue-specific trajectories and coordinated deterioration.”",
+   "url": "https://doi.org/10.1038/s43587-026-01200-4"
+  },
+  {
+   "n": 5,
+   "text": "Abila et al. 2026, Nature Medicine. “Histological aging signatures for monitoring tissue-specific aging and disease.”",
+   "url": "https://doi.org/10.1038/s41591-026-04566-5"
+  },
+  {
+   "n": 6,
+   "text": "Tian et al. 2023, Nature Medicine. “Heterogeneous aging across multiple organ systems and prediction of chronic disease and mortality.”",
+   "url": "https://doi.org/10.1038/s41591-023-02296-6"
+  }
+ ],
+ "sketch": "sketches/organ-clock-coupling.svg"
+}

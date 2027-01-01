@@ -1,0 +1,22 @@
+number	field	source	note
+0.1	evidence[0].method	parameter	RNA filter for components: TPM above 0.1
+60	evidence[0].method; evidence[2].method	parameter	share of tumors or lines above the RNA expression filter
+70	evidence[0].method; evidence[3].method	parameter	protein completeness filter for components and protein scans
+30	evidence[3].method	parameter	minimum complete cases per protein in scans
+20	evidence[1].method	parameter	minimum transcripts per arm
+1.1	evidence[2].method	parameter	DepMap RNA filter log2(1.1)
+1	evidence[2].method; terms.levels[2].outcomes	parameter	log2(TPM + 1) pseudocount; top 1% threshold
+2	evidence[2].method; data	parameter	log base 2
+24	evidence[2].data; data	identifier	DepMap release 24Q4
+4	evidence[2].data; data	identifier	DepMap release 24Q4
+401	evidence[3].method	parameter	random seed of the null draw
+50	evidence[0].body	parameter	top-50 window for counting 6q transcripts
+100	evidence[0].body	parameter	top-100 window for counting 6q transcripts
+10	evidence[0].body; figures[0].caption	parameter	top-ten window
+8	summary; evidence[3].body	parameter	null criterion: at least 8 of 10 on one arm
+40	figures[0].caption	parameter	the 40 arms other than 6q (41 arms in all)
+3	prior_art	identifier	chromosome 3 arms 3p and 3q
+14	summary; significance	identifier	chromosome 14 (location of DDX24)
+6	summary; title	identifier	chromosome 6 (arm 6q)
+53	significance; card	identifier	p53 gene name
+25	figures[1].caption	parameter	minimum complete cases for a partial correlation (coabund.pcor min_n)

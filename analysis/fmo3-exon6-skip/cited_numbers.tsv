@@ -1,0 +1,14 @@
+number	field	source	note
+50	evidence[3].body	[11]	Nagy and Maquat 1998: stops more than about 50-55 nt upstream of the last exon-exon junction elicit nonsense-mediated decay
+55	evidence[3].body	[11]	same rule
+95	evidence[0].body	parameter	95% bootstrap interval
+3	summary; prior_art; evidence	identifier	FMO3 exon number (exon 3 skipping, earlier reports [5][6]); also "at least 3 samples"
+5	summary; figures; evidence	identifier	FMO3 exon number (exon 5); also the minimum of 5 local reads (numbers.json params.min_local)
+6	summary; figures; evidence	identifier	FMO3 exon number (exon 6)
+7	summary; figures; evidence	identifier	FMO3 exon number (exon 7)
+10	terms.levels[0].outcomes; figures[1].caption; evidence[4]	parameter	10% lung threshold for the long-read test; at least 10 local reads (params.min_age); 10-year age brackets
+2	terms.levels[0].outcomes	parameter	2% liver threshold for the long-read test
+30	figures[0].caption; evidence[1]; evidence[4]	parameter	at least 30 informative samples per tissue
+20	evidence[1].body	parameter	median skip fraction of 20% or more (numbers.json tissues_min30_above20 uses this cutoff)
+2000	evidence[0].method	parameter	bootstrap resamples (params.nboot)
+50	evidence[3].body; evidence[3].data	GENCODE release 50 (UCSC knownGene track gencodeV50; Ensembl release 116 lookup of ENST00000977783: biotype nonsense_mediated_decay, source havana_tagene, chr1:171090888-171117817)	release number of the GENCODE annotation that includes the exon-6-skipped model

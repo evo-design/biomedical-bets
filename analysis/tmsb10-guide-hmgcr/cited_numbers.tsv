@@ -1,0 +1,29 @@
+number	field	source	note
+100	prior_art	[6]	more than 100 candidate seed off-targets in the K562 genome-wide screen (Hartman et al.)
+1	several	parameter	1 kb scan window either side of the TSS; 1% bottom-percentile threshold; 1 to 3 kb control
+2	evidence[1].body	parameter	2 kb calibration window
+3	summary	parameter	1 to 3 kb control window; at least 3 times the control rate in the decision rule
+10	several	parameter	minimum seed length (10 nt) in the promoter scan; 10 kb neighbour exclusion
+12	several	parameter	seed length threshold of the genome-wide test (12 nt or more)
+50	several	parameter	start of the window (+50 bp)
+300	several	parameter	end of the window (+300 bp)
+106	evidence[3].body	parameter	same-site window +106 to +110
+20	several	parameter	20-nt protospacer; 20 positions; minimum 20 cells per pair; bins with fewer than 20 pairs omitted
+0.5	evidence[2].method	parameter	pseudocount in log2((observed + 0.5)/(expected + 0.5))
+1,000	evidence[2].method	parameter	null draws
+60	evidence[2].method	parameter	random non-targeting pseudobulks per donor and condition used as the CD4 reference (01_remote_extract.py, 12_cd4.py)
+1,500	evidence[3].method	parameter	random non-targeting Jurkat cells used as the reference (01_remote_extract.py, 13_jurkat.py)
+500	evidence[3].method	parameter	null draws for Jurkat (13_jurkat.py)
+0.001	evidence[3].method	parameter	pseudocount for the K562 genome-wide statistic and Fisher p threshold of the decision rule
+0.1	evidence[4].method	parameter	minimum UMI per non-targeting cell for HCT116 genes
+2,000	evidence[4].method	parameter	most variable genes for profile similarity
+0.3	several	parameter	profile-similarity threshold (r 0.3 or more); win threshold (less than 0.3 log2)
+15	evidence[0]	parameter	size of the sterol gene set
+2.6	figures[1].caption	parameter	axis clip of Fig. 2A
+1.5	terms.win	parameter	win threshold (1.5 log2)
+109	several	identifier	number of HCT116 parquet files in the X-Atlas/Orion release
+26819743	evidence[2].data	identifier	figshare article
+20029387	evidence[3].data	identifier	figshare article
+18460279	evidence[2].data	identifier	Zenodo record
+264667	evidence[3].data	identifier	GEO accession GSE264667 (digits follow letters; listed for safety)
+5119439	evidence[0].data	identifier	Hugging Face revision hash prefix

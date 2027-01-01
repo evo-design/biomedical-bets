@@ -1,0 +1,304 @@
+{
+  "slug": "maia-egg-receptor",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "Fertilization",
+    "Oocytes",
+    "Species differences"
+  ],
+  "title": "MAIA (FCRL3) may not be an egg receptor for sperm, as human eggs show no RNA or protein and hamsters lack it",
+  "short": "MAIA and human eggs",
+  "card": "FCRL3 was absent or at background in 187 human egg transcriptomes and two proteomes, and hamster test eggs lack the gene. Studies of fertilization failure may do better to focus on JUNO.",
+  "significance": "MAIA (FCRL3) may not be a sperm receptor on human eggs. A 2022 study proposed that this immune-cell protein replaces JUNO as the human egg's receptor for the sperm protein IZUMO1, and databases now record it as an egg protein. Yet *FCRL3* RNA was at background in all 187 human eggs from four RNA sequencing studies, and two egg proteomes that detected JUNO found no FCRL3. Hamsters, whose eggs were used to show that an anti-MAIA antibody blocks human sperm fusion, have no *FCRL3* gene. This matters beyond MAIA, because a standard hamster egg test was taken as evidence for a human protein that hamsters lack. Database entries may need revising, and genetic studies of unexplained fertilization failure may do better to focus on JUNO.",
+  "summary": "We propose that MAIA, the protein encoded by *FCRL3*, may not be a sperm receptor on human eggs, because human eggs show no sign of making it and the hamster eggs used to test it lack the gene. In 2022, Vondrakova et al. proposed that MAIA, an Fc receptor-like protein of B cells and NK cells, supersedes JUNO as the egg's receptor for the sperm protein IZUMO1 during human fertilization [1]. JUNO had been shown to be the egg receptor for IZUMO1 and essential for fertilization in mice [2]. The evidence that eggs carry MAIA rested on one mouse monoclonal antibody, which stained human eggs and blocked human sperm from fusing with zona-free hamster eggs, and on a microarray study cited for *FCRL3* RNA in eggs [1][3]. A later study found no direct binding of MAIA to IZUMO1 and no fusion activity in a cell-based assay [4]. Yet a 2026 review describes MAIA as \"a protein expressed on the human oocyte surface\" [5], and UniProt, citing the 2022 study, lists it as expressed in unfertilized oocytes at the protein level (entry Q96P31, version 185, accessed December 29, 2026).\n\nIn four public single-egg RNA sequencing studies covering 187 eggs, from primordial follicles to mature metaphase II eggs [6][7][8][9], *FCRL3* never reached 1 FPKM, RPKM, or TPM and was above zero in only 9 eggs. JUNO (*IZUMO1R*) ranked at or above the 83rd percentile of genes in every study, and *CR2*, a B-cell receptor gene that eggs also make, reached 1 in 178 eggs (Fig. 1A). The microarray cited for egg *FCRL3* RNA [3] shows its two *FCRL3* probes no higher in egg pools than in reference RNA pools, while the egg gene *ZP2* is several hundred times higher (Fig. 1B). At the protein level, two single-egg proteomes that detected JUNO, CD9, and ZP2 found no FCRL3, no other FCRL protein, and no Fcγ receptor [10][11]. Cancer cell line proteomes, by contrast, quantified FCRL3 in 18 of 375 lines, so its peptides are detectable [12] (Fig. 1C). Granulosa and cumulus cells around the egg show no *FCRL3* RNA either [6][13], and the Human Protein Atlas finds none in its egg cells and no FCRL3 staining of ovarian follicles [14][15]. FCRL3 protein is present in fluid from small follicles, however, perhaps from plasma or immune cells, so eggs could carry some protein they did not make (Fig. 1C).\n\nThe hamster test cannot have measured egg FCRL3. Zona-free hamster eggs fuse with human sperm because hamster JUNO binds human IZUMO1 [16], and earlier work noted that mice lack the gene [1][4]. Neither Ensembl nor NCBI lists an *FCRL3* ortholog in any mouse-like rodent, including golden and Chinese hamsters, although guinea pigs, chinchillas, and squirrels have one (Fig. 2A). The hamster gene whose best BLAST match among human FCRL proteins is FCRL3 groups with mouse *Fcrl5* and human FCRL5 in a protein tree (Fig. 2B). Hamster eggs make JUNO but almost none of this gene or of the IgG Fc receptor genes that Ensembl annotates in hamster [17] (Fig. 2C). How the antibody blocked fusion is therefore unexplained. A control antibody against FcRL1 did not block [1], which argues against a generic antibody effect. The immunogen is only 45.1% identical to the hamster FCRL5 protein and 17.3% to Fcrl6, the one FCRL gene that hamster eggs express (Fig. 2D). If eggs do not make MAIA, JUNO remains the egg receptor to study in fertilization failure. A deeper proteome of mature human eggs, and staining with isotype-matched and Fc-blocking controls, would be the most direct tests of the claim.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure: per-egg expression of FCRL3, JUNO, and CR2 in four RNA sequencing studies, microarray signal of two FCRL3 probes and a ZP2 probe in egg and reference pools, and a dot matrix of JUNO, CD9, ZP2, and FCRL3 detection in egg, follicle, and follicular-fluid proteomes and in cancer cell lines.",
+      "caption": "Human eggs carry JUNO but no FCRL3 RNA or protein. (A) Expression in each egg of *FCRL3*, JUNO (*IZUMO1R*), and the B-cell receptor gene *CR2* in four single-egg RNA sequencing studies (FPKM for GSE107746, RPKM for GSE95477, and TPM for GSE155179 and GSE158802), plotted as value plus 0.01 on a log scale. The dashed line marks 1. GV, immature germinal-vesicle eggs; MII, mature metaphase II eggs. (B) Signal of the two *FCRL3* probes and the *ZP2* probe in the microarray cited for egg *FCRL3* RNA (GEO GDS3256), in three pools of mature eggs and three reference RNA pools. (C) Detection of JUNO, CD9, ZP2, and FCRL3 in published proteomes (filled, listed; open, not listed) of single mature eggs (2026), single GV and in vitro or in vivo matured eggs (2022), granulosa cells, follicular-fluid extracellular vesicles, and fluid from small antral follicles in two studies. The bottom row is the detection control, with FCRL3 quantified in 18 of 375 Cancer Cell Line Encyclopedia lines.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: a matrix of FCRL3 and FCRL5 orthologs in nine rodents, a maximum-likelihood tree of FCRL proteins placing the hamster genes with mouse Fcrl5, a bar chart of egg and Fc receptor-family gene expression in hamster eggs, and the identity of the antibody immunogen to human and hamster proteins.",
+      "caption": "Hamsters lack *FCRL3*, and their eggs barely express its closest relatives. (A) Ensembl orthologs of human *FCRL3* and *FCRL5* in nine rodents (filled, ortholog listed; open, none). Mouse-like rodents are the superfamily Muroidea. (B) Maximum-likelihood tree of FCRL proteins of human, mouse, guinea pig, thirteen-lined ground squirrel, and golden and Chinese hamsters (MAFFT, IQ-TREE LG+G4), rooted on human FCRL6 (not drawn). Numbers are ultrafast bootstrap support of 90 or more (1,000 replicates). The hamster proteins LOC101842634 and LOC100760293 (magenta) group with mouse Fcrl5. Scale bar, 0.2 substitutions per site. (C) Mean expression in four RNA sequencing libraries of GV eggs from control golden hamsters, in counts per million plotted as value plus 0.01 on a log scale, for the egg genes *Zp2*, *Zp3*, and *Izumo1r* (JUNO) and the Ensembl orthologs of human *FCGR2B*, *FCRL5* (LOC101842634, named *Fcrl5* in Ensembl), *FCGR3A* (*Fcgr4*), *FCRL1*, and *FCGRT*. (D) Identity of the antibody immunogen (FCRL3 residues 14 to 569) to human and hamster proteins over the whole immunogen (bars) and in the best-matching FCRL3 Ig domain (dots).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "*FCRL3* RNA stays at background in 187 human eggs from four studies, while JUNO and the immune receptor gene *CR2* are readily detected.",
+      "body": "We examined *FCRL3* in every egg of four public single-egg RNA sequencing studies [6][7][8][9]: 80 eggs from primordial to preovulatory follicles, 20 immature (GV) and mature (MII) eggs from younger and older women, 12 MII eggs, and 75 GV and MII eggs. *FCRL3* reached 1 FPKM, RPKM, or TPM in none of the 187 and was above zero in 9, with a highest value of 0.196 (Fig. 1A). In the five young MII eggs of one study, *FCRL3* averaged 0.002 RPKM and JUNO 14.98 RPKM. JUNO ranked at or above the 83rd percentile of genes by mean expression in every study. *CD9* reached 1 in 164 eggs and *CR2*, a B-cell complement receptor gene, in 178, so transcripts of immune-type receptors that eggs do make are detected. The Human Protein Atlas single-cell data give *FCRL3* 0.0 nCPM in egg cells and granulosa cells, compared with 55.0 in B cells and 52.6 in NK cells, while *IZUMO1R* is at 4.7 and *ZP2* at 23.7 in egg cells [14].",
+      "limitations": "RNA shows the egg at the time of collection, so it cannot exclude protein made earlier or taken up from the follicle, although the 80 eggs of one study span every follicle stage. Single-egg libraries miss some expressed genes. JUNO itself reached 1 in only 92 of the 187 eggs. In the 12 eggs of one study [8], three more than its paper analyzed, the egg gene *ZP2* is at most 0.08 TPM, so those counts may miss some egg transcripts. The other three studies detect *ZP2* in every egg.",
+      "data": "GEO GSE107746, GSE95477, GSE155179, and GSE158802; Human Protein Atlas v26 single cell type data.",
+      "method": "Values are those deposited (FPKM, back-transformed from log2(FPKM + 1); RPKM) or TPM computed from deposited counts with featureCounts gene lengths. A gene counts as expressed in an egg at 1 or more; percentiles rank each gene's mean in a study among all genes in that study's table."
+    },
+    {
+      "heading": "The microarray cited for egg *FCRL3* RNA shows no egg signal, and the follicle cells around the egg make none.",
+      "body": "Vondrakova et al. cited a 2006 microarray study of mature human eggs for *FCRL3* RNA in eggs [1][3]. In its GEO dataset (GDS3256), the two *FCRL3* probes gave signals of 77.5 to 163.7 in the three egg pools and 99.7 to 222.9 in the three reference RNA pools. The egg gene *ZP2* gave 5,934 to 6,949 in egg pools, compared with 7.6 to 15.0 in the reference (Fig. 1B). The *FCRL3* signal in eggs is close to that of the B-cell gene *CD19* in the same pools (62.7 to 82.5), consistent with background. Around the egg, *FCRL3* was zero in all 71 granulosa cell pools of the follicle-stage study [6] and below 1 TPM in all 23 cumulus cell samples (highest 0.074) and all 3 mural granulosa samples (highest 0.353) of two studies in recount3 [13]. The Human Protein Atlas gives 0.0 nCPM in granulosa cells [14], and its immunohistochemistry, at Enhanced reliability, found no FCRL3 in ovarian follicle cells, the category in which ZP2 and ZP3 stained High [15].",
+      "limitations": "Microarray signal near background cannot rule out low expression, and the reference pools are a mixture of tissues rather than a known negative. The cumulus and mural granulosa data come from two bulk studies.",
+      "data": "GEO GDS3256; GEO GSE107746 granulosa pools; recount3 SRP075354 and SRP021912 (GENCODE v26 genes); Human Protein Atlas v26 single cell type and normal tissue data.",
+      "method": "Microarray values are the GDS3256 signal values for the oocyte and control subsets. Cumulus and mural granulosa TPM were computed from recount3 gene coverage divided by union exon length and scaled per sample."
+    },
+    {
+      "heading": "Two single-egg proteomes that detect JUNO contain no FCRL3, although FCRL3 peptides are detectable in cell-line proteomes.",
+      "body": "A 2026 proteome of single mature eggs from rescue in vitro maturation lists 4,587 proteins, including JUNO with 6 peptides (above the median of 4), CD9 with 4, and ZP2 with 41 [10]. A 2022 proteome of 34 single GV, in vitro matured, and in vivo matured eggs quantified 2,094 proteins, with JUNO quantified in all 34 eggs from 5 unique peptides and ZP2 from 19 [11]. None of its 20,528 listed peptides comes from FCRL3. Neither study lists FCRL3, any other FCRL protein, or any Fcγ receptor (Fig. 1C). FCRL3 is detectable by mass spectrometry, since the Cancer Cell Line Encyclopedia proteomes quantified it in 18 of 375 cell lines, highest in the B-cell lymphoma lines REC1 and SU-DHL-6 [12]. A granulosa cell proteome of 5,962 proteins [18] and a proteome of follicular-fluid extracellular vesicles with 1,340 proteins [10] also lack it.",
+      "limitations": "Each proteome samples a few thousand of the most abundant proteins, and JUNO itself was found from only 5 or 6 peptides, so a low-abundance surface protein could be missed. Eggs in the 2026 study matured after rescue in vitro maturation, which may differ from eggs matured in the body. The 2022 study also included in vivo matured eggs.",
+      "data": "Supplementary protein and peptide tables of the 2026 and 2022 single-egg proteomes, the 2021 granulosa cell proteome, and the 2026 vesicle proteome; CCLE normalized protein quantification.",
+      "method": "Each table was searched row by row for the UniProt accession, the gene symbol (word-bounded), and the protein name of FCRL3, JUNO, CD9, ZP2, FCRL1, FCRL2, FCRL4, FCRL5, FCRL6, FCRLA, FCRLB, and the Fcγ receptors. A proteome counts as informative for the egg when it detects JUNO."
+    },
+    {
+      "heading": "Hamsters, whose eggs were used for the antibody block, have no *FCRL3* gene, and their nearest gene is an *FCRL5* ortholog that their eggs barely express.",
+      "body": "Zona-free golden hamster eggs fuse with human sperm because hamster JUNO binds human IZUMO1 [16], so the hamster test pairs human sperm with a hamster egg surface. Ensembl lists *FCRL3* orthologs in 59 species and, among rodents, only in guinea pig, chinchilla, and red squirrel. It lists *FCRL5* orthologs in 10 mouse-like rodent species, including golden and Chinese hamsters, and none of them has an *FCRL3* ortholog (Fig. 2A). The NCBI ortholog set for *FCRL3* covers 141 species, including 13 other rodents and no mouse-like rodent, while that for *FCRL5* includes 5 mouse-like rodents. The golden hamster protein LOC101842634 matches human FCRL3 slightly better than FCRL5 by BLAST (481 against 442 bits). But in a maximum-likelihood tree it groups with its Chinese hamster counterpart and mouse Fcrl5 (support 100) inside an FCRL5 clade (support 95), apart from an FCRL3 clade of human, guinea pig, and ground squirrel proteins (support 99) (Fig. 2B). In GV eggs of control golden hamsters [17], JUNO (*Izumo1r*) averaged 118 counts per million (89th percentile of expressed genes), whereas this gene, named *Fcrl5* in Ensembl, averaged 0.33 and reached 1 in 1 of 4 libraries (Fig. 2C).",
+      "limitations": "Orthology rests on genome annotations, and a gene lost in an assembly gap would look absent, although the gene is missing from every mouse-like rodent that has an *FCRL5* ortholog in Ensembl. The hamster egg RNA comes from GV eggs, while the test used mature eggs.",
+      "data": "Ensembl release 116 Compara orthologs; NCBI Gene ortholog sets and taxonomy (NCBI Datasets); UniProt and RefSeq protein sequences; GEO GSE164656 golden hamster oocyte counts.",
+      "method": "Mouse-like rodents are the superfamily Muroidea, assigned from NCBI taxonomy for the NCBI ortholog sets and from the genus for Ensembl genomes. Proteins were aligned with MAFFT (auto mode) and the tree was built with IQ-TREE (LG+G4, 1,000 ultrafast bootstraps, seed 1), rooted on human FCRL6. Hamster expression is counts per million over the wild-type and heterozygous control libraries, with Ensembl orthologs of the human genes."
+    },
+    {
+      "heading": "The anti-MAIA antibody has no obvious target on hamster eggs, so the block it produced remains unexplained.",
+      "body": "Vondrakova et al. used one commercial mouse monoclonal antibody (MAB3126) for egg staining and for the hamster test, in which sperm were incubated with 1 μg/ml antibody for 3 hours before zona-free eggs were added without washing [1]. Its immunogen, which the supplier gives as FCRL3 residues 14 to 569, is 55.4% identical to human FCRL5 (83.0% in one Ig domain) and 45.7% and 36.2% identical to FCRL2 and FCRL1, but at most 21.6% identical to any human Fcγ receptor (Fig. 2D). Among golden hamster proteins it reaches 45.1% for the *Fcrl5* ortholog (65.9% in its best domain), 34.2% and 35.6% for Fcrl1 and Fcrl2, whose RNA is not detected in hamster eggs, and 17.3% for Fcrl6, an FCRL gene that hamster eggs do express (13.1 counts per million). Fcγ receptors on eggs offer another route, since hamster eggs bind human IgG Fc fragments [19] and monoclonal antibodies identified Fcγ receptors on human eggs [20]. Yet in human eggs *FCGR2A*, *FCGR2B*, and *FCGR3A* reached 1 in at most 16.7% of eggs in any study, and *FCGR1A* in 63.8% of one study's eggs and at most 12% in the others. The hamster *Fcgr2b* and *Fcgr4* genes averaged 0.58 and 0.22 counts per million in hamster eggs. An anti-FcRL1 antibody \"failed to inhibit sperm-oocyte fusion\" [1], which argues against a generic antibody effect.",
+      "limitations": "Percent identity predicts cross-reaction only roughly, and a shared conformational epitope could be bound at moderate identity. The isotype and dose of the anti-FcRL1 antibody are not stated, and egg Fc receptors were measured as RNA only.",
+      "data": "UniProt Q96P31 (FCRL3 domains) and UniProt and RefSeq sequences of human and golden hamster FCRL and Fcγ receptor proteins; Ensembl release 116 golden hamster peptides; the RNA data above.",
+      "method": "Overall identity = identical positions in a global alignment without end-gap penalties divided by the immunogen length; domain identity = best local alignment of each FCRL3 Ig-like domain divided by its length (BLOSUM62, gap open 10, extend 0.5). For egg expression, each hamster RefSeq protein was placed on the Ensembl gene of its best BLASTP match among Ensembl release 116 hamster peptides (Fcrl6 at 87.8% identity, on the gene Ensembl gives as the one-to-one hamster ortholog of mouse *Fcrl6*)."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Antibody staining, proximity ligation, and immunogold labeling placed MAIA on human eggs, and these methods detect protein directly.",
+      "body": "Vondrakova et al. reported MAIA on human eggs by immunofluorescence, proximity ligation, and immunogold electron microscopy [1], whereas absence from RNA and proteomes is indirect. All of these used the same monoclonal antibody, and the immunofluorescence was of permeabilized eggs blocked with albumin only. No isotype-matched or Fc-blocking control was reported, so binding to another protein or to egg Fc receptors is not excluded. Positive staining with those controls, or FCRL3 peptides in a deeper proteome of mature eggs, would argue against this bet."
+    },
+    {
+      "heading": "FCRL3 protein is present in fluid from small follicles, so eggs could carry protein they did not make.",
+      "body": "Two proteomes of fluid from human small antral follicles list FCRL3, one among 2,461 proteins [21] and the other in all 10 samples from normal ovaries and all 10 from polycystic ovaries [22], although tables from a 2026 follicular-fluid study [23] and a vesicle proteome [10] lack it. Follicle cells show no *FCRL3* RNA, so the protein more likely comes from plasma or leukocytes, a source that is untested. FCRL3 in the fluid could coat an egg and be stained there. That would still argue against a receptor made by the egg, but acquired protein on the egg surface cannot be fully excluded."
+    },
+    {
+      "heading": "A low-abundance protein could escape small egg proteomes, and egg RNA cannot rule out protein made earlier.",
+      "body": "The egg proteomes list 2,094 and 4,587 proteins, a fraction of all proteins, and JUNO was found from only 5 or 6 peptides, so a protein present at a few copies per egg surface could be missed. Single-egg RNA sequencing is noisy, and JUNO itself reached 1 in only 92 of the 187 eggs. Proteins made in growing eggs can persist into maturity, although *FCRL3* was also at background in the 80 eggs spanning every follicle stage. Targeted mass spectrometry for FCRL3 peptides would close this gap."
+    },
+    {
+      "heading": "The antibody did block fusion, and a target on human sperm is not excluded.",
+      "body": "In the hamster test the antibody was incubated with human sperm for 3 hours and remained present during fusion [1], so it could have acted on the sperm rather than the egg. The Human Protein Atlas finds *FCRL3* RNA at 4.9 nCPM in late primary spermatocytes, far below B cells but above zero [14]. MAIA on sperm would not support the egg receptor model, but MAIA could then still matter for fertilization. Repeating the test with Fab fragments, isotype controls, and antibody preabsorbed with recombinant FCRL3 would show where the antibody acts."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Search more egg and follicle data",
+        "plan": "Search raw spectra of further public single-egg proteomes, especially deeper data on mature eggs, for FCRL3 peptides. Reanalyze single-cell RNA data of follicular-fluid leukocytes to find the cells that make the fluid FCRL3, and check long-read hamster genome assemblies across the FCRL gene cluster.",
+        "outcomes": "FCRL3 peptides in a mature-egg proteome that also detects JUNO, or *FCRL3* RNA in a further egg data set, would weaken the bet. Continued absence with a leukocyte source for the fluid protein would strengthen it, and a hamster *FCRL3* gene missed by current assemblies would reopen the hamster test as evidence."
+      },
+      {
+        "title": "Measure FCRL3 in single human eggs with controls",
+        "plan": "Run single-egg RT-qPCR for *FCRL3*, *IZUMO1R*, and *CD19* on at least 20 donated mature eggs beside B cells as a positive control. Stain unpermeabilized eggs with the anti-MAIA antibody, an isotype-matched control, Fc-blocked antibody, and a second FCRL3 antibody to a different epitope, calibrated on FCRL3-transfected cells, and add targeted mass spectrometry for FCRL3 peptides on pooled mature eggs.",
+        "outcomes": "*FCRL3* below detection in all eggs, and staining that disappears with Fc blocking or matches the isotype control, would confirm the bet. Specific staining with both antibodies or FCRL3 peptides would show that eggs carry the protein, and protein-positive eggs without RNA would point to acquired protein."
+      },
+      {
+        "title": "Find what the antibody blocks in hamsters",
+        "plan": "Repeat the zona-free hamster egg test with the antibody as intact IgG, as Fab fragments, and after preabsorption with recombinant FCRL3, beside an isotype-matched control, pretreating sperm or eggs separately and washing before mixing. Stain hamster eggs and human sperm with the antibody.",
+        "outcomes": "A block by intact IgG alone would point to an Fc effect, and a block after sperm pretreatment would point to a sperm target. No block by Fab or preabsorbed antibody would show that the original result did not depend on FCRL3, while a block by Fab on pretreated eggs would require a hamster egg target that current genomes do not show."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why do hamster eggs accept human sperm at all?",
+      "a": "Hamster JUNO binds human IZUMO1 [16], so zona-free hamster eggs can fuse with human sperm, which made them a standard test of human sperm function. Any egg receptor found only in humans is missing from this test by design. A block of human sperm fusion with hamster eggs therefore cannot show that a human egg protein is needed, unless hamsters carry the same protein."
+    },
+    {
+      "q": "Where could the FCRL3 in follicular fluid come from?",
+      "a": "Follicular fluid contains plasma proteins and leukocytes. *FCRL3* is made by B cells and NK cells (55.0 and 52.6 nCPM in the Human Protein Atlas [14]), whereas granulosa and cumulus cells show none. Single-cell RNA data of follicular-fluid leukocytes, or plasma and fluid measured side by side, would show the source."
+    },
+    {
+      "q": "What would change if eggs do not make MAIA?",
+      "a": "UniProt's statement that FCRL3 is \"expressed in unfertilized oocytes (at protein level)\" and review descriptions of MAIA on the egg surface [5] would need revising, and gene panels and exome studies of unexplained fertilization failure could set *FCRL3* aside. JUNO would remain the egg receptor for IZUMO1 with the strongest support [2], and the hamster test could not be used to probe any human egg protein that hamsters lack."
+    }
+  ],
+  "prior_art": "Vondrakova et al. proposed MAIA as the human egg receptor for IZUMO1, cited a 2006 microarray for *FCRL3* RNA in eggs, and noted that the gene is not present in mice, without asking whether hamsters, whose eggs they used, carry it [1][3]. Bianchi et al. found no direct binding of MAIA to IZUMO1 or JUNO and no fusion activity in a cell-based assay, and noted that mice lack a direct ortholog [4]. Bronson et al. described IgG Fc receptors on hamster and human eggs [19][20], and a 2026 review calls MAIA \"a protein expressed on the human oocyte surface\" whose role has been debated [5]. We add the absence of *FCRL3* RNA from 187 eggs and of FCRL3 from two JUNO-detecting egg proteomes, a reanalysis of the cited microarray, the absence of an *FCRL3* ortholog from mouse-like rodents including both hamsters, and the analysis of what the antibody could bind in the hamster test.",
+  "data": [
+    {
+      "name": "Single-egg RNA sequencing (GEO)",
+      "detail": "GSE107746 (80 eggs and 71 granulosa pools), GSE95477 (20 eggs), GSE155179 (12 eggs), and GSE158802 (75 eggs); GDS3256 microarray of mature eggs; GSE164656 golden hamster egg counts.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/geo",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/"
+        }
+      ]
+    },
+    {
+      "name": "Egg, follicle, and follicular-fluid proteomes",
+      "detail": "Supplementary tables of the single-egg, granulosa cell, follicular-fluid, and vesicle proteome studies, downloaded from PubMed Central.",
+      "links": [
+        {
+          "label": "pmc.ncbi.nlm.nih.gov",
+          "url": "https://pmc.ncbi.nlm.nih.gov/"
+        }
+      ]
+    },
+    {
+      "name": "Cancer Cell Line Encyclopedia proteomics",
+      "detail": "Normalized protein quantification of 375 cell lines.",
+      "links": [
+        {
+          "label": "gygi.hms.harvard.edu",
+          "url": "https://gygi.hms.harvard.edu/publications/ccle.html"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas v26",
+      "detail": "Single cell type RNA (nCPM) and normal tissue immunohistochemistry of the ovary.",
+      "links": [
+        {
+          "label": "v26.proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/"
+        }
+      ]
+    },
+    {
+      "name": "recount3",
+      "detail": "Gene coverage of cumulus and mural granulosa cells (SRP075354 and SRP021912).",
+      "links": [
+        {
+          "label": "rna.recount.bio",
+          "url": "https://rna.recount.bio/"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl, NCBI Gene, UniProt, and RefSeq",
+      "detail": "Ensembl release 116 Compara orthologs, NCBI ortholog sets and taxonomy, and FCRL and Fcγ receptor protein sequences.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        },
+        {
+          "label": "ncbi.nlm.nih.gov/datasets",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Vondrakova et al. 2022, Science Advances. “MAIA, Fc receptor-like 3, supersedes JUNO as IZUMO1 receptor during human fertilization.”",
+      "url": "https://doi.org/10.1126/sciadv.abn0047"
+    },
+    {
+      "n": 2,
+      "text": "Bianchi et al. 2014, Nature. “Juno is the egg Izumo receptor and is essential for mammalian fertilization.”",
+      "url": "https://doi.org/10.1038/nature13203"
+    },
+    {
+      "n": 3,
+      "text": "Kocabas et al. 2006, PNAS. “The transcriptome of human oocytes.”",
+      "url": "https://doi.org/10.1073/pnas.0603227103"
+    },
+    {
+      "n": 4,
+      "text": "Bianchi et al. 2024, Science Advances. “No evidence for a direct extracellular interaction between human Fc receptor-like 3 (MAIA) and the sperm ligand IZUMO1.”",
+      "url": "https://doi.org/10.1126/sciadv.adk6352"
+    },
+    {
+      "n": 5,
+      "text": "Chang et al. 2026, Human Reproduction Update. “Molecular interplay between sperm and oocyte: a narrative review.”",
+      "url": "https://doi.org/10.1093/humupd/dmag008"
+    },
+    {
+      "n": 6,
+      "text": "Zhang et al. 2018, Molecular Cell. “Transcriptome landscape of human folliculogenesis reveals oocyte and granulosa cell interactions.”",
+      "url": "https://doi.org/10.1016/j.molcel.2018.10.029"
+    },
+    {
+      "n": 7,
+      "text": "Reyes et al. 2017, Human Reproduction. “Differing molecular response of young and advanced maternal age human oocytes to IVM.”",
+      "url": "https://doi.org/10.1093/humrep/dex284"
+    },
+    {
+      "n": 8,
+      "text": "Yuan et al. 2021, Journal of Cellular and Molecular Medicine. “Single-cell transcriptome analysis of human oocyte ageing.”",
+      "url": "https://doi.org/10.1111/jcmm.16594"
+    },
+    {
+      "n": 9,
+      "text": "Llonch et al. 2021, Aging Cell. “Single human oocyte transcriptome analysis reveals distinct maturation stage-dependent pathways impacted by age.”",
+      "url": "https://doi.org/10.1111/acel.13360"
+    },
+    {
+      "n": 10,
+      "text": "Makieva et al. 2026, Human Reproduction Open. “Treatment of human oocytes with extracellular vesicles from follicular fluid during rescue in vitro maturation enhances maturation rates and modulates oocyte proteome and ultrastructure.”",
+      "url": "https://doi.org/10.1093/hropen/hoag021"
+    },
+    {
+      "n": 11,
+      "text": "Guo et al. 2022, Molecular and Cellular Proteomics. “Single-cell quantitative proteomic analysis of human oocyte maturation revealed high heterogeneity in in vitro-matured oocytes.”",
+      "url": "https://doi.org/10.1016/j.mcpro.2022.100267"
+    },
+    {
+      "n": 12,
+      "text": "Nusinow et al. 2020, Cell. “Quantitative proteomics of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.12.023"
+    },
+    {
+      "n": 13,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 14,
+      "text": "Karlsson et al. 2021, Science Advances. “A single-cell type transcriptomics map of human tissues.”",
+      "url": "https://doi.org/10.1126/sciadv.abh2169"
+    },
+    {
+      "n": 15,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.”",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 16,
+      "text": "Bianchi and Wright 2015, Philosophical Transactions of the Royal Society B. “Cross-species fertilization: the hamster egg receptor, Juno, binds the human sperm ligand, Izumo1.”",
+      "url": "https://doi.org/10.1098/rstb.2014.0101"
+    },
+    {
+      "n": 17,
+      "text": "Loubalova et al. 2021, Nature Cell Biology. “Formation of spermatogonia and fertile oocytes in golden hamsters requires piRNAs.”",
+      "url": "https://doi.org/10.1038/s41556-021-00746-2"
+    },
+    {
+      "n": 18,
+      "text": "Beschta et al. 2021, Histochemistry and Cell Biology. “A rapid and robust method for the cryopreservation of human granulosa cells.”",
+      "url": "https://doi.org/10.1007/s00418-021-02019-3"
+    },
+    {
+      "n": 19,
+      "text": "Bronson et al. 1990, American Journal of Reproductive Immunology. “Identification of an oolemmal IgG Fc receptor: its role in promoting binding of antibody-labelled human sperm to zona-free hamster eggs.”",
+      "url": "https://doi.org/10.1111/j.1600-0897.1990.tb00678.x"
+    },
+    {
+      "n": 20,
+      "text": "Bronson et al. 1992, Journal of Reproductive Immunology. “Monoclonal antibodies identify Fcγ receptors on unfertilized human oocytes but not spermatozoa.”",
+      "url": "https://doi.org/10.1016/0165-0378(92)90032-y"
+    },
+    {
+      "n": 21,
+      "text": "Pla et al. 2021, Human Reproduction. “Proteome of fluid from human ovarian small antral follicles reveals insights in folliculogenesis and oocyte maturation.”",
+      "url": "https://doi.org/10.1093/humrep/deaa335"
+    },
+    {
+      "n": 22,
+      "text": "Pla et al. 2022, Life. “Proteomic alterations in follicular fluid of human small antral follicles collected from polycystic ovaries: a pilot study.”",
+      "url": "https://doi.org/10.3390/life12030391"
+    },
+    {
+      "n": 23,
+      "text": "Kristensen et al. 2026, Scientific Reports. “Molecular signatures of oocyte viability identified by follicular fluid proteomics.”",
+      "url": "https://doi.org/10.1038/s41598-026-40907-7"
+    }
+  ],
+  "sketch": "sketches/maia-egg-receptor.svg"
+}

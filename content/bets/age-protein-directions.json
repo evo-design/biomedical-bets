@@ -1,0 +1,208 @@
+{
+ "slug": "age-protein-directions",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Aging",
+ "modality": "Drug targets",
+ "topics": [
+  "Plasma proteomics",
+  "Mendelian randomization",
+  "Aging"
+ ],
+ "title": "About half of age-changing plasma proteins with genetic links to disease may move in the protective direction",
+ "short": "Protective age changes",
+ "card": "About half of age-changing plasma proteins genetically linked to disease, 20 of 38, may shift in the protective direction. Drugs reversing every change tracked by proteomic aging clocks could raise disease risk.",
+ "significance": "Among blood proteins that shift with age, those with genetic evidence on their effects may move in a helpful direction about as often as in a harmful one. For 38 such proteins, genetic variation shows whether more protein raises or lowers the risk of an age-related disease, and the age change matched the harmful direction for 18 and the protective direction for 20. Another protein-measuring technology, other disease studies, and a published analysis of aging traits gave the same split. This would matter because proteomic aging clocks and the drug searches built on them treat a protein's change with age as damage to undo. For about half of these proteins that reading would be wrong, and pushing them back to youthful levels could raise disease risk.",
+ "summary": "We propose that about half of the plasma proteins that change with age and have a genetic link to an age-related disease change in the direction that genetics marks as protective. If so, an age change by itself cannot tell a driver of disease from a response that may be holding disease off. Large plasma proteomics studies have cataloged hundreds of proteins that rise or fall with age [1], and the inputs of a proteomic aging clock have been proposed as anti-aging drug targets [2]. Genetic variants near a protein's own gene that change its level (cis protein quantitative trait loci, or cis-pQTLs) act as natural experiments: if the allele that raises a protein also raises disease risk, more of the protein is probably harmful. For two proteins that rise with age, NPPB and MMP12, such genetics linked higher levels to less disease, and the authors suggested that the rise might protect against disease [3]. A study of DNA methylation split age-related sites into damaging and adaptive ones by similar logic [4], and a review of proteomic clocks has argued that their outputs mix harmful and compensatory changes [5]. No one had counted how often the two directions disagree across the age-associated proteome.\n\nWe took each protein's age direction from 4,263 people [1]. Its genetic direction came from colocalizations between cis-pQTLs of the UK Biobank Pharma Proteomics Project [7] and age-related disease endpoints of FinnGen [8], as compiled by Open Targets [6]. Of 38 age-changing proteins with a disease colocalization, 18 changed with age in the harmful direction (aligned) and 20 in the protective direction (opposed), an aligned fraction of 0.47 (95% CI 0.31 to 0.64) (Fig. 1A, C). Twelve of the 26 proteins that rise with age rise in the protective direction. They include thrombospondin-2, whose genetically higher levels go with fewer varicose veins, although higher measured levels also mark higher mortality in the UK Biobank [9] (Fig. 1B). The split held on a second protein-measuring platform [10] (9 of 18 aligned), with disease studies from the GWAS Catalog [11] (33 of 62), and in the public tables of a Mendelian randomization study of aging traits [12] (21 of 39). No exploratory subset showed a clear harmful majority (Fig. 1D). If the claim holds, the age direction of a plasma protein says little about which way a drug should push it, and the choice would rest on genetics or experiments, protein by protein. Raising and lowering a few opposed proteins in aged animals would be the most direct test of whether their age change protects.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Four-panel figure: a two-by-two table of age-changing proteins by age direction and genetic direction, a scatter of each protein's age effect against the direction of its genetic disease effect, and two forest plots of the fraction of proteins whose age change runs in the harmful direction, across data sources and across subsets, all near one half.",
+   "caption": "Age-changing plasma proteins with a disease colocalization split about evenly between the genetically harmful and protective directions. (A) The 38 classified proteins of the primary analysis (UK Biobank Pharma Proteomics Project Olink cis-pQTLs colocalizing with FinnGen R12 age-related disease endpoints, age direction from Lehallier et al. [1]) by whether they rise or fall with age and whether the allele that raises the protein raises or lowers disease risk. Aligned, the age change runs in the harmful direction; opposed, in the protective direction. (B) Each classified protein by its signed age effect (−log₁₀ q, symmetric log scale) and genetic direction; points are spread vertically for legibility. (C) Fraction aligned with exact 95% intervals in the primary analysis, with INTERVAL SomaScan cis-pQTLs of the same aptamers, with GWAS Catalog disease studies (19 further proteins mixed) (violet), and in the public Mendelian randomization tables of Cao et al. [12] at their Bonferroni and false discovery rate thresholds (blue-gray; age direction from the UK Biobank). (D) Exploratory subsets of the primary analysis; the last row keeps the 11 proteins with the same class in FinnGen and the GWAS Catalog. Dashed lines, one half.",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "In the primary analysis, 18 age-changing proteins moved with age in the genetically harmful direction and 20 in the protective direction.",
+   "body": "Lehallier and colleagues modeled each of 2,925 SomaScan aptamers on age, sex, and cohort in 4,263 people aged 18 to 95 [1]. Of 2,780 proteins measured by a single-protein aptamer, 1,338 changed with age (q < 0.05). We matched these to UK Biobank Pharma Proteomics Project Olink assays by UniProt identifier. We then took every colocalization in Open Targets 26.12 [6] between an assay's cis credible set and a FinnGen R12 endpoint of an age-related disease [8] with h4 (the posterior probability of one shared causal variant [13]) of at least 0.8 and a consistent sign. Thirty-eight proteins qualified, and none had colocalizations that disagreed. Eighteen were aligned and 20 opposed, giving an aligned fraction of 0.474 (exact 95% CI 0.310 to 0.642; binomial P 0.87). Counting genes instead of assays gave the same 18 and 20. Rising and falling proteins both contributed opposed calls: 12 of 26 proteins that rise with age and 8 of 12 that fall with age moved in the protective direction (Fig. 1A, B).",
+   "limitations": "Misclassified directions pull any fraction toward one half, so an even split is also what noisy calls would produce. The interval cannot exclude a moderate harmful majority. More than half of the proteins (21 of 38) rest on a single disease endpoint, and most of the others on related definitions of one disease (for example T2D and T2D_WIDE).",
+   "data": "Lehallier et al. 2019 Supplementary Tables 1 and 4; Open Targets Platform 26.12 (UK Biobank Pharma Proteomics Project, European ancestry; FinnGen R12)",
+   "method": "A credible set is cis when its lead lies within 1 Mb of the gene's transcription start (MHC excluded). A colocalization counts at h4 of at least 0.8 with a beta-ratio sign of +1 or −1. Aligned means the sign of the age coefficient times the beta-ratio sign is positive; a protein is mixed when its colocalizations disagree. Fractions carry Clopper-Pearson intervals and two-sided binomial tests against one half."
+  },
+  {
+   "heading": "The split repeats on a second protein-measuring platform and with disease studies from the GWAS Catalog.",
+   "body": "With INTERVAL SomaScan cis-pQTLs [10] of the same aptamers that measured the age change, 9 of 18 proteins were aligned (0.50, 95% CI 0.26 to 0.74). With UK Biobank Olink cis-pQTLs and disease studies from the GWAS Catalog [11] in place of FinnGen, 33 were aligned and 29 opposed (0.53, 95% CI 0.40 to 0.66), and 19 further proteins were mixed across studies. Of the 20 primary-analysis proteins with GWAS Catalog colocalizations, 9 were mixed there, and the two outcome sources agreed on the class of all 11 that were unmixed in both. In an exploratory count those 11 leaned opposed (4 aligned, 7 opposed; binomial P 0.55) (Fig. 1C, D).",
+   "limitations": "The SomaScan analysis shares FinnGen outcomes with the primary analysis, and the GWAS Catalog analysis shares the Olink instruments, so neither is fully independent. Many GWAS Catalog studies overlap with one another in participants, and some of its meta-analyses include FinnGen or UK Biobank participants.",
+   "data": "Open Targets Platform 26.12 (Sun et al. 2018 INTERVAL SomaScan; GWAS Catalog studies)",
+   "method": "SomaScan credible sets were matched by SeqId to the same single-protein aptamer per protein as in the primary analysis. GWAS Catalog studies were kept when the trait named an age-related disease (coronary disease, stroke, atrial fibrillation, heart failure, hypertension, type 2 diabetes, dementia, Parkinson disease, osteoarthritis, osteoporosis, chronic kidney disease, eye diseases of aging, venous thromboembolism, aortic and peripheral artery disease, cancer, or COPD) and contained no word marking a quantitative trait or an outcome measured within patients, such as a risk score, stroke volume, aortic diameter, mortality, or progression. Congenital and pregnancy conditions, interaction effects, composites with COVID-19, and factor scores were also excluded. Each protein counts once in both analyses. Replicate Olink assays of one protein are pooled, and a protein is mixed if they disagree."
+  },
+  {
+   "heading": "A published Mendelian randomization study of aging traits gives the same near-even split.",
+   "body": "Cao and colleagues tested plasma proteins for causal effects on biological-age acceleration, frailty, telomere length, and healthspan, and separately reported each protein's association with chronological age in the UK Biobank [12], but did not compare the two directions. When we applied the same classification to their public tables, 21 of their Bonferroni-significant causal proteins with an age association were aligned and 18 opposed, with 2 mixed (0.54, 95% CI 0.37 to 0.70). With causal effects taken at their false discovery rate threshold instead (the age association still at Bonferroni P < 0.05), the count was 51 aligned and 52 opposed (0.495) (Fig. 1C).",
+   "limitations": "The outcomes are composite aging measures rather than diseases, and the genetic instruments are the same UK Biobank Olink cis-pQTLs. Proteins without a Bonferroni-significant age association (30 of 71) could not be classified.",
+   "data": "Cao et al. 2025, Genome Medicine, Additional file 1, tables S4 and S9",
+   "method": "Higher protein is harmful when it raises biological-age acceleration or frailty, or lowers telomere length or healthspan. A protein is aligned when its age association has the same sign as the harmful direction, opposed when the reverse, and mixed when its causal pairs disagree."
+  },
+  {
+   "heading": "The direction calls recover known drug targets, and no exploratory subset shows a clear harmful majority.",
+   "body": "As positive controls, colocalizations of the cis credible sets of PCSK9 (13 of 13) and Lp(a) (19 of 19) with FinnGen cardiovascular endpoints all showed that more protein raises risk. Those of the soluble IL-6 receptor (3 of 3) showed that more protein lowers risk, as expected from drugs and genetics for these targets. Disease colocalizations were not enriched among age-changing proteins (38 of 444, against 12 of 158 proteins with no age association; odds ratio 1.14, P 0.87). In exploratory subsets the aligned fraction stayed near one half, and none differed significantly from it: 6 of 10 for proteins with the strongest age effects, 9 of 19 without cardiovascular endpoints, 16 of 33 without cancer endpoints, 7 of 18 when only each assay's strongest credible set was used, 8 of 17 for proteins with two or more colocalizing endpoints (mostly related definitions of one disease), and 17 of 35 after removing three doubtful calls (Fig. 1D).",
+   "limitations": "The subsets are small and exploratory, and their intervals are wide. The controls show that the signs are read correctly. They cannot show that every colocalization belongs to the protein's own gene.",
+   "data": "Open Targets Platform 26.12; Lehallier et al. 2019",
+   "method": "Positive controls used FinnGen R12 endpoints with codes starting I9_. The base rate compares proteins with q.Age < 0.05 and q.Age > 0.5 among those with an Olink cis credible set (Fisher exact test). The doubtful calls are *CTSH*, next to the coronary disease gene *ADAMTS7*; *CEACAM1*, in a cluster of related *CEACAM* and *PSG* genes; and *CNTN2*, whose credible sets also colocalize with red blood cell count."
+  }
+ ],
+ "against": [
+  {
+   "heading": "An even split is also what unreliable direction calls would produce, and the intervals allow a moderate harmful majority.",
+   "body": "If many colocalization signs were wrong, or many colocalizations belonged to neighboring genes, the aligned fraction would drift toward one half whatever the truth. The upper limits of the intervals run from 0.60 to 0.74, so a true harmful majority of about 60% cannot be excluded. The positive controls argue that signs are read correctly, and the 11 proteins with the same class in two outcome sources leaned opposed (4 of 11 aligned). Still, a larger, cleaner set of instruments would be needed to pin down the fraction."
+  },
+  {
+   "heading": "A protective genetic direction does not show that the age change itself is a protective response.",
+   "body": "Genetics says which way more protein pushes disease risk; it does not say why the protein changes with age. An opposed protein may change because of disease that is already present, because of kidney function or body composition, or for reasons unrelated to the disease in question. The age data are cross-sectional [1], so the timing of the change relative to disease is unknown. Calling such changes compensatory, as earlier work did for NPPB and MMP12 [3], remains an interpretation."
+  },
+  {
+   "heading": "Plasma levels and their genetics may not reflect where a protein acts.",
+   "body": "A cis-pQTL measures the protein in blood, but many of these proteins act in tissues, and some exist in soluble and membrane forms with different effects. The soluble IL-6 receptor control shows how a plasma signal can point the opposite way to a naive reading. For any single protein, the direction a drug should push needs tissue-level evidence beyond the plasma genetics counted here."
+  },
+  {
+   "heading": "Most proteins rest on one disease endpoint, and some calls may belong to neighboring genes.",
+   "body": "Of the 38 proteins in the primary analysis, 21 are classified from a single endpoint, and 19 of 81 proteins were mixed across GWAS Catalog studies. *CTSH* lies next to *ADAMTS7*, a coronary disease gene, and *CEACAM1* lies among related *CEACAM* and *PSG* genes. The *CNTN2* credible sets also colocalize with red blood cell count. These calls may therefore reflect other genes or pathways. Removing these three left 17 aligned and 18 opposed, but other passenger signals may remain."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Recount with more proteins and outcomes",
+    "plan": "Repeat the count with other large pQTL resources and disease meta-analyses, using colocalization tests that allow several signals per locus and keeping only proteins whose genetic direction agrees across independent signals and outcome sources. Take age directions from longitudinal measurements where they exist.",
+    "outcomes": "A fraction that stays near one half as the calls get cleaner would support the claim. A fraction that moves toward a harmful majority as noise falls would point to misclassification as the cause of the even split. A shift toward an opposed majority would strengthen the claim."
+   },
+   {
+    "title": "Time the changes against disease onset",
+    "plan": "In cohorts with repeated plasma proteomics, such as UK Biobank, ask whether opposed proteins change before disease appears, alongside it, or only after diagnosis, and compare with aligned proteins of similar age effect.",
+    "outcomes": "Opposed proteins that rise years before disease in people who stay healthy longest would fit a protective response. Changes that follow diagnosis would point to a consequence of disease, and no difference between the classes would leave the timing question open."
+   },
+   {
+    "title": "Push a few opposed proteins in animals",
+    "plan": "Raise and lower two or three opposed proteins with matching mouse genetics (for example progranulin or thrombospondin-2) in aged mice, by viral expression, antibodies, or knockdown, and measure the disease the human genetics predicts along with general aging readouts.",
+    "outcomes": "Harm from lowering and benefit or no harm from raising would support reading the age change as protective. Effects only in one sex, tissue, or model would narrow the claim, and no effect in either direction would leave the plasma genetics without a tested mechanism."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "What does this mean for proteomic aging clocks?",
+   "a": "Clocks weight proteins by how well they track age and ignore which way they affect disease, so a clock can count a protective change as aging. If about half of the genetically anchored age changes are protective, clock-guided interventions that lower predicted age could, for some proteins, be undoing helpful responses. Weighting clock proteins by their genetic direction, as has been done for DNA methylation [4], is one way to separate the two."
+  },
+  {
+   "q": "Does the protective share differ between rising and falling proteins?",
+   "a": "In the primary analysis, 12 of 26 rising proteins and 8 of 12 falling proteins moved in the protective direction. The numbers are too small to compare. A protective majority among falling proteins would be worth testing in larger data, because the fall of a protein that is harmful in excess may be a decline the body tolerates or even needs."
+  }
+ ],
+ "prior_art": "Tanaka and colleagues found that genetically higher NPPB and MMP12, two proteins that rise with age, were linked to less disease, and suggested that their rise might be protective [3]. Ying and colleagues used epigenome-wide Mendelian randomization to split age-related DNA methylation sites into damaging and adaptive ones [4], and a review of proteomic clocks has argued that clock outputs mix harmful and compensatory changes [5]. Mendelian randomization screens of aging traits have found proteins with harmful and protective effects without comparing them with age direction [12][14], and clock proteins have been framed as anti-aging drug targets [2]. We add the count itself, on two platforms and three outcome sources, extending the single-protein findings for NPPB and MMP12 to the age-associated proteome as a whole.",
+ "data": [
+  {
+   "name": "Lehallier et al. 2019, Supplementary Tables",
+   "detail": "Aptamer nomenclature (ST1) and the linear model of 2,925 SomaScan aptamers on age, sex, and cohort in 4,263 people (ST4).",
+   "links": [
+    {
+     "label": "doi.org/10.1038/s41591-019-0673-2",
+     "url": "https://doi.org/10.1038/s41591-019-0673-2"
+    }
+   ]
+  },
+  {
+   "name": "Open Targets Platform 26.12",
+   "detail": "Study, credible set, target, and colocalization tables: UK Biobank Pharma Proteomics Project (Olink, European ancestry) and INTERVAL SomaScan cis credible sets and their colocalizations with FinnGen R12 and GWAS Catalog studies.",
+   "links": [
+    {
+     "label": "platform.opentargets.org",
+     "url": "https://platform.opentargets.org/downloads"
+    }
+   ]
+  },
+  {
+   "name": "Cao et al. 2025, Additional file 1",
+   "detail": "Mendelian randomization of plasma proteins on five aging phenotypes (table S4) and their association with chronological age in the UK Biobank (table S9).",
+   "links": [
+    {
+     "label": "doi.org/10.1186/s13073-025-01558-x",
+     "url": "https://doi.org/10.1186/s13073-025-01558-x"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Lehallier et al. 2019, Nature Medicine. “Undulating changes in human plasma proteome profiles across the lifespan.”",
+   "url": "https://doi.org/10.1038/s41591-019-0673-2"
+  },
+  {
+   "n": 2,
+   "text": "Johnson, Shokhirev, and Lehallier 2021, Ageing Research Reviews. “The protein inputs of an ultra-predictive aging clock represent viable anti-aging drug targets.”",
+   "url": "https://doi.org/10.1016/j.arr.2021.101404"
+  },
+  {
+   "n": 3,
+   "text": "Tanaka et al. 2020, eLife. “Plasma proteomic biomarker signature of age predicts health and life span.”",
+   "url": "https://doi.org/10.7554/eLife.61073"
+  },
+  {
+   "n": 4,
+   "text": "Ying et al. 2024, Nature Aging. “Causality-enriched epigenetic age uncouples damage and adaptation.”",
+   "url": "https://doi.org/10.1038/s43587-023-00557-0"
+  },
+  {
+   "n": 5,
+   "text": "Reisman et al. 2026, Genome Biology. “Proteomic ageing clocks: methods, mechanisms and the muscle connection.”",
+   "url": "https://doi.org/10.1186/s13059-026-04220-w"
+  },
+  {
+   "n": 6,
+   "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+   "url": "https://doi.org/10.1093/nar/gkae1128"
+  },
+  {
+   "n": 7,
+   "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+   "url": "https://doi.org/10.1038/s41586-023-06592-6"
+  },
+  {
+   "n": 8,
+   "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+   "url": "https://doi.org/10.1038/s41586-022-05473-8"
+  },
+  {
+   "n": 9,
+   "text": "Gadd et al. 2024, Nature Aging. “Blood protein assessment of leading incident diseases and mortality in the UK Biobank.”",
+   "url": "https://doi.org/10.1038/s43587-024-00655-7"
+  },
+  {
+   "n": 10,
+   "text": "Sun et al. 2018, Nature. “Genomic atlas of the human plasma proteome.”",
+   "url": "https://doi.org/10.1038/s41586-018-0175-2"
+  },
+  {
+   "n": 11,
+   "text": "Cerezo et al. 2025, Nucleic Acids Research. “The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity.”",
+   "url": "https://doi.org/10.1093/nar/gkae1070"
+  },
+  {
+   "n": 12,
+   "text": "Cao et al. 2025, Genome Medicine. “Proteomic landscape of multidimensional aging phenotypes.”",
+   "url": "https://doi.org/10.1186/s13073-025-01558-x"
+  },
+  {
+   "n": 13,
+   "text": "Giambartolomei et al. 2014, PLoS Genetics. “Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.”",
+   "url": "https://doi.org/10.1371/journal.pgen.1004383"
+  },
+  {
+   "n": 14,
+   "text": "Mao, Li, and Xiao 2024, Aging Cell. “Identification of prospective aging drug targets via Mendelian randomization analysis.”",
+   "url": "https://doi.org/10.1111/acel.14171"
+  }
+ ],
+ "sketch": "sketches/age-protein-directions.svg"
+}

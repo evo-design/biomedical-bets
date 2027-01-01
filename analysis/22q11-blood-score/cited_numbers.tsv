@@ -1,0 +1,23 @@
+number	field	source	note
+2,000	summary	[1]	Swillen and McDonald-McGinn 2015 abstract: "the most common microdeletion syndrome affecting 1 in 2,000-4,000 live births"
+4,000	summary; evidence[3].body; figures[1].caption	[1]	same passage (upper end of the cited range); also the prevalence parameter of the positive predictive value (05_numbers.py prevs "1/4000")
+1,177	summary	[2]	Gawlik et al. 2026 abstract: "1177 patients ... none of which had been diagnosed with chromosome 22q11.2 deletion syndrome before, were screened"
+6	summary	[2]	Gawlik et al. 2026 abstract: "In six patients a deletion was found"
+0.5	summary; evidence[3].body; evidence[3].limitations; figures[1].caption; terms.levels[1].outcomes; terms.levels[2].outcomes	[2]	Gawlik et al. 2026 abstract: "The prevalence of the chromosome 22q11.2 deletion in the study population was 0.5%"; also the prevalence parameter of the positive predictive value (05_numbers.py prevs "0.5%") and the false-call limit in terms.lose (parameter)
+5,412	summary; prior_art	[7]	Lord et al. 2026 abstract: "RNA-Seq data from 5,412 individuals with a diverse range of rare disorders"
+24	prior_art	[5]	Hou et al. 2025 Results: "We focused on the expression of 34 protein-coding genes in this region and found that 24 of them showed decreased expression (z-score <= -3)"; also Lin et al. 2021 [4] Results: "24 and 25 genes within the 22q11.2 locus remained significantly downregulated in 22qDel compared to controls and 22qDup, respectively" after cell-type adjustment
+34	prior_art	[5]	Hou et al. 2025 Results (same passage): "34 protein-coding genes in this region"
+-3	prior_art; summary; evidence[0].method	parameter	call threshold of the primary and exploratory re-scaled scores (common.py THRESH); Hou et al. 2025 [5] used the same z-score cut-off (z <= -3) per gene
+39	followups[1].a	[3]	Jalbrzikowski et al. 2015 abstract: "Eighty-five percent of 22q11DS individuals (N = 39) carried the typical 3 Mb deletion" (39 of the 46 carriers)
+3	followups[1].a	[3]	same passage: "typical 3 Mb deletion"
+5	evidence[1].body	[8]	Raje et al. 2022 abstract: "Peripheral blood was collected from participants aged 5-8 y"; also the 5% false-call limit of the GSE184790 success criterion (parameter)
+8	evidence[1].body; evidence[0].method; evidence[1].method; figures[0].caption	parameter	minimum expressed genes per cytoband (common.py MIN_GENES); upper age in Raje et al. 2022 [8] ("aged 5-8 y"); eight neutrophil genes (common.py NEUT)
+-0.5	evidence[0].method	parameter	global median z check (common.py GLOBAL_QC)
+0.1	evidence[0].method	parameter	SD floor for per-gene z (common.py SD_FLOOR)
+10	figures[1].caption	parameter	minimum samples per series and diagnosis for the composition correlation (02_scan.py); minimum controls per scanned matrix (common.py MIN_HC); ten lymphocyte genes (common.py LYMPH)
+95	figures[0].caption; figures[1].caption; evidence[3].body; evidence[3].method	parameter	Wilson 95% interval; 95th percentile of other-band AUCs in Fig. 1D
+0.90	evidence[1].body	parameter	AUC success criterion for GSE184790 (05_numbers.py tcell_rule_pass); also the HT-12 v3 AUC without quantile normalisation (numbers.json carriers.v3.auc_alt)
+70	summary; evidence[1].body; figures[0].caption; terms.levels[0].outcomes	parameter	sensitivity success criterion for GSE184790 (05_numbers.py tcell_rule_pass; dashed line in Fig. 1E, 06_fig1.py); sensitivity required in terms.win
+0.95	terms.levels[0].outcomes	parameter	AUC required for a win in the proposed test
+0.85	terms.levels[0].outcomes	parameter	AUC below which the proposed test counts as a loss
+0.2	terms.levels[0].outcomes	parameter	false-call limit for a win in the proposed test

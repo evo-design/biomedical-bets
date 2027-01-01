@@ -1,0 +1,303 @@
+{
+  "slug": "cd28-mouse-nk",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Antibodies",
+  "topics": [
+    "Species differences",
+    "Costimulation",
+    "Humanized mice"
+  ],
+  "title": "Mouse tests of CD28 bispecifics may be confounded by human CD28 on NK cells, which human NK cells lack",
+  "short": "CD28 on mouse NK cells",
+  "card": "Knock-in mice used to test tumor-targeting CD28 bispecific antibodies may put human CD28 on NK cells, which lack CD28 in patients. That could distort preclinical tests of efficacy, clearance, and cytokine release.",
+  "significance": "The knock-in mice in which CD28 bispecific antibodies are tested may display the human drug target on natural killer (NK) cells, immune cells that lack CD28 in people. These antibodies tie CD28, a receptor that helps switch on T cells, to a protein on tumor cells. The mice make human CD28 from their own edited gene, so the mouse gene decides which cells carry it. Mouse NK cells make CD28, while human NK cells show none in RNA, antibody, or mass-spectrometry data. The result would matter beyond this drug class. A humanized mouse is meant to reproduce the human target, but this one may add target-bearing cells that patients lack, which could change the efficacy, drug clearance, or cytokine release seen before trials.",
+  "summary": "We propose that the knock-in mice used to test CD28 bispecific antibodies, which make human CD28 from the mouse *Cd28* gene, may display the human protein on natural killer (NK) cells, which carry no CD28 in people. Tests of efficacy, drug clearance, and cytokine release in these mice may then include a target-bearing cell type that patients lack. Both halves of the species difference were reported decades ago. Mouse NK cells carry CD28, at lower levels than T cells, and need it for optimal proliferation [1]. Lang et al. found none on the surface or inside normal human NK cells and contrasted this with mouse NK cells [2], and later studies also found none [3][4]. A species difference in which cells carry CD28 has misled preclinical testing before, in the opposite direction. CD4 effector memory T cells lack CD28 in the species used for safety testing, which may explain why animal studies did not predict the cytokine storm caused by the superagonist TGN1412 [5]. CD28 bispecific antibodies link CD28 on T cells to a tumor protein [6]. The first ones showed no toxicity when given alone to genetically humanized mice and to primates [7]. Recent programs use strains in which the human extracellular domain of CD28 replaces the mouse one at the mouse gene (Fig. 1A) [8][9][10]. Neither of the two recent studies examined NK cells.\n\nPublic expression data show the species difference consistently (Fig. 1B). In ImmGen RNA sequencing of sorted mouse immune cells [11], splenic NK cells carried 207.0 counts per million (CPM) of *Cd28* at the immature CD27+CD11b- stage, 135.8 at the CD27+CD11b+ stage, and 36.2 at the mature CD27-CD11b+ stage, compared with 530.0 in CD4 T cells, 1.0 in follicular B cells, and 0.8 in classical monocytes (Fig. 1C). The two CD11b+ stages averaged 86.0 CPM, or 0.162 of the CD4 T-cell level, and Haemopedia mouse RNA sequencing [12] gave a ratio of 0.236. In four sorted human datasets [12][13][14][15], the NK-to-CD4 T-cell ratio was 0.0012 to 0.0041. Haemopedia, which profiled both species, gave a human ratio 91.6 times lower than its mouse ratio. Single-cell RNA of blood from 501 AIDA donors [16] and 979 OneK1K donors [17] gave NK ratios of 0.017 and 0.090 to naive CD4 T cells. The OneK1K NK value (1.95 CPM) was close to those of naive B cells (1.94) and monocytes (1.77), which lack CD28, so it is likely a background level.\n\nProtein measurements agree. In antibody-tagged single-cell sequencing (CITE-seq) of human blood [18], NK cells were 0.140 of the way from the monocyte background to the naive CD4 T-cell level, close to CD28-negative naive B cells (0.104). A second antibody-tagged dataset [19] gave -0.008 across 6 healthy bone-marrow donors (Fig. 1D). Antibody detection of CD28 on human NK cells has depended on the clone used [20], so we also examined mass spectrometry, which needs no antibody. In the human proteome of Kim et al. [21], CD28 was found at 25 parts per million (ppm) in CD4 T cells and not at all among 8,931 proteins detected in NK cells, which included perforin at 2,907 ppm and CD56 at 120 ppm (Fig. 1E). A CD28-based T-cell engager likewise did not bind human NK cells [22]. The consequence is less certain than the species difference. Mouse NK cells carry less *Cd28* than T cells, the most mature ones the least. An anti-CD28 antibody made mouse NK cells produce interferon-gamma efficiently only when it also engaged their Fc receptor CD16 [23], which the Fc-silenced bispecifics in development avoid [8][9]. Human CD28 on knock-in NK cells could still act as a drug sink or tether NK cells to tumor cells. Staining NK1.1-positive cells from CD28 knock-in mice with an anti-human CD28 antibody, together with NK-cell depletion during CD28 bispecific dosing, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic comparing CD28 knock-in mice, whose human CD28 is under mouse Cd28 control, with patients; NK-to-CD4 T-cell CD28 RNA ratios on a log scale in two mouse and six human datasets; mouse ImmGen Cd28 RNA across T-cell, NK-cell, plasmacytoid dendritic cell, B-cell, and monocyte populations; human NK-cell CD28 surface-protein fractions in two antibody-tagged datasets with naive B cells as a negative control; and mass-spectrometry abundance of CD28 and lineage proteins in human CD4 T cells and NK cells.",
+      "caption": "Mouse NK cells make *Cd28* RNA, whereas human NK cells lack CD28 in RNA, surface-protein, and mass-spectrometry data, so knock-in mice may display human CD28 on NK cells. (A) Standard CD28 knock-in mice carry the human extracellular domain under mouse *Cd28* control; the dashed outline marks the untested prediction. (B) Ratio of NK-cell to CD4 T-cell *CD28* RNA in mouse sorted-cell datasets (mauve; open circles on the ImmGen row are the three splenic NK maturation stages), human single-cell blood cohorts (steel blue; AIDA, 501 donors, and OneK1K, 979 donors), and human sorted-cell datasets (blue). The reference is all CD4 T cells for the mouse datasets and Haemopedia human, and naive CD4 T cells otherwise. (C) Mouse ImmGen *Cd28* RNA (CPM, log10(x+1) scale) in spleen (Sp) T cells, three splenic NK maturation stages (mauve), plasmacytoid dendritic cells (pDC, violet), follicular B cells, and blood (Bl) classical monocytes. (D) Human NK-cell CD28 surface-protein fraction, (NK minus monocyte) divided by (naive CD4 T minus monocyte), under centered log1p and centered log-ratio (CLR) normalization, in Hao PBMC CITE-seq (points are 8 donors; open diamonds are CD28-negative naive B cells) and Triana AbSeq (points are 6 healthy bone-marrow donors, or the marrow and blood of one further donor); black bars mark pooled values (for the one further donor, the mean of marrow and blood), and the dashed line marks 0.15. (E) Mass-spectrometry abundance (ppm, log10(x+1) scale) of CD28 and lineage proteins in primary human CD4 T cells (gray, 7,717 proteins detected) and NK cells (blue, 8,931 proteins); ND, not detected.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Mouse NK cells carry *Cd28* RNA at every maturation stage, while human NK cells are near background in six datasets.",
+      "body": "In ImmGen mouse immune RNA sequencing [11], splenic NK cells carried *Cd28* at 207.0 CPM in immature CD27+CD11b- cells, 135.8 CPM in intermediate CD27+CD11b+ cells, and 36.2 CPM in terminal CD27-CD11b+ cells (mean of the two CD11b+ splenic stages 86.0 CPM; bone-marrow NK stages 79.7 to 163.9 CPM), compared with 530.0 CPM in splenic CD4 T cells (644.1 in naive CD4 T cells), 1.0 CPM in follicular B cells, and 0.8 CPM in classical monocytes (Fig. 1C). Haemopedia mouse RNA sequencing [12] gave 42.5 transcripts per million (TPM) in NK cells, compared with 180.2 TPM in CD4 T cells (NK-to-CD4 T-cell ratio 0.236, against 0.162 in ImmGen). Mouse splenic plasmacytoid dendritic cells (pDCs) also carried *Cd28* (95.1 CPM in ImmGen and 19.2 TPM in Haemopedia).\n\nIn four sorted human datasets, NK *CD28* stayed near zero: 0.2 normalized TPM (nTPM) against 48.3 in naive CD4 T cells in the Human Protein Atlas blood data (ratio 0.0041) [13], 0.6 against 151.1 nTPM in Monaco (0.0040) [14], 0.4 against 325.8 TPM in Schmiedel (0.0012) [15], and 0.35 against 134.1 reads per kilobase per million (RPKM) in Haemopedia human (0.0026; pDCs 0.17 RPKM) [12]. The human ratio was 40.9 times lower in Monaco than the ImmGen mouse ratio and 91.6 times lower within Haemopedia (Fig. 1B). Across 1,058,909 cells in AIDA [16], the mean donor CPM was 1.43 in CD16+ NK cells (0.81 in CD56+ NK cells and 0.62 in CD14+ monocytes), compared with 83.6 in naive CD4 T cells (ratio 0.017), and 499 of 500 paired donors (99.8%) had a ratio below 0.15 (median 0.013). Across 1,248,980 cells in OneK1K [17], the mean donor CPM was 1.95 in NK cells, compared with 21.6 in naive CD4 T cells (ratio 0.090, median donor ratio 0.0), similar to naive B cells (1.94) and CD14 monocytes (1.77).",
+      "limitations": "RNA levels do not measure surface receptor numbers directly. Droplet single-cell data carry ambient T-cell RNA, which raises the OneK1K NK-to-CD4 ratio above that of sorted cells, and the two mouse resources cover laboratory inbred strains.",
+      "data": "GEO GSE109125 (ImmGen ULI counts), GEO GSE116177 and GSE115736 (Haemopedia mouse TPM and human RPKM), HPA v26 immune tables (HPA blood, Monaco, Schmiedel), and CELLxGENE raw count matrices for AIDA Phase 1 v1 and OneK1K.",
+      "method": "ImmGen CPM was computed per sample from raw gene counts and averaged by population. AIDA and OneK1K raw integer counts were streamed per cell, summed within each donor and cell type (keeping donor and cell-type pairs with at least 10 cells and cell types in at least 3 donors), converted to CPM, and averaged across donors."
+    },
+    {
+      "heading": "Two human surface-protein datasets place NK-cell CD28 at the level of CD28-negative cells in blood and bone marrow.",
+      "body": "In Hao et al. PBMC 3' CITE-seq (161,764 cells, 228 antibodies, anti-CD28 clone CD28.2) [18], the mean centered log1p CD28 signal was 0.684 in 17,173 NK cells, 0.488 in 42,690 CD14 monocytes, and 1.886 in 17,479 naive CD4 T cells, a background-subtracted NK protein fraction of 0.140 (0.093 under CLR; Fig. 1D). Raw mean CD28 tag counts were lower in NK cells (11.1) than in CD14 monocytes (17.7) and far below naive CD4 T cells (40.5). Across the 8 donors, the NK fraction ranged from 0.096 to 0.171 (0.056 to 0.115 under CLR), and CD28-negative naive B cells scored 0.104 (0.069 under CLR), so the small positive NK value is consistent with a normalization artifact rather than surface CD28.\n\nIn BD Rhapsody AbSeq data from Triana et al. [19], 6 healthy bone-marrow donors (5,112 CD56dim CD16+ NK cells, 505 naive CD4 T cells, 97 antibodies) gave a pooled NK CD28 fraction of -0.008 under centered log1p (-0.009 under CLR; per-donor range -0.121 to 0.145). Targeted *CD28* mRNA was detected in 0.7% of NK cells, compared with 10.9% of naive CD4 T cells. In the second Triana cohort, profiled with 197 antibodies (one donor, marrow and blood pooled: 1,721 NK cells and 188 naive CD4 T cells), the NK fraction was 0.151 in marrow and 0.161 in blood (0.074 and 0.079 under CLR), a mean of 0.156 (0.076). Pooling the cells of both tissues gives a lower 0.141, because marrow supplies most of the NK cells and blood most of the naive CD4 T cells.",
+      "limitations": "Antibody-tag sequencing can miss splice variants or epitopes that a given clone does not bind. Hao et al. used clone CD28.2, one of the two clones that Galea-Lauri et al. found to bind a different epitope from clones L293 and YTH913.12 [20]. Triana's healthy cohort is bone marrow rather than blood, and its 197-antibody cohort comes from one donor.",
+      "data": "GEO GSE164378 / GSM5008738 (Hao et al. 2021 3' ADT matrix, cell metadata, and antibody panel); figshare 13397651 and 13398065 (Triana et al. 2021 Healthy and 200AB_projected AbSeq objects).",
+      "method": "Antibody counts were normalized per cell both by centered log1p (log1p(x) minus the cell's mean across all antibodies) and by Seurat CLR (log1p(x / exp(mean(log1p(x))))). The NK protein fraction is (mean NK minus mean classical or CD14 monocyte) divided by (mean naive CD4 T minus mean monocyte)."
+    },
+    {
+      "heading": "Mass spectrometry, which needs no antibody, finds CD28 in human CD4 T cells and none in a deeper NK-cell proteome.",
+      "body": "To test whether antibody-clone specificity could hide a variant CD28 on human NK cells, we examined the primary immune-cell proteomes of Kim et al. in PaxDb v6.1 [21] (Fig. 1E). In adult human CD4 T cells, CD28 was detected at 25 ppm (4 spectral counts, 49.3rd percentile among 7,717 detected proteins). In adult human NK cells, CD28 was not detected among 8,931 proteins, although the NK proteome was deeper than the CD4 T-cell proteome and recovered NK effector and surface proteins including perforin (2,907 ppm), granulysin (953 ppm), and CD56 (NCAM1, 120 ppm). CD28 was likewise absent from human B cells (9,392 proteins) and monocytes (5,265 proteins).",
+      "limitations": "Shotgun mass spectrometry has a finite detection floor and measures bulk sorted populations, so it cannot exclude low CD28 on a small subset of human NK cells or induction under particular cytokine conditions. The NK sample was not pure. It also contains the T-cell protein CD3E and the monocyte protein CD14, although contaminating T cells would, if anything, have added CD28.",
+      "data": "PaxDb v6.1 Kim et al. 2014 SEQUEST abundance tables for human adult CD4 T cells, NK cells, B cells, and monocytes.",
+      "method": "Protein abundances (ppm), spectral counts, and within-proteome percentile ranks were read directly from the PaxDb v6.1 tables without imputation, with NK and T-cell lineage proteins as positive detection controls."
+    },
+    {
+      "heading": "CD28 bispecific antibodies are tested in mice whose human CD28 is under mouse *Cd28* control, and the recent studies did not examine NK cells.",
+      "body": "The first tumor-targeted CD28 bispecifics showed little activity and no toxicity when given alone to genetically humanized immunocompetent mice and to primates [7]. Recent programs use mice in which the human CD28 extracellular domain replaces the mouse one at the mouse gene (Fig. 1A). Majocchi et al. tested the PD-L1 x CD28 bispecific NI-3201 in two commercial strains in which the murine extracellular domain of CD28 was replaced by its human counterpart, one of them C57BL/6N-Cd28tm1.1(CD28)Geno [8]. Kaur et al. tested the Nectin-4 x CD28 bispecific RNDO-564 in transgenic mice expressing the human CD28 extracellular domain, in a study run at Biocytogen [9], whose CD28 strain replaces mouse *Cd28* exons 2 and 3 with the human exons [10]. Neither study reported human CD28 on mouse NK cells or depleted NK cells during dosing. On the human side, a KK-LC-1 x CD28 engager bound CD4 and CD8 T cells but showed no detectable interaction with NK cells, B cells, or monocytes in human blood [22].",
+      "limitations": "Majocchi et al. state that the mouse gene was replaced [8]. For Kaur et al., this rests on the vendor's description of its strain, since the paper does not name the strain [10]. The vendor's validation shows human CD28 on splenocytes and normal NK-cell numbers but no CD28 staining gated on NK cells, and no published experiment has measured human CD28 on NK cells of these mice.",
+      "data": "Published studies of CD28 bispecific antibodies [7][8][9][22] and a vendor strain description [10].",
+      "method": "Full-text reading of the CD28 bispecific studies for the mouse strains used, their construction, immune-cell binding assays, and any NK-cell analysis."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Fc-silenced bispecifics may bind mouse NK cells without activating them, because anti-CD28 needed Fc receptor help to stimulate mouse NK cells",
+      "body": "Cheung et al. found that an anti-CD28 antibody was a poor activator of interferon-gamma production by mouse NK cells unless it also engaged the Fc receptor CD16 [23], and Chambers et al. found that B7-1 triggered mouse NK cells even in the absence of CD28 [24]. The CD28 bispecifics in development carry Fc-silencing mutations [8][9], so binding to human CD28 on mouse NK cells may not activate them unless tumor-cell cross-linking substitutes for Fc receptor engagement. Binding alone could still create a drug sink or tether NK cells to tumor cells."
+    },
+    {
+      "heading": "Mouse NK cells carry far less *Cd28* than T cells, and the most mature NK cells carry the least",
+      "body": "In ImmGen [11], mature splenic CD27-CD11b+ NK cells carried 36.2 CPM of *Cd28*, about a fifteenth of splenic CD4 T cells (530.0 CPM), while immature CD27+CD11b- NK cells carried 207.0 CPM and intermediate CD27+CD11b+ NK cells 135.8 CPM. Because NK cells carry less *Cd28* than T cells and make up a smaller share of splenic lymphocytes, any NK contribution to efficacy, drug clearance, or cytokine release could be small compared with that of mouse T cells."
+    },
+    {
+      "heading": "Human CD28 on NK cells of knock-in mice, and any effect on dosing, have not been measured",
+      "body": "Mouse NK cells carry native *Cd28* RNA and protein [1][11][12], and standard knock-in strains keep mouse *Cd28* control [8][10]. No published study, however, has stained NK1.1-positive cells from a CD28 knock-in mouse with an anti-human CD28 antibody, and no efficacy or toxicity result of a CD28 bispecific in mice has been shown to depend on NK cells. Changes to introns or exons made during knock-in construction could also alter expression or surface display in NK cells."
+    },
+    {
+      "heading": "One study reported a variant CD28 on a subset of human NK cells, detected only with some antibody clones",
+      "body": "Galea-Lauri et al. reported that a subpopulation of human blood NK cells carries CD28, with detection entirely dependent on the antibody used. Clones 9.3 and CD28.2 appeared to bind a different epitope from clones L293 and YTH913.12, perhaps modified in the NK form [20]. Hao CITE-seq used clone CD28.2 [18]. Against this, Lang et al. [2], Wilson et al. [3], and Goodier and Londei, using four anti-CD28 antibodies [4], found none. A therapeutic CD28 binder also did not bind human NK cells [22], and mass spectrometry detected no CD28 among 8,931 NK-cell proteins [21]."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure human CD28 on knock-in NK cells",
+        "plan": "Stain spleen, blood, and bone marrow from commercial CD28 knock-in strains alongside wild-type C57BL/6 mice and human blood, using anti-human and anti-mouse CD28 antibodies across CD27 and CD11b NK maturation stages, T cells, pDCs, and B cells, and quantify receptors per cell with calibration beads.",
+        "outcomes": "Human CD28 on knock-in NK1.1-positive cells, with none on human NK cells, would establish the display, and its density relative to T cells would show its extent. Staining only on immature CD27-positive NK cells would narrow it to a minor subset, and no staining despite native mouse *Cd28* RNA would mean the edited gene is not used in NK cells."
+      },
+      {
+        "title": "Test bispecific binding and activation ex vivo",
+        "plan": "Incubate purified knock-in mouse NK cells and primary human NK cells with tumor cells carrying the matching tumor antigen and an Fc-silenced CD28 bispecific, and measure surface binding, conjugate formation, target lysis, and interferon-gamma or TNF secretion with and without Fc receptor blockade.",
+        "outcomes": "Bispecific-dependent bridging, killing, or cytokine release by knock-in NK cells but not human NK cells would show a functional species difference. Binding without activation would limit the effect to a drug sink or tethering, and no binding would remove the concern for that antibody."
+      },
+      {
+        "title": "Deplete NK cells during dosing in knock-in mice",
+        "plan": "In syngeneic tumor studies of a CD28 bispecific in CD28 knock-in mice, compare tumor growth, systemic cytokines, and drug pharmacokinetics with and without anti-NK1.1 depletion, with controls for the NK1.1-positive T cells that the depletion also removes.",
+        "outcomes": "Lower efficacy, lower cytokine release, or slower drug clearance after NK depletion would show that NK cells shape these readouts. A change in one readout only would point to that mechanism, and no change would mean T cells dominate despite any NK display."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Do mouse plasmacytoid dendritic cells show the same species split?",
+      "a": "At the RNA level, yes. In ImmGen, mouse splenic pDCs carried 95.1 CPM of *Cd28*, more than the mean of the two CD11b+ splenic NK stages (86.0 CPM) [11], and Haemopedia mouse pDCs 19.2 TPM [12]. Human pDCs carried 0.17 RPKM in Haemopedia, 0.51 CPM in AIDA [16], and 0.0 CPM in OneK1K [17], with background surface signal (0.461 centered log1p) in Hao CITE-seq [18]. Flow cytometry of knock-in mice should therefore gate pDCs alongside NK cells."
+    },
+    {
+      "q": "Would Fc-silenced CD28 bispecifics still interact with mouse NK cells that carry human CD28?",
+      "a": "They would still bind. Binding could bridge NK cells to antigen-bearing tumor cells, where the NK cells' own activating receptors may act, or remove drug from circulation as a peripheral sink. Whether binding alone activates mouse NK cells is untested, because the published NK response to anti-CD28 required Fc receptor engagement [23]. Co-cultures of knock-in NK cells with tumor cells and an Fc-silenced bispecific can separate binding from activation."
+    },
+    {
+      "q": "Which preclinical models avoid mouse control of CD28?",
+      "a": "Mice engrafted with human blood stem cells or human blood cells carry human immune cells, whose CD28 follows human regulation, and in one comparison hu-BLT mice showed cytokine responses to an anti-CD28 antibody that hu-PBMC mice did not [25]. Each of these models has its own engraftment and NK-maturation limits. Human blood-cell assays [22] combined with NK-cell depletion in knock-in mice would separate human T-cell effects from mouse-specific NK effects."
+    }
+  ],
+  "prior_art": "Both halves of the species difference are published. Nandi, Gross, and Allison showed in 1994 that mouse NK cells carry CD28 and use it for proliferation and cytokine production [1]. In 1998 Lang et al. found no CD28 in normal human NK cells and contrasted this with B7.1 triggering of mouse NK cells [2]. Later studies also found none [3][4], apart from one clone-dependent contrary report [20]. A species difference in CD28-bearing cells misled safety testing before, in the opposite direction, for TGN1412 [5]. The vendor validation of one CD28 knock-in strain shows human CD28 on splenocytes and normal NK-cell numbers without staining NK cells for CD28 [10], and no published study or patent application reports CD28 on NK cells of these mice. We add the comparison across current human single-cell RNA, antibody-tagged, and mass-spectrometry resources, and its consequence for CD28 knock-in mice whose human CD28 follows mouse *Cd28* control [8][9].",
+  "data": [
+    {
+      "name": "ImmGen ULI and Haemopedia RNA-seq",
+      "detail": "Sorted mouse immune RNA-seq counts (GEO GSE109125, 127 populations) and Haemopedia mouse TPM (GSE116177) and human RPKM (GSE115736).",
+      "links": [
+        {
+          "label": "GSE109125",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109125"
+        },
+        {
+          "label": "GSE116177",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116177"
+        },
+        {
+          "label": "GSE115736",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115736"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas v26 immune RNA",
+      "detail": "Sorted human blood immune cell RNA tables from HPA blood, Monaco, and Schmiedel/DICE.",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/about/download"
+        }
+      ]
+    },
+    {
+      "name": "AIDA Phase 1 v1 and OneK1K",
+      "detail": "Raw single-cell RNA-seq counts for 1,058,909 PBMC cells across 508 donors (AIDA) and 1,248,980 PBMC cells across 981 donors (OneK1K).",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "Hao et al. 2021 CITE-seq and Triana et al. 2021 AbSeq",
+      "detail": "Human PBMC 3' ADT counts (GEO GSE164378, 161,764 cells, 228 antibodies, clone CD28.2) and BD Rhapsody bone-marrow and blood AbSeq (figshare 13397651 and 13398065).",
+      "links": [
+        {
+          "label": "GSE164378",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164378"
+        },
+        {
+          "label": "figshare 13397651",
+          "url": "https://figshare.com/articles/dataset/13397651"
+        },
+        {
+          "label": "figshare 13398065",
+          "url": "https://figshare.com/articles/dataset/13398065"
+        }
+      ]
+    },
+    {
+      "name": "PaxDb v6.1 (Kim et al. 2014)",
+      "detail": "Mass-spectrometry protein abundance tables for human adult CD4 T cells (7,717 proteins), NK cells (8,931), B cells (9,392), and monocytes (5,265).",
+      "links": [
+        {
+          "label": "pax-db.org",
+          "url": "https://pax-db.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Nandi, Gross, & Allison 1994, Journal of Immunology. “CD28-mediated costimulation is necessary for optimal proliferation of murine NK cells.”",
+      "url": "https://doi.org/10.4049/jimmunol.152.7.3361"
+    },
+    {
+      "n": 2,
+      "text": "Lang et al. 1998, European Journal of Immunology. “Absence of B7.1-CD28/CTLA-4-mediated co-stimulation in human NK cells.”",
+      "url": "https://doi.org/10.1002/(SICI)1521-4141(199803)28:03%3C780::AID-IMMU780%3E3.0.CO;2-8"
+    },
+    {
+      "n": 3,
+      "text": "Wilson et al. 1999, Journal of Immunology. “NK cell triggering by the human costimulatory molecules CD80 and CD86.”",
+      "url": "https://doi.org/10.4049/jimmunol.163.8.4207"
+    },
+    {
+      "n": 4,
+      "text": "Goodier & Londei 2004, Immunology. “CD28 is not directly involved in the response of human CD3- CD56+ natural killer cells to lipopolysaccharide: a role for T cells.”",
+      "url": "https://doi.org/10.1111/j.0019-2805.2004.01834.x"
+    },
+    {
+      "n": 5,
+      "text": "Eastwood et al. 2010, British Journal of Pharmacology. “Monoclonal antibody TGN1412 trial failure explained by species differences in CD28 expression on CD4+ effector memory T-cells.”",
+      "url": "https://doi.org/10.1111/j.1476-5381.2010.00922.x"
+    },
+    {
+      "n": 6,
+      "text": "Lotze, Olejniczak, & Skokos 2024, Nature Reviews Immunology. “CD28 co-stimulation: novel insights and applications in cancer immunotherapy.”",
+      "url": "https://doi.org/10.1038/s41577-024-01061-1"
+    },
+    {
+      "n": 7,
+      "text": "Skokos et al. 2020, Science Translational Medicine. “A class of costimulatory CD28-bispecific antibodies that enhance the antitumor activity of CD3-bispecific antibodies.”",
+      "url": "https://doi.org/10.1126/scitranslmed.aaw7888"
+    },
+    {
+      "n": 8,
+      "text": "Majocchi et al. 2025, Cancer Immunology Research. “NI-3201 is a bispecific antibody mediating PD-L1-dependent CD28 co-stimulation on T cells for enhanced tumor control.”",
+      "url": "https://doi.org/10.1158/2326-6066.CIR-24-0298"
+    },
+    {
+      "n": 9,
+      "text": "Kaur et al. 2025, Journal for ImmunoTherapy of Cancer. “Potency-optimized CD28-activating bispecific antibody for the targeted treatment of Nectin-4 positive cancers.”",
+      "url": "https://doi.org/10.1136/jitc-2024-011323"
+    },
+    {
+      "n": 10,
+      "text": "Biocytogen. “B-hCD28 mice” (C57BL/6N-Cd28tm1(CD28)Bcgen/Bcgen), product page with targeting strategy and validation data. Accessed December 27, 2026.",
+      "url": "https://biocytogen.com/gene-humanized-models/b-hcd28-mice"
+    },
+    {
+      "n": 11,
+      "text": "Yoshida et al. 2019, Cell. “The cis-regulatory atlas of the mouse immune system.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.036"
+    },
+    {
+      "n": 12,
+      "text": "Choi et al. 2019, Nucleic Acids Research. “Haemopedia RNA-seq: a database of gene expression during haematopoiesis in mice and humans.”",
+      "url": "https://doi.org/10.1093/nar/gky1020"
+    },
+    {
+      "n": 13,
+      "text": "Uhlén et al. 2019, Science. “A genome-wide transcriptomic analysis of protein-coding genes in human blood cells.”",
+      "url": "https://doi.org/10.1126/science.aax9198"
+    },
+    {
+      "n": 14,
+      "text": "Monaco et al. 2019, Cell Reports. “RNA-seq signatures normalized by mRNA abundance allow absolute deconvolution of human immune cell types.”",
+      "url": "https://doi.org/10.1016/j.celrep.2019.01.041"
+    },
+    {
+      "n": 15,
+      "text": "Schmiedel et al. 2018, Cell. “Impact of genetic polymorphisms on human immune cell gene expression.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.10.022"
+    },
+    {
+      "n": 16,
+      "text": "Kock et al. 2025, Cell. “Asian diversity in human immune cells.”",
+      "url": "https://doi.org/10.1016/j.cell.2025.02.017"
+    },
+    {
+      "n": 17,
+      "text": "Yazar et al. 2022, Science. “Single-cell eQTL mapping identifies cell type-specific genetic control of autoimmune disease.”",
+      "url": "https://doi.org/10.1126/science.abf3041"
+    },
+    {
+      "n": 18,
+      "text": "Hao et al. 2021, Cell. “Integrated analysis of multimodal single-cell data.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.04.048"
+    },
+    {
+      "n": 19,
+      "text": "Triana et al. 2021, Nature Immunology. “Single-cell proteo-genomic reference maps of the hematopoietic system enable the purification and massive profiling of precisely defined cell states.”",
+      "url": "https://doi.org/10.1038/s41590-021-01059-0"
+    },
+    {
+      "n": 20,
+      "text": "Galea-Lauri et al. 1999, Journal of Immunology. “Expression of a variant of CD28 on a subpopulation of human NK cells: implications for B7-mediated stimulation of NK cells.”",
+      "url": "https://doi.org/10.4049/jimmunol.163.1.62"
+    },
+    {
+      "n": 21,
+      "text": "Kim et al. 2014, Nature. “A draft map of the human proteome.”",
+      "url": "https://doi.org/10.1038/nature13302"
+    },
+    {
+      "n": 22,
+      "text": "Chen et al. 2026, Journal for ImmunoTherapy of Cancer. “Non-superagonist CD28-based dual-signal T cell engager targeting KK-LC-1 enhances antitumor efficacy.”",
+      "url": "https://doi.org/10.1136/jitc-2025-013246"
+    },
+    {
+      "n": 23,
+      "text": "Cheung et al. 1999, Molecular Immunology. “The mechanism of activation of NK-cell IFN-gamma production by ligation of CD28.”",
+      "url": "https://doi.org/10.1016/s0161-5890(99)00051-6"
+    },
+    {
+      "n": 24,
+      "text": "Chambers, Salcedo, & Ljunggren 1996, Immunity. “Triggering of natural killer cells by the costimulatory molecule CD80 (B7-1).”",
+      "url": "https://doi.org/10.1016/s1074-7613(00)80257-5"
+    },
+    {
+      "n": 25,
+      "text": "Sun et al. 2025, Animal Models and Experimental Medicine. “Application of humanized mice in the safety experiments of antibody drugs.”",
+      "url": "https://doi.org/10.1002/ame2.12562"
+    }
+  ],
+  "sketch": "sketches/cd28-mouse-nk.svg"
+}

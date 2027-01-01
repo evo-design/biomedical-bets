@@ -1,0 +1,223 @@
+{
+  "slug": "metformin-insr-muscle",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Rare disease",
+  "modality": "Drug action",
+  "topics": [
+    "Splicing",
+    "Myotonic dystrophy",
+    "Drug exposure"
+  ],
+  "title": "Clinical-dose metformin may not raise *INSR* exon 11 inclusion in human muscle, unlike millimolar cell data",
+  "short": "Metformin and *INSR* splicing",
+  "card": "In three placebo-controlled trials in adults without myotonic dystrophy, clinical-dose metformin did not raise muscle *INSR* exon 11 inclusion. Trials in the disease cite this splicing correction from cell and blood studies.",
+  "significance": "The splicing correction that partly motivates metformin trials in myotonic dystrophy may not happen in human muscle at the doses patients take. Millimolar metformin shifted splicing of the insulin receptor toward its adult form in cultured cells, reversing a defect of the disease. The same study saw a shift in blood cells of patients with diabetes, and two phase 3 trials cite this work. Muscle biopsies from three metformin trials in older adults without the disease show no such shift, with upper bounds well below the cell effect. If the same holds in patients, splicing markers would be a poor guide to dose or mechanism in these trials, and any benefit would more likely come by other routes. Whether metformin helps people with the disease is a separate question.",
+  "summary": "We propose that metformin at clinical doses may not raise inclusion of exon 11 of the insulin receptor gene (*INSR*) in human skeletal muscle, although millimolar doses do so in cultured cells. That cell result is part of the rationale for metformin trials in myotonic dystrophy type 1 (DM1). In mesodermal precursor cells derived from DM1 embryonic stem cells, 25 mM metformin raised inclusion of the exon from 18% to 34%, 10 mM had a “slight effect,” and the authors described the effect as occurring “independently of the presence of the DM1 mutation” [1]. The same paper reported that in 15 patients with type 2 diabetes taking 2.1 to 3 g/day, exon 11 inclusion in blood lymphocytes was higher on metformin than during a month on sitagliptin [1]. The phase 3 trial METFORMYO gives “the splicing defect correction by metformin” as its rationale [2]. The protocol of a second phase 3 trial, METMYD, which also cites reduced oxidative stress, states that circulating splicing products “may represent a surrogate outcome to validate the proposed principal action mechanism” [3]. A US metformin label gives peak plasma levels of 0.6 to 1.8 mcg/mL for extended-release tablets at 500 to 2,000 mg once daily [4], or 4.65 to 13.94 µM. The cell concentrations were therefore 718 to 5,382 times higher (Fig. 1B).\n\nThree placebo-controlled trials in older adults without DM1 took muscle biopsies on and off metformin and deposited RNA sequencing data, although none of their papers measured exon inclusion. In the MILES crossover (1,700 mg/day for 6 weeks) [5], junction counts from recount3 [6] gave a change in inclusion (percent spliced in, PSI, as a fraction) of −0.130 on metformin (95% CI −0.309 to +0.049; 13 pairs). In MASTERS (1,700 mg/day during 14 weeks of resistance training) [7][8], we counted reads that span the exon's junctions and found a difference-in-differences relative to placebo of −0.018 (−0.075 to +0.038; 23 and 22 subjects). In a bed-rest trial (GSE224900; titrated to 2 g/day over 2 weeks) [9], the same approach gave −0.048 (−0.157 to +0.060; 10 and 9 subjects) (Fig. 1A, Fig. 2). Each cohort had a single primary test. The upper 95% bounds, +0.04 to +0.06, lie below +0.10, the smallest rise defined as meaningful, and below the +0.16 seen in cells at 25 mM. No primary interval meets the precision required for MILES and MASTERS (a half-width of 0.05 or less). No cohort therefore answers the question alone, and the case rests on all three agreeing.\n\nThe claim is narrow. No subject had DM1. These data therefore test the premise as the cell study framed it, a drug effect that does not depend on the disease, and leave open whether metformin corrects DM1-specific mis-splicing in DM1 muscle. They say nothing about the clinical outcomes the trials measure, such as muscle function and walking. A rise in adipose tissue is not excluded (+0.062, −0.043 to +0.167). The MILES estimate also depends partly on four libraries with junction-count artifacts. Without them the change is −0.092 (−0.222 to +0.038; 9 pairs), so the data show no rise but do not show a fall. Two findings point the other way. The METMYD phase 3 abstract (146 patients randomized) reports that “Metformin induced a partial modification of misplicing in IR and FAS genes,” measured in circulating splicing products and given without numbers [10]. In mice modeling spinocerebellar ataxia type 8, in which CUG-repeat RNA also sequesters the MBNL splicing proteins, metformin at a dose previously shown to give plasma levels of about 10 µM partly rescued splicing [11]. If the claim holds, splicing correction would be a weak basis for choosing doses and splicing biomarkers in metformin trials for DM1. The most direct test would measure *INSR* exon 11, with other DM1 splicing events, in paired muscle biopsies from such a trial.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Two-panel figure: a forest plot of the change in INSR exon 11 inclusion with metformin in three muscle cohorts and one adipose cohort, with the muscle estimates at or below zero and their upper bounds below the dashed lines for the primary threshold and the cell-culture effect, and a log-scale strip comparing clinical plasma metformin levels in the micromolar range with millimolar cell-culture concentrations.",
+      "caption": "In three muscle cohorts metformin did not raise *INSR* exon 11 inclusion, although clinical exposure is micromolar and the effective cell doses are millimolar. (A) Change in *INSR* exon 11 PSI, metformin minus control, with 95% CI. MILES rows are paired t intervals over subjects in the crossover (13 pairs; 9 after the library filter and 8 after the run filter). MASTERS (23 metformin and 22 placebo subjects; 22 and 22 for distinct read sequences) and GSE224900 (10 and 9) rows are Welch intervals for the difference-in-differences (after minus before, metformin arm minus placebo arm). Filled circles: primary tests. Open circles: exploratory artifact filters, a sensitivity analysis that counts distinct read sequences, a secondary contrast after bed rest, and adipose, a secondary tissue. Magenta: muscle. Green: adipose (13 pairs). Gray dashed lines: +0.10, the primary threshold, and +0.16, the shift seen in DM1 precursor cells at 25 mM [1]. (B) Metformin concentrations on a log scale. Violet: peak plasma levels of extended-release tablets at 500 to 2,000 mg once daily, from the label [4]; plasma levels in MILES participants 165 min after a dose (18 ± 6 µM) [5]; the plasma level previously reported for the dose given to SCA8 mice that showed partial splicing rescue (about 10 µM) [11]. Gray: concentrations used in cells [1].",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure of subject-level INSR exon 11 data: paired PSI values on placebo and metformin in the MILES crossover, and per-subject changes in PSI by arm in MASTERS and in GSE224900, with arm means and confidence intervals near zero.",
+      "caption": "Subject-level *INSR* exon 11 data in the three muscle cohorts. (A) MILES crossover, PSI on placebo and on metformin for the 13 evaluable subjects; lines join each subject's two periods. Solid magenta lines are the 9 unflagged pairs, and dashed gray lines are the 4 pairs that contain a library flagged for junction-count artifacts, including Subject 3 on metformin (PSI 0 from 40 skip reads and no inclusion reads). (B) MASTERS, change in PSI over 14 weeks for each subject (open circles; 22 placebo and 23 metformin), with the arm mean and 95% CI (filled circle and bar). (C) GSE224900, change in PSI from baseline to 2 weeks (9 placebo and 10 metformin), drawn the same way. In B and C, blue: placebo; magenta: metformin.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In the MILES crossover, muscle *INSR* exon 11 inclusion did not rise on metformin, and the point estimate depends partly on a few artifactual libraries.",
+      "body": "MILES randomized 14 adults about 70 years old with impaired glucose tolerance to 6 weeks of metformin (1,700 mg/day) and 6 weeks of placebo in a double-blind crossover, with vastus lateralis and subcutaneous adipose biopsies after each period [5]. From recount3 junction counts [6], muscle PSI went from 0.827 on placebo to 0.697 on metformin, a change of −0.130 (−0.309 to +0.049; 13 pairs; Fig. 1A). The interval's half-width, 0.18, was too wide for the precision rule (0.05), so on its own this cohort is inconclusive. Adipose PSI went from 0.794 to 0.856, a change of +0.062 (−0.043 to +0.167; 13 pairs). For *FAS* exon 6, a second splicing event tested in the same way, the change was −0.012 in adipose (−0.247 to +0.223; 8 pairs), and only 2 muscle pairs had enough reads.\n\nPer-subject counts showed junction artifacts. In some libraries one inclusion junction had no reads while the other had 46 to 106, and Subject 3 on metformin had a PSI of 0 from 40 skip reads and no inclusion reads (Fig. 2A). Read-level counting traced these to low-complexity libraries: in run SRR6365516, 105 inclusion reads came from 5 distinct sequences. A library filter, which removes pairs with discordant or missing inclusion junctions, flagged 4 of 26 evaluable muscle libraries and gave −0.092 (−0.222 to +0.038; 9 pairs). A run filter, which drops sequencing runs in which more than 2% of well-covered annotated junctions have no reads, dropped 17 of 100 runs (10 muscle, 7 adipose) and gave −0.075 (−0.224 to +0.074; 8 pairs). Adipose after filtering was +0.055 (−0.047 to +0.158) and +0.013 (−0.102 to +0.127), 10 pairs each.",
+      "limitations": "This is a 14-person crossover with modest depth (a median of 49 denominator reads in muscle), and both artifact filters are exploratory. The adipose interval still includes +0.10.",
+      "data": "MILES (SRA SRP126485, GEO GSE107894) junction counts and sample metadata from recount3",
+      "method": "PSI is the mean of the two inclusion junction counts divided by that mean plus the skip junction count, after summing a sample's sequencing runs. A pair is evaluable with at least 10 denominator reads in both periods; the change has a paired t 95% CI. The library filter flags a library if its inclusion junctions differ (binomial p < 0.001 against equal counts) or if it has no inclusion reads with at least 20 skip reads; the run filter uses junctions expected to have at least 20 reads given the run's depth."
+    },
+    {
+      "heading": "In MASTERS, the primary test found no rise in muscle *INSR* exon 11 inclusion after 14 weeks of metformin, with an upper bound of +0.04.",
+      "body": "MASTERS (NCT02308228) randomized adults aged 65 and over to metformin, titrated to 1,700 mg/day, or placebo during 14 weeks of supervised progressive resistance training, with vastus lateralis biopsies before and after [7][8]. The cohort is not in recount3, so we streamed the raw reads of 94 runs from the Sequence Read Archive and counted reads containing exact 24-nucleotide junction sequences (12 on each side). On 8 MILES muscle runs this counter reproduced the recount3 PSI (Pearson r 0.999; median absolute difference 0.011). The decision rules were these: an upper 95% bound below +0.10 with a half-width of 0.05 or less would count against a rise, and a lower bound above 0 with an estimate of at least +0.05 would count for one.\n\nPSI changed by −0.026 on metformin (−0.079 to +0.028; 23 subjects) and by −0.008 on placebo (−0.028 to +0.013; 22 subjects), from a baseline of about 0.77. The difference-in-differences was −0.018 (Welch 95% CI −0.075 to +0.038; Fig. 1A, Fig. 2B). Its half-width, 0.057, narrowly misses the precision rule, so the test is inconclusive by its own terms, although the upper bound excludes +0.05. A secondary sensitivity analysis that counted distinct read sequences instead of reads gave +0.001 (−0.046 to +0.047; 22 and 22 subjects), and an exploratory 10-read minimum gave −0.015 (−0.072 to +0.042; 23 and 23). Even with a 10-read minimum, *FAS* exon 6 had enough reads in only 2 subjects per arm.",
+      "limitations": "Both arms trained, so the difference-in-differences removes the training effect only if it was the same in both arms. Exact sequence matching misses reads with mismatches near the junction, and no subject had DM1. Artifact runs at PSI 0 or 1 inflate the correlation in the counter check. In the ordinary runs the two counts differed by a few hundredths.",
+      "data": "MASTERS raw RNA sequencing reads (GEO GSE157585, SRA SRP280348; SRA open data on AWS); MILES runs for the counter check",
+      "method": "Each run was dumped with fasterq-dump and its read sequences searched for the 12 junction sequences (both orientations) with a fixed-string grep; read totals were checked against the archive. A subject is evaluable with at least 20 denominator reads at both biopsies. The primary test is the Welch 95% CI of the mean change on metformin minus that on placebo."
+    },
+    {
+      "heading": "In a bed-rest trial, the primary contrast also found no rise in inclusion after 2 weeks of up to 2 g/day.",
+      "body": "GSE224900 comes from a randomized trial in adults aged 60 and over [9]. Placebo (9 subjects) or metformin (10 subjects) was titrated from 1 g/day up to 2 g/day over a 2-week run-in, continued through 5 days of bed rest, then stopped. Vastus lateralis biopsies were taken at baseline, after the run-in, and after bed rest. We counted reads containing junction-spanning 24-mers with 8 to 16 nucleotides on each side of each junction in all 57 runs. The primary contrast was the change from baseline to 2 weeks on metformin minus that on placebo.\n\nThe difference-in-differences was −0.048 (−0.157 to +0.060; Fig. 2C), which is consistent with no shift of +0.10 or more but does not exclude +0.05. In a secondary contrast after bed rest, it was −0.070 (−0.204 to +0.064). PSI fell in both arms during the run-in, by −0.090 on metformin (−0.165 to −0.014) and −0.041 on placebo (−0.131 to +0.049). None of the 57 libraries showed the MILES-type artifact. With an exploratory 20-read minimum, the difference-in-differences was −0.090 (−0.187 to +0.007; 10 and 7 subjects).",
+      "limitations": "Mean baseline PSI differed between the arms (0.78 on metformin, 0.72 on placebo). Adjusting for it by analysis of covariance gave −0.023 (−0.146 to +0.101), which does not exclude the +0.10 rise defined as meaningful. Depth is modest (median denominators of 52 to 94 reads), and the sample is small. The within-arm fall on metformin is not evidence that the drug lowers inclusion, because the difference-in-differences includes 0.",
+      "data": "GSE224900 (BioProject PRJNA933087) raw RNA sequencing reads from the Sequence Read Archive; GEO sample annotation",
+      "method": "The 54 junction 24-mers (both orientations) were checked to be absent from unspliced genomic sequence and unique to one junction. A biopsy is evaluable with at least 10 denominator reads, which all 57 met (10.5 to 159.5 reads). Differences in differences use Welch 95% CIs; within-arm changes use paired t intervals."
+    },
+    {
+      "heading": "Clinical plasma levels are hundreds to thousands of times lower than the concentrations that moved *INSR* exon 11 in cells, although a mouse study shows the gap alone does not rule out an effect.",
+      "body": "For extended-release tablets, a US metformin label states that “Peak plasma levels are approximately 0.6, 1.1, 1.4, and 1.8 mcg/mL for 500, 1000, 1500, and 2000 mg once-daily doses” [4]. With a molecular weight of 129.16, that is 4.65 to 13.94 µM, and the same label gives steady-state levels of immediate-release tablets at usual doses as “generally <1 μg/mL,” below 7.74 µM [4]. MILES measured 18 ± 6 µM in plasma 165 minutes after a dose [5]. The cell study used 10 to 25 mM [1], 718 to 5,382 times the extended-release peaks (Fig. 1B). After high-dose metformin failed to correct DM1 mis-splicing in the HSALR mouse model, Brockhoff et al. suggested that “much higher concentrations may be required to efficiently stimulate AMPK in rodent muscle tissue” [12] (AMPK is an energy-sensing enzyme that metformin activates).\n\nA mouse study points the other way. Romano et al. dosed mice modeling spinocerebellar ataxia type 8 at “a concentration previously shown to result in plasma levels of ∼10 μM, which are comparable to conventional human doses,” and report that “Metformin partially rescues SCA8 splicing abnormalities” [11]. In that disease, as in DM1, CUG-repeat RNA sequesters MBNL splicing proteins, so at roughly clinical exposure metformin can shift disease-linked splicing in vivo. The exposure gap alone therefore does not rule out an effect in DM1 tissue.",
+      "limitations": "Plasma levels are not muscle or intracellular levels, and tissue accumulation is not accounted for. The mouse rescue was in brain, in a different disease.",
+      "data": "US metformin label (DailyMed, version of August 2024); published values from the cell, MILES, HSALR mouse, and SCA8 mouse papers",
+      "method": "Mass concentrations were converted to molar ones with the molecular weight of metformin free base (129.16 g/mol). Fold gaps divide the cell concentrations (10 and 25 mM) by the highest and lowest label peaks."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Reports in blood cells and in diseases in which MBNL proteins are trapped suggest metformin can shift splicing at clinical exposure.",
+      "body": "The cell study itself reported higher *INSR* exon 11 inclusion in blood lymphocytes of 15 patients with type 2 diabetes on metformin than during a month on sitagliptin [1], an effect at clinical doses in people without DM1, though in blood rather than muscle. The METMYD phase 3 abstract states that metformin “induced a partial modification of misplicing in IR and FAS genes” in circulating splicing products [10], although it gives no numbers. In mice modeling spinocerebellar ataxia type 8, metformin at a dose giving plasma levels of about 10 µM partly rescued splicing [11]. Neither measured *INSR* exon 11 in muscle, but both point toward an effect at doses patients take, in tissue where the splicing defect exists."
+    },
+    {
+      "heading": "No subject had DM1, and healthy muscle may have little room for the correction that DM1 muscle would show.",
+      "body": "Inclusion of exon 11 was already about 0.72 to 0.83 in the muscle of these older adults, while the cell effect was a rise from 18% to 34% in DM1-derived precursors [1]. A drug that restores inclusion only where MBNL proteins are sequestered would show nothing in normal muscle. These data test the cell study's framing, an effect that does not depend on the disease, but they leave open the effect in DM1 muscle, which is the effect the trials rely on."
+    },
+    {
+      "heading": "No single cohort is precise enough to answer the question, and smaller rises are not excluded.",
+      "body": "None of the three intervals has a half-width of 0.05 or less, the precision needed to answer the question alone, so the claim rests on three small cohorts agreeing. The upper bounds, +0.04 to +0.06, exclude a rise of +0.10 but not one of a few hundredths, which might still matter over years of treatment. Treatment lasted 2 to 14 weeks. In adipose tissue a rise of +0.062 was seen, with an interval reaching +0.167, so a tissue-specific effect remains possible."
+    },
+    {
+      "heading": "Technical problems in the reads and the trial designs could mask a modest effect.",
+      "body": "Four MILES muscle libraries had junction-count artifacts, and both filters that removed them are exploratory. Exact matching of junction sequences misses reads with mismatches near the junction, and depth was modest, with median denominators of 49 to 94 reads in MILES and the bed-rest trial. In MASTERS both arms trained, so a training effect that differed between arms would bias the contrast, and in the bed-rest trial baseline inclusion differed between arms (0.78 against 0.72). Each of these could hide part of a small rise but is unlikely to hide one of +0.16."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Assay stored non-DM1 muscle directly",
+        "plan": "If muscle RNA from MASTERS or MILES is still stored, measure *INSR* exon 11 inclusion by targeted RT-PCR or capture sequencing, blinded to arm, with the contrasts of the RNA sequencing analysis fixed in advance. Such an assay would remove the depth limit of the public data and the MILES junction artifacts.",
+        "outcomes": "An upper 95% bound below +0.10, with a half-width of 0.05 or less, would confirm that clinical doses do not reproduce the cell effect in muscle without DM1. A lower bound above 0 with an estimate of at least +0.05 would show a real but smaller rise and sharpen the case for testing DM1 muscle. A wide interval would leave the question open."
+      },
+      {
+        "title": "Biopsy DM1 muscle in a trial",
+        "plan": "In paired muscle biopsies from DM1 patients on metformin or placebo, for example in a sub-study of METFORMYO (up to 3,000 mg/day) or in METMYD samples if any were kept, measure *INSR* exon 11 inclusion with *CLCN1*, *ATP2A1*, and other DM1 splicing events by targeted RT-PCR or capture sequencing, blinded to arm, with the metformin-minus-placebo change as the primary test.",
+        "outcomes": "An upper 95% bound below +0.10, with a half-width of 0.05 or less, would show that trial doses do not correct this event in DM1 muscle. A rise of 0.10 or more with an interval that excludes 0 would show a disease-specific effect the non-DM1 cohorts could not detect. Movement in other DM1 events but not *INSR* would point to a route other than the one the cell study proposed."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "What did METMYD measure in blood?",
+      "a": "The abstract reports a “partial modification of misplicing in IR and FAS genes” without effect sizes, assay, or cell type [10], and no full paper had appeared by December 2026. It also reports better walking performance on metformin and names splicing correction, reduced oxidative stress, and improved glucose metabolism as possible mechanisms. If blood splicing moved at 1.5 g/day [3] while muscle did not, the blood marker would not stand in for the muscle mechanism. The effect sizes and the assay would show whether the blood result is compatible with the muscle data here."
+    },
+    {
+      "q": "Does adipose tissue behave differently?",
+      "a": "The MILES adipose estimate points in the direction the cell result predicts (+0.062), and its interval reaches +0.167, so a rise in fat is not excluded. A powered test in adipose biopsies, or a targeted assay on the banked MILES samples, would be the most direct check. A rise confined to fat would say little about muscle disease in DM1."
+    },
+    {
+      "q": "Do the MILES junction artifacts matter for other analyses of these data?",
+      "a": "They matter for splicing analyses. In the recount3 junction files used here (December 2026), the run filter, a proxy for low library complexity, flagged 17 of 100 MILES runs, and in such runs a handful of duplicated reads can make one inclusion junction look abundant and the other empty. Low complexity can arise from small amounts of starting RNA and PCR duplication during library preparation. The pattern lies in the libraries themselves and does not point to an error in the recount3 processing. Any splicing analysis of these files should check that paired junctions of the same exon agree, or count distinct read sequences."
+    }
+  ],
+  "prior_art": "The splicing premise comes from Laustriat et al. [1], and METFORMYO and the METMYD protocol adopt it [2][3]. In the HSALR mouse model of DM1, Brockhoff et al. found that metformin “did not modify the expression and splicing of genes affected in DM1,” and suggested that “much higher concentrations may be required to efficiently stimulate AMPK in rodent muscle tissue” [12]. A 2026 review noted that metformin's benefit “may be due to additional mechanisms other than RNA processing” [13]. Laustriat et al. also reported higher *INSR* exon 11 inclusion in blood lymphocytes of patients with type 2 diabetes on metformin [1], but to our knowledge no study has measured *INSR* exon 11, or any DM1 splicing marker, in human muscle or fat at clinical doses. The values are public in MILES, MASTERS, and GSE224900, whose papers do not measure exon inclusion [5][8][9]. We add the three-cohort test and the MILES library artifacts.",
+  "data": [
+    {
+      "name": "MILES junction counts (recount3, SRA SRP126485)",
+      "detail": "Junction counts for 100 sequencing runs of muscle and adipose biopsies from 14 subjects on metformin and on placebo, with sample metadata.",
+      "links": [
+        {
+          "label": "rna.recount.bio",
+          "url": "https://rna.recount.bio/"
+        },
+        {
+          "label": "GEO GSE107894",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107894"
+        }
+      ]
+    },
+    {
+      "name": "MASTERS RNA sequencing (GEO GSE157585)",
+      "detail": "Raw reads of 94 runs from vastus lateralis biopsies before and after 14 weeks of training on metformin or placebo, read from the SRA open data on AWS.",
+      "links": [
+        {
+          "label": "GEO GSE157585",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157585"
+        }
+      ]
+    },
+    {
+      "name": "Bed-rest trial RNA sequencing (GEO GSE224900)",
+      "detail": "Raw reads of 57 runs from 19 subjects at baseline, after a 2-week run-in on metformin or placebo, and after 5 days of bed rest.",
+      "links": [
+        {
+          "label": "GEO GSE224900",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224900"
+        }
+      ]
+    },
+    {
+      "name": "US metformin label",
+      "detail": "Peak plasma levels of extended-release tablets for 500 to 2,000 mg once daily, and steady-state levels of immediate-release tablets (version of August 2024).",
+      "links": [
+        {
+          "label": "DailyMed",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=011de1a5-1ac0-4831-9e8d-26ec79ba2205"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Laustriat et al. 2015, Molecular Therapy Nucleic Acids. “In vitro and in vivo modulation of alternative splicing by the biguanide metformin.”",
+      "url": "https://doi.org/10.1038/mtna.2015.35"
+    },
+    {
+      "n": 2,
+      "text": "ClinicalTrials.gov record NCT05532813 (METFORMYO), phase 3 trial of metformin in myotonic dystrophy type 1 (last updated 24 November 2025; accessed December 2026).",
+      "url": "https://clinicaltrials.gov/study/NCT05532813"
+    },
+    {
+      "n": 3,
+      "text": "Massa et al. 2019, Acta Myologica 38(2), Proceedings of the XIX Congress of the Italian Society of Myology. “Efficacy of metformin on mobility and strength in myotonic dystrophy type 1 (METMYD): study protocol outline.”",
+      "url": "https://europepmc.org/article/PMC/PMC6598409"
+    },
+    {
+      "n": 4,
+      "text": "Metformin hydrochloride tablets, US prescribing information, section 12.3 Pharmacokinetics (DailyMed set ID 011de1a5-1ac0-4831-9e8d-26ec79ba2205, version 6, August 2024).",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=011de1a5-1ac0-4831-9e8d-26ec79ba2205"
+    },
+    {
+      "n": 5,
+      "text": "Kulkarni et al. 2018, Aging Cell. “Metformin regulates metabolic and nonmetabolic pathways in skeletal muscle and subcutaneous adipose tissues of older adults.”",
+      "url": "https://doi.org/10.1111/acel.12723"
+    },
+    {
+      "n": 6,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 7,
+      "text": "Walton et al. 2019, Aging Cell. “Metformin blunts muscle hypertrophy in response to progressive resistance exercise training in older adults: a randomized, double-blind, placebo-controlled, multicenter trial: the MASTERS trial.”",
+      "url": "https://doi.org/10.1111/acel.13039"
+    },
+    {
+      "n": 8,
+      "text": "Kulkarni et al. 2020, Aging. “Metformin alters skeletal muscle transcriptome adaptations to resistance training in older adults.”",
+      "url": "https://doi.org/10.18632/aging.104096"
+    },
+    {
+      "n": 9,
+      "text": "Petrocelli et al. 2023, Aging Cell. “Disuse-induced muscle fibrosis, cellular senescence, and senescence-associated secretory phenotype in older adults are alleviated during re-ambulation with metformin pre-treatment.”",
+      "url": "https://doi.org/10.1111/acel.13936"
+    },
+    {
+      "n": 10,
+      "text": "Frezza et al. 2026, “Efficacy and safety of metformin in myotonic dystrophy type 1: the MetMyd study”, abstract PP01.145, Abstracts of the 19th International Congress on Neuromuscular Diseases, Journal of Neuromuscular Diseases.",
+      "url": "https://doi.org/10.1177/22143602261454016"
+    },
+    {
+      "n": 11,
+      "text": "Romano et al. 2026, Life Science Alliance. “Metformin improves RAN protein pathology, alternative splicing, and behavioral phenotypes in SCA8 mice.”",
+      "url": "https://doi.org/10.26508/lsa.202503555"
+    },
+    {
+      "n": 12,
+      "text": "Brockhoff et al. 2017, Journal of Clinical Investigation. “Targeting deregulated AMPK/mTORC1 pathways improves muscle function in myotonic dystrophy type I.”",
+      "url": "https://doi.org/10.1172/jci89616"
+    },
+    {
+      "n": 13,
+      "text": "Matthews, Specterman and Mul 2026, Journal of Neurology. “Treatment updates in myotonic disorders.”",
+      "url": "https://doi.org/10.1007/s00415-026-14073-9"
+    }
+  ],
+  "sketch": "sketches/metformin-insr-muscle.svg"
+}

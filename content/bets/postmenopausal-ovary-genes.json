@@ -1,0 +1,136 @@
+{
+  "slug": "postmenopausal-ovary-genes",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Biomarkers",
+  "topics": [
+    "Ovarian aging",
+    "Menopause",
+    "Gene expression"
+  ],
+  "title": "Genes including *LMO3*, *PLAG1*, and *ACADL* may keep rising with human ovarian age after menopause",
+  "short": "Ovary genes after menopause",
+  "card": "*LMO3*, *PLAG1*, and *ACADL*, among the ovarian genes that rise most with age before 50, keep rising in women aged 50 to 79. Part of ovarian aging may thus continue after menopause.",
+  "significance": "Long after its eggs are gone, the human ovary may keep raising a small set of genes, among them *LMO3*, *PLAG1*, and *ACADL*, along the path they followed before menopause. Ovarian aging is usually measured by the loss of follicles, which hold the eggs, so menopause looks like its end point. In post-mortem ovaries from 178 women, these genes, chosen from those that rose most steeply with age before 50, kept rising in women aged 50 to 79, after follicle markers had stopped falling. This would mean that part of ovarian aging starts well before menopause and continues past it, instead of ending when the eggs run out. These genes could then track that process after menopause, when follicle counts no longer change.",
+  "summary": "We propose that a set of genes that rise with age in the human ovary before menopause, including *LMO3*, *PLAG1*, and *ACADL*, keeps rising after it, so that part of ovarian aging continues once the follicles are gone. Menopause follows the exhaustion of the ovarian follicle pool, and studies of ovarian aging have mostly followed follicles and the cells that support them. The postmenopausal ovary is less studied. A proteomic study of 28 postmenopausal ovaries found continuous molecular remodeling with age [1], single-nucleus profiling found stromal and vascular changes after menopause [2][3], and an analysis of ovaries in the Genotype-Tissue Expression (GTEx) project named *PLAG1* among regulators activated at ages 50 to 59 [4]. No study had reported whether particular genes follow one trajectory across menopause.\n\nWe modeled each gene's expression against age in GTEx v8 ovary [5], separately in 72 donors aged 20 to 49 and 106 donors aged 50 to 79. Scores built from oocyte markers fell with age in the younger donors (Spearman ρ = −0.52, P = 3.2 × 10⁻⁶) and did not fall in the older ones (ρ = 0.18, P = 0.058). Granulosa scores followed the same pattern, and theca scores did not change significantly in either group (Fig. 1A). We then took the 15 genes that rose most steeply in donors 20 to 49, chosen using those donors only. With technical covariates, 12 of the 15 also rose in donors 50 to 79, compared with 49% of all expressed genes. Genes rise and fall together, however, and permuting ages, which keeps them correlated, gave P = 0.14. Without covariates 14 rose (P = 0.073), and 14 rose when ten cell-compartment marker scores were added to the model (P = 0.015) (Fig. 1C, D). Four genes ranked among the 15 steepest early risers under all three models (*LMO3*, *PLAG1*, *ACADL*, and the long noncoding RNA *LINC00954*). Each also rose in donors 50 to 79 under every model, clearly so with technical covariates (one-sided P = 0.0006 to 0.003; Fig. 1B, E). The median level of *LMO3* was 9.5 times higher in donors in their 60s than in their 20s.\n\nThe evidence is firmest for these four genes. With technical covariates, age effects before and after 50 were uncorrelated genome-wide (ρ = −0.03), and only 6 of the 15 steepest risers after 50 had also been rising before 50. With compartment scores in the model, age effects agreed across the genome (ρ = 0.21) and in both directions. The data are one cohort of post-mortem tissue with ages in decades, and bulk RNA cannot show which cells carry the rise. Measuring these genes per cell, against exact age, in single-nucleus data from postmenopausal ovaries would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five panels showing follicle marker scores falling before age 50 and flat after, four named genes rising with age before and after 50, and the steepest early risers mostly continuing to rise after 50 under three models.",
+      "caption": "Genes that rise most with ovarian age before 50 mostly keep rising after it, when follicle markers are flat. GTEx v8 ovary, 178 donors with complete covariates (72 aged 20–49, 106 aged 50–79); shading marks donors 50 and over. (A) Follicle marker scores by decade: the mean z-score of log₂(TPM + 1) (TPM, transcripts per million) over 8 oocyte, 5 granulosa, and 3 theca genes; mean ± standard error. Only 4 donors are in their 70s. (B) Change in mean log₂(TPM + 1) from donors aged 20–29 for the four named genes, those among the 15 steepest risers in donors 20–49 under all three models; error bars are standard errors of each decade's mean. (C) Age t statistic of each gene with a median of at least 1 transcript per million (n = 17,566) in donors 20–49 against donors 50–79, from the model with technical covariates. Blue: the 15 steepest risers in donors 20–49 (open if not rising after 50); black rings: the four named genes. (D) Share of the 15, 50, and 200 steepest risers in donors 20–49 with a positive age t in donors 50–79, under three models; black ticks mark the share among all 17,566 genes. (E) Age t statistics of the named genes in each age group and model. Technical covariates are RNA integrity number (RIN), ischemic time, Hardy scale (circumstances of death), and collection center; the compartment model adds ten cell-compartment marker scores.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Follicle markers fall with age before 50 and stop falling afterward, so changes after 50 are unlikely to reflect further follicle loss.",
+      "body": "In GTEx v8 ovary, a score built from eight oocyte genes (including *FIGLA*, *ZP3*, *GDF9*, and *BMP15*) fell with age in 72 donors aged 20 to 49 (Spearman ρ = −0.52, P = 3.2 × 10⁻⁶) and did not fall in 106 donors aged 50 to 79 (ρ = 0.18, P = 0.058). A granulosa-cell score fell before 50 (ρ = −0.28, P = 0.018) and was flat after (ρ = 0.03, P = 0.75), and a theca score did not change significantly in either group (ρ = −0.18 and 0.12). At the decade resolution of GTEx ages, the ovary's follicle signal is exhausted by 50 and no longer falls with age after that (Fig. 1A).",
+      "limitations": "Ages are released only in decades, and menopause is inferred from age, not recorded. Marker scores in bulk tissue are crude, and a few remaining follicles in some older donors cannot be excluded.",
+      "data": "GTEx v8 gene TPM, sample attributes, and subject phenotypes (open access).",
+      "method": "Each marker gene's log₂(TPM + 1) was z-scored across the 178 donors and averaged per donor. Scores were correlated with the decade midpoint by Spearman correlation within each age group."
+    },
+    {
+      "heading": "Most of the steepest risers in donors aged 20 to 49 keep rising after 50, but the excess over chance is clear only with compartment scores in the model.",
+      "body": "Among 17,566 genes with a median of at least 1 transcript per million, we ranked genes by their age t statistic in donors 20 to 49 only and asked how many of the top ranks also had a positive age t in donors 50 to 79. With technical covariates, 12 of the top 15 did (80%, against 49% of all genes), as did 40 of the top 50 and 119 of the top 200. Because genes rise and fall together, however, counts this high were common when ages were permuted (P = 0.14, 0.057, and 0.29). Without covariates, 14 of 15 did (P = 0.073; background 58%). With technical covariates plus ten cell-compartment marker scores, 14 of 15 did (P = 0.015; background 43%), as did 147 of the top 200 (P = 0.022). In that model, however, age effects before and after 50 agreed across the genome (ρ = 0.21), and 14 of the 15 steepest risers after 50 had also risen before 50 (P = 0.024). The agreement is therefore not specific to early risers (Fig. 1C, D). The genes that fail differ by model. Only *LMO3*, *PLAG1*, *ACADL*, and *LINC00954* are among the top 15 in all three models, and all four rise after 50 in all three.",
+      "limitations": "The test asks only for a positive slope after 50, not a significant one. Under the model with technical covariates, neither direction is significant once correlation between genes is allowed for (forward P = 0.14; reverse, the steepest risers after 50 checked before 50, 6 of 15, P = 0.5), so the set-level result is weak and the case rests mostly on the named genes. The compartment scores are built from the same expression data, so adjusting for them may itself create part of the genome-wide agreement seen in that model.",
+      "data": "GTEx v8 ovary, 178 donors with complete covariates.",
+      "method": "Per-gene least-squares regression of log₂(TPM + 1) on the decade midpoint, fitted separately in each age group. Technical covariates are RNA integrity number (RIN), ischemic time, Hardy scale (circumstances of death), and collection center; the compartment model adds mean z-scores of marker genes for granulosa, theca, oocyte, cortical stroma, medulla and smooth muscle, blood and lymphatic endothelium, surface epithelium, macrophages, and lymphocytes (expression batches with at least 5 donors would also enter, but none reaches 5 within an age group). Backgrounds are the share of all 17,566 genes with a positive slope after 50. P values come from 10,000 permutations of the age brackets among the donors used for selection, refitting every gene, which keeps the correlation between genes."
+    },
+    {
+      "heading": "The four genes in the top 15 before 50 under all three models, led by *LMO3*, all keep rising after 50 in each model.",
+      "body": "*LMO3*, *PLAG1*, *ACADL*, and *LINC00954* are the only genes among the 15 steepest risers in donors 20 to 49 under all three models, so they were chosen without reference to donors aged 50 to 79. Each has a median of at least 1.8 transcripts per million in ovary, and each had a positive age t statistic after 50 in all three models (from 1.78 to 4.07; one-sided P = 0.0006 to 0.003 with technical covariates). *LMO3* ranked first of 17,566 genes in donors 20 to 49 in every model, with t = 5.14 before and 3.04 after 50 with technical covariates; *PLAG1* had t = 4.37 and 2.83, *ACADL* 4.01 and 3.05, and *LINC00954* 3.94 and 3.34 (Fig. 1E). Median expression rose 9.5-fold for *LMO3*, 4.7-fold for *PLAG1*, and 3.8-fold for *ACADL* between donors in their 20s and their 60s, without a break at 50 (Fig. 1B).",
+      "limitations": "With compartment scores in the model, *PLAG1* rises only weakly after 50 (t = 1.78). The roles of the four genes in the adult ovary are unknown, and bulk data cannot say whether more cells express them or each cell expresses more.",
+      "data": "GTEx v8 ovary, 178 donors.",
+      "method": "Age t statistics from the three models above. The named genes are the intersection of the three top-15 lists in donors 20 to 49; ranks are among the 17,566 genes with a median of at least 1 transcript per million. Fold changes are ratios of median TPM between the 22 donors aged 20 to 29 and the 42 aged 60 to 69."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Once genes are allowed to move together, the evidence for the set of early risers is weak and depends on the model",
+      "body": "Because genes rise and fall together, permuting ages often gave as many of the top 15 early risers rising after 50 as observed (P = 0.14 with technical covariates and P = 0.073 without them). Across all 17,566 expressed genes, age t statistics before and after 50 were uncorrelated with technical covariates (ρ = −0.03) or without them (ρ = 0.01). In the reverse direction, 6 of the 15 steepest risers after 50 had also been rising before 50 with technical covariates (P = 0.5), and 8 without covariates (P = 0.24). Only the compartment-adjusted model showed agreement, and it did so across the genome (ρ = 0.21) and in both directions, so it does not single out early risers. Its marker scores, built from the same expression data, may also induce part of that agreement. The firmest result is that the four named genes, chosen before 50, each kept rising after it."
+    },
+    {
+      "heading": "One post-mortem cohort with ages in decades carries the whole result",
+      "body": "All numbers come from GTEx ovary, sampled after death, with ages released in ten-year bins and only 4 donors in their 70s. Hormone therapy, parity, and the timing of menopause are not available in the open data, and the older group is mostly in its 50s and 60s. Within-cohort selection and testing guard against selection bias but not against cohort-specific confounding, so an independent cohort with exact ages is needed."
+    },
+    {
+      "heading": "Bulk RNA cannot separate per-cell change from a shift in the ovary's mix of cells",
+      "body": "A rising gene could reflect more stromal cells relative to blood vessels and immune cells, whose proportions single-nucleus studies report to change after menopause [2][3], instead of higher expression per cell. Adding ten compartment scores did not remove the effect (14 of the top 15 still rose after 50), but marker scores are a crude proxy for composition, and the cells that make *LMO3*, *PLAG1*, or *ACADL* in the postmenopausal ovary have not been identified."
+    },
+    {
+      "heading": "That the postmenopausal ovary keeps remodeling is already published, and *PLAG1* was noted before",
+      "body": "A proteomic study of postmenopausal ovaries concluded that the organ is not inert and keeps remodeling with age [1], and a single-nucleus study reported age-associated stromal states supported by GTEx data [2]. An earlier GTEx analysis named *PLAG1* among regulators activated at ages 50 to 59 [4]. This bet adds a named set of genes on one trajectory across menopause, tested by selecting genes in younger donors only."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Locate the genes in single-nucleus data",
+        "plan": "In published single-nucleus RNA data from postmenopausal ovaries spanning several decades, find which cell types express *LMO3*, *PLAG1*, *ACADL*, and *LINC00954*, and model their per-cell expression against exact age with donor as the unit.",
+        "outcomes": "A per-cell rise in one stromal population would support an intrinsic program. A rise explained by changing cell proportions would make these genes markers of composition. No age trend in either would weaken the bet."
+      },
+      {
+        "title": "Replicate in a second bulk cohort",
+        "plan": "Repeat the selection in younger donors and the test in older donors in an independent ovarian RNA cohort with exact ages, hormone-therapy history, and surgical rather than post-mortem tissue.",
+        "outcomes": "Most of the steepest early risers rising again after menopause would confirm the pattern. Agreement for the four named genes only would narrow it. Random slopes after menopause would point to a GTEx-specific effect."
+      },
+      {
+        "title": "Stain ovaries across postmenopausal decades",
+        "plan": "Measure LMO3, PLAG1, and ACADL protein or RNA in situ in postmenopausal ovaries removed at surgery from women in their 50s, 60s, and 70s, and relate the signal to stromal markers and androgen-producing cells.",
+        "outcomes": "Signal rising with age within defined stromal cells would locate the program. Signal confined to vessels or immune cells would call for a different interpretation. Flat signal would leave the RNA trend unexplained at the tissue level."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which cells in the postmenopausal ovary make these genes?",
+      "a": "The postmenopausal ovary consists mainly of stroma, with blood vessels, immune cells, and some steroid-producing cells. *ACADL* encodes a mitochondrial enzyme of fatty-acid oxidation, whereas *PLAG1* and *LMO3* encode transcriptional regulators and *LINC00954* is a long noncoding RNA, so the rise could occur in different cells. Single-nucleus data would show whether one population carries all four."
+    },
+    {
+      "q": "Is the program specific to the ovary?",
+      "a": "The same selection-and-test design can be run on other GTEx tissues, such as uterus, vagina, and breast, which also change at menopause. A program shared by these tissues would point to the systemic hormonal change, while one confined to the ovary would point to local aging of the gonad."
+    }
+  ],
+  "prior_art": "Watson et al. analyzed the proteome of 28 postmenopausal ovaries and concluded that the organ undergoes active and continuous molecular remodeling with age [1]. Byrne et al. profiled single nuclei from postmenopausal ovaries and reported expansion of stress-associated stromal states and vascular and immune depletion with age, with support from GTEx bulk data [2], and the Menopause Cell Map placed postmenopausal senescence in endothelial and stromal compartments [3]. Liu et al. analyzed GTEx ovaries by decade and named *PLAG1* among master regulators activated at ages 50 to 59 [4]. None of these studies names *LMO3* or *ACADL*. We add a set of genes that rise along one trajectory across menopause, identified in donors aged 20 to 49 and tested in donors aged 50 to 79 under three models.",
+  "data": [
+    {
+      "name": "GTEx v8 (open access)",
+      "detail": "Gene TPM from RNA-SeQC for 180 ovary samples, sample attributes (RIN, ischemic time, center, expression batch), and subject phenotypes (decade of age, Hardy scale); 178 donors with complete covariates.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Watson et al. 2026, Aging Cell. “The human ovary exhibits dynamic molecular remodeling in the decades post-menopause.”",
+      "url": "https://doi.org/10.1111/acel.70714"
+    },
+    {
+      "n": 2,
+      "text": "Byrne et al. 2026, bioRxiv (preprint). “Single-nucleus profiling reveals age-associated remodeling opposed by parity in the postmenopausal human ovary.”",
+      "url": "https://doi.org/10.64898/2026.05.11.724381"
+    },
+    {
+      "n": 3,
+      "text": "VanBenschoten et al. 2025, bioRxiv (preprint). “A single-cell atlas inclusive of age-related menopause reveals global tissue and ovarian remodeling.”",
+      "url": "https://doi.org/10.1101/2025.06.20.660779"
+    },
+    {
+      "n": 4,
+      "text": "Liu et al. 2023, Frontiers in Endocrinology. “Molecular mechanisms regulating natural menopause in the female ovary: a study based on transcriptomic data.”",
+      "url": "https://doi.org/10.3389/fendo.2023.1004245"
+    },
+    {
+      "n": 5,
+      "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    }
+  ],
+  "sketch": "sketches/postmenopausal-ovary-genes.svg"
+}

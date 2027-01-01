@@ -1,0 +1,240 @@
+{
+  "slug": "tespa1-autoimmunity",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Drug targets",
+  "topics": [
+    "Human genetics",
+    "Autoimmunity",
+    "Allergy",
+    "Drug safety"
+  ],
+  "title": "*TESPA1* R282C, a known eczema risk allele, may lower the risk of autoimmune disease outside the thyroid",
+  "short": "TESPA1 immune trade-off",
+  "card": "In about half a million Finns, the *TESPA1* allele R282C, known to raise eczema and asthma risk, comes with less autoimmune disease outside the thyroid. TESPA1 drugs may inherit this trade-off.",
+  "significance": "A variant in the T-cell signaling gene *TESPA1* that raises the risk of eczema and asthma may also protect against autoimmune diseases outside the thyroid, such as type 1 diabetes, celiac disease, and psoriasis. About one Finn in 83 carries it. The eczema and asthma link has been published, but the protection had not been reported. Mice lacking TESPA1 show the same split, with milder arthritis and stronger allergy. If the variant weakens the protein, as the mice suggest, a drug that blocks TESPA1 to treat autoimmune disease should be expected to bring more allergic disease. A drug that boosts it against allergy could bring more autoimmunity. Which way the variant changes the protein has not yet been measured.",
+  "summary": "We propose that R282C, a missense allele of *TESPA1* already known to raise the risk of atopic dermatitis (eczema) and asthma, may lower the risk of autoimmune diseases outside the thyroid. TESPA1 is an adaptor protein of T cells that tunes signaling from the T-cell receptor [1] and binds inositol trisphosphate receptors in T and B cells [2]. R282C (rs183884396) is carried on 0.6% of chromosomes in FinnGen, about 12 times more often than in UK Biobank. Its eczema and asthma associations come from Finnish and other biobank studies [3–5]. Mice lacking TESPA1 show the same split, with milder collagen-induced arthritis [6] but stronger IgE-driven allergy and airway inflammation [7, 8]. We found no report that R282C lowers autoimmune risk in people.\n\nIn public summary statistics from FinnGen release 12 (R12) [9], each copy of R282C lowered the odds of non-thyroid autoimmune disease by 21% (log odds −0.235; P = 3.2 × 10⁻⁹; 70,570 cases) (Fig. 1B). Across all 2,470 FinnGen endpoints, 23 passed a Bonferroni threshold. The 15 asthma, allergy, and eczema endpoints among them all showed higher risk, the 6 autoimmune endpoints (including drugs used for them) all showed lower risk, and the 2 lymphoid cancer endpoints showed higher risk. No other kind of disease passed (Fig. 1A). The odds of sarcoidosis, type 1 diabetes, and celiac disease fell by about half or more. The allele was also associated with 71% higher odds of non-Hodgkin lymphoma (P = 8.2 × 10⁻⁷; 5,225 cases). This is the weakest part of the evidence (see below). A common, unlinked *TESPA1* missense allele, R19H, showed a similar split in an exploratory look-up (Fig. 1C).\n\nR282C lies on a rare Finnish haplotype (a stretch of chromosome inherited as a block) that it shares with 13 variants (r² ≥ 0.5). These reach 1.38 Mb away, into a region near *RPS26* and *IL23A* where common variants also associate with autoimmune disease, so a linked variant could cause the protection (Fig. 2A). For non-thyroid autoimmune disease, the evidence favors R282C over these variants. It is the most strongly associated variant in the 2.3-Mb window, FinnGen's fine-mapping gives it most of the posterior probability (Fig. 2B), and its autoimmune and eczema signals colocalize with R282C as the shared variant (posterior probability 0.999). When the association of each linked variant was removed statistically (conditioning), R282C kept |z| ≥ 2.10, a narrow margin above the usual threshold of 1.96, while none of the 13 kept more than 0.37 after conditioning on R282C (Fig. 2C, D). A rarer variant near *DNAJC14*, carried on part of the R282C haplotype and also in the fine-mapped set, kept |z| 2.08 given R282C while R282C kept 3.71 given it, so a second contribution from that part of the haplotype is not excluded. The thyroid part behaves differently. For autoimmune hypothyroidism, a variant near *IL23A* explains the signal better, so the claim is limited to non-thyroid disease. The lymphoma association is the weakest part. It cannot be assigned to R282C rather than its neighbors, and outside Finland, where the allele is too rare for adequate power, the lymphoma estimate pointed the other way (Fig. 1D).\n\nThe consequence for drugs depends on whether R282C weakens or strengthens TESPA1, which has not been measured. AlphaMissense predicts the substitution to be damaging [10], and mice lacking the protein mirror the human pattern, so the simplest explanation is that R282C reduces TESPA1 function. If so, inhibiting TESPA1 in T cells, for example with an oligonucleotide or a degrader, would be expected to lower non-thyroid autoimmune risk at the price of more eczema, asthma, and hay fever. Raising TESPA1 activity against allergy, as the mouse asthma work suggests [8], could raise autoimmune risk. The unresolved lymphoma signal adds a long-term safety question to answer before either route is tried. Editing R282C into human T cells and fitting it jointly with its linked variants in FinnGen's individual-level data would be the most direct test of both points.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a phenome-wide plot in which the only FinnGen endpoints passing a Bonferroni threshold are asthma, allergy, and eczema endpoints with higher risk, autoimmune endpoints with lower risk, and lymphoid cancers with higher risk; a forest plot of R282C log odds for 15 endpoints; a scatter plot of R19H against R282C effects; and a forest plot comparing FinnGen with UK Biobank and Million Veteran Program estimates.",
+      "caption": "In FinnGen, *TESPA1* R282C is associated with lower non-thyroid autoimmune risk as well as higher atopic and lymphoma risk. (A) Signed −log₁₀ P of R282C for the 234 of 2,470 FinnGen R12 endpoints with P < 0.05 (the source lists no estimate for the others), positive when the allele raises risk. Dashed lines mark the Bonferroni threshold (P = 2.0 × 10⁻⁵); all 23 endpoints beyond it are colored. Gray bands alternate between FinnGen endpoint categories. (B) Log odds per R282C allele with 95% confidence intervals for 15 endpoints. Blue, atopic endpoints (association published); magenta, autoimmune endpoints; open gray, all autoimmune disease, which includes thyroid disease; light gray, autoimmune hypothyroidism, whose signal follows a linked variant (Fig. 2); violet, lymphoma. (C) Log odds per allele of the common *TESPA1* missense allele R19H (rs62623446; 4.7% of FinnGen chromosomes; r² = 0.0003 with R282C) against R282C for the same 15 endpoints, with 95% intervals for R19H; colors as in B. This comparison with R282C is exploratory. (D) Log odds per R282C allele in FinnGen (filled) and outside Finland (open; UK Biobank, combined with Million Veteran Program Europeans by inverse-variance weighting where that cohort is available). Every non-Finnish test had at most 68% power at the FinnGen effect size.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: marginal association strength of R282C, 13 linked variants, and one rarer credible-set variant along chromosome 12 for four endpoints with a gene map; bars of R282C's fine-mapping posterior in four credible sets; a scatter plot of conditional z scores for three autoimmune endpoints; and a summary of the conditional analysis for 15 endpoints.",
+      "caption": "Fine-mapping and conditioning favor R282C over its closely linked variants for the non-thyroid autoimmune and atopic signals, the thyroid signal follows a linked variant near *IL23A*, and the lymphoma signal cannot be resolved. (A) Marginal |z| of R282C (diamond), the 13 variants with r² ≥ 0.5 to it (FinnGen SISu v4.2 panel; black ticks above the gene map), and a rarer variant from the non-thyroid credible set near *DNAJC14* (open circles; gray tick) for four endpoints. Gray bars are protein-coding genes (GENCODE v44). (B) Posterior probability of R282C (colored) and of the next most probable variant (gray) in the FinnGen SuSiE credible set that contains R282C, for four endpoints. (C) Two-variant conditional analysis from summary statistics, with FinnGen in-sample linkage. Each point is one linked variant: horizontal, |z| of R282C after conditioning on it; vertical, its z after conditioning on R282C, positive in the direction of R282C's effect. Dashed lines mark |z| = 1.96; the shaded region is where R282C is preferred. (D) For each of the 15 endpoints, the smallest |z| of R282C given any linked variant (filled) and the largest |z| of a linked variant given R282C (open circle, or open square when it runs opposite to R282C), with the resulting call: R282C preferred, a linked variant preferred, or unresolved.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Across all FinnGen endpoints, R282C lowers autoimmune risk and raises atopic and lymphoid cancer risk, and no other kind of disease passes a phenome-wide threshold.",
+      "body": "In FinnGen R12 [9], R282C raised the odds of atopic dermatitis (log odds +0.392 per allele, odds ratio 1.48; P = 5.7 × 10⁻¹⁶; 31,245 cases), childhood asthma (+0.642; P = 8.4 × 10⁻¹²), allergic rhinitis (+0.425; P = 8.3 × 10⁻¹¹), and asthma (+0.220; P = 2.1 × 10⁻⁸), as published for eczema and asthma [3–5]. It lowered the odds of autoimmune disease (−0.218; P = 3.2 × 10⁻¹²; 128,075 cases) and, when thyroid disease was left out, of non-thyroid autoimmune disease (−0.235, odds ratio 0.79, 95% confidence interval 0.73 to 0.85; P = 3.2 × 10⁻⁹; 70,570 cases). Individual diseases moved the same way: sarcoidosis (−0.891; P = 1.3 × 10⁻⁷), psoriasis (−0.441; P = 2.8 × 10⁻⁶), celiac disease (−0.678; P = 2.1 × 10⁻⁵), type 1 diabetes (−0.711; P = 3.3 × 10⁻⁵), rheumatoid arthritis (−0.330; P = 5.6 × 10⁻⁵), and inflammatory bowel disease (−0.311; P = 0.0015). Non-Hodgkin lymphoma rose (+0.539, odds ratio 1.71; P = 8.2 × 10⁻⁷).\n\nFinnGen's browser lists all 2,470 R12 endpoints for the variant. With a Bonferroni threshold of P < 2.0 × 10⁻⁵, 23 endpoints passed. All 15 endpoints in the asthma, allergy, or eczema group had higher risk, all 6 autoimmune endpoints (including reimbursement for rheumatic disease and second-line drugs for Crohn's disease) had lower risk, and both lymphoid cancer endpoints had higher risk. No endpoint from any other disease area passed. Ensembl VEP places the change at arginine 282 of the canonical transcript (ENST00000449076; R144C in shorter isoforms), with an AlphaMissense score of 0.71 (likely pathogenic) [10] and a CADD score of 32.",
+      "limitations": "This is one cohort with registry-defined endpoints. The endpoints overlap (the composite contains the single diseases, and several asthma endpoints share cases), so the 23 passing endpoints are not 23 independent findings. The non-thyroid split is exploratory.",
+      "data": "FinnGen R12 public summary statistics (15 endpoints, 5-Mb window around *TESPA1*) and endpoint manifest; FinnGen PheWeb variant page for 12:54963054:G:A; Ensembl release 116 VEP",
+      "method": "Log odds per allele and P values are FinnGen's REGENIE estimates read by remote tabix query; odds ratios are exp(β), with 95% intervals exp(β ± 1.96 SE). The Bonferroni threshold is 0.05 divided by the 2,470 endpoints, and the source lists estimates only for endpoints with P < 0.05. A large language model (Claude Opus 5.5, Anthropic), rather than a fixed scheme, assigned the 23 passing endpoints to disease groups, and the mapping is listed in the code. Two endpoints in the asthma, allergy, or eczema group (chronic lower respiratory diseases, and reimbursement for asthma or chronic obstructive pulmonary disease) are broader respiratory endpoints, and one of the two lymphoid cancer endpoints (primary lymphoid and hematopoietic cancers) is a broad blood cancer endpoint."
+    },
+    {
+      "heading": "An unlinked, common TESPA1 missense allele, R19H, shows a similar split for eczema, non-thyroid autoimmune disease, and lymphoma.",
+      "body": "R19H (rs62623446) is carried on 4.7% of FinnGen chromosomes, is essentially unlinked to R282C (r² = 0.0003 in the FinnGen reference panel), and is an established asthma allele [11]. In the same FinnGen files it raised atopic dermatitis (+0.110; P = 4.6 × 10⁻⁸), allergic rhinitis (+0.098; P = 3.9 × 10⁻⁴), childhood asthma (+0.118; P = 0.0036), non-follicular lymphoma (+0.170; P = 0.0021), and non-Hodgkin lymphoma (+0.117; P = 0.015). It lowered non-thyroid autoimmune disease (−0.049; P = 7.6 × 10⁻⁴), rheumatoid arthritis (−0.124; P = 2.3 × 10⁻⁵), and sarcoidosis (−0.156; P = 0.0013) (Fig. 1C). Autoimmune hypothyroidism went the other way (+0.061; P = 1.8 × 10⁻⁴), and the autoimmune composite was null (−0.003; P = 0.80).",
+      "limitations": "The R19H look-up is exploratory and uses the same cohort as the R282C results, so it is supporting rather than independent evidence. The opposite thyroid effect of R19H is unexplained, and which way R19H changes TESPA1 function is unknown.",
+      "data": "FinnGen R12 public summary statistics (same 15 endpoints); FinnGen LD server (SISu v4.2 panel); Ensembl release 116 VEP",
+      "method": "Rows for 12:54974507:C:T were read from the same regional extracts; linkage with R282C is the r² returned by the FinnGen LD server for the pair."
+    },
+    {
+      "heading": "Fine-mapping, colocalization, and conditioning favor R282C over 13 closely linked variants for non-thyroid autoimmune disease, while the thyroid signal follows a variant near IL23A.",
+      "body": "R282C is the most strongly associated variant within 2.3 Mb for both non-thyroid autoimmune disease and atopic dermatitis. In FinnGen's SuSiE fine-mapping, its posterior probability is 0.97 in a one-variant atopic dermatitis credible set, 0.82 for allergic rhinitis, 0.66 in a nine-variant non-thyroid autoimmune set, and 0.52 in an eight-variant set for all autoimmune disease (Fig. 2B). Colocalization of the single effects [12] gave a posterior probability of a shared variant of 0.999 for non-thyroid autoimmune disease with atopic dermatitis and 0.998 for all autoimmune disease with atopic dermatitis, with R282C as the top shared variant each time (0.994 for the first pair with a fivefold smaller prior for sharing).\n\nThirteen variants have r² of 0.59 to 0.92 with R282C in the reference panel (0.63 to 0.88 in FinnGen's own genotypes), all on the same rare haplotype (D′ ≥ 0.87). For non-thyroid autoimmune disease, R282C kept |z| ≥ 2.10 after conditioning on any one of them, and none kept |z| above 0.37 after conditioning on R282C. This held with every r² shifted by ±0.03 (no linked variant above 0.61) and with reference-panel linkage (R282C ≥ 2.15, no linked variant above 1.07). The nine-variant credible set also holds a rarer variant, 12:55828338 near *DNAJC14* (r² 0.32), which kept |z| 2.08 given R282C while R282C kept 3.71 given it (fine-mapping posterior 0.01 against 0.66). That pair is unresolved by the two-variant rule (1.94 to 2.23 across the r² shifts, 2.92 with reference-panel linkage). Atopic dermatitis and allergic rhinitis also favored R282C at every r² shift, and psoriasis narrowly did (|z| 2.00) except with r² raised by 0.03. With reference-panel linkage, only allergic rhinitis did. Asthma and childhood asthma were unresolved (R282C fell to 1.67 and 1.69). For all autoimmune disease, R282C was never explained away (smallest |z| 2.13), but the *DNAJC14* variant and two distal variants near *SMARCC2* and *IL23A* kept |z| of 1.98 to 2.20. For autoimmune hypothyroidism a linked variant was preferred: 12:56340993, near *IL23A*, kept |z| 3.02, while R282C fell to 0.09. The strongest hypothyroidism signal in the window is a common variant near *RPS26* (P = 5 × 10⁻²⁶), unlinked to R282C. Sarcoidosis marginally preferred a variant near *CD63* (2.10 against 0.87). For celiac disease R282C kept |z| 2.82, but linked variants kept residual signals in the opposite direction, and the other single diseases were unresolved.",
+      "limitations": "These are approximations from summary statistics, with linkage taken from FinnGen's fine-mapping output and an assumed coupling phase; no joint fit of individual-level haplotypes has been done. Reference-panel r² differs from the in-sample r² by up to 0.08, enough to change the calls for atopic dermatitis and psoriasis. The non-thyroid result rests on narrow margins for the closest variants, the rarer *DNAJC14* variant is not separated from R282C, and a causal variant absent from the imputation panel would not be tested. Colocalization with default priors gives high values easily when one variant dominates both credible sets.",
+      "data": "FinnGen R12 summary statistics and SuSiE fine-mapping (full per-variant output); FinnGen LD server, SISu v4.2 panel (all variants with r² ≥ 0.1 within 5 Mb); GENCODE v44",
+      "method": "Partners are all variants with r² ≥ 0.5 to R282C in the reference panel plus every member of the credible sets that contain R282C in the four fine-mapped endpoints (one more variant). Linkage for conditioning is the in-sample r² to R282C reported in FinnGen's fine-mapping of non-thyroid autoimmune disease, with reference-panel r² as a sensitivity check. z(i | j) = (zᵢ − r zⱼ) / √(1 − r²), with r = +√r² because both alleles are minor. R282C is preferred if it keeps |z| ≥ 1.96 given every partner and no partner keeps |z| ≥ 1.96 given R282C; a partner is preferred if the reverse holds for it. All 15 endpoints of Fig. 1B were analyzed. Colocalization follows coloc's per-signal Bayes factor method on SuSiE log Bayes factors (priors 1 × 10⁻⁴, 1 × 10⁻⁴, and 5 × 10⁻⁶)."
+    },
+    {
+      "heading": "The lymphoma association spans B-cell subtypes and is too large to come from the extra eczema in carriers, but it cannot yet be assigned to R282C.",
+      "body": "Besides non-Hodgkin lymphoma (+0.539; P = 8.2 × 10⁻⁷) and non-follicular lymphoma (+0.508; P = 1.7 × 10⁻⁴), R282C raised follicular lymphoma (+0.723; P = 1.2 × 10⁻⁴), diffuse large B-cell lymphoma (+0.614; P = 0.0016), and lymphoid leukemia (+0.652; P = 1.7 × 10⁻⁴) in FinnGen. Because these are mostly B-cell cancers, a misdiagnosed cutaneous T-cell lymphoma in people with eczema is unlikely to explain the signal. Extra eczema in carriers cannot account for it either. Atopic dermatitis affects 6.7% of FinnGen participants and 9.7% at the carriers' odds, so even if eczema tripled lymphoma risk, carriers' lymphoma odds would rise by about 5%, compared with the 71% observed.\n\nThe conditional analysis could not separate R282C from its linked variants for lymphoma. For non-Hodgkin lymphoma, R282C fell to |z| 1.42 given its closest partner, and no partner exceeded 1.03 given R282C. For non-follicular lymphoma, R282C fell to 0.55 (Fig. 2D). Outside Finland, the combined Million Veteran Program and UK Biobank estimate was −0.258 (95% interval −1.03 to 0.52; power 0.39), which differs from FinnGen at P = 0.052.",
+      "limitations": "The lymphoma association belongs to the R282C haplotype and cannot yet be assigned to R282C itself. It comes from one cohort, and the only non-Finnish estimate points the other way at low power. The eczema bound assumes that eczema raises lymphoma risk threefold, which is deliberately generous.",
+      "data": "FinnGen PheWeb variant page (lymphoma and leukemia endpoints); FinnGen R12 summary statistics; FinnGen meta-analysis files with Million Veteran Program and UK Biobank columns",
+      "method": "The eczema bound computes carriers' eczema prevalence from the FinnGen prevalence and the allele's odds ratio, then the lymphoma odds ratio that an assumed threefold eczema effect would produce, (1 + 2q₁) / (1 + 2q₀). The heterogeneity P compares the FinnGen and combined non-Finnish estimates with a two-sided z test."
+    },
+    {
+      "heading": "Outside Finland the allele is about 12 times rarer, and no non-Finnish test has the power to confirm or refute the associations.",
+      "body": "R282C is carried on 0.05% of UK Biobank chromosomes (allele frequency 0.0005), compared with 0.6% in FinnGen. FinnGen's public meta-analysis files carry per-study estimates for UK Biobank and, for some endpoints, the Million Veteran Program [9]. For non-thyroid autoimmune disease, UK Biobank gave −0.273 (standard error 0.269; P = 0.31; power 0.22 at the FinnGen effect). Psoriasis combined to −0.343 (one-sided P = 0.0497; power 0.68), rheumatoid arthritis to −0.267 (power 0.36), and autoimmune hypothyroidism to −0.166 (one-sided P = 0.0995; power 0.40). On the atopic side, atopic dermatitis in UK Biobank gave +0.316 (P = 0.29; power 0.37), while asthma (−0.022; power 0.49) and allergic rhinitis (−0.049) were null (Fig. 1D).",
+      "limitations": "None of these tests can confirm or refute the claim. Even the published atopic association does not reach significance outside Finland. The non-Finnish endpoints are FinnGen's harmonized definitions and may differ from the Finnish ones.",
+      "data": "FinnGen R12 meta-analysis files (FinnGen with UK Biobank; FinnGen with Million Veteran Program Europeans and UK Biobank), per-study columns",
+      "method": "Per-study estimates were combined by fixed-effect inverse-variance weighting; one-sided P values are in the FinnGen direction, and power is for a one-sided test at α = 0.05 at the FinnGen log odds."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "A linked variant on the same rare haplotype, near the autoimmune region of *RPS26* and *IL23A*, could still cause the protection.",
+      "body": "R282C shares a rare Finnish haplotype with 13 variants reaching 1.38 Mb away. After conditioning, computed from summary statistics rather than a joint fit of individual data, it keeps |z| ≥ 2.10, just above the threshold of 1.96. A rarer variant on part of the haplotype near *DNAJC14* also keeps a residual signal given R282C. The thyroid signal already follows a variant near *IL23A*, sarcoidosis slightly favors a variant near *CD63*, and an earlier study reported autoimmune colocalization at this locus, which it places near *RPS26* [4]. A variant missing from the imputation panel would not be tested at all."
+    },
+    {
+      "heading": "The finding comes from one cohort, and the restriction to non-thyroid disease is exploratory.",
+      "body": "The allele is about 12 times rarer outside Finland, and no non-Finnish test had the power to confirm or refute it. Even the published eczema association does not reach significance there. The non-thyroid split is exploratory. The supporting R19H look-up is also exploratory and comes from the same cohort, and its opposite effect on autoimmune hypothyroidism is unexplained. The protective pattern could partly reflect data-dependent analytic choices."
+    },
+    {
+      "heading": "Which way R282C changes TESPA1 has not been measured, so the drug implications could run the other way.",
+      "body": "The reading that R282C weakens TESPA1 rests on an AlphaMissense score [10] and on mouse knockouts studied in separate papers for arthritis [6] and allergy [7][8]. A missense change can also alter how a protein binds its partners without lowering its activity. If R282C changed TESPA1 in some other way, neither blocking nor boosting the protein would be expected to reproduce the human pattern, and the trade-off a drug would inherit would be unknown."
+    },
+    {
+      "heading": "Even if TESPA1 inhibition protected against autoimmunity, it would bring more allergic disease and possibly lymphoma.",
+      "body": "Each copy of R282C raised the odds of atopic dermatitis by 48% and of childhood asthma more steeply, so a drug that mimics it would likely trade one immune disease for another. The haplotype also carried 71% higher odds of non-Hodgkin lymphoma across B-cell subtypes. That signal cannot be assigned to R282C, and the only non-Finnish estimate pointed the other way at low power. Still, a long-term lymphoma risk would need to be ruled out before inhibiting TESPA1 in people."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Fit the haplotype jointly in FinnGen",
+        "plan": "Phase the haplotype in FinnGen's individual-level data and fit R282C jointly with its linked variants, including the rarer variant near *DNAJC14*, for non-thyroid autoimmune disease, autoimmune hypothyroidism, and non-Hodgkin lymphoma, so that the conditional tests no longer depend on a reference panel and an assumed coupling phase.",
+        "outcomes": "R282C keeping P < 0.001 for non-thyroid autoimmune disease while no linked variant keeps P < 0.05 would place the protection on R282C. Both keeping signal would leave the haplotype unresolved. If R282C's effect fell by more than half while a linked variant stayed at P < 0.05, the protection would move to that variant and the region near *RPS26* and *IL23A*."
+      },
+      {
+        "title": "Edit R282C into human T cells",
+        "plan": "Base-edit R282C into primary human CD4 T cells from several donors and compare T-cell receptor-induced calcium flux, ERK activation, and cytokine output with unedited cells from the same donors. Include *TESPA1* knockout cells as a loss-of-function reference, and measure TESPA1 protein in each.",
+        "outcomes": "Signaling changes that match the knockout would show that R282C weakens TESPA1, so that inhibiting it would be expected to lower non-thyroid autoimmune risk at the price of more allergic disease. Changes opposite to the knockout would reverse that conclusion for drugs. No change in T cells would point to B cells or another route."
+      },
+      {
+        "title": "Replicate in people and test in mice",
+        "plan": "Pool non-Finnish biobanks such as UK Biobank and All of Us until the analysis has at least 80% power at the FinnGen effect size, test R282C in other cohorts of Finnish ancestry, and include lymphoma. Make knock-in mice carrying the substitution at the equivalent residue, if conserved, and test them in collagen-induced arthritis and in IgE-driven allergy and airway inflammation, beside TESPA1-deficient mice.",
+        "outcomes": "Replicated protection, and knock-in mice that repeat the knockout's split, would support the trade-off that TESPA1 drugs may inherit. Replication of the atopic effect without the autoimmune one would narrow the claim. A non-Finnish interval that excludes protection would argue against it, and a replicated lymphoma excess would weigh against TESPA1 inhibitors."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does R282C weaken or strengthen TESPA1?",
+      "a": "It is unknown. Mice lacking TESPA1 have weaker T-cell receptor signaling [1] and hyper-responsive mast cells [7], which would fit less autoimmunity and more allergy, and AlphaMissense predicts the substitution to be damaging [10]. A cell assay of the edited allele is the first thing to do, because the direction of the drug consequence depends on it."
+    },
+    {
+      "q": "Why would thyroid autoimmunity behave differently?",
+      "a": "At this locus the hypothyroidism signal follows a linked variant near *IL23A* and a strong common signal near *RPS26*, both separate from R282C. The common allele R19H also raised hypothyroidism risk while lowering non-thyroid autoimmune risk. Whether TESPA1 itself acts differently in thyroid autoimmunity, or the thyroid signal belongs to neighboring genes, needs the haplotype-resolved analysis."
+    },
+    {
+      "q": "Should the lymphoma signal stop work on TESPA1 inhibitors?",
+      "a": "Not on its own. It comes from one cohort, cannot yet be assigned to R282C, and points the other way outside Finland at low power. Mouse work ties TESPA1 to B-cell responses [6] and to the upkeep of blood and leukemia stem cells, where its loss suppressed a myeloid leukemia [13]. Neither result predicts which way lymphoma risk would move, so lymphoid cancer is a risk to track in any long-term program."
+    }
+  ],
+  "prior_art": "The eczema association of rs183884396 was reported by Sliz and colleagues [3], and Oliva and colleagues fine-mapped it to R282C [5]. Saarentaus and colleagues added asthma [4], and Niemi and colleagues noted that the substitution may be damaging [14]. In mice, Tespa1 loss attenuates collagen-induced arthritis [6] and enhances IgE-driven allergy [7] and airway inflammation [8], in separate studies. Saarentaus and colleagues also reported, in one sentence, that autoimmune diseases colocalize with an asthma locus at 12q13.2, which they place near *RPS26* elsewhere in the paper, without naming a variant or a direction for the autoimmune signal [4]. Peng and colleagues listed *TESPA1*, through R19H, as a locus shared by hypothyroidism and rheumatoid arthritis, also without a direction [15]. The protective values are visible in FinnGen's public browser, but we found no report of the autoimmune-protective direction of R282C, its restriction to non-thyroid disease, the lymphoma association, or a conditional analysis that favors R282C over its linked variants.",
+  "data": [
+    {
+      "name": "FinnGen R12",
+      "detail": "Public summary statistics for 15 endpoints (regional extracts around *TESPA1*), SuSiE fine-mapping for four endpoints, the endpoint manifest, the PheWeb variant pages for R282C and R19H (2,470 endpoints), and the LD server (SISu v4.2 panel).",
+      "links": [
+        {
+          "label": "finngen.fi",
+          "url": "https://www.finngen.fi/en/access_results"
+        },
+        {
+          "label": "r12.finngen.fi",
+          "url": "https://r12.finngen.fi/variant/12-54963054-G-A"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen meta-analysis files with UK Biobank and the Million Veteran Program",
+      "detail": "Per-study columns for R282C from FinnGen's public R12 meta-analyses with UK Biobank (six endpoints) and with Million Veteran Program Europeans and UK Biobank (five endpoints).",
+      "links": [
+        {
+          "label": "finngen.fi",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl release 116 and GENCODE v44",
+      "detail": "Variant Effect Predictor consequences of R282C and R19H with AlphaMissense and CADD scores; protein-coding gene coordinates for the locus map.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        },
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Wang et al. 2012, Nature Immunology. “Tespa1 is involved in late thymocyte development through the regulation of TCR-mediated signaling.”",
+      "url": "https://doi.org/10.1038/ni.2301"
+    },
+    {
+      "n": 2,
+      "text": "Matsuzaki et al. 2012, FEBS Open Bio. “Tespa1 is a novel inositol 1,4,5-trisphosphate receptor binding protein in T and B lymphocytes.”",
+      "url": "https://doi.org/10.1016/j.fob.2012.08.005"
+    },
+    {
+      "n": 3,
+      "text": "Sliz et al. 2022, Journal of Allergy and Clinical Immunology. “Uniting biobank resources reveals novel genetic pathways modulating susceptibility for atopic dermatitis.”",
+      "url": "https://doi.org/10.1016/j.jaci.2021.07.043"
+    },
+    {
+      "n": 4,
+      "text": "Saarentaus et al. 2025, Nature Communications. “131 genetic loci highlight immunological pathways and tissues in nasal polyposis and asthma.”",
+      "url": "https://doi.org/10.1038/s41467-025-64847-4"
+    },
+    {
+      "n": 5,
+      "text": "Oliva et al. 2025, Nature Communications. “Integration of GWAS, QTLs and keratinocyte functional assays reveals molecular mechanisms of atopic dermatitis.”",
+      "url": "https://doi.org/10.1038/s41467-025-58310-7"
+    },
+    {
+      "n": 6,
+      "text": "Yao et al. 2018, Frontiers in Immunology. “Tespa1 deficiency dampens thymus-dependent B-cell activation and attenuates collagen-induced arthritis in mice.”",
+      "url": "https://doi.org/10.3389/fimmu.2018.00965"
+    },
+    {
+      "n": 7,
+      "text": "Wang et al. 2014, Journal of Experimental Medicine. “Tespa1 negatively regulates FcεRI-mediated signaling and the mast cell-mediated allergic response.”",
+      "url": "https://doi.org/10.1084/jem.20140470"
+    },
+    {
+      "n": 8,
+      "text": "Yang et al. 2020, Journal of Translational Medicine. “Tespa1 plays a role in the modulation of airway hyperreactivity through the IL-4/STAT6 pathway.”",
+      "url": "https://doi.org/10.1186/s12967-020-02621-4"
+    },
+    {
+      "n": 9,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 10,
+      "text": "Cheng et al. 2023, Science. “Accurate proteome-wide missense variant effect prediction with AlphaMissense.”",
+      "url": "https://doi.org/10.1126/science.adg7492"
+    },
+    {
+      "n": 11,
+      "text": "Ferreira et al. 2019, American Journal of Human Genetics. “Genetic architectures of childhood- and adult-onset asthma are partly distinct.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2019.02.022"
+    },
+    {
+      "n": 12,
+      "text": "Wallace 2021, PLOS Genetics. “A more accurate method for colocalisation analysis allowing for multiple causal variants.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1009440"
+    },
+    {
+      "n": 13,
+      "text": "Lu et al. 2023, Leukemia. “Tespa1 facilitates hematopoietic and leukemic stem cell maintenance by restricting c-Myc degradation.”",
+      "url": "https://doi.org/10.1038/s41375-023-01880-6"
+    },
+    {
+      "n": 14,
+      "text": "Niemi et al. 2026, Clinical and Experimental Allergy. “GWAS of second-generation antihistamine use: locus specificity and highlighted signalling pathways.”",
+      "url": "https://doi.org/10.1111/cea.70382"
+    },
+    {
+      "n": 15,
+      "text": "Peng et al. 2024, Frontiers in Immunology. “Investigating the shared genetic architecture between hypothyroidism and rheumatoid arthritis.”",
+      "url": "https://doi.org/10.3389/fimmu.2023.1286491"
+    }
+  ],
+  "sketch": "sketches/tespa1-autoimmunity.svg"
+}

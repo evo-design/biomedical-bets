@@ -1,0 +1,239 @@
+{
+ "slug": "ntrk2-islet-reversal",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Endocrinology",
+ "modality": "Drug targets",
+ "topics": [
+  "Pancreatic islets",
+  "Species differences",
+  "Neurotrophin receptors"
+ ],
+ "title": "Islet TrkB (*NTRK2*) RNA may flip between species: alpha- and delta-enriched in humans, beta-enriched in mice",
+ "short": "TrkB in human and mouse islets",
+ "card": "Islet TrkB (*NTRK2*) RNA may favor alpha and delta cells in humans but insulin-making beta cells in mice. Mouse evidence that BDNF releases insulin through beta-cell TrkB may not hold in people.",
+ "significance": "In human islets, glucagon-making alpha cells and somatostatin-making delta cells may carry more RNA for TrkB (*NTRK2*), the receptor for the growth factor BDNF, than insulin-making beta cells do. In mouse islets, beta cells carry the most. BDNF triggers insulin release from islets, and a mouse study found the truncated TrkB receptor on beta cells alone. The effect has therefore been interpreted as a direct action on beta cells. If human beta cells carry little TrkB, human responses to BDNF or TrkB agonists may run partly through glucagon or somatostatin cells. This would be interesting beyond this receptor because it would show that mouse islets, the usual model for such studies, can point to the wrong cell type for a drug target.",
+ "summary": "Islet *NTRK2* RNA, which encodes TrkB, the receptor for brain-derived neurotrophic factor (BDNF), may flip its cell-type pattern between humans and mice. In human islets it is higher in alpha (glucagon) and delta (somatostatin) cells than in beta (insulin) cells, whereas in mouse islets beta cells carry the most. In mice, the truncated isoform TrkB.T1 was found only in beta cells, where it mediates insulin release triggered by BDNF, and BDNF alone elicited insulin release from human islets as well [1]. That human response has been interpreted as the same beta-cell mechanism. If human beta cells carry little TrkB, part of the response to BDNF or to TrkB agonists may instead pass through alpha or delta cells and their signals to neighboring beta cells.\n\nAcross five human single-cell datasets, from Baron et al. [2], the Human Pancreas Analysis Program (HPAP) [3], Tritschler et al. [4], Muraro et al. [5], and a 48-donor atlas [6], pooled *NTRK2* RNA was higher in alpha than in beta cells in every dataset and in 37 of 38 donors. Delta cells also exceeded beta cells in every dataset. Across five mouse datasets, from Baron et al. [2], Tabula Muris Senis by two methods [7], a study of cardiac injury that sampled the pancreas [8], and a mouse islet atlas [9], beta cells carried the most in every dataset. Alpha cells exceeded beta cells in none of 29 mice or pooled samples (Fig. 1A). Sorted cells agree in both species [10, 11] (Fig. 1B). Among 6,300 one-to-one orthologs expressed in four human and four mouse datasets, *NTRK2* showed the second strongest reversal of this kind, after *PRLR* (Fig. 1D).\n\nThe difference concerns RNA and relative amounts. Antibodies have stained TrkB on human alpha cells [12, 13], but some antibodies also labeled human beta cells [13], and mouse alpha cells stain for TrkB and respond to BDNF [14]. *NTRK2* RNA was found in only 4.6% to 22.3% of human alpha cells, and the counts cannot separate full-length from truncated TrkB. About 30% of strongly biased orthologs also reverse between the species in the same data, so a reversal by itself is not rare. Whether human islet responses to BDNF or TrkB agonists depend on alpha or delta cells is untested.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Four-panel figure: NTRK2 RNA in alpha and delta cells relative to beta cells in five human and five mouse islet single-cell datasets with per-donor points, NTRK2 in sorted human alpha and beta cells and sorted mouse alpha, beta, and delta cells, a scatter of human against mouse alpha-to-beta ratios for one-to-one orthologs in one study of both species, and the ten strongest human-alpha, mouse-beta reversals across eight datasets.",
+   "caption": "*NTRK2* RNA favors alpha and delta cells in human islets and beta cells in mouse islets. (A) log2((CPM + 1) / (beta-cell CPM + 1)) for pooled alpha cells (filled circles) and delta cells (open diamonds), with alpha cells of single donors in gray (donors with at least 30 alpha and 30 beta cells; for Baron mouse, both animals, one with only 9 alpha cells). Right, donors with higher alpha- than beta-cell CPM. Human: Baron 2016, donors without diabetes (3), HPAP control donors (10), Tritschler 2022 (5), Muraro 2016 (3), and the 48-donor atlas, donors without diabetes (17). Mouse: Baron 2016 (2), Tabula Muris Senis droplet (4) and Smart-seq2 (7), Cortada 2024 (3), and the Hrovatin 2023 atlas (14). (B) Sorted cells: human TPM, mouse RPKM; bars are medians. (C) Baron 2016, the same protocol in both species: alpha-to-beta log2 ratio of 7,758 one-to-one orthologs at 5 CPM or more in alpha or beta cells of both species; dark gray, at least 2-fold in opposite directions; mid gray, at least 2-fold in the same direction. (D) Reversal score (the smallest human log2 alpha-to-beta ratio or mouse beta-to-alpha ratio over 4 human and 4 mouse datasets) for 6,300 orthologs at 2 CPM or more in all eight.",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "In five human single-cell datasets, alpha cells carried more *NTRK2* RNA than beta cells in 37 of 38 donors, and delta cells also exceeded beta cells.",
+   "body": "Pooled over cells, *NTRK2* came to 16.27 counts per million (CPM) in alpha cells and 1.90 in beta cells in donors without diabetes in the Baron data [2] (3 of 3 donors higher in alpha cells), 7.17 and 1.45 in HPAP control donors, who had neither diabetes nor islet autoantibodies [3] (9 of 10), 4.58 and 0.48 in Tritschler et al. [4] (5 of 5), 18.03 and 1.85 in Muraro et al. [5] (3 of 3), and 10.71 and 0.40 in donors without diabetes in the 48-donor atlas [6] (17 of 17). Delta cells carried 29.15, 9.77, 11.63, 15.42, and 11.54 CPM in the same five datasets (Fig. 1A).",
+   "limitations": "*NTRK2* is a low-abundance transcript in these data. It was detected in 4.6% to 22.3% of human alpha cells, 11.1% to 41.5% of delta cells, and 0.8% to 4.5% of beta cells. When counted per cell instead of per million counts, which keeps totals dominated by hormone transcripts out of the calculation, alpha cells still exceeded beta cells in 34 of 38 human donors and in none of the 29 mice or pooled samples. The HPAP donors and the 48-donor atlas may overlap, and all cells come from isolated islets.",
+   "data": "GEO GSE84133 (Baron et al. 2016); CZ CELLxGENE Discover file of the HPAP islets (Fasolino et al. 2022); CZ CELLxGENE Census, release of November 8, 2025 (Tritschler et al. 2022, Muraro et al. 2016, and the 48-donor atlas).",
+   "method": "Raw counts summed over the authors' alpha, beta, and delta cells (primary data only; donors without diabetes, which leaves out the one Baron donor with type 2 diabetes and, for HPAP, keeps the control donors without islet autoantibodies). Pooled CPM is the summed *NTRK2* count over a cell type divided by the summed counts of all genes in those cells, times one million. A donor counts if it has at least 30 alpha and 30 beta cells."
+  },
+  {
+   "heading": "In five mouse datasets, beta cells carried the most *Ntrk2* RNA, and alpha cells exceeded beta cells in none of 29 mice or pooled samples.",
+   "body": "Pooled *Ntrk2* came to 76.81 CPM in beta cells and 10.56 in alpha cells in the Baron data [2] (both mice higher in beta cells), 90.65 and 7.28 in the droplet data of Tabula Muris Senis [7] (0 of 4 mice higher in alpha cells), 174.59 and 9.46 in its Smart-seq2 data (0 of 7), 103.01 and 32.06 in the pancreas of untreated mice in a study of cardiac injury [8] (0 of 3), and 51.78 and 13.52 in a mouse islet atlas [9] (0 of 14). Delta cells were below beta cells in all five. With one protocol in both species, the Baron alpha-to-beta log2 ratio was +2.57 in humans and −2.75 in mice.",
+   "limitations": "The transcript is detected far more often in mouse beta cells (27.9% to 79.5% of cells) than in human beta cells (0.8% to 4.5%). In the one study that profiled both species with the same method, it was detected more often in mouse beta cells than in any human cell type (27.9% against at most 12.2%), so the mouse pattern is clearer than the human one. The datasets differ in strain, age, and method, and two of them are multi-organ atlases rather than islet studies.",
+   "data": "GEO GSE84133; CZ CELLxGENE Census, release of November 8, 2025 (Tabula Muris Senis droplet and Smart-seq2 data, Cortada et al. 2024, and the Hrovatin et al. 2023 atlas).",
+   "method": "As for the human datasets, cells of mice without disease (disease field normal). From the islet atlas, autoimmune-prone NOD mice and embryos are left out, as the human sets leave out autoantibody-positive donors, and three cell fractions sorted from one pooled juvenile islet preparation count as one sample. In the Baron data one mouse had only 9 alpha cells; both animals are shown in Fig. 1A, but only the other one enters the count of 29 mice or pooled samples."
+  },
+  {
+   "heading": "Sorted cells give the same reversal, with no overlap between cell types in either species.",
+   "body": "In sorted cells of adult human donors [10], *NTRK2* reached 3.35 to 10.33 TPM in 6 alpha-cell samples and 0.37 to 1.38 TPM in 7 beta-cell samples. In sorted mouse cells [11], *Ntrk2* reached 2.89 to 5.45 RPKM in 3 alpha-cell samples, 16.00 to 23.84 RPKM in 5 beta-cell samples, and 0.79 to 0.85 RPKM in 2 delta-cell samples (Fig. 1B).",
+   "limitations": "These are small series, each from one laboratory, and sorting itself can change gene expression. The human study reported transcriptomes of alpha and beta cells only, not delta cells.",
+   "data": "GEO GSE67543 (Blodgett et al. 2015) and GSE80673 (DiGruccio et al. 2016).",
+   "method": "Deposited TPM and RPKM values. The mouse reporter-positive samples were assigned to alpha or delta cells by whichever of *Gcg* and *Sst* was higher."
+  },
+  {
+   "heading": "Species reversals of alpha-to-beta bias are common, but *NTRK2* is among the strongest of them.",
+   "body": "In the Baron data, 7,758 one-to-one orthologs reached 5 CPM in alpha or beta cells of both species. Of these, 458 were at least 2-fold biased in both species, and 143 of them (31.2%) were biased in opposite directions. *NTRK2* ranked 7th by the size of its human-alpha, mouse-beta reversal, in the top 0.09% (Fig. 1C). Across four human and four mouse datasets, 6,300 orthologs reached 2 CPM in all eight. Of these, 81 were at least 2-fold biased in all eight and 22 of them (27.2%) reversed. *NTRK2* had the second largest human-alpha, mouse-beta reversal after *PRLR* (Fig. 1D).",
+   "limitations": "The ranks depend on the expression thresholds. At 5 CPM in all eight datasets, *NTRK2* drops out because Tritschler alpha cells carry 4.58 CPM. Because such reversals are common, this one needs functional tests before it can be considered important.",
+   "data": "GEO GSE84133; CZ CELLxGENE Census, release of November 8, 2025; Mouse Genome Informatics homology classes (release of December 21, 2026).",
+   "method": "One-to-one orthologs from MGI homology classes. For each dataset, log2((alpha CPM + 1) / (beta CPM + 1)). The reversal score of a gene is the smallest of its human ratios and its negated mouse ratios across the datasets compared."
+  }
+ ],
+ "against": [
+  {
+   "heading": "Antibody studies disagree on which human islet cells carry TrkB protein, and some place it on beta cells",
+   "body": "Shibayama and Koizumi found TrkB staining “specifically in the alpha-islet cells” of human pancreas [12]. Kalwat et al. saw mainly alpha-cell labeling with an antibody to full-length TrkB, but antibodies to the N-terminal part, which full-length and truncated TrkB share, labeled both alpha and beta cells [13]. Using immunogold, Fulgenzi et al. found TrkB on human beta-cell surfaces but not on a neighboring alpha cell, and they saw BDNF release insulin from human islets [1]. Human beta cells may therefore carry enough truncated TrkB for a direct response despite little RNA. The Human Protein Atlas, by contrast, scores TrkB as not detected in pancreatic endocrine cells [15]."
+  },
+  {
+   "heading": "Mouse alpha cells also carry TrkB and respond to BDNF, so the species difference is one of amount",
+   "body": "Alpha cells of mice stained with an anti-TrkB antibody, and BDNF lowered glucagon secretion [14]. Rat alpha cells also stained for BDNF and TrkB [16]. The mouse data here detect *Ntrk2* in 4.2% to 20.8% of alpha cells. A paracrine route through alpha cells therefore exists in mice as well, and the bet concerns which cell type carries most of the receptor, not whether alpha cells carry any."
+  },
+  {
+   "heading": "Sparse RNA counts cannot tell full-length TrkB from the truncated receptor",
+   "body": "The droplet and plate methods used here count reads near the 3′ end of transcripts or across whole transcripts without resolving the isoforms that differ by their final exons. *NTRK2* is also detected in only a minority of cells of every human type. Full-length TrkB signals through its kinase, while TrkB.T1 signals in other ways. The species reversal could hold for one isoform and not the other."
+  },
+  {
+   "heading": "Reversals between human and mouse islets are frequent, so this one may have no special functional importance",
+   "body": "In the same data, about 30% of orthologs with strong alpha-to-beta bias in both species reversed direction (143 of 458 in one study; 22 of 81 across eight datasets). Tritschler et al. reported cross-species marker switches broadly, and their supplementary tables list *NTRK2* as a human delta-cell marker that switches cell type in mouse and as a mouse beta-cell marker [4]. A strong RNA reversal justifies testing function but does not prove that function differs."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Map the receptor and its isoforms in intact pancreas",
+    "plan": "Stain human and mouse pancreas sections by in situ hybridization with probes specific for full-length and truncated *NTRK2*, together with *GCG*, *INS*, and *SST*, and stain the same tissue with antibodies validated on cells lacking TrkB.",
+    "outcomes": "For the truncated isoform, higher *NTRK2* in human alpha and delta cells than in beta cells, and the opposite in mouse, would strongly support the bet. A reversal limited to full-length TrkB would narrow it to kinase signaling. Similar beta-cell levels in both species in intact tissue would point to an artifact of islet isolation."
+   },
+   {
+    "title": "Find which human islet cells respond to BDNF",
+    "plan": "Image calcium in identified alpha, beta, and delta cells of human islets or reaggregated pseudoislets after BDNF or a TrkB agonist, and measure insulin, glucagon, and somatostatin secretion with and without blockers of somatostatin and glucagon signaling. Knock down *NTRK2* separately in sorted alpha, beta, and delta cells before reaggregation.",
+    "outcomes": "First responses in alpha or delta cells, or an insulin response that depends on paracrine signals or on *NTRK2* in non-beta cells, would support the bet. A direct beta-cell response that needs only beta-cell *NTRK2* would argue that the small beta-cell amount suffices."
+   },
+   {
+    "title": "Compare species side by side",
+    "plan": "Run the same perifusion protocol with BDNF or a TrkB agonist on mouse islets and human islets, and on human islets grafted into mice, measuring all three hormones.",
+    "outcomes": "Different hormone patterns between species, with human grafts behaving like human islets, would show that the RNA reversal has functional consequences. Matching patterns would suggest that small amounts of receptor in each cell type are enough."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Do delta cells matter here?",
+   "a": "Possibly most of all. Human delta cells carried more *NTRK2* than beta cells in all five datasets and were the type in which the transcript was detected most often (11.1% to 41.5% of cells), while mouse delta cells carried the least in the Baron data (1.05 CPM) and in sorted cells (0.79 to 0.85 RPKM). Because somatostatin restrains both insulin and glucagon release, a BDNF action on human delta cells could change insulin output indirectly."
+  },
+  {
+   "q": "Which other genes reverse like this?",
+   "a": "Across eight datasets, 22 orthologs reversed consistently: 6 in the *NTRK2* direction (higher in human alpha and mouse beta cells) and 16 the other way. *PRLR*, encoding the prolactin receptor, ranked first in the *NTRK2* direction, *NTRK2* second, and *KIAA0040* third. Receptors in this list are candidates for the same kind of mismatch between mouse models and human islets."
+  },
+  {
+   "q": "Have TrkB drugs already behaved differently across species?",
+   "a": "Yes, outside the islet. The TrkB agonist antibody TAM-163 decreased food intake or body weight in mice, rats, hamsters, and dogs but increased them in monkeys [17]. That result concerned appetite, not insulin, but it shows that TrkB pharmacology in rodents can mislead about primates."
+  }
+ ],
+ "prior_art": "TrkB protein on human alpha cells has been described. Shibayama and Koizumi reported TrkB staining “specifically in the alpha-islet cells” [12], and Kalwat et al. saw mainly alpha-cell labeling with a full-length TrkB antibody [13]. In mice, Fulgenzi et al. found TrkB.T1 only in beta cells [1], and Hanyu et al. found TrkB on alpha cells and lower glucagon release with BDNF [14]. The values behind the reversal are public in the single-cell deposits, and the supplementary tables of Tritschler et al. list *NTRK2* among human delta-cell markers that switch cell type in mouse [4]. But we did not find a statement that the alpha-to-beta ordering of *NTRK2* RNA reverses between human and mouse islets, or that human delta cells are enriched for it.",
+ "data": [
+  {
+   "name": "CZ CELLxGENE Census and Discover",
+   "detail": "Census release of November 8, 2025: alpha, beta, and delta cells of Tritschler et al. 2022 (human), Muraro et al. 2016, the 48-donor islet atlas, Tabula Muris Senis (droplet and Smart-seq2), Cortada et al. 2024, and the Hrovatin et al. 2023 mouse islet atlas. Discover file of the HPAP islets (Fasolino et al. 2022).",
+   "links": [
+    {
+     "label": "cellxgene.cziscience.com",
+     "url": "https://cellxgene.cziscience.com/"
+    },
+    {
+     "label": "Census documentation",
+     "url": "https://chanzuckerberg.github.io/cellxgene-census/"
+    }
+   ]
+  },
+  {
+   "name": "GEO single-cell and sorted-cell studies",
+   "detail": "GSE84133 (Baron et al. 2016, human and mouse), GSE67543 (sorted human alpha and beta cells), and GSE80673 (sorted mouse alpha, beta, and delta cells).",
+   "links": [
+    {
+     "label": "GSE84133",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84133"
+    },
+    {
+     "label": "GSE67543",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67543"
+    },
+    {
+     "label": "GSE80673",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE80673"
+    }
+   ]
+  },
+  {
+   "name": "Mouse Genome Informatics homology",
+   "detail": "Mouse-human homology classes (HOM_MouseHumanSequence.rpt, release of December 21, 2026), used for one-to-one orthologs.",
+   "links": [
+    {
+     "label": "informatics.jax.org",
+     "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Fulgenzi et al. 2020, Nature Communications. “Novel metabolic role for BDNF in pancreatic β-cell insulin secretion.”",
+   "url": "https://doi.org/10.1038/s41467-020-15833-5"
+  },
+  {
+   "n": 2,
+   "text": "Baron et al. 2016, Cell Systems. “A single-cell transcriptomic map of the human and mouse pancreas reveals inter- and intra-cell population structure.”",
+   "url": "https://doi.org/10.1016/j.cels.2016.08.011"
+  },
+  {
+   "n": 3,
+   "text": "Fasolino et al. 2022, Nature Metabolism. “Single-cell multi-omics analysis of human pancreatic islets reveals novel cellular states in type 1 diabetes.”",
+   "url": "https://doi.org/10.1038/s42255-022-00531-x"
+  },
+  {
+   "n": 4,
+   "text": "Tritschler et al. 2022, Molecular Metabolism. “A transcriptional cross species map of pancreatic islet cells.”",
+   "url": "https://doi.org/10.1016/j.molmet.2022.101595"
+  },
+  {
+   "n": 5,
+   "text": "Muraro et al. 2016, Cell Systems. “A single-cell transcriptome atlas of the human pancreas.”",
+   "url": "https://doi.org/10.1016/j.cels.2016.09.002"
+  },
+  {
+   "n": 6,
+   "text": "Bandesh et al. 2026, The EMBO Journal. “Deep single-cell decoding of human pancreatic islets reveals T2D β-cell gene expression defects.”",
+   "url": "https://doi.org/10.1038/s44318-026-00744-w"
+  },
+  {
+   "n": 7,
+   "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”",
+   "url": "https://doi.org/10.1038/s41586-020-2496-1"
+  },
+  {
+   "n": 8,
+   "text": "Cortada et al. 2024, Communications Biology. “Cross-species single-cell RNA-seq analysis reveals disparate and conserved cardiac and extracardiac inflammatory responses upon heart injury.”",
+   "url": "https://doi.org/10.1038/s42003-024-07315-x"
+  },
+  {
+   "n": 9,
+   "text": "Hrovatin et al. 2023, Nature Metabolism. “Delineating mouse β-cell identity during lifetime and in diabetes with a single cell atlas.”",
+   "url": "https://doi.org/10.1038/s42255-023-00876-x"
+  },
+  {
+   "n": 10,
+   "text": "Blodgett et al. 2015, Diabetes. “Novel observations from next-generation RNA sequencing of highly purified human adult and fetal islet cell subsets.”",
+   "url": "https://doi.org/10.2337/db15-0039"
+  },
+  {
+   "n": 11,
+   "text": "DiGruccio et al. 2016, Molecular Metabolism. “Comprehensive alpha, beta and delta cell transcriptomes reveal that ghrelin selectively activates delta cells and promotes somatostatin release from pancreatic islets.”",
+   "url": "https://doi.org/10.1016/j.molmet.2016.04.007"
+  },
+  {
+   "n": 12,
+   "text": "Shibayama and Koizumi 1996, American Journal of Pathology. “Cellular localization of the Trk neurotrophin receptor family in human non-neuronal tissues.”",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8669468/"
+  },
+  {
+   "n": 13,
+   "text": "Kalwat et al. 2020, Frontiers in Cell and Developmental Biology. “α2-Adrenergic disruption of β cell BDNF-TrkB receptor tyrosine kinase signaling.”",
+   "url": "https://doi.org/10.3389/fcell.2020.576396"
+  },
+  {
+   "n": 14,
+   "text": "Hanyu et al. 2003, Diabetes, Obesity and Metabolism. “Brain-derived neurotrophic factor modulates glucagon secretion from pancreatic alpha cells: its contribution to glucose metabolism.”",
+   "url": "https://doi.org/10.1046/j.1463-1326.2003.00238.x"
+  },
+  {
+   "n": 15,
+   "text": "Human Protein Atlas, version 26.0. “Tissue expression of NTRK2: staining in pancreas.” Accessed December 27, 2026.",
+   "url": "https://www.proteinatlas.org/ENSG00000148053-NTRK2/tissue/pancreas"
+  },
+  {
+   "n": 16,
+   "text": "Gotoh et al. 2013, Journal of Neuroendocrinology. “Hypothalamic brain-derived neurotrophic factor regulates glucagon secretion mediated by pancreatic efferent nerves.”",
+   "url": "https://doi.org/10.1111/jne.12003"
+  },
+  {
+   "n": 17,
+   "text": "Perreault et al. 2013, PLoS ONE. “Activation of TrkB with TAM-163 results in opposite effects on body weight in rodents and non-human primates.”",
+   "url": "https://doi.org/10.1371/journal.pone.0062616"
+  }
+ ],
+ "sketch": "sketches/ntrk2-islet-reversal.svg"
+}

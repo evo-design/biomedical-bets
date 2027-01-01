@@ -1,0 +1,157 @@
+{
+ "auroc_abundance_union": {
+  "census_cell": 0.9523008849557522,
+  "census_nuc": 0.9422959339651483,
+  "garcia_c1": 0.9383287079864323,
+  "garcia_c2_control": 0.9361295552810377,
+  "gse310554": 0.9076759816059426,
+  "hpa": 0.9310576923076923,
+  "yang": 0.9379241209130167
+ },
+ "auroc_composite_union": {
+  "census_cell": 0.8782300884955753,
+  "census_nuc": 0.8118501529051988,
+  "hpa": 0.8226153846153846
+ },
+ "auroc_range_all_variants": [
+  0.7347145488029466,
+  0.9533579711991844
+ ],
+ "datasets": [
+  "hpa",
+  "census_nuc",
+  "census_cell",
+  "yang",
+  "garcia_c1",
+  "garcia_c2_control",
+  "gse310554"
+ ],
+ "labels": {
+  "census_cell": "Census cells",
+  "census_nuc": "Census nuclei",
+  "garcia_c1": "Garcia 2022 cortex",
+  "garcia_c2_control": "Garcia 2022 striatum",
+  "gse310554": "GSE310554 cortex",
+  "hpa": "HPA clusters",
+  "yang": "Yang 2022"
+ },
+ "n_genes_abundance": {
+  "census_cell": 2833,
+  "census_nuc": 3279,
+  "garcia_c1": 3251,
+  "garcia_c2_control": 3246,
+  "gse310554": 2835,
+  "hpa": 3258,
+  "yang": 3250
+ },
+ "n_genes_composite": {
+  "census_cell": 2833,
+  "census_nuc": 3278,
+  "hpa": 3258
+ },
+ "n_top10_all_datasets": 4,
+ "n_top1pct_all_datasets": 13,
+ "n_variants": 100,
+ "n_variants_zip10_first": 8,
+ "n_variants_zip10_top10": 54,
+ "n_variants_zip10_top1pct": 89,
+ "perm_p_max": 0.0007999200079992001,
+ "second_selectivity_among_top1pct_all": {
+  "census_nuc": [
+   "SLC39A10",
+   7.498697542048007
+  ],
+  "hpa": [
+   "SLC7A5",
+   3.2795991379310343
+  ]
+ },
+ "sensitivity": {
+  "garcia_c2_hd": {
+   "auroc_abundance": 0.9394109017912291,
+   "n_genes": 3246,
+   "zip10_rank_abundance": 28
+  },
+  "gse310554_p_control": {
+   "auroc_abundance": 0.9181110718075699,
+   "n_genes": 2835,
+   "zip10_rank_abundance": 17
+  },
+  "gse310554_v_case": {
+   "auroc_abundance": 0.9063052706048815,
+   "n_genes": 2835,
+   "zip10_rank_abundance": 14
+  },
+  "gse310554_v_control": {
+   "auroc_abundance": 0.9074106827025115,
+   "n_genes": 2835,
+   "zip10_rank_abundance": 16
+  },
+  "yang_ad": {
+   "auroc_abundance": 0.9338564157927205,
+   "n_genes": 3250,
+   "zip10_rank_abundance": 7
+  },
+  "yang_control": {
+   "auroc_abundance": 0.9394663787785318,
+   "n_genes": 3250,
+   "zip10_rank_abundance": 58
+  }
+ },
+ "tfrc_rank_abundance": {
+  "census_cell": 107,
+  "census_nuc": 31,
+  "garcia_c1": 105,
+  "garcia_c2_control": 81,
+  "gse310554": 42,
+  "hpa": 98,
+  "yang": 98
+ },
+ "top1pct_all_datasets": [
+  "ABCB1",
+  "ANO2",
+  "APP",
+  "BMPR2",
+  "CRIM1",
+  "ESYT2",
+  "IGF1R",
+  "MACF1",
+  "PTPRB",
+  "PTPRG",
+  "PTPRM",
+  "SLC39A10",
+  "SLC7A5"
+ ],
+ "zip10_fold_over_peri_max": {
+  "census_nuc": 7.498697542048007,
+  "hpa": 3.384743541744665
+ },
+ "zip10_n_datasets_top10": 3,
+ "zip10_rank_abundance": {
+  "census_cell": 8,
+  "census_nuc": 11,
+  "garcia_c1": 9,
+  "garcia_c2_control": 14,
+  "gse310554": 15,
+  "hpa": 4,
+  "yang": 19
+ },
+ "zip10_rank_composite": {
+  "census_cell": 34,
+  "census_nuc": 3,
+  "hpa": 1
+ },
+ "zip10_rank_range_all_variants": [
+  1,
+  147
+ ],
+ "zip10_selectivity_rank_among_top1pct_all": {
+  "census_nuc": 2,
+  "hpa": 1
+ },
+ "zip10_worst_variant": [
+  "garcia_c2_control",
+  "all_pc",
+  "abundance_alt"
+ ]
+}

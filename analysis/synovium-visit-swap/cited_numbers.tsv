@@ -1,0 +1,17 @@
+number	field	source	note
+246	evidence[1].body	parameter	random seed for drawing the 10 patients whose runs were re-quantified
+85	evidence[1]	identifier	Ensembl release 85
+1.10	evidence[1].method	identifier	salmon version 1.10.3
+31	evidence[1].method	parameter	salmon k-mer length
+5	summary	parameter	5 million reads streamed per GSE198520 run
+3	evidence[3].method	parameter	3 million reads streamed per R4RA run
+1000	evidence[0].body	parameter	gene filter: more than 1,000 counts in both tables
+100	evidence[1].method	parameter	gene filter: more than 100 counts in the re-quantified runs; 100 rising and 100 falling signature genes
+4	evidence[3].body	parameter	signature genes keep their sign in at least 4 of 5 cohorts (3 of 4 when one is left out)
+1	evidence[3]	parameter	at least 1 count per million; random seed 1 for label exchanges
+9	terms.levels[0].outcomes	parameter	success threshold: 9 of 10 patients checked
+25	evidence[0].data	identifier	download date 25 December 2026; GEO record last updated 25 July 2022
+001	summary	identifier	example sample name r_001_pre_bx
+0	summary	identifier	R4RA week 0
+16	summary	identifier	R4RA week 16
+46	followups[2].a	[12]	apparent mislabeling in 46% of datasets studied (Toker et al. 2016)

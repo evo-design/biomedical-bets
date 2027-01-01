@@ -1,0 +1,195 @@
+{
+  "slug": "cntn2-coloc-sign",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Colocalization",
+    "Fine-mapping",
+    "Cardiovascular disease"
+  ],
+  "title": "Open Targets’ protective sign for contactin-2 and cardiovascular disease may reflect conditional effects",
+  "short": "Contactin-2 colocalization sign",
+  "card": "Open Targets’ colocalization sign marks contactin-2 as protective against cardiovascular disease, but it rests on fine-mapping effects that flip sign at both shared signals. Plain genetic associations point the other way.",
+  "significance": "A widely used drug-target resource may present contactin-2 as protective against cardiovascular disease because of how it assigns direction to a shared genetic signal. Open Targets computes that direction from fine-mapping effects. At the two contactin-2 signals involved, these effects point opposite to the plain associations used by Mendelian randomization, which suggest higher risk instead. Across 51,749 strongly colocalizing pairs of UK Biobank proteins and FinnGen diseases or traits, 85 pairs in 29 protein assays show the same reversal. The result would matter beyond one protein because researchers who rank drug targets can read a protein’s direction of effect straight from such tables. For these pairs, that direction contradicts a standard Mendelian randomization estimate, and the warning appears only in a separate variant table.",
+  "summary": "We propose that the protective direction Open Targets gives for contactin-2 (CNTN2) and hard cardiovascular disease comes from conditional fine-mapping effects, and that Mendelian randomization with the protein’s plain genetic associations points the other way. The UK Biobank Pharma Proteomics Project (UKB-PPP) measured plasma CNTN2 with the Olink assay [1], and in its 33,966 European-ancestry participants Open Targets release 26.12 resolves 10 signals near the gene, each a credible set of variants from fine-mapping [2]. Two of them colocalize with hard cardiovascular disease in FinnGen R12 (80,527 cases) [3], with posterior probabilities of a shared causal variant (H4) of 0.871 and 0.849 and a beta-ratio sign of −1, which means that higher CNTN2 goes with lower risk. Open Targets documents that this sign uses the conditional beta from fine-mapping when one is available [4]. At both lead variants the conditional effect on CNTN2 is positive (+0.058 and +0.041 SD per allele) while the reported marginal effect is negative (−0.157 and −0.124 SD), and every shared variant carries the Open Targets flag “Reported and conditional effects have opposite signs” [5] (Fig. 1A). With the marginal effects, the usual input to Mendelian randomization, the FinnGen Wald ratios (the variant’s effect on disease divided by its effect on the protein) are +0.210 (P = 1.3 × 10⁻⁷) and +0.262 (P = 1.7 × 10⁻⁷) log odds per SD higher CNTN2, which points in the opposite direction (Fig. 1B).\n\nThe reversal is rare but systematic. Across all 51,749 colocalizations of FinnGen R12 endpoints with UKB-PPP protein signals at H4 of at least 0.8, counting each Olink assay once, the stored sign matches a recomputation from conditional effects in every row. Recomputing with marginal effects reverses it in 85 (0.16%), which involve 33 protein credible sets and 29 of the 1,629 protein assays with at least one such colocalization (Fig. 1D). The leads of all 33 sets carry the opposite-sign flag in the variant table, whereas the colocalization table, where the sign is read, has no flag. The data give no direction for CNTN2 itself. Its signals give conflicting directions in FinnGen (Cochran’s Q 92.0 on 8 degrees of freedom, approximate because the leads are partly linked). The strongest signal, which lowers CNTN2 by 1.18 SD per allele, gives −0.009 log odds per SD for ischemic heart disease in Pan-UK Biobank (95% CI −0.030 to 0.011) [6] (Fig. 1C). Users who rank targets by the sign field should check the variant flag and the marginal effects before reading a protein as protective or harmful.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure showing marginal and conditional effects of two contactin-2 protein signals, cardiovascular Wald ratios at ten contactin-2 signals in FinnGen and Pan-UK Biobank, and the number of protein and disease pairs whose colocalization sign reverses with marginal effects, by protein.",
+      "caption": "The protective colocalization sign for CNTN2 and hard cardiovascular disease follows conditional effects that point opposite to the marginal ones. (A) Effects on plasma CNTN2 (Olink, UK Biobank Pharma Proteomics Project) of the lead variants of the two cis credible sets that colocalize with FinnGen hard cardiovascular disease, per alternative allele: marginal (reported, with 95% CIs) and conditional (from fine-mapping). Numbers give the rank of each cis credible set by log Bayes factor. (B) Log odds of FinnGen R12 hard cardiovascular disease (80,527 cases, 419,821 controls) per SD higher CNTN2 at the leads of all 10 cis credible sets, computed with marginal effects, with 95% CIs; magenta marks the two colocalizing sets, and the strongest lead is missing from the FinnGen file. (C) The same, in log odds per SD, for ischemic heart disease in European-ancestry Pan-UK Biobank participants (phecode 411). (D) Colocalizations of FinnGen R12 endpoints with UKB-PPP protein signals (H4 of at least 0.8) whose Open Targets 26.12 sign reverses when recomputed from marginal effects, by Olink assay, named by its genes and counted once; assays with fewer than three reversed pairs are pooled.",
+      "after": 1
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "At both colocalizing contactin-2 signals the conditional effect has the opposite sign to the marginal effect, and the stored sign follows the conditional one.",
+      "body": "The two colocalization rows pair with the same FinnGen credible set and share 3 and 8 of its variants. At every shared variant, the reported effect on CNTN2 lies between −0.120 and −0.161 SD per allele and the conditional effect between +0.039 and +0.058 SD, while the reported and conditional FinnGen effects agree in sign. Recomputing the documented sign from these variants gives −1 for both rows, as stored, and recomputing it from marginal effects gives +1. Every shared variant carries the opposite-sign flag. Both signals are minor ones, with posterior probabilities of 0.36 and 0.21 for their leads and log Bayes factors of 83 and 37, compared with 8,448 for the main CNTN2 signal.",
+      "limitations": "The recomputation reproduces the stored value and the documented rule but does not show which effect better describes these signals. Fine-mapping of Olink data in Open Targets used SuSiE-inf [7], whose conditional effects depend on the model and the linkage disequilibrium reference.",
+      "data": "Open Targets Platform 26.12 credible-set, credible-set variant, and colocalization tables (UK Biobank Pharma Proteomics Project CNTN2 study and FinnGen R12 I9_CVD_HARD)",
+      "method": "For each colocalization row, the sign of the ratio of the FinnGen effect to the CNTN2 effect was averaged over shared credible-set variants, once with the conditional effect when present and the reported effect otherwise, and once with reported effects only."
+    },
+    {
+      "heading": "Marginal Wald ratios at the same two lead variants point to higher cardiovascular risk with more contactin-2.",
+      "body": "In FinnGen R12 hard cardiovascular disease [3], rs1042831 gave 0.210 log odds per SD higher CNTN2 (95% CI 0.132 to 0.288; P = 1.3 × 10⁻⁷) and rs1668868 gave 0.262 (95% CI 0.164 to 0.360; P = 1.7 × 10⁻⁷). rs1668868 is not strand-ambiguous and gives the same result as rs1042831, whose G/C alleles are ambiguous but whose frequencies agree between the protein study and FinnGen (0.464 and 0.427). With the conditional protein effects the same FinnGen associations give negative ratios, which is the sign Open Targets stores. In Pan-UK Biobank ischemic heart disease the two variants gave 0.017 (P = 0.75) and 0.087 (P = 0.21) [6].",
+      "limitations": "These are single-variant ratios from minor signals, and the Pan-UK Biobank estimates are too imprecise to confirm them. The two leads pair with one FinnGen credible set, so they are not independent estimates, and the shared variants carry little of that set’s fine-mapping probability (eCAVIAR colocalization probability 0.0062 and 0.0050). FinnGen’s hard cardiovascular endpoint and the Pan-UK Biobank ischemic heart disease phecode differ.",
+      "data": "FinnGen R12 endpoint I9_CVD_HARD; Pan-UK Biobank phecode 411 (European-ancestry columns); CNTN2 credible sets as above",
+      "method": "The Wald ratio is the outcome beta divided by the reported (marginal) pQTL beta, with standard error equal to the outcome standard error divided by the absolute pQTL beta. Alleles were matched by position and reference and alternative alleles, after liftover to GRCh37 for Pan-UK Biobank."
+    },
+    {
+      "heading": "Across Open Targets, 85 of 51,749 FinnGen and UK Biobank protein colocalizations change sign when marginal effects are used.",
+      "body": "The stored sign equaled the recomputation from conditional effects in all 51,749 FinnGen R12 and UKB-PPP colocalizations with H4 of at least 0.8, and the recomputation from marginal effects in 51,664. The 85 reversed pairs involve 69 FinnGen endpoints, 33 protein credible sets, and 29 of the 1,629 protein assays with at least one such colocalization, led by LRRC37A2 (11 pairs), GALNT2 (10), and MST1 (7). Each reversed pair has a protein lead whose marginal and conditional effects have opposite signs, as do 721 of all 31,867 UKB-PPP leads (2.3%). In the 530 variant rows checked (those of the reversed protein sets and of all CNTN2 sets), the opposite-sign flag was present exactly when the two effects had opposite signs, and the leads of all 33 reversed sets carry it [5].",
+      "limitations": "This comparison covers one release and one pairing of studies (FinnGen R12 with UKB-PPP). Other GWAS and QTL sources in Open Targets were not checked.",
+      "data": "Open Targets Platform 26.12 colocalization, credible-set, and credible-set variant tables, all FinnGen R12 and UKB-PPP studies",
+      "method": "All colocalization rows with a FinnGen R12 credible set on the left and a UKB-PPP credible set on the right and H4 of at least 0.8 were recomputed as above. A pair counts as reversed when the mean marginal sign and the mean conditional sign have opposite signs. Open Targets lists an Olink assay that measures several gene products, such as the IL-12 heterodimer, once per gene with identical data, so rows that share the assay, the FinnGen credible set, and the protein lead were counted once (480 of 52,229 rows removed, from 10 such assays), as were leads and variant rows that share the assay and the variant."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Open Targets documents this rule and flags the variants, so the sign is not a database error",
+      "body": "The platform documentation states that the colocalization sign uses the conditional beta when available [4], and the GitHub issue describing the 26.12 data reports 339,959 variants whose reported and conditional effects have opposite signs, each flagged [5]. The finding concerns how users interpret the sign. A user who takes the colocalization sign as the direction of a protein’s effect will reach the opposite conclusion from Mendelian randomization in these pairs unless they open the variant table."
+    },
+    {
+      "heading": "The marginal effect is not automatically the right one at a minor signal",
+      "body": "Near a much stronger signal, a variant’s marginal association includes part of that signal through linkage disequilibrium, and the conditional effect from fine-mapping [7] may describe the minor signal itself better. Here the main CNTN2 signal lowers the protein by 1.18 SD per allele. The claim is that the stored sign and a standard Mendelian randomization estimate disagree for these pairs, which matters for anyone treating the sign as causal direction."
+    },
+    {
+      "heading": "No direction for contactin-2 itself follows from these data",
+      "body": "Across the nine cis signals present in FinnGen, three give positive and four negative ratios at P < 0.05 (Q 92.0 on 8 degrees of freedom, approximate because the leads are partly linked), so a fixed-effect pooled ratio (−0.018 per SD, P = 0.048) is not a meaningful summary. The strongest signal is missing from FinnGen and is null for ischemic heart disease in Pan-UK Biobank, and none of the ten signals is associated there. Contactin-2 has been reported as protective against aortic valve calcification [8] and heart failure in mice [9], which these data neither support nor refute."
+    },
+    {
+      "heading": "The reversal affects a small fraction of pairs",
+      "body": "The two recomputations agree in 99.84% of the pairs compared, so the colocalization sign is usually a fair summary of direction. All reversed pairs involve protein leads with opposite-signed effects. This is a narrower problem than the known unreliability of direction inferred from expression-linked variants. Transcriptome-wide association studies, which infer a gene’s direction of effect from variants that alter its expression, had an estimated false sign rate of 23% when tested against the gene’s own plasma protein [10]."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Extend the comparison across Open Targets",
+        "plan": "Recompute the colocalization sign with marginal effects for every pair of GWAS and molecular QTL credible sets in the current and earlier releases, including UK Biobank, GWAS Catalog, and eQTL Catalogue studies, and record how often the variant flag is present.",
+        "outcomes": "A similar low rate everywhere would make a column flag a simple fix. Higher rates in some sources would point to studies or fine-mapping settings that need warnings, and reversals without a variant flag would show a second mechanism."
+      },
+      {
+        "title": "Estimate contactin-2’s effect with joint models",
+        "plan": "Fit multivariable or conditional Mendelian randomization across all cis CNTN2 signals jointly, using conditional summary statistics and a matched linkage disequilibrium reference, and test hard cardiovascular disease, coronary disease, stroke, and aortic valve calcification.",
+        "outcomes": "A consistent positive estimate would argue that contactin-2 raises risk, and a consistent negative one would support the protective reading. A null estimate with heterogeneous signals would leave the protein without a supported direction."
+      },
+      {
+        "title": "Test how often reversed signs change target rankings",
+        "plan": "Rank protein targets for cardiovascular endpoints with direction taken from the stored sign and, separately, from marginal Wald ratios, and compare the lists, with and without excluding flagged leads.",
+        "outcomes": "Few changed targets would mean the issue is cosmetic for ranking. Changes among top-ranked targets would argue for displaying the flag beside the colocalization sign."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How can one variant raise a protein in one analysis and lower it in another?",
+      "a": "A marginal effect is the plain association of the variant with the protein, which includes any signal it shares through linkage disequilibrium with stronger variants nearby. Fine-mapping splits a region into separate signals and gives each variant a conditional effect after the others are accounted for. Near the main CNTN2 signal, which lowers the protein by 1.18 SD per allele, a weakly linked variant can show a negative marginal effect even when its own contribution is positive."
+    },
+    {
+      "q": "What should users of colocalization tables check?",
+      "a": "Before reading a colocalization sign as the direction of a protein’s effect, check whether the protein lead carries the flag “Reported and conditional effects have opposite signs” [5] and compute the Wald ratio from the reported effects. Where the two disagree, the direction is uncertain and depends on the model of the region rather than on the protein."
+    }
+  ],
+  "prior_art": "Open Targets documents that its colocalization sign uses the conditional beta when one is available [4] and flags variants whose reported and conditional effects have opposite signs [5]. A general analysis showed that transcriptome-wide association studies, which infer a gene’s direction of effect from variants that alter its expression, often give the wrong direction, with an estimated false sign rate of 23% when checked against the gene’s own plasma protein [10]. Contactin-2 has been reported as protective against aortic valve calcification [8] and against heart failure in mice [9]. We know of no report of the CNTN2 discrepancy or of how often the stored sign and marginal Mendelian randomization disagree. We add that case, the rate of 85 in 51,749 FinnGen and UKB-PPP pairs, and the observation that the colocalization table carries no flag.",
+  "data": [
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "Credible sets, credible-set variants (reported and conditional effects, quality flags), and colocalization rows of the UK Biobank Pharma Proteomics Project CNTN2 study, all UKB-PPP studies, and all FinnGen R12 studies, from the bulk parquet release.",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/target/ENSG00000184144"
+        },
+        {
+          "label": "Release files",
+          "url": "http://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.12/output/"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen release 12",
+      "detail": "Hard cardiovascular disease (I9_CVD_HARD, 80,527 cases, 419,821 controls), CNTN2 region read by remote tabix.",
+      "links": [
+        {
+          "label": "finngen.fi/en/access_results",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Pan-UK Biobank",
+      "detail": "Ischemic heart disease (phecode 411), European-ancestry columns, CNTN2 region.",
+      "links": [
+        {
+          "label": "pan.ukbb.broadinstitute.org",
+          "url": "https://pan.ukbb.broadinstitute.org/"
+        }
+      ]
+    },
+    {
+      "name": "UCSC liftOver",
+      "detail": "The hg38-to-hg19 chain, used to place the CNTN2 leads in Pan-UK Biobank (GRCh37) coordinates.",
+      "links": [
+        {
+          "label": "UCSC liftOver chains",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 2,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 3,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 4,
+      "text": "Open Targets Platform documentation. “Credible set,” section on colocalization directionality.",
+      "url": "https://platform-docs.opentargets.org/credible-set"
+    },
+    {
+      "n": 5,
+      "text": "Open Targets 2026. “Changes to credible set and related datasets schemas in 26.12.” GitHub issue 4217, opentargets/issues.",
+      "url": "https://github.com/opentargets/issues/issues/4217"
+    },
+    {
+      "n": 6,
+      "text": "Karczewski et al. 2025, Nature Genetics. “Pan-UK Biobank genome-wide association analyses enhance discovery and resolution of ancestry-enriched effects.”",
+      "url": "https://doi.org/10.1038/s41588-025-02335-7"
+    },
+    {
+      "n": 7,
+      "text": "Cui et al. 2024, Nature Genetics. “Improving fine-mapping by modeling infinitesimal effects.”",
+      "url": "https://doi.org/10.1038/s41588-023-01597-3"
+    },
+    {
+      "n": 8,
+      "text": "Zhou et al. 2026, Scientific Reports. “Contactin-2 protects against aortic valve calcification via osteogenic differentiation inhibition.”",
+      "url": "https://doi.org/10.1038/s41598-026-42767-7"
+    },
+    {
+      "n": 9,
+      "text": "Fei et al. 2026, Biology Direct. “Contactin-2 mitigates heart failure and cardiac remodeling via regulation of NUPR1 and ferroptosis.”",
+      "url": "https://doi.org/10.1186/s13062-026-00890-5"
+    },
+    {
+      "n": 10,
+      "text": "Gerlach et al. 2026, Nature Genetics. “High false sign rates in transcriptome-wide association studies.”",
+      "url": "https://doi.org/10.1038/s41588-026-02796-4"
+    }
+  ],
+  "sketch": "sketches/cntn2-coloc-sign.svg"
+}

@@ -1,0 +1,260 @@
+{
+  "slug": "zfp36l1-paralog-listing",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Rare disease",
+  "modality": "Data quality",
+  "topics": [
+    "Gene curation",
+    "Female infertility",
+    "Paralogs"
+  ],
+  "title": "GenCC's *ZFP36L1* listing for oocyte maturation defect 13 may be a paralog error based on *ZFP36L2* patients",
+  "short": "ZFP36L1 listing error",
+  "card": "GenCC may wrongly link *ZFP36L1* to inherited female infertility, since its only source record describes women with *ZFP36L2* variants. Oocytes also make far less *ZFP36L1* than *ZFP36L2* RNA.",
+  "significance": "*ZFP36L1* may be listed for an inherited form of female infertility by mistake for its close relative, *ZFP36L2*. GenCC, which pools gene-disease claims from curation groups, links *ZFP36L1* to oocyte maturation defect 13, in which embryos stop dividing within days of fertilization. Its only source is a low-confidence record whose papers and summary describe patients and mice with changes in *ZFP36L2*, the disorder's established gene. No *ZFP36L1* case has been reported, and human oocytes make far less *ZFP36L1* than *ZFP36L2* RNA. This would matter because GenCC is meant to be a shared reference for laboratories, yet the listing appears there, and in a genome browser, at the same evidence level as the true gene. A check that cited papers name the listed gene caught this record and found another.",
+  "summary": "We propose that GenCC's listing of *ZFP36L1* for oocyte maturation defect 13 (MIM 620154) is a paralog error, built entirely on evidence about *ZFP36L2*. The two genes encode related RNA-binding proteins that destroy specific messenger RNAs. Biallelic *ZFP36L2* variants cause women's embryos to arrest repeatedly before implantation [1], and female mice with a truncated *Zfp36l2* are infertile because their embryos stop at the two-cell stage [2][3]. GenCC, which gathers gene-disease assertions from curation groups and laboratories [4], lists exactly two genes for this disorder, both at the class Limited: *ZFP36L2*, from a diagnostic laboratory, and *ZFP36L1*, from PanelApp Australia. The *ZFP36L1* assertion cites two papers, the 2022 patient report [1] and the 2012 mouse study [2]. Their titles and abstracts name *ZFP36L2* or its aliases 12 times and never name *ZFP36L1*. The PanelApp Australia record behind it is rated Red (low evidence). Its review of December 11, 2022, reads \"Two women reported with bi-allelic variants in this gene\" and then describes the recurrent in-frame 9-base deletion of the *ZFP36L2* patients [1] (Fig. 1A, B). The record was unchanged on December 27, 2026, and the UCSC Genome Browser shows the assertion in its GenCC track [5]. No other resource we checked links *ZFP36L1* to the disorder, and ClinVar holds no *ZFP36L1* entry with a reproductive phenotype (Fig. 1C).\n\nThe biology supports the same conclusion. In 80 single human oocytes from five follicle stages [6], *ZFP36L1* averaged at most 1.22 FPKM at any stage, compared with up to 17.09 for *ZFP36L2*. In 20 oocytes at the final stages of maturation [7], median levels differed 75-fold (Fig. 2A to C). *ZFP36L1* appears in early embryos only once the embryo's own genes switch on [8] (Fig. 2D), and it is abundant in the granulosa and stromal cells around the oocyte (Fig. 2E). The error, if it is one, may be innocent: the names differ by one character, the record may have been meant as a low-confidence placeholder, and *ZFP36L2* joined the same panel only in July 2025, after GenCC's import. A scan of the papers cited by 4,165 GenCC assertions flagged 29 that never name their gene but do name a relative. A large language model read the cited papers of 10 of these, and one other PanelApp Australia record showed the same pattern (Fig. 1D). The most direct test would be for its curators to review the *ZFP36L1* record again.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a flow diagram from two ZFP36L2 papers to a PanelApp Australia record for ZFP36L1, to the GenCC listing, to the UCSC Genome Browser; bar charts of ZFP36L1 and ZFP36L2 names in the two cited abstracts; a grid of nine resources showing which link each gene to the disorder; and a bar chart of a scan of GenCC assertions.",
+      "caption": "The GenCC *ZFP36L1* listing for oocyte maturation defect 13 traces to one record whose evidence concerns *ZFP36L2*. (A) Record trail. The two papers cited by the PanelApp Australia *ZFP36L1* record (Red, low evidence) are a *Zfp36l2* mouse study [2] and the *ZFP36L2* patient report [1]; the review quoted is the one that added the disorder. GenCC imported the record as Limited, and the UCSC Genome Browser GenCC track displays it. (B) Gene names, including aliases, in the titles and abstracts of the two cited papers. (C) Whether each resource links each gene to the disorder (filled) or not (open). OMIM via MedGen, HPO, Orphanet (under its broader entry for oocyte meiotic arrest), and Monarch list *ZFP36L2* only; ClinGen and Genomics England PanelApp list neither. Resources above the dashed line carry the PanelApp Australia record. (D) A scan of GenCC assertions classified Limited or Moderate that cite at least one paper: 29 of 4,165 (0.70%) cite only papers whose titles and abstracts never name the asserted gene but do name a gene of the same HGNC gene group. Of 10 flagged assertions drawn at random, whose cited papers were read by a large language model, one cited a paper on another gene.",
+      "after": 1
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five-panel figure: ZFP36L1 and ZFP36L2 RNA levels in human oocytes by follicle stage, in single oocytes, in GV and MII oocytes, in oocytes and preimplantation embryos, and in ovarian cell types from single-cell data.",
+      "caption": "Human oocytes make far less *ZFP36L1* than *ZFP36L2* RNA, whereas ovarian somatic cells make both. *ZFP36L1*, magenta; *ZFP36L2*, blue. In A to D, 0.01 is added to each value so that zeros can be drawn on the log scale. (A) Mean RNA level in single oocytes (solid) and granulosa cell samples (dashed) by follicle stage (17, 25, 12, 23, and 3 oocytes; 71 granulosa samples in all) [6]. (B) The 80 oocytes of A; bars, medians; dashed line, 5 FPKM; numbers, oocytes at or above it. (C) Ten germinal-vesicle and ten metaphase II oocytes, with lines joining the two genes of each sample [7]. (D) Mean level in oocytes and preimplantation embryos (3, 3, 6, 12, 20, 16, and 30 samples per stage) [8]; shading marks the stages after the embryo's genome becomes active. (E) Human Protein Atlas single-cell expression in ovarian cell types [9]."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The only record behind the GenCC listing cites two *ZFP36L2* papers and describes *ZFP36L2* patients as if they carried *ZFP36L1* variants.",
+      "body": "In the GenCC export (latest run December 20, 2026; 31,860 assertions) [4], *ZFP36L1* is linked to oocyte maturation defect 13 by one assertion: PanelApp Australia, Limited, autosomal recessive, submitted January 17, 2025, citing PMIDs 22367205 and 34611029. The first is a study of female mice carrying a truncated *Zfp36l2* [2]; the second reports two women with biallelic *ZFP36L2* variants whose embryos arrested early [1]. Their titles and abstracts name *ZFP36L2* or its aliases 10 and 2 times and *ZFP36L1* or its aliases (TIS11B, BRF1, BERG36, ERF1, cMG1) not once (Fig. 1B).\n\nThe PanelApp Australia record lists *ZFP36L1* on the Mendeliome panel only, rated Red. Its first review, of January 12, 2021, noted \"no patients with germline disease identified\". A second review, of December 11, 2022, added the disorder, the two papers, and the text \"Two women reported with bi-allelic variants in this gene and infertility due to arrest at 2-5 cell zygote stage. One was homozygous for an in-frame 9bp deletion and the other had the same deletion compound het with a missense variant. Mouse model supports gene-disease association.\" These are the patients and the mouse of the *ZFP36L2* papers [1][2]. As of December 27, 2026, the panel's activity log showed no change to the record since then other than a 2026 gene-identifier migration. *ZFP36L2* was added to the same panel, rated Green, on July 29, 2025. That was after the import: 5,464 of the 5,478 PanelApp Australia assertions in GenCC are dated January 17, 2025, and none concerns *ZFP36L2*.",
+      "limitations": "The record shows what was cited and written, not what the curator intended. The full texts of the two cited papers were not available to us, so the absence of *ZFP36L1* rests on titles and abstracts and on the papers' subject.",
+      "data": "GenCC submissions export (December 2026); PanelApp Australia API and gene page (accessed December 27, 2026; Mendeliome version 2.1027, activity log of 57,743 entries); PubMed records.",
+      "method": "GenCC rows were selected by gene and by the disease identifiers MONDO:0859330 and OMIM:620154. Gene names were counted in PubMed titles and abstracts as whole words, case-insensitive, including HGNC aliases. Review text was taken from the public PanelApp Australia gene page and dates from the panel's API."
+    },
+    {
+      "heading": "No independent resource links *ZFP36L1* to the disorder, and no *ZFP36L1* patient is on record.",
+      "body": "Of six resources that do not draw on the PanelApp Australia record, four (OMIM through MedGen, HPO [10], Orphanet, and Monarch) link the disorder to *ZFP36L2* only, Orphanet through its broader entry for female infertility due to oocyte meiotic arrest. ClinGen and Genomics England PanelApp list neither gene for it (Fig. 1C). ClinVar [11] holds 24 *ZFP36L1* entries, none with a reproductive phenotype, compared with 134 *ZFP36L2* entries, 4 of them for oocyte maturation defect 13. A 2026 exome study of 3,627 patients with oocyte or embryo defects lists *ZFP36L2* among its 37 known causative genes. *ZFP36L1* appears only in a supplementary list of candidate genes from its case-control analysis of biallelic variants, which it passed through a gene set for embryo development, with no variant shown and no mention in the main text [12]. Mice lacking *Zfp36l1* die before birth, most by about embryonic day 11, and about two-thirds fail to fuse the chorion and allantois, the tissues that form the placenta's link to the embryo [13], an embryonic rather than oocyte phenotype.\n\nThe listing does appear in a genome browser. The UCSC Genome Browser's GenCC track shows the *ZFP36L1* assertion at the class Limited, the same class as the *ZFP36L2* assertion, the only other gene listed for the disorder [5].",
+      "limitations": "An unpublished or unsubmitted *ZFP36L1* case cannot be excluded. Resources were checked once, in December 2026, and we did not survey clinical gene panels.",
+      "data": "MedGen record 1824041 (NCBI E-utilities); HPO genes_to_disease; Orphanet product 6 (December 13, 2026); Monarch API; ClinGen gene-disease validity (December 26, 2026); Genomics England PanelApp API; ClinVar variant summary (December 22, 2026); UCSC Genome Browser API, track genCC (hg38).",
+      "method": "A resource links a gene when it lists the gene for MIM 620154 or MONDO:0859330; Orphanet, which has no entry for this subtype, counts when it lists the gene under ORPHA:488191 (female infertility due to oocyte meiotic arrest). Broader checks found nothing for *ZFP36L1*. Orphanet, HPO, and Monarch list no disease for it, and Genomics England PanelApp and ClinGen hold no record of either gene. ClinVar rows were GRCh38 entries assigned to one gene; a reproductive phenotype matched infertility, oocyte, ovum, zygote, embryo, preimplantation, maturation, recurrent pregnancy, or female."
+    },
+    {
+      "heading": "Human oocytes make far less *ZFP36L1* than *ZFP36L2* RNA, and *ZFP36L1* appears in embryos only after their genes switch on.",
+      "body": "In single oocytes from primordial to preovulatory follicles [6], mean *ZFP36L1* was 0.84, 1.22, 0.35, 0.24, and 0.06 FPKM by stage, compared with 14.52, 17.09, 11.94, 3.58, and 0.2 for *ZFP36L2*, a 14- to 35-fold difference from primordial to antral follicles (Fig. 2A). Of 80 oocytes, 2 reached 5 FPKM for *ZFP36L1* (the highest 7.6) and 52 for *ZFP36L2* (Fig. 2B). In 20 germinal-vesicle and metaphase II oocytes [7], where the oocyte markers *ZP3* and *GDF9* had median levels of 1,809 and 1,468 RPKM, median *ZFP36L1* was 0.005 RPKM and *ZFP36L2* 0.365, a ratio of 75, with *ZFP36L2* higher in 20 of 20 samples (Fig. 2C). In the Human Protein Atlas oocyte cell type [9], *ZFP36L2* exceeded *ZFP36L1* 2.6-fold (61.8 against 23.7 nCPM). A second ovary cluster labeled oocytes showed the reverse (218.5 against 109.2 nCPM, on 10 and 5 reads), but it had far less *ZP3* (327.7 against 3,005.4 nCPM) and abundant *ZFP36* (1,179.9 nCPM). This profile suggests mixing with somatic cells.\n\nIn human preimplantation embryos [8], *ZFP36L1* averaged 0.07 RPKM in oocytes and 0 in zygotes, then rose to 3.28 at the 8-cell stage and 11.67 in blastocysts (Fig. 2D), as it did in a second embryo dataset (2.1 FPKM at 8 cells, 8.3 in morulae) [14]. That timing indicates transcription by the embryo itself. An oocyte maturation defect would instead require a maternal supply laid down in the egg. In mouse oocytes and pronuclei, *Zfp36l1* was 0 FPKM, compared with up to 4.5 for *Zfp36l2* [14].",
+      "limitations": "RNA levels do not measure protein, and a low level does not prove a lack of function. *ZFP36L2* is itself low in the latest oocyte stages (0.2 FPKM in preovulatory oocytes, 0.365 RPKM at germinal vesicle and metaphase II), where the related *ZFP36* is the most abundant family member (13.0 RPKM).",
+      "data": "GEO GSE107746 (80 oocytes, 71 granulosa samples); GSE95477 (20 oocytes); GSE36552 (90 oocytes and embryos); GSE44183 (human and mouse); Human Protein Atlas single-cell type and cluster tables.",
+      "method": "Values are the submitters' FPKM or RPKM (GSE107746 back-transformed from log2(FPKM + 1)); cell type and stage come from the series matrices, with four unlabeled GSE107746 columns labeled from their names. Stage means are arithmetic means over samples; duplicate gene symbols in GSE36552 were summed. Human Protein Atlas nCPM values come from the single-cell type table, and read counts from the two ovary clusters labeled oocytes."
+    },
+    {
+      "heading": "A scan of GenCC found the same pattern in at least one other record, from the same submitter.",
+      "body": "We asked how often a GenCC assertion cites only papers that never name the asserted gene but do name a related gene. Among 4,165 assertions classified Limited or Moderate that cite at least one paper (9,691 papers), 29 (0.70%) met this rule on titles and abstracts and 11 on titles alone. The *ZFP36L1* assertion was flagged under both. Of 10 flagged assertions drawn at random, whose cited papers were read by a language model (Fig. 1D), 3 named their gene in the main text, 4 were multi-gene studies that probably list it in tables, and 2 used a spelling the scan missed. One showed the *ZFP36L1* pattern. PanelApp Australia's Red record for *ATP5PB* in hypermetabolism due to uncoupled mitochondrial oxidative phosphorylation 2 reads \"Identical twins reported with a de novo missense variant in this gene\". Its one cited paper reports twins with a de novo variant in *ATP5F1B* [15], a gene listed separately by PanelApp Australia for the same disorder.",
+      "limitations": "The rule treats any gene of the same HGNC gene group as a relative, so most flags are false alarms, and a sample of 10 gives only a rough rate. Full texts were read, where open, as main-text HTML without figures or supplementary tables. The classifications are a language model's judgments and were not independently checked, except for the *ATP5PB* paper, whose abstract the code confirms names *ATP5F1B* and never *ATP5PB*. Of the 9,691 cited papers, 573 had no abstract, 23 of them because PubMed returned no record, so the 43 assertions citing only such papers were scanned on titles alone (one on no text). None of the 29 flagged assertions cites a paper without an abstract.",
+      "data": "GenCC submissions export; HGNC complete set (approved symbols, aliases, previous symbols, gene groups); PubMed titles and abstracts (E-utilities).",
+      "method": "A row was flagged when no cited title or abstract named the asserted gene, its aliases, or previous symbols (whole word, case-insensitive), and at least one named another approved symbol of three or more characters sharing an HGNC gene group (upper-case or mouse-style). The ten rows were drawn with a fixed seed from the 28 flags other than *ZFP36L1*, and their cited papers were read and classified by a large language model (Claude Opus 5.5, Anthropic), with each label and its basis listed in the analysis files."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The Red rating may mean the record was a deliberate low-confidence placeholder for a paralog rather than an error",
+      "body": "PanelApp Australia rates the record Red, its lowest evidence level, and curators sometimes keep weak candidates on a panel so that they can be reviewed later. If the record was meant to flag *ZFP36L1* as an untested relative of *ZFP36L2*, the words \"in this gene\" are a wording slip. The problem would then lie in how a Red rating becomes the class Limited in GenCC, where it appears beside the true gene. Either explanation leaves the assertion without *ZFP36L1* evidence, but only the curators can say which is right."
+    },
+    {
+      "heading": "A *ZFP36L1* case may yet exist, and the gene's somatic role in the ovary leaves room for a different disorder",
+      "body": "An unreported or unsubmitted patient cannot be ruled out, and a 2026 exome study listed *ZFP36L1* among the candidate genes of its case-control analysis of biallelic variants, though with no variant shown [12]. *ZFP36L1* is plentiful in granulosa cells (197 nCPM in the Human Protein Atlas; up to 48.0 FPKM in single samples) and ovarian stroma. A defect there would be a different disease from the oocyte disorder defined by *ZFP36L2*, and would need its own patients."
+    },
+    {
+      "heading": "*ZFP36L1* RNA in oocytes is low rather than absent, and one atlas ranks it above most genes",
+      "body": "In the Human Protein Atlas, *ZFP36L1* in oocytes (23.7 nCPM) ranks at the 76th percentile of genes in that cell type, so \"barely expressed\" would overstate the case there. However, the value rests on 5 reads in the main oocyte cluster, compared with 13 for *ZFP36L2* and 632 for *ZP3*, and a second, probably mixed cluster has more *ZFP36L1* than *ZFP36L2*. In the follicle-stage data, 2 of 80 oocytes reached 5 FPKM. *ZFP36L2* itself falls to low levels by the final stages of maturation. The expression contrast supports the record trail but cannot by itself exclude a role."
+    },
+    {
+      "heading": "The practical harm may be small, because the listing affects a report only if a laboratory pipeline uses it",
+      "body": "The assertion is one row, rated Limited and flagged Red at its source, and we did not survey which clinical panels or variant-reporting pipelines draw on it. *ZFP36L1* would matter only if a laboratory built its embryo-arrest gene list from GenCC without filtering and then found a rare biallelic *ZFP36L1* variant in a patient. The scan's rate is rough, and most of its flags were false alarms, so the broader pattern is a lead rather than a measured error rate."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Re-review the record against its sources",
+        "plan": "Curators of the PanelApp Australia and GenCC entries compare the *ZFP36L1* record, its two cited papers, and the *ZFP36L2* record, and decide whether the review text and phenotype belong to *ZFP36L2*. The same check can be run on the *ATP5PB* record and on the other flagged assertions.",
+        "outcomes": "A correction that removes or relabels the assertion would leave *ZFP36L2* as the only gene for the disorder in GenCC and the genome browser. A statement that the record is an intended placeholder would shift the question to how Red ratings are carried into GenCC. New *ZFP36L1* evidence would justify keeping it."
+      },
+      {
+        "title": "Search arrest cohorts for *ZFP36L1* variants",
+        "plan": "Look for rare biallelic *ZFP36L1* variants in published and consortium exomes of women whose oocytes or embryos arrest, including the cohort that listed *ZFP36L1* as a candidate, and compare their frequency with that in population controls.",
+        "outcomes": "A lack of enrichment across thousands of cases would support removing the listing. A few carriers without segregation would mark *ZFP36L1* as a candidate worth a Red record of its own, citing its own evidence. Loss-of-function variants that segregate with arrest would establish a real association."
+      },
+      {
+        "title": "Test *ZFP36L1* in oocytes directly",
+        "plan": "Measure ZFP36L1 protein in human oocytes and early embryos with a validated antibody, and delete *Zfp36l1* in mouse oocytes with an oocyte-specific Cre driver, scoring maturation, fertilization, and early cleavage against *Zfp36l2* deletions.",
+        "outcomes": "If oocytes lack the protein and oocyte-specific knockouts are fertile, that would show that *ZFP36L1* has no part in this disorder. Arrest in the knockouts would point to a shared role with *ZFP36L2*, and a granulosa-specific effect would point to a different ovarian disorder."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why might such a record have been written?",
+      "a": "The two genes are paralogs whose symbols differ by one character. A review written for *ZFP36L2* could have been saved under *ZFP36L1*, or the gene may have been added as a candidate with the relative's evidence pasted in. Nothing in the public record says which, and the *ATP5PB* record shows that the pattern is not unique."
+    },
+    {
+      "q": "How could gene-disease databases catch these slips automatically?",
+      "a": "A check that the asserted gene, or one of its aliases, appears in at least one cited title or abstract is cheap and flagged both records here, as well as 27 others. Most flags were false alarms caused by multi-gene studies and alternative spellings, so a practical check would add full-text search and route the remainder to curators rather than act on the flags directly."
+    }
+  ],
+  "prior_art": "We found no statement, in the literature or in public curation notes, that the *ZFP36L1* listing for oocyte maturation defect 13 is an error. The disorder is defined by *ZFP36L2* variants [1], and other curation resources list only *ZFP36L2*. A 2026 exome study lists *ZFP36L1* among candidate genes in a supplementary table, without discussion or variants [12]. The oocyte and embryo expression values are public in the datasets used here [6][7][8][9], but the contrast between the two genes has not been reported. Checking gene-disease curation for discordance is an established practice, and the GenCC was founded to compare assertions across groups [4]. We add the record-level trail showing that the listing's only source cites and describes *ZFP36L2* evidence, the expression contrast across three oocyte datasets, and a second instance found by a text scan of GenCC.",
+  "data": [
+    {
+      "name": "GenCC submissions export",
+      "detail": "All 31,860 gene-disease assertions (latest run December 20, 2026), with submitter, classification, and cited PMIDs.",
+      "links": [
+        {
+          "label": "thegencc.org",
+          "url": "https://thegencc.org/"
+        }
+      ]
+    },
+    {
+      "name": "PanelApp Australia and Genomics England PanelApp",
+      "detail": "Gene records, the review history and public review text of *ZFP36L1* and *ATP5PB*, and the Mendeliome activity log.",
+      "links": [
+        {
+          "label": "panelapp-aus.org",
+          "url": "https://panelapp-aus.org/"
+        },
+        {
+          "label": "panelapp.genomicsengland.co.uk",
+          "url": "https://panelapp.genomicsengland.co.uk/"
+        }
+      ]
+    },
+    {
+      "name": "Disease-gene resources",
+      "detail": "MedGen (OMIM), HPO annotations, Orphanet product 6, Monarch, ClinGen gene-disease validity, ClinVar variant summary, and the UCSC Genome Browser GenCC track.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/medgen",
+          "url": "https://www.ncbi.nlm.nih.gov/medgen/"
+        },
+        {
+          "label": "genome.ucsc.edu",
+          "url": "https://genome.ucsc.edu/"
+        }
+      ]
+    },
+    {
+      "name": "Oocyte and embryo RNA-seq (GEO)",
+      "detail": "GSE107746 (single oocytes and granulosa cells by follicle stage), GSE95477 (germinal-vesicle and metaphase II oocytes), GSE36552 and GSE44183 (oocytes and preimplantation embryos).",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/geo",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas single-cell data",
+      "detail": "Single-cell type and ovary cluster tables (nCPM and read counts).",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/"
+        }
+      ]
+    },
+    {
+      "name": "PubMed and HGNC",
+      "detail": "Titles and abstracts of the 9,691 papers cited by GenCC Limited and Moderate assertions; HGNC symbols, aliases, and gene groups.",
+      "links": [
+        {
+          "label": "pubmed.ncbi.nlm.nih.gov",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/"
+        },
+        {
+          "label": "genenames.org",
+          "url": "https://www.genenames.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Zheng et al. 2022, Journal of Medical Genetics. “Biallelic variants in ZFP36L2 cause female infertility characterised by recurrent preimplantation embryo arrest.”",
+      "url": "https://doi.org/10.1136/jmedgenet-2021-107933"
+    },
+    {
+      "n": 2,
+      "text": "Ramos 2012, Journal of Biological Chemistry. “Characterization of DeltaN-Zfp36l2 mutant associated with arrest of early embryonic development and female infertility.”",
+      "url": "https://doi.org/10.1074/jbc.M111.330837"
+    },
+    {
+      "n": 3,
+      "text": "Ramos et al. 2004, Development. “The CCCH tandem zinc-finger protein Zfp36l2 is crucial for female fertility and early embryonic development.”",
+      "url": "https://doi.org/10.1242/dev.01336"
+    },
+    {
+      "n": 4,
+      "text": "DiStefano et al. 2022, Genetics in Medicine. “The Gene Curation Coalition: a global effort to harmonize gene-disease evidence resources.”",
+      "url": "https://doi.org/10.1016/j.gim.2022.04.017"
+    },
+    {
+      "n": 5,
+      "text": "Perez et al. 2025, Nucleic Acids Research. “The UCSC Genome Browser database: 2025 update.”",
+      "url": "https://doi.org/10.1093/nar/gkae974"
+    },
+    {
+      "n": 6,
+      "text": "Zhang et al. 2018, Molecular Cell. “Transcriptome landscape of human folliculogenesis reveals oocyte and granulosa cell interactions.”",
+      "url": "https://doi.org/10.1016/j.molcel.2018.10.029"
+    },
+    {
+      "n": 7,
+      "text": "Reyes et al. 2017, Human Reproduction. “Differing molecular response of young and advanced maternal age human oocytes to IVM.”",
+      "url": "https://doi.org/10.1093/humrep/dex284"
+    },
+    {
+      "n": 8,
+      "text": "Yan et al. 2013, Nature Structural & Molecular Biology. “Single-cell RNA-Seq profiling of human preimplantation embryos and embryonic stem cells.”",
+      "url": "https://doi.org/10.1038/nsmb.2660"
+    },
+    {
+      "n": 9,
+      "text": "Karlsson et al. 2021, Science Advances. “A single-cell type transcriptomics map of human tissues.”",
+      "url": "https://doi.org/10.1126/sciadv.abh2169"
+    },
+    {
+      "n": 10,
+      "text": "Gargano et al. 2024, Nucleic Acids Research. “The Human Phenotype Ontology in 2024: phenotypes around the world.”",
+      "url": "https://doi.org/10.1093/nar/gkad1005"
+    },
+    {
+      "n": 11,
+      "text": "Landrum et al. 2018, Nucleic Acids Research. “ClinVar: improving access to variant interpretations and supporting evidence.”",
+      "url": "https://doi.org/10.1093/nar/gkx1153"
+    },
+    {
+      "n": 12,
+      "text": "Chen et al. 2026, Cell Genomics. “Genetic landscape of human oocyte/embryo defects.”",
+      "url": "https://doi.org/10.1016/j.xgen.2025.101012"
+    },
+    {
+      "n": 13,
+      "text": "Stumpo et al. 2004, Molecular and Cellular Biology. “Chorioallantoic fusion defects and embryonic lethality resulting from disruption of Zfp36L1, a gene encoding a CCCH tandem zinc finger protein of the Tristetraprolin family.”",
+      "url": "https://doi.org/10.1128/MCB.24.14.6445-6455.2004"
+    },
+    {
+      "n": 14,
+      "text": "Xue et al. 2013, Nature. “Genetic programs in human and mouse early embryos revealed by single-cell RNA sequencing.”",
+      "url": "https://doi.org/10.1038/nature12364"
+    },
+    {
+      "n": 15,
+      "text": "Ganetzky et al. 2022, New England Journal of Medicine. “Congenital hypermetabolism and uncoupled oxidative phosphorylation.”",
+      "url": "https://doi.org/10.1056/NEJMoa2202949"
+    }
+  ],
+  "sketch": "sketches/zfp36l1-paralog-listing.svg"
+}

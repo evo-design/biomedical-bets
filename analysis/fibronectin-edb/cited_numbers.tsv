@@ -1,0 +1,20 @@
+number	field	source	note
+91	summary	[1]	EDB adds 91 residues (Carnemolla et al. 1989); also numbers.json shares.mane.edb_exon_aa (273 nt / 3)
+3	summary	identifier	phase 3 trial (NCT02938299 record, phase PHASE3)
+24	summary; figures[0].caption; terms.experiment	identifier	FN1 exon number (GENCODE v44 MANE ENST00000354785)
+26	summary; figures[0].caption; terms.experiment	identifier	FN1 exon number
+25	figures[0].caption	identifier	FN1 exon number of EDB in the MANE transcript
+0.3	summary; prior_art	[9]	Hall et al. 2023 Fig. 4A: exon B normalized to the FN1 gene in normal tissue samples, about 0.3 (read from the figure)
+4	summary; prior_art	identifier	Figure 4 of Hall et al. 2023
+25	prior_art	[9]	Hall et al. 2023 Fig. 4A legend: normal tissue samples (n = 25)
+3.5	prior_art	[18]	Albrecht et al. 1999 abstract: 3.5-fold higher ED-B expression in prostate carcinoma than in benign prostatic hyperplasia
+1	figures[0].caption; figures[1].caption	identifier	Figure panel and Hardy scale 1
+2	figures[0].caption	identifier	Hardy scale 2
+3	figures[0].caption	identifier	Hardy scale 3
+4	figures[0].caption	identifier	Hardy scale 4
+0	figures[0].caption	identifier	Hardy scale 0 (ventilator case)
+10	figures[0].caption; figures[1].caption; evidence[0].body; evidence[0].method; evidence[2].method	parameter	minimum informative samples per group or pairs per tumor type (common.py MIN_N); 10% threshold for counting tissues (02_shares.py)
+20	figures[0].caption; evidence[0].method; evidence[2].method	parameter	minimum informative reads per sample (common.py MIN_INF)
+95	figures[0].caption; evidence[0].body	parameter	confidence level of bootstrap intervals
+2000	evidence[0].method	parameter	bootstrap resamples (common.py NBOOT)
+0.1	evidence[2].method	parameter	pseudocount in reads per million for within-pair ratios (02_shares.py)

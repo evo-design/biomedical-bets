@@ -1,0 +1,24 @@
+number	field	source	note
+1	summary; figure.caption; evidence[2].method; evidence[4].body; evidence[4].method; terms.levels[0].plan; terms.levels[1].plan	identifier	PKP2 intron 1; exon k+1; exons 1 to k; "+ 1" pseudocount in the NMD usage formula (05_nmd_test.py); "1 / (1 - u)" ceiling formula (10_numbers.py)
+2	evidence[2].body; prior_art; evidence[4].body	parameter	2-fold thresholds of the NMD positive control and of "rose at least 2-fold" (05_nmd_test.py); SCN5A exon 2 is an identifier ([23]); "only 2 samples" is computed (lead_PKP2_f6_tissue_n10)
+2.0	evidence[0].body; evidence[0].data; evidence[1].data; evidence[4].data; data	identifier	PolyASite release 2.0
+3	evidence[0].body; evidence[0].limitations; evidence[3].body; evidence[4].limitations; terms.levels[1].plan; followups[2].a; data; prior_art	identifier	ClinGen haploinsufficiency score 3; 3′ end / 3′ splice site / 3′ bias; "3 kb" hexamer window is a parameter (03_gencode_census.py)
+5	evidence[1].body; evidence[1].method; evidence[3].method; figures[0].caption	parameter	minimum usage of 5% in one GTEx tissue (filter F4, 06_census_filters.py); poly(A) site within 5 kb downstream of the acceptor (04_junction_census.py WIN)
+9	evidence[0].body; prior_art	identifier	KCNH2 intron 9 ([5], [26], [27])
+10	figure.caption; evidence[1].method; evidence[3].body; evidence[4].body; followups[2].a	parameter	one-sided threshold of 10 entry reads per exit read (F2); 10% usage cut-off for the living-tissue counts (10_numbers.py); at least 10 reads per sample for correlations (04_junction_census.py)
+11	figure.caption; evidence[4].body	identifier	NIPBL intron 11
+20	figure.caption; evidence[0].method; evidence[1].method; evidence[2].method	parameter	entry junction in at least 20 GTEx samples (04_junction_census.py MIN_SAMPLES); at least 20 samples for correlations; at least 20 reads per arm in the NMD test (05_nmd_test.py); isoform 3′ end at least 20 nt inside the intron (03_gencode_census.py)
+25	evidence[0].method	parameter	at least 25% of the coding sequence downstream of the intron (03_gencode_census.py, 04_junction_census.py)
+30	evidence[4].body	[22]	Kawauchi et al. 2009: "decrease in Nipbl transcript levels of only ~30%" (abstract)
+50	figure.caption; evidence[1].method; evidence[3].method	parameter	exit-read window ends 50 nt past the poly(A) site (04_junction_census.py); at least 50 reads for pooled usage in a living cohort or study (07_living_tissue.py, 08_leads.py)
+80	terms.levels[1].outcomes	parameter	threshold stated in the proposed experiment (full-length mRNA rises by at least 80% of the predicted amount)
+100	evidence[2].body	parameter	coverage sensitivity: at least 100 reads in each arm (05_nmd_test.py, nmd_pc100_*)
+200	evidence[0].body; evidence[0].method	parameter	poly(A) site within 200 nt of the annotated end (03_gencode_census.py)
+500	evidence[1].method	parameter	last-exon acceptor at least 500 nt from the canonical acceptor (filter F3, 06_census_filters.py)
+206	evidence[4].data	identifier	GENCODE transcript name NIPBL-206 (NIPBL-204 and PKP2-204 are skipped by the checker)
+0.001	evidence[1].method	parameter	p-value threshold of the ischemia and RNA-integrity correlations in filter F6 (06_census_filters.py)
+0.01	evidence[3].method	parameter	pseudocount on usage in the GTEx / living ratio (07b_concordance.py)
+0.1	figure.caption	parameter	axis floor of Fig. 1D: values below 0.1% are drawn at 0.1% (09_figures.py)
+0.3	evidence[1].method	parameter	ischemia correlation cut-off in filter F6 (06_census_filters.py)
+-0.3	evidence[1].method	parameter	RNA-integrity correlation cut-off in filter F6 (06_census_filters.py)
+0.5	evidence[2].method	parameter	pseudocount in the NMD usage formula (05_nmd_test.py); "half the tissue value" in F6 is written in words

@@ -1,0 +1,136 @@
+{
+  "slug": "jaml-splice-neutrophils",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Hematology",
+  "modality": "Gene function",
+  "topics": ["Human genetics", "Neutrophils", "Splicing"],
+
+  "title": "A *JAML* splice-acceptor allele may lower neutrophil counts, while the missense variant Arg119His raises them",
+  "short": "*JAML* splice allele and neutrophils",
+  "card": "A rare splice-acceptor allele of *JAML*, a neutrophil adhesion gene, may lower neutrophil counts, whereas the known missense variant Arg119His raises them. This matters for JAML-activating antibodies proposed for cancer immunotherapy.",
+
+  "significance": "A rare change at a splice site of the gene *JAML* may lower the number of neutrophils, the most common white blood cells, while a known amino-acid change in the same gene raises it. JAML is an adhesion protein used by neutrophils to cross tissue barriers. The splice allele makes up nearly all predicted loss-of-function alleles of the gene in UK Biobank, where each copy lowered neutrophils by 0.16 standard deviations, and the drop recurred in the Million Veteran Program. The gene-level signal therefore rests on one allele and does not show what losing JAML does. Which way to push JAML to change neutrophil numbers must be judged allele by allele. That matters for antibodies that activate JAML, proposed for cancer immunotherapy, because neutrophils carry the protein too.",
+
+  "summary": "We propose that rs141143931, a rare allele that destroys the splice acceptor in front of exon 9 of *JAML* (c.1006-1G>C), may lower blood neutrophil counts, in the opposite direction to the missense variant Arg119His in the same gene. JAML (junctional adhesion molecule-like, formerly AMICA1) is a leukocyte surface protein that lets neutrophils cross epithelial tight junctions [1], and among blood cell lineages its RNA is most abundant in granulocytes [2]. Studies of blood counts have implicated the gene before, through Arg119His (rs143034248, allele frequency 0.67% in UK Biobank), which raises white-cell counts [3][4]. Rare missense variants predicted to be more damaging also go with higher counts [5]. In its preprint, a genome-wide study of blood traits fine-mapped rs141143931 as a likely causal variant for neutrophil count and a splice variant of *JAML* [6]. The published version kept it as a row of a supplementary table [7]. Neither text says which way the allele moves the count.\n\nIn Genebass, the public results of 394,841 UK Biobank exomes [8], the burden of 20 high-confidence predicted loss-of-function variants in *JAML* (classified by LOFTEE [9]) was associated with lower neutrophil (P = 2.9 × 10⁻⁹) and white-cell counts (P = 3.1 × 10⁻⁸) (Fig. 1B). The splice-acceptor allele supplied 1,331 of the 1,391 alleles (95.7%) and by itself lowered neutrophils by 0.16 standard deviations (SD) per copy (P = 1.3 × 10⁻⁹). The other 19 variants were uninformative (0.02 SD, 95% interval −0.22 to 0.26), so there is no allelic series, and the signal comes from one allele (Fig. 1C). In the same exomes, Arg119His raised neutrophils by 0.155 SD (P = 6.6 × 10⁻³¹). The fine-mapping study drew on UK Biobank, so the independent test was a lookup in the Million Veteran Program [10]. Among 275,068 participants of European ancestry, each copy of the splice allele lowered the neutrophil count by 0.124 SD (standard error 0.038, P = 0.0012). This exceeds the z of 2.09 expected if the true effect were half the UK estimate. Arg119His raised the count by 0.196 SD (Fig. 1D).\n\nFinnGen release 12 [11] cannot test the claim. The splice allele is 11 times rarer in Finns than in other Europeans and absent from the FinnGen results. The *JAML* truncating allele looked up there is a different one, a frameshift in the last exon (c.1137del) that LOFTEE rates as low confidence, and it shows no effect on neutrophils. That frameshift has an allele frequency of 0.49% in Finns and 0.0034% in other Europeans in gnomAD v4 and is absent from the UK Biobank exomes (Fig. 1E). The effect of the splice allele on the protein is unsettled. The preprint reported more intron retention downstream of the variant in carriers' lymphoblastoid cell lines [6], and the published supplementary table labels its predicted effect a frameshift [7]. Skipping the 87-nucleotide exon 9 of the canonical transcript, by contrast, would remove residues 336 to 364 of the cytoplasmic tail in frame (Fig. 1A). Because the product may be a protein with an altered tail rather than no protein, and the other truncating variants are too rare to test, the claim concerns this allele and does not extend to loss of the gene. Measuring RNA and surface JAML in carriers' neutrophils, and counts in a third large cohort, would be the most direct tests.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a gene model of JAML marking the missense variant Arg119His in exon 4, the splice-acceptor allele in front of the 87-nucleotide exon 9, and the FinnGen frameshift in the last exon; bars of UK Biobank burden z for blood traits, negative for neutrophils and white cells and positive for the missense burden; per-allele neutrophil effects for all loss-of-function variants, the splice allele alone, and the other variants; neutrophil effects of the splice allele and Arg119His in UK Biobank and MVP pointing in opposite directions; and allele frequencies in Finnish and other European gnomAD samples.",
+      "caption": "A *JAML* splice-acceptor allele goes with lower neutrophil counts, and the missense variant Arg119His with higher counts. (A) Canonical *JAML* transcript, 5′ to 3′, with introns shortened; taller boxes are coding. The splice allele (c.1006-1G>C) lies at the acceptor of exon 9, whose 87 nucleotides encode residues 336 to 364 of the cytoplasmic tail. (B) Gene-level burden z in UK Biobank (Genebass) for predicted loss-of-function variants across blood traits, and for missense and low-confidence loss-of-function variants on neutrophils (bottom bar); blue bars, the neutrophil and white-cell counts tested; gray bars, other traits (exploratory); dashed lines, z = ±1.96. (C) Neutrophil effect per allele (inverse-variance weighted, 95% intervals) of all 20 high-confidence loss-of-function variants, the splice allele alone (1,331 alleles), and the other 19 variants (60 alleles). (D) Neutrophil effect per allele of the splice allele and Arg119His in UK Biobank and the Million Veteran Program (MVP; minimum count, European ancestry); 95% intervals. (E) Exome allele frequencies in Finnish and other European (non-Finnish) samples of gnomAD for the splice allele, Arg119His, and the frameshift tested in FinnGen (c.1137del).",
+      "after": 2
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "In UK Biobank, the *JAML* loss-of-function burden goes with lower neutrophil and white-cell counts, and one splice-acceptor allele carries it.",
+      "body": "Genebass reports burden tests of high-confidence predicted loss-of-function variants against inverse-normal transformed traits [8]. For *JAML* the burden lowered neutrophil count (beta −0.0064, P = 2.9 × 10⁻⁹) and white-cell count (P = 3.1 × 10⁻⁸). In exploratory analyses of other traits, the neutrophil percentage (z = −3.57) and monocyte count (z = −3.14) fell and the lymphocyte percentage rose (z = 3.48). Lymphocyte (z = −1.40), eosinophil (z = 0.29), and platelet counts (z = −1.45), hemoglobin (z = −1.04), and C-reactive protein (z = −1.04) did not move (Fig. 1B). Of 1,391 alleles in the 20 tested variants, 1,331 (95.7%) were rs141143931, which alone lowered neutrophils by 0.16 SD per copy (P = 1.3 × 10⁻⁹) and white cells by 0.15 SD (P = 1.4 × 10⁻⁸). The remaining 19 variants (60 alleles) gave 0.02 SD (95% interval −0.22 to 0.26) (Fig. 1C). Among the variants seen at least three times, the 3 left after removing the splice allele gave a one-sided P of 0.27.",
+      "limitations": "The signal rests on one allele, which could tag another causal variant on its haplotype. The other truncating variants are too rare to confirm or refute a dosage effect of the gene.",
+      "data": "Genebass browser API (UK Biobank exomes; JAML pLoF and missense|LC burden rows, single-variant results for neutrophil and white-cell counts), accessed December 25, 2026",
+      "method": "Gene-level rows are the Genebass burden tests of LOFTEE high-confidence variants. Single-variant betas (SD per allele) were pooled by fixed-effect inverse-variance weighting, with standard errors recovered from each two-sided P value; allele shares use the Genebass allele counts of the neutrophil analysis."
+    },
+    {
+      "heading": "The lower count replicates in an independent cohort, the Million Veteran Program.",
+      "body": "In the European-ancestry neutrophil count analysis of the Million Veteran Program [10] (275,068 participants; minimum count, inverse-normal transformed), rs141143931 had an allele frequency of 0.16% and imputation r² of 0.97. Each copy lowered the count by 0.124 SD (standard error 0.038; z = −3.25, two-sided P = 0.0012, one-sided P = 0.00058). A z of 2.09 in the same direction was expected if the true effect were half the UK Biobank estimate. The mean neutrophil count gave −0.114 SD (P = 0.0025) (Fig. 1D).",
+      "limitations": "One replication at P = 0.0012 is modest, and the allele is imputed in this cohort. Both cohorts are of European ancestry.",
+      "data": "Million Veteran Program GWAS summary statistics (GWAS Catalog GCST90475532 and GCST90475529, harmonized, GRCh38)",
+      "method": "The variant was read from the harmonized files by remote tabix query and its effect expressed per copy of the minor G allele. The expected z was half the UK Biobank single-variant beta divided by the MVP standard error."
+    },
+    {
+      "heading": "Arg119His raises neutrophil counts in both cohorts, and missense variants as a class raise them too.",
+      "body": "In UK Biobank, Arg119His raised neutrophils by 0.155 SD per copy (P = 6.6 × 10⁻³¹), and the burden of 195 missense and low-confidence variants in the gene raised them too (beta 0.0044, P = 6.1 × 10⁻²⁰). In the Million Veteran Program, Arg119His raised neutrophils by 0.196 SD (P = 4.2 × 10⁻²⁵) (Fig. 1D). In an exploratory lookup in FinnGen, where the splice allele cannot be tested, Arg119His raised white-cell counts (z = 6.54) and neutrophil counts only weakly (z = 1.75, P = 0.08). Arg119His lies in the first immunoglobulin-like domain of the extracellular part (residues 20 to 132), and the splice allele affects the cytoplasmic tail (residues 297 to 394).",
+      "limitations": "The missense burden includes Arg119His and cannot show whether other missense variants act alike. Whether Arg119His raises or lowers JAML activity is unknown.",
+      "data": "Genebass (UK Biobank exomes); Million Veteran Program (GCST90475532); FinnGen R12 lab-value GWAS (3010813, 3013650); UniProt Q86YT9",
+      "method": "Effects are per copy of the minor allele. Domain boundaries are UniProt annotations of the canonical 394-residue protein."
+    },
+    {
+      "heading": "FinnGen cannot test the claim, because the splice allele is nearly absent from Finns and the *JAML* frameshift looked up there is a different, low-confidence allele.",
+      "body": "The *JAML* truncating allele looked up in FinnGen release 12 [11] is rs776782688 (c.1137del, p.Glu380LysfsTer81), a frameshift in exon 10, the last exon, which LOFTEE rates as low confidence because it truncates only the end of the protein. In FinnGen it has an allele frequency of 0.38% and gave neutrophil z = −0.30, where −3.21 would be expected if it acted like the UK Biobank burden at half strength, and white-cell z = 1.51, where −4.55 would be expected. Genebass records it with allele count 0 in UK Biobank, and gnomAD v4 exomes give 0.49% in Finns, compared with 0.0034% in other Europeans, a 143-fold difference. The splice allele shows the opposite pattern, at 0.015% in Finnish and 0.16% in other European exomes (Fig. 1E). FinnGen reports no result for it, although it reports 17 variants within 1 kb.",
+      "limitations": "Whether the last-exon frameshift reduces JAML at all is unknown, so its null result neither supports nor contradicts the splice allele. Other *JAML* variants in the FinnGen region were not annotated, so a rarer truncating allele there may have been missed. Finnish data cannot test the claim.",
+      "data": "FinnGen R12 lab-value GWAS (JAML region); Genebass variant QC; Ensembl VEP with LOFTEE and gnomAD v4 exome frequencies",
+      "method": "Expected z values are half of 25 times the UK Biobank burden beta, divided by the FinnGen standard error; 25 times the neutrophil burden beta matches the splice allele's per-copy effect of −0.16 SD. Annotations come from Ensembl VEP on the canonical transcript ENST00000356289."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The whole signal comes from one allele, which could be tagging another variant on its haplotype.",
+      "body": "The splice allele supplies 95.7% of the truncating alleles, and the other 19 variants (60 alleles) gave 0.02 SD with an interval from −0.22 to 0.26, wide enough to fit either no effect or the full one. A genome-wide study fine-mapped the allele as a likely causal variant [6], which argues against simple tagging, but fine-mapping in European-ancestry data cannot exclude a rarer variant on the same haplotype. Without an allelic series, nothing separates the splice change from such a variant, and if the allele is a tag, the result says nothing about JAML's splicing or dose."
+    },
+    {
+      "heading": "The replication is a single modest result in another European-ancestry cohort where the allele is imputed.",
+      "body": "In the Million Veteran Program the allele lowered the count by 0.124 SD at P = 0.0012, with imputation r² of 0.97 [10]. This exceeds the z of 2.09 expected at half the UK Biobank effect, so it is real support. But one result at this level could still be a chance finding in the right direction, and both cohorts share European haplotypes, which would also carry any tagged variant. FinnGen cannot test the allele at all, so no third cohort yet supports the claim."
+    },
+    {
+      "heading": "What the allele does to JAML is unknown, so the direction cannot be read as the effect of losing the protein.",
+      "body": "The preprint reported intron retention in carriers' cell lines [6], the published table labels the effect a frameshift [7], and skipping the 87-nucleotide exon 9 would instead remove residues 336 to 364 of the cytoplasmic tail in frame. These outcomes range from no protein to a protein with an altered tail that might signal differently. Arg119His also has an unknown effect on JAML activity, so the opposite signs of the two alleles do not show which way more or less JAML moves neutrophil numbers."
+    },
+    {
+      "heading": "The effect is small, and a lower blood count need not mean fewer neutrophils are made.",
+      "body": "At 0.16 SD per copy in an allele with a frequency of 0.16%, the effect matters little for any carrier. Because JAML is an adhesion protein, a lower count in blood could also reflect neutrophils leaving the circulation faster or sticking to vessel walls, not reduced production. The link to JAML-activating antibodies is also indirect, since the splice allele alters the cytoplasmic tail and such antibodies bind the extracellular part [12]. This allele may therefore predict little about neutropenia under treatment."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Look up the allele in a third cohort",
+        "plan": "Look up rs141143931 and Arg119His in a third large cohort with genotypes and blood counts, such as All of Us, with the direction, a one-sided test, and the threshold fixed in advance. In UK Biobank, condition the splice allele on nearby variants on its haplotype to test whether it only tags another causal variant.",
+        "outcomes": "A per-copy drop of at least 0.08 SD (one-sided P < 0.05), with the splice allele leading after conditioning, would add a second independent replication and point to the allele itself. A smaller drop in an underpowered cohort would call for pooling. In a cohort with 80% power for half the UK effect, an interval wholly above −0.04 SD would count against the claim, as would a tag explanation."
+      },
+      {
+        "title": "Define the splice product in carriers' neutrophils",
+        "plan": "Recruit rs141143931 carriers and matched non-carriers, ideally recalled from a genotyped biobank, sequence *JAML* RNA from their blood neutrophils to define the splice product, and measure surface JAML by flow cytometry, with Arg119His carriers as a comparison group. Confirm the splice outcome in a minigene assay.",
+        "outcomes": "An abnormal transcript with less surface JAML would tie the lower counts to reduced protein, while an in-frame product lacking exon 9 at normal surface levels would point to an altered cytoplasmic tail rather than loss. A normal transcript and surface level would leave the association without a mechanism and raise the chance that the allele tags another variant."
+      },
+      {
+        "title": "Test neutrophil function of both alleles",
+        "plan": "Introduce the splice-acceptor change and Arg119His by genome editing into stem cell-derived neutrophils, with unedited and *JAML*-null cells as controls, and measure surface JAML, survival, adhesion, and migration across epithelial tight junctions. Test whether a JAML-activating antibody acts differently on each genotype.",
+        "outcomes": "Opposite effects of the two alleles on migration or survival, matching their opposite effects on counts, would explain the split and show which way to push JAML to change neutrophil numbers. Effects in the same direction would suggest the alleles act through different routes, and no effect in cells would point to influences outside the neutrophil itself."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "What does the splice allele do to the JAML protein?",
+      "a": "Loss of the acceptor could retain the intron, as the preprint reported for carriers' cell lines [6], or skip exon 9. Skipping would remove 29 residues of the cytoplasmic tail in frame and keep the extracellular part that binds the epithelial partner of JAML [1]. Long-read RNA from carriers' neutrophils would show which product forms and whether it reaches the cell surface."
+    },
+    {
+      "q": "Why would two alleles of one gene move counts in opposite directions?",
+      "a": "Arg119His lies in the domain that faces other cells, and the splice allele changes the tail inside the cell. One allele could strengthen and the other weaken JAML signaling, or they could alter different steps of neutrophil traffic. Measuring adhesion and transmigration of carriers' neutrophils for each allele would separate these."
+    },
+    {
+      "q": "Does this matter for antibodies that activate JAML?",
+      "a": "An agonist antibody against JAML slowed tumor growth in mice by supporting CD8 and γδ T cells [12]. Neutrophils carry JAML too, and the two human alleles suggest that changing JAML function can shift neutrophil numbers either way. Blood counts would be a simple readout to follow in any human study of such antibodies."
+    }
+  ],
+
+  "prior_art": "A genome-wide study of blood traits fine-mapped rs141143931 as a likely causal variant for neutrophil count and a putative acceptor-loss splice variant of *JAML*, with more intron retention in carriers, in its preprint text and figure legend [6]. The published version keeps the variant only as a row of a supplementary table without effect sizes [7], and the sign appears only in the deposited summary statistics. The gene was implicated in white-cell traits through Arg119His [3][4], and rare missense variants predicted to be damaging associate with higher counts [5]. We add that the splice allele lowers neutrophil counts, opposite to Arg119His, that the drop replicates in the Million Veteran Program, and that FinnGen data cannot test it.",
+
+  "data": [
+    {"name": "Genebass (UK Biobank exomes)", "detail": "*JAML* gene-level burden rows for predicted loss-of-function and missense variants across blood traits, variant QC with LOFTEE calls, and single-variant results for neutrophil and white-cell counts.", "links": [{"label": "genebass.org", "url": "https://genebass.org/"}]},
+    {"name": "Million Veteran Program summary statistics (GWAS Catalog)", "detail": "European-ancestry neutrophil count, minimum (GCST90475532) and mean (GCST90475529), harmonized files read for the *JAML* region.", "links": [{"label": "GCST90475532", "url": "https://www.ebi.ac.uk/gwas/studies/GCST90475532"}]},
+    {"name": "FinnGen release R12", "detail": "Public lab-value summary statistics for neutrophil and white-cell counts, *JAML* region.", "links": [{"label": "finngen.fi", "url": "https://www.finngen.fi/en/access_results"}]},
+    {"name": "Ensembl REST, UniProt, and Human Protein Atlas", "detail": "Canonical *JAML* transcript, VEP with LOFTEE and gnomAD v4 exome frequencies for three alleles, UniProt Q86YT9 topology, and blood-lineage RNA.", "links": [{"label": "rest.ensembl.org", "url": "https://rest.ensembl.org/"}, {"label": "uniprot.org/uniprotkb/Q86YT9", "url": "https://www.uniprot.org/uniprotkb/Q86YT9"}, {"label": "proteinatlas.org", "url": "https://www.proteinatlas.org/ENSG00000160593-JAML"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Zen et al. 2005, Molecular Biology of the Cell. “Neutrophil migration across tight junctions is mediated by adhesive interactions between epithelial coxsackie and adenovirus receptor and a junctional adhesion molecule-like protein on neutrophils.”", "url": "https://doi.org/10.1091/mbc.e05-01-0036"},
+    {"n": 2, "text": "Uhlen et al. 2019, Science. “A genome-wide transcriptomic analysis of protein-coding genes in human blood cells.”", "url": "https://doi.org/10.1126/science.aax9198"},
+    {"n": 3, "text": "Astle et al. 2016, Cell. “The allelic landscape of human blood cell trait variation and links to common complex disease.”", "url": "https://doi.org/10.1016/j.cell.2016.10.042"},
+    {"n": 4, "text": "Mousas et al. 2017, PLoS Genetics. “Rare coding variants pinpoint genes that control human hematological traits.”", "url": "https://doi.org/10.1371/journal.pgen.1006925"},
+    {"n": 5, "text": "Jang et al. 2026, Cell Genomics. “Leveraging protein language models to identify complex trait associations with previously inaccessible classes of functional rare variants.”", "url": "https://doi.org/10.1016/j.xgen.2025.101068"},
+    {"n": 6, "text": "Vuckovic et al. 2020, medRxiv (preprint, version 1). “The polygenic and monogenic basis of blood traits and diseases.”", "url": "https://doi.org/10.1101/2020.02.02.20020065"},
+    {"n": 7, "text": "Vuckovic et al. 2020, Cell. “The polygenic and monogenic basis of blood traits and diseases.”", "url": "https://doi.org/10.1016/j.cell.2020.08.008"},
+    {"n": 8, "text": "Karczewski et al. 2022, Cell Genomics. “Systematic single-variant and gene-based association testing of thousands of phenotypes in 394,841 UK Biobank exomes.”", "url": "https://doi.org/10.1016/j.xgen.2022.100168"},
+    {"n": 9, "text": "Karczewski et al. 2020, Nature. “The mutational constraint spectrum quantified from variation in 141,456 humans.”", "url": "https://doi.org/10.1038/s41586-020-2308-7"},
+    {"n": 10, "text": "Verma et al. 2024, Science. “Diversity and scale: genetic architecture of 2068 traits in the VA Million Veteran Program.”", "url": "https://doi.org/10.1126/science.adj1182"},
+    {"n": 11, "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”", "url": "https://doi.org/10.1038/s41586-022-05473-8"},
+    {"n": 12, "text": "McGraw et al. 2021, Journal of Experimental Medicine. “JAML promotes CD8 and γδ T cell antitumor immunity and is a novel target for cancer immunotherapy.”", "url": "https://doi.org/10.1084/jem.20202644"}
+  ],
+
+  "sketch": "sketches/jaml-splice-neutrophils.svg"
+}

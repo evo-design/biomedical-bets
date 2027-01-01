@@ -1,0 +1,212 @@
+{
+  "slug": "cd38-lung-endothelium",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Respiratory",
+  "modality": "Drug targets",
+  "topics": [
+    "Species differences",
+    "Pulmonary fibrosis",
+    "NAD metabolism"
+  ],
+  "title": "Lung *CD38* RNA may be epithelial in humans but vascular endothelial in mice, complicating CD38 fibrosis models",
+  "short": "CD38 switches lung compartment",
+  "card": "Among lung structural cells, *CD38* RNA may occur mainly in epithelium in humans but in blood vessel lining in mice. Mouse studies of this candidate lung-fibrosis drug target may probe another cell.",
+  "significance": "RNA for the enzyme CD38 may be found in different structural cells of the lung in the two species: alveolar epithelium in humans and the lining of blood vessels in mice. CD38 breaks down NAD, a molecule that declines with age, and its loss or inhibition protects mice from lung scarring, which has made it a candidate target in idiopathic pulmonary fibrosis. In single-cell data from two human and three mouse studies, human alveolar type 2 cells carry *CD38* RNA while human blood vessel lining carries almost none, and mouse lungs show the reverse, though protein stains disagree. The result would matter beyond CD38. Whole-lung measurements would miss such a switch, so a drug that protects mice could act through cells that carry little of the target in patients.",
+  "summary": "We propose that, among the structural cells of the lung, *CD38* RNA is found mainly in alveolar type 2 (AT2) epithelial cells in humans but in vascular endothelial cells in mice. Mouse experiments on CD38 in lung fibrosis may therefore act through a different cell than human disease would. CD38 is a cell-surface enzyme that consumes NAD. Cui et al. found it raised in alveolar epithelial cells of lungs with idiopathic pulmonary fibrosis (IPF) and reported that genetic and pharmacological inactivation of CD38 protected mice from bleomycin-induced fibrosis, which they attributed to slowed epithelial aging [1]. Hu et al. instead located CD38 in lung endothelium and found that its endothelial deletion protected mice [2]. A heavy-chain antibody against CD38 prevented fibrosis in several organs of a mouse model [3], and CD38 has been used as a surface marker to target senescent alveolar epithelial cells in aged mice [4].\n\nIn two human lung studies, AT2 cells from control lungs carried 88.2 and 26.4 counts per million (CPM) of *CD38* RNA, compared with 0.9 and 0.5 in vascular endothelial cells [5][6]. AT2 levels were higher in IPF lungs (167.4 and 50.6 CPM), but endothelial levels were not (Fig. 1A). Lymphatic endothelium was positive (32.3 and 14.8 CPM in control lungs), so the human gap applies to blood vessels. In three mouse studies, endothelial cells carried 173.5 and 102.9 CPM in the two Tabula Muris assays [7], 73.4 in untreated lungs of Strunz et al. [8], and 64.2 in young lungs of Angelidis et al. [9], while AT2 cells carried 0.07 to 5.5 CPM (Fig. 1B). B or plasma cells were positive in every study, so each data set detects the gene.\n\nAmong 2,221 one-to-one orthologs with at least 50 CPM in human control AT2 cells, 120 (5.4%) were nearly absent from mouse AT2 cells, so this kind of species gap is common. In this exploratory comparison, however, only *CD38* also showed the reciprocal endothelial pattern (Fig. 1D). Other data do not yet agree. Cui et al. reported CD38 in mouse alveolar epithelial cells [1], and Hu et al. stained it in the endothelium of human IPF lungs [2], so the claim is limited to RNA. Matched staining of human and mouse lungs with validated antibodies, and comparing deletion of *Cd38* in mouse AT2 cells with deletion in endothelium, would be the most direct tests.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: CD38 RNA in human lung cell groups from two studies in control and IPF lungs; Cd38 RNA in mouse AT2 cells, blood vessel endothelium, and B cells from four mouse data sets; per-donor CD38 in human AT2 cells and vascular endothelium; and, for genes high in human AT2 cells, the endothelium-to-AT2 ratio in human against mouse, with CD38 marked.",
+      "caption": "*CD38* RNA is epithelial in human lungs and endothelial in mouse lungs. (A) Pooled *CD38* in human cell groups of control lungs (filled) and IPF lungs (open) in the studies of Adams et al. (circles) and Habermann et al. (squares); blood vessel endothelium is the union of the authors' vascular endothelial groups, and the B or plasma cell row shows plasma cells. (B) Pooled *Cd38* in mouse AT2 cells, blood vessel endothelium, and B cells: Tabula Muris Smart-seq2 and 10x assays, untreated (filled) and bleomycin-treated (open) lungs of Strunz et al., and lungs of 3-month-old (filled) and 24-month-old (open) mice of Angelidis et al.; Tabula Muris endothelium is the consortium's single endothelial group. (C) Per-donor *CD38* in AT2 cells and vascular endothelium, donors with at least 10 cells of each group. (D) Exploratory comparison over 2,221 one-to-one orthologs with at least 50 CPM in human control AT2 cells: the ratio of vascular endothelium to AT2 in human (Adams et al., control lungs) against the ratio of endothelium to AT2 in mouse (mean of the two Tabula Muris assays), each as log2 of (CPM + 1) ratios. In A to C, values below 0.3 CPM, including zeros, are drawn at the lowest tick (labeled 0).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Human AT2 cells carry *CD38* RNA while human vascular endothelium carries almost none, in two independent lung studies.",
+      "body": "In the study of Adams et al. [5], 2,655 AT2 cells from control lungs carried 88.2 CPM of *CD38*, compared with 0.9 in 1,211 vascular endothelial cells, with each of the five endothelial subtypes below 2 CPM. In IPF lungs, AT2 cells rose to 167.4 CPM and endothelium stayed at 1.0. The study of Habermann et al. [6], from other centers, gave 26.4 CPM in 4,393 control AT2 cells, compared with 0.5 in 2,761 endothelial cells, and 50.6 compared with 0.6 in IPF (Fig. 1A). Per donor, AT2 exceeded endothelium in 13 of 15 control donors with at least 10 cells of each in the first study and in 7 of 7 in the second (Fig. 1C). The remaining donors in the first study had no reads in either group.",
+      "limitations": "RNA only. AT2 levels are moderate, below plasma cells in control lungs, and type 1 cells carry less. Lymphatic endothelium is clearly positive, so the human statement applies to blood vessels.",
+      "data": "GEO GSE136831 and GEO GSE135893 raw counts with the authors' cell labels.",
+      "method": "Pseudobulk CPM: summed raw *CD38* counts over summed library sizes of the cells in a group (authors' labels). Streamed GSE136831 totals equal the authors' UMI counts in all 312,928 cells."
+    },
+    {
+      "heading": "Mouse lung endothelium carries abundant *Cd38* RNA while mouse AT2 cells carry little, in three independent studies.",
+      "body": "In Tabula Muris [7], endothelial cells carried 173.5 CPM of *Cd38* in Smart-seq2 data and 102.9 in 10x data, compared with 0.07 and 1.2 in AT2 cells. In untreated lungs of Strunz et al. [8], blood vessel endothelium carried 73.4 CPM, compared with 4.4 in AT2 cells, and in 3-month-old lungs of Angelidis et al. [9], 64.2 compared with 5.5 (Fig. 1B). These droplet values rest on few molecules. The first study had 16 unique molecular identifiers (UMIs) in 465 endothelial cells and 9 in 2,342 AT2 cells, and the second had 16 in 480 and 15 in 3,009, but the per-cell rates differ several-fold. B cells of untreated or young lungs carried 137.2 to 179.1 CPM, so the assays detect the gene. Bleomycin raised AT2 *Cd38* only modestly (14.6 CPM pooled over injury days, from 4 UMIs in 369 cells; activated AT2 cells gave 7.2 CPM pooled, and 3.5 to 18.0 CPM on single days with at least 100 cells, each from 1 to 16 UMIs), while endothelium rose to 140.3.",
+      "limitations": "Strunz et al. and Angelidis et al. come from one laboratory, while Tabula Muris is independent. Cell labels are the authors', and mouse AT2 levels are low but not zero.",
+      "data": "Tabula Muris lung counts (figshare); GEO GSE141259 (Strunz et al. 2020); GEO GSE124872 (Angelidis et al. 2019).",
+      "method": "Pseudobulk CPM per assay, condition, and cell group from raw counts. Mouse endothelium is the authors' endothelial cells in Tabula Muris and the union of capillary, vascular, and *Vcam1*+ endothelial cells in the other two studies."
+    },
+    {
+      "heading": "The reciprocal pattern is unusual, since of 2,221 genes high in human AT2 cells only *CD38* is also nearly absent from mouse AT2 cells and human blood vessels and abundant in mouse endothelium.",
+      "body": "Among 2,221 one-to-one orthologs with at least 50 CPM in human control AT2 cells, 120 (5.4%) had at most 2 CPM in mouse AT2 cells in both Tabula Muris assays, so missing mouse AT2 expression is not rare. Only *CD38* combined that gap with at least 50 CPM in mouse endothelium in both assays and at most 2 CPM in human vascular endothelium, and it remained the only gene with looser (20 and 5 CPM) or stricter (100 and 2 CPM) endothelial thresholds (Fig. 1D).",
+      "limitations": "This comparison is exploratory. The thresholds bracket the *CD38* values, so the background is descriptive rather than a test. It uses one human study and one mouse resource.",
+      "data": "GEO GSE136831 control AT2 and vascular endothelial cells; Tabula Muris lung; MGI homology classes (December 21, 2026).",
+      "method": "One-to-one orthologs are MGI homology classes with one gene per species. CPM from summed counts per group in each resource."
+    },
+    {
+      "heading": "Mouse fibrosis studies have credited both epithelial and endothelial CD38, which a species switch would help explain.",
+      "body": "Cui et al. linked CD38 to alveolar epithelial aging and showed that genetic inactivation of *Cd38* protected mice from bleomycin fibrosis [1], while Hu et al. found that deleting *Cd38* in endothelium alone protected mice [2]. Cultured mouse lung endothelial cells use CD38 as their main surface NAD-degrading enzyme, whereas a human endothelial line carried CD38 protein but showed no surface NAD breakdown [10]. If mouse lung CD38 is mainly endothelial, whole-body knockouts and inhibitors in mice would act largely on vessels, and their protection would say less about the AT2 cells that carry CD38 in human IPF.",
+      "limitations": "No study has deleted *Cd38* in mouse AT2 cells alone or compared the two compartments directly, so the consequence is untested. The cultured-cell comparison uses a dermal microvascular line for human.",
+      "data": "Published papers.",
+      "method": "Reading of the cited papers; no new analysis."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Other studies place CD38 in mouse alveolar epithelium and in human IPF endothelium, the opposite of the RNA pattern",
+      "body": "Cui et al. reported CD38 in mouse alveolar epithelial cells, rising in fibrotic lungs and further in old mice, in a study whose methods included flow cytometry and western blotting [1]. Hu et al. stained CD38 together with CD31 in endothelial cells of human IPF lungs [2]. If these measurements are specific, CD38 in both species is more mixed than the RNA suggests, and the switch may apply to RNA more than to the protein that drugs act on."
+    },
+    {
+      "heading": "Mouse AT2 cells are low but not empty, and injury raises them",
+      "body": "AT2 cells carried up to 5.5 CPM in untreated or young mouse lungs. After bleomycin, activated AT2 cells carried 7.2 CPM pooled over injury days and up to 18.0 CPM on single days (that day from 2 UMIs in 113 cells). CD38 in mouse epithelium may therefore be enough to matter, particularly in the injured lungs where fibrosis is studied. Human AT2 levels were 26.4 to 88.2 CPM in control lungs, within a few-fold of the highest single-day mouse values."
+    },
+    {
+      "heading": "Total lung CD38 may be what matters for NAD, so the cell that makes it may matter less than how much there is",
+      "body": "CD38 is a surface enzyme that degrades NAD in the extracellular space and in tissue, and its products may act on neighboring cells. If the protective effect of CD38 loss in mice comes from restoring tissue NAD in general, a change in which structural cell makes CD38 may not alter the drug's effect, and the mouse models would remain informative. Immune cells, which carry CD38 in both species, add to this shared pool."
+    },
+    {
+      "heading": "The species pattern rests on three mouse studies, two of them from one laboratory",
+      "body": "Strunz et al. and Angelidis et al. share a laboratory and dissociation methods, so only Tabula Muris is fully independent on the mouse side. Dissociation can change endothelial and epithelial recovery and stress genes, and none of these studies checked the *Cd38* difference by a second method, such as qPCR of sorted AT2 and endothelial cells. The human side has two independent studies with consistent results."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Stain matched human and mouse lungs",
+        "plan": "Stain lung sections from human donors with and without IPF and from untreated and bleomycin-treated mice for CD38 together with AT2 (SFTPC) and endothelial (CD31) markers, using antibodies validated on *Cd38* knockout tissue, and add in situ hybridization for *CD38* in both species.",
+        "outcomes": "AT2 staining in human and endothelial staining in mouse would extend the RNA pattern to protein. Mixed staining in both would narrow the claim to transcription, and epithelial staining in mice would contradict it."
+      },
+      {
+        "title": "Delete Cd38 in one compartment at a time",
+        "plan": "Compare bleomycin fibrosis in mice lacking *Cd38* only in AT2 cells (Sftpc-CreER) or only in endothelium (Cdh5-CreER), with whole-body knockouts and littermate controls, and measure tissue NAD, epithelial senescence markers, and collagen.",
+        "outcomes": "Protection mainly from endothelial deletion would show that mouse models test a vascular mechanism. Protection from AT2 deletion would argue that mouse epithelial CD38 matters despite low RNA, and similar effects would point to a shared pool."
+      },
+      {
+        "title": "Test CD38 inhibition on human lung tissue",
+        "plan": "Treat human precision-cut lung slices from IPF and control lungs with a CD38 inhibitor or antibody and measure NAD, AT2 senescence markers, and profibrotic gene expression, with mouse lung slices as the comparison.",
+        "outcomes": "Effects on human AT2 cells would support CD38 as an epithelial target in patients regardless of the mouse pattern. Effects only in mouse slices would weaken the case built on mouse models."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does this matter for CD38 antibodies used in myeloma?",
+      "a": "Daratumumab binds human and chimpanzee CD38 but not CD38 of mouse, rat, or the usual monkeys, so mice were never its toxicology species. Its European assessment already records binding to a subset of lung epithelium [11]. A single-cell survey of CAR T targets likewise flagged CD38 among antigens of human lung epithelium [12]. The species switch matters more for fibrosis studies in mice than for these antibodies."
+    },
+    {
+      "q": "Is the human endothelial gap specific to blood vessels?",
+      "a": "Yes. Human lymphatic endothelium carried 32.3 and 14.8 CPM in control lungs of the two studies, between AT2 cells and blood vessel endothelium, while each blood vessel subtype stayed below 2 CPM."
+    }
+  ],
+  "prior_art": "Cui et al. reported, with single-cell RNA sequencing among other methods, that CD38 is found mainly in alveolar epithelial cells of human lung parenchyma and rises in IPF, and they found it in mouse alveolar epithelial cells [1]. Hu et al. described endothelial CD38 in human IPF and mouse lungs [2]. Cultured mouse lung endothelial cells were known to rely on CD38 for surface NAD breakdown [10], and the European assessment of daratumumab and a single-cell survey of CAR T targets had noted CD38 in human lung epithelium [11][12]. We add a cell-resolved species comparison of the structural compartments, with positive human AT2 cells, nearly negative human vessels, and the reverse in three mouse studies, and its consequence for interpreting mouse fibrosis models of CD38.",
+  "data": [
+    {
+      "name": "GEO GSE136831 (Adams et al. 2020)",
+      "detail": "Raw UMI counts of 312,928 cells from control, COPD, and IPF lungs with the authors' cell identities.",
+      "links": [
+        {
+          "label": "GSE136831",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136831"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE135893 (Habermann et al. 2020)",
+      "detail": "Raw counts and the authors' cell table for control and IPF lungs.",
+      "links": [
+        {
+          "label": "GSE135893",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135893"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Muris (2018)",
+      "detail": "Lung Smart-seq2 and 10x counts with cell annotations.",
+      "links": [
+        {
+          "label": "tabula-muris.ds.czbiohub.org",
+          "url": "https://tabula-muris.ds.czbiohub.org/"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE141259 and GSE124872",
+      "detail": "Mouse bleomycin time course of Strunz et al. 2020 (whole lung and high-resolution epithelium) and young and old mouse lungs of Angelidis et al. 2019, with the authors' cell tables.",
+      "links": [
+        {
+          "label": "GSE141259",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141259"
+        },
+        {
+          "label": "GSE124872",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124872"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Cui et al. 2022, American Journal of Respiratory and Critical Care Medicine. “CD38 mediates lung fibrosis by promoting alveolar epithelial cell aging.”",
+      "url": "https://doi.org/10.1164/rccm.202109-2151OC"
+    },
+    {
+      "n": 2,
+      "text": "Hu et al. 2024, Cellular and Molecular Life Sciences. “Endothelial CD38-induced endothelial-to-mesenchymal transition is a pivotal driver in pulmonary fibrosis.”",
+      "url": "https://doi.org/10.1007/s00018-024-05548-x"
+    },
+    {
+      "n": 3,
+      "text": "Shi et al. 2023, Scientific Reports. “Heavy-chain antibody targeting of CD38 NAD+ hydrolase ectoenzyme to prevent fibrosis in multiple organs.”",
+      "url": "https://doi.org/10.1038/s41598-023-49450-1"
+    },
+    {
+      "n": 4,
+      "text": "Long et al. 2024, ACS Nano. “Targeting senescent alveolar epithelial cells using engineered mesenchymal stem cell-derived extracellular vesicles to treat pulmonary fibrosis.”",
+      "url": "https://doi.org/10.1021/acsnano.3c10547"
+    },
+    {
+      "n": 5,
+      "text": "Adams et al. 2020, Science Advances. “Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis.”",
+      "url": "https://doi.org/10.1126/sciadv.aba1983"
+    },
+    {
+      "n": 6,
+      "text": "Habermann et al. 2020, Science Advances. “Single-cell RNA sequencing reveals profibrotic roles of distinct epithelial and mesenchymal lineages in pulmonary fibrosis.”",
+      "url": "https://doi.org/10.1126/sciadv.aba1972"
+    },
+    {
+      "n": 7,
+      "text": "Tabula Muris Consortium 2018, Nature. “Single-cell transcriptomics of 20 mouse organs creates a Tabula Muris.”",
+      "url": "https://doi.org/10.1038/s41586-018-0590-4"
+    },
+    {
+      "n": 8,
+      "text": "Strunz et al. 2020, Nature Communications. “Alveolar regeneration through a Krt8+ transitional stem cell state that persists in human lung fibrosis.”",
+      "url": "https://doi.org/10.1038/s41467-020-17358-3"
+    },
+    {
+      "n": 9,
+      "text": "Angelidis et al. 2019, Nature Communications. “An atlas of the aging lung mapped by single cell transcriptomics and deep tissue proteomics.”",
+      "url": "https://doi.org/10.1038/s41467-019-08831-9"
+    },
+    {
+      "n": 10,
+      "text": "Jablonska et al. 2022, Biology. “Differences in extracellular NAD+ and NMN metabolism on the surface of vascular endothelial cells.”",
+      "url": "https://doi.org/10.3390/biology11050675"
+    },
+    {
+      "n": 11,
+      "text": "European Medicines Agency 2016. Darzalex (daratumumab) European public assessment report, EMA/278085/2016.",
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/darzalex-epar-public-assessment-report_en.pdf"
+    },
+    {
+      "n": 12,
+      "text": "Zhang et al. 2021, Frontiers in Immunology. “Single-cell analysis of target antigens of CAR-T reveals a potential landscape of ‘on-target, off-tumor toxicity’.”",
+      "url": "https://doi.org/10.3389/fimmu.2021.799206"
+    }
+  ],
+  "sketch": "sketches/cd38-lung-endothelium.svg"
+}

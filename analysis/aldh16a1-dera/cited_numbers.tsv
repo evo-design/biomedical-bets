@@ -1,0 +1,18 @@
+number	field	source	note
+0.1	evidence[0].method	parameter	RNA filter for components: TPM above 0.1
+60	evidence[0].method; evidence[1].method	parameter	share of tumors (RNA TPM > 0.1) or lines (log2 TPM+1 > log2 1.1) required for components and scans
+70	evidence[0].method; evidence[2].method	parameter	protein completeness filter for components (CPTAC) and attenuation genes (CCLE)
+25	evidence[0].method	parameter	minimum adjacent normal cases per set
+1.1	evidence[1].method	parameter	DepMap RNA filter log2(1.1)
+1	evidence[1].method; terms.levels[2].outcomes	parameter	log2(TPM + 1) pseudocount; also future-test threshold for transcript rank
+2	evidence[1].method; data	parameter	log base 2 of TPM
+50	evidence[2].method	parameter	minimum lines with both values per gene for attenuation
+12	evidence[3].method	identifier	chromosome 12 (DERA), excluded from genotype components
+19	evidence[3].method; against[2].heading	identifier	chromosome 19 (ALDH16A1), excluded from genotype components
+500	against[4].body	parameter	cis window around DERA used for the plasma lookup (GRCh38 chr12:15,400,000-16,550,000, gene 15,911,332-~16,037,000)
+10⁻⁵	against[4].body	parameter	cis positive-control threshold P < 1e-5
+0.4	terms.levels[2].outcomes	parameter	future-test threshold for coupling
+0.2	terms.levels[2].outcomes	parameter	future-test threshold for weak coupling
+3.0	summary; evidence[4]; prior_art; data	identifier	hu.MAP version 3.0
+24	evidence[1].data; data	identifier	DepMap release 24Q4
+22	evidence[4].data	identifier	hu.MAP 3.0 release date September 22, 2024

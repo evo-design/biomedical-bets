@@ -1,0 +1,168 @@
+{
+  "slug": "fmo3-visceral-precursors",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Metabolism",
+  "modality": "Drug targets",
+  "topics": [
+    "Adipose tissue",
+    "TMAO",
+    "Single-nucleus RNA"
+  ],
+  "title": "In human visceral fat, adipose precursor nuclei may carry more *FMO3* RNA than adipocytes, unlike in mouse fat",
+  "short": "FMO3 in fat precursors",
+  "card": "Precursor cells in human visceral fat, the depot most tied to metabolic disease, may carry more RNA for the TMAO-making enzyme FMO3 than mature fat cells. Mouse fat shows the reverse.",
+  "significance": "Precursor cells in human visceral fat, the fat around the abdominal organs, may carry more RNA for FMO3, the enzyme that makes the metabolite TMAO, than mature fat cells do. In two single-nucleus datasets, precursor nuclei carried more *FMO3* RNA than fat-cell nuclei, relative to all their RNA, in 19 of 20 donors, and more per nucleus in 18. This would be interesting because the main evidence that fat makes TMAO comes from mice. In mice, the enzyme is found mainly in mature fat cells, and deleting it there lowers TMAO in fat and blood. In the human depot most tied to metabolic disease, that model may miss the cell that carries the most *FMO3* RNA. In subcutaneous fat, the answer depends on how RNA is counted.",
+  "summary": "We propose that in human visceral fat, adipose precursor cells may carry more *FMO3* RNA than mature adipocytes, the reverse of the adipocyte-centered view from mouse fat. FMO3 oxidizes trimethylamine, made by gut microbes, to trimethylamine N-oxide (TMAO) [1]. In mice, Ganapathy and colleagues found that mature adipocytes carried more FMO3 than the stromal vascular fraction (the non-adipocyte cells, including the precursors), that *Fmo3* rose with age in several fat depots, and that deleting *Fmo3* in adipocytes lowered TMAO in fat and blood [2]. They proposed that TMAO made by adipocytes drives inflammation in aging fat, and they found that *FMO3* RNA also rises with age in human subcutaneous fat [2]. No study had described which human fat cells carry *FMO3*, although two large single-nucleus datasets of human fat contain the values [3][4].\n\nIn omental fat nuclei from 10 donors [3], precursor nuclei carried 25.2 *FMO3* counts per million transcripts, compared with 6.78 in adipocyte nuclei (Fig. 1C). Precursors were higher in 9 of 10 donors per million counts (sign test P = 0.021) and in all 10 per nucleus (P = 0.002; Fig. 1B). In visceral fat nuclei from 10 donors of a second study [4], precursors were higher in all 10 donors per million counts (P = 0.002) and in 8 of 10 per nucleus (P = 0.11). Precursor nuclei held 62% and 42% of all *FMO3* counts in the two visceral datasets, compared with 26% and 30% for adipocyte nuclei (Fig. 1D). The precursors in both datasets carried the precursor marker *PDGFRA*, and the adipocytes carried *ADIPOQ* and *PLIN1*.\n\nSubcutaneous fat is less clear. Per million counts, precursors exceeded adipocytes in 10 of 13 donors [3] and 5 of 5 [4]. But adipocyte nuclei carry 2.6 to 2.7 times as many transcripts as precursor nuclei, and per nucleus adipocytes were higher in 10 of 13 donors of the first study (Fig. 1B). In bulk RNA data of the Genotype-Tissue Expression (GTEx) project from 407 donors with both depots [5], visceral *FMO3* rose with age faster than subcutaneous *FMO3* (0.096 log2 units per decade, P = 0.030; Fig. 1E). This is a weak, exploratory lead that held in men but not in women and weakened after adjustment for cell-type markers. If precursors carry more visceral *FMO3* than adipocytes do, the cell that makes TMAO in human visceral fat may differ from the mouse adipocyte. Staining *FMO3* RNA and protein together with precursor and adipocyte markers in human omental fat would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of fat with large adipocytes and small spindle-shaped precursor cells, with illustrative FMO3 RNA dots mostly in the precursors; per-donor log2 ratios of precursor to adipocyte FMO3, above zero in visceral fat by both measures and mixed in subcutaneous fat per nucleus; bars of FMO3 per million counts by cell group in two visceral datasets, highest in precursors; stacked bars of the share of FMO3 counts by cell group in four depot datasets; and a dot plot of GTEx age slopes for visceral fat, subcutaneous fat, and their difference.",
+      "caption": "In human visceral fat, precursor nuclei carry more *FMO3* RNA than adipocyte nuclei. (A) Schematic of visceral fat, with large adipocytes and smaller spindle-shaped precursor cells between them; dots illustrate *FMO3* RNA. (B) Precursor over adipocyte *FMO3* within each donor with at least 20 nuclei of each type, per million counts (filled) and per nucleus (open), in omental and subcutaneous nuclei from Emont et al. (10 and 13 donors) and visceral and subcutaneous nuclei from Lazarescu et al. (10 and 5 donors); bars mark medians. (C) Pooled *FMO3* counts per million in precursor, adipocyte, mural (pericyte and smooth muscle), and mesothelial nuclei of the two visceral datasets. (D) Share of all *FMO3* counts by cell group in each of the four depot datasets; other covers endothelial, immune, and remaining nuclei. (E) Exploratory GTEx age slopes of *FMO3* (log2 of 1 + TPM per decade, 95% HC3 intervals) in each depot, and of the visceral-minus-subcutaneous difference in 407 donors with both, without covariates, in men and women separately, and with eight cell-type marker genes added.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In omental fat nuclei, precursors carry more *FMO3* than adipocytes in nearly every donor, by both measures.",
+      "body": "Among 80,085 omental nuclei from 10 donors [3], 14,646 precursor nuclei (labeled preadipocytes) carried 968 *FMO3* counts, 25.2 per million transcripts (CPM) and 0.066 per nucleus. The 11,475 adipocyte nuclei carried 408, or 6.78 CPM and 0.036 per nucleus. Precursors were higher in 9 of 10 donors per million counts (sign test P = 0.021) and in 10 of 10 per nucleus (P = 0.002; Fig. 1B). Precursor nuclei held 62.3% of the depot's *FMO3* counts and adipocyte nuclei 26.3% (Fig. 1D). The labels behave as expected, with *PDGFRA* at 181 CPM in precursors and 5.05 in adipocytes, and *ADIPOQ* at 902 CPM in adipocytes and 58.7 in precursors.",
+      "limitations": "Ten donors is a small sample, and one donor had only 23 precursor nuclei. Nuclei carry only part of a cell's RNA, and *FMO3* is sparse, detected in 4.6% of precursor nuclei.",
+      "data": "Emont et al. 2022 human white adipose tissue data (CZ CELLxGENE Discover), omental nuclei",
+      "method": "Raw counts were read from the count matrix with the authors' labels. For each donor with at least 20 precursor and 20 adipocyte nuclei, *FMO3* per million counts is the summed *FMO3* count divided by the summed counts of all genes, and per nucleus is the summed count divided by the number of nuclei; two-sided sign tests compare the two cell types."
+    },
+    {
+      "heading": "A second visceral dataset agrees, more strongly per transcript than per nucleus.",
+      "body": "Among 83,731 visceral nuclei from 10 donors [4], 15,509 precursor nuclei (labeled adipose mesenchymal stem cells) carried 871 *FMO3* counts (19.6 CPM) and 15,460 adipocyte nuclei carried 612 (6.73 CPM). Precursors were higher in 10 of 10 donors per million counts (P = 0.002) and in 8 of 10 per nucleus (P = 0.11; Fig. 1B). Pooled, precursors carried 0.056 counts per nucleus and adipocytes 0.040. Precursor nuclei held 42.2% of the depot's *FMO3* counts and adipocyte nuclei 29.7%. Mesothelial nuclei, which line the omentum, held 15.2%, at a low level per transcript (2.63 CPM; Fig. 1C and 1D).",
+      "limitations": "The per-nucleus comparison is not significant in this dataset, and the cell labels differ between the two studies.",
+      "data": "Lazarescu et al. 2025 visceral adipose single-nucleus data (CZ CELLxGENE Discover)",
+      "method": "As for the omental nuclei."
+    },
+    {
+      "heading": "In subcutaneous fat, the direction depends on whether *FMO3* is counted per transcript or per nucleus.",
+      "body": "Among 57,599 subcutaneous nuclei from 13 donors [3], precursors exceeded adipocytes per million counts in 10 of 13 donors (P = 0.092; 12.1 against 10.1 CPM pooled), but adipocytes were higher per nucleus in 10 of 13 (P = 0.092). Adipocyte nuclei there carried 2.6 times as many transcripts as precursor nuclei (9,252 against 3,535 per nucleus) and held 57.6% of the depot's *FMO3* counts. In the second study's subcutaneous nuclei from 5 donors [4], precursors were higher in 5 of 5 per million counts (P = 0.062) and 4 of 5 per nucleus (P = 0.38) and held 57.9% of the counts. Mural cells, which are few, carried 21.8 and 25.6 CPM in the two subcutaneous datasets.",
+      "limitations": "Neither subcutaneous comparison reaches significance, and the second dataset has only 5 donors. The disagreement between denominators means that the subcutaneous cell source is unresolved.",
+      "data": "Emont et al. 2022 subcutaneous nuclei; Lazarescu et al. 2025 subcutaneous adipose single-nucleus data (CZ CELLxGENE Discover)",
+      "method": "As for the omental nuclei. The Emont subcutaneous whole cells, which come from the stromal vascular fraction and lack adipocytes, were excluded."
+    },
+    {
+      "heading": "In GTEx, visceral *FMO3* rises with age faster than subcutaneous *FMO3* in the same donors, a weak lead.",
+      "body": "In 407 donors with both depots [5], the visceral-minus-subcutaneous *FMO3* difference rose by 0.096 log2 units per decade (95% interval 0.0095 to 0.183; P = 0.030; Fig. 1E). It stayed between 0.086 and 0.109 when any single donor was left out and was 0.156 without covariates. Separately, visceral fat rose by 0.173 per decade (541 donors) and subcutaneous fat by 0.069 (663 donors). The difference held in 281 men (0.109, P = 0.044) but not in 126 women (0.048, P = 0.55). Adding the depot differences of eight cell-type marker genes lowered it to 0.076 (P = 0.069). Subcutaneous fat carried more *FMO3* than visceral fat in 94.6% of donors (median 27.9 against 6.6 transcripts per million, TPM).",
+      "limitations": "The depot contrast is exploratory, nominal, significant only in men without a test of a sex difference, and partly explained by cell makeup. Bulk data cannot say which cells carry the change.",
+      "data": "GTEx v8 gene TPM with the public sample and subject annotations; HGNC symbols for the marker genes",
+      "method": "For donors with both depots, log2((1 + TPM visceral) / (1 + TPM subcutaneous)) was regressed on age (bracket midpoint, per decade) with sex, Hardy death class, collection center, RNA integrity number (RIN), and ischemic time of the visceral sample plus RIN and ischemic time of the subcutaneous sample, with HC3 errors. Markers were *ADIPOQ*, *PLIN1*, *PDGFRA*, *DCN*, *PTPRC*, *PECAM1*, *MSLN*, and *KRT19*."
+    }
+  ],
+  "against": [
+    {
+      "heading": "In mice, mature adipocytes carry more FMO3 than the stromal fraction, and deleting it in adipocytes lowers TMAO",
+      "body": "Ganapathy and colleagues found that \u201cmature adipocytes expressed FMO3 at higher levels than stromal vascular fraction (SVF) cells\u201d in mouse fat, that FMO3 rose as cells of a mouse precursor line differentiated into adipocytes, and that adipocyte-specific deletion of *Fmo3* lowered TMAO in fat and blood [2]. These are mouse protein and functional data, and a human RNA pattern does not directly contradict them. They do show that adipocytes can carry most of the enzyme and the activity."
+    },
+    {
+      "heading": "Adipocytes still hold a quarter or more of visceral *FMO3* RNA, and nuclei miss cytoplasmic RNA",
+      "body": "Adipocyte nuclei held 26.3% and 29.7% of visceral *FMO3* counts, so adipocytes remain a substantial source even if precursors carry more per transcript. Single-nucleus data measure RNA in the nucleus only, and in large adipocytes the cytoplasmic pool, which determines how much protein is made, may differ from the nuclear one. Precursor nuclei also carry fewer transcripts in total, so a per-million comparison favors them when adipocyte nuclei hold more RNA of every kind."
+    },
+    {
+      "heading": "In subcutaneous fat, adipocytes hold most *FMO3* counts in one dataset and lead per nucleus",
+      "body": "In the larger subcutaneous dataset, adipocyte nuclei held 57.6% of *FMO3* counts and exceeded precursors per nucleus in 10 of 13 donors. Subcutaneous fat is the depot studied in the human age data [2] and carries more *FMO3* than visceral fat in bulk tissue, so for total body fat, adipocytes may still be the main human source."
+    },
+    {
+      "heading": "The visceral age trend in GTEx is nominal only in men and weakens with cell-type markers",
+      "body": "The visceral-minus-subcutaneous age trend reached P = 0.030 in all donors, held in men (P = 0.044) but not in women (P = 0.55), and lost significance after adjustment for eight marker genes (P = 0.069). The women's interval (−0.110 to 0.206 per decade, 126 donors) includes the men's slope (0.109), so the sexes were not shown to differ. The trend may reflect age-related changes in tissue makeup, such as more stromal or mesothelial cells in the omentum, and it does not show that precursors carry the age change."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Locate *FMO3* RNA and protein in human fat",
+        "plan": "Run in situ hybridization for *FMO3* with *PDGFRA* or *DCN* for precursors and *PLIN1* or *ADIPOQ* for adipocytes on omental and subcutaneous fat sections from several donors, and stain FMO3 protein with the same markers.",
+        "outcomes": "Most omental *FMO3* signal in PDGFRA-positive cells would confirm the precursor source in tissue. Signal shared between precursors and adipocytes would narrow the claim, and protein confined to adipocytes despite precursor RNA would point to translation or protein stability as the deciding step."
+      },
+      {
+        "title": "Measure TMAO formation by fat cell fractions",
+        "plan": "Separate human omental and subcutaneous fat into mature adipocytes and the stromal vascular fraction, or sort PDGFRA-positive precursors, and measure FMO3 protein and the conversion of labeled trimethylamine to TMAO in each fraction.",
+        "outcomes": "More conversion in precursor fractions of omental fat would make them the local TMAO source. Conversion mainly in adipocytes would match the mouse model, and similar low conversion in both would suggest that fat contributes little TMAO in humans."
+      },
+      {
+        "title": "Follow FMO3 through differentiation of human precursors",
+        "plan": "Differentiate precursors from human omental and subcutaneous fat into adipocytes in culture and track *FMO3* RNA and protein over time, comparing depots and donors of different ages.",
+        "outcomes": "A fall in *FMO3* as omental precursors mature would explain the single-nucleus pattern. A rise with differentiation, as reported in mice, would suggest that the nuclear RNA underestimates adipocyte FMO3."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why might human and mouse fat differ in which cells carry FMO3?",
+      "a": "The mouse data come from fat fractions of laboratory mice and largely measure protein, while the human data come from omental fat of adult donors and measure nuclear RNA. The species, the depot, the age of the animals, and the assay all differ, so a direct comparison of mouse and human fractions from matched depots with the same assay would separate these factors."
+    },
+    {
+      "q": "Does obesity change which fat cells carry FMO3?",
+      "a": "Both datasets include donors across a range of body mass index, so the precursor-to-adipocyte difference could be compared between lean donors and donors with obesity. A shift toward adipocytes or precursors with obesity would help show whether fat TMAO formation changes with weight."
+    }
+  ],
+  "prior_art": "Ganapathy and colleagues showed in mice that adipocytes carry more FMO3 than the stromal vascular fraction and that deleting *Fmo3* in adipocytes lowers TMAO, and they reported that *FMO3* RNA rises with age in human subcutaneous fat [2]. An earlier study of human skin and subcutaneous fat listed *FMO3* among age-associated genes [6]. The two single-nucleus datasets analyzed here contain the values but do not discuss *FMO3* [3][4]. We show that, in human visceral fat, precursor nuclei carry more *FMO3* RNA than adipocyte nuclei in two independent datasets (per million counts in 19 of 20 donors and per nucleus in 18), and that the subcutaneous result depends on the denominator. We also add the exploratory finding that visceral *FMO3* rises with age faster than subcutaneous *FMO3*.",
+  "data": [
+    {
+      "name": "Human white adipose tissue (Emont et al. 2022)",
+      "detail": "Raw counts and author labels for 166,149 nuclei and cells; omental and subcutaneous nuclei used.",
+      "links": [
+        {
+          "label": "CZ CELLxGENE collection",
+          "url": "https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd"
+        }
+      ]
+    },
+    {
+      "name": "Visceral and subcutaneous adipose nuclei (Lazarescu et al. 2025)",
+      "detail": "Raw counts and author labels for 83,731 visceral and 37,879 subcutaneous nuclei.",
+      "links": [
+        {
+          "label": "CZ CELLxGENE collection",
+          "url": "https://cellxgene.cziscience.com/collections/ba84c7ba-8d8c-4720-a76e-3ee37dc89f0b"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 gene expression and annotations",
+      "detail": "Gene TPM with public sample attributes and subject phenotypes (age in 10-year brackets).",
+      "links": [
+        {
+          "label": "GTEx portal downloads",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Lang et al. 1998, Biochemical Pharmacology. \u201cIsoform specificity of trimethylamine N-oxygenation by human flavin-containing monooxygenase (FMO) and P450 enzymes: selective catalysis by FMO3.\u201d",
+      "url": "https://doi.org/10.1016/s0006-2952(98)00218-4"
+    },
+    {
+      "n": 2,
+      "text": "Ganapathy et al. 2025, Nature Communications. \u201cAdipocyte FMO3-derived TMAO induces WAT dysfunction and metabolic disorders by promoting inflammasome activation in ageing.\u201d",
+      "url": "https://doi.org/10.1038/s41467-025-63905-1"
+    },
+    {
+      "n": 3,
+      "text": "Emont et al. 2022, Nature. \u201cA single-cell atlas of human and mouse white adipose tissue.\u201d",
+      "url": "https://doi.org/10.1038/s41586-022-04518-2"
+    },
+    {
+      "n": 4,
+      "text": "Lazarescu et al. 2025, Nature Genetics. \u201cHuman subcutaneous and visceral adipocyte atlases uncover classical and nonclassical adipocytes and depot-specific patterns.\u201d",
+      "url": "https://doi.org/10.1038/s41588-024-02048-3"
+    },
+    {
+      "n": 5,
+      "text": "The GTEx Consortium 2020, Science. \u201cThe GTEx Consortium atlas of genetic regulatory effects across human tissues.\u201d",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 6,
+      "text": "Glass et al. 2013, Genome Biology. \u201cGene expression changes with age in skin, adipose tissue, blood and brain.\u201d",
+      "url": "https://doi.org/10.1186/gb-2013-14-7-r75"
+    }
+  ],
+  "sketch": "sketches/fmo3-visceral-precursors.svg"
+}

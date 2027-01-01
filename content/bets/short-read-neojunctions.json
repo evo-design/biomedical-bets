@@ -1,0 +1,211 @@
+{
+  "slug": "short-read-neojunctions",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Data quality",
+  "topics": [
+    "Splicing",
+    "Neoantigens",
+    "Sequencing artifacts"
+  ],
+  "title": "Short TCGA reads may undercount pseudogene-copied splice junctions and so inflate alternative-junction usage",
+  "short": "Short-read junction loss",
+  "card": "Short TCGA reads may undercount pseudogene-copied splice junctions, making alternative junctions look several- to tens-fold more used. Fewer tumors than reported may carry the *RPL22* neoantigen proposed for cancer T-cell therapy.",
+  "significance": "Large cancer sequencing projects may overstate how often tumors use rare splice forms of some of the busiest genes. These genes, among them most ribosomal-protein genes, have intron-free copies in the genome called processed pseudogenes. When reads are short, as in most of The Cancer Genome Atlas, a read spanning the usual splice can match such a copy and drop out of the count, while a read spanning a rare splice has no copy and is kept. Across 95 genes, copied splices lost a median 6.5-fold of their reads. If this is right, the finding that some splicing neoantigens proposed for T-cell therapy, such as one in *RPL22*, are shared by many tumors may partly reflect read length, and tumor splicing catalogs would need longer reads or a correction.",
+  "summary": "We propose that in the short reads used for most of The Cancer Genome Atlas (TCGA), 48 to 76 nt per mate, canonical splice junctions whose spliced sequence is copied in processed pseudogenes may lose most of their reads. Alternative junctions in the same genes have no copy and would keep theirs. Alternative junctions in these genes would then look several to tens of times more used in TCGA than they are. We compared TCGA libraries read at 2x48 nt with libraries of the same tumor types from the same center read at 1x76 nt. Across 1,067 junctions in 174 ribosomal-protein and other highly expressed genes, the 330 junctions in 95 genes that have exact copies elsewhere in the genome for some 48-nt read placements lost a median 6.5-fold of their reads in the shorter libraries, relative to copy-free junctions. In 53 of 57 genes with both kinds of junction, the copied ones lost more. In public runs from the Sequence Read Archive (SRA), copied junctions of *RPL22* and *RPL7* regain their reads abruptly between mates of 75 to 80 nt and mates of 81 to 100 nt.\n\nThe clearest case is the *RPL22* neojunction (NJ), which joins exon 2 to an acceptor 6 nt inside exon 3 and so competes with a copied canonical junction. It was called a public splicing neoantigen because at least 10% of tumors in a TCGA cohort carried it at a read frequency of 1% or more of the canonical junction, compared with under 1% of normal samples [1]. In public counts the NJ makes up about 0.03% of reads at the junction when mates are 81 to 100 nt long, but 0.2% to 2.5% in the main TCGA sequencing groups. Applied to each tumor, the 1% rule is met by at least 10% of tumors in 26 of 30 TCGA groups sequenced at 2x48 or 2x50 nt and in 2 of 4 groups at 2x75 nt or longer. Read length alone may therefore be enough to put the NJ above the published thresholds.\n\nPseudogenes are known to take reads from their parent genes. Rail-RNA, used for an early SRA junction catalog, excludes reads that align end to end and so may miss junctions in genes with processed pseudogenes [2]. The authors of EASTR, a tool that removes false spliced alignments, noted that reads spanning a splice site can instead align end to end to a pseudogene copy [3]. Most reads that align to ribosomal-protein pseudogenes also match the spliced messenger RNAs of their parent genes [4]. A pan-cancer study of intron retention noted that TCGA esophageal and stomach cancers had 75-bp reads, compared with 48 bp for most cancer types, and suggested this as one possible cause of their differences [5]. In ENCODE samples analyzed at several read lengths, longer reads made alternative-splicing calls more sensitive and precise [6]. The authors of IRIS, a resource for finding immunotherapy targets among tumor splice forms, could not rule out that some targets are sensitive to read length and suggested trimming reads to check [7]. [A separate bet on this site](https://bets.evodesign.org/bets/rpl22-neojunction/), which asks whether the *RPL22* NJ is cancer-specific, traces its read-length dependence to the same pseudogene copies. No study had measured how far read length changes canonical counts junction by junction across many genes, or whether that change is enough to put alternative junctions over the thresholds used to call public neoantigens. The counts here come from recount3, which aligns TCGA and SRA samples with STAR [8], served by region through Snaptron [9].\n\nThe canonical *RPL22* exon 2 to 3 junction has exact copies in 11 processed-pseudogene loci. Every 48-nt read placement across it occurs elsewhere in hg38, as do 66% of 76-nt and 19% of 100-nt placements, while the NJ and the exon 1 to 2 junction have no copy (Fig. 1A). In TCGA [10] tumors of three types (colon, rectum, and endometrium) sequenced at one center, the University of North Carolina (UNC), the canonical junction had 16-fold fewer reads per exon 1 to 2 read at 2x48 nt than at 1x76 nt (medians 0.0096 and 0.156, n = 577 and 548, p = 2.5 × 10⁻¹⁷⁹). Within stomach tumors from the British Columbia Genome Sciences Centre (BCGSC) it had 2.8-fold fewer at 2x50 than at 2x75 nt (Fig. 1D). Part of the UNC contrast is a protocol effect on the exon 1 to 2 junction itself. When normalized instead to the copy-free junctions of the tested genes, the canonical junction lost 5.7-fold of its reads at 2x48 nt and 3.7-fold at 2x50 nt. The pooled NJ share in the UNC comparison was 2.16% at 2x48 nt and 0.30% at 1x76 nt. With so few canonical reads, only 354 of 10,140 primary tumors had the 300 reads across the two junctions needed to see a 1% event. Of these, 351 (99.2%) came from libraries read at 2x75 nt or longer, although 89% of all tumors had shorter reads. Conversely, 143 of the 144 tumors called NJ-positive at a 5% share were short-read samples (Fig. 1F).\n\nThe same loss appears across 316,449 SRA runs grouped by mate length, with a sharp step above 80 nt (Fig. 1B, C). The per-study median of canonical over exon 1 to 2 reads was 0 for mates up to 64 nt, 0.11 to 0.14 at 65 to 80 nt, and 2.29 at 81 to 100 nt, a 21-fold step between adjacent bins. NJ reads per exon 1 to 2 read, by contrast, stayed between 1.6 × 10⁻⁴ and 7.6 × 10⁻⁴ in every bin. The pooled NJ share was 0.96% at 41 to 52 nt and 0.37% at 75 to 80 nt, compared with 0.030% at 81 to 100 nt. In a primary test on a fixed panel of 76 public studies of nonmalignant samples, the median of study medians was 0 across 17 studies with mates of 52 nt or less and 1.81 across 40 studies with mates of 75 nt or more (p = 1.6 × 10⁻⁹; Fig. 1E). Because these samples are nonmalignant, tumor biology is not needed to explain the loss. *RPL7*, whose exon 1 to 2 junction is copied for all 76-nt and a quarter of 100-nt placements, shows a step at the same boundary. Its reads per *RPL22* exon 1 to 2 read rose 54-fold from mates of 75 to 80 nt to 81 to 100 nt, and the share of a copy-free alternative acceptor 194 nt inside intron 1 fell from 3.1% to 0.059%. Because its copies still cover 76-nt reads, *RPL7* shows no loss between TCGA's own read lengths (0.47 in the UNC comparison), and its inflation appears only in comparison with longer reads.\n\nBeyond these two genes, the loss tracks the copies (Fig. 2B–D). Junctions copied for at least half of their 48-nt placements lost a median 13-fold in the UNC comparison, and loss rose with the copied fraction (Spearman ρ = 0.65). Of the 330 copied junctions, 207 (63%) lost threefold or more, compared with 17 of 737 copy-free junctions (2.3%). Within single genes, the copied junctions lost a median 3.0-fold more than the copy-free ones (Fig. 2D). The BCGSC stomach comparison, 2x50 against 2x75 nt, showed a smaller loss (median 2.1-fold), as expected if 75-nt reads are still partly copied. The copied fraction is only a sequence proxy, since STAR's scoring decides which reads are lost. In the UNC comparison, junctions copied for every 76-nt placement lost about as much as those whose copies mostly stop short of 76 nt, so that contrast does not separate read length from the switch between single-end and paired reads. The *RPL22* exon 3 to 4 junction has a full-length copy in a processed pseudogene yet is still counted in long reads.\n\nIf these distortions carry over to published calls, they may be large enough to decide them. Applied per tumor (at least 1 NJ read and a share of 1% or more), the read-frequency rule was met by a median 22% of tumors in the 30 TCGA project groups sequenced at 2x48 or 2x50 nt (Fig. 2A), and by 12.0% of SRA runs with mates of 80 nt or less, compared with 0.13% of runs with longer mates. Of the recount3 primary tumors from the 12 cohorts in which public neojunctions were called [1], 82% were sequenced at 2x48 or 2x50 nt and none with mates longer than 76 nt. Kwok and colleagues did not discuss read length. Their alignments, made on GRCh37 with their own settings, may count reads that also match a pseudogene differently from recount3, so whether their calls depend on read length remains to be tested. If it holds, public-neojunction calls in genes with copied canonical junctions should be repeated with reads of at least 100 nt, and trimming long reads to TCGA lengths would measure the inflation directly.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of RPL22 exons with pseudogene-copied and copy-free junctions and 48-nt and 100-nt reads; SRA canonical-junction counts and alternative-junction shares by mate length for RPL22 and RPL7, both changing sharply above 80 nt; per-tumor canonical over exon 1 to 2 ratios in seven TCGA read-length groups; per-study medians in a fixed SRA panel against mate length; and stacked bars of informative and positive TCGA tumors by read length.",
+      "caption": "In short-read libraries the canonical *RPL22* exon 2 to 3 junction loses reads and the NJ's share rises. (A) *RPL22* exons 1 to 4. The canonical exon 2 to 3 and exon 3 to 4 junctions (violet) have exact copies in processed pseudogenes; the exon 1 to 2 junction (gray) and the NJ (magenta), which uses an acceptor 6 nt inside exon 3, have none. A 48-nt read across the canonical junction also matches a pseudogene end to end; most 100-nt reads run past the exactly matching stretch (box) and do not. (B) SRA runs grouped by mate length: pooled reads of the canonical *RPL22* junction and of the *RPL7* exon 1 to 2 junction, each per *RPL22* exon 1 to 2 read; gray band, TCGA read lengths; the bins are exploratory, unlike the primary test in (E). (C) Pooled share of the *RPL22* NJ (NJ over NJ plus canonical) and of the *RPL7* alternative acceptor (over itself plus *RPL7* exon 1 to 2) in the same bins; dashed line, 1%. (D) Canonical over exon 1 to 2 reads per TCGA primary tumor with at least 100 exon 1 to 2 reads, by sequencing center and read configuration: UNC; BCGSC for stomach (STAD), acute myeloid leukemia (LAML), ovarian (OV), and esophageal (ESCA) tumors; the Broad Institute for glioblastoma (GBM). Magenta, 2x48 or 2x50 nt; gray, 1x76 nt; blue, 2x75 or 2x76 nt (the OV and ESCA group includes two ESCA tumors read at 2x100 nt); boxes, medians and quartiles; up to 400 tumors per group are drawn, and the lowest ratios, including 0, at the bottom edge. (E) Per-study medians of the same ratio in the primary panel of public SRA studies of nonmalignant samples, by mate length (magenta, 52 nt or less; blue, 75 nt or more; gray, in between); lines join studies with runs in two length classes, and medians of 0 are drawn at the bottom. (F) TCGA primary tumors informative for the NJ (at least 300 NJ plus canonical reads, n = 354) and positive (at least 3 NJ reads making up 5% or more of the reads at its donor or acceptor, whichever is larger, n = 144), split into libraries read at 2x75 nt or longer (blue) and shorter ones (magenta).",
+      "after": 5
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: percentage of TCGA tumors per project and of SRA runs meeting a per-sample 1% neojunction rule, by read length; a scatter of the copied fraction of 48-nt junction reads against short-read loss for 1,067 junctions; box summaries of loss by copy class in two TCGA comparisons; and within-gene ratios of loss for 57 genes.",
+      "caption": "Read length sets public-neojunction calls, and short-read loss scales with pseudogene copies across many genes. (A) Percentage of samples meeting a per-sample version of the 1% read-frequency rule (at least 1 NJ read and an NJ share of 1% or more): TCGA primary tumors per project and read configuration (groups of at least 30 tumors; bars, medians) and SRA runs with at least 100 *RPL22* exon 1 to 2 reads and mates of up to 80 nt or of 81 nt or more (diamonds); dashed line, the 10% cohort threshold for a public neojunction [1]; this per-sample analysis is exploratory. (B) For 1,067 junctions in ribosomal-protein genes (violet) and other highly expressed genes (gray), the fraction of 48-nt junction-spanning placements with an exact copy elsewhere in hg38 against the read loss at 2x48 nt relative to 1x76 nt in UNC colon, rectum, and endometrial tumors, normalized to the median copy-free junction; four *RPL22* junctions are circled. (C) Read loss for junctions with no copy, copies for under 50% of placements, and copies for 50% or more (48-nt placements for UNC, 50-nt for BCGSC), in the UNC comparison and in BCGSC stomach tumors at 2x50 against 2x75 nt (exploratory); boxes, medians and quartiles. (D) Within-gene comparison for 57 genes with both kinds of junction (exploratory): median loss of copied junctions over that of copy-free junctions in the same gene, with bars drawn from 1 (violet above 1, gray below)."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Across 1,067 junctions in 174 genes, short-read loss scales with the fraction of junction reads that have a genomic copy.",
+      "body": "For every MANE Select junction of 79 cytosolic ribosomal-protein genes and of the 100 non-ribosomal protein-coding genes with the highest summed GTEx median expression [11], taken from GENCODE [12], plus the two alternative junctions, we found which junction-spanning read placements occur exactly elsewhere in hg38. Of 1,067 junctions with at least 100 reads in UNC 2x48-nt tumors, 330 in 95 genes had copies for some 48-nt placements (237 of them in 67 ribosomal-protein genes besides *RPL22* and *RPL7*, and 85 in 26 non-ribosomal genes). Relative to copy-free junctions, these lost a median 6.5-fold of their reads at 2x48 against 1x76 nt, and the 213 with copies for at least half of their placements lost 13-fold. Of the 330, 207 (63%) lost threefold or more, compared with 17 of 737 copy-free junctions (2.3%), and loss correlated with the copied fraction (Spearman ρ = 0.65, p = 1 × 10⁻¹²⁶). In 53 of 57 genes with both kinds of junction, the copied ones lost more (median 3.0-fold; p = 3 × 10⁻¹⁰). The BCGSC stomach comparison (2x50 against 2x75 nt, 1,044 junctions) showed the same direction with smaller effects (ρ = 0.39; median loss 2.1-fold, 3.2-fold at half or more copied). *RPL22* exon 3 to 4 lost 12.8-fold in the UNC comparison.",
+      "limitations": "The copied fraction is only a sequence proxy for what the aligner does. *RPL22* exon 3 to 4 has an exact copy of every read length tested in a processed pseudogene yet is still counted in long-read data, so scoring choices in STAR decide which reads are lost. Junctions of one gene share their genomic copies, so they are not independent. With one value per gene (mean copied fraction, median loss), ρ = 0.73 across 174 genes (p = 9 × 10⁻³¹). The gene set covers ribosomal-protein and highly expressed genes only, and the within-gene test and the BCGSC contrast are exploratory, unlike the main correlation.",
+      "data": "recount3 TCGA junction counts via Snaptron; GENCODE v44 MANE Select; UCSC hg38; GTEx v8 median gene TPM.",
+      "method": "Each junction was represented by 150 nt of spliced sequence on each side; a placement needs at least 8 nt on each side. Exact copies were found with 16-nt seeds over the hg38 primary-assembly chromosomes (without alternate or unplaced contigs) on both strands and then extended; a spliced read cannot match its own locus. Within-gene comparisons use a one-sided Wilcoxon signed-rank test on per-gene log ratios."
+    },
+    {
+      "heading": "Within one sequencing center and the same tumor types, shorter reads lose the pseudogene-copied *RPL22* junction and raise the neojunction's share.",
+      "body": "UNC sequenced colon, rectal, and endometrial tumors at both 1x76 nt and 2x48 nt. In the 2x48-nt tumors the canonical *RPL22* exon 2 to 3 junction had a median of 0.0096 reads per copy-free exon 1 to 2 read, compared with 0.156 at 1x76 nt (n = 577 and 548; p = 2.5 × 10⁻¹⁷⁹). BCGSC stomach tumors gave 0.052 at 2x50 nt and 0.143 at 2x75 nt (n = 35 and 185; p = 4.6 × 10⁻⁸), and Broad glioblastomas at 2x76 nt gave 0.267. Relative to the copy-free junctions of the tested genes in the same libraries, the canonical junction lost 5.7-fold of its reads at 2x48 nt and 3.7-fold at 2x50 nt, while the NJ was not lost (0.77). The median count at the canonical junction was 10 reads in UNC 2x48- and 2x50-nt tumors, compared with 213 in BCGSC stomach and 255 in BCGSC ovarian and esophageal tumors at 2x75 nt. As a result, only 354 of 10,140 primary tumors reached the 300 reads needed to see a 1% NJ share. Of these, 351 (99.2%) came from libraries read at 2x75 nt or longer, and just 1 came from the 8,150 UNC 2x48- or 2x50-nt tumors. Of 144 tumors with at least 3 NJ reads and a share of 5% or more, 143 came from shorter libraries.",
+      "limitations": "The 1x76-nt and 2x48-nt UNC libraries also differ in being single-end against paired and in platform (Illumina Genome Analyzer against HiSeq, by the sample metadata), and they may differ in date. The copy-free exon 1 to 2 junction itself was 0.39 times as abundant in the 1x76-nt libraries relative to other copy-free junctions, so part of the 16-fold ratio is a protocol effect. The BCGSC 2x50-nt stomach group has only 36 tumors, with 1 NJ read among them, so the NJ share cannot be compared within BCGSC.",
+      "data": "recount3 TCGA junction counts (tcgav2) via Snaptron; GENCODE v44; UCSC hg38.",
+      "method": "Read configuration was taken from STAR's average input read length, both mates together (150 nt or more counts as 2x75 nt or longer and includes two ESCA tumors read at 2x100 nt; 76 nt as 1x76; shorter lengths as 2x48 or 2x50 nt, including one LAML tumor at 75 nt), and the sequencing center from the aliquot barcode. The BCGSC stomach contrast uses the tumors with center code 13, which holds all 2x50-nt stomach tumors and 185 of the 380 at 2x75 nt. Ratios use primary tumors with at least 100 exon 1 to 2 reads; one-sided Mann–Whitney tests. Loss normalized to copy-free junctions is the fold change in reads per million junction reads divided by the median fold change of the tested genes' junctions with no copy at 48 nt (50 nt for the BCGSC contrast). Informative tumors have at least 300 NJ plus canonical reads; positive tumors have at least 3 NJ reads making up 5% or more of all reads at the NJ's donor or at its acceptor, whichever is larger."
+    },
+    {
+      "heading": "Across 316,449 SRA runs the canonical *RPL22* count jumps above 80-nt mates while the neojunction count varies far less.",
+      "body": "Per-study medians of canonical over exon 1 to 2 reads were 0 for mates of 64 nt or less, 0.14 at 65 to 74 nt, 0.11 at 75 to 80 nt, 2.29 at 81 to 100 nt, 2.56 at 101 to 125 nt, and 3.72 above 125 nt. NJ reads per exon 1 to 2 read stayed between 1.6 × 10⁻⁴ and 7.6 × 10⁻⁴, so the rise in NJ share at short lengths comes from the lost canonical reads. Among runs with at least 300 reads at the junction, 53 of 1,397 (3.8%) at 75 to 80 nt crossed 1%, compared with 8 of 25,431 at 81 to 100 nt. In the fixed panel of 76 public studies of nonmalignant samples the median of study medians was 0 across 17 short-read studies, 11 of which had a study median of exactly 0, and 1.81 across 40 long-read studies (p = 1.6 × 10⁻⁹, or 3.9 × 10⁻⁹ without the one study with runs in both groups). All 5 studies with runs in two length classes rose in the longer one, although none of these pairs spans 80 nt. Outside the panel, the median of study medians was 0 across 1,154 studies at 52 nt or less and 2.28 across 3,097 studies at 75 nt or more. *RPL7*, whose exon 1 to 2 junction is copied for all 76-nt and a quarter of 100-nt placements but no 125-nt placements, showed a step at the same boundary. Its exon 1 to 2 reads per *RPL22* exon 1 to 2 read rose 54-fold from 75 to 80 nt to 81 to 100 nt, and its copy-free alternative acceptor fell 53-fold in share.",
+      "limitations": "SRA studies differ in tissue, protocol, and era as well as read length, and the bins are exploratory, unlike the primary panel test. Because every TCGA read is 76 nt or shorter, the *RPL7* exon 1 to 2 junction shows no loss within TCGA itself (0.47 in the UNC comparison), so its inflation is seen only against SRA runs with longer mates.",
+      "data": "recount3 SRA human junction counts (srav3h) via Snaptron, with run read lengths.",
+      "method": "Mate length is STAR's average input read length in recount3, halved for paired runs; the separate *RPL22* bet takes the length SRA records for the first read and uses other bins, so its values differ slightly. Study medians use runs with at least 100 exon 1 to 2 reads in studies with at least 5 such runs; the panel test is one-sided Mann–Whitney (short studies at 52 nt or less, long at 75 nt or more). Pooled shares are summed NJ reads over summed NJ plus canonical reads in each bin. The 76 panel studies are the discovery panel of the separate *RPL22* bet, chosen by hand from keyword searches of recount3 SRA study metadata to span normal states, and are used unchanged. Two panel studies are of benign or premalignant lesions (parathyroid adenoma cells; premalignant lesions in Lynch syndrome), both with mates of 75 nt or more; the other study titles describe normal, diseased, cultured, or stem cell–derived samples."
+    },
+    {
+      "heading": "In recount3 counts, TCGA read lengths are enough to carry the *RPL22* neojunction over the published 1% and 10% thresholds.",
+      "body": "Kwok and colleagues counted a sample as positive at a read frequency of at least 1% relative to the canonical junction and called a junction public when at least 10% of a TCGA cohort was positive [1]. Applied per tumor, this rule was met by at least 10% of tumors in 26 of 30 project groups sequenced at 2x48 or 2x50 nt (median 22%, range 2.8% to 54%), in 2 of 4 groups at 2x75 nt or longer (5.7% to 10.8%), and by 23% of all 2x48- and 2x50-nt tumors, compared with 9.3% at 2x75 nt or longer. Restricting both to tumors with at least 100 exon 1 to 2 reads gave 23.5% and 9.3%. In SRA runs with the same depth filter, 12.0% of runs with mates of 80 nt or less met the rule, compared with 0.13% of 66,400 runs with longer mates. The pooled NJ share in TCGA was 83 times the 81 to 100 nt SRA value in UNC 2x48- and 2x50-nt tumors and 11 times in BCGSC ovarian and esophageal tumors at 2x75 nt. In recount3, 3,327 of the 4,056 primary tumors from the 12 cohorts used to call public neojunctions were sequenced at 2x48 or 2x50 nt, and none had mates longer than 76 nt.",
+      "limitations": "Kwok and colleagues aligned reads with their own STAR settings on GRCh37, chose tumors by purity, and applied read minimums over each cohort, so their rates cannot be recomputed exactly from recount3, and whether their alignments lose the same reads is untested. The per-sample rule used here has no depth minimum and is exploratory. The TCGA-to-SRA ratios compare tumors with SRA runs of mixed origin; the separate *RPL22* bet finds tumor and normal shares within about twofold at equal read length.",
+      "data": "recount3 TCGA and SRA junction counts via Snaptron.",
+      "method": "A sample meets the rule with at least 1 NJ read and NJ over NJ plus canonical reads of 1% or more. TCGA groups are project by read configuration with at least 30 primary tumors; 1x76-nt groups are shown separately in Fig. 2A. SRA runs and the depth-filtered TCGA comparison require at least 100 exon 1 to 2 reads."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "No comparison here changes read length alone, so protocol, platform, and era may account for part of each fold change.",
+      "body": "The UNC libraries differ in being single-end against paired and in platform, and they may differ in date. The copy-free exon 1 to 2 junction was itself 0.39 times as abundant in the 1x76-nt libraries. In that comparison, junctions copied for at least half of their 48-nt placements lost a median 11.7-fold when every 76-nt placement was copied as well (n = 80) and 11.5-fold when fewer than half were (n = 79). The UNC loss therefore follows pseudogene copies without isolating read length, and its sizes, such as 16-fold, could be inflated. SRA studies differ in tissue, protocol, and era, and the length bins are exploratory, unlike the panel test. The direct test, trimming long reads and realigning them, has not been done."
+    },
+    {
+      "heading": "Whether the published neojunction calls lose the same reads is untested, because they came from a different reference and aligner settings.",
+      "body": "Kwok and colleagues aligned reads to GRCh37 with their own STAR settings, chose tumors by purity, and applied read minimums over each cohort [1]. If their alignments kept reads that also match a pseudogene, or assigned them differently, the canonical junction may not have been undercounted, and the *RPL22* NJ would have been called public for other reasons. Everything shown here comes from recount3 counts, so the claim that read length decided published calls is a prediction, not an observation."
+    },
+    {
+      "heading": "The copied fraction does not reliably predict which junctions the aligner loses, and the gene set is narrow.",
+      "body": "*RPL22* exon 3 to 4 has an exact copy at every read length tested yet is still counted in long reads, so STAR's scoring, not sequence copies alone, decides what is lost. The correlation with the copied fraction (ρ = 0.65) leaves room for many exceptions. Only ribosomal-protein and highly expressed genes were tested, so how widely the bias reaches other genes and other neojunctions is unknown. The within-gene test and the BCGSC contrast are also exploratory, unlike the main correlation."
+    },
+    {
+      "heading": "Gaps between TCGA tumors and public SRA runs mix read length with tumor biology, and the per-tumor rule is exploratory.",
+      "body": "The 83-fold and 11-fold gaps in NJ share compare TCGA tumors with SRA runs of mixed tissue and origin. Tumors may use the NJ somewhat more than normal tissue. The separate *RPL22* bet finds tumor and normal shares within about twofold at equal read length, so biology could account for a modest part of these gaps. The per-tumor threshold rule has no depth minimum. With a median of 10 canonical reads in UNC short-read tumors, one NJ read can put a tumor over 1%, so per-tumor rates are noisy."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Trim long reads and realign",
+        "plan": "Take public tumor or cell-line RNA-seq runs sequenced at 2x150 nt, trim the same reads to 48, 76, and 100 nt, and align each version with recount3's STAR settings and with the GRCh37 settings used for the published neojunction calls. Count the canonical and NJ junctions of *RPL22* and every junction of the 174 genes scored here.",
+        "outcomes": "If junctions copied for at least half of their 48-nt placements lose fivefold or more at 48 nt, relative to copy-free junctions, and the *RPL22* NJ share rises tenfold from under 0.1% toward 1%, that would show that read length alone produces the effect. Losses within 1.5-fold, or an NJ share changing less than twofold, would point to protocol or tissue differences instead."
+      },
+      {
+        "title": "Recall public neojunctions with longer reads",
+        "plan": "For every published public neojunction and tumor splicing-catalog entry in a gene with a copied canonical junction, recompute tumor and normal frequencies from runs with reads of at least 100 nt, or after an alignment that keeps reads matching pseudogene copies. Report which calls stay above the published thresholds, and issue corrected frequencies for the catalogs and candidate T-cell targets that depend on them.",
+        "outcomes": "Calls that fall below the thresholds once read length is matched would need correcting in the catalogs and in target lists for T-cell therapy. Calls that persist, at lower frequency, would mark genuine shared events worth pursuing. Few changes outside *RPL22* and *RPL7* would confine the problem to a small set of genes."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which published public neojunctions lie in genes whose canonical junctions are copied in pseudogenes?",
+      "a": "Kwok and colleagues reported on average 94 public neojunctions per TCGA tumor type [1]. Flagging each by the copied fraction of its canonical partner's 48-nt placements, and re-scoring the flagged ones in data with mates of at least 100 nt, would show how many depend on read length. A copy flag stored with each junction in public resources would let later screens make the check routinely."
+    },
+    {
+      "q": "Do comparisons between TCGA cohorts carry the same bias?",
+      "a": "TCGA esophageal, ovarian, and most stomach tumors (2x75 nt) and glioblastomas (2x76 nt) were sequenced with longer reads than most other projects, and an intron-retention study already named read length as a possible cause of differences in two of them [5]. Junctions in ribosomal-protein and other pseudogene-rich genes would look differently spliced in these cohorts for technical reasons. Restricting comparisons to copy-free junctions, or matching read lengths, would remove that component."
+    },
+    {
+      "q": "Can alignment recover the lost reads?",
+      "a": "If short reads are lost because an unspliced match to a pseudogene outscores the spliced alignment, then aligning to the transcriptome first, or returning reads that match processed pseudogenes end to end to their parent junction, should restore canonical counts at short lengths. Comparing such counts with the trimmed-read experiment would show whether either fix is enough."
+    }
+  ],
+  "prior_art": "Earlier work showed that processed pseudogenes can take junction reads from their parent genes. Rail-RNA may miss junctions in genes with processed pseudogenes [2], the EASTR authors noted that spliced reads can align end to end to a pseudogene copy [3], and most reads aligning to ribosomal-protein pseudogenes also match their parent genes' spliced messenger RNAs [4]. Read length is a known factor in splicing analysis: a pan-cancer intron-retention study suggested that the 75-bp reads of TCGA esophageal and stomach cancers might explain their differences [5], longer reads make alternative-splicing calls more sensitive and precise [6], and the IRIS authors suggested trimming reads to flag targets sensitive to read length [7]. Kwok and colleagues defined the *RPL22* NJ and the thresholds for public neojunctions without discussing read length [1], and [a separate bet on this site](https://bets.evodesign.org/bets/rpl22-neojunction/), which tests the NJ's cancer specificity at matched depth and read length, traces its read-length dependence to these pseudogene copies. We extend the analysis to 330 copied junctions in 95 genes, where loss scales with the copied fraction and exceeds that of copy-free junctions in the same genes. We also add the within-center TCGA contrasts, the step in SRA between mates of 75 to 80 nt and mates of 81 to 100 nt, and the effect of read length on the per-sample 1% rule across TCGA groups.",
+  "data": [
+    {
+      "name": "TCGA and SRA junction counts (recount3 via Snaptron)",
+      "detail": "Reads at the *RPL22* and *RPL7* loci for 10,140 TCGA primary tumors and 316,449 SRA runs with known read length, annotated junctions of 179 genes in TCGA, and sample tables with read length and sequencing center.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        },
+        {
+          "label": "rna.recount.bio",
+          "url": "https://rna.recount.bio/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44 and UCSC hg38",
+      "detail": "MANE Select exons for junction coordinates, gene annotation of the copies, and the genome for the exact-copy search.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        },
+        {
+          "label": "hgdownload.soe.ucsc.edu",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 median gene expression",
+      "detail": "Median TPM per tissue, used once to choose the 100 most highly expressed non-ribosomal protein-coding genes.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/short-read-neojunctions.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Kwok et al. 2025, Nature. “Tumour-wide RNA splicing aberrations generate actionable public neoantigens.”",
+      "url": "https://doi.org/10.1038/s41586-024-08552-0"
+    },
+    {
+      "n": 2,
+      "text": "Nellore et al. 2016, Genome Biology. “Human splicing diversity and the extent of unannotated splice junctions across human RNA-seq samples on the Sequence Read Archive.”",
+      "url": "https://doi.org/10.1186/s13059-016-1118-6"
+    },
+    {
+      "n": 3,
+      "text": "Shinder et al. 2023, Nature Communications. “EASTR: Identifying and eliminating systematic alignment errors in multi-exon genes.”",
+      "url": "https://doi.org/10.1038/s41467-023-43017-4"
+    },
+    {
+      "n": 4,
+      "text": "Tonner et al. 2012, BMC Genomics. “Detecting transcription of ribosomal protein pseudogenes in diverse human tissues from RNA-seq data.”",
+      "url": "https://doi.org/10.1186/1471-2164-13-412"
+    },
+    {
+      "n": 5,
+      "text": "Huang et al. 2023, Cancers. “Pan-Cancer Profiling of Intron Retention and Its Clinical Significance in Diagnosis and Prognosis.”",
+      "url": "https://doi.org/10.3390/cancers15235689"
+    },
+    {
+      "n": 6,
+      "text": "Ladwig et al. 2026, RNA. “The impact of read depth and read length on RNA-seq splicing analysis.”",
+      "url": "https://doi.org/10.1261/rna.080915.125"
+    },
+    {
+      "n": 7,
+      "text": "Pan et al. 2023, Proceedings of the National Academy of Sciences. “IRIS: Discovery of cancer immunotherapy targets arising from pre-mRNA alternative splicing.”",
+      "url": "https://doi.org/10.1073/pnas.2221116120"
+    },
+    {
+      "n": 8,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 9,
+      "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 10,
+      "text": "Cancer Genome Atlas Research Network 2013, Nature Genetics. “The Cancer Genome Atlas Pan-Cancer analysis project.”",
+      "url": "https://doi.org/10.1038/ng.2764"
+    },
+    {
+      "n": 11,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 12,
+      "text": "Frankish et al. 2023, Nucleic Acids Research. “GENCODE: reference annotation for the human and mouse genomes in 2023.”",
+      "url": "https://doi.org/10.1093/nar/gkac1071"
+    }
+  ]
+}

@@ -1,0 +1,1305 @@
+{
+ "coloc (03_coloc.py)": {
+  "coloc": {
+   "AUTOIMMUNE_NONTHYROID|ALLERG_RHINITIS|1e-06": {
+    "h3": 0.008155915152679351,
+    "h4": 0.991751630703228,
+    "n_shared": 19624,
+    "next_alpha_product": 0.0037518027321432937,
+    "top": "12:54963054:G:A",
+    "top_alpha_product": 0.5414700745797709
+   },
+   "AUTOIMMUNE_NONTHYROID|ALLERG_RHINITIS|5e-06": {
+    "h3": 0.0016420182085970976,
+    "h4": 0.9983393681367462,
+    "n_shared": 19624,
+    "next_alpha_product": 0.0037518027321432937,
+    "top": "12:54963054:G:A",
+    "top_alpha_product": 0.5414700745797709
+   },
+   "AUTOIMMUNE_NONTHYROID|L12_ATOPIC|1e-06": {
+    "h3": 0.005539992554297632,
+    "h4": 0.9943817731511873,
+    "n_shared": 19624,
+    "next_alpha_product": 0.0016597415552003015,
+    "top": "12:54963054:G:A",
+    "top_alpha_product": 0.6401274849249472
+   },
+   "AUTOIMMUNE_NONTHYROID|L12_ATOPIC|5e-06": {
+    "h3": 0.0011130009844704965,
+    "h4": 0.9988712815130306,
+    "n_shared": 19624,
+    "next_alpha_product": 0.0016597415552003015,
+    "top": "12:54963054:G:A",
+    "top_alpha_product": 0.6401274849249472
+   },
+   "AUTOIMMUNE|ALLERG_RHINITIS|1e-06": {
+    "h3": 0.012665736132598452,
+    "h4": 0.9873278853720261,
+    "n_shared": 13318,
+    "next_alpha_product": 0.0025167587208385876,
+    "top": "12:54963054:G:A",
+    "top_alpha_product": 0.4305074694684259
+   },
+   "AUTOIMMUNE|ALLERG_RHINITIS|5e-06": {
+    "h3": 0.0025590904970169415,
+    "h4": 0.9974396207388153,
+    "n_shared": 13318,
+    "next_alpha_product": 0.0025167587208385876,
+    "top": "12:54963054:G:A",
+    "top_alpha_product": 0.4305074694684259
+   },
+   "AUTOIMMUNE|AUTOIMMUNE_NONTHYROID|1e-06": {
+    "h3": 0.017451781217685213,
+    "h4": 0.9824041361255222,
+    "n_shared": 13318,
+    "next_alpha_product": 0.006888755857254141,
+    "top": "12:54963054:G:A",
+    "top_alpha_product": 0.3453042989921485
+   },
+   "AUTOIMMUNE|AUTOIMMUNE_NONTHYROID|5e-06": {
+    "h3": 0.003540190410377629,
+    "h4": 0.9964305816252363,
+    "n_shared": 13318,
+    "next_alpha_product": 0.006888755857254141,
+    "top": "12:54963054:G:A",
+    "top_alpha_product": 0.3453042989921485
+   },
+   "AUTOIMMUNE|L12_ATOPIC|1e-06": {
+    "h3": 0.009476176546026439,
+    "h4": 0.9905195503064442,
+    "n_shared": 13318,
+    "next_alpha_product": 0.0016626795889996785,
+    "top": "12:54963054:G:A",
+    "top_alpha_product": 0.5089471729090501
+   },
+   "AUTOIMMUNE|L12_ATOPIC|5e-06": {
+    "h3": 0.0019097193074638708,
+    "h4": 0.9980894195316744,
+    "n_shared": 13318,
+    "next_alpha_product": 0.0016626795889996785,
+    "top": "12:54963054:G:A",
+    "top_alpha_product": 0.5089471729090501
+   }
+  },
+  "susie": {
+   "ALLERG_RHINITIS": {
+    "alpha_next": 0.0524275748232307,
+    "cs_size": 6,
+    "next_variant": "12:55478463:C:CT",
+    "pip": 0.821680061655627
+   },
+   "AUTOIMMUNE": {
+    "alpha_next": 0.116635894042347,
+    "cs_size": 8,
+    "next_variant": "12:56340993:C:T",
+    "pip": 0.524011232336084
+   },
+   "AUTOIMMUNE_NONTHYROID": {
+    "alpha_next": 0.0829251656524532,
+    "cs_size": 9,
+    "next_variant": "12:55156742:G:A",
+    "pip": 0.659097208005153
+   },
+   "L12_ATOPIC": {
+    "alpha_next": 0.0200149320431439,
+    "cs_size": 1,
+    "next_variant": "12:55156742:G:A",
+    "pip": 0.97133950049704
+   }
+  }
+ },
+ "conditional (02_conditional.py)": {
+  "calls": {
+   "ALLERG_RHINITIS": {
+    "call": "PASS",
+    "closest_partner": "12:55478463:C:CT",
+    "max_partner": 1.0524916232354782,
+    "max_partner_r2set": 1.0524916232354782,
+    "min_lead": 2.383958393802265,
+    "n_keep": 0,
+    "strongest_partner": "12:55902515:T:C",
+    "strongest_same_direction": true,
+    "z_lead": 6.494666301760266
+   },
+   "ASTHMA_CHILD_EXMORE": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55478463:C:CT",
+    "max_partner": 1.6273572726893208,
+    "max_partner_r2set": 1.6273572726893208,
+    "min_lead": 1.6924740176943314,
+    "n_keep": 0,
+    "strongest_partner": "12:55726956:G:C",
+    "strongest_same_direction": true,
+    "z_lead": 6.831352043856514
+   },
+   "AUTOIMMUNE": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55156742:G:A",
+    "max_partner": 2.202055642194962,
+    "max_partner_r2set": 2.148146041891718,
+    "min_lead": 2.1259939671108037,
+    "n_keep": 3,
+    "strongest_partner": "12:55828338:G:C",
+    "strongest_same_direction": true,
+    "z_lead": -6.967513871487381
+   },
+   "AUTOIMMUNE_NONTHYROID": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55156742:G:A",
+    "max_partner": 2.0817270401233134,
+    "max_partner_r2set": 0.37166836801159997,
+    "min_lead": 2.100947912534023,
+    "n_keep": 1,
+    "strongest_partner": "12:55828338:G:C",
+    "strongest_same_direction": true,
+    "z_lead": -5.922136211200484
+   },
+   "C3_NONHODGKIN_EXALLC": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55317863:A:C",
+    "max_partner": 1.0343214589405818,
+    "max_partner_r2set": 1.0343214589405818,
+    "min_lead": 1.4200875626928944,
+    "n_keep": 0,
+    "strongest_partner": "12:55317863:A:C",
+    "strongest_same_direction": true,
+    "z_lead": 4.930833889747648
+   },
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55317863:A:C",
+    "max_partner": 1.390689346602156,
+    "max_partner_r2set": 1.390689346602156,
+    "min_lead": 0.5530896220743381,
+    "n_keep": 0,
+    "strongest_partner": "12:55317863:A:C",
+    "strongest_same_direction": true,
+    "z_lead": 3.7613303119168227
+   },
+   "D3_SARCOIDOSIS": {
+    "call": "PARTNER_PREFERRED",
+    "closest_partner": "12:55726956:G:C",
+    "max_partner": 2.104389639397387,
+    "max_partner_r2set": 2.104389639397387,
+    "min_lead": 0.8674269223867973,
+    "n_keep": 1,
+    "strongest_partner": "12:55726956:G:C",
+    "strongest_same_direction": true,
+    "z_lead": -5.277900912646675
+   },
+   "E4_HYTHY_AI_STRICT": {
+    "call": "PARTNER_PREFERRED",
+    "closest_partner": "12:56340993:C:T",
+    "max_partner": 3.019615540542359,
+    "max_partner_r2set": 3.019615540542359,
+    "min_lead": 0.08538991775639058,
+    "n_keep": 3,
+    "strongest_partner": "12:56340993:C:T",
+    "strongest_same_direction": true,
+    "z_lead": -4.046282727682789
+   },
+   "J10_ASTHMA_EXMORE": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55478463:C:CT",
+    "max_partner": 0.8404242977091275,
+    "max_partner_r2set": 0.8404242977091275,
+    "min_lead": 1.666090361592998,
+    "n_keep": 0,
+    "strongest_partner": "12:55902515:T:C",
+    "strongest_same_direction": false,
+    "z_lead": 5.605907945958324
+   },
+   "K11_COELIAC": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:56340993:C:T",
+    "max_partner": 3.257510282533853,
+    "max_partner_r2set": 3.257510282533853,
+    "min_lead": 2.8239419116649493,
+    "n_keep": 9,
+    "strongest_partner": "12:55404669:C:T",
+    "strongest_same_direction": false,
+    "z_lead": -4.25261506604336
+   },
+   "K11_IBD_STRICT": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55156742:G:A",
+    "max_partner": 1.248732053413628,
+    "max_partner_r2set": 1.248732053413628,
+    "min_lead": 0.06417406666768209,
+    "n_keep": 0,
+    "strongest_partner": "12:55156742:G:A",
+    "strongest_same_direction": true,
+    "z_lead": -3.183637791036282
+   },
+   "L12_ATOPIC": {
+    "call": "PASS",
+    "closest_partner": "12:55156742:G:A",
+    "max_partner": 1.1719169076666183,
+    "max_partner_r2set": 1.1415089651420316,
+    "min_lead": 2.7901148804404143,
+    "n_keep": 0,
+    "strongest_partner": "12:55828338:G:C",
+    "strongest_same_direction": false,
+    "z_lead": 8.094697282563807
+   },
+   "L12_PSORIASIS": {
+    "call": "PASS",
+    "closest_partner": "12:55902515:T:C",
+    "max_partner": 1.3593118703284053,
+    "max_partner_r2set": 1.3593118703284053,
+    "min_lead": 1.9978751033825928,
+    "n_keep": 0,
+    "strongest_partner": "12:55426493:C:G",
+    "strongest_same_direction": false,
+    "z_lead": -4.687400120837196
+   },
+   "M13_RHEUMA": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55478463:C:CT",
+    "max_partner": 1.5550445653582081,
+    "max_partner_r2set": 1.5550445653582081,
+    "min_lead": 0.4560025019967083,
+    "n_keep": 0,
+    "strongest_partner": "12:55317863:A:C",
+    "strongest_same_direction": true,
+    "z_lead": -4.029041394495233
+   },
+   "T1D": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55478463:C:CT",
+    "max_partner": 1.0055420351510327,
+    "max_partner_r2set": 1.0055420351510327,
+    "min_lead": 0.8575486450416474,
+    "n_keep": 0,
+    "strongest_partner": "12:55902515:T:C",
+    "strongest_same_direction": true,
+    "z_lead": -4.152333937021675
+   }
+  },
+  "calls_shift": {
+   "ALLERG_RHINITIS|finngen|+0.00": "PASS",
+   "ALLERG_RHINITIS|finngen|+0.03": "PASS",
+   "ALLERG_RHINITIS|finngen|-0.03": "PASS",
+   "ALLERG_RHINITIS|sisu|+0.00": "PASS",
+   "ASTHMA_CHILD_EXMORE|finngen|+0.00": "INCONCLUSIVE",
+   "ASTHMA_CHILD_EXMORE|finngen|+0.03": "INCONCLUSIVE",
+   "ASTHMA_CHILD_EXMORE|finngen|-0.03": "INCONCLUSIVE",
+   "ASTHMA_CHILD_EXMORE|sisu|+0.00": "INCONCLUSIVE",
+   "AUTOIMMUNE_NONTHYROID|finngen|+0.00": "INCONCLUSIVE",
+   "AUTOIMMUNE_NONTHYROID|finngen|+0.03": "PASS",
+   "AUTOIMMUNE_NONTHYROID|finngen|-0.03": "INCONCLUSIVE",
+   "AUTOIMMUNE_NONTHYROID|sisu|+0.00": "INCONCLUSIVE",
+   "AUTOIMMUNE|finngen|+0.00": "INCONCLUSIVE",
+   "AUTOIMMUNE|finngen|+0.03": "INCONCLUSIVE",
+   "AUTOIMMUNE|finngen|-0.03": "INCONCLUSIVE",
+   "AUTOIMMUNE|sisu|+0.00": "INCONCLUSIVE",
+   "C3_NONHODGKIN_EXALLC|finngen|+0.00": "INCONCLUSIVE",
+   "C3_NONHODGKIN_EXALLC|finngen|+0.03": "INCONCLUSIVE",
+   "C3_NONHODGKIN_EXALLC|finngen|-0.03": "INCONCLUSIVE",
+   "C3_NONHODGKIN_EXALLC|sisu|+0.00": "INCONCLUSIVE",
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC|finngen|+0.00": "INCONCLUSIVE",
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC|finngen|+0.03": "INCONCLUSIVE",
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC|finngen|-0.03": "INCONCLUSIVE",
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC|sisu|+0.00": "INCONCLUSIVE",
+   "D3_SARCOIDOSIS|finngen|+0.00": "PARTNER_PREFERRED",
+   "D3_SARCOIDOSIS|finngen|+0.03": "PARTNER_PREFERRED",
+   "D3_SARCOIDOSIS|finngen|-0.03": "PARTNER_PREFERRED",
+   "D3_SARCOIDOSIS|sisu|+0.00": "PARTNER_PREFERRED",
+   "E4_HYTHY_AI_STRICT|finngen|+0.00": "PARTNER_PREFERRED",
+   "E4_HYTHY_AI_STRICT|finngen|+0.03": "PARTNER_PREFERRED",
+   "E4_HYTHY_AI_STRICT|finngen|-0.03": "PARTNER_PREFERRED",
+   "E4_HYTHY_AI_STRICT|sisu|+0.00": "PARTNER_PREFERRED",
+   "J10_ASTHMA_EXMORE|finngen|+0.00": "INCONCLUSIVE",
+   "J10_ASTHMA_EXMORE|finngen|+0.03": "INCONCLUSIVE",
+   "J10_ASTHMA_EXMORE|finngen|-0.03": "INCONCLUSIVE",
+   "J10_ASTHMA_EXMORE|sisu|+0.00": "INCONCLUSIVE",
+   "K11_COELIAC|finngen|+0.00": "INCONCLUSIVE",
+   "K11_COELIAC|finngen|+0.03": "INCONCLUSIVE",
+   "K11_COELIAC|finngen|-0.03": "INCONCLUSIVE",
+   "K11_COELIAC|sisu|+0.00": "INCONCLUSIVE",
+   "K11_IBD_STRICT|finngen|+0.00": "INCONCLUSIVE",
+   "K11_IBD_STRICT|finngen|+0.03": "INCONCLUSIVE",
+   "K11_IBD_STRICT|finngen|-0.03": "INCONCLUSIVE",
+   "K11_IBD_STRICT|sisu|+0.00": "INCONCLUSIVE",
+   "L12_ATOPIC|finngen|+0.00": "PASS",
+   "L12_ATOPIC|finngen|+0.03": "PASS",
+   "L12_ATOPIC|finngen|-0.03": "PASS",
+   "L12_ATOPIC|sisu|+0.00": "INCONCLUSIVE",
+   "L12_PSORIASIS|finngen|+0.00": "PASS",
+   "L12_PSORIASIS|finngen|+0.03": "INCONCLUSIVE",
+   "L12_PSORIASIS|finngen|-0.03": "PASS",
+   "L12_PSORIASIS|sisu|+0.00": "INCONCLUSIVE",
+   "M13_RHEUMA|finngen|+0.00": "INCONCLUSIVE",
+   "M13_RHEUMA|finngen|+0.03": "INCONCLUSIVE",
+   "M13_RHEUMA|finngen|-0.03": "INCONCLUSIVE",
+   "M13_RHEUMA|sisu|+0.00": "INCONCLUSIVE",
+   "T1D|finngen|+0.00": "INCONCLUSIVE",
+   "T1D|finngen|+0.03": "INCONCLUSIVE",
+   "T1D|finngen|-0.03": "INCONCLUSIVE",
+   "T1D|sisu|+0.00": "INCONCLUSIVE"
+  },
+  "calls_sisu": {
+   "ALLERG_RHINITIS": {
+    "call": "PASS",
+    "closest_partner": "12:55478463:C:CT",
+    "max_partner": 1.729400882060675,
+    "max_partner_r2set": 1.729400882060675,
+    "min_lead": 2.4037781065384203,
+    "n_keep": 0,
+    "strongest_partner": "12:55317863:A:C",
+    "strongest_same_direction": false,
+    "z_lead": 6.494666301760266
+   },
+   "ASTHMA_CHILD_EXMORE": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55330304:G:A",
+    "max_partner": 1.69656342683521,
+    "max_partner_r2set": 1.6241448563303569,
+    "min_lead": 1.6424693000263912,
+    "n_keep": 0,
+    "strongest_partner": "12:55828338:G:C",
+    "strongest_same_direction": true,
+    "z_lead": 6.831352043856514
+   },
+   "AUTOIMMUNE": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55156742:G:A",
+    "max_partner": 3.2174772478658884,
+    "max_partner_r2set": 2.2939205387627633,
+    "min_lead": 2.1044619847622927,
+    "n_keep": 4,
+    "strongest_partner": "12:55828338:G:C",
+    "strongest_same_direction": true,
+    "z_lead": -6.967513871487381
+   },
+   "AUTOIMMUNE_NONTHYROID": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55156742:G:A",
+    "max_partner": 2.9241803470054215,
+    "max_partner_r2set": 1.0731938938946244,
+    "min_lead": 2.149265974510687,
+    "n_keep": 1,
+    "strongest_partner": "12:55828338:G:C",
+    "strongest_same_direction": true,
+    "z_lead": -5.922136211200484
+   },
+   "C3_NONHODGKIN_EXALLC": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55317863:A:C",
+    "max_partner": 1.2352156812646495,
+    "max_partner_r2set": 1.1175553750919078,
+    "min_lead": 1.2110074479411894,
+    "n_keep": 0,
+    "strongest_partner": "12:55828338:G:C",
+    "strongest_same_direction": true,
+    "z_lead": 4.930833889747648
+   },
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55317863:A:C",
+    "max_partner": 1.2970601072652248,
+    "max_partner_r2set": 1.2970601072652248,
+    "min_lead": 0.2329295884006125,
+    "n_keep": 0,
+    "strongest_partner": "12:55317863:A:C",
+    "strongest_same_direction": true,
+    "z_lead": 3.7613303119168227
+   },
+   "D3_SARCOIDOSIS": {
+    "call": "PARTNER_PREFERRED",
+    "closest_partner": "12:55726956:G:C",
+    "max_partner": 2.1030434191446377,
+    "max_partner_r2set": 2.1030434191446377,
+    "min_lead": 0.8641558505766955,
+    "n_keep": 1,
+    "strongest_partner": "12:55726956:G:C",
+    "strongest_same_direction": true,
+    "z_lead": -5.277900912646675
+   },
+   "E4_HYTHY_AI_STRICT": {
+    "call": "PARTNER_PREFERRED",
+    "closest_partner": "12:56054373:G:A",
+    "max_partner": 3.029031084435564,
+    "max_partner_r2set": 3.029031084435564,
+    "min_lead": 0.19697975441500878,
+    "n_keep": 3,
+    "strongest_partner": "12:56340993:C:T",
+    "strongest_same_direction": true,
+    "z_lead": -4.046282727682789
+   },
+   "J10_ASTHMA_EXMORE": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55330304:G:A",
+    "max_partner": 1.4491717267526527,
+    "max_partner_r2set": 1.3500026083719308,
+    "min_lead": 1.6422175521096678,
+    "n_keep": 0,
+    "strongest_partner": "12:55828338:G:C",
+    "strongest_same_direction": true,
+    "z_lead": 5.605907945958324
+   },
+   "K11_COELIAC": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:56340993:C:T",
+    "max_partner": 4.383435335019609,
+    "max_partner_r2set": 4.383435335019609,
+    "min_lead": 2.8126137455146276,
+    "n_keep": 8,
+    "strongest_partner": "12:55404669:C:T",
+    "strongest_same_direction": false,
+    "z_lead": -4.25261506604336
+   },
+   "K11_IBD_STRICT": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55156742:G:A",
+    "max_partner": 1.3001700142515633,
+    "max_partner_r2set": 1.3001700142515633,
+    "min_lead": 0.3087316252028864,
+    "n_keep": 0,
+    "strongest_partner": "12:55404669:C:T",
+    "strongest_same_direction": false,
+    "z_lead": -3.183637791036282
+   },
+   "L12_ATOPIC": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55156742:G:A",
+    "max_partner": 2.1064037775170195,
+    "max_partner_r2set": 2.1064037775170195,
+    "min_lead": 2.8376696080093917,
+    "n_keep": 1,
+    "strongest_partner": "12:55453010:T:A",
+    "strongest_same_direction": false,
+    "z_lead": 8.094697282563807
+   },
+   "L12_PSORIASIS": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55902515:T:C",
+    "max_partner": 2.2744997087229093,
+    "max_partner_r2set": 2.2744997087229093,
+    "min_lead": 1.965222353457981,
+    "n_keep": 3,
+    "strongest_partner": "12:55318721:T:C",
+    "strongest_same_direction": false,
+    "z_lead": -4.687400120837196
+   },
+   "M13_RHEUMA": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55317863:A:C",
+    "max_partner": 1.4705540648235809,
+    "max_partner_r2set": 1.4705540648235809,
+    "min_lead": 0.1744476443322461,
+    "n_keep": 0,
+    "strongest_partner": "12:55317863:A:C",
+    "strongest_same_direction": true,
+    "z_lead": -4.029041394495233
+   },
+   "T1D": {
+    "call": "INCONCLUSIVE",
+    "closest_partner": "12:55478463:C:CT",
+    "max_partner": 0.967741459061043,
+    "max_partner_r2set": 0.9422788240040826,
+    "min_lead": 0.927176044923506,
+    "n_keep": 0,
+    "strongest_partner": "12:55828338:G:C",
+    "strongest_same_direction": true,
+    "z_lead": -4.152333937021675
+   }
+  },
+  "cs_extra": [
+   "12:55828338:G:C"
+  ],
+  "cs_extra_detail": {
+   "12:55828338:G:C": {
+    "AUTOIMMUNE": {
+     "lead_given_partner": -4.50954213461972,
+     "lead_given_partner_sisu": -5.0832156213486135,
+     "p_partner": 8.93923e-09,
+     "partner_given_lead": -2.202055642194962,
+     "partner_given_lead_sisu": -3.2174772478658884,
+     "z_partner": -5.749724196583794
+    },
+    "AUTOIMMUNE_NONTHYROID": {
+     "lead_given_partner": -3.7144121640110463,
+     "lead_given_partner_sisu": -4.244302175433012,
+     "p_partner": 4.18206e-07,
+     "partner_given_lead": -2.0817270401233134,
+     "partner_given_lead_sisu": -2.9241803470054215,
+     "z_partner": -5.060476958690689
+    },
+    "af": 0.00199767,
+    "d_prime": 0.9562,
+    "nearest_genes": "DNAJC14",
+    "pip_nonthyroid": 0.0110115410438428,
+    "pip_r282c_nonthyroid": 0.659097208005153,
+    "r2_finngen": 0.318435618601,
+    "r2_sisu": 0.162
+   }
+  },
+  "dprime_min_partner": 0.8703,
+  "hypothyroid_56340993": {
+   "lead_given_partner": 0.08538991775639058,
+   "partner_given_lead": 3.019615540542359,
+   "r2": 0.626002187209
+  },
+  "keep_composite": {
+   "12:55828338:G:C": 2.202055642194962,
+   "12:56189328:G:GCGGCC": 1.976273484033761,
+   "12:56340993:C:T": 2.148146041891718
+  },
+  "n_cs": {
+   "ALLERG_RHINITIS": 6,
+   "AUTOIMMUNE": 8,
+   "AUTOIMMUNE_NONTHYROID": 9,
+   "L12_ATOPIC": 1
+  },
+  "n_endpoints": 15,
+  "n_partners": 14,
+  "n_partners_r2": 13,
+  "nonthyroid_r2set": {
+   "finngen|+0.00": {
+    "max_partner": 0.37166836801159997,
+    "min_lead": 2.100947912534023
+   },
+   "finngen|+0.03": {
+    "max_partner": 0.6084850187419807,
+    "min_lead": 2.1317288285242206
+   },
+   "finngen|-0.03": {
+    "max_partner": 0.5364124347848339,
+    "min_lead": 2.1105072807625342
+   },
+   "sisu|+0.00": {
+    "max_partner": 1.0731938938946244,
+    "min_lead": 2.149265974510687
+   }
+  },
+  "partner_span_mb": [
+   55.156742,
+   56.340993
+  ],
+  "r2_finngen_max_partner": 0.879163143769,
+  "r2_finngen_min_partner": 0.626002187209,
+  "r2_finngen_minus_sisu": [
+   -0.07857467750000002,
+   0.03390218720900007
+  ],
+  "r2_max_partner": 0.9163,
+  "r2_min_partner": 0.5921,
+  "window_top": {
+   "AUTOIMMUNE_NONTHYROID": {
+    "af": 0.00616202,
+    "mlogp": 8.4979,
+    "mlogp_r282c": 8.4979,
+    "nearest_genes": "TESPA1",
+    "r2_lead": 1.0,
+    "variant": "12:54963054:G:A"
+   },
+   "E4_HYTHY_AI_STRICT": {
+    "af": 0.31773,
+    "mlogp": 25.265,
+    "mlogp_r282c": 4.2837,
+    "nearest_genes": "RP11-603J24.4,RPS26",
+    "r2_lead": null,
+    "variant": "12:56041720:G:C"
+   },
+   "L12_ATOPIC": {
+    "af": 0.00610828,
+    "mlogp": 15.2411,
+    "mlogp_r282c": 15.2411,
+    "nearest_genes": "TESPA1",
+    "r2_lead": 1.0,
+    "variant": "12:54963054:G:A"
+   }
+  }
+ },
+ "derived (06_numbers.py)": {
+  "af_finngen_pct_1dp": 0.6,
+  "af_fold_rounded": 12,
+  "beta_2dp": {
+   "ALLERG_RHINITIS": 0.42,
+   "ASTHMA_CHILD_EXMORE": 0.64,
+   "AUTOIMMUNE": -0.22,
+   "AUTOIMMUNE_NONTHYROID": -0.23,
+   "C3_NONHODGKIN_EXALLC": 0.54,
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": 0.51,
+   "D3_SARCOIDOSIS": -0.89,
+   "E4_HYTHY_AI_STRICT": -0.18,
+   "J10_ASTHMA_EXMORE": 0.22,
+   "K11_COELIAC": -0.68,
+   "K11_IBD_STRICT": -0.31,
+   "L12_ATOPIC": 0.39,
+   "L12_PSORIASIS": -0.44,
+   "M13_RHEUMA": -0.33,
+   "T1D": -0.71
+  },
+  "beta_3dp": {
+   "ALLERG_RHINITIS": 0.425,
+   "ASTHMA_CHILD_EXMORE": 0.642,
+   "AUTOIMMUNE": -0.218,
+   "AUTOIMMUNE_NONTHYROID": -0.235,
+   "C3_NONHODGKIN_EXALLC": 0.539,
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": 0.508,
+   "D3_SARCOIDOSIS": -0.891,
+   "E4_HYTHY_AI_STRICT": -0.18,
+   "J10_ASTHMA_EXMORE": 0.22,
+   "K11_COELIAC": -0.678,
+   "K11_IBD_STRICT": -0.311,
+   "L12_ATOPIC": 0.392,
+   "L12_PSORIASIS": -0.441,
+   "M13_RHEUMA": -0.33,
+   "T1D": -0.711
+  },
+  "carrier_one_in_finngen": 83,
+  "carrier_one_in_ukbb": 997,
+  "carrier_pct_finngen_1dp": 1.2,
+  "gnomad_fin_over_nfe": 14.3,
+  "haplotype_span_mb": 1.38,
+  "max_nonfinnish_power": 0.6823939908912001,
+  "mediation": {
+   "ad_prev_carrier_pct_1dp": 9.7,
+   "ad_prev_pct_1dp": 6.7,
+   "or_mediated": 1.051,
+   "pct_mediated_odds": 5,
+   "rr_assumed": 3.0,
+   "share_of_log_or": 0.09
+  },
+  "nhl_het_p": 0.052,
+  "nhl_het_z": 1.94,
+  "nhl_nonfinnish_ci": [
+   -1.03,
+   0.52
+  ],
+  "nonthyroid_cases_share_of_composite_pct": 55,
+  "nonthyroid_cs_extra_shift": {
+   "-0.03": 2.23,
+   "0": 2.08,
+   "0.03": 1.94
+  },
+  "nonthyroid_shift_max_partner_r2set": 0.61,
+  "nonthyroid_shift_min_lead": 2.1,
+  "nonthyroid_ukbb_ci": [
+   -0.8,
+   0.25
+  ],
+  "or": {
+   "ALLERG_RHINITIS": 1.53,
+   "ASTHMA_CHILD_EXMORE": 1.9,
+   "AUTOIMMUNE": 0.8,
+   "AUTOIMMUNE_NONTHYROID": 0.79,
+   "C3_NONHODGKIN_EXALLC": 1.71,
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": 1.66,
+   "D3_SARCOIDOSIS": 0.41,
+   "E4_HYTHY_AI_STRICT": 0.84,
+   "J10_ASTHMA_EXMORE": 1.25,
+   "K11_COELIAC": 0.51,
+   "K11_IBD_STRICT": 0.73,
+   "L12_ATOPIC": 1.48,
+   "L12_PSORIASIS": 0.64,
+   "M13_RHEUMA": 0.72,
+   "T1D": 0.49
+  },
+  "or_ci": {
+   "ALLERG_RHINITIS": [
+    1.35,
+    1.74
+   ],
+   "ASTHMA_CHILD_EXMORE": [
+    1.58,
+    2.28
+   ],
+   "AUTOIMMUNE": [
+    0.76,
+    0.85
+   ],
+   "AUTOIMMUNE_NONTHYROID": [
+    0.73,
+    0.85
+   ],
+   "C3_NONHODGKIN_EXALLC": [
+    1.38,
+    2.12
+   ],
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": [
+    1.28,
+    2.17
+   ],
+   "D3_SARCOIDOSIS": [
+    0.29,
+    0.57
+   ],
+   "E4_HYTHY_AI_STRICT": [
+    0.77,
+    0.91
+   ],
+   "J10_ASTHMA_EXMORE": [
+    1.15,
+    1.35
+   ],
+   "K11_COELIAC": [
+    0.37,
+    0.69
+   ],
+   "K11_IBD_STRICT": [
+    0.61,
+    0.89
+   ],
+   "L12_ATOPIC": [
+    1.35,
+    1.63
+   ],
+   "L12_PSORIASIS": [
+    0.53,
+    0.77
+   ],
+   "M13_RHEUMA": [
+    0.61,
+    0.84
+   ],
+   "T1D": [
+    0.35,
+    0.69
+   ]
+  },
+  "pct_higher_odds": {
+   "ALLERG_RHINITIS": 53,
+   "ASTHMA_CHILD_EXMORE": 90,
+   "C3_NONHODGKIN_EXALLC": 71,
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": 66,
+   "J10_ASTHMA_EXMORE": 25,
+   "L12_ATOPIC": 48
+  },
+  "pct_lower_odds": {
+   "AUTOIMMUNE": 20,
+   "AUTOIMMUNE_NONTHYROID": 21,
+   "D3_SARCOIDOSIS": 59,
+   "E4_HYTHY_AI_STRICT": 16,
+   "K11_COELIAC": 49,
+   "K11_IBD_STRICT": 27,
+   "L12_PSORIASIS": 36,
+   "M13_RHEUMA": 28,
+   "T1D": 51
+  },
+  "r282c_mlog10p": {
+   "ALLERG_RHINITIS": 10.079799948168796,
+   "ASTHMA_CHILD_EXMORE": 11.075100219706325,
+   "AUTOIMMUNE": 11.491400260896668,
+   "AUTOIMMUNE_NONTHYROID": 8.497869339361705,
+   "C3_NONHODGKIN_EXALLC": 6.086799889628926,
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": 3.772079889403317,
+   "D3_SARCOIDOSIS": 6.8837908741966,
+   "E4_HYTHY_AI_STRICT": 4.2837002680226455,
+   "J10_ASTHMA_EXMORE": 7.68367103764028,
+   "K11_COELIAC": 4.675129278736515,
+   "K11_IBD_STRICT": 2.8373191202055437,
+   "L12_ATOPIC": 15.241100213540282,
+   "L12_PSORIASIS": 5.558000258261085,
+   "M13_RHEUMA": 4.251770096616338,
+   "T1D": 4.482690593099353
+  },
+  "window_top_p": {
+   "AUTOIMMUNE_NONTHYROID": 3.177605657161291e-09,
+   "E4_HYTHY_AI_STRICT": 5.432503314924325e-26,
+   "L12_ATOPIC": 5.739842822249431e-16
+  }
+ },
+ "locus (01_locus.py)": {
+  "af_finngen": 0.00607553,
+  "af_fold_finngen_over_ukbb": 12.108438297193878,
+  "af_ukbb": 0.00050176,
+  "gnomad_af_fin": 0.0068547,
+  "gnomad_af_nfe": 0.00047848,
+  "r19h": {
+   "ALLERG_RHINITIS": {
+    "af": 0.0467243,
+    "beta": 0.0984829,
+    "p": 0.000394376,
+    "se": 0.02779
+   },
+   "ASTHMA_CHILD_EXMORE": {
+    "af": 0.0468696,
+    "beta": 0.11791,
+    "p": 0.00357273,
+    "se": 0.0404685
+   },
+   "AUTOIMMUNE": {
+    "af": 0.0467481,
+    "beta": -0.00282686,
+    "p": 0.804462,
+    "se": 0.0114181
+   },
+   "AUTOIMMUNE_NONTHYROID": {
+    "af": 0.0464712,
+    "beta": -0.0486091,
+    "p": 0.000757461,
+    "se": 0.0144331
+   },
+   "C3_NONHODGKIN_EXALLC": {
+    "af": 0.0463674,
+    "beta": 0.116896,
+    "p": 0.0149008,
+    "se": 0.0480109
+   },
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": {
+    "af": 0.0463701,
+    "beta": 0.169696,
+    "p": 0.00214324,
+    "se": 0.0552821
+   },
+   "D3_SARCOIDOSIS": {
+    "af": 0.0467331,
+    "beta": -0.156238,
+    "p": 0.00128615,
+    "se": 0.0485355
+   },
+   "E4_HYTHY_AI_STRICT": {
+    "af": 0.0470673,
+    "beta": 0.0612029,
+    "p": 0.000176445,
+    "se": 0.0163184
+   },
+   "J10_ASTHMA_EXMORE": {
+    "af": 0.0468824,
+    "beta": 0.0372899,
+    "p": 0.0195943,
+    "se": 0.0159766
+   },
+   "K11_COELIAC": {
+    "af": 0.0466898,
+    "beta": 0.00942568,
+    "p": 0.846841,
+    "se": 0.0487996
+   },
+   "K11_IBD_STRICT": {
+    "af": 0.0467481,
+    "beta": -0.0416013,
+    "p": 0.214232,
+    "se": 0.0334951
+   },
+   "L12_ATOPIC": {
+    "af": 0.0468571,
+    "beta": 0.110463,
+    "p": 4.60872e-08,
+    "se": 0.0202098
+   },
+   "L12_PSORIASIS": {
+    "af": 0.0467615,
+    "beta": -0.0476596,
+    "p": 0.123439,
+    "se": 0.0309378
+   },
+   "M13_RHEUMA": {
+    "af": 0.0466266,
+    "beta": -0.124404,
+    "p": 2.32177e-05,
+    "se": 0.0293997
+   },
+   "T1D": {
+    "af": 0.0466113,
+    "beta": -0.0734999,
+    "p": 0.165066,
+    "se": 0.0529448
+   }
+  },
+  "r19h_r282c_r2": 0.0003,
+  "r282c": {
+   "ALLERG_RHINITIS": {
+    "af": 0.00604493,
+    "beta": 0.424783,
+    "n_cases": 15569,
+    "n_controls": 474650,
+    "p": 8.32147e-11,
+    "se": 0.0654049,
+    "z": 6.494666301760266
+   },
+   "ASTHMA_CHILD_EXMORE": {
+    "af": 0.00601035,
+    "beta": 0.642005,
+    "n_cases": 8402,
+    "n_controls": 259839,
+    "p": 8.41201e-12,
+    "se": 0.0939792,
+    "z": 6.831352043856514
+   },
+   "AUTOIMMUNE": {
+    "af": 0.00607553,
+    "beta": -0.217994,
+    "n_cases": 128075,
+    "n_controls": 372273,
+    "p": 3.22552e-12,
+    "se": 0.0312872,
+    "z": -6.967513871487381
+   },
+   "AUTOIMMUNE_NONTHYROID": {
+    "af": 0.00616202,
+    "beta": -0.234866,
+    "n_cases": 70570,
+    "n_controls": 371089,
+    "p": 3.17783e-09,
+    "se": 0.039659,
+    "z": -5.922136211200484
+   },
+   "C3_NONHODGKIN_EXALLC": {
+    "af": 0.00606381,
+    "beta": 0.539093,
+    "n_cases": 5225,
+    "n_controls": 378749,
+    "p": 8.18842e-07,
+    "se": 0.109331,
+    "z": 4.930833889747648
+   },
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": {
+    "af": 0.00604278,
+    "beta": 0.507915,
+    "n_cases": 3500,
+    "n_controls": 378749,
+    "p": 0.000169013,
+    "se": 0.135036,
+    "z": 3.7613303119168227
+   },
+   "D3_SARCOIDOSIS": {
+    "af": 0.00606193,
+    "beta": -0.890593,
+    "n_cases": 5411,
+    "n_controls": 492311,
+    "p": 1.3068e-07,
+    "se": 0.16874,
+    "z": -5.277900912646675
+   },
+   "E4_HYTHY_AI_STRICT": {
+    "af": 0.0062649,
+    "beta": -0.180306,
+    "n_cases": 54752,
+    "n_controls": 362639,
+    "p": 5.20355e-05,
+    "se": 0.0445609,
+    "z": -4.046282727682789
+   },
+   "J10_ASTHMA_EXMORE": {
+    "af": 0.00621895,
+    "beta": 0.220329,
+    "n_cases": 59100,
+    "n_controls": 259839,
+    "p": 2.07171e-08,
+    "se": 0.039303,
+    "z": 5.605907945958324
+   },
+   "K11_COELIAC": {
+    "af": 0.00609776,
+    "beta": -0.677718,
+    "n_cases": 5130,
+    "n_controls": 478189,
+    "p": 2.11286e-05,
+    "se": 0.159365,
+    "z": -4.25261506604336
+   },
+   "K11_IBD_STRICT": {
+    "af": 0.00607553,
+    "beta": -0.311036,
+    "n_cases": 10960,
+    "n_controls": 489388,
+    "p": 0.00145439,
+    "se": 0.0976983,
+    "z": -3.183637791036282
+   },
+   "L12_ATOPIC": {
+    "af": 0.00610828,
+    "beta": 0.39201,
+    "n_cases": 31245,
+    "n_controls": 432874,
+    "p": 5.73984e-16,
+    "se": 0.048428,
+    "z": 8.094697282563807
+   },
+   "L12_PSORIASIS": {
+    "af": 0.00605606,
+    "beta": -0.441442,
+    "n_cases": 12760,
+    "n_controls": 482181,
+    "p": 2.76694e-06,
+    "se": 0.0941763,
+    "z": -4.687400120837196
+   },
+   "M13_RHEUMA": {
+    "af": 0.00598897,
+    "beta": -0.329744,
+    "n_cases": 16314,
+    "n_controls": 315115,
+    "p": 5.60054e-05,
+    "se": 0.0818418,
+    "z": -4.029041394495233
+   },
+   "T1D": {
+    "af": 0.00610294,
+    "beta": -0.710755,
+    "n_cases": 4721,
+    "n_controls": 403489,
+    "p": 3.29086e-05,
+    "se": 0.17117,
+    "z": -4.152333937021675
+   }
+  },
+  "replication": {
+   "ALLERG_RHINITIS|UKBB": {
+    "beta": -0.0493,
+    "one_sided_p": null,
+    "p": 0.83,
+    "power": null,
+    "se": 0.229
+   },
+   "ALLERG_RHINITIS|combined": {
+    "beta": -0.0493,
+    "one_sided_p": 0.5852269870598712,
+    "p": 0.8295460258802576,
+    "power": 0.5832028346578062,
+    "se": 0.229
+   },
+   "AUTOIMMUNE_NONTHYROID|UKBB": {
+    "beta": -0.273,
+    "one_sided_p": null,
+    "p": 0.31,
+    "power": null,
+    "se": 0.269
+   },
+   "AUTOIMMUNE_NONTHYROID|combined": {
+    "beta": -0.273,
+    "one_sided_p": 0.1550839267675142,
+    "p": 0.3101678535350284,
+    "power": 0.22013249335250024,
+    "se": 0.269
+   },
+   "AUTOIMMUNE|UKBB": {
+    "beta": -0.0722,
+    "one_sided_p": null,
+    "p": 0.67,
+    "power": null,
+    "se": 0.17
+   },
+   "AUTOIMMUNE|combined": {
+    "beta": -0.0722,
+    "one_sided_p": 0.3355255475602016,
+    "p": 0.6710510951204032,
+    "power": 0.3584757707336168,
+    "se": 0.17
+   },
+   "C3_NONHODGKIN_EXALLC (UKBB file)|UKBB": {
+    "beta": -0.993,
+    "one_sided_p": null,
+    "p": 0.331,
+    "power": null,
+    "se": 1.02
+   },
+   "C3_NONHODGKIN_EXALLC (UKBB file)|combined": {
+    "beta": -0.993,
+    "one_sided_p": 0.8348548751260534,
+    "p": 0.33029024974789334,
+    "power": 0.13214022172842177,
+    "se": 1.02
+   },
+   "C3_NONHODGKIN_EXALLC|MVP_EUR": {
+    "beta": -0.128,
+    "one_sided_p": null,
+    "p": 0.765,
+    "power": null,
+    "se": 0.429
+   },
+   "C3_NONHODGKIN_EXALLC|UKBB": {
+    "beta": -0.993,
+    "one_sided_p": null,
+    "p": 0.331,
+    "power": null,
+    "se": 1.02
+   },
+   "C3_NONHODGKIN_EXALLC|combined": {
+    "beta": -0.25801481084021194,
+    "one_sided_p": 0.7429488373356387,
+    "p": 0.5141023253287227,
+    "power": 0.3891233130010181,
+    "se": 0.3954472249789263
+   },
+   "E4_HYTHY_AI_STRICT|MVP_EUR": {
+    "beta": -0.307,
+    "one_sided_p": null,
+    "p": 0.0615,
+    "power": null,
+    "se": 0.164
+   },
+   "E4_HYTHY_AI_STRICT|UKBB": {
+    "beta": 0.0665,
+    "one_sided_p": null,
+    "p": 0.753,
+    "power": null,
+    "se": 0.211
+   },
+   "E4_HYTHY_AI_STRICT|combined": {
+    "beta": -0.1663380287606592,
+    "one_sided_p": 0.09946701583392686,
+    "p": 0.19893403166785373,
+    "power": 0.4003708271524419,
+    "se": 0.1294868010676278
+   },
+   "J10_ASTHMA_EXMORE|MVP_EUR": {
+    "beta": -0.0611,
+    "one_sided_p": null,
+    "p": 0.748,
+    "power": null,
+    "se": 0.19
+   },
+   "J10_ASTHMA_EXMORE|UKBB": {
+    "beta": 0.0188,
+    "one_sided_p": null,
+    "p": 0.923,
+    "power": null,
+    "se": 0.196
+   },
+   "J10_ASTHMA_EXMORE|combined": {
+    "beta": -0.022391668903322778,
+    "one_sided_p": 0.5651876186911382,
+    "p": 0.8696247626177237,
+    "power": 0.48811299856692786,
+    "se": 0.13642215490183213
+   },
+   "L12_ATOPIC|UKBB": {
+    "beta": 0.316,
+    "one_sided_p": null,
+    "p": 0.291,
+    "power": null,
+    "se": 0.299
+   },
+   "L12_ATOPIC|combined": {
+    "beta": 0.316,
+    "one_sided_p": 0.14528861328007853,
+    "p": 0.29057722656015705,
+    "power": 0.36927150801847775,
+    "se": 0.299
+   },
+   "L12_PSORIASIS|MVP_EUR": {
+    "beta": -0.281,
+    "one_sided_p": null,
+    "p": 0.311,
+    "power": null,
+    "se": 0.277
+   },
+   "L12_PSORIASIS|UKBB": {
+    "beta": -0.424,
+    "one_sided_p": null,
+    "p": 0.18,
+    "power": null,
+    "se": 0.316
+   },
+   "L12_PSORIASIS|combined": {
+    "beta": -0.3431357816349067,
+    "one_sided_p": 0.04974688877948582,
+    "p": 0.09949377755897164,
+    "power": 0.6823939908912001,
+    "se": 0.2083003246548008
+   },
+   "M13_RHEUMA|MVP_EUR": {
+    "beta": -0.248,
+    "one_sided_p": null,
+    "p": 0.443,
+    "power": null,
+    "se": 0.324
+   },
+   "M13_RHEUMA|UKBB": {
+    "beta": -0.301,
+    "one_sided_p": null,
+    "p": 0.484,
+    "power": null,
+    "se": 0.43
+   },
+   "M13_RHEUMA|combined": {
+    "beta": -0.26719347583104497,
+    "one_sided_p": 0.15090313737080874,
+    "p": 0.3018062747416175,
+    "power": 0.3554826998045789,
+    "se": 0.25876607346522057
+   }
+  },
+  "vep": {
+   "aa": "R/C",
+   "alphamissense": 0.7127,
+   "alphamissense_class": "likely_pathogenic",
+   "cadd_phred": 32.0,
+   "pos": 282,
+   "r19h_aa": "R/H",
+   "r19h_pos": 19,
+   "short_isoform_pos": 144,
+   "transcript": "ENST00000449076"
+  }
+ },
+ "phewas (04_phewas.py)": {
+  "bonferroni": 2.0242914979757085e-05,
+  "lymphoma_subtypes": {
+   "C3_CIRCULATING_LYMPHOID": {
+    "beta": 0.644096,
+    "n_case": 1044,
+    "p": 0.004908061545487968
+   },
+   "C3_CIRCULATING_LYMPHOID_EXALLC": {
+    "beta": 0.659732,
+    "n_case": 1044,
+    "p": 0.004055739009696974
+   },
+   "C3_CLL_EXALLC": {
+    "beta": 0.820955,
+    "n_case": 935,
+    "p": 0.010211745907779466
+   },
+   "C3_DLBCL_EXALLC": {
+    "beta": 0.613706,
+    "n_case": 1505,
+    "p": 0.0016129837792943098
+   },
+   "C3_MANTLE_CELL_LYMPHOMA_EXALLC": {
+    "beta": 0.989118,
+    "n_case": 472,
+    "p": 0.020601080540329296
+   },
+   "C3_NONHODGKIN_EXALLC": {
+    "beta": 0.539093,
+    "n_case": 5225,
+    "p": 8.188417919005117e-07
+   },
+   "CD2_FOLLICULAR_LYMPHOMA_EXALLC": {
+    "beta": 0.722656,
+    "n_case": 1435,
+    "p": 0.00011514365204948331
+   },
+   "CD2_LYMPHOID_LEUKAEMIA_EXALLC": {
+    "beta": 0.651813,
+    "n_case": 1945,
+    "p": 0.0001685931790734652
+   },
+   "CD2_NONFOLLICULAR_LYMPHOMA_EXALLC": {
+    "beta": 0.507915,
+    "n_case": 3500,
+    "p": 0.00016901295695944665
+   },
+   "CD2_NONHODGKIN_NAS_EXALLC": {
+    "beta": 0.694418,
+    "n_case": 1452,
+    "p": 0.00033833739408738954
+   },
+   "CD2_PRIMARY_LYMPHOID_HEMATOPOIETIC_EXALLC": {
+    "beta": 0.417442,
+    "n_case": 9960,
+    "p": 6.498752537259117e-07
+   }
+  },
+  "n_bonferroni": 23,
+  "n_by_group": {
+   "atopic": 15,
+   "autoimmune": 6,
+   "lymphoid": 2
+  },
+  "n_endpoints": 2470,
+  "n_other_bonferroni": 0,
+  "n_p05": 234,
+  "n_positive_by_group": {
+   "atopic": 15,
+   "autoimmune": 0,
+   "lymphoid": 2
+  }
+ }
+}

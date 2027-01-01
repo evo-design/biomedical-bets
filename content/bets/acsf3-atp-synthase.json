@@ -1,0 +1,212 @@
+{
+  "slug": "acsf3-atp-synthase",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Rare disease",
+  "modality": "Drug targets",
+  "topics": [
+    "Genetic interactions",
+    "Mitochondrial disease",
+    "Genetic suppression"
+  ],
+  "title": "Loss of *ACSF3*, an enzyme mice can live without, may ease the growth defect of ATP synthase-knockout HAP1 cells",
+  "short": "ACSF3 loss and ATP synthase",
+  "card": "Losing *ACSF3*, an enzyme mice live without, may help human HAP1 cells lacking ATP synthase grow. If this holds in respiring cells, it suggests a treatment route for inherited ATP synthase disorders.",
+  "significance": "Human HAP1 cells that cannot build a working ATP synthase, the cell's main energy-making enzyme, may grow better if they also lose ACSF3, a mitochondrial enzyme whose loss mice and some people tolerate. Inherited ATP synthase defects can cause Leigh syndrome and other severe disorders, and no reliable treatment exists. One proposed route is to blunt a second mitochondrial process so that the broken one does less harm, but the second sites known so far are themselves disease genes. If losing ACSF3 also helps cells that depend on respiration, a partial ACSF3 inhibitor would be a second-site candidate whose effects at full loss are already known from people with ACSF3 deficiency. So far the evidence comes only from one cancer-derived cell line grown in glucose, where respiration is dispensable.",
+  "summary": "We propose that loss of *ACSF3*, a mitochondrial enzyme whose absence is tolerated by mice and by some people, may relieve the growth defect of human HAP1 cells that lack ATP synthase (respiratory complex V). Whether the effect holds in cells that must respire is untested. If it does, partial ACSF3 inhibition could be a second-site strategy for complex V disease. The evidence so far comes from genetic screens of HAP1 cells grown in glucose, in which respiration is dispensable. ACSF3 attaches coenzyme A (CoA) to malonate and methylmalonate inside mitochondria. Without it both acids accumulate, and malonate is a competitive inhibitor of succinate dehydrogenase (SDH, complex II) [1][2] (Fig. 1A). Biallelic *ACSF3* mutations cause combined malonic and methylmalonic aciduria (CMAMMA) [3]. Its course is mild or benign in some people with null alleles, and *Acsf3* knockout mice are largely healthy [1]. To and colleagues showed that inhibiting complex I buffers a chemical defect in complex V, and wrote that some forms of mitochondrial dysfunction “may best be buffered with “second site” inhibitors to the organelle” [4]. Perry and colleagues improved the fitness of cell and mouse models of mitochondrial disease by partly inhibiting mitochondrial translation with tetracyclines [5]. The second sites known so far, such as complex I and the mitochondrial ribosome, are themselves sites of inherited disease, and reliable therapies for complex V defects are lacking [6].\n\nBillmann and colleagues knocked out 222 query genes, one at a time, in the haploid human cell line HAP1, and screened each knockout line with a genome-wide CRISPR library. For every second gene, they scored whether the double mutant grew better or worse than expected (the quantitative genetic interaction score, qGI) [7]. The scores are public in the BioGRID ORCS database [8]. Three queries remove parts of ATP synthase: the subunit genes *ATP5L* (*ATP5MG*) and *ATP5J* (*ATP5PF*) and the assembly-factor gene *ATPAF2*. *ACSF3* knockout interacted positively with all three (qGI +1.39, +1.12, and +0.74). These were its first, second, and fourth strongest interactions across the 222 screens (Fig. 1B). In wild-type cells, losing *ACSF3* slowed growth slightly (log2 fold change −0.34). Within each complex V knockout population, however, the *ACSF3* knockout cells became more common (+0.69, +0.42, and +0.19), so the double mutants outgrew the complex V single mutants (Fig. 1C). Billmann and colleagues also computed a stricter suppression score, which is set to zero unless the sicker single mutant has a log2 fold change below −0.9. This score counts only the *ATP5J* pair as suppression (0.77, above their cut-off of 0.5). It gives the *ATPAF2* pair 0.33 and the *ATP5L* pair zero, because the *ATP5L* knockout alone is only mildly impaired (−0.73) [7]. The effect survived removal of two non-specific signatures flagged by Billmann and colleagues in other screens. The weaker *ACSF3* signal with the *MPV17* knockout did not survive, and the signal with the *TMEM126A* knockout fell below the fitness cost only when that screen was kept in its own centroid (Fig. 1D). Among 14,217 genes that HAP1 cells lose at little cost, *ACSF3* ranked seventh for suppression of the three knockouts (Fig. 1E).\n\n*ACSF3* is one of many such suppressors. In the *ATP5L* screen, 31 of the 32 genes scoring at or above it encode mitochondrial proteins, mostly of the respiratory chain and mitochondrial translation (Fig. 2A). Loss of subunits of SDH, the enzyme inhibited by malonate, also suppressed the complex V knockouts, though more weakly (Fig. 2B). Both observations fit a model in which damping respiration, through malonate or otherwise, eases the burden of a broken ATP synthase in cells that can live on glycolysis. In K562 leukemia cells, *ACSF3* loss did not buffer the complex V inhibitor oligomycin, which complex I loss buffers strongly (Fig. 2C). But the drug and genetic loss of a subunit are known to act differently [4]. *ACSF3* differs from most suppressors because its loss is tolerated. Wild-type HAP1 cells lose it at little cost, and it was not among the genes whose loss kills K562 cells forced to respire on galactose [9]. The most direct test is whether *ACSF3* loss improves the growth of ATP synthase-deficient cells in galactose, where they must respire, and in fibroblasts from patients with complex V defects.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of ACSF3 converting malonate to malonyl-CoA beside an ATP synthase knockout; ACSF3 interaction scores in 222 HAP1 query screens, ranked, with the three ATP synthase screens at the top; ACSF3 knockout cells depleted in wild-type cells but enriched in the three ATP synthase knockouts; ACSF3 scores before and after removing two non-specific screen signatures; and a scatter of mean suppression against wild-type fitness in which ACSF3 is among the top tolerable genes.",
+      "caption": "*ACSF3* knockout suppresses three ATP synthase knockouts in HAP1 cells, and the suppression survives removal of non-specific screen signatures. (A) ACSF3 converts malonate to malonyl-CoA in mitochondria (the magenta cross marks its knockout), and malonate inhibits succinate dehydrogenase (II) [1][2]; the screens combined a knockout of an ATP synthase (V) subunit or assembly factor with a genome-wide CRISPR knockout library. (B) *ACSF3* qGI in each of the 222 query screens [7], ranked; dark points have FDR < 0.05, magenta points are the *ATP5L*, *ATP5J*, and *ATPAF2* screens, and the dashed line marks the size of the fitness cost of *ACSF3* knockout in wild-type cells in rich medium, the medium of the complex V screens (log2 fold change −0.34). (C) Log2 fold change of *ACSF3* knockout cells during the screen in wild-type cells (rich medium) and within each complex V knockout population. (D) *ACSF3* qGI as published (open circles) and after removing the first (squares) or second (diamonds) non-specific centroid signature of Billmann and colleagues, for the complex V queries (magenta) and three comparison queries (blue); *PC* is a centroid 1 screen and *TMEM126A* and *MPV17* are centroid 2 screens; each centroid here includes its own member screens; the dashed line is as in B, and all six queries were screened in rich medium. (E) Mean qGI over the three complex V screens against wild-type fitness for 14,217 genes not called essential in HAP1 whose knockout has a wild-type log2 fold change above −0.5 (minimal medium); *ACSF3* (magenta) ranks seventh, after *ALKBH1*, *MPV17L2*, *PDHA1*, *HSPH1*, *CDK13*, and *C6orf203* (dark gray).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: bars of the 100 strongest suppressors in the ATP5L screen, nearly all mitochondrial, with ACSF3 at rank 32; interaction scores of ACSF3, four SDH subunits, and three mitochondrial fatty-acid synthesis enzymes in the three ATP synthase screens; buffering z scores of ACSF3 and complex I genes in seven K562 drug screens; and a histogram of how many backgrounds enrich knockouts of genes with fitness cost similar to ACSF3.",
+      "caption": "*ACSF3* is one of many mitochondrial suppressors of ATP synthase loss, and it does not buffer drug inhibition of complex V. (A) qGI of the 100 strongest suppressors among 17,718 genes in the *ATP5L* screen; gray bars are MitoCarta3.0 genes, blue bars are not, and *ACSF3* (32nd) is magenta. (B) qGI of *ACSF3* (magenta), the four SDH subunit genes (gray), and three mitochondrial fatty-acid synthesis genes (blue) in the three complex V screens (marker shape); filled markers have FDR < 0.05. This comparison was exploratory. (C) Buffering z scores in K562 screens with seven mitochondrial inhibitors [4] for *ACSF3* knockout (magenta) and the median of 59 complex I genes (blue); positive z means that knockout cells grow better under the drug, and the dashed line is the hit threshold of 4.8. (D) Number of the 222 HAP1 backgrounds in which knockouts of each of 1,738 genes with fitness cost similar to that of *ACSF3* (log2 fold change −0.45 to −0.30 in minimal medium) were enriched; counts above 60 are pooled in the last bar, and *ACSF3* knockouts (magenta line) were enriched in 21.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Three of the four strongest positive interactions of *ACSF3* knockout in the 222 screens are with ATP synthase knockouts, and the double mutants outgrow the single mutants.",
+      "body": "In the 222 query screens [7][8], *ACSF3* had qGI +1.389 with *ATP5L* (FDR 1.3 × 10⁻¹¹; 32nd of 17,718 genes in that screen), +1.123 with *ATP5J* (FDR 5.5 × 10⁻⁷), and +0.742 with *ATPAF2* (FDR 0.0038). Only the pyruvate carboxylase (*PC*) screen came between them (+0.865). Across all 222 screens *ACSF3* had 11 positive and 4 negative interactions at FDR < 0.05. The negative ones, with *COQ9*, *NSUN3*, *PFN2*, and *PTPN11* loss, are synthetic sick pairs. All three complex V screens were run in rich medium, in which *ACSF3* knockout had a log2 fold change of −0.337 in wild-type cells (−0.371 in minimal medium). Within the *ATP5L*, *ATP5J*, and *ATPAF2* knockout populations the same knockouts were enriched (log2 fold change +0.692, +0.415, and +0.190). By Billmann and colleagues' definition of double-mutant fitness, each double mutant was fitter than its complex V single mutant [7]. The three query lines are distinct clones made in two virus batches. Among the 32 query genes listed in MitoCarta3.0 [10], the *ACSF3* qGI was significant (FDR < 0.05) and larger than the fitness cost of *ACSF3* knockout in five: the three complex V queries, *PC*, and *TMEM126A*.",
+      "limitations": "Each query was screened once, in one cell line, in high-glucose medium with pyruvate [7], where respiration is dispensable. Complex I knockouts gave weak interactions (*FOXRED1* +0.45, FDR 0.084; *NDUFA2* +0.265, FDR 0.38), and across the 29 other mitochondrial queries the mean *ACSF3* qGI was +0.005.",
+      "data": "Billmann et al. 2026 HAP1 screens in BioGRID ORCS 2.0.19 (wild-type screen 2548; query screens 2695 and 2698 to 2918); Billmann et al. Data S1 (medium, clone, virus batch)",
+      "method": "qGI, FDR, and log2 fold changes were read as deposited and matched on Entrez Gene ID (the screen files list *TAFAZZIN* under a placeholder identifier, which we replaced with its Entrez Gene ID). A query counts as mitochondrial when the Entrez Gene ID in its screen record is in MitoCarta3.0. Fitness cost is the wild-type log2 fold change in the medium of each screen, and a query is listed when the *ACSF3* qGI exceeds that cost at FDR < 0.05. Double-mutant fitness is the sum of the two wild-type fitness values and qGI."
+    },
+    {
+      "heading": "The suppression survives removal of the screens' non-specific signatures, while the weaker *MPV17* signal does not and the *TMEM126A* signal shrinks.",
+      "body": "Billmann and colleagues found two groups of query screens with shared profiles that “may reflect experimental and/or biological factors that were not entirely related to the specific query gene mutation,” and they listed the members in Data S1 [7]. The *PC* screen belongs to the first group (centroid 1); the *TMEM126A* and *MPV17* screens belong to the second (centroid 2). *ACSF3* itself scores high on both shared profiles (percentiles 98.2 and 99.7 among genes), so part of its positive signal is non-specific. The three complex V screens are nearly orthogonal to both profiles (cosine 0.01 to 0.12). Projecting each profile out of each screen left the *ACSF3* qGI at 1.33 and 1.38 with *ATP5L*, 1.11 and 1.11 with *ATP5J*, and 0.70 and 0.72 with *ATPAF2*. With centroid 2 removed, the *TMEM126A* value fell from 0.54 to 0.22 and the *MPV17* value from 0.32 to −0.01, both below the fitness cost of *ACSF3* knockout. With centroid 1 removed, the *PC* value fell from 0.87 to 0.56.",
+      "limitations": "The correction approximates the authors' procedure. Each centroid is the mean profile of its member screens in the deposited data and is removed on its own. Because the *PC*, *TMEM126A*, and *MPV17* screens are themselves averaged into their centroids, part of each drop removes the screen's own signal. Centroids built from the other members only leave the *PC* value at 0.72, *TMEM126A* at 0.42, and *MPV17* at 0.17, so only *MPV17* stays below the fitness cost. This check is exploratory.",
+      "data": "BioGRID ORCS 2.0.19 Billmann screens; Billmann et al. Data S1 (centroid membership of the 222 deposited screens: 7 and 5 screens)",
+      "method": "Each centroid is the mean qGI profile of its member screens. It was scaled to unit length, and its projection was subtracted from each query screen's qGI profile, with missing values set to 0. Percentiles rank the *ACSF3* centroid value among 17,718 genes."
+    },
+    {
+      "heading": "Among genes that HAP1 cells lose at little cost, *ACSF3* is one of the strongest suppressors of the three complex V knockouts.",
+      "body": "Averaged over the three complex V screens, the *ACSF3* qGI (1.08) was at percentile 99.8 among 17,718 genes. Among 14,217 genes that Billmann and colleagues did not call essential in HAP1 and whose knockout had a wild-type log2 fold change above −0.5, *ACSF3* ranked seventh, after *ALKBH1*, *MPV17L2*, *PDHA1*, *HSPH1*, *CDK13*, and *C6orf203* (Fig. 1E). *ACSF3* was not called essential in the wild-type HAP1 screen. In a K562 screen that collects cells dying in galactose, where they must respire, it ranked 2,587th of 19,455 genes (FDR 1.0), so its loss did not kill respiring K562 cells [9]. *Acsf3* knockout mice carry high malonate and methylmalonate but are largely healthy, and some people with null *ACSF3* alleles have a mild or benign course [1]. *ACSF3* knockouts were also enriched outright in 21 of the 222 backgrounds, compared with a median of 8 for 1,738 genes of similar fitness cost (percentile 87; Fig. 2D), so part of their positive interactions is general.",
+      "limitations": "Tolerance of complete loss in mice and in some people does not show that partial inhibition is safe in patients with complex V disease, whose tissues already respire poorly. The galactose screen used cells with intact ATP synthase, so it tests tolerance of *ACSF3* loss, not suppression. With rich-medium fitness for the cut-off, *ACSF3* ranked sixth of 14,715.",
+      "data": "BioGRID ORCS 2.0.19 (Billmann screens; Arroyo et al. 2016 galactose screen 1203); Billmann et al. Data S2 (HAP1 essential genes)",
+      "method": "Mean qGI over the *ATP5L*, *ATP5J*, and *ATPAF2* screens; essential genes from Data S2; fitness cost from the minimal-medium wild-type screen. A background counts as enriched when the knockout's log2 fold change in that query screen is above zero; the comparison genes have wild-type log2 fold changes between −0.45 and −0.30."
+    },
+    {
+      "heading": "The suppression is shared with many mitochondrial genes, including the subunits of SDH, the enzyme that malonate inhibits.",
+      "body": "In the *ATP5L* screen, 463 genes had positive interactions at FDR < 0.05, and 208 of them (45%) are in MitoCarta3.0 [10], which covers 6% of the screened genes. Of the 32 genes scoring at or above *ACSF3*, 31 are mitochondrial (Fig. 2A). The *ACSF3* interaction profile across the 222 screens resembled those of *FASTKD3* (r = 0.663), *GRSF1* (0.652), and *RMND1* (0.634), all mitochondrial RNA or translation genes, and all ten closest profiles belonged to mitochondrial genes. Loss of the four SDH subunits also suppressed the complex V knockouts, more weakly (mean qGI 0.32 to 0.45; percentiles 97.7 to 98.8). *SDHD* and *SDHB* reached qGI 0.63 and 0.58 with *ATP5J* (FDR 2.9 × 10⁻⁴ and 2.4 × 10⁻⁶) and *SDHA* reached 0.59 with *ATP5L* (FDR 0.0028). Three enzymes of mitochondrial fatty-acid synthesis, a pathway that does not require ACSF3 [1], did not suppress (*MCAT*, *OXSM*, and *MECR*; mean qGI at most 0.15, none at FDR < 0.05; Fig. 2B).",
+      "limitations": "Mitochondrial genes are overrepresented among CRISPR screen signals in general, which may partly reflect screen dynamics and protein stability [11], and Billmann and colleagues noted that mitochondrial genes are hubs of positive interactions [7]. SDH loss and *ACSF3* loss may both act by damping respiration in general, so the pattern fits the malonate route without proving it.",
+      "data": "BioGRID ORCS 2.0.19 (screen 2720 and all Billmann screens); MitoCarta3.0",
+      "method": "Positive interactions are qGI above 0 at FDR < 0.05. MitoCarta3.0 membership was matched on Entrez Gene ID. Profile similarity is the Pearson correlation of qGI across the screens for genes measured in at least 90% of them. Percentiles rank the mean qGI over the three complex V screens among 17,718 genes."
+    },
+    {
+      "heading": "*ACSF3* loss does not buffer drug inhibition of complex V in K562 cells, where complex I loss does.",
+      "body": "To and colleagues screened K562 cells with seven mitochondrial inhibitors [4]. In the oligomycin screen, *ACSF3* loss scored z = +0.28 (5,009th of 11,100 genes), compared with a median of +3.94 for 59 complex I genes (43 above 2) and +6.85 for *NDUFA9*. *ACSF3* was not a hit with any of the seven drugs (z −0.03 to +0.72; Fig. 2C). To and colleagues also found that genetic loss of complex V components is not buffered by complex I inhibitors. They attributed the asymmetry to differences between oligomycin, which leaves complex V intact, and biallelic loss of a subunit, which may also affect the other respiratory complexes [4].",
+      "limitations": "The K562 screens differ from the HAP1 screens in cell line, perturbation, and readout, so they test generality rather than reproducibility. A null result with oligomycin does not rule out suppression of genetic complex V defects.",
+      "data": "BioGRID ORCS 2.0.19, To et al. 2019 screens 1364 and 1367 to 1372; MitoCarta3.0",
+      "method": "z scores as deposited, averaged over duplicate identifiers. Complex I genes are the MitoCarta3.0 genes annotated as complex I subunits or assembly factors that were present in the screen. BioGRID ORCS calls a hit at z above 4.8 or below −2.4."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "If *ACSF3* loss helps by damping respiration, it may harm the respiring tissues that complex V disease affects.",
+      "body": "In the *ATP5L* screen, 31 of the 32 genes scoring at or above *ACSF3* are mitochondrial, and loss of SDH subunits, the enzyme malonate inhibits, also suppressed the complex V knockouts. This fits a general effect in which less respiration eases a broken ATP synthase in cells that can live on glycolysis, as HAP1 cells in high glucose can. Brain and muscle in Leigh syndrome cannot. If malonate damps complex II in such tissues, *ACSF3* loss could deepen their energy shortage, so the effect seen here could reverse in the tissues the disease affects."
+    },
+    {
+      "heading": "Part of the *ACSF3* signal is non-specific, and each complex V knockout was screened only once.",
+      "body": "*ACSF3* scores high on both non-specific profiles flagged in these screens (percentiles 98.2 and 99.7), and its knockouts were enriched outright in 21 of the 222 backgrounds, compared with a median of 8 for genes of similar cost. Each complex V query was screened once, the authors' stricter suppression score counts only the *ATP5J* pair, and complex I knockouts gave weak interactions. In K562 cells, *ACSF3* loss did not buffer oligomycin. The interaction with the three knockouts survived signature correction, but its size and generality are less certain than the raw scores suggest."
+    },
+    {
+      "heading": "Tolerance of complete loss in mice and in some people does not show that inhibition would be safe in patients.",
+      "body": "*Acsf3* knockout mice are largely healthy and some people with null alleles have a mild course [1], but CMAMMA is not benign in everyone [3]. Patients with complex V defects already respire poorly, and raising malonate, a competitive inhibitor of SDH [2], could add a second block to an energy system that is failing. No ACSF3 inhibitor exists, and the effect has not been tested in patient fibroblasts or in cells forced to respire."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Confirm the suppression in arrayed cells",
+        "plan": "Knock out *ACSF3* with two independent guides in HAP1 lines lacking *ATP5MG*, *ATP5PF*, or *ATPAF2* and in wild-type cells, in arrayed format with a control guide. Measure competitive growth in glucose over two to three weeks, and measure malonate and methylmalonate in each line to confirm the expected metabolic change.",
+        "outcomes": "Double knockouts that outgrow their single knockouts in glucose, with malonate raised, would confirm the screens outside a pooled format. Suppression in only one or two lines would narrow the claim to particular defects. No growth advantage in arrayed double knockouts would suggest the screen result was an artifact of pooling."
+      },
+      {
+        "title": "Test cells that must respire",
+        "plan": "Compare each *ACSF3* double knockout with its single knockout in competitive growth in galactose, where cells must respire, and in glucose, measuring oxygen consumption and membrane potential. Repeat in fibroblasts from patients with a complex V defect, with *ACSF3* knocked out or knocked down. Use a cell-permeable malonate ester as a mechanistic comparator.",
+        "outcomes": "Growth raised by 20% or more in galactose in at least two of the three complex V-deficient lines, matched by the malonate ester, would support ACSF3 as a second-site target and malonate as the route. Benefit in glucose only would limit it to glycolytic cells. Unchanged or worse growth in galactose would count against its use in complex V disease."
+      },
+      {
+        "title": "Test partial inhibition in disease models",
+        "plan": "In neurons and muscle cells derived from stem cells of patients with complex V defects, titrate ACSF3 knockdown to partial and full loss and measure survival, ATP levels, lactate, and malonate. Then cross a mouse model with a complex V defect with *Acsf3* knockout or heterozygous mice and measure survival, motor function, and brain lesions against single mutants, with assessors blind to genotype.",
+        "outcomes": "Benefit from partial loss in patient cells and longer survival or better motor function in mice would make ACSF3 inhibition a candidate treatment for complex V disease. Benefit only at full loss would raise the bar for an inhibitor. No benefit, or harm to respiring tissue, would leave ACSF3 a suppressor of cultured cells only."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does malonate carry the effect?",
+      "a": "*ACSF3* loss raises malonate, a competitive inhibitor of SDH [1][2], and loss of SDH subunits also suppressed the complex V knockouts here, more weakly. If this route is right, a cell-permeable malonate ester or partial SDH inhibition should reproduce the suppression, and restoring ACSF3 should reverse it. Deleting *HLCS*, which reverses much of the metabolic signature of *Acsf3* knockout in mouse liver by lowering the supply of malonyl-CoA and methylmalonyl-CoA [1], is a further test."
+    },
+    {
+      "q": "Are there better tolerable suppressors?",
+      "a": "Six genes with mild knockout cost ranked above *ACSF3* for suppression of the three complex V knockouts: *ALKBH1*, *MPV17L2*, *PDHA1*, *HSPH1*, *CDK13*, and *C6orf203*, four of them encoding mitochondrial proteins. Two more mitochondrial genes, *FASTKD3* and *TIMM21*, rank just below *ACSF3*. Testing them side by side with *ACSF3* in galactose would show whether *ACSF3* behaves differently from generic damping of respiration. The same screen collection has already yielded a suppressor that held up in cell and mouse models of disease: loss of *ABHD18* suppresses loss of *TAFAZZIN*, the Barth syndrome gene [12]."
+    },
+    {
+      "q": "What would partial ACSF3 inhibition risk?",
+      "a": "People with CMAMMA have high malonate and methylmalonate, and some have developmental delay, seizures, hypoglycemia, or cardiomyopathy, while others stay well [1][3]. ACSF3 loss impairs mitochondrial metabolism in cultured cells and in mouse liver [1][2], which matters most for tissues that already respire poorly. Blood and urine malonate and methylmalonate would serve as direct markers of target engagement and of risk."
+    }
+  ],
+  "prior_art": "The second-site idea is published: To and colleagues showed that complex I loss buffers oligomycin and proposed second-site inhibitors for mitochondrial dysfunction [4], and Perry and colleagues treated mitochondrial disease models by partly inhibiting mitochondrial translation [5]. The link from *ACSF3* loss to malonate, SDH inhibition, and impaired mitochondrial metabolism is also published [1][2]. The HAP1 values used here are public in BioGRID ORCS [8] and in the suppression table of Billmann and colleagues [7]. That table places the *ACSF3*–*ATP5J* pair (score 0.77) among the 1,843 interactions the paper calls potential suppression (score above 0.5) and gives the *ATPAF2* pair 0.33. The *ATP5L* pair scores zero because the *ATP5L* knockout's own fitness defect did not pass the authors' −0.9 threshold. The text of the paper does not mention *ACSF3* or ATP synthase. The same resource yielded ABHD18 as a suppressor target for Barth syndrome [12]. We add the finding that *ACSF3* loss suppresses all three ATP synthase knockouts in HAP1 cells, even after the signature correction, and we propose ACSF3 as a tolerable second-site target.",
+  "data": [
+    {
+      "name": "BioGRID ORCS release 2.0.19",
+      "detail": "The 222 HAP1 query-knockout screens and the wild-type screen of Billmann et al. 2026 (17,718 genes), seven K562 mitochondrial-inhibitor screens of To et al. 2019, and the K562 galactose screen of Arroyo et al. 2016.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org",
+          "url": "https://orcs.thebiogrid.org/"
+        }
+      ]
+    },
+    {
+      "name": "Billmann et al. 2026 supplementary data",
+      "detail": "Data S1 (query screens: medium, clone, virus batch, centroid signature), Data S2 (HAP1 essential genes), and Data S17 (suppression scores), from the authors' supplement site.",
+      "links": [
+        {
+          "label": "boonelab.ccbr.utoronto.ca",
+          "url": "https://boonelab.ccbr.utoronto.ca/supplement/billmanncostanzo2026/"
+        }
+      ]
+    },
+    {
+      "name": "MitoCarta3.0",
+      "detail": "Inventory of 1,136 human mitochondrial genes with pathway annotations, used for mitochondrial membership and complex I genes.",
+      "links": [
+        {
+          "label": "broadinstitute.org/mitocarta",
+          "url": "https://www.broadinstitute.org/mitocarta"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Choi et al. 2026, Journal of Biological Chemistry. “The malonyl-CoA synthetase ACSF3 is required for metabolic editing downstream of biotin carboxylation.”",
+      "url": "https://doi.org/10.1016/j.jbc.2026.113648"
+    },
+    {
+      "n": 2,
+      "text": "Bowman et al. 2017, Cell Chemical Biology. “The Mammalian Malonyl-CoA Synthetase ACSF3 Is Required for Mitochondrial Protein Malonylation and Metabolic Efficiency.”",
+      "url": "https://doi.org/10.1016/j.chembiol.2017.04.009"
+    },
+    {
+      "n": 3,
+      "text": "Sloan et al. 2011, Nature Genetics. “Exome sequencing identifies ACSF3 as a cause of combined malonic and methylmalonic aciduria.”",
+      "url": "https://doi.org/10.1038/ng.908"
+    },
+    {
+      "n": 4,
+      "text": "To et al. 2019, Cell. “A Compendium of Genetic Modifiers of Mitochondrial Dysfunction Reveals Intra-organelle Buffering.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.10.032"
+    },
+    {
+      "n": 5,
+      "text": "Perry et al. 2021, Nature Metabolism. “Tetracyclines promote survival and fitness in mitochondrial disease models.”",
+      "url": "https://doi.org/10.1038/s42255-020-00334-y"
+    },
+    {
+      "n": 6,
+      "text": "Del Dotto et al. 2024, International Journal of Molecular Sciences. “Variants in Human ATP Synthase Mitochondrial Genes: Biochemical Dysfunctions, Associated Diseases, and Therapies.”",
+      "url": "https://doi.org/10.3390/ijms25042239"
+    },
+    {
+      "n": 7,
+      "text": "Billmann et al. 2026, Cell. “Global genetic interaction network of a human cell maps conserved principles and informs functional interpretation of gene co-essentiality profiles.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.03.044"
+    },
+    {
+      "n": 8,
+      "text": "Oughtred et al. 2021, Protein Science. “The BioGRID database: A comprehensive biomedical resource of curated protein, genetic, and chemical interactions.”",
+      "url": "https://doi.org/10.1002/pro.3978"
+    },
+    {
+      "n": 9,
+      "text": "Arroyo et al. 2016, Cell Metabolism. “A Genome-wide CRISPR Death Screen Identifies Genes Essential for Oxidative Phosphorylation.”",
+      "url": "https://doi.org/10.1016/j.cmet.2016.08.017"
+    },
+    {
+      "n": 10,
+      "text": "Rath et al. 2021, Nucleic Acids Research. “MitoCarta3.0: an updated mitochondrial proteome now with sub-organelle localization and pathway annotations.”",
+      "url": "https://doi.org/10.1093/nar/gkaa1011"
+    },
+    {
+      "n": 11,
+      "text": "Rahman et al. 2021, Molecular Systems Biology. “A method for benchmarking genetic screens reveals a predominant mitochondrial bias.”",
+      "url": "https://doi.org/10.15252/msb.202010013"
+    },
+    {
+      "n": 12,
+      "text": "Masud et al. 2025, Nature. “Genetic suppression features ABHD18 as a Barth syndrome therapeutic target.”",
+      "url": "https://doi.org/10.1038/s41586-025-09373-5"
+    }
+  ],
+  "sketch": "sketches/acsf3-atp-synthase.svg"
+}

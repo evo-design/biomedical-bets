@@ -1,0 +1,707 @@
+{
+ "card": {
+  "GBM_primary": {
+   "median_pct": 0.047,
+   "median_pct4": 0.047,
+   "n": 157,
+   "n_depth1k": 157,
+   "n_ge2": 130
+  },
+  "GTEx_Cortex": {
+   "median_pct": 0.046,
+   "median_pct4": 0.0463,
+   "n": 286,
+   "n_depth1k": 279,
+   "n_ge2": 200
+  },
+  "GTEx_Liver": {
+   "median_pct": 0.0,
+   "median_pct4": 0.0,
+   "n": 251,
+   "n_depth1k": 110,
+   "n_ge2": 27
+  },
+  "GTEx_Prostate": {
+   "median_pct": 0.039,
+   "median_pct4": 0.0393,
+   "n": 263,
+   "n_depth1k": 261,
+   "n_ge2": 63
+  },
+  "GTEx_WholeBlood": {
+   "median_pct": 0.042,
+   "median_pct4": 0.0421,
+   "n": 852,
+   "n_depth1k": 828,
+   "n_ge2": 301
+  },
+  "LIHC_primary": {
+   "median_pct": 0.018,
+   "median_pct4": 0.0184,
+   "n": 371,
+   "n_depth1k": 294,
+   "n_ge2": 68
+  },
+  "PRAD_adjacent": {
+   "median_pct": 0.027,
+   "median_pct4": 0.0269,
+   "n": 52,
+   "n_depth1k": 52,
+   "n_ge2": 13
+  },
+  "PRAD_primary": {
+   "median_pct": 0.029,
+   "median_pct4": 0.0289,
+   "n": 505,
+   "n_depth1k": 495,
+   "n_ge2": 160
+  }
+ },
+ "depth_bins": {
+  "GTEx_1,000-4,999": {
+   "median_pct": 0.039,
+   "n": 15711,
+   "n_ge_1pct": 1,
+   "n_nj_ge10": 4
+  },
+  "GTEx_5,000-9,999": {
+   "median_pct": 0.043,
+   "n": 1994,
+   "n_ge_1pct": 0,
+   "n_nj_ge10": 30
+  },
+  "GTEx_<1,000": {
+   "median_pct": 0.0,
+   "n": 824,
+   "n_ge_1pct": 1,
+   "n_nj_ge10": 0
+  },
+  "GTEx_>=10,000": {
+   "median_pct": 0.044,
+   "n": 685,
+   "n_ge_1pct": 0,
+   "n_nj_ge10": 163
+  },
+  "TCGA_primary_1,000-4,999": {
+   "median_pct": 0.033,
+   "n": 6146,
+   "n_ge_1pct": 0,
+   "n_nj_ge10": 1
+  },
+  "TCGA_primary_5,000-9,999": {
+   "median_pct": 0.037,
+   "n": 2400,
+   "n_ge_1pct": 0,
+   "n_nj_ge10": 16
+  },
+  "TCGA_primary_<1,000": {
+   "median_pct": 0.0,
+   "n": 432,
+   "n_ge_1pct": 4,
+   "n_nj_ge10": 1
+  },
+  "TCGA_primary_>=10,000": {
+   "median_pct": 0.039,
+   "n": 983,
+   "n_ge_1pct": 0,
+   "n_nj_ge10": 271
+  }
+ },
+ "egfrviii": {
+  "EGFRvIII_GTEx_gtex_rule": {
+   "depth_reads": 160896,
+   "hi95_pct": 0.0,
+   "junction_reads": 0,
+   "lo95_pct": 0.0,
+   "n": 19214,
+   "n_pos": 0,
+   "pct": 0.0
+  },
+  "EGFRvIII_GTEx_tcga_rule": {
+   "depth_reads": 160896,
+   "hi95_pct": 0.0,
+   "junction_reads": 0,
+   "lo95_pct": 0.0,
+   "n": 19214,
+   "n_pos": 0,
+   "pct": 0.0
+  },
+  "EGFRvIII_TCGA_GBM_primary": {
+   "depth_reads": 24148,
+   "hi95_pct": 21.7,
+   "junction_reads": 2042,
+   "lo95_pct": 10.5,
+   "n": 157,
+   "n_pos": 24,
+   "pct": 15.3
+  },
+  "EGFRvIII_TCGA_LGG_primary": {
+   "depth_reads": 20892,
+   "hi95_pct": 2.8,
+   "junction_reads": 611,
+   "lo95_pct": 0.7,
+   "n": 514,
+   "n_pos": 7,
+   "pct": 1.4
+  },
+  "EGFRvIII_TCGA_primary_all": {
+   "depth_reads": 215001,
+   "hi95_pct": 0.5,
+   "junction_reads": 2840,
+   "lo95_pct": 0.2,
+   "n": 9961,
+   "n_pos": 33,
+   "pct": 0.3
+  },
+  "EGFRvIII_TCGA_primary_not_glioma": {
+   "depth_reads": 169961,
+   "hi95_pct": 0.1,
+   "junction_reads": 187,
+   "lo95_pct": 0.0,
+   "n": 9290,
+   "n_pos": 2,
+   "pct": 0.0
+  },
+  "GNAS_NJ_GTEx_gtex_rule": {
+   "depth_reads": 64877573,
+   "hi95_pct": 0.0,
+   "junction_reads": 30666,
+   "lo95_pct": 0.0,
+   "n": 19214,
+   "n_pos": 1,
+   "pct": 0.0
+  },
+  "GNAS_NJ_GTEx_tcga_rule": {
+   "depth_reads": 64877573,
+   "hi95_pct": 0.0,
+   "junction_reads": 30666,
+   "lo95_pct": 0.0,
+   "n": 19214,
+   "n_pos": 1,
+   "pct": 0.0
+  },
+  "GNAS_NJ_TCGA_GBM_primary": {
+   "depth_reads": 1329781,
+   "hi95_pct": 2.4,
+   "junction_reads": 651,
+   "lo95_pct": 0.0,
+   "n": 157,
+   "n_pos": 0,
+   "pct": 0.0
+  },
+  "GNAS_NJ_TCGA_LGG_primary": {
+   "depth_reads": 2813074,
+   "hi95_pct": 0.7,
+   "junction_reads": 1178,
+   "lo95_pct": 0.0,
+   "n": 514,
+   "n_pos": 0,
+   "pct": 0.0
+  },
+  "GNAS_NJ_TCGA_primary_all": {
+   "depth_reads": 54445599,
+   "hi95_pct": 0.1,
+   "junction_reads": 22388,
+   "lo95_pct": 0.0,
+   "n": 9961,
+   "n_pos": 1,
+   "pct": 0.0
+  },
+  "GNAS_NJ_TCGA_primary_not_glioma": {
+   "depth_reads": 50302744,
+   "hi95_pct": 0.1,
+   "junction_reads": 20559,
+   "lo95_pct": 0.0,
+   "n": 9290,
+   "n_pos": 1,
+   "pct": 0.0
+  }
+ },
+ "gencode": {
+  "33": {
+   "n_with_shifted_intron": 0,
+   "names": "",
+   "transcripts": "",
+   "tsl": ""
+  },
+  "44": {
+   "n_with_shifted_intron": 1,
+   "names": "GNAS-226",
+   "transcripts": "ENST00000468895.6",
+   "tsl": "3"
+  },
+  "48": {
+   "n_with_shifted_intron": 1,
+   "names": "GNAS-226",
+   "transcripts": "ENST00000468895.6",
+   "tsl": "3"
+  }
+ },
+ "kwok": {
+  "GTEx_depth1k_usage_ge1pct": {
+   "hi95_pct": 0.03,
+   "max_usage_depth20_pct": 1.1,
+   "n": 18390,
+   "n_nj_ge10": 197,
+   "n_nj_ge2": 7287,
+   "n_pos": 1,
+   "pct": 0.01
+  },
+  "GTEx_gtex_rule": {
+   "hi95_pct": 0.03,
+   "max_usage_depth20_pct": 1.3,
+   "n": 19214,
+   "n_nj_ge10": 197,
+   "n_nj_ge2": 7333,
+   "n_pos": 1,
+   "pct": 0.01
+  },
+  "GTEx_gtex_rule_pep_sum": {
+   "hi95_pct": 0.03,
+   "max_usage_depth20_pct": 1.46,
+   "n": 19214,
+   "n_nj_ge10": 240,
+   "n_nj_ge2": 7865,
+   "n_pos": 1,
+   "pct": 0.01
+  },
+  "GTEx_tcga_rule": {
+   "hi95_pct": 0.03,
+   "max_usage_depth20_pct": 1.3,
+   "n": 19214,
+   "n_nj_ge10": 197,
+   "n_nj_ge2": 7333,
+   "n_pos": 1,
+   "pct": 0.01
+  },
+  "Kwok12_tumour_libraries": {
+   "hi95_pct": 0.13,
+   "max_usage_depth20_pct": 2.02,
+   "n": 4461,
+   "n_nj_ge10": 33,
+   "n_nj_ge2": 1965,
+   "n_pos": 1,
+   "pct": 0.02
+  },
+  "Kwok12_tumour_libraries_pep_sum": {
+   "hi95_pct": 0.13,
+   "max_usage_depth20_pct": 2.02,
+   "n": 4461,
+   "n_nj_ge10": 44,
+   "n_nj_ge2": 2108,
+   "n_pos": 1,
+   "pct": 0.02
+  },
+  "TCGA_adjacent_normal": {
+   "hi95_pct": 0.52,
+   "max_usage_depth20_pct": 0.33,
+   "n": 740,
+   "n_nj_ge10": 3,
+   "n_nj_ge2": 256,
+   "n_pos": 0,
+   "pct": 0.0
+  },
+  "TCGA_all_libraries": {
+   "hi95_pct": 0.05,
+   "max_usage_depth20_pct": 2.09,
+   "n": 11348,
+   "n_nj_ge10": 303,
+   "n_nj_ge2": 5367,
+   "n_pos": 1,
+   "pct": 0.01
+  },
+  "TCGA_primary": {
+   "hi95_pct": 0.06,
+   "max_usage_depth20_pct": 2.09,
+   "n": 9961,
+   "n_nj_ge10": 289,
+   "n_nj_ge2": 4810,
+   "n_pos": 1,
+   "pct": 0.01
+  },
+  "TCGA_primary_depth1k": {
+   "hi95_pct": 0.04,
+   "max_usage_depth20_pct": 0.63,
+   "n": 9529,
+   "n_nj_ge10": 288,
+   "n_nj_ge2": 4775,
+   "n_pos": 0,
+   "pct": 0.0
+  },
+  "TCGA_primary_depth1k_usage_ge1pct": {
+   "hi95_pct": 0.04,
+   "max_usage_depth20_pct": 0.63,
+   "n": 9529,
+   "n_nj_ge10": 288,
+   "n_nj_ge2": 4775,
+   "n_pos": 0,
+   "pct": 0.0
+  },
+  "TCGA_primary_pep_sum": {
+   "hi95_pct": 0.06,
+   "max_usage_depth20_pct": 2.09,
+   "n": 9961,
+   "n_nj_ge10": 331,
+   "n_nj_ge2": 5119,
+   "n_pos": 1,
+   "pct": 0.01
+  },
+  "glioma_purity60_any_subtype": {
+   "hi95_pct": 0.88,
+   "max_usage_depth20_pct": 0.14,
+   "n": 432,
+   "n_nj_ge10": 12,
+   "n_nj_ge2": 290,
+   "n_pos": 0,
+   "pct": 0.0
+  },
+  "glioma_purity60_code_filter": {
+   "hi95_pct": 0.89,
+   "max_usage_depth20_pct": 0.14,
+   "n": 429,
+   "n_nj_ge10": 12,
+   "n_nj_ge2": 288,
+   "n_pos": 0,
+   "pct": 0.0
+  }
+ },
+ "kwok12": {
+  "gbm": {
+   "n": 170,
+   "n_nj_ge10": 10
+  },
+  "max_frac_kwok_pct": 0.2,
+  "max_frac_nj_ge10_pct": 5.9,
+  "n_cohorts": 12,
+  "n_max": 542,
+  "n_min": 66,
+  "per_cohort": {
+   "COAD": {
+    "n": 505,
+    "n_kwok": 1,
+    "n_nj_ge10": 1
+   },
+   "GBM": {
+    "n": 170,
+    "n_kwok": 0,
+    "n_nj_ge10": 10
+   },
+   "Glioma_purity60": {
+    "n": 429,
+    "n_kwok": 0,
+    "n_nj_ge10": 12
+   },
+   "KICH": {
+    "n": 66,
+    "n_kwok": 0,
+    "n_nj_ge10": 0
+   },
+   "KIRP": {
+    "n": 290,
+    "n_kwok": 0,
+    "n_nj_ge10": 1
+   },
+   "LGG": {
+    "n": 532,
+    "n_kwok": 0,
+    "n_nj_ge10": 2
+   },
+   "LIHC": {
+    "n": 374,
+    "n_kwok": 0,
+    "n_nj_ge10": 0
+   },
+   "LUAD": {
+    "n": 542,
+    "n_kwok": 0,
+    "n_nj_ge10": 3
+   },
+   "LUSC": {
+    "n": 504,
+    "n_kwok": 0,
+    "n_nj_ge10": 2
+   },
+   "MESO": {
+    "n": 87,
+    "n_kwok": 0,
+    "n_nj_ge10": 0
+   },
+   "PRAD": {
+    "n": 506,
+    "n_kwok": 0,
+    "n_nj_ge10": 0
+   },
+   "SKCM": {
+    "n": 470,
+    "n_kwok": 0,
+    "n_nj_ge10": 7
+   },
+   "STAD": {
+    "n": 415,
+    "n_kwok": 0,
+    "n_nj_ge10": 7
+   }
+  }
+ },
+ "nj_protein_mane": {
+  "name": "GNAS-210",
+  "new_residues": 22,
+  "nj_len": 368,
+  "ref_len": 394,
+  "residues_replaced": 48,
+  "shared_prefix": 346,
+  "tail": "DQHCQWRWASLLLPSFHLRCGH",
+  "transcript": "ENST00000371085.8"
+ },
+ "paired": {
+  "min_q": 0.11,
+  "n_lt30_pairs": 4,
+  "n_projects": 14,
+  "n_tumour_biased": 0,
+  "pairs_max": 108,
+  "pairs_min": 19,
+  "power_bar_pct": 80,
+  "spike_detected": 11,
+  "spike_missed": "BLCA;HNSC;LIHC",
+  "spike_pct": 79.0
+ },
+ "paired_signs": {
+  "LIHC": {
+   "higher": 11,
+   "lower": 9,
+   "pairs": 27,
+   "sign_p": 0.82,
+   "tied": 7
+  },
+  "PRAD": {
+   "higher": 25,
+   "lower": 19,
+   "pairs": 50,
+   "sign_p": 0.45,
+   "tied": 6
+  }
+ },
+ "pan": {
+  "GTEx": {
+   "frac_ge_0p1pct": 12.0,
+   "frac_ge_0p1pct_2": 12.04,
+   "frac_zero": 32.0,
+   "max_pct": 1.1,
+   "median_depth": 2568,
+   "median_pct": 0.04,
+   "n": 19214,
+   "n_depth1k": 18390,
+   "n_ge_0p5pct": 1,
+   "n_ge_1pct": 1,
+   "n_nj_ge10": 197,
+   "pooled_pct": 0.047,
+   "q75_pct": 0.072
+  },
+  "TCGA_adjacent_normal": {
+   "frac_ge_0p1pct": 8.5,
+   "frac_ge_0p1pct_2": 8.55,
+   "frac_zero": 34.0,
+   "max_pct": 0.33,
+   "median_depth": 3081,
+   "median_pct": 0.03,
+   "n": 740,
+   "n_depth1k": 702,
+   "n_ge_0p5pct": 0,
+   "n_ge_1pct": 0,
+   "n_nj_ge10": 3,
+   "pooled_pct": 0.037,
+   "q75_pct": 0.057
+  },
+  "TCGA_primary": {
+   "frac_ge_0p1pct": 7.1,
+   "frac_ge_0p1pct_2": 7.05,
+   "frac_zero": 25.0,
+   "max_pct": 0.63,
+   "median_depth": 3806,
+   "median_pct": 0.036,
+   "n": 9961,
+   "n_depth1k": 9529,
+   "n_ge_0p5pct": 1,
+   "n_ge_1pct": 0,
+   "n_nj_ge10": 289,
+   "pooled_pct": 0.041,
+   "q75_pct": 0.06
+  }
+ },
+ "parameters": {
+  "bootstrap": 2000,
+  "kwok_freq_pct": 1,
+  "kwok_gtex_min_depth": 10,
+  "kwok_gtex_min_nj": 2,
+  "kwok_tcga_min_depth": 20,
+  "kwok_tcga_min_nj": 10,
+  "min_local_reads": 1000,
+  "public_psr_pct": 10,
+  "seed": 139
+ },
+ "peptide": {
+  "locus": "chr20:58910712-58910738(+)",
+  "max_shift_nt": 12,
+  "n_junctions": 3,
+  "n_transcripts_scanned": 48,
+  "n_variants_scanned": 1035
+ },
+ "positive_libraries": {
+  "gtex": {
+   "depth": 1914,
+   "group": "Adipose - Subcutaneous",
+   "nj": 21,
+   "usage_pct": 1.1
+  },
+  "tcga": {
+   "depth": 495,
+   "group": "COAD",
+   "nj": 10,
+   "usage_pct": 2.0
+  }
+ },
+ "ratio": {
+  "hi95": 0.92,
+  "lo95": 0.87,
+  "median_ratio": 0.9,
+  "pooled_ratio": 0.87
+ },
+ "read_length": {
+  "GTEx_2x250": {
+   "median_pct": 0.026,
+   "n": 65,
+   "n_depth1k": 65,
+   "n_kwok": 0,
+   "pooled_pct": 0.039
+  },
+  "GTEx_2x76": {
+   "median_pct": 0.04,
+   "n": 18700,
+   "n_depth1k": 18035,
+   "n_kwok": 1,
+   "pooled_pct": 0.047
+  },
+  "GTEx_other": {
+   "median_pct": 0.04,
+   "n": 449,
+   "n_depth1k": 290,
+   "n_kwok": 0,
+   "pooled_pct": 0.045
+  },
+  "TCGA_primary_1x76": {
+   "median_pct": 0.033,
+   "n": 633,
+   "n_depth1k": 487,
+   "n_kwok": 0,
+   "pooled_pct": 0.046
+  },
+  "TCGA_primary_2x48/2x50": {
+   "median_pct": 0.035,
+   "n": 8186,
+   "n_depth1k": 7902,
+   "n_kwok": 1,
+   "pooled_pct": 0.04
+  },
+  "TCGA_primary_2x75/2x76": {
+   "median_pct": 0.04,
+   "n": 1140,
+   "n_depth1k": 1138,
+   "n_kwok": 0,
+   "pooled_pct": 0.045
+  },
+  "TCGA_primary_other": {
+   "median_pct": 0.042,
+   "n": 2,
+   "n_depth1k": 2,
+   "n_kwok": 0,
+   "pooled_pct": 0.036
+  }
+ },
+ "read_totals": {
+  "GTEx_acc_nj_all": 30833,
+  "GTEx_acc_nj_main": 30666,
+  "GTEx_can": 64846907,
+  "GTEx_don4": 300,
+  "GTEx_donor_all": 64880064,
+  "GTEx_nj": 30666,
+  "GTEx_nj8": 2147,
+  "TCGA_acc_nj_all": 24943,
+  "TCGA_acc_nj_main": 24755,
+  "TCGA_can": 60203045,
+  "TCGA_don4": 216,
+  "TCGA_donor_all": 60229916,
+  "TCGA_nj": 24755,
+  "TCGA_nj8": 1912,
+  "tcga_share_from_main_donor_pct": 99.2
+ },
+ "rpl22": {
+  "GTEx_gtex_rule": {
+   "n": 19214,
+   "n_pos": 916,
+   "pct": 4.77
+  },
+  "GTEx_tcga_rule": {
+   "n": 19214,
+   "n_pos": 3,
+   "pct": 0.02
+  },
+  "Kwok12_tumour_libraries": {
+   "n": 4461,
+   "n_pos": 1,
+   "pct": 0.02
+  },
+  "TCGA_primary": {
+   "n": 9961,
+   "n_pos": 3,
+   "pct": 0.03
+  }
+ },
+ "tissues": {
+  "gtex_tissue_median_max_pct": 0.069,
+  "gtex_tissues": 55,
+  "gtex_tissues_ge_prad": 46,
+  "gtex_tissues_median0": 7,
+  "prad_median_pct": 0.029,
+  "tcga_cohort_median_max_pct": 0.062,
+  "tcga_cohort_median_min_pct": 0.018,
+  "tcga_cohorts": 32
+ },
+ "uniprot": {
+  "entry": {
+   "current_entry_version": 34,
+   "ensembl": "ENST00000468895.6",
+   "entry_type": "UniProtKB unreviewed (TrEMBL)",
+   "last_sequence_update": "2021-09-29",
+   "peptide_start": 356,
+   "proteomes": "UP000005640"
+  },
+  "v1": {
+   "contains_peptide": false,
+   "first_release": "2019_10/2019_10",
+   "first_release_date": "13-Nov-2019",
+   "length": 165,
+   "sequence_version": 1
+  },
+  "v10": {
+   "contains_peptide": true,
+   "first_release": "2021_04/2021_04",
+   "first_release_date": "29-Sep-2021",
+   "length": 368,
+   "sequence_version": 2
+  },
+  "v34": {
+   "contains_peptide": true,
+   "first_release": "2026_04/2026_04",
+   "first_release_date": "04-Nov-2026",
+   "length": 368,
+   "sequence_version": 2
+  },
+  "v9": {
+   "contains_peptide": false,
+   "first_release": "2021_03/2021_03",
+   "first_release_date": "02-Jun-2021",
+   "length": 165,
+   "sequence_version": 1
+  }
+ }
+}

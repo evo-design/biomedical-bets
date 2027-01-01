@@ -1,0 +1,228 @@
+{
+  "slug": "ctsh-coronary-locus",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cardiovascular",
+  "modality": "Drug targets",
+  "topics": [
+    "Mendelian randomization",
+    "Colocalization",
+    "Coronary disease"
+  ],
+  "title": "Coronary risk tied to a cathepsin H variant may come from *MORF4L1* or *ADAMTS7* rather than blood cathepsin H",
+  "short": "Cathepsin H and coronary risk",
+  "card": "A cathepsin H variant that tracks coronary disease may act through neighboring genes. Stronger cathepsin H variants carry five to seven times less coronary risk per unit of blood protein.",
+  "significance": "The inherited variant that makes the blood enzyme cathepsin H look like a cause of coronary heart disease may act through two neighboring genes, *MORF4L1* and *ADAMTS7*, so lowering cathepsin H itself may do little. Drug developers now scan thousands of blood proteins for variants that also track disease, and they take a shared signal as a hint that the protein drives it. Variants that change cathepsin H more strongly carry five to seven times less coronary risk per unit of protein in one large cohort and, pooled, none in another. This matters because it would show that a shared signal can point to the wrong gene even when the variant changes the protein strongly. The same check, using only public data, could screen any protein flagged this way.",
+  "summary": "We propose that the genetic link between plasma cathepsin H (CTSH) and coronary heart disease at chromosome 15q25 may come from a regulatory signal shared with the neighboring genes *MORF4L1* and *ADAMTS7* rather than from the amount of cathepsin H in blood. In 32,979 UK Biobank participants whose plasma proteins were measured with the Olink assay [1], the T allele of rs7165139 lowers cathepsin H by 0.63 SD, and Open Targets finds that this protein signal and coronary heart disease in FinnGen colocalize, meaning that they most likely share one causal variant (posterior probability H4 0.975, with the same direction of effect) [2][3]. Taken at face value, each SD higher cathepsin H would raise the log odds of coronary heart disease by 0.144 (odds ratio 1.15). If the protein were the cause, every variant that changes it would shift coronary risk in proportion. An exploratory dose-response comparison tests this prediction. The four main cathepsin H signals each change the protein 1.6 to 2.2 times as much per allele as rs7165139 (Fig. 1A). The three present in FinnGen are unlinked to rs7165139 (r² of 0.026 or less in Europeans). They give 0.021 to 0.030 per SD, 4.8 to 6.7 times less (z = 5.6 to 7.3), or 0.026 when pooled (Fig. 1B). In Pan-UK Biobank coronary atherosclerosis [4], rs7165139 replicates (0.079 per SD, P = 5.0 × 10⁻⁴), whereas two of the three main signals that can be matched there are null or point the other way (z = 3.3 and 4.0) (Fig. 1C).\n\nFine-mapping splits the coronary association at 15q25 into two signals, and rs7165139 tags the second. The first is the long-known *ADAMTS7* signal, and the two are largely independent (r² 0.12). rs7165139 is almost perfectly linked to the lead variant of the second (r² 0.98). That signal colocalizes with plasma cathepsin H, and just as strongly with RNA levels of *MORF4L1* in 13 studies and of *ADAMTS7* in 8 (highest H4 0.978 for both; Fig. 1D). The locus-to-gene model of Open Targets scores *MORF4L1* 0.47, *ADAMTS7* 0.46, and *CTSH* 0.37. Recent Mendelian randomization studies, which use inherited variants to infer cause, have linked plasma cathepsin H to coronary heart disease or myocardial infarction in conflicting directions, and some proposed it as a drug target [5][6][7][8]. Studies that infer genes from RNA levels instead favored *ADAMTS7* over *CTSH* at 15q25 [9][10]. If our interpretation is right, the colocalization overstates the protein’s effect about fivefold. At the pooled ratio of the main signals, plasma cathepsin H would account for only 18% of the coronary association of rs7165139. Which neighboring gene carries the signal remains open, because the aortic *ADAMTS7* association runs in an unexpected direction and a *CTSH* RNA signal in macrophages also colocalizes.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure showing the coronary association and the cathepsin H protein signals along chromosome 15q25, per-allele effects on plasma cathepsin H against coronary risk in FinnGen and Pan-UK Biobank, colocalization of the coronary signal with protein and RNA traits, and cathepsin H effects measured with two protein assays.",
+      "caption": "The coronary association of rs7165139 is several times larger per unit of plasma cathepsin H than that of the main cathepsin H variants. (A) Top, association with coronary heart disease (CHD) in FinnGen R12 across 15q25; diamonds mark the leads of the two coronary credible sets (groups of variants that fine-mapping assigns to one signal). Middle, cathepsin H protein quantitative trait loci (pQTLs), shown as the leads of the Olink credible sets in this window in Open Targets 26.12, with their effects per alternative allele: rs7165139 (magenta), the four main signals (blue), rs79123103 (dark gray square), and other signals (light gray). Bottom, Ensembl gene spans. (B) Exploratory dose-response comparison. Per-allele effects on plasma cathepsin H (Olink) and on coronary heart disease in FinnGen (56,650 cases, 443,698 controls), oriented to the allele that raises cathepsin H, with 95% CIs. The dashed line has the slope of rs7165139 (0.144 log odds per SD), and the dotted line the pooled slope of the main signals (0.026). One main signal is missing from FinnGen. (C) The same for coronary atherosclerosis in European-ancestry Pan-UK Biobank participants (phecode 411.4). The fourth main signal, at 15:78,945,802, is left out because the Pan-UK Biobank allele frequency at that position (0.17) does not match the Olink one (0.087). (D) Colocalization (H4) of FinnGen coronary signal 2 with plasma cathepsin H and with RNA levels of nearby genes; for *MORF4L1* and *ADAMTS7*, the highest of 13 and 8 colocalizing studies is shown (naive regulatory T cells and lymphoblastoid cell lines, LCLs). Arrows give the direction in which the coronary risk allele moves each trait, and the dashed line marks H4 = 0.8. (E) Effects at five cathepsin H leads measured with Olink and with SomaScan (INTERVAL study, 3,301 participants), with 95% CIs for SomaScan and colors as in (A); the dashed line marks equal effects.",
+      "after": 1
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In FinnGen, cathepsin H variants that change the protein more carry about one fifth of the coronary risk per SD.",
+      "body": "Per SD higher cathepsin H, rs7165139 gave 0.144 log odds of coronary heart disease (95% CI 0.116 to 0.172; P = 1.4 × 10⁻²⁴) [3]. The main signals rs2289702 (−1.15 SD per T allele), rs12442870 (−1.03 SD per G allele), and rs62013198 (+1.37 SD per A allele) gave 0.021 (P = 0.020), 0.029 (P = 0.048), and 0.030 (P = 6.7 × 10⁻⁴). At the ratio of rs7165139, the T allele of rs2289702 would lower the log odds by 0.165, but it lowered them by 0.025. The differences from rs7165139 had z = 7.3, 5.6, and 6.8, and the pooled main-signal ratio of 0.026 (95% CI 0.015 to 0.038) differed with z = 7.7. Among the 12 other, less certain cathepsin H signals in FinnGen, however, 5 raised coronary risk (P < 0.05) at ratios that did not differ from that of rs7165139, and 6 differed from it. Those that did not differ include rs79123103 (0.123), the one signal known to be partly linked to rs7165139 (r² 0.36).",
+      "limitations": "This dose-response comparison is exploratory. It assumes that coronary risk scales linearly with Olink SD units of cathepsin H. Three instruments enter, and the fourth main signal is missing from FinnGen. The protein effects were estimated in UK Biobank participants of European ancestry and the coronary effects in Finns.",
+      "data": "UK Biobank Pharma Proteomics Project Olink cathepsin H credible sets (Open Targets Platform 26.12); FinnGen R12 endpoint I9_CHD; 1000 Genomes phase 3 genotypes of 503 Europeans",
+      "method": "Instruments were the leads of the four Olink credible sets within 1 Mb of *CTSH* with log Bayes factors above 1,000 (the next is 249). The Wald ratio is the outcome beta divided by the reported (marginal) pQTL beta, with standard error equal to the outcome standard error divided by the absolute pQTL beta. Each instrument’s observed outcome effect was compared with the effect predicted from the rs7165139 ratio, using the outcome variance plus the variance of the prediction from the standard error of the rs7165139 ratio, treating the pQTL effects as fixed. Adding their estimation variance gives z = 5.5 to 7.2 in FinnGen. Pooling used fixed-effect inverse-variance weights. Linkage disequilibrium is the haplotype r² in 1000 Genomes Europeans."
+    },
+    {
+      "heading": "In Pan-UK Biobank, rs7165139 replicates while two of three matched main cathepsin H signals show no coronary effect.",
+      "body": "For coronary atherosclerosis in European-ancestry Pan-UK Biobank participants [4], rs7165139 gave 0.079 log odds per SD higher cathepsin H (95% CI 0.035 to 0.124; P = 5.0 × 10⁻⁴). The main signals gave −0.030 for rs2289702 (z = 4.0 against rs7165139) and −0.010 for rs62013198 (z = 3.3), whereas rs12442870 agreed (0.057, z = 0.56). Pooled, the three gave −0.013 (95% CI −0.032 to 0.006; P = 0.18), which differs from rs7165139 with z = 3.7. The fourth main signal, the lead at 15:78,945,802, is left out. The only Pan-UK Biobank row at its position has an allele frequency of 0.17, compared with 0.087 in the Olink data from the same biobank, so it is probably a different variant call. With it, the pooled ratio would be −0.008 (z = 3.6).",
+      "limitations": "UK Biobank supplied both the protein and the outcome data, and the phecode case definition differs from FinnGen’s endpoint. The lead at 15:78,945,802 lies in a tandem repeat and is missing from FinnGen and 1000 Genomes, so its linkage with rs7165139 is unknown.",
+      "data": "Pan-UK Biobank flat file for phecode 411.4 (GRCh37, European-ancestry columns); Olink credible sets as above",
+      "method": "GRCh38 positions were placed on GRCh37 with the UCSC liftOver chain, alleles were matched by position and reference and alternative alleles, and a row was kept only if its allele frequency in European controls was within 0.05 of the Olink frequency, since both come from UK Biobank. Ratios and tests were computed as for FinnGen."
+    },
+    {
+      "heading": "The coronary signal tagged by rs7165139 colocalizes as strongly with *MORF4L1* and *ADAMTS7* RNA levels as with plasma cathepsin H.",
+      "body": "rs7165139 has r² 0.98 with rs147228279, the lead of the second FinnGen coronary credible set at 15q25. The first set, whose lead has r² 0.12 with it, colocalizes with *ADAMTS7* RNA splicing and expression (highest H4 0.994). The second colocalizes with plasma cathepsin H (H4 0.975), with *MORF4L1* RNA in 13 studies (highest H4 0.978; the risk allele lowers *MORF4L1* in 12 of them), with *ADAMTS7* RNA in 8 studies (highest H4 0.978), and with pulse pressure in 23 GWAS analyses from seven publications, most of them versions of one Pan-UK Biobank trait [4] (highest H4 0.975). Fine-mapping does not separate these traits. rs7165139 has posterior probability 0.26 in the cathepsin H set, 0.47 in the leading *MORF4L1* set, and 0.048 in the coronary set.",
+      "limitations": "Colocalization shows that traits share a signal but cannot say which gene the signal acts through. Every row comes from the Open Targets pipeline and depends on its fine-mapping and on which tissues have RNA data.",
+      "data": "Open Targets Platform 26.12 colocalization, credible-set, and locus-to-gene tables; 1000 Genomes phase 3 Europeans",
+      "method": "All colocalization rows of the FinnGen chromosome 15 coronary credible sets were collected, and partner studies with H4 of at least 0.8 were summarized per gene and trait type. The direction is the sign of the Open Targets beta ratio between the coronary and partner signals. GWAS analyses were grouped into publications by their PubMed ID in the Open Targets study table."
+    }
+  ],
+  "against": [
+    {
+      "heading": "A coronary effect of plasma cathepsin H remains possible",
+      "body": "Of the 17 other cathepsin H signals within 1 Mb of the gene, 15 can be tested in FinnGen. Eight raise coronary risk with higher cathepsin H at P < 0.05 and none lower it. Five of them are less certain signals whose ratios do not differ from that of rs7165139. The pooled main-signal ratio of 0.026 per SD (P = 6.2 × 10⁻⁶) is similar in size to the hazard ratio of 1.02 reported for men (95% CI 0.99 to 1.04) [5]. Pan-UK Biobank does not repeat this pattern (one positive and two negative of 16), and only one of those five again gives a ratio like that of rs7165139 there. The hypothesis concerns the size of the effect implied by rs7165139."
+    },
+    {
+      "heading": "Cathepsin H made in artery-wall macrophages could still carry the signal",
+      "body": "A *CTSH* RNA signal in macrophages colocalizes with the coronary signal (H4 0.94), and the coronary risk allele raises *CTSH* RNA there, the same direction as for the plasma protein. The dose-response test concerns plasma cathepsin H and cannot exclude an effect of the enzyme made inside plaques, where local levels need not follow those in blood."
+    },
+    {
+      "heading": "The data argue against plasma cathepsin H more firmly than they point to either neighboring gene",
+      "body": "In the aorta, the coronary risk allele lowers *ADAMTS7* RNA (H4 0.975), although ADAMTS7 promotes atherosclerosis and has been proposed as a drug target [11]. The same review notes that coronary risk alleles at this locus go with lower vascular *ADAMTS7* expression. The *MORF4L1* direction is consistent with a preprint in which endothelial MRG15, the protein made from *MORF4L1*, suppresses atherosclerosis in mice [12]. But rs7165139 has posterior probability of at most 0.078 in the colocalizing *ADAMTS7* sets, so the causal variant and gene are unresolved."
+    },
+    {
+      "heading": "A second protein assay barely detects rs7165139 but also disagrees with Olink at most other cathepsin H variants",
+      "body": "In the SomaScan data of the INTERVAL study [13], the T allele of rs7165139 lowers cathepsin H by only 0.093 SD (SE 0.029), compared with 0.63 SD with Olink (z = 17; Fig. 1E). The two assays agree at rs2289702 (−1.18 and −1.15 SD, z = 1.2) but disagree at rs62013198 (0.57 and 1.37), rs12442870 (0.03 and −1.03), and rs79123103 (−0.25 and 0.53). Discordance is therefore common at this protein and does not single out rs7165139."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Repeat the dose-response test in larger coronary studies",
+        "plan": "Compare the per-SD coronary effects of rs7165139 and the main cathepsin H signals in the largest coronary artery disease meta-analyses and in the Million Veteran Program, with the two coronary signals at 15q25 conditioned on each other, and add cathepsin H pQTLs from other Olink cohorts.",
+        "outcomes": "Main-signal ratios several times below that of rs7165139 in every cohort would confirm that plasma cathepsin H carries little of the signal. A gap that narrows in larger data would point to a modest protein effect plus a shared regulatory signal, and equal ratios would support cathepsin H itself."
+      },
+      {
+        "title": "Find the gene the shared variant regulates in vascular cells",
+        "plan": "Edit or silence the region around rs7165139 and its linked variants in human endothelial cells, smooth muscle cells, and macrophages, and measure *MORF4L1*, *ADAMTS7*, and *CTSH* RNA together with secreted cathepsin H.",
+        "outcomes": "A change in *MORF4L1* or *ADAMTS7* alone would name the gene behind the coronary signal. A change in *CTSH* in macrophages would keep a tissue effect of cathepsin H in play, and changes in several genes would suggest a shared regulatory element."
+      },
+      {
+        "title": "Test cathepsin H loss directly",
+        "plan": "Measure atherosclerosis in mice lacking cathepsin H on an atherosclerosis-prone background, and test rare protein-truncating *CTSH* variants in exome-sequenced cohorts for coronary disease.",
+        "outcomes": "No change in plaque burden or coronary risk would agree with the hypothesis. Less disease would support a role for the enzyme, possibly within plaques, and more disease would fit the protective direction reported in some proteome-wide studies."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How can one variant tie cathepsin H to coronary disease if the protein does not matter?",
+      "a": "rs7165139 lies inside *MORF4L1*, about 67 kb from *CTSH*, in a stretch of DNA that regulates several genes. A variant there can change cathepsin H in blood and, separately, change *MORF4L1* or *ADAMTS7* in the artery wall. Colocalization sees one shared signal and cannot say which of these changes affects disease. Comparing several independent variants of the same protein can, because only the protein route predicts the same risk per unit of protein."
+    },
+    {
+      "q": "Could this check be applied to other proteins?",
+      "a": "Yes, when a protein has two or more independent signals in its own gene region, which is common in large Olink studies [1]. The test uses only public summary statistics: divide each variant’s disease effect by its protein effect and ask whether the ratios agree. Disagreement flags a variant whose disease link may run through something else. It cannot help for proteins with a single signal, and it inherits any measurement problems of the protein assay."
+    }
+  ],
+  "prior_art": "Studies that infer genes from RNA levels had already concluded that *ADAMTS7* rather than *CTSH* is the likely coronary gene at 15q25 [9][10], although one found both genes causal in visceral fat, and a review notes the unexpected direction of the *ADAMTS7* expression signal [11]. Mendelian randomization studies have linked plasma cathepsin H to coronary heart disease or myocardial infarction. One reported a hazard ratio of 1.02 in men (95% CI 0.99 to 1.04) and proposed cathepsin H as a drug target for them [5], others reported odds ratios of 0.96 [6] and 0.9991 [7], and a summary-data Mendelian randomization study found a significant result for myocardial infarction [8]. The colocalization of the Olink cathepsin H signal with FinnGen coronary heart disease is shown by Open Targets [2]. We add the protein-level case at the second coronary signal, the dose-response comparison of independent cathepsin H variants in two cohorts, and the finding that the shared variant carries several times more coronary risk per unit of protein than stronger cathepsin H variants.",
+  "data": [
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "Credible sets and member variants of the UK Biobank Pharma Proteomics Project Olink cathepsin H study (18 sets within 1 Mb of *CTSH*), the INTERVAL SomaScan cathepsin H study, and the FinnGen coronary heart disease study on chromosome 15, with their colocalization rows and locus-to-gene scores, from the bulk parquet release.",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/target/ENSG00000103811"
+        },
+        {
+          "label": "Release files",
+          "url": "http://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.12/output/"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen release 12",
+      "detail": "Coronary heart disease (I9_CHD, 56,650 cases, 443,698 controls), chromosome 15 window read by remote tabix.",
+      "links": [
+        {
+          "label": "finngen.fi/en/access_results",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Pan-UK Biobank",
+      "detail": "Coronary atherosclerosis (phecode 411.4), European-ancestry columns, chromosome 15 window.",
+      "links": [
+        {
+          "label": "pan.ukbb.broadinstitute.org",
+          "url": "https://pan.ukbb.broadinstitute.org/"
+        }
+      ]
+    },
+    {
+      "name": "eQTL Catalogue",
+      "detail": "INTERVAL SomaScan plasma protein summary statistics (Sun et al. 2018), cathepsin H aptamer rows at the cathepsin H lead variants.",
+      "links": [
+        {
+          "label": "eQTL Catalogue",
+          "url": "https://www.ebi.ac.uk/eqtl/"
+        }
+      ]
+    },
+    {
+      "name": "1000 Genomes phase 3, Ensembl REST, and UCSC liftOver",
+      "detail": "Phased genotypes of 503 Europeans at eight lead variants, gene coordinates, and the hg38-to-hg19 chain.",
+      "links": [
+        {
+          "label": "1000 Genomes",
+          "url": "https://www.internationalgenome.org/"
+        },
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        },
+        {
+          "label": "UCSC liftOver chains",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 2,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 3,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 4,
+      "text": "Karczewski et al. 2025, Nature Genetics. “Pan-UK Biobank genome-wide association analyses enhance discovery and resolution of ancestry-enriched effects.”",
+      "url": "https://doi.org/10.1038/s41588-025-02335-7"
+    },
+    {
+      "n": 5,
+      "text": "Sier et al. 2026, Cardiovascular Research. “Sex-specific associations of the plasma proteome with incident coronary artery disease.”",
+      "url": "https://doi.org/10.1093/cvr/cvag186"
+    },
+    {
+      "n": 6,
+      "text": "de Ruiter et al. 2025, eBioMedicine. “Integrating multi-modal omics to identify therapeutic atherosclerosis pathways for coronary heart disease.”",
+      "url": "https://doi.org/10.1016/j.ebiom.2025.105966"
+    },
+    {
+      "n": 7,
+      "text": "He et al. 2025, Medicine. “Role of cathepsin in mediating the effect of oral flora on myocardial infarction: A multi-omics and mediation Mendelian randomization study.”",
+      "url": "https://doi.org/10.1097/md.0000000000046859"
+    },
+    {
+      "n": 8,
+      "text": "Yang et al. 2026, Clinics. “Blood-derived genetic marker associated with myocardial infarction: a multi-omics SMR analysis.”",
+      "url": "https://doi.org/10.1016/j.clinsp.2026.101244"
+    },
+    {
+      "n": 9,
+      "text": "Khan et al. 2024, PLOS Genetics. “Prediction of causal genes at GWAS loci with pleiotropic gene regulatory effects using sets of correlated instrumental variables.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1011473"
+    },
+    {
+      "n": 10,
+      "text": "Shadrina et al. 2020, Scientific Reports. “Prioritization of causal genes for coronary artery disease based on cumulative evidence from experimental and in silico studies.”",
+      "url": "https://doi.org/10.1038/s41598-020-67001-w"
+    },
+    {
+      "n": 11,
+      "text": "Chung et al. 2023, Current Atherosclerosis Reports. “ADAMTS7: a novel therapeutic target in atherosclerosis.”",
+      "url": "https://doi.org/10.1007/s11883-023-01115-0"
+    },
+    {
+      "n": 12,
+      "text": "Li et al. 2026, bioRxiv. “Endothelial MRG15 is a mechanosensitive suppressor of atherosclerosis.”",
+      "url": "https://doi.org/10.64898/2026.01.28.702256"
+    },
+    {
+      "n": 13,
+      "text": "Sun et al. 2018, Nature. “Genomic atlas of the human plasma proteome.”",
+      "url": "https://doi.org/10.1038/s41586-018-0175-2"
+    }
+  ],
+  "sketch": "sketches/ctsh-coronary-locus.svg"
+}

@@ -1,0 +1,271 @@
+{
+  "slug": "bromotryptophan-txndc16",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Nephrology",
+  "modality": "Gene function",
+  "topics": [
+    "Metabolite genetics",
+    "Colocalization",
+    "Kidney disease"
+  ],
+  "title": "The 6-bromotryptophan locus credited to *ERO1A* may act through a missense variant in *TXNDC16* instead",
+  "short": "6-Bromotryptophan and TXNDC16",
+  "card": "A genetic signal for 6-bromotryptophan, a kidney-health marker, credited to *ERO1A* may act through *TXNDC16*. Its strongest variant alters the TXNDC16 protein, while *ERO1A* expression tracks a different variant.",
+  "significance": "A genetic signal for blood 6-bromotryptophan, a marker of kidney health, may act through a different gene from the one first proposed. Low levels predict faster decline in chronic kidney disease, and a trial set out to give it by mouth, yet how the body makes it is unknown. A 2020 genetic study pointed to *ERO1A*, which encodes an enzyme that generates hydrogen peroxide inside cells. Public genetic data instead point to a likely damaging change in the neighboring gene *TXNDC16*, whose protein binds ERFAD, a flavin enzyme proposed to add the bromine. If so, the search for how humans make 6-bromotryptophan should start from these two proteins. Inherited variants that lower it without changing kidney function also suggest that the marker reports kidney health rather than protecting it.",
+  "summary": "We propose that the chromosome 14 locus for blood 6-bromotryptophan acts through a likely damaging missense variant in *TXNDC16* rather than through *ERO1A*, the gene named by the only genetic study focused on this metabolite. Lower serum 6-bromotryptophan predicts faster progression of chronic kidney disease in three cohorts [1], and a registered trial set out to give it by mouth to people with metabolic syndrome, describing it as microbiome-derived [2]. Sekula et al. found that an intronic deletion in *ERO1A* goes with lower 6-bromotryptophan in urine and serum and suggested that ERO1A, an oxidase of the endoplasmic reticulum, supplies the hydrogen peroxide needed for bromination. They supported the assignment with an effect of the deletion on *ERO1A* expression in whole blood from the Genotype-Tissue Expression (GTEx) project (p = 4.3 × 10⁻⁸) [3]. A web page posted in December 2026 proposed that ERFAD, a flavoprotein encoded by *FOXRED2*, brominates tryptophan. As evidence, it cited protein-altering variants in ERFAD and three missense variants in its binding partner ERp90 (encoded by *TXNDC16*) [4] that go with lower 6-bromotryptophan, rs117463339 among them [5]. A GitHub repository created on December 23, 2026, mapped that variant onto a predicted structure of ERp90 [6]. Neither source mentions *ERO1A* or asks which gene the chromosome 14 signal acts through.\n\nPublic summary statistics from three plasma cohorts favor *TXNDC16* (Fig. 1). These are the Canadian Longitudinal Study on Aging (CLSA), the German Chronic Kidney Disease (GCKD) study, and the Knight Alzheimer Disease Research Center (ADRC), together 15,562 people [7][8][9]. In these cohorts, the strongest 6-bromotryptophan variant within 250 kb is rs117463339, which changes alanine 180 of ERp90 (A180G for its minor C allele) and is predicted by sequence-based tools to be damaging [10]. Each copy lowers plasma 6-bromotryptophan by 0.90 standard deviations in CLSA (z = −19.98). The variant is stronger than the *ERO1A*-side variants in each of these cohorts. In a two-variant analysis, its signal survives conditioning on the *ERO1A*-side proxy (z = −11.4), while the proxy's signal disappears (z = 1.5). Two intronic variants on the same haplotype are nearly as strong in CLSA, so the case for the missense change rests on its being the only variant there that alters a protein. In the urine and serum data of Sekula et al., which are not public, the deletion was the strongest variant in the region [3]. *ERO1A* expression shares no causal variant with 6-bromotryptophan in any of 49 GTEx tissues [11][12] (largest posterior probability of one shared causal variant, 0.356). In whole blood, the tissue Sekula et al. cited, *ERO1A* has a strong expression signal (p = 1.8 × 10⁻³¹). But its lead variant, rs4901294, lies near the start of *ERO1A*, 182.2 kb from the missense variant. It is unlinked to the missense variant (r² below 0.05) and barely moves 6-bromotryptophan (z = −1.73). The deletion's own effect on *ERO1A* expression, reported by Sekula et al., is reproduced here and is far weaker than that of rs4901294.\n\nThe chromosome 22 locus points to the partner of ERp90 (Fig. 2). There, *FOXRED2* expression shares the 6-bromotryptophan variant in 26 of 49 tissues, and it is the only one of 66 genes tested at that locus to do so. The allele that raises 6-bromotryptophan raises *FOXRED2* expression in all 41 tissues where it has a significant effect. This adds expression evidence to the link between ERFAD and 6-bromotryptophan drawn by the web page from protein-altering variants [5]. Within *TXNDC16*, alleles that lower *TXNDC16* expression also lower 6-bromotryptophan, as loss of ERp90 function would predict. This weaker signal, however, lies on a common haplotype, and its source is still unclear. If the assignment is right, work on how humans make 6-bromotryptophan should test the ERFAD and ERp90 pair rather than peroxide from ERO1A. The metabolite's blood level would then depend on host genes as well as gut microbes. In an exploratory analysis the same variants did not shift kidney function (estimated glomerular filtration rate −0.089% per standard deviation of 6-bromotryptophan, 95% CI −0.246 to 0.067) [13], which suggests that 6-bromotryptophan marks kidney health rather than causing it. Editing A180G into a human cell line that makes 6-bromotryptophan, alongside an *ERO1A* knockdown, would test the gene assignment most directly.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a map of the chromosome 14 locus with the TXNDC16 missense variant, two ERO1A-side variants, and the ERO1A expression lead; association plots showing that 6-bromotryptophan peaks at the missense variant while ERO1A expression in blood peaks elsewhere; colocalization bars for ERO1A and TXNDC16 in 49 tissues with no shared variant; and z values in three cohorts before and after conditioning.",
+      "caption": "At chromosome 14 the 6-bromotryptophan signal is led by a *TXNDC16* missense variant, and the *ERO1A* expression signal comes from a different variant. (A) The locus (GRCh38): the missense lead rs117463339 (A180G) in *TXNDC16*; the *ERO1A*-side proxy rs74520652 and deletion rs145600547 (r² 0.744 and 0.721 with the lead in 1000 Genomes Europeans [14]); and rs4901294, the lead variant for *ERO1A* expression in GTEx whole blood. (B) CLSA plasma 6-bromotryptophan [7] (top) and *ERO1A* expression in whole blood [11] (bottom) along the window, for variants in both files; colors as in (A). (C) The same variants, one trait against the other: the two signals peak at different variants. (D) Colocalization of CLSA 6-bromotryptophan with *ERO1A* and *TXNDC16* expression in 49 GTEx tissues within 250 kb of the lead: posterior probability of one shared causal variant (PP4), of two distinct variants (PP3), and of no expression signal (PP0–2). Tissues are ordered by the strength of the *ERO1A* signal. (E) 6-bromotryptophan z per minor allele in three cohorts [7][8][9] for the lead and the *ERO1A*-side variants (filled; the deletion is absent from the GCKD file), and the conditional z of the lead given the proxy and of the proxy given the lead (open).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: a scatter in which 6-bromotryptophan and FOXRED2 expression in blood peak at the same variant; colocalization bars in 49 tissues showing shared variants for FOXRED2 but not for three neighboring genes; positive effects of the 6-bromotryptophan-raising allele on FOXRED2 expression; and Mendelian randomization estimates for kidney function centered on no effect.",
+      "caption": "At chromosome 22 the 6-bromotryptophan signal is shared with *FOXRED2* expression, and the two variants do not shift kidney function. (A) CLSA 6-bromotryptophan against *FOXRED2* expression in GTEx whole blood for variants within 250 kb of rs146532334 (large dot), which lies 9 bp upstream of *FOXRED2*. (B) Colocalization with the expression of *FOXRED2* and three neighboring genes in 49 GTEx tissues, ordered by *FOXRED2* PP4; colors as in Fig. 1D. (C) Normalized effect size (NES) of the 6-bromotryptophan-raising T allele of rs146532334 on *FOXRED2* expression (41 tissues) and *TXN2* expression (4 tissues), in GTEx tissues where the effect is significant [12]. (D) Mendelian randomization estimates, with 95% CI, of the change in estimated glomerular filtration rate based on creatinine or cystatin C [13] and of the odds of chronic kidney disease in FinnGen [16], per standard deviation of 6-bromotryptophan, for each variant and combined (inverse-variance weighted). The eGFR analyses are exploratory.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In all three cohorts the strongest 6-bromotryptophan variant at chromosome 14 is a missense variant in *TXNDC16* predicted to be damaging.",
+      "body": "We read the window of 250 kb on each side of rs117463339 (chr14:52,514,946, GRCh38) in the deposited summary statistics of CLSA (n = 8,214) [7], GCKD (n = 4,956) [8], and Knight ADRC participants of European ancestry (n = 2,392) [9]. In each cohort rs117463339 is the strongest variant in the window: z = −19.98 (p = 7.9 × 10⁻⁸⁹) in CLSA, −16.12 in GCKD, and −8.59 in Knight ADRC for its minor C allele, which has a frequency of 3% in CLSA. The *ERO1A*-side proxy rs74520652 is weaker in every cohort (z = −16.47, −13.87, and −6.25), and so is the intronic *ERO1A* deletion rs145600547 that Sekula et al. reported as their urine lead [3] (z = −16.17 in CLSA and −6.24 in Knight ADRC; Fig. 1A, B, E).\n\nOn the MANE Select transcript of *TXNDC16* (NM_020784.3), the C allele changes alanine 180 to glycine and the rarer T allele to aspartate. SIFT calls A180G deleterious and PolyPhen probably damaging (score 0.997), both predictions from sequence [10]. Four variants are in linkage disequilibrium with it at r² ≥ 0.5 in 1000 Genomes Europeans [14], and none of them changes a protein. The two in strong linkage (r² 0.882) are intronic and come second and third in CLSA (p = 3.1 × 10⁻⁸⁵ for the runner-up) and fall further behind in GCKD (p = 1.1 × 10⁻⁴⁹) and Knight ADRC (p = 1.6 × 10⁻¹⁴).",
+      "limitations": "Two intronic variants on the same haplotype are nearly as strong in CLSA, so statistics alone cannot single out the missense change. The missense change is favored because it is the only protein-altering variant on the haplotype. How A180G alters ERp90 is unknown. Sekula et al. reported the *ERO1A* deletion as the strongest variant in the region for urine 6-bromotryptophan in GCKD and for serum 6-bromotryptophan in 1,433 participants of the Atherosclerosis Risk in Communities (ARIC) study [3]. Neither set of summary statistics is public, so the missense variant could not be compared there.",
+      "data": "GWAS Catalog harmonized summary statistics GCST90200201 (CLSA), GCST90264725 (GCKD), and GCST90616200 (Knight ADRC); Ensembl REST release 116 (VEP, 1000 Genomes phase 3 linkage).",
+      "method": "Sample sizes are those of the GWAS Catalog study records; the Knight ADRC file, the only one with a per-variant count, lists 2,328 participants at rs117463339. Effects were aligned to the minor allele, and z = beta / SE. Linkage partners were taken within 500 kb at r² ≥ 0.5 in 1000 Genomes phase 3 Europeans; a variant counts as protein-altering if it is missense, stop, frameshift, in-frame, or at a splice site of a MANE Select transcript."
+    },
+    {
+      "heading": "The *ERO1A*-side variants lose their signal once the missense variant is accounted for, but the missense variant keeps its signal when the proxy is accounted for.",
+      "body": "The missense lead and the *ERO1A*-side proxy are partly linked in Europeans (r² 0.744), and the proxy and the deletion almost completely (r² 0.969) [14]. If the missense variant were the only causal variant, the proxy in CLSA would be expected at z = −17.24, close to the −16.47 observed. If the proxy were causal, the missense variant would be expected at z = −14.21, far from the −19.98 observed. Conditioning each variant on the other gives the same answer in all three cohorts (Fig. 1E): the missense lead keeps z = −11.4, −8.2, and −6.3 in CLSA, GCKD, and Knight ADRC, whereas the proxy falls to 1.5, 0.1, and 2.3.\n\nThe linkage estimate comes from 503 Europeans and is imprecise for variants this rare, so we varied r² from 0.6 to 0.9. Across that range the conditional z of the missense lead in CLSA stays between −11.3 and −13.8, while that of the proxy runs from −1.6 to 7.9 and never approaches the strength of the lead.",
+      "limitations": "This is a two-variant approximation from summary statistics with a small external linkage reference. It cannot exclude a smaller second effect from the *ERO1A* side. A full conditional analysis needs individual-level data or linkage measured in the same cohort.",
+      "data": "CLSA, GCKD, and Knight ADRC summary statistics as above; Ensembl REST pairwise linkage, 1000 Genomes phase 3 Europeans.",
+      "method": "With r the correlation between minor alleles, the z expected at one variant if only the other were causal is r × z_other, and the conditional z is (z₁ − r z₂) / √(1 − r²). The minor alleles are in coupling phase, since with frequencies near 3%, repulsion would cap r² below 0.01."
+    },
+    {
+      "heading": "*ERO1A* expression does not share the 6-bromotryptophan variant in any of 49 tissues, and its strong whole-blood signal comes from another variant.",
+      "body": "Using approximate Bayes factor colocalization [15], we tested every gene with expression data within 250 kb of the missense lead for a variant shared with CLSA 6-bromotryptophan. This covered 34 genes in 1,085 gene–tissue pairs across the 49 GTEx tissues of the eQTL Catalogue [11][12]. No gene reached a posterior probability of one shared causal variant (PP4) of 0.8 in any tissue. For *ERO1A* the largest PP4 was 0.356 (minor salivary gland). *ERO1A* had a clear expression signal (PP3 + PP4 ≥ 0.8) in two tissues, whole blood and thyroid, and in both the test favored two distinct causal variants (PP3 1.00 and 1.00; Fig. 1D).\n\nThe whole-blood result directly tests the published assignment, which cited a blood expression effect of the deletion in support [3]. We confirmed that effect in the GTEx portal (p = 4.3 × 10⁻⁸, lower expression with the deletion). In the eQTL Catalogue processing of the same tissue, which the colocalization and Fig. 1B, C use, the effect was weaker (p = 8.5 × 10⁻⁴). But the strongest variant for *ERO1A* expression in blood, its lead expression quantitative trait locus (eQTL), is rs4901294 (p = 1.8 × 10⁻³¹; Fig. 1B, C). It lies near the start of the gene, 182.2 kb from the missense lead, and is unlinked to the lead or to the proxy (r² below 0.05 for both). Its association with 6-bromotryptophan is z = −1.73 (p = 0.084). Conversely, the missense lead has only a weak *ERO1A* expression association in blood (p = 0.008) and no significant expression effect on any gene in the GTEx portal. The results held with a 500 kb window (largest *ERO1A* PP4 0.338) and with a lower prior for a shared variant (0.217).\n\nThis is a disagreement about the inference drawn from the blood effect of the deletion. The associations Sekula et al. reported and the GTEx v8 value they cited are not in question (portal accessed December 25, 2026), nor are their findings at *SLC6A19* and for end-stage kidney disease. The plasma studies in which the missense variant leads appeared after their work [7][8][9].",
+      "limitations": "Colocalization of this kind assumes one causal variant per trait, so a weak *ERO1A* expression effect hidden under the stronger missense signal cannot be excluded. The tissue that makes 6-bromotryptophan is unknown, and GTEx may not include it.",
+      "data": "eQTL Catalogue GTEx v8 gene-expression summary statistics (49 tissues); GTEx portal API v2 single-tissue eQTLs; CLSA 6-bromotryptophan summary statistics.",
+      "method": "Wakefield approximate Bayes factors with prior SD 0.15 for both traits, priors p1 = p2 = 10⁻⁴ and p12 = 10⁻⁵, over variants present in both files with the same alleles (137 to 1,938 per test). A gene has an expression signal in a tissue when PP3 + PP4 ≥ 0.8. Sensitivity: window of 500 kb, and p12 = 5 × 10⁻⁶. Ensembl reports linkage only at r² ≥ 0.05, so an absent record is read as r² below 0.05."
+    },
+    {
+      "heading": "Expression genetics point to the ERFAD and ERp90 pair: *FOXRED2* expression shares the chromosome 22 signal, and alleles that lower *TXNDC16* expression lower 6-bromotryptophan.",
+      "body": "At chromosome 22, the T allele of rs146532334, 9 bp upstream of *FOXRED2*, raises 6-bromotryptophan in CLSA (z = 9.13, p = 6.6 × 10⁻²⁰), GCKD (z = 7.01), and Knight ADRC (z = 4.11). Colocalization found a shared variant for *FOXRED2* expression in 26 of 49 tissues (PP4 ≥ 0.8; 0.9993 in whole blood; Fig. 2A). Of 66 genes tested at the locus, in 2,380 gene–tissue pairs, *FOXRED2* was the only one to reach that threshold (Fig. 2B). The neighboring *TXN2* reached at most 0.661, *EIF3D* 0.105, and *APOL1*, whose kidney-risk alleles go with lower 6-bromotryptophan [1], 0.345. In the GTEx portal the T allele raises *FOXRED2* expression in all 41 tissues where it has a significant effect (median normalized effect size 0.86) and lowers *TXN2* in 4 [12] (Fig. 2C).\n\nAt chromosome 14, *TXNDC16* expression has its own signal in 24 tissues, always distinct from the missense lead (largest PP4 0.135), as expected if the lead acts on the protein. The top expression variants for *TXNDC16* in 21 tissues (14 distinct variants) are unlinked to the missense variant (r² below 0.05 in all 21). Yet in every one, the allele that lowers *TXNDC16* expression also lowers 6-bromotryptophan in CLSA (z from −7.9 to −4.7). Both kinds of variant thus link lower ERp90 activity with lower 6-bromotryptophan. All but one of these expression variants are partly linked to a common variant within *TXNDC16*, rs12588865 (frequency 0.16; r² 0.082 to 0.373), which lowers 6-bromotryptophan (z = −14.39) and keeps z = −7.7 after conditioning on the missense lead.",
+      "limitations": "The *FOXRED2* link itself was proposed before, from protein-altering variants, chiefly a rare-variant burden test [5]. We add the expression evidence. The weaker *TXNDC16* signal cannot be separated from the common haplotype with summary statistics, so it supports, but does not establish, an expression effect. Colocalization does not show which tissue matters.",
+      "data": "CLSA, GCKD, and Knight ADRC summary statistics; eQTL Catalogue GTEx v8 (49 tissues); GTEx portal API v2; Ensembl REST pairwise linkage.",
+      "method": "Colocalization as above, within 250 kb of each lead. For each tissue with a nominal *TXNDC16* eQTL (p < 10⁻⁶), the variant with the smallest eQTL p was taken, and its CLSA z was aligned to the allele that lowers expression. The common-haplotype conditional z uses the two-variant formula with r² 0.13 (coupling phase)."
+    },
+    {
+      "heading": "The variants that shift 6-bromotryptophan do not shift kidney function, so the metabolite may mark rather than cause kidney health.",
+      "body": "Observationally, each doubling of serum 6-bromotryptophan went with a hazard ratio for progression of chronic kidney disease (CKD) of 0.76, 0.61, and 0.52 in three cohorts [1]. If 6-bromotryptophan protected the kidney, the two variants that set its level should shift kidney function in proportion to their effect on it. We ran a two-instrument Mendelian randomization with CLSA effects as the exposure (per standard deviation, which the standard errors confirm is the CLSA scale). Creatinine-based estimated glomerular filtration rate (eGFR) in about 0.95 million people [13] changed by −0.089% per standard deviation of 6-bromotryptophan (95% CI −0.246 to 0.067; smallest effect detectable with 80% power 0.224%). The cystatin C-based estimate was −0.187% (−0.458 to 0.085). For CKD in FinnGen release 12 (12,787 cases) [16], the odds ratio was 1.023 per standard deviation (0.945 to 1.108; Fig. 2D). The two instruments agreed (Cochran's Q 0.00 for creatinine-based eGFR and 0.34 for CKD).",
+      "limitations": "There are only two instruments, each of which could affect the kidney by another route, and the FOXRED2 variant lies about 250 kb from *APOL1*. The outcomes are kidney function and CKD in the general population; progression in people who already have CKD, the setting of the observational association, was not tested. The eGFR analyses are exploratory.",
+      "data": "eGFR summary statistics of Stanzick et al. 2021 (GCST90103634, creatinine; GCST90103635, cystatin C); FinnGen release 12, endpoint N14_CHRONKIDNEYDIS; CLSA as exposure.",
+      "method": "Wald ratio for each variant with first-order standard error, combined by fixed-effect inverse-variance weighting; Cochran's Q; minimum detectable effect at 80% power and two-sided alpha 0.05. eGFR effects on the log scale were converted to percentages."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Statistics alone cannot single out the missense change, since two intronic variants on the same haplotype are nearly as strong.",
+      "body": "The two intronic variants in strong linkage with rs117463339 (r² 0.882) come second and third in CLSA, and the runner-up reaches p = 3.1 × 10⁻⁸⁵. The missense variant is favored because it is the only one on the haplotype that changes a protein, and its damaging call is a prediction from sequence [10]. The tissue that makes 6-bromotryptophan is unknown and may be missing from GTEx, so an intronic variant that changes expression of *ERO1A*, *TXNDC16*, or another gene in that tissue would fit the data equally well."
+    },
+    {
+      "heading": "In the urine and serum data behind the *ERO1A* assignment, the deletion led, and those data cannot be checked.",
+      "body": "Sekula et al. found the *ERO1A* deletion to be the strongest variant in the region for urine 6-bromotryptophan in GCKD and for serum in 1,433 ARIC participants [3]. Neither set of summary statistics is public, so the missense variant could not be compared there. The conditional analysis that favors *TXNDC16* is a two-variant approximation using linkage from 503 Europeans, which is imprecise for a variant at 3% frequency. Colocalization also assumes one causal variant per trait. A smaller second effect from the *ERO1A* side cannot be excluded."
+    },
+    {
+      "heading": "Nothing yet shows that ERFAD or ERp90 has anything to do with bromination.",
+      "body": "ERFAD is known as a flavoprotein in endoplasmic reticulum-associated degradation [17], and the idea that it brominates tryptophan comes from a web page built on genetic associations [5]. ERp90 binds ERFAD [4], but it could also lower 6-bromotryptophan indirectly, for example by affecting the folding or secretion of some other enzyme or transporter. In that case *TXNDC16* could still be the right gene, but the search for the brominating enzyme would need to start elsewhere. How A180G changes ERp90 is unknown."
+    },
+    {
+      "heading": "The kidney Mendelian randomization rests on two instruments and does not test people who already have kidney disease.",
+      "body": "The null effect on eGFR (−0.089% per standard deviation, 95% CI −0.246 to 0.067) [13] comes from two variants, each of which could affect the kidney by another route. The chromosome 22 variant also lies about 250 kb from *APOL1*, whose kidney-risk alleles go with lower 6-bromotryptophan [1]. The eGFR analyses are exploratory. The observational link is with progression in people with CKD [1]. That setting was not tested, so 6-bromotryptophan could still matter once kidney disease is under way."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Run a full conditional analysis",
+        "plan": "With individual-level data from a cohort that measured plasma 6-bromotryptophan, condition rs117463339, the two intronic variants on its haplotype, and the *ERO1A* deletion on one another, using linkage measured in the same people. Ask the authors of Sekula et al. to compare the missense variant with the deletion in their urine and serum data, and look for ancestries in which the haplotype breaks up.",
+        "outcomes": "A missense signal that absorbs the deletion in individual-level data and in urine would keep *TXNDC16* ahead. A residual effect from the *ERO1A* side would mean two signals at the locus, and a deletion that stays strongest in urine would favor *ERO1A* there and call for the cell test."
+      },
+      {
+        "title": "Edit the variant in human cells",
+        "plan": "Find a human cell line that makes 6-bromotryptophan when given bromide, starting with HepG2 cells. In it, knock in TXNDC16 A180G at the endogenous locus, knock out *FOXRED2*, and, in parallel, knock down *ERO1A*. Compare these with unedited cells by measuring 6-bromotryptophan in cells and medium by liquid chromatography and mass spectrometry.",
+        "outcomes": "A fall of at least a third with A180G or without *FOXRED2*, and a change under 10% after *ERO1A* knockdown, would assign the locus to *TXNDC16* and the ERFAD–ERp90 pair. Falls with both would mean two contributing genes, and a fall only after *ERO1A* knockdown would support the original assignment."
+      },
+      {
+        "title": "Reconstitute bromination and test kidneys",
+        "plan": "Purify ERFAD with wild-type or A180G ERp90 and test whether they brominate tryptophan in vitro with bromide and a peroxide source. In mice lacking the counterpart of *FOXRED2* or *TXNDC16*, measure blood and urine 6-bromotryptophan and follow kidney function over time, compared with wild-type littermates.",
+        "outcomes": "Bromination by the pair, reduced with A180G, and low 6-bromotryptophan with normal kidney function in mutant mice would make a host pathway and a marker-only role the leading account. Low levels with kidney damage would suggest a protective role after all, and no activity in vitro would point to a missing partner or a microbial step."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Is ERFAD the enzyme that adds the bromine?",
+      "a": "ERFAD is a flavoprotein of the endoplasmic reticulum known for a role in the disposal of misfolded proteins [17], and no enzymatic reaction has been characterized for it [18]. OroF, a marine sponge enzyme of the ERFAD-like family, shares 43% amino acid identity with human ERFAD and brominates a pyrrole in the making of oroidin alkaloids [18]. This makes bromination by the human protein plausible but untested. Purified ERFAD, with and without ERp90, could be given tryptophan, bromide, and an oxidant, and the products measured."
+    },
+    {
+      "q": "Does the source of 6-bromotryptophan matter for the trial that gives it by mouth?",
+      "a": "The registered trial describes 6-bromotryptophan as microbiome-derived [2]. If host proteins of the endoplasmic reticulum set its level, people who carry A180G would have lower levels for reasons unrelated to their gut bacteria or their kidneys. That matters when the marker is used to select participants or to read out effects. Genotyping the variant in trial and cohort samples would show how much of the variation in 6-bromotryptophan it explains."
+    },
+    {
+      "q": "Could 6-bromotryptophan still protect people who already have kidney disease?",
+      "a": "The genetic analysis used kidney function and disease in the general population rather than decline in people with CKD, and it rests on two instruments. Testing the same variants for eGFR decline in a CKD cohort with genotypes, such as GCKD, would address the observational finding directly [1][8]."
+    }
+  ],
+  "prior_art": "Sekula et al. assigned the chromosome 14 locus to *ERO1A*, citing the effect of their lead deletion on *ERO1A* expression in blood, and suggested that urine 6-bromotryptophan may be a correlated marker of kidney health [3]. A later metabolome-wide study of the GCKD cohort also annotated an association at this locus to *ERO1A* (as *ERO1L*) in a main figure [8]. A web page posted in December 2026 proposed that ERFAD brominates tryptophan and linked protein-altering variants in *FOXRED2* and three missense variants in *TXNDC16*, rs117463339 among them, to lower 6-bromotryptophan [5]. A GitHub repository created on December 23, 2026, mapped A180G/D onto a predicted structure of ERp90 [6]. Neither mentions *ERO1A*. The association of rs117463339, which the GWAS Catalog maps to *TXNDC16* by position, appears in the results of several metabolite studies [7][8][19]. We add the test of the *ERO1A* assignment (the two-variant analysis, colocalization in 49 tissues, and the distinct whole-blood *ERO1A* signal), the *FOXRED2* expression colocalization, and the Mendelian randomization on kidney function.",
+  "data": [
+    {
+      "name": "GWAS Catalog summary statistics",
+      "detail": "Harmonized 6-bromotryptophan summary statistics for CLSA, GCKD, and Knight ADRC plasma, read in windows of 500 kb on each side of the two lead variants, and eGFR summary statistics of Stanzick et al. 2021.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/gwas",
+          "url": "https://www.ebi.ac.uk/gwas/"
+        }
+      ]
+    },
+    {
+      "name": "eQTL Catalogue (GTEx v8)",
+      "detail": "Uniformly processed gene-expression summary statistics for all 49 GTEx tissues, read in the same windows.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/eqtl",
+          "url": "https://www.ebi.ac.uk/eqtl/"
+        }
+      ]
+    },
+    {
+      "name": "GTEx portal API",
+      "detail": "Significant single-tissue eQTLs of the four variants studied.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen release 12",
+      "detail": "Summary statistics for chronic kidney disease (N14_CHRONKIDNEYDIS).",
+      "links": [
+        {
+          "label": "finngen.fi",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl REST API",
+      "detail": "Variant consequences (VEP, MANE Select), linkage disequilibrium in 1000 Genomes phase 3 Europeans, and gene coordinates and symbols.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Tin et al. 2018, Journal of the American Society of Nephrology. “Serum 6-bromotryptophan levels identified as a risk factor for CKD progression.”",
+      "url": "https://doi.org/10.1681/ASN.2017101064"
+    },
+    {
+      "n": 2,
+      "text": "ClinicalTrials.gov NCT05971524 (BROMO). “Effect of oral 6-bromotryptophan on safety, pharmacokinetics and efficacy in metabolic syndrome individuals.” Registry record accessed 24 December 2026.",
+      "url": "https://clinicaltrials.gov/study/NCT05971524"
+    },
+    {
+      "n": 3,
+      "text": "Sekula et al. 2020, Scientific Reports. “Urine 6-bromotryptophan: associations with genetic variants and incident end-stage kidney disease.”",
+      "url": "https://doi.org/10.1038/s41598-020-66334-w"
+    },
+    {
+      "n": 4,
+      "text": "Riemer et al. 2011, PLoS ONE. “Identification of the PDI-family member ERp90 as an interaction partner of ERFAD.”",
+      "url": "https://doi.org/10.1371/journal.pone.0017037"
+    },
+    {
+      "n": 5,
+      "text": "Genome Gazing no. 292, 17 December 2026. “Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan.” Web page accessed 24 December 2026.",
+      "url": "https://conjectures.claude.com/genome-gazing/292"
+    },
+    {
+      "n": 6,
+      "text": "“Structural, evolutionary, and secretome audit of human ERFAD (FOXRED2) and ERp90 (TXNDC16) as a candidate tryptophan 6-brominase.” GitHub repository birnayt/erfad-structural-audit, created 23 December 2026; accessed 24 December 2026.",
+      "url": "https://github.com/birnayt/erfad-structural-audit"
+    },
+    {
+      "n": 7,
+      "text": "Chen et al. 2023, Nature Genetics. “Genomic atlas of the plasma metabolome prioritizes metabolites implicated in human diseases.”",
+      "url": "https://doi.org/10.1038/s41588-022-01270-1"
+    },
+    {
+      "n": 8,
+      "text": "Schlosser et al. 2023, Nature Genetics. “Genetic studies of paired metabolomes reveal enzymatic and transport processes at the interface of plasma and urine.”",
+      "url": "https://doi.org/10.1038/s41588-023-01409-8"
+    },
+    {
+      "n": 9,
+      "text": "Yang et al. 2025, Nature Communications. “European and African ancestry-specific plasma protein-QTL and metabolite-QTL analyses identify ancestry-specific T2D effector proteins and metabolites.”",
+      "url": "https://doi.org/10.1038/s41467-025-62463-w"
+    },
+    {
+      "n": 10,
+      "text": "McLaren et al. 2016, Genome Biology. “The Ensembl Variant Effect Predictor.”",
+      "url": "https://doi.org/10.1186/s13059-016-0974-4"
+    },
+    {
+      "n": 11,
+      "text": "Kerimov et al. 2021, Nature Genetics. “A compendium of uniformly processed human gene expression and splicing quantitative trait loci.”",
+      "url": "https://doi.org/10.1038/s41588-021-00924-w"
+    },
+    {
+      "n": 12,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 13,
+      "text": "Stanzick et al. 2021, Nature Communications. “Discovery and prioritization of variants and genes for kidney function in >1.2 million individuals.”",
+      "url": "https://doi.org/10.1038/s41467-021-24491-0"
+    },
+    {
+      "n": 14,
+      "text": "1000 Genomes Project Consortium 2015, Nature. “A global reference for human genetic variation.”",
+      "url": "https://doi.org/10.1038/nature15393"
+    },
+    {
+      "n": 15,
+      "text": "Giambartolomei et al. 2014, PLoS Genetics. “Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1004383"
+    },
+    {
+      "n": 16,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 17,
+      "text": "Riemer et al. 2009, Proceedings of the National Academy of Sciences. “A luminal flavoprotein in endoplasmic reticulum-associated degradation.”",
+      "url": "https://doi.org/10.1073/pnas.0900742106"
+    },
+    {
+      "n": 18,
+      "text": "Kim et al. 2026, Journal of the American Chemical Society. “An alkaloid biosynthetic gene bundle in animals.”",
+      "url": "https://doi.org/10.1021/jacs.5c18350"
+    },
+    {
+      "n": 19,
+      "text": "Yin et al. 2022, Nature Communications. “Genome-wide association studies of metabolites in Finnish men identify disease-relevant loci.”",
+      "url": "https://doi.org/10.1038/s41467-022-29143-5"
+    }
+  ],
+  "sketch": "sketches/bromotryptophan-txndc16.svg"
+}

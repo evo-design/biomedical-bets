@@ -1,0 +1,20 @@
+number	field	source	note
+0.1	evidence[0].method	parameter	RNA filter for components: TPM above 0.1
+60	evidence[0].method; evidence[1].method	parameter	share of tumors or lines above the RNA expression filter
+70	evidence[0].method; evidence[2].method; evidence[3].method	parameter	protein completeness filter for components and protein scans
+1.1	evidence[1].method	parameter	DepMap RNA filter log2(1.1)
+1	evidence[1].method; terms.levels[1].outcomes	parameter	log2(TPM + 1) pseudocount; top 1% threshold for a replication
+2	evidence[1].method; data	parameter	log base 2
+30	evidence[2].method	parameter	minimum complete cases per protein in scans
+7	evidence[2].method; figures[0].caption	parameter	minimum tumor types for the protein-side median
+25	evidence[3].method; figures[1].caption	parameter	minimum samples per set for protein coupling
+15	evidence[3].method	parameter	minimum shared ProteomeHD experiments
+95	figures[1].caption	parameter	confidence level of the pooled interval
+0.2	terms.levels[1].outcomes	parameter	replication threshold for the partial correlation
+24	evidence[1].method; data	identifier	DepMap release 24Q4
+4	evidence[1].method; data	identifier	DepMap release 24Q4
+10,323	data	[11]	ProteomeHD protein count from the resource paper
+294	evidence[3].body; data	[11]	ProteomeHD experiments
+30	terms.levels[0].outcomes	parameter	knockdown test threshold, ITFG1 protein fall with ATP9A loss (at least 30%)
+10	terms.levels[0].outcomes	parameter	knockdown test threshold, ITFG1 protein fall with ATP9B loss (less than 10%)
+5	evidence[3].limitations	parameter	top 5% threshold for a ProteomeHD partner

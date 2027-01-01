@@ -1,0 +1,256 @@
+{
+  "slug": "monocyte-ereg-handling",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Data quality",
+  "topics": [
+    "Species differences",
+    "Monocytes",
+    "Sample handling"
+  ],
+  "title": "Human but not mouse monocytes may switch on epiregulin when processed, while resting human blood shows little",
+  "short": "Epiregulin in processed monocytes",
+  "card": "Human monocytes may switch on the growth signal epiregulin during sample handling, while resting human blood and mouse monocytes show little. Expression atlases used to choose drug targets may thus overstate it.",
+  "significance": "Human monocytes may make epiregulin, a growth signal of the epidermal growth factor family, mainly because they have been isolated, sorted, or digested, while mouse monocytes in comparable data stay silent. Three of four sorted human monocyte sets show high levels, and 15% to 31% of monocytes carry it in four single-cell datasets. However, whole blood and one blood cell resource show very little, and the most activated cells carry the most. Mouse monocytes carry almost none, even with other stress genes on. If so, widely used expression atlases, which scientists consult to choose drug targets and animal models, overstate how much epiregulin human monocytes make in the body. The human-mouse gap in these atlases would then reflect how the cells respond to handling rather than what resting cells do.",
+  "summary": "We propose that human monocytes switch on the gene for epiregulin (*EREG*), a growth factor of the epidermal growth factor family, during routine sample handling such as isolation from blood, sorting, or tissue digestion. We further propose that mouse monocytes in comparable data do not, and that resting human blood carries little of it. Human epiregulin RNA was first found mainly in peripheral blood macrophages and placenta [1], and human blood monocytes exposed to factors from tumor cells secrete the protein [2]. Leukocyte *EREG* is abundant enough to measure by PCR in blood samples [3], and genetic variants that lower blood *EREG* have been linked to pain [4]. In healthy human blood, however, flow cytometry found surface epiregulin mainly on CD1c+ dendritic cells, and in mouse skin, enzyme digestion for an hour or more raised *Ereg* RNA, which the authors suggested explains the higher *EREG* in healthy human skin datasets prepared with longer digestion [5]. Mouse *Ereg* is made by tissue macrophages and induced by bacterial products [6], but was not detected in several adult mouse tissues by Northern blot [7]. We found no study asking whether the apparent gap between human and mouse monocytes reflects the cells or how they were handled.\n\nSorted human classical monocytes carry *EREG* RNA in three of four public resources: 255.6 normalized transcripts per million (nTPM) in Monaco et al. [9], 168.04 reads per kilobase per million (RPKM) in Haemopedia [8], and 114.1 transcripts per million (TPM) in Schmiedel et al. [10] (Fig. 1B). Sorted mouse monocytes carry almost none: 0.0 TPM in Haemopedia blood and marrow monocytes, at most 0.04 TPM in any of its 57 mouse cell types, and 0.46 and 1.32 counts per million in ImmGen Ly6C-high and Ly6C-low blood monocytes [12]. ImmGen does detect *Ereg* at 13.22 counts per million in thymic epithelial cells. Single-cell datasets agree. At least one *EREG* read was found in 22.4% of 29,639 liver monocytes from human donors [13], 30.9% of 1,390 lung classical monocytes in Tabula Sapiens [14], 15.2% of 36,130 CD14 monocytes in OneK1K [15], and 24.6% of 177,896 CD14 monocytes in the Asian Immune Diversity Atlas (AIDA) [16]. In Tabula Muris Senis [17], only 1 of 7,922 lung and 0 of 2,393 marrow monocytes had such a read (Fig. 1E). The mouse monocytes did express stress genes. Across seven groups, 84% to 99% of cells had *Fos* reads and 10% to 62% had *Il1b* reads, yet at most 0.3% had *Ereg*, while bladder cells (22.0% and 29.3% on the two platforms) and tongue keratinocytes (16.0%) in the same dataset did.\n\nThree observations tie human monocyte *EREG* to handling rather than to resting cells. The blood cell set of the Human Protein Atlas (HPA) [11] found 0.2 nTPM in classical monocytes, and its monocytes also lack the immediate-early program of the other sets (*FOS* 81.1 against 15,816.0 nTPM in Monaco et al.). Among 7,618 genes, *EREG* has the 10th largest excess in Monaco et al. over HPA, alongside *CXCL8*, *IL1B*, *CCL3*, and *TNFAIP3* (Fig. 1C). In whole blood from the Genotype-Tissue Expression project (GTEx) [18], where RNA is stabilized at collection, *EREG* reached only 1.5% to 6.0% of the level that sorted-monocyte values and the monocyte share of blood predict, compared with 14.7% to 78.5% for *CD4*, which human monocytes also make (Fig. 1D). In an exploratory analysis of single-cell data, the share of monocytes with *EREG* reads rose from the lowest to the highest quartile of an activation score, from 11.7% to 38.9% (liver), 9.3% to 23.2% (OneK1K), and 7.5% to 44.9% (AIDA) (Fig. 1F). If the claim holds, *EREG* in processed human monocytes should be interpreted as a response to handling, and human-mouse comparisons of monocyte epiregulin will depend on protocol. Comparing blood fixed at the draw with blood processed in routine ways, in both species, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six panels showing that sorted and single-cell human monocytes often carry EREG RNA while mouse monocytes carry almost none, that a human blood cell resource and whole blood show little EREG, and that EREG-positive human monocytes rise with an activation score.",
+      "caption": "Sorted and single-cell human monocytes carry *EREG* RNA, mouse monocytes do not, and resting human blood shows little. (A) Schematic of the claim. Human monocytes fixed at once carry little *EREG* (open magenta); after isolation, sorting, or digestion they carry it (filled), and mouse monocytes do not (open blue). (B) *EREG* in sorted classical monocytes (human, magenta; Monaco et al. and HPA in nTPM, Schmiedel et al. in TPM, Haemopedia in RPKM) and in sorted mouse monocytes (blue; ImmGen in counts per million, Haemopedia in TPM); log scale, with zero drawn at the axis floor. (C) Genes ranked by the log2 ratio of Monaco et al. over HPA classical monocytes (pseudocount of 1 nTPM), for 7,618 genes with at least 10 nTPM in Monaco et al.; the dotted line marks equal levels. (D) *EREG* and *CD4* in GTEx whole blood as a percentage of the level expected from each sorted-monocyte resource, given the monocyte share of blood (median over four monocyte marker genes); the dotted line marks 100%. (E) Monocytes with at least one *EREG* read. Human: liver monocytes (Guilliams et al.), Tabula Sapiens lung classical monocytes (10x), and CD14 monocytes of OneK1K and AIDA. Mouse (Tabula Muris Senis): lung classical monocytes and marrow monocytes (10x) and heart monocytes (Smart-seq2), labeled with positive cells over all cells. (F) Human monocytes with *EREG* reads by quartile of an activation score (exploratory analysis) (*IL1B*, *CXCL8*, *CCL3*, *CCL4*, *TNF*, *NFKBIZ*, *G0S2*, *CCL20*, and *PTX3*; *CCL3* and *CCL4* absent from the liver data).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Sorted human classical monocytes carry *EREG* RNA in three of four public resources, and sorted mouse monocytes carry almost none.",
+      "body": "Classical monocytes had 255.6 nTPM in Monaco et al. [9], 168.04 RPKM in Haemopedia [8] (median of five samples, range 97.3 to 274.6), and 114.1 TPM in Schmiedel et al. [10]. The fourth set, from the HPA [11], had 0.2 nTPM. In mice, Haemopedia found 0.0 TPM in blood, marrow, and inflammatory monocytes and in macrophages, with no cell type above 0.04 TPM across 129 samples. ImmGen [12] found 0.46 and 1.32 counts per million in Ly6C-high and Ly6C-low blood monocytes, compared with 13.22 in thymic epithelial cells.",
+      "limitations": "Units differ between resources, so values should be compared within each resource. Haemopedia is the only resource with both species, and its human and mouse samples were sorted in different laboratories. No Haemopedia mouse cell type carries *Ereg*, so that resource has no positive control for the gene, but ImmGen does.",
+      "data": "Monaco et al., Schmiedel et al., and HPA blood cell files (HPA version 26.0); Haemopedia, GEO GSE115736 and GSE116177; ImmGen, GEO GSE109125",
+      "method": "Classical monocyte values as published by each resource; Haemopedia human value is the median of the five classical monocyte samples; ImmGen values are counts per million of the deposited count table, averaged over replicates."
+    },
+    {
+      "heading": "In four human single-cell datasets, 15% to 31% of monocytes carry *EREG* reads, while mouse monocytes with active stress genes carry almost none.",
+      "body": "*EREG* reads were found in 22.4% of 29,639 liver monocytes [13], 30.9% of 1,390 Tabula Sapiens lung classical monocytes from two donors [14], 15.2% of 36,130 OneK1K CD14 monocytes [15], and 24.6% of 177,896 AIDA CD14 monocytes [16]. Counting donors with at least 30 monocytes, donor medians were 13.9% in OneK1K (383 of 959 donors) and 24.7% in AIDA (497 of 500 donors). In Tabula Muris Senis [17], 1 of 7,922 lung classical monocytes, 0 of 2,393 marrow monocytes, and 4 of 1,281 heart monocytes had *Ereg* reads, although 84% to 99% of cells in seven monocyte groups had *Fos* reads. Bladder cells (22.0% and 29.3%), tongue keratinocytes (16.0%), and mammary basal cells (16.1%) show that the mouse data can detect *Ereg*.",
+      "limitations": "Detection by one read is a low bar, and datasets differ in depth. The mouse data come from one resource, and the human datasets differ from it in tissue source and protocol, which is part of the claim but also a confounder.",
+      "data": "CELLxGENE Census 2023-12-15: human liver data, Tabula Sapiens, Tabula Muris Senis 10x and Smart-seq2; CELLxGENE datasets: OneK1K and AIDA",
+      "method": "A cell was positive with at least one raw count. Cell types are the authors' labels; Tabula Sapiens restricted to 10x cells, with lung chosen to match the mouse lung group (blood, 35.1% of 6,999; all tissues, 51.1% of 12,746); mouse groups are monocyte labels with at least 100 cells, excluding progenitors. Donor values leave out five commercial control donors whose cells were processed at two or three AIDA sites."
+    },
+    {
+      "heading": "Resting human blood carries little *EREG*, as one blood cell resource and whole blood fall far below sorted-monocyte levels.",
+      "body": "HPA classical monocytes had 0.2 nTPM *EREG* and also lacked the immediate-early and inflammatory program seen in the other sets (*FOS* 81.1, *IL1B* 12.3, and *CXCL8* 0.4 nTPM, against 15,816.0, 8,920.2, and 4,779.2 in Monaco et al.). Among 7,618 genes, *EREG* had the 10th largest Monaco-over-HPA excess (214-fold after adding 1 nTPM to each value). The other nine genes at the top of the list were all immediate-early or inflammatory genes, while *CD14* was nearly equal (log2 ratio 0.11). GTEx whole blood [18] had 0.773 TPM, 1.5% to 6.0% of the level expected from the three sorted-monocyte resources, compared with 14.7% to 78.5% for *CD4*.",
+      "limitations": "HPA and Monaco et al. differ in laboratory, donors, and sequencing, not only in handling. The whole-blood expectation rests on a marker-based estimate of the monocyte share and assumes other blood cells add little *EREG*. T cells also make *CD4*, so its whole-blood ratio is higher than a gene made only by monocytes would give. Estimates from single markers spread more widely, giving 0.9% to 24.6% for *EREG* and 9.5% to 247.9% for *CD4*, but with every resource and marker *EREG* reaches 7% to 10% of the *CD4* value.",
+      "data": "HPA version 26.0 blood cell files; GTEx version 8 gene median TPM",
+      "method": "Ratios use genes with at least 10 nTPM in Monaco et al. and add a pseudocount of 1 nTPM to both values. Expected whole-blood level = sorted-monocyte value times the whole-blood over sorted ratio of a monocyte marker; values are medians of observed over expected across *CD14*, *FCN1*, *VCAN*, and *CSF1R*."
+    },
+    {
+      "heading": "Within human datasets, *EREG* follows activation, and the most activated monocytes and donors carry the most.",
+      "body": "The share of monocytes with *EREG* reads rose from the lowest to the highest quartile of an activation score in every human dataset tested: 11.7% to 38.9% in the liver data, 9.3% to 23.2% in OneK1K, and 7.5% to 44.9% in AIDA. Across donors with at least 30 monocytes, the *EREG*-positive share tracked the mean activation score (Spearman 0.55 in OneK1K and 0.90 in AIDA, or 0.55 to 0.74 within each AIDA country). In AIDA, the share differed by country of collection: 7.5% in Japan, 24.7% in Singapore, and 41.0% in South Korea. Monocytes of five commercial control donors, four or five of them processed in each country, followed the same order (8.0%, 10.9%, and 21.7%).",
+      "limitations": "Activation could be present in the donors before sampling. Country groups in AIDA differ in ancestry and environment as well as in collection site, but the control donors suggest that the site alone shifts the share. Sites also differ in sequencing depth (median 4,645, 5,093, and 6,265 counts per monocyte), which affects detection.",
+      "data": "Liver, OneK1K, and AIDA single-cell data as above",
+      "method": "Activation score = log(1 + 10,000 × summed counts of nine activation genes / total counts) per cell; quartiles within each dataset. Exploratory; donor values are per-donor shares and mean scores."
+    }
+  ],
+  "against": [
+    {
+      "heading": "No experiment has compared blood fixed at the draw with processed blood in both species, so handling as the cause is inferred",
+      "body": "The handling argument rests on comparisons between resources that differ in laboratory, donors, and depth as well as in protocol, and on a whole-blood estimate that depends on marker assumptions. The human single-cell datasets may also carry donor activation that predates sampling. No one has reported a paired design in one laboratory, with immediate fixation and routine processing of the same blood from humans and mice. Until then, the cause remains a hypothesis."
+    },
+    {
+      "heading": "Mouse myeloid cells can make *Ereg* when inflamed or handled, so the species gap may depend on the trigger",
+      "body": "Bacterial products induced *Ereg* in mouse macrophages [6], monocytes in mouse periodontitis raised *Ereg* [20], and plasma epiregulin protein rose in mice after inflammatory and nerve injury, probably from a cellular source in the blood [3]. Digestion of mouse skin for an hour or more also raised *Ereg* RNA [5], without naming the responding cells. Mouse monocytes may therefore respond to some stresses that these datasets did not apply, and the claim covers routine processing only."
+    },
+    {
+      "heading": "All of the evidence is RNA, and blood flow cytometry found surface epiregulin mainly on dendritic cells",
+      "body": "In healthy human blood, surface epiregulin was found mainly on CD1c+ dendritic cells [5], while human blood monocyte preparations, but not lymphocytes, contained the precursor protein [2]. RNA in a minority of processed monocytes may yield little protein, or protein that stays inside the cell, so the RNA pattern does not show that processed monocytes release epiregulin."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Fix blood at the draw and after routine processing, in both species",
+        "plan": "Split fresh human and mouse blood into a portion fixed or lysed in RNA-stabilizing reagent at once and portions taken through density-gradient isolation, magnetic or flow sorting, and an hour at 37 °C. Measure *EREG* RNA by quantitative PCR and single-cell sequencing, and epiregulin protein by flow cytometry with permeabilization.",
+        "outcomes": "Low *EREG* at the draw and a rise after processing in human but not mouse monocytes would confirm the claim. A rise in both species would point to a shared handling response. High *EREG* in fixed human blood would mean that resting human monocytes make it."
+      },
+      {
+        "title": "Find the handling step and signal that switch it on",
+        "plan": "Vary one step at a time in human blood (anticoagulant, delay, temperature, centrifugation, sorting, and cryopreservation), with p38 or NF-κB inhibitors, and compare with lipopolysaccharide and interferon-α, known inducers of epiregulin in myeloid cells, in human and mouse monocytes.",
+        "outcomes": "A single step that accounts for most of the rise would give a practical fix for reference data. Gradual rises across steps would mean cumulative stress. If the known stimuli induce it in mouse monocytes but handling does not, the species difference would lie in the trigger."
+      },
+      {
+        "title": "Mark handling-sensitive genes in reference datasets",
+        "plan": "In public single-cell datasets with recorded protocols, relate the *EREG*-positive monocyte share to fresh versus frozen samples, time to processing, and site, and test whether *EREG* belongs with dissociation-induced genes [19].",
+        "outcomes": "A share that follows protocol would justify flagging *EREG* as handling-sensitive in data portals. A share unrelated to protocol would point back to donor biology."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Would this matter for antibodies against epiregulin?",
+      "a": "One anti-epiregulin antibody that does not bind mouse epiregulin was tested in mice carrying human *EREG* in place of the mouse gene. It showed no target-mediated drug disposition, the faster clearance at low doses that comes from binding to the target [21]. LY3016859, which binds both epiregulin and TGF-α, did show it in people [22], though either target could account for that. Knock-in mice express the human gene from the mouse locus and would be expected to keep the mouse cell pattern. Whether handled or resting human monocytes add to the human epiregulin pool is untested."
+    },
+    {
+      "q": "Which other genes behave like *EREG*?",
+      "a": "The other top genes of the Monaco-over-HPA excess are immediate-early and inflammatory genes, including *CXCL8*, *CXCL2*, *CCL3*, *IL1B*, *NFKBIZ*, *G0S2*, *JUN*, *TNFAIP3*, and *CCL4*, several of which overlap known dissociation signatures [19]. Testing whether *EREG* follows these genes across protocols would tell analysts whether to treat it the same way."
+    }
+  ],
+  "prior_art": "Human blood macrophage and monocyte *EREG* is known [1][2][3], as is mouse macrophage *Ereg* and its induction by bacterial products [6]. Odell et al. described epiregulin as a marker of an inducible dendritic cell state and showed that tissue digestion induces *Ereg*, which they proposed as the reason some healthy human skin datasets show more *EREG* [5]. The values behind the species contrast are public [8][9][10][11][12][17], but we found no report of the pattern. In these data, human monocytes carry *EREG* after routine handling, mouse monocytes in comparable data carry none even with stress genes on, and resting human blood shows little.",
+  "data": [
+    {
+      "name": "CELLxGENE Census 2023-12-15 source files and CELLxGENE datasets",
+      "detail": "Raw counts of the human liver data of Guilliams et al., Tabula Sapiens, Tabula Muris Senis (10x and Smart-seq2), OneK1K, and the Asian Immune Diversity Atlas.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "Haemopedia and ImmGen RNA-seq (GEO)",
+      "detail": "Haemopedia human (GSE115736) and mouse (GSE116177) sorted blood cells; ImmGen ultra-low-input RNA-seq of mouse immune cells (GSE109125).",
+      "links": [
+        {
+          "label": "GSE115736",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115736"
+        },
+        {
+          "label": "GSE116177",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116177"
+        },
+        {
+          "label": "GSE109125",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109125"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas blood cell files and GTEx",
+      "detail": "HPA version 26.0 immune cell tables (HPA, Monaco et al., and Schmiedel et al.) and GTEx version 8 gene median TPM by tissue.",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/about/download"
+        },
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Toyoda et al. 1997, Biochemical Journal. “Distribution of mRNA for human epiregulin, a differentially expressed member of the epidermal growth factor family.”",
+      "url": "https://doi.org/10.1042/bj3260069"
+    },
+    {
+      "n": 2,
+      "text": "Vlaicu et al. 2013, BMC Cancer. “Monocytes/macrophages support mammary tumor invasivity by co-secreting lineage-specific EGFR ligands and a STAT3 activator.”",
+      "url": "https://doi.org/10.1186/1471-2407-13-197"
+    },
+    {
+      "n": 3,
+      "text": "Martin et al. 2017, Journal of Clinical Investigation. “Epiregulin and EGFR interactions are involved in pain processing.”",
+      "url": "https://doi.org/10.1172/jci87406"
+    },
+    {
+      "n": 4,
+      "text": "Verma et al. 2020, Pain. “The dichotomous role of epiregulin in pain.”",
+      "url": "https://doi.org/10.1097/j.pain.0000000000001792"
+    },
+    {
+      "n": 5,
+      "text": "Odell et al. 2022, Science Immunology. “Epiregulin is a dendritic cell–derived EGFR ligand that maintains skin and lung fibrosis.”",
+      "url": "https://doi.org/10.1126/sciimmunol.abq6691"
+    },
+    {
+      "n": 6,
+      "text": "Shirasawa et al. 2004, Proceedings of the National Academy of Sciences. “Dermatitis due to epiregulin deficiency and a critical role of epiregulin in immune-related responses of keratinocyte and macrophage.”",
+      "url": "https://doi.org/10.1073/pnas.0404217101"
+    },
+    {
+      "n": 7,
+      "text": "Toyoda et al. 1995, FEBS Letters. “Molecular cloning of mouse epiregulin, a novel epidermal growth factor-related protein, expressed in the early stage of development.”",
+      "url": "https://doi.org/10.1016/0014-5793(95)01403-9"
+    },
+    {
+      "n": 8,
+      "text": "Choi et al. 2019, Nucleic Acids Research. “Haemopedia RNA-seq: a database of gene expression during haematopoiesis in mice and humans.”",
+      "url": "https://doi.org/10.1093/nar/gky1020"
+    },
+    {
+      "n": 9,
+      "text": "Monaco et al. 2019, Cell Reports. “RNA-Seq Signatures Normalized by mRNA Abundance Allow Absolute Deconvolution of Human Immune Cell Types.”",
+      "url": "https://doi.org/10.1016/j.celrep.2019.01.041"
+    },
+    {
+      "n": 10,
+      "text": "Schmiedel et al. 2018, Cell. “Impact of Genetic Polymorphisms on Human Immune Cell Gene Expression.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.10.022"
+    },
+    {
+      "n": 11,
+      "text": "Uhlen et al. 2019, Science. “A genome-wide transcriptomic analysis of protein-coding genes in human blood cells.”",
+      "url": "https://doi.org/10.1126/science.aax9198"
+    },
+    {
+      "n": 12,
+      "text": "Yoshida et al. 2019, Cell. “The cis-Regulatory Atlas of the Mouse Immune System.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.036"
+    },
+    {
+      "n": 13,
+      "text": "Guilliams et al. 2022, Cell. “Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.12.018"
+    },
+    {
+      "n": 14,
+      "text": "Tabula Sapiens Consortium 2022, Science. “The Tabula Sapiens: A multiple-organ, single-cell transcriptomic atlas of humans.”",
+      "url": "https://doi.org/10.1126/science.abl4896"
+    },
+    {
+      "n": 15,
+      "text": "Yazar et al. 2022, Science. “Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease.”",
+      "url": "https://doi.org/10.1126/science.abf3041"
+    },
+    {
+      "n": 16,
+      "text": "Kock et al. 2025, Cell. “Asian diversity in human immune cells.”",
+      "url": "https://doi.org/10.1016/j.cell.2025.02.017"
+    },
+    {
+      "n": 17,
+      "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”",
+      "url": "https://doi.org/10.1038/s41586-020-2496-1"
+    },
+    {
+      "n": 18,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 19,
+      "text": "van den Brink et al. 2017, Nature Methods. “Single-cell sequencing reveals dissociation-induced gene expression in tissue subpopulations.”",
+      "url": "https://doi.org/10.1038/nmeth.4437"
+    },
+    {
+      "n": 20,
+      "text": "Zhao et al. 2025, iScience. “Distinct immune landscapes between murine and human periodontitis.”",
+      "url": "https://doi.org/10.1016/j.isci.2025.114073"
+    },
+    {
+      "n": 21,
+      "text": "Newton et al. 2025, Blood. “Sclerotic GVHD and scleroderma share dysregulated gene expression that is ameliorated by EREG therapeutic antibody.”",
+      "url": "https://doi.org/10.1182/blood.2025029836"
+    },
+    {
+      "n": 22,
+      "text": "Sloan-Lancaster et al. 2018, Clinical Pharmacology in Drug Development. “Evaluation of the Safety, Pharmacokinetics, Pharmacodynamics, and Efficacy After Single and Multiple Dosings of LY3016859 in Healthy Subjects and Patients With Diabetic Nephropathy.”",
+      "url": "https://doi.org/10.1002/cpdd.436"
+    }
+  ],
+  "sketch": "sketches/monocyte-ereg-handling.svg"
+}

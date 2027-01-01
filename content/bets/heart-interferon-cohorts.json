@@ -1,0 +1,239 @@
+{
+  "slug": "heart-interferon-cohorts",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cardiovascular",
+  "modality": "Biomarkers",
+  "topics": [
+    "Heart failure",
+    "Interferon",
+    "Cohort effects"
+  ],
+  "title": "The interferon signature of failing human hearts may depend on where the hearts were collected",
+  "short": "Heart interferon by region",
+  "card": "Across 22 cohorts, interferon-stimulated genes rise sharply in failing hearts from one US biobank, less in other US cohorts, and not on average in Europe. Biomarkers built there may not transfer.",
+  "significance": "A molecular sign of inflammation in failing human hearts may owe much of its size to where the heart tissue was collected. Genes switched on by interferon, an alarm signal of the innate immune system, are far more active in failing than in donor hearts in the public datasets of the University of Pennsylvania (Penn) heart biobank. These datasets have been used to propose interferon genes as markers of heart failure and interferon-pathway proteins as drug targets. In an exploratory comparison, the difference was smaller in other US cohorts and absent on average in Europe. If so, biomarkers, patient-selection rules, or trials of interferon blockade designed on the Penn data could fail in other populations. They should first be checked across centers and regions, with attention to the control hearts.",
+  "summary": "We propose that the rise of interferon-stimulated genes (ISGs) in failing human heart muscle, which recent studies have used to nominate biomarkers and drug targets, may depend on where the hearts were collected. It is large in datasets from one US biobank, smaller in other US cohorts, and absent on average in European cohorts. Six such studies proposed ISGs or other interferon-pathway genes (among them *IFIT2*, *IFIT3*, *IFI44L*, *HERC6*, *IRF9*, and *STAT1*) as biomarkers or targets while taking all of their bulk heart-tissue data from the University of Pennsylvania (Penn) heart biobank [1][2][3][4][5][6]. A study arguing for selective inhibition of the interferon regulator IRF3 in cardiomyocytes cites the first of them as support, alongside its own mouse work and a small set of hearts from Hamburg [7]. These Penn datasets [8][9][10] are not independent of one another, since two of them share at least 48 hearts. An independent US cohort also reports ISGs raised in failing hearts [11]. As far as we know, no one had directly tested whether the ISG contrast is consistent across independent cohorts.\n\nWe scored the same 12 ISGs, where measured, in 22 public left-ventricle cohorts (1,584 hearts) with one pipeline, comparing end-stage failing hearts with non-failing, mostly unused donor hearts after adjusting each sample for its overall expression level. The three Penn datasets pooled to an effect size (standardized mean difference) of 1.36 (95% CI 1.20 to 1.52), whereas 19 other cohorts pooled to 0.21 (−0.18 to 0.60) with large heterogeneity (I² 76%) (Fig. 1A). The spread among those 19 is wide. The 95% prediction interval for a further non-Penn cohort (−1.40 to 1.81) contains the Penn value, so Penn is high without being an outlier.\n\nThe spread followed geography. Because the regional split comes from these same data, the regional analysis that follows is exploratory. Eight US cohorts from documented sites pooled to 0.63 (0.27 to 0.99) and six European cohorts to −0.61 (−1.41 to 0.19). Three of the European cohorts showed a significant fall. In a meta-regression, region (US against elsewhere) explained 47% of the between-cohort variance (permutation p 0.008), whereas platform, submission year, control type, tissue taken at assist-device implantation, and ischemic fraction explained none of it (Fig. 1B). With region in the model, a term for Penn was not significant (p 0.27), so Penn lies at the high end of a US pattern. Only 2 of 1,000 random 12-gene sets showed a US excess as large as the ISGs (Fig. 1C), and heart-failure marker genes changed in the expected direction in all 22 cohorts, European ones included (Fig. 1D).\n\nAcross 16 cohorts on comparable platforms, the size of a cohort's contrast correlated more closely with the ISG level of its donor hearts (Spearman ρ −0.83) than with that of its failing hearts (ρ 0.34) (Fig. 2A, B). Small control arms could, however, produce part of this asymmetry by chance (p 0.06 to 0.17 against a simulation in which both arms vary equally). For Penn itself the results are mixed: its donor hearts are the most ISG-poor of six RNA-seq cohorts, while its failing hearts are the most ISG-rich of seven cohorts on older Affymetrix arrays (Fig. 2D). Immune and endothelial content explained 6% of the Penn effect and 16% of its gap to other cohorts (Fig. 2C). None of this suggests an error in the Penn data. Region may stand in for donor management and procurement, case mix, ancestry, or tissue processing, any of which could give one biobank a genuinely larger contrast than another. If the claim holds, ISG biomarkers and any ISG-based selection of patients for drugs that block interferon signaling, such as Janus kinase inhibitors, should be validated in European and multicenter cohorts, with control-arm ISG levels reported, before use. Scoring the same genes in the London dilated cardiomyopathy cohort [12] would test the European half of the claim. Its failing hearts came from the Royal Brompton and Harefield tissue bank, and its donor hearts from Hungary, the United States, and Australia.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-part figure: a forest plot of the interferon-gene effect size in 22 heart cohorts grouped by region with pooled estimates, bars of the between-cohort variance explained by six study features, a histogram of the regional difference for random gene sets with the interferon genes far in the tail, and heart-failure marker genes behaving as expected in every region.",
+      "caption": "The interferon-gene contrast between failing and non-failing hearts is large in the Penn biobank, smaller in other US cohorts, and absent on average in European cohorts. (A) Effect size (standardized mean difference, adjusted for each sample's median and interquartile range of expression) of the mean of 12 ISGs, failing vs non-failing left ventricle, with 95% CI; marker area scales with inverse variance. Open circles: cohorts whose collection site is uncertain (two with US depositors, one with no stated site). LVAD: tissue taken at implantation of a left ventricular assist device. Diamonds are random-effects pools: Penn 1.36 (1.20 to 1.52), eight US cohorts with documented sites 0.63 (0.27 to 0.99), six European cohorts −0.61 (−1.41 to 0.19), two Asian cohorts 0.08 (−0.88 to 1.03), and all 19 non-Penn cohorts 0.21 (−0.18 to 0.60), with its 95% prediction interval (dashed, −1.40 to 1.81), which contains the Penn pool. (B) Share of between-cohort variance explained by each study feature in single-moderator meta-regressions (18 to 20 cohorts: the non-Penn cohorts plus the largest Penn dataset, less any cohort lacking that feature): region 47% (Knapp–Hartung p 0.0047), every other feature 0% (smallest p 0.47). (C) The same region model for 1,000 random sets of 12 genes measured in every cohort; the ISG coefficient (1.14) is exceeded by 2 sets, and values beyond the axis are drawn at its edge. (D) Effect sizes of the heart-failure markers *NPPA* or *NPPB* (the larger of the two; filled) and *MYH6* (open) in each cohort, by region; *NPPA* rises in all 22 cohorts and *MYH6* falls in all 21 where it is measured. The regional pools in A and the region analyses in B and C are exploratory, because the split between US and European cohorts comes from these same data.",
+      "after": 3
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-part figure: scatter plots of cohort effect size against the interferon-gene level of donor hearts and of failing hearts, a dot plot of effect sizes before and after adjusting for immune and endothelial content, and bars showing where the Penn excess sits on three platform families.",
+      "caption": "Donor-heart ISG levels track the spread between cohorts, cell composition does not explain it, and the Penn excess sits in different arms on different platforms. (A, B) Cohort effect size against the mean ISG level of the donor arm (A) and the failing arm (B) in 16 cohorts, on a within-sample rank scale centered within each platform family (Affymetrix 3' arrays, Affymetrix Gene ST arrays, count-based RNA-seq) and scaled by the family's pooled within-arm SD; Spearman ρ −0.83 for donor arms and 0.34 for failing arms. (C) Effect size before (open) and after (filled) adding immune and endothelial marker scores to the model, for the three Penn datasets, their pool, the four largest non-Penn cohorts, and the difference between the Penn pool and the 19-cohort pool (1.15 to 0.96). (D) Offset of the Penn donor arm (open) and failing arm (filled) from the random-effects mean of the other cohorts in the same platform family, in SD units: RNA-seq (GSE141910 against 5 cohorts), U133 arrays (GSE5406 against 6), and Gene ST arrays (GSE57338 against 2).",
+      "after": 4
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The three Penn datasets show a large, consistent ISG rise, but they come from one biobank and share hearts.",
+      "body": "The effect size was 1.35 (95% CI 1.13 to 1.58) in the MAGNet RNA-seq dataset GSE141910 (200 failing and 166 donor hearts) [10], 1.42 (1.18 to 1.67) in the MAGNet array dataset GSE57338 (177 and 136) [9], and 1.06 (0.54 to 1.58) in the older Penn array dataset GSE5406 (194 and 16) [8]. Together they pool to 1.36 with no heterogeneity (I² 0%). GSE141910 and GSE57338 share 48 sample identifiers (15% of GSE57338), and 47 of these pairs record the same age and sex, so they are largely the same hearts. MAGNet identifiers carry a C or a P prefix, and the rise held within each prefix (1.01 and 1.64 in GSE141910; 1.34 and 1.39 in GSE57338), so it is consistent within the biobank and across its RNA-seq and array platforms. In GSE141910, adding race, then race, age, and sex, to the model changed the effect from 1.355 to 1.319 and 1.279. The unadjusted effect was 1.91 among White and 1.40 among Black patients. The same three datasets supply 889 of the 1,068 samples in a 2026 preprint that reports innate interferon activation across cardiomyopathies [13].",
+      "limitations": "Whether GSE5406 shares hearts with the other two cannot be told from its records. The Penn pool treats its three datasets as independent although two share hearts, so its interval is too narrow. Without GSE57338, Penn pooled to 1.30 and exceeded the 19 other cohorts by 1.09 (p 2.0 × 10⁻⁶) and the eight documented US cohorts by 0.68 (p 0.0018), and the composition-adjusted gap stayed significant (p 8.8 × 10⁻⁶). What the C and P prefixes mean (for example, two procurement sites) is not documented in GEO.",
+      "data": "GEO GSE141910 (per-sample log2 CPM), GSE57338 (GPL11532), GSE5406 (GPL96), series matrices accessed December 24, 2026",
+      "method": "ISG score: mean log expression of *MX1*, *MX2*, *OAS1*, *OAS2*, *OASL*, *EPSTI1*, *IFI44*, *IFI44L*, *ISG15*, *IFIT1*, *RSAD2*, and *IFIT3* (highest-mean probe per gene on arrays; one or two of the genes are not measured in three older array cohorts, which are scored on the rest). Effect size: t statistic of failing status in an OLS model with each sample's median and interquartile range of expression, times the square root of 1/n1 + 1/n0. Pools are DerSimonian–Laird random effects. Shared hearts were found by matching sample titles across the two series matrices."
+    },
+    {
+      "heading": "Nineteen other cohorts pool to a small, non-significant rise and range from clear elevation to clear reversal.",
+      "body": "The 19 non-Penn cohorts (500 failing and 195 donor or other control hearts) pooled to 0.21 (95% CI −0.18 to 0.60, p 0.30; Hartung–Knapp interval −0.22 to 0.64), with I² 76% and a between-cohort SD of 0.73. The Penn pool exceeded it by 1.15 (p 9.9 × 10⁻⁸). Yet the 95% prediction interval of the non-Penn cohorts (−1.40 to 1.81) contains the Penn pool and each Penn dataset, so Penn is high without being an outlier. Three cohorts showed a significant rise: GSE165303 from the Duke Human Heart Repository [14] (1.13; 101 hearts), GSE1145 (1.39; 90 hearts; US depositor, site not stated), and GSE79962 from Washington University (0.94). Three showed a significant fall: GSE42955 (−1.48) and GSE55296 (−1.21), both from Valencia, and GSE3585 from Munich (−1.45). As a positive control, *NPPA* was higher in failing hearts in all 22 cohorts and *MYH6* lower in all 21 cohorts that measure it, including the six European cohorts, so the European nulls do not come from failed contrasts.",
+      "limitations": "Many non-Penn cohorts are small, with as few as 4 controls, and they mix array generations and RNA-seq units. In the Utah cohort (GSE328059), as in the other cohorts sampled at implantation of a left ventricular assist device (LVAD), we kept only the samples taken at implantation and set aside those taken after support. This cohort gives 0.04.",
+      "data": "GEO GSE116250, GSE165303, GSE46224, GSE79962, GSE1869, GSE76701, GSE52601, GSE328059, GSE48166, GSE1145, GSE21610, GSE29819, GSE42955, GSE55296, GSE3585, GSE71613, GSE135055, GSE9800, GSE133054",
+      "method": "Same score and model in every cohort, on the values deposited in GEO (log-transformed when linear). Only end-stage failing left ventricle (before any LVAD support) and non-failing controls were kept. Prediction interval: pooled mean ± t(k − 2) × the square root of tau² plus the squared standard error."
+    },
+    {
+      "heading": "In an exploratory meta-regression, region explains about half of the between-cohort variance, and Penn lies at the high end of the US cohorts.",
+      "body": "Each study feature was coded from the GEO record or the linked paper. With the 18 non-Penn cohorts of known region plus GSE141910 as the single Penn entry, US against non-US gave a coefficient of 1.14 (SE 0.35; Knapp–Hartung p 0.0047; permutation p 0.008), explaining 47% of the between-cohort variance and leaving I² at 74%. Relative to the US, Europe was −1.34 (p 0.003) and Asia −0.64 (p 0.27). The region term held in the non-Penn cohorts alone (45%; p 0.0097), without the three cohorts of uncertain site (52%; p 0.0054), and when any one cohort was left out (coefficient 1.00 to 1.30; every p at most 0.014). Three centers each supplied two cohorts. Leaving out both Valencia cohorts weakened the term most (coefficient 0.81, 30% of the variance, p 0.041), and permuting region between the 16 centers rather than the cohorts gave p 0.011. Unused donor hearts as controls, LVAD-core tissue, ischemic fraction, RNA-seq, and submission year each explained 0% (smallest p 0.47). A Penn indicator added to the region model, which tests Penn against the spread between US cohorts, was not significant (0.73; p 0.27). Pooled as a block of three datasets, Penn's mean still exceeded that of the eight documented US cohorts by 0.73 (p 0.0003, or 0.006 with small-sample t degrees of freedom), so Penn is at the top of the US range. Random 12-gene sets run through the same model had a median coefficient of 0.03 and a 95th percentile of 0.69.",
+      "limitations": "The US–Europe split comes from these same data, so the test is exploratory. Random gene sets vary less between cohorts than the ISGs (median tau² 0.25 against 0.64), which makes large coefficients rarer among them. Of the 49 random sets that varied as much as the ISGs, 2 reached the ISG coefficient, and 30 of all 1,000 showed a US excess that explained at least as large a share of the variance. Of all 1,000, 10% reached p < 0.05 for the US term, about twice the nominal rate. Region may stand in for donor management, procurement practice, ancestry, or tissue processing, and it identifies no mechanism.",
+      "data": "Per-cohort effect sizes from the first two evidence blocks; study features and their sources (cohort_moderators.tsv)",
+      "method": "Random-effects meta-regression with REML between-cohort variance and Knapp–Hartung tests, one feature at a time; variance explained = 1 − tau²(model) / tau²(intercept only); 5,000 permutations of the region labels. Random sets drew 12 genes from the genes measured in all 22 cohorts."
+    },
+    {
+      "heading": "Across cohorts, the ISG level of the donor hearts correlates with the contrast more closely than that of the failing hearts, though Penn's own excess is split between the two.",
+      "body": "To compare arms across cohorts, each sample's ISGs were scored as within-sample percentile ranks and cohorts were compared only within a platform family. This rank-scale contrast agreed with the main effect size (ρ 0.94). Across 16 cohorts, the effect size correlated with donor-arm ISG level at ρ −0.83 (p 6.3 × 10⁻⁵) and with failing-arm level at 0.34 (p 0.20). In the non-Penn cohorts alone the values were −0.86 and 0.23. Taking arm level and effect size from disjoint halves of each arm kept the donor-arm correlation at −0.71 (−0.87 to −0.50), so it is not only shared sampling noise. Compared with a simulated null in which both arms vary equally between cohorts, the asymmetry was only moderately unusual (p 0.06 to 0.17), because small control arms produce part of it. Donor arms of non-Penn US cohorts were on average 0.54 SD below their family means and European donor arms 0.31 SD above (six cohorts each). Penn's own position differs by platform: among RNA-seq cohorts its donor arm is the lowest of 6 (0.99 SD below the others, z −2.10), whereas among U133 array cohorts its failing arm is the highest of 7 (1.32 SD above, z 1.91).",
+      "limitations": "Control arms are small, and the U133 cohorts mix processing methods. Within Penn the result is mixed, so a low-ISG control arm is at most part of the explanation. This analysis concerns mechanism. The cohort dependence itself rests on the first three evidence blocks.",
+      "data": "Per-sample rank scores in three platform families: Affymetrix 3' arrays (7 cohorts, 9,823 probesets), Gene ST arrays (3 cohorts, 33,297 transcript clusters), and count-based RNA-seq (6 cohorts, 13,675 genes)",
+      "method": "Percentile ranks over the genes measured in every cohort of the family, which on Affymetrix 3' arrays leaves *EPSTI1* and *RSAD2* out of the ISG score; arm means centered on the family mean and divided by the family's pooled within-arm SD. Penn offsets: the Penn arm mean minus the random-effects mean of the other cohorts' arms, with z dividing by the square root of their between-cohort variance plus the squared standard errors of both. Split-sample: 1,000 random half-splits. Simulation null: each cohort's arm levels share a cohort offset (SD 0.5), the failing arm is shifted up by 0.5, and each arm adds its own between-cohort variation with equal SD in both arms (0.25, 0.5, or 1), with the observed arm sizes."
+    },
+    {
+      "heading": "Immune and endothelial content does not explain the Penn rise or its gap to other cohorts.",
+      "body": "Adding immune (eight genes) and endothelial (seven genes) marker scores to the model changed GSE141910 from 1.35 to 1.21, GSE57338 from 1.42 to 1.38, and GSE5406 from 1.06 to 1.15. The Penn pool changed from 1.355 to 1.272 (6%). The difference between the Penn pool and the 19-cohort pool fell from 1.15 to 0.96 (16%) and stayed significant (p 3.5 × 10⁻⁷). Immune marker scores were lower in failing than in control hearts in all 22 cohorts, so composition tends to hide an ISG rise. In the Utah cohort, whose donor hearts carry much more immune signal than its failing hearts, adjustment raised the effect from 0.04 to 0.87. Adjustment shifted some other small non-Penn cohorts by as much, in both directions, but the regional split held on the adjusted effects (US against non-US 1.07, 59% of the variance, p 0.0012).",
+      "limitations": "Marker-gene scores are rough proxies for cell composition in bulk tissue, and no deconvolution against a single-cell reference was run.",
+      "data": "As in the first two evidence blocks",
+      "method": "Immune score: mean of *PTPRC*, *CD14*, *CD68*, *CD163*, *TYROBP*, *FCER1G*, *C1QB*, and *LAPTM5*; endothelial score: mean of *PECAM1*, *VWF*, *CDH5*, *CLDN5*, *EMCN*, *TIE1*, and *ESAM*. Both added to the OLS model; attenuation is 1 minus the ratio of adjusted to base effect."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Several studies outside Penn also find interferon signaling raised in failing hearts.",
+      "body": "An independent cohort of Colorado and Pittsburgh tissue reports raised ISGs [11], a study of IRF3 found raised *IFIT2* in ischemic hearts from Hamburg [7], and a cross-study map of bulk and single-nucleus data placed interferon-α and -γ signaling in a program that separated failing from non-failing hearts across studies [17]. In this analysis too, three non-Penn US cohorts showed a significant rise. The interferon response may therefore be a real feature of heart failure whose size varies, which would reduce the claim from an absence outside Penn to a difference in degree."
+    },
+    {
+      "heading": "The regional pattern is exploratory, drawn from the same data that test it, and the European pool alone is not significant.",
+      "body": "The US–Europe split comes from the same data as the meta-regression, so its p values overstate the evidence. The six European cohorts pool to −0.61 with an interval of −1.41 to 0.19, two of the three significant falls come from one city (without its two cohorts, region explains 30% of the variance), and site coding is uncertain for some cohorts. Penn also lies inside the 95% prediction interval of the other cohorts. The region result is a lead for a new cohort to test, not an established difference."
+    },
+    {
+      "heading": "Small control arms and mixed platforms could create much of the spread between cohorts.",
+      "body": "Many non-Penn cohorts have as few as 4 control hearts and mix array generations with RNA-seq units. With arms this small, chance alone can move a cohort's contrast widely, and the link between contrast and donor-arm ISG level was only moderately unusual against a null in which both arms vary equally (p 0.06 to 0.17). Platform and year explained none of the variance in the meta-regression, but with 19 cohorts that test may lack the power to rule them out."
+    },
+    {
+      "heading": "Region names no mechanism, and a real difference between centers would not make the Penn biomarkers wrong for similar patients.",
+      "body": "Region may stand in for donor management and procurement, case mix, ancestry, or tissue processing, and marker-gene scores are only rough proxies for the immune and endothelial content that was ruled out. If Penn's larger contrast reflects how its donor hearts were managed, ISG markers may still separate failing from donor hearts in comparable US centers. The practical warning applies to transfer across centers and regions, not necessarily to use within them."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Score the London cohort",
+        "plan": "Apply for access to the London cohort of dilated cardiomyopathy left ventricles (Royal Brompton and Harefield tissue bank) and the donor left ventricles sequenced with it, score the same 12 ISGs with the same adjustment and pipeline, and add it to the region meta-regression with the 22 cohorts already scored. Report the ISG level of its donor hearts, by donor site, beside that of its failing hearts.",
+        "outcomes": "An effect size below 0.5 with a 95% CI that includes zero would support the European half of the claim. A Penn-like rise, an effect size of 0.8 or more with the CI above 0.5, would count against regional dependence. An intermediate value would leave the regional pattern open and its size for later cohorts to settle."
+      },
+      {
+        "title": "Collect new cohorts that record donor management",
+        "plan": "Collect left-ventricle tissue from failing and donor hearts at several European and US centers that record donor management, procurement time, ancestry, and tissue processing, sequence them with one protocol, and add them to the region meta-regression. Test whether the donor-management and processing variables take over the variance that region now explains.",
+        "outcomes": "Region that stays significant (p below 0.05) once the new cohorts are added would confirm the regional pattern, and recorded donor or processing variables that absorb it would identify what region stands for. Region that is no longer significant would mean the spread reflects individual cohorts rather than geography, leaving Penn simply at the high end."
+      },
+      {
+        "title": "Test an ISG score across centers",
+        "plan": "In a multicenter study of US and European transplant and assist-device centers, collect failing and donor hearts under a common protocol and test a predefined ISG score for separating failing from donor hearts and for tracking clinical course, center by center. Add single-nucleus profiling of a subset to locate the ISG signal by cell type and by arm.",
+        "outcomes": "A score that separates failing from donor hearts similarly at every center would make ISG biomarkers and patient selection for interferon blockade transferable. A score that varies by center with control-heart ISG levels would require local control references before use, and no consistent separation would leave interferon markers unsuited to selecting patients."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Do the donor hearts drive the variation?",
+      "a": "Donor hearts are not normal hearts: brain death, the drugs given during donor care, and the time to procurement could all shift interferon activity. In an exploratory check, donor arms with higher levels of glucocorticoid-response genes had lower ISG levels (ρ −0.72). Relating donor-heart ISG scores to cause of death and donor treatment, which the biobanks hold under controlled access, would test this."
+    },
+    {
+      "q": "Which published interferon markers carry over outside Penn?",
+      "a": "*IFIT2*, *IFIT3*, *IFI44L*, *HERC6*, *IRF9*, and *STAT1* were proposed from Penn data [1][4][5][6]. Testing each in the non-Penn cohorts, split by region and with the same adjustment, would show which carry over. A marker that rises only where donor hearts are ISG-poor would be a poor guide for choosing patients."
+    },
+    {
+      "q": "Does any cell type carry a consistent interferon rise?",
+      "a": "Bulk tissue cannot say whether cardiomyocytes, endothelial cells, or immune cells carry the signal. Single-nucleus data from failing and donor hearts collected at several centers could show whether one cell type has an ISG rise that is consistent across centers while the bulk contrast is not."
+    }
+  ],
+  "prior_art": "The ISG rise itself is published, from Penn data [1][2][3][4][5][6] and from an independent cohort of Colorado and Pittsburgh tissue. The authors of that cohort study caution that donor physiology can affect control hearts and that immune differences “may reflect both disease biology and tissue-source effects” [11]. A study of IRF3 also reports raised *IFIT2* in a small set of ischemic hearts from Hamburg [7]. A consensus analysis of heart-failure transcriptome studies found that key genes “are often inconsistent between studies” and did not examine interferon genes, although its pathway analysis suggested raised activity of JAK–STAT signaling, the route that interferons use [15]. A 2026 preprint on heart failure with preserved ejection fraction concluded that myocardial inflammatory signals there are sensitive to cohort and control-source effects [16]. A cross-study map of bulk and single-nucleus data placed interferon-α and -γ signaling in a program that separated failing from non-failing hearts consistently across studies [17]. That result, like the Hamburg one, argues against the claim at the pathway level. We add a single-pipeline comparison of 22 cohorts showing that the interferon-gene contrast depends on cohort, follows region (in an exploratory analysis) and the ISG level of the donor hearts, and is not explained by composition. We also note that the interferon biomarker and target studies draw their bulk data from one biobank.",
+  "data": [
+    {
+      "name": "Penn heart biobank datasets (NCBI GEO)",
+      "detail": "GSE141910 (MAGNet RNA-seq, 366 hearts), GSE57338 (MAGNet Gene ST arrays, 313) and GSE5406 (U133A arrays, 210): series matrices and supplementary values.",
+      "links": [
+        {
+          "label": "GSE141910",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141910"
+        },
+        {
+          "label": "GSE57338",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57338"
+        },
+        {
+          "label": "GSE5406",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5406"
+        }
+      ]
+    },
+    {
+      "name": "Nineteen other left-ventricle cohorts (NCBI GEO)",
+      "detail": "End-stage failing vs non-failing left ventricle from US, European, and Asian centers (695 hearts), arrays and RNA-seq, with platform annotations GPL96, GPL570, GPL6244, GPL11532, GPL10558, and GPL887.",
+      "links": [
+        {
+          "label": "GEO",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Chen et al. 2021, International Journal of Molecular Sciences. “Identified three interferon induced proteins as novel biomarkers of human ischemic cardiomyopathy.”",
+      "url": "https://doi.org/10.3390/ijms222313116"
+    },
+    {
+      "n": 2,
+      "text": "Xu et al. 2024, BMC Cardiovascular Disorders. “Construction and evaluation of immune-related diagnostic model in patients with heart failure caused by idiopathic dilated cardiomyopathy.”",
+      "url": "https://doi.org/10.1186/s12872-023-03666-1"
+    },
+    {
+      "n": 3,
+      "text": "Zhuo et al. 2025, Clinical Cardiology. “Heart failure is closely associated with the expression characteristics of type I interferon-related genes.”",
+      "url": "https://doi.org/10.1002/clc.70063"
+    },
+    {
+      "n": 4,
+      "text": "Li et al. 2025, Frontiers in Immunology. “Identification of immune-related biomarkers linked to systemic lupus erythematosus and dilated cardiomyopathy through integrated bioinformatics analysis and multiple machine learning algorithms.”",
+      "url": "https://doi.org/10.3389/fimmu.2025.1606920"
+    },
+    {
+      "n": 5,
+      "text": "Hu et al. 2026, Scientific Reports. “IRF9-dependent transcriptional regulation of SLC40A1 suppresses ferroptosis in dilated cardiomyopathy.”",
+      "url": "https://doi.org/10.1038/s41598-026-50392-7"
+    },
+    {
+      "n": 6,
+      "text": "He et al. 2026, PLOS One. “Dapagliflozin mitigates myocardial inflammation and metabolic stress in heart failure through STAT1 inhibition: evidence from multi-omics analyses and experimental exploration.”",
+      "url": "https://doi.org/10.1371/journal.pone.0343296"
+    },
+    {
+      "n": 7,
+      "text": "Kumari et al. 2026, Nature Communications. “Activation of IRF3 in cardiomyocytes impairs mitochondrial oxidative function through PGC-1α inhibition and drives heart failure.”",
+      "url": "https://doi.org/10.1038/s41467-026-69792-4"
+    },
+    {
+      "n": 8,
+      "text": "Hannenhalli et al. 2006, Circulation. “Transcriptional genomics associates FOX transcription factors with human heart failure.”",
+      "url": "https://doi.org/10.1161/circulationaha.106.632430"
+    },
+    {
+      "n": 9,
+      "text": "Liu et al. 2015, Genomics. “RNA-Seq identifies novel myocardial gene expression signatures of heart failure.”",
+      "url": "https://doi.org/10.1016/j.ygeno.2014.12.002"
+    },
+    {
+      "n": 10,
+      "text": "Flam et al. 2022, Nature Cardiovascular Research. “Integrated landscape of cardiac metabolism in end-stage human nonischemic dilated cardiomyopathy.”",
+      "url": "https://doi.org/10.1038/s44161-022-00117-6"
+    },
+    {
+      "n": 11,
+      "text": "Qu et al. 2026, Current Issues in Molecular Biology. “Immune-inflammatory, autophagy, and JNK remodeling in ischemic and nonischemic human myocardium.”",
+      "url": "https://doi.org/10.3390/cimb48101082"
+    },
+    {
+      "n": 12,
+      "text": "Heinig et al. 2017, Genome Biology. “Natural genetic variation of the cardiac transcriptome in non-diseased donors and patients with dilated cardiomyopathy.”",
+      "url": "https://doi.org/10.1186/s13059-017-1286-z"
+    },
+    {
+      "n": 13,
+      "text": "Adegboyega et al. 2026, bioRxiv (preprint). “Immune transcriptional signatures across human cardiomyopathy subtypes: a multi-cohort integrative computational analysis.”",
+      "url": "https://doi.org/10.64898/2026.03.10.710912"
+    },
+    {
+      "n": 14,
+      "text": "Feng et al. 2022, Circulation. “Rewiring of 3D chromatin topology orchestrates transcriptional reprogramming and the development of human dilated cardiomyopathy.”",
+      "url": "https://doi.org/10.1161/circulationaha.121.055781"
+    },
+    {
+      "n": 15,
+      "text": "Ramirez Flores et al. 2021, Journal of the American Heart Association. “Consensus transcriptional landscape of human end-stage heart failure.”",
+      "url": "https://doi.org/10.1161/jaha.120.019667"
+    },
+    {
+      "n": 16,
+      "text": "Feng et al. 2026, medRxiv (preprint). “Myocardial inflammatory signatures in HFpEF: cross-cohort consistency and Mendelian randomization evidence.”",
+      "url": "https://doi.org/10.64898/2026.12.11.26370211"
+    },
+    {
+      "n": 17,
+      "text": "Lanzer et al. 2025, Nature Communications. “A cross-study transcriptional patient map of heart failure defines conserved multicellular coordination in cardiac remodeling.”",
+      "url": "https://doi.org/10.1038/s41467-025-62219-6"
+    }
+  ],
+  "sketch": "sketches/heart-interferon-cohorts.svg"
+}

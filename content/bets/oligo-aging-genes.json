@@ -1,0 +1,132 @@
+{
+  "slug": "oligo-aging-genes",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Biomarkers",
+  "topics": ["Brain aging", "Oligodendrocytes", "Single-cell RNA", "Cross-species"],
+
+  "title": "Forty-six genes may change with age inside oligodendrocytes in the same direction in mouse and human brain",
+  "short": "Shared oligodendrocyte aging genes",
+  "card": "In the brain's myelin-making oligodendrocytes, 46 genes may shift with age in the same direction in mice and people. They could show whether treatments in old mice reverse changes seen in people.",
+
+  "significance": "A small set of genes may change with age in the same direction inside the myelin-making cells, or oligodendrocytes, of mouse and human brains. We found 46 such genes, 22 falling and 24 rising, and most kept their direction in held-out human donors and two further mouse studies, about as often as other aging genes in each species. This would matter because treatments for white-matter aging are tested in old mice. Age changes in these cells agree poorly between mouse and human data, so a change seen in old mice cannot be assumed to happen in people. Genes that age alike in both species could show whether a treatment reverses changes that people also undergo, although no treatment has yet been shown to move them.",
+
+  "summary": "We propose that 46 genes change with age inside oligodendrocytes in the same direction in mouse and human brain, and that together they could serve as a readout of oligodendrocyte aging that means the same thing in both species. Oligodendrocytes make and maintain myelin, and in aging mice glial aging is faster in white matter than in cortex [1]. Single-cell studies have described age-related genes in mouse oligodendrocytes [2][3] and in human cortex [4], but it has been unclear how many of the mouse changes also occur in people. The largest cross-species comparison of the oligodendrocyte lineage stressed divergence between rodents and primates [5]. We summed counts per animal or donor and per cell type, so that a change in the mix of cell types cannot appear as a change within oligodendrocytes. We then compared age effects in eight young and eight old mice [2] with those in 343 donors aged 20 to 101 years from four single-nucleus cohorts [6][7][8].\n\nGenome-wide, mouse and human age effects in oligodendrocytes barely correlated (Spearman 0.094 over 8,360 one-to-one orthologs), but of the 147 genes significant in both species, 100 changed in the same direction (binomial P = 1.5 × 10⁻⁵; Fig. 1A). Requiring the human change in at least two of the four cohorts left 46 genes, 22 that fall with age and 24 that rise (Fig. 1E). The falling genes include *GAMT*, an enzyme of creatine synthesis (Fig. 1B, C), the oligodendrocyte gap-junction gene *GJC2*, and *CMTM5*. The rising genes include *SPOCK1* (Fig. 1B, C), *PTPRM*, *PIK3R1*, and the senescence marker *CDKN2A*. In data not used to find them, 42 of the 46 kept their direction in six human datasets, and 40 of 45 and 27 of 41 did so in two mouse datasets (Fig. 1D). These rates are close to those of other aging genes in each species. The set reproduces within each species, but agreement between the species has not yet been shown to make a gene a better guide to human aging.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a scatter of mouse against human age effects for 8,360 genes in oligodendrocytes with the 46 shared genes colored; human donor-level expression of GAMT falling and SPOCK1 rising with age; the same genes in young and old mice; bars comparing how often the 46 genes keep their direction in three held-out datasets with the base rate for other genes; and a heat map of each gene's age effect in five datasets.",
+      "caption": "Forty-six genes change with age in the same direction inside mouse and human oligodendrocytes, and keep that direction in held-out data at the rate typical of each species. (A) Age effects (t statistics) in oligodendrocyte pseudobulk for 8,360 one-to-one orthologs: Ximerakis mice, old against young (x), and 343 human donors, per year of age adjusted for sex and cohort (y); Spearman correlation 0.094. Colored points are significant in both species (mouse FDR < 0.1, human FDR < 0.05): 46 genes of the shared set (blue, falling; magenta, rising), other genes with the same sign (lavender), and genes with opposite signs (dark gray); light gray points are all other genes. (B) Donor-level log2 counts per million of *GAMT* and *SPOCK1*, centered within each cohort, against age, with least-squares lines. (C) The same genes in eight young and eight old mice; bars mark means. (D) Share of the set keeping its discovery direction in six held-out human datasets (42 of 46), in the Allen mouse aging data (40 of 45), and in Tabula Muris Senis (TMS; 27 of 41), against the base rate: human-replicated oligodendrocyte genes in held-out donors (83.7%) and Ximerakis oligodendrocyte genes at FDR < 0.1 in each mouse dataset (87.6% and 58.4%). The dashed line marks chance. (E) Age effect of each gene in each dataset (t, or Stouffer z for the held-out human data), clipped at ±4; × marks genes not tested in that dataset (too lowly expressed, or no matching gene in the dataset's gene table). The vertical line separates falling from rising genes.",
+      "after": 2
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "Within oligodendrocytes, most genes that change with age in both mouse and human change in the same direction, although genome-wide agreement is weak.",
+      "body": "In the Ximerakis mouse brain data [2], 1,160 genes changed in oligodendrocytes between eight young and eight old mice at FDR < 0.1, and the complement gene *C4b*, a known age-rising gene in mouse oligodendrocytes, rose (t = 6.78, FDR 0.004). In 343 human donors from two PsychAD cohorts (210 and 88 donors) [6], SEA-AD (21) [7], and a Parkinson's disease study (24 control donors) [8], we modeled age as a continuous variable adjusted for sex and cohort. Across 8,360 one-to-one orthologs, the two sets of age effects correlated at only 0.094, yet 100 of the 147 genes significant in both species agreed in sign (68.0%; binomial P = 1.5 × 10⁻⁵). Of these 100, 46 also reached P < 0.05 in the same direction in at least two of the four human cohorts taken alone (Fig. 1A, E).",
+      "limitations": "The genes were selected from the same data that define them, and the mouse side rests on 16 animals. Most human donors come from prefrontal cortex in the two PsychAD cohorts, so the human discovery is weighted toward cortical oligodendrocytes. SEA-AD has only 3 donors younger than 65 (29 to 50 years), yet it is one of the two passing cohorts for 27 of the 35 genes that pass in exactly two. Refit on its 18 older donors, SEA-AD passes none of the 46, and without SEA-AD 19 of the 46 would pass in two cohorts. The PD atlas, with donors aged 64 to 101, supports 2.",
+      "data": "GEO GSE129788 (Ximerakis et al. 2019); CZ CELLxGENE Discover datasets 37a17b78, 5c97eeeb (PsychAD), 6f7fd0f1 (SEA-AD DLPFC), d3cb449b (Parkinson's disease, control donors); Ensembl 116 orthologs; HGNC",
+      "method": "Counts were summed per animal or donor and cell class (at least 20 cells; human donors 20 years or older, labeled normal). Genes with at least 1 count per million in half of the samples were tested with ordinary least squares on log2(CPM + 1): mouse ~ old, human ~ age + sex + cohort, and each cohort ~ age + sex. FDR is Benjamini-Hochberg within each model."
+    },
+    {
+      "heading": "In six held-out human datasets, 42 of the 46 genes kept their direction, about as often as other genes that replicate across human cohorts.",
+      "body": "None of the six further CELLxGENE datasets (66 donors aged 20 to 94 years) was used to find the set. Combining per-dataset age effects by Stouffer's method, 42 of 46 genes kept their discovery sign (91.3%; one-sided binomial P = 2.6 × 10⁻⁹), and 8 reached |z| > 1.96 on their own. Agreement was highest in white matter (38 of 45) and striatum (38 of 44), followed by hippocampus (34 of 44), cortex from donors aged 52 to 87 years (31 of 44), and cortex from donors aged 20 to 54 years (24 of 43), and weakest in hypothalamus (18 of 45). The same test applied to the 643 testable human-replicated oligodendrocyte genes gave 538 (83.7%), and 114 of 139 (82.0%) among genes with no support in mouse (mouse P > 0.5). In 10,000 draws of 46 human-replicated genes matched on the strength of the human effect, the mean was 39.3 (95% range 35 to 43), and 42 or more occurred with probability 0.17.",
+      "limitations": "The held-out datasets are small (6 to 20 donors each) and differ in region, age range, and disease context, so most genes are not individually significant. The test shows that the human half of the shared direction reproduces, but not that mouse agreement makes a gene more reproducible in people.",
+      "data": "CZ CELLxGENE Discover datasets c05e6940 (white matter), c893ddc3 (striatum), a2c833f7 (hypothalamus), 1a38e762 and cff99df2 (cortex), 74014ef8 (hippocampus)",
+      "method": "Per dataset, donors with at least 20 oligodendrocytes were modeled as log2(CPM + 1) ~ age, with sex added when each sex had at least two donors. Two-sided P values were converted to signed z and combined with weights equal to the square root of the donor count. Human-replicated genes are those with pooled FDR < 0.05 and P < 0.05 in the same direction in at least two discovery cohorts; the matched null samples them within deciles of the absolute discovery t (seed 1)."
+    },
+    {
+      "heading": "In two further mouse datasets, the set kept its direction, at the rate at which mouse aging genes replicate between those datasets.",
+      "body": "In the Allen Institute's mouse aging data [3], restricted to mature-oligodendrocyte clusters and unbiased libraries (53 mice, 21 adult and 32 aged), 40 of the 45 testable genes kept their sign (88.9%; one-sided P = 3.9 × 10⁻⁸), and *C4b* rose strongly (t = 15.37). Restricting to mature clusters means that a shift between newly formed and mature oligodendrocytes cannot explain this result. In Tabula Muris Senis brain Smart-seq2 data [9] (12 mice, 7 aged 3 months and 5 aged 18 months or more), 27 of 41 kept their sign (65.9%; one-sided P = 0.030, two-sided P = 0.060). The base rates differed widely between the two datasets: 957 of 1,093 Ximerakis oligodendrocyte genes at FDR < 0.1 kept their sign in the Allen data (87.6%), but only 549 of 940 did in Tabula Muris Senis (58.4%). The genome-wide correlation of age effects with the Ximerakis data was 0.472 for the Allen data and 0.073 for Tabula Muris Senis (Fig. 1D).",
+      "limitations": "Neither mouse test separates the shared set from other mouse aging genes: 40 of 45 and 27 of 41 are close to the base rates. In Tabula Muris Senis the 3-month mice come from the original Tabula Muris collection and were profiled separately from the older mice [9]. The older mice's oligodendrocytes also come from a different cell-sorting gate and a different mix of brain regions, so age is partly confounded with collection, sorting, and region.",
+      "data": "Allen Brain Cell Atlas, Zeng-Aging-Mouse-10Xv3 release 20241130 (raw counts); CZ CELLxGENE Discover dataset 98e5ea9f (Tabula Muris Senis, Smart-seq2); CELLxGENE Census 2025-11-08 mouse gene table",
+      "method": "Allen: mature-oligodendrocyte (MOL) clusters from unbiased libraries, summed per mouse, log2(CPM + 1) ~ aged + sex. Tabula Muris Senis: oligodendrocytes per mouse at 3, 18, or 20 months, ~ old + sex. Genes were matched by mouse symbol; P values are binomial against 0.5, and the base-rate comparisons use the same sign test on all Ximerakis genes at FDR < 0.1."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Every held-out test matched the base rate of its species, so cross-species agreement has not been shown to add anything",
+      "body": "Human genes that replicate across the discovery cohorts kept their direction in held-out donors 83.7% of the time, and 82.0% of the time when mice showed no change at all. The set's 42 of 46 is within the range of matched draws (P = 0.17). In mice, 40 of 45 and 27 of 41 match the 87.6% and 58.4% rates of other Ximerakis aging genes. The set is therefore reproducible in each species, but nothing yet shows that genes chosen for agreeing between species are better human readouts than genes chosen in human data alone."
+    },
+    {
+      "heading": "No treatment has been shown to move these genes, and using aging signatures as treatment readouts is an established idea",
+      "body": "A mouse oligodendrocyte aging clock already predicts human donor age (R = 0.75) and showed a small, nonsignificant rejuvenating trend with exercise in mice [10]. Calorie restriction attenuates aging signatures in oligodendrocytes of monkey white matter [11], and multi-species aging signatures have been proposed as readouts of interventions [12]. We add a named, within-cell gene set with tests in both species. Whether remyelinating or rejuvenating treatments move it in the expected direction is unknown."
+    },
+    {
+      "heading": "Some members behave differently in other species, regions, or cell states",
+      "body": "*YEATS2* falls in both species studied here but rises with age in most glial cell types of the macaque brain [13]. Agreement in hypothalamus was 18 of 45, and the largest cross-species study of the lineage stressed differences between rodent and primate aging [5]. Outside the Allen test, which used mature oligodendrocytes only, shifts between oligodendrocyte subtypes, or transcripts carried over from other cell types into oligodendrocyte nuclei, could produce part of a within-class change."
+    },
+    {
+      "heading": "The discovery is small on the mouse side and partly known for single genes",
+      "body": "The mouse discovery rests on eight young and eight old mice, and the mouse threshold (FDR < 0.1) admits many false positives on its own. The human requirement of replication in two cohorts does most of the filtering, and for 27 genes it depends on the 3 youngest SEA-AD donors. Some members were known: *CDKN2A* rises with age in human oligodendrocytes [14] and in oligodendrocytes converted from older donors' fibroblasts [15], and *Gamt* falls with age in mouse brain [16]."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Score the set in existing intervention data",
+        "plan": "Score the 46 genes, as a signed average, in public single-cell data from old mice given exercise, heterochronic parabiosis, or other rejuvenating treatments [10][17], and from calorie-restricted monkeys [11], comparing treated with untreated old animals within oligodendrocytes.",
+        "outcomes": "A score shifted toward the young state by treatments known to rejuvenate oligodendrocytes would make the set worth building into studies. Shifts in only some genes would point to a smaller core. No shift where a broader aging clock does shift would argue that the set captures aging changes that these treatments do not touch."
+      },
+      {
+        "title": "Test a remyelinating drug in old mice",
+        "plan": "Treat old mice with a remyelinating drug such as clemastine, profile white-matter oligodendrocytes by single-nucleus RNA-seq against young and untreated old mice, and measure myelin repair after a demyelinating lesion in the same design.",
+        "outcomes": "Movement of the set toward the young state that tracks the amount of repair would support its use as a readout. Movement without better repair would make it a marker of exposure, and repair without movement would show it misses the processes that matter for myelin."
+      },
+      {
+        "title": "Anchor the set in human white matter",
+        "plan": "Measure the set in white matter from human donors across adult ages, with post-mortem MRI or histological measures of myelin from the same blocks, and in human stem-cell-derived oligodendrocytes exposed to treatments that worked in mice.",
+        "outcomes": "Scores that follow both age and myelin measures in human tissue, and respond to the same treatments in human cells, would make the set a readout that carries over between species. A score that follows age but not myelin would limit it to a clock."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Does the set hold in white matter, where most oligodendrocytes live?",
+      "a": "The human discovery came mostly from cortex, but the one held-out white-matter dataset [18], from brain, cerebellum, and spinal cord, gave 38 of 45 genes, close to the best of the six (38 of 44 in striatum). Glial aging in mouse brain is also fastest in white matter [1], so a readout aimed at white-matter repair would be best calibrated there, ideally with more donors."
+    },
+    {
+      "q": "Why is the genome-wide correlation between mouse and human so low?",
+      "a": "Part of the answer is study design rather than species. Two other mouse datasets correlated with the Ximerakis data at 0.472 (Allen) and 0.073 (Tabula Muris Senis), and the three differ in platform, ages, regions, and how cells were sorted. A genome-wide correlation near 0.094 between mouse and human therefore says little about how much of oligodendrocyte aging is shared. Testing named genes in held-out data, as here, is more informative."
+    }
+  ],
+
+  "prior_art": "The closest work is a cross-species preprint on the oligodendrocyte lineage, which reports conserved age-upregulated genes in oligodendrocytes linked to intracellular transport, names none of these 46 genes, and stresses divergence between rodents and primates [5]. Mouse oligodendrocyte aging has been described in several studies [1][2][3], and the PsychAD lifespan analysis describes human oligodendrocyte aging in donors that overlap our discovery cohorts, without a mouse comparison [4]. Using cell-type aging signatures as intervention readouts is established: a mouse oligodendrocyte clock transfers to human donors and detects a small rejuvenating trend with exercise [10], and calorie restriction attenuates oligodendrocyte aging signatures in monkeys [11]. Single members were known (*CDKN2A* in human oligodendrocytes [14][15]; *Gamt* in mouse brain [16]). We add the named 46-gene set that changes in the same direction within oligodendrocytes of both species, tested in held-out human donors and two further mouse datasets and compared with base rates.",
+
+  "data": [
+    {"name": "Ximerakis et al. 2019 mouse brain data (GEO GSE129788)", "detail": "Per-cell normalized values for 16 mice (8 young, 8 old), converted back to counts with the published UMI totals and summed per mouse and cell type.", "links": [{"label": "GSE129788", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129788"}]},
+    {"name": "CZ CELLxGENE Discover, human brain single-nucleus datasets", "detail": "Raw counts of four discovery cohorts (PsychAD MSSM and HBCC, SEA-AD DLPFC, Parkinson's disease controls; 343 donors) and six held-out datasets (66 donors), summed per donor and cell class.", "links": [{"label": "cellxgene.cziscience.com", "url": "https://cellxgene.cziscience.com/"}]},
+    {"name": "Allen Brain Cell Atlas, Zeng-Aging-Mouse-10Xv3", "detail": "Release 20241130 raw counts and cell metadata; mature oligodendrocytes from unbiased libraries of 53 mice.", "links": [{"label": "portal.brain-map.org", "url": "https://portal.brain-map.org/atlases-and-data/bkp/abc-atlas"}]},
+    {"name": "Tabula Muris Senis, brain Smart-seq2 (CELLxGENE)", "detail": "Oligodendrocytes of 12 mice aged 3, 18, or 20 months.", "links": [{"label": "tabula-muris-senis", "url": "https://tabula-muris-senis.sf.czbiohub.org/"}]},
+    {"name": "Ensembl 116 and HGNC", "detail": "One-to-one human-mouse orthologs (BioMart) and human gene symbols.", "links": [{"label": "ensembl.org", "url": "https://www.ensembl.org/"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Hahn et al. 2023, Cell. “Atlas of the aging mouse brain reveals white matter as vulnerable foci.”", "url": "https://doi.org/10.1016/j.cell.2023.07.027"},
+    {"n": 2, "text": "Ximerakis et al. 2019, Nature Neuroscience. “Single-cell transcriptomic profiling of the aging mouse brain.”", "url": "https://doi.org/10.1038/s41593-019-0491-3"},
+    {"n": 3, "text": "Jin et al. 2025, Nature. “Brain-wide cell-type-specific transcriptomic signatures of healthy ageing in mice.”", "url": "https://doi.org/10.1038/s41586-024-08350-8"},
+    {"n": 4, "text": "Yang et al. 2026, Nature. “Lifespan single-cell transcriptomic atlas of the human prefrontal cortex.”", "url": "https://doi.org/10.1038/s41586-026-10271-7"},
+    {"n": 5, "text": "Luo et al. 2025, Research Square (preprint). “Single-cell transcriptomic insights into conserved and divergent oligodendrocyte lineage programs across species.”", "url": "https://doi.org/10.21203/rs.3.rs-7827530/v1"},
+    {"n": 6, "text": "Lee et al. 2024, medRxiv (preprint). “Single-cell atlas of transcriptomic vulnerability across multiple neurodegenerative and neuropsychiatric diseases.”", "url": "https://doi.org/10.1101/2024.10.31.24316513"},
+    {"n": 7, "text": "Gabitto et al. 2024, Nature Neuroscience. “Integrated multimodal cell atlas of Alzheimer’s disease.”", "url": "https://doi.org/10.1038/s41593-024-01774-5"},
+    {"n": 8, "text": "Prashant N. M. et al. 2024, Scientific Data. “A multi-region single nucleus transcriptomic atlas of Parkinson’s disease.”", "url": "https://doi.org/10.1038/s41597-024-04117-y"},
+    {"n": 9, "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”", "url": "https://doi.org/10.1038/s41586-020-2496-1"},
+    {"n": 10, "text": "Buckley et al. 2023, Nature Aging. “Cell-type-specific aging clocks to quantify aging and rejuvenation in neurogenic regions of the brain.”", "url": "https://doi.org/10.1038/s43587-022-00335-4"},
+    {"n": 11, "text": "Vitantonio et al. 2026, Aging Cell. “Calorie restriction attenuates transcriptional aging signatures in white matter oligodendrocytes and immune cells of the monkey brain.”", "url": "https://doi.org/10.1111/acel.70298"},
+    {"n": 12, "text": "Tyshkovskiy et al. 2026, Nature. “Universal transcriptomic hallmarks of mammalian ageing and mortality.”", "url": "https://doi.org/10.1038/s41586-026-10542-3"},
+    {"n": 13, "text": "Yang et al. 2026, Cell. “Single-cell, multi-region profiling of the macaque brain across the lifespan.”", "url": "https://doi.org/10.1016/j.cell.2026.09.014"},
+    {"n": 14, "text": "Sloan et al. 2026, Cell Genomics. “Uncovering the signatures of aging and senescence in the human dorsolateral prefrontal cortex.”", "url": "https://doi.org/10.1016/j.xgen.2025.101127"},
+    {"n": 15, "text": "Windener et al. 2024, Acta Neuropathologica. “Physiological aging and inflammation-induced cellular senescence may contribute to oligodendroglial dysfunction in MS.”", "url": "https://doi.org/10.1007/s00401-024-02733-x"},
+    {"n": 16, "text": "Sun et al. 2025, Nature. “Spatial transcriptomic clocks reveal cell proximity effects in brain ageing.”", "url": "https://doi.org/10.1038/s41586-024-08334-8"},
+    {"n": 17, "text": "Ximerakis et al. 2023, Nature Aging. “Heterochronic parabiosis reprograms the mouse brain transcriptome by shifting aging signatures in multiple cell types.”", "url": "https://doi.org/10.1038/s43587-023-00373-6"},
+    {"n": 18, "text": "Seeker et al. 2023, Acta Neuropathologica Communications. “Brain matters: unveiling the distinct contributions of region, age, and sex to glia diversity and CNS function.”", "url": "https://doi.org/10.1186/s40478-023-01568-z"}
+  ],
+
+  "sketch": "sketches/oligo-aging-genes.svg"
+}

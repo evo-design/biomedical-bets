@@ -1,0 +1,260 @@
+{
+  "slug": "factor-ix-malmo",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Hematology",
+  "modality": "Data quality",
+  "topics": [
+    "Human genetics",
+    "Plasma proteomics",
+    "Venous thromboembolism"
+  ],
+  "title": "Olink’s factor IX rise at the Malmö allele may be an artifact that inverts drug-target genetics for thrombosis",
+  "short": "Factor IX assay artifact",
+  "card": "The Malmö variant in factor IX raises the protein as read by Olink antibodies, barely by other assays, yet lowers clotting activity and thrombosis risk. Olink-based drug-target genetics may therefore point backward.",
+  "significance": "Genetic evidence on factor IX, a clotting protein and anticoagulant target, may point the wrong way when it rests on a widely used antibody-based protein assay. Carriers of the Malmö allele, a common variant of the factor IX gene, have more factor IX by the Olink assay, yet slightly lower factor IX clotting activity and fewer venous clots, and other assays see little or no rise in the protein. Taken at face value, the Olink signal implies more factor IX protects against thrombosis, so drugs that block it would raise clot risk. The variant was first found because it changes how an antibody binds, which suggests the Olink rise may be an artifact. Genetic studies of factor IX should then set this variant aside or measure the protein another way.",
+  "summary": "We propose that the rise in factor IX reported by the Olink assay for the Malmö variant of the factor IX gene (*F9*) may be an artifact of antibody binding, and that the rise reverses the conclusions that genetic studies built on that assay draw about blocking factor IX. Drug-target Mendelian randomization treats inherited differences in a protein’s blood level as natural experiments and infers a drug’s likely effect from variants near the gene that encodes its target [1]. The UK Biobank Pharma Proteomics Project measured thousands of plasma proteins with Olink antibody pairs [2], and in its 33,742 participants of European ancestry the strongest signal for factor IX is rs6048, the Malmö polymorphism, which puts alanine in place of threonine at residue 148 of the mature protein. Each G (alanine) allele raises measured factor IX by 0.354 standard deviations (SD; P < 10⁻³⁰⁰). The same allele lowers the risk of venous thromboembolism (VTE), with an odds ratio of 0.936 per allele in FinnGen R12 (26,333 cases; P = 1.0 × 10⁻¹⁴) [3] and 0.928 to 0.938 in published meta-analyses [4][5]. Higher factor IX levels and activity go with more venous thrombosis [6][7]. Taken at face value, the Olink signal implies the opposite, that more factor IX protects. The variant itself was discovered with monoclonal antibodies that tell threonine from alanine at residue 148 [8].\n\nMeasurements that do not rely on Olink antibodies show no comparable rise (Fig. 1B). Eldjarn and colleagues measured Icelanders on Olink and on SomaScan, an assay that uses modified-DNA aptamers [9]. In their tables the G allele raises Olink factor IX by 0.300 SD in Iceland, as in the UK, but SomaScan factor IX by only 0.031 SD (95% CI 0.016 to 0.047), about a tenth as much. The aptamer does recognize factor IX: it detects the second factor IX signal near the gene at P = 10⁻⁵¹. For the 7 other variants that act on factor IX from elsewhere in the genome and were measured on both platforms, the two assays agree in sign and to within 0.062 SD (Fig. 1C). In FinnGen the G allele raises Olink factor IX by 0.285 SD and two SomaScan aptamers by 0.004 and 0.055. An enzyme-linked immunosorbent assay (ELISA) in control men from two case-control studies found no difference in factor IX antigen between Malmö genotypes, with 90% power to detect 0.18 SD [10]. Clotting activity, the property that matters for thrombosis, falls slightly. In 5,341 participants of the NEO study, each G allele lowered factor IX activity by 0.053 SD (95% CI 0.010 to 0.096) [11]. The Olink rise, by contrast, recurs in all 5 Olink cohorts with data, at 0.285 to 0.447 SD, including African American participants [12].\n\nFor drug-target genetics the consequence is a change of sign. With Olink factor IX as the exposure and FinnGen VTE as the outcome, rs6048 gives an odds ratio of 0.83 per SD of factor IX (95% CI 0.79 to 0.87), and the two factor IX signals together give 0.85. Read this way, more factor IX would protect and a factor IX inhibitor would raise thrombosis risk. The protective sign rests entirely on rs6048. The second signal, which SomaScan also detects, gives 1.70 (1.23 to 2.36) once rs6048 is conditioned out, or 1.41 and 1.52 with other reference panels for linkage. A weak instrument built from clotting activity gives 3.48 (1.21 to 10.1), in line with a genetic study of factor IX activity that found it harmful for VTE [7] (Fig. 1E). In FinnGen, the Olink signal and the VTE signal share a causal variant with posterior probability 0.998, compared with 0.022 and 0.044 for the two SomaScan aptamers (Fig. 1D, Fig. 2A).\n\nThe Olink rs6048 signal has been linked to VTE once before, with the opposite reading: Cai and colleagues wrote that the variant “was associated with lower factor IX protein levels” [12]. Their supplementary table appears to list betas for the reference allele, because its signs run opposite to the UK Biobank’s for all 29 strong signals of other proteins that could be matched. Read that way, their data agree with the other Olink cohorts (Fig. 2D), and a difference in allele convention between table and text is the simplest explanation. The artifact reading itself is inferred, since no mass-spectrometry protein data for the X chromosome were available to measure factor IX without an affinity reagent. If alanine 148 instead raised antigen without raising activity, the sign problem for drug-target genetics would remain. If the artifact reading holds, genetic studies of factor IX should drop rs6048 from Olink instruments or take factor IX from another assay. The reading can be tested directly by measuring factor IX with threonine or alanine at residue 148, at equal clotting activity, on the Olink assay.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Schematic of factor IX with the Malmö residue and four readouts, a forest plot of the G allele’s effect on factor IX by assay and cohort, a scatter of Olink against SomaScan effects for factor IX protein signals, bars of colocalization probability with thrombosis, and a forest plot of Mendelian randomization odds ratios.",
+      "caption": "The Malmö G allele raises factor IX only as read by Olink antibodies, and Mendelian randomization built on that reading calls factor IX protective. (A) Factor IX domains (Gla, two EGF domains, activation peptide AP, protease) with the Thr148Ala change of rs6048, and the direction of the G allele’s effect on each readout. (B) Factor IX per G allele, in SD units with 95% CIs, by assay and cohort: Olink in the UK Biobank Pharma Proteomics Project (33,742 people of European ancestry), FinnGen (619), Iceland (1,514), and the Framingham (546, non-Hispanic White) and Women’s Health Initiative (985, African American) cohorts of Cai et al., whose table betas were re-expressed for the G allele; SomaScan aptamer 5307-12 in Iceland and aptamers 5307-12 and 4876-32 in FinnGen (828); and clotting activity in the NEO study (5,341), converted with the study’s SD of 19.07%. (C) Effect of the same allele on Olink factor IX (UK) and SomaScan factor IX (Iceland) for every factor IX protein signal that Eldjarn et al. measured on both platforms; dashed line, equality. The 9 gray points are 7 variants elsewhere in the genome, some measured with both aptamers. (D) Posterior probability that FinnGen factor IX protein signals and FinnGen VTE (filled) or pulmonary embolism (PE, open) share a causal variant, from approximate Bayes factors over 3,144 (Olink) or 3,334 (SomaScan) variants. (E) VTE odds ratio per SD higher Olink factor IX (UK Biobank exposure, FinnGen R12 outcome; 95% CIs): rs6048 alone (Wald ratio), both factor IX signals (generalized inverse-variance weighting), and the second signal (rs12008759) conditioned on rs6048 with linkage disequilibrium (LD) from 1000 Genomes women in three pairs of exposure and outcome panels (GBR, British; FIN, Finnish; EUR, all European; CEU, Utah residents of northern and western European ancestry); the last row uses NEO clotting activity as the exposure (weak instrument, F = 5.8).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Regional association plots in the factor IX gene region for Olink factor IX, SomaScan factor IX, and venous thromboembolism in FinnGen, a forest plot of thrombosis odds ratios for the G allele, bars of conditional z statistics for the two factor IX signals, and a scatter showing that a published table’s betas run opposite to UK Biobank betas.",
+      "caption": "In FinnGen, the Olink and thrombosis signals peak on the Malmö haplotype, where SomaScan shows no signal, and a published Olink table appears to list betas for the reference allele. (A) −log10 P in FinnGen across the F9 region (GRCh38) for Olink factor IX (619 people), SomaScan aptamer 5307-12 (828), and VTE (R12; 26,333 cases), variants with allele frequency of at least 1%; dashed lines mark rs6048 (magenta) and rs12008759 (blue). (B) VTE and PE odds ratio per G allele in FinnGen and in published meta-analyses in the GWAS Catalog (Klarin et al. 2019, GCST009097; Thibord et al. 2022, GCST90244158, GCST90797304, and GCST90797305, labeled a to c in that order, which partly overlap one another and FinnGen), with 95% CIs. (C) Exploratory: z of each variant conditioned on the other (FinnGen; linkage r = 0.765 from 1000 Genomes Finnish women); dashed lines, ±1.96. (D) Beta in the published table of Cai et al. (non-Hispanic White participants) against the UK Biobank beta for the alternative allele, for 29 strong common protein signals led by the same variant in both; all fall on opposite signs, and rs6048 (magenta) follows the same pattern.",
+      "after": 4
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Five Olink cohorts agree that each Malmö G allele raises measured factor IX, by 0.285 to 0.447 SD.",
+      "body": "In the UK Biobank Pharma Proteomics Project [2], as fine-mapped by Open Targets, rs6048 leads the strongest factor IX credible set (posterior inclusion probability 0.935) with a marginal effect of 0.354 SD per G allele (standard error, SE, 0.0067; 33,742 people), or 0.28 to 0.29 when conditioned on the second signal (rs12008759) with linkage from 1000 Genomes. In FinnGen’s Olink data the effect is 0.285 (95% CI 0.188 to 0.382; 619 people; P = 1.5 × 10⁻⁸), and among 1,514 Icelanders measured on Olink it is 0.300 (P = 3.3 × 10⁻¹⁷) [9]. Cai and colleagues measured two US cohorts on Olink [12]. Read for the G allele, their table gives 0.447 in 546 non-Hispanic White participants (P = 9.6 × 10⁻¹⁸) and 0.305 in 985 African American participants (P = 2.1 × 10⁻⁶) (Fig. 1B).",
+      "limitations": "The Iceland Olink sample is small, and the UK and FinnGen estimates come from public summary statistics. Agreement among Olink cohorts shows that the signal is reproducible but cannot tell a change in abundance from a change in antibody binding.",
+      "data": "UK Biobank Pharma Proteomics Project via Open Targets Platform 26.12; FinnGen R10 protein QTLs (Olink); Eldjarn et al. 2023 Supplementary Table 25; Cai et al. 2025 Table S2",
+      "method": "Effects were aligned to the G allele by allele strings (FinnGen and Open Targets give the alternative allele, G; Eldjarn et al. the minor allele, G). Cai et al. betas were sign-flipped according to the coding check in the last evidence item. Where a table gives only an effect and P, the SE is the effect divided by the normal quantile of P. The conditional UK Biobank effect solves the joint model of the two reported marginal effects given their linkage (r in British, all European, or CEU women)."
+    },
+    {
+      "heading": "Aptamer, ELISA, and clotting assays show no comparable rise, although the aptamer demonstrably binds factor IX.",
+      "body": "In Iceland the G allele raises SomaScan factor IX (aptamer 5307-12) by 0.031 SD (95% CI 0.016 to 0.047; P = 8.7 × 10⁻⁵), 0.104 times its Olink effect in the same population [9]. The aptamer is specific for factor IX by the usual test: its cis signal leads at rs440051 (0.14 SD, P = 10⁻⁵¹), in a block of linked variants that contains rs12008759, the second factor IX signal in the UK Biobank. The second aptamer (4876-32) detects the same block (P = 1.6 × 10⁻¹⁷), and rs6048 lies in neither aptamer’s cis block. Factor IX signals from elsewhere in the genome agree across platforms, for example *GCKR* rs1260326 (0.107 on Olink, 0.10 and 0.11 on SomaScan) and *MLXIPL* rs13234378 (−0.089 and −0.10), and the two factor IX assays correlate in the same people (Spearman 0.47 and 0.48) (Fig. 1C). In FinnGen, SomaScan gives 0.055 (95% CI −0.034 to 0.143) and 0.004 (−0.085 to 0.092). By ELISA, factor IX antigen did not differ between Malmö genotypes in control men, with 90% power for 0.18 SD [10]. In the NEO study, each G allele lowered factor IX clotting activity by 1.01% of normal (95% CI 0.19% to 1.83%; P = 0.016) [11].",
+      "limitations": "The Iceland SomaScan effect is small but not zero, and could reflect linkage with the second signal or a slight true rise. The mass-spectrometry protein QTL data we could find cover only autosomes, so a reagent-free measure of factor IX abundance by genotype is missing. The NEO cohort may overlap the factor IX activity study [7], and its activity effect is small.",
+      "data": "Eldjarn et al. 2023 Supplementary Tables 6, 19, 30, and 31; FinnGen R10 protein QTLs (SomaScan); NEO study Table S3 (adjusted model); Bezemer et al. 2009",
+      "method": "Iceland rows were read from the published tables, and the cis P values of the two aptamers are the study’s marginal values adjusted for covariates; FinnGen rows from the public summary statistics at chrX:139,551,121 A>G. NEO activity effects (per G allele, % of normal) were divided by the study’s activity SD of 19.07% and their P values derived from the reported 95% CIs."
+    },
+    {
+      "heading": "The G allele lowers VTE in FinnGen and in published meta-analyses, and the Olink signal shares its variant with VTE.",
+      "body": "In FinnGen R12 [3], the G allele had a VTE odds ratio of 0.936 (95% CI 0.921 to 0.952; 26,333 cases and 474,015 controls; P = 1.0 × 10⁻¹⁴) and a pulmonary embolism odds ratio of 0.927 (12,762 cases; P = 1.9 × 10⁻¹⁰). Published meta-analyses that fine-mapped rs6048 as their lead gave log odds ratios of −0.064 to −0.075, with up to 81,669 cases and P as low as 2 × 10⁻⁴⁶ [4][5] (Fig. 2B), and an earlier study in men gave an odds ratio of 0.80 for deep vein thrombosis [10]. Over 3,144 variants in the region, FinnGen Olink factor IX and FinnGen VTE share a causal variant with posterior probability 0.998 (pulmonary embolism, 0.955), whereas for the SomaScan aptamers the probability is 0.022 and 0.044 and the data favor a VTE signal alone (0.76 and 0.73) (Fig. 1D, Fig. 2A).",
+      "limitations": "The meta-analyses overlap one another and FinnGen. The VTE signal lies in a block of linked variants that includes rs6048, so colocalization cannot say which of them is causal, and the FinnGen protein and disease samples overlap.",
+      "data": "FinnGen R12 public summary statistics (I9_VTE, I9_PULMEMB) and R10 protein QTLs; GWAS credible sets in Open Targets Platform 26.12",
+      "method": "Colocalization used Wakefield approximate Bayes factors (prior SD 0.15 for protein, 0.2 for log odds) with default priors (1 × 10⁻⁴ per trait, 1 × 10⁻⁵ shared) over variants matched on position and alleles in chrX 139.05 to 140.05 Mb. Published effects are the credible-set rows of Open Targets for rs6048."
+    },
+    {
+      "heading": "Mendelian randomization with Olink factor IX calls more factor IX protective, and the sign depends wholly on rs6048.",
+      "body": "With UK Biobank Olink factor IX as the exposure and FinnGen VTE as the outcome, rs6048 gives an odds ratio of 0.83 per SD (95% CI 0.79 to 0.87; P = 1.9 × 10⁻¹⁴), and rs6048 and rs12008759 together give 0.85 (0.81 to 0.89). The second signal alone gives 0.90 only because it shares haplotypes with rs6048 (r = 0.724 in 1000 Genomes European women, 0.765 in Finnish women). Conditioned on rs6048, it gives 1.70 (1.23 to 2.36) with British linkage for the exposure and Finnish for the outcome, 1.41 (1.10 to 1.82) with European linkage for both, and 1.52 (1.19 to 1.96) with linkage from Utah residents of European ancestry (CEU) and Finnish women (Fig. 1E). In an exploratory analysis, the same conditioning in FinnGen places the Olink signal at rs6048 (z = 3.71, against −0.02 for rs12008759) and the SomaScan signals at rs12008759 (z = 2.92 and 2.58), where conditioned rs6048 points down (−2.18 and −1.19) (Fig. 2C). Clotting activity as the exposure gives 3.48 (1.21 to 10.1) per SD.",
+      "limitations": "Two-variant conditioning from summary statistics with 45 to 263 reference women is approximate. The activity instrument is weak (F = 5.8) and rests on one cohort, and the conditional protein analysis is exploratory.",
+      "data": "UK Biobank Pharma Proteomics Project via Open Targets 26.12; FinnGen R12 I9_VTE and R10 protein QTLs; 1000 Genomes phase 3 genotypes via Ensembl REST; NEO study Table S3",
+      "method": "Wald ratios use second-order delta-method SEs; the two-variant estimate is generalized inverse-variance weighting with the linkage matrix. Conditional z statistics from summary data are (z₁ − r z₂) / √(1 − r²), with r the haplotype correlation of rs6048 G and rs12008759 A in phased 1000 Genomes women."
+    },
+    {
+      "heading": "A published Olink table that seems to show the opposite direction appears to list its betas for the reference allele.",
+      "body": "Cai and colleagues wrote that rs6048 “was associated with lower factor IX protein levels” and that “lower factor IX levels likely play a role in reducing thrombotic tendency” [12]. Their Table S2 (PMC Open Access version 1) lists the variant as chrX:139551121_A,G with betas of −0.447 (non-Hispanic White) and −0.305 (African American) and does not name the effect allele. For 29 strong common protein signals in the same table (P < 10⁻²⁰ in non-Hispanic White participants, allele frequency 5% to 95%) whose variant also leads the UK Biobank signal for the same protein, the table’s sign is opposite to the UK Biobank alternative-allele beta in all 29 (Fig. 2D). The betas therefore appear to refer to the first-listed allele, A for rs6048. Read this way, the table shows the G allele raising Olink factor IX, as in the other cohorts and opposite to the direction stated in the text. A difference in allele convention between the table and the text is the simplest explanation. The text’s conclusion that lower factor IX goes with less thrombosis agrees with the clotting-activity data, but the Olink measurements in the table, read this way, pair more measured factor IX with less thrombosis.",
+      "limitations": "The convention is inferred from other proteins because the table does not state it. The table was read as deposited in PMC; a later correction would supersede this check.",
+      "data": "Cai et al. 2025, Genome Biology, Additional file 1, Table S2 (PMC12243311, version 1); UK Biobank Pharma Proteomics Project credible-set leads in Open Targets 26.12",
+      "method": "Candidates were the 80 strongest common autosomal cis rows of Table S2 (one per protein); 29 had the same variant as the UK Biobank lead for the same protein, matched on chromosome, position, and both alleles. Signs were compared directly."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The artifact is inferred, because every assay that disagrees with Olink also relies on an affinity reagent.",
+      "body": "The aptamer and the ELISA have binding sites of their own, and either could see the two forms of factor IX differently. SomaScan shows a small rise that is not zero (0.031 SD, P = 8.7 × 10⁻⁵), which could be a slight true increase. The mass-spectrometry data we could find cover only autosomes, so no reagent-free measure of factor IX by genotype exists. If alanine 148 truly raises antigen without raising activity, the Olink rise is real and the artifact claim fails, although the sign problem for drug-target genetics would remain."
+    },
+    {
+      "heading": "The protection against thrombosis may not run through the amount of factor IX at all.",
+      "body": "Each G allele lowers clotting activity by only 1.01% of normal yet carries a VTE odds ratio of 0.936, which implies a large effect per SD of activity (3.48) from a weak instrument (F = 5.8) in one cohort. The VTE signal lies in a block of linked variants that includes rs6048, and colocalization cannot say which of them is causal. If the allele protects by another route, such as a change in how factor IX is activated, then neither Olink level nor measured activity captures the exposure that matters."
+    },
+    {
+      "heading": "The estimates that point the other way rest on approximate conditioning in an exploratory analysis.",
+      "body": "Without rs6048, the second signal gives odds ratios of 1.70, 1.41, or 1.52 depending on which reference panel supplies the linkage, and those panels hold only 45 to 263 women. The conditional protein analysis is exploratory, and the NEO cohort may overlap the factor IX activity study [7]. The evidence that the Olink sign is suspect is therefore stronger than the genetic evidence that factor IX is harmful for VTE."
+    },
+    {
+      "heading": "No published drug-target analysis has yet used these instruments, so the harm is prospective and may be caught by routine checks.",
+      "body": "We found no Mendelian randomization of Olink factor IX for thrombosis or bleeding, so the inversion threatens analyses still to come rather than conclusions already drawn. Epitope effects of protein-altering variants are well described [9][16], and analysts who screen cis instruments for missense variants could set rs6048 aside without this bet. The opposite reading of direction in one published study [12] shows that confusion is possible, but the warning matters most for automated pipelines that skip such screens."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure genotyped plasma on four assays",
+        "plan": "Genotype rs6048 in donors with banked plasma and measure factor IX in the same samples on the Olink assay, a SomaScan factor IX aptamer, an ELISA, and a clotting-activity assay, with about 30 donors of each genotype and laboratory staff blind to genotype.",
+        "outcomes": "A rise of about 0.3 SD per G allele on Olink alone, with no comparable rise by aptamer or ELISA and slightly lower activity, would reproduce the discordance in one set of samples. A similar rise on all antigen assays would make the Olink rise look real, which keeps the warning about the sign but weakens the artifact reading."
+      },
+      {
+        "title": "Spike recombinant variants into deficient plasma",
+        "plan": "Spike factor IX-deficient plasma with trenonacog alfa, a recombinant factor IX made with threonine 148 [13], or with a recombinant factor IX carrying alanine 148, at matched clotting activity and ELISA antigen across the normal range. Measure each on the Olink factor IX assay and a SomaScan factor IX aptamer, in replicate and blind to the form.",
+        "outcomes": "Alanine-148 factor IX reading at least 1.3-fold higher than threonine-148 on Olink at equal activity and antigen, with no such difference on SomaScan, would show the antibodies bind the two forms differently. A difference within 10% would point to a real difference in circulating factor IX, leaving the warning about Olink-based Mendelian randomization in place without this mechanism."
+      },
+      {
+        "title": "Measure factor IX without affinity reagents",
+        "plan": "Quantify factor IX by targeted mass spectrometry, using peptides away from residue 148, in plasma from at least 2,000 genotyped participants of a large cohort with VTE and bleeding outcomes. Repeat drug-target Mendelian randomization for VTE and bleeding with this measure, with clotting activity, and with Olink factor IX after dropping rs6048, and supply corrected factor IX instruments to protein QTL resources.",
+        "outcomes": "No rise in mass-spectrometry factor IX per G allele, with reagent-free and activity instruments all calling more factor IX harmful for VTE, would establish that Olink factor IX instruments must exclude rs6048. A real rise in abundance with lower activity would keep the sign problem but trace it to a change in activity per molecule rather than to antibody binding."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does the warning stand if the Olink rise turns out to be real?",
+      "a": "For drug-target genetics, yes. Whether alanine 148 raises factor IX antigen without raising activity or the antibodies simply bind it better, an Olink-based analysis still pairs more measured factor IX with less thrombosis. Clotting activity moves the other way [11], and a genetic study of factor IX activity found it harmful [7]. Only the explanation would change, from the assay to the protein."
+    },
+    {
+      "q": "Which analyses would this affect?",
+      "a": "Any drug-target or protein-wide genetic analysis that takes factor IX instruments from Olink data, and any colocalization that pairs the Olink factor IX signal with thrombosis. Earlier coagulation studies left factor IX out, one because X-chromosome data are often missing [14] and another because its SomaScan factor IX aptamers lacked suitable instruments [15]. The problem is therefore likely to appear as X-chromosome protein data enter routine pipelines. Requiring agreement with a second platform, or setting aside protein-altering variants in a reagent’s binding region, would catch it."
+    },
+    {
+      "q": "How often do protein-altering variants mislead affinity assays?",
+      "a": "Eldjarn and colleagues judged that 23% of sentinel Olink cis signals and 24% of SomaScan ones, those linked to a protein-altering variant but not to an expression signal, are likely to be epitope effects [9], and a comparison of the two platforms found 19 proteins whose lead variants act in opposite directions, 15 of them with a missense variant [16]. The Malmö case adds a disease readout that shows which reading is wrong and what a drug-target analysis would conclude from it."
+    }
+  ],
+  "prior_art": "The individual findings are known. The Malmö polymorphism was discovered with monoclonal antibodies that distinguish threonine from alanine at residue 148 [8], and its G allele was associated with less deep vein thrombosis while factor IX antigen measured by ELISA did not differ, leaving the mechanism unknown [10]. Epitope effects of protein-altering variants on affinity assays are well described [9][16]. Cai and colleagues linked the Olink rs6048 signal to VTE but read its direction as lower factor IX [12]. The rows that show Olink and SomaScan disagreeing at rs6048 appear without comment in supplementary tables of Eldjarn and colleagues [9], and the activity effect appears in a supplementary table of the NEO study [11]. A genome-wide study of factor IX activity found factor IX activity harmful for VTE by Mendelian randomization [7]. No published drug-target analysis that we found has used Olink factor IX instruments for thrombosis or bleeding, so the risk concerns analyses still to come. We add the inversion: the Olink factor IX signal at rs6048 runs opposite to clotting activity and thrombosis, it is specific to the Olink reagent, and drug-target genetics built on it would reverse the predicted effect of factor IX inhibition.",
+  "data": [
+    {
+      "name": "UK Biobank Pharma Proteomics Project (Open Targets Platform 26.12)",
+      "detail": "Fine-mapped Olink factor IX credible sets (marginal and conditional effects) and the lead variant of every UK Biobank protein credible set, used for the allele-coding check; GWAS credible sets that contain rs6048.",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/downloads"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen R12 and R10 protein QTLs",
+      "detail": "Public summary statistics for VTE (26,333 cases) and pulmonary embolism (12,762 cases), and Olink (619 people) and SomaScan (828 people) factor IX protein QTLs, in chrX 139.0 to 140.1 Mb.",
+      "links": [
+        {
+          "label": "finngen.fi",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Eldjarn et al. 2023 Supplementary Tables",
+      "detail": "Iceland and UK Biobank Olink and SomaScan protein QTL tables (6, 19, 25, 30, 31), factor IX rows.",
+      "links": [
+        {
+          "label": "PMC10567571",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10567571/"
+        }
+      ]
+    },
+    {
+      "name": "Cai et al. 2025 Table S2 and NEO study Tables S1 to S3",
+      "detail": "Olink protein QTLs in African American and non-Hispanic White participants; factor IX clotting activity by rs6048 genotype in 5,341 NEO participants.",
+      "links": [
+        {
+          "label": "PMC12243311",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12243311/"
+        },
+        {
+          "label": "PMC10887265",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10887265/"
+        }
+      ]
+    },
+    {
+      "name": "1000 Genomes phase 3 (Ensembl REST)",
+      "detail": "Phased genotypes of rs6048 and rs12008759 in European, Finnish, British, and CEU women, for linkage.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Schmidt et al. 2020, Nature Communications. “Genetic drug target validation using Mendelian randomisation.”",
+      "url": "https://doi.org/10.1038/s41467-020-16969-0"
+    },
+    {
+      "n": 2,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 3,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 4,
+      "text": "Klarin et al. 2019, Nature Genetics. “Genome-wide association analysis of venous thromboembolism identifies new risk loci and genetic overlap with arterial vascular disease.”",
+      "url": "https://doi.org/10.1038/s41588-019-0519-3"
+    },
+    {
+      "n": 5,
+      "text": "Thibord et al. 2022, Circulation. “Cross-ancestry investigation of venous thromboembolism genomic predictors.”",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.122.059675"
+    },
+    {
+      "n": 6,
+      "text": "van Hylckama Vlieg et al. 2000, Blood. “High levels of factor IX increase the risk of venous thrombosis.”",
+      "url": "https://doi.org/10.1182/blood.V95.12.3678"
+    },
+    {
+      "n": 7,
+      "text": "Han et al. 2026, Journal of Thrombosis and Haemostasis. “Genome-wide identification of loci associated with plasma coagulation factor IX activity.”",
+      "url": "https://doi.org/10.1016/j.jtha.2025.10.005"
+    },
+    {
+      "n": 8,
+      "text": "Graham et al. 1989, Blood. “The Malmö polymorphism of factor IX: establishing the genotypes by rapid analysis of DNA.”",
+      "url": "https://doi.org/10.1182/blood.v73.8.2104.bloodjournal7382104"
+    },
+    {
+      "n": 9,
+      "text": "Eldjarn et al. 2023, Nature. “Large-scale plasma proteomics comparisons through genetics and disease associations.”",
+      "url": "https://doi.org/10.1038/s41586-023-06563-x"
+    },
+    {
+      "n": 10,
+      "text": "Bezemer et al. 2009, Haematologica. “F9 Malmö, factor IX and deep vein thrombosis.”",
+      "url": "https://doi.org/10.3324/haematol.2008.003020"
+    },
+    {
+      "n": 11,
+      "text": "Han et al. 2024, eJHaem. “Association between venous thromboembolism-associated genetic variants, coagulation factor levels, and thrombin generation potential.”",
+      "url": "https://doi.org/10.1002/jha2.863"
+    },
+    {
+      "n": 12,
+      "text": "Cai et al. 2025, Genome Biology. “Protein quantitative trait locus analysis in African American and non-Hispanic White individuals.”",
+      "url": "https://doi.org/10.1186/s13059-025-03671-x"
+    },
+    {
+      "n": 13,
+      "text": "Monroe et al. 2016, Advances in Hematology. “Characterization of IXINITY (trenonacog alfa), a recombinant factor IX with primary sequence corresponding to the threonine-148 polymorph.”",
+      "url": "https://doi.org/10.1155/2016/7678901"
+    },
+    {
+      "n": 14,
+      "text": "Daghlas et al. 2025, Stroke. “Application of human genetics to prioritize coagulation cascade protein targets for ischemic stroke prevention.”",
+      "url": "https://doi.org/10.1161/STROKEAHA.124.049808"
+    },
+    {
+      "n": 15,
+      "text": "Tang et al. 2026, Circulation. “Novel plasma proteomic markers and risk of venous thromboembolism.”",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.125.074493"
+    },
+    {
+      "n": 16,
+      "text": "Nicholas et al. 2026, Nature Communications. “Cross-ancestry comparison of aptamer and antibody protein measures.”",
+      "url": "https://doi.org/10.1038/s41467-025-67814-1"
+    }
+  ],
+  "sketch": "sketches/factor-ix-malmo.svg"
+}

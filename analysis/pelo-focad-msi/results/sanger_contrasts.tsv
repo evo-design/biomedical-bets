@@ -1,0 +1,22 @@
+analysis	term	n	n1	n2	estimate	lo95	hi95	p	note
+ps2019_route[either+prolif]	FOCAD_only minus MSI_only (SD)	246	12	29	0.58114	-0.000607957	1.16289	0.0502399	
+ps2019_route[either+prolif+lineage]	FOCAD_only minus MSI_only (SD)	240	12	29	0.18216	-0.48652	0.85084	0.593391	
+heldout_raw_mean	neither	139	139	0	-0.300665	-3.42069	0.58646		median -0.2521
+heldout_raw_mean	FOCAD_only	2	2	0	-0.832855	-1.40994	-0.25577		median -0.8329
+heldout_raw_mean	MSI_only	20	20	0	-0.48532	-1.9807	-0.0927		median -0.3752
+heldout_sanger	either vs neither	161	22	139	-0.21625	-0.421192	-0.0113078	0.0193812	t -2.084; one-sided p
+heldout_sanger	FOCAD_only minus MSI_only	161	2	20	-0.347535	-1.00981	0.31474	0.150789	t -1.036; one-sided p
+heldout_sanger[lineage]	either vs neither	161	22	139	-0.248005	-0.44417	-0.0518391	0.00677643	t -2.497; one-sided p
+heldout_sanger[lineage]	FOCAD_only minus MSI_only	161	2	20	-0.252512	-0.901902	0.396877	0.221792	t -0.768; one-sided p
+heldout_organoids_only	either vs neither	153	22	131	-0.274084	-0.414794	-0.133373	8.74589e-05	t -3.849; one-sided p
+heldout_organoids_only	FOCAD_only minus MSI_only	153	2	20	-0.347534	-0.798501	0.103432	0.0649671	t -1.523; one-sided p
+heldout_sanger[drop SIDP01119]	either vs neither	160	21	139	-0.228685	-0.438238	-0.0191326	0.0163214	t -2.155; one-sided p
+heldout_sanger[drop SIDP01119]	FOCAD_only minus MSI_only	160	1	20	-0.92462	-1.83312	-0.0161154	0.0230598	t -2.010; one-sided p
+heldout_sanger[drop SIDP02028]	either vs neither	160	21	139	-0.173725	-0.380796	0.0333461	0.049749	t -1.657; one-sided p
+heldout_sanger[drop SIDP02028]	FOCAD_only minus MSI_only	160	1	20	0.22955	-0.678954	1.13805	0.690785	t 0.499; one-sided p
+heldout_sanger[first model per patient]	either vs neither	161	22	139	-0.214452	-0.418768	-0.0101356	0.0198942	t -2.073; one-sided p
+heldout_sanger[first model per patient]	FOCAD_only minus MSI_only	161	2	20	-0.296355	-0.957209	0.3645	0.188559	t -0.886; one-sided p
+ps2_all_sanger	either vs neither	323	44	279	-1.27158	-1.46291	-1.08025	6.50802e-32	t -13.075; one-sided p
+ps2_all_sanger	FOCAD_only minus MSI_only	323	13	31	-0.820318	-1.20011	-0.440526	1.4072e-05	t -4.249; one-sided p
+ps2_all_sanger[lineage]	either vs neither	323	44	279	-1.34687	-1.55	-1.14374	1.47998e-31	t -13.047; one-sided p
+ps2_all_sanger[lineage]	FOCAD_only minus MSI_only	323	13	31	-0.779866	-1.18929	-0.370447	0.000106453	t -3.748; one-sided p

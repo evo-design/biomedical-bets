@@ -1,0 +1,295 @@
+{
+  "slug": "s1pr5-patrolling-monocytes",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Drug targets",
+  "topics": [
+    "Species differences",
+    "Monocytes",
+    "S1P receptors"
+  ],
+  "title": "Human CD16 monocytes may make little *S1PR5* RNA, unlike mouse patrolling monocytes that need it to leave marrow",
+  "short": "S1PR5 in human CD16 monocytes",
+  "card": "Human CD16 monocytes may make little RNA for the receptor S1P5, which their mouse counterparts need to leave the marrow. S1P5-activating drugs proposed for tumor immunity may then miss these cells.",
+  "significance": "The patrolling monocytes of human blood may make little RNA for the receptor S1P5, although their mouse counterparts make as much as NK cells and depend on the receptor to leave the bone marrow. Mice lacking S1P5 serve as a model with few patrolling monocytes, and a patent application for S1P5-activating drugs cites the receptor on these cells as a route to stronger tumor immunity. In seven human datasets, CD16 monocytes carried at most 2.5% of the NK-cell level of the receptor's RNA, while the matching mouse cells carried 0.98 to 1.95 times the NK level. A mechanism found in mice may thus lack its target in human cells, a gap that standard mouse experiments cannot reveal. Measuring S1P5 protein on fresh human CD16 monocytes would test this.",
+  "summary": "We propose that human CD16 monocytes, the counterparts of mouse patrolling monocytes, make little RNA for the sphingosine-1-phosphate receptor S1P5, although the mouse cells make it at the level of NK cells. In mice, Ly6C-low patrolling monocytes carry *S1pr5* at levels comparable to NK cells. Mice lacking *S1pr5* have few of these monocytes in blood because the cells fail to leave the bone marrow [1], a defect attributed to the cells themselves [2]. Reviews and drug studies state that patrolling monocytes carry or use S1P5 without naming a species [2][3][4]. A patent application for S1P5 agonists cites high S1P5 on patrolling monocytes as a reason the drugs could activate tumor immunity [5]. In human blood monocytes taken as a whole, S1P5 protein was not detected by immunoblot, although the RNA was [6]. No study has reported whether human CD16 monocytes in particular carry the receptor.\n\nWe compared seven human and three mouse datasets of sorted or single immune cells. In mouse ImmGen RNA-seq [7], Ly6C-low blood monocytes carried *S1pr5* at 715.2 counts per million (CPM), 0.98 of the level in NK cells, and Ly6C-high monocytes 104.6 (Fig. 1A). In the Human Protein Atlas blood atlas [8], CD16 monocytes carried 1.1 normalized transcripts per million (nTPM), compared with 44.0 in NK cells (Fig. 1B). Across the seven human datasets, CD16 monocytes carried 0.0011 to 0.025 of the NK level from the same study. In ImmGen RNA-seq, the ImmGen microarrays [9], and a mouse lung atlas [10], the matching cells carried 0.98 to 1.95 times the NK level (Fig. 1C). In three human single-cell cohorts, 0.4% to 1.3% of CD16 monocytes had any *S1PR5* counts, compared with 34% to 75% of NK cells. In the mouse lung atlas, 46.7% of non-classical monocytes had counts (Fig. 1D). The cell labels are supported by *NR4A1*, a marker of non-classical monocytes in both species, which ranked at the 87th percentile or higher in these cells in every dataset. In blood cells of the AIDA cohort [11], *S1PR5* was concentrated in NK cells and cytotoxic T cells (123 to 358 CPM), and the highest monocyte or dendritic-cell type carried 3.9 CPM.\n\nThese data are RNA only, and the evidence that mouse cells depend on the receptor comes from knockout mice. In a proteome of sorted human cells from four donors [12], S1PR5 protein was found in CD56dim NK cells of all four donors and in CD16 monocytes of one (Fig. 1E), so some people may carry the protein on these cells. Human CD16 monocytes appear to mature in the blood from classical monocytes rather than leaving the marrow as such [13]. The marrow exit controlled by S1P5 in mice may therefore have no human counterpart. Drugs that act on S1P5 do not lower human monocyte or NK counts [14][15]. But NK cells carry the receptor and are spared as well, and disrupting S1P gradients in mice spared Ly6C-low monocytes [1], so these drug data do not test the claim. If the claim holds, *S1pr5* knockout mice would model a monocyte deficit with no human parallel, and S1P5 agonists would act on NK and cytotoxic T cells in human blood rather than on patrolling monocytes. Measuring S1P5 protein and agonist-induced S1P5 signaling in fresh human CD16 monocytes would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: bars of S1pr5 in mouse Ly6C-low and Ly6C-high monocytes and NK cells and of S1PR5 in human CD16, intermediate, and CD14 monocytes and NK cells; the ratio of non-classical monocytes to NK cells in three mouse and seven human datasets on a log scale; the share of single cells with S1PR5 counts; and S1PR5 protein per donor in sorted human cells.",
+      "caption": "Mouse patrolling monocytes carry *S1pr5* at the NK-cell level, and human CD16 monocytes carry almost none. (A) *S1pr5* in mouse blood monocytes and splenic NK cells (ImmGen RNA-seq, CPM, mean of two replicates; one sample for CD27-negative NK cells). (B) *S1PR5* in human blood monocytes and NK cells (Human Protein Atlas blood atlas, nTPM). (C) *S1PR5* in non-classical monocytes divided by NK cells of the same dataset, log scale; the dashed line marks equal levels. (D) Percentage of non-classical monocytes (dark) and NK cells (light) with at least one *S1PR5* count in three human single-cell cohorts and a mouse lung atlas. (E) S1PR5 protein (label-free quantification) in sorted human cells of four donors; open circles mark samples in which it was not detected, drawn at the left edge.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Mouse Ly6C-low monocytes carry *S1pr5* at or above the NK-cell level in three datasets on two platforms.",
+      "body": "In ImmGen RNA-seq [7], Ly6C-low blood monocytes carried 715.2 CPM of *S1pr5*, compared with 728.4 in CD27-negative NK cells (ratio 0.98), and Ly6C-high monocytes 104.6. The ImmGen microarrays [9] gave intensities of 920 in Ly6C-low monocytes, 114 in Ly6C-high monocytes, and 586 in NK cells (ratio 1.57). In a lung atlas of mice before and after influenza [10], non-classical monocytes carried 128.9 CPM, compared with 66.0 in NK cells (ratio 1.95) and 5.7 in classical monocytes. Ly6C-low monocytes therefore carried 6.8 to 22.7 times as much as Ly6C-high ones, and *S1pr5* ranked at the 94th to 99th percentile of their genes, in line with the original report [1].",
+      "limitations": "The lung atlas sampled lung tissue rather than blood, mostly after infection, and array intensities are not counts. All three datasets come from laboratory mice.",
+      "data": "ImmGen RNA-seq (GEO GSE109125) and microarrays (GEO GSE15907); mouse post-influenza lung time series (CELLxGENE Discover)",
+      "method": "RNA-seq counts were scaled to counts per million and averaged over replicates or over mice with at least 10 cells of the type. Array values are the deposited RMA intensities, using the highest probe set per gene. Percentile ranks are within each cell type among MGI one-to-one human-mouse orthologs with a nonzero value in the dataset."
+    },
+    {
+      "heading": "Human CD16 monocytes carry at most 2.5% of the NK-cell level of *S1PR5* in seven datasets.",
+      "body": "CD16 monocytes carried 1.1 nTPM of *S1PR5* against 44.0 in NK cells in the Human Protein Atlas blood atlas [8] and 4.0 against 730.2 in the Monaco data [16]. The ratio was 0.0018 in the Schmiedel data [17], 0.0025 in Haemopedia [18], and 0.0011, 0.0156, and 0.0051 in the AIDA [11], OneK1K [19], and Hao et al. [20] single-cell cohorts. In human CD16 monocytes, *S1PR5* ranked at the 29th to 48th percentile of genes, and in human NK cells at the 83rd or higher. Classical and intermediate monocytes were also low. The highest ratio was 0.023, for intermediate monocytes in the Monaco data.",
+      "limitations": "Ratios depend on each study's NK level, which ranged from 44.0 to 730.2 units, and bulk sorts can carry a few contaminating NK cells, so the true monocyte level may be lower still.",
+      "data": "Human Protein Atlas release 26 blood atlas, Monaco, and Schmiedel tables; Haemopedia human RNA-seq (GEO GSE115736); AIDA and OneK1K (CELLxGENE Discover); Hao et al. 2021 (GEO GSE164378)",
+      "method": "Bulk values are in each study's unit. Single-cell values are the mean over donors of each donor's counts per million, using donors with at least 10 cells of the type. Ratios divide non-classical monocytes by NK cells (CD16-positive or CD56dim where subsets are given) of the same dataset."
+    },
+    {
+      "heading": "Almost no single human CD16 monocyte has *S1PR5* RNA, which in human blood is concentrated in cytotoxic lymphocytes.",
+      "body": "Of 41,913, 15,743, and 6,320 CD16 monocytes from 1,443 donors of AIDA [11], OneK1K [19], and Hao et al. [20], 0.4%, 1.3%, and 1.1% had any *S1PR5* counts, compared with 75%, 34%, and 63% of NK cells. In the mouse lung atlas [10], 46.7% of non-classical monocytes had counts, more than the 30% of NK cells. Across the 28 AIDA cell types with at least 20 donors, *S1PR5* was highest in NK cells, GZMB-positive CD8 T cells, cytotoxic CD4 T cells, gamma delta T cells, and MAIT cells (123 to 358 CPM), and the highest monocyte or dendritic-cell type carried 3.9 CPM. *NR4A1*, a marker of non-classical monocytes in both species, ranked at the 87th percentile or higher in these cells in every dataset.",
+      "limitations": "Droplet methods miss some weakly expressed genes, but the same methods detected the gene in a third or more of NK cells and in nearly half of mouse non-classical monocytes.",
+      "data": "AIDA and OneK1K (CELLxGENE Discover); Hao et al. 2021 (GEO GSE164378); mouse post-influenza lung time series (CELLxGENE Discover)",
+      "method": "Detection is the fraction of all cells of the type with at least one count. The AIDA comparison uses the authors' cell-type labels and the mean over donors with at least 10 cells."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Mass spectrometry found S1PR5 protein in CD16 monocytes of one of four donors",
+      "body": "In a proteome of sorted human immune cells [12], S1PR5 was detected in CD56dim NK cells and terminally differentiated CD8 T cells of all four donors, in CD16 monocytes of one donor at 0.83 of the mean NK-cell intensity, and in CD14 monocytes of another (Fig. 1E). Perforin was nearly five orders of magnitude lower in that CD16 monocyte sample than in NK cells, and granulysin was 0.08 of the NK level. Contamination by cytotoxic cells is too small to account for S1PR5 at 0.83 of the NK level. Some people may therefore carry S1P5 on these monocytes, which is why the claim says little RNA rather than none."
+    },
+    {
+      "heading": "Drugs that act on S1P5 leave human monocytes and NK cells in place, which neither supports nor refutes the claim",
+      "body": "In the etrasimod trial in ulcerative colitis (525 treated, 257 placebo), the drug had no significant effect on monocyte or NK-cell numbers, with monocytes counted as CD14-positive cells [14]. The fingolimod label states that monocytes are unaffected [15], and ozanimod caused minimal to no decreases in monocytes and NK cells [21]. NK cells carry S1P5 in both species and are spared too, and in mice disrupting S1P gradients did not alter Ly6C-low monocyte trafficking [1]. These data therefore cannot distinguish a human cell without the receptor from one that does not respond to the drugs."
+    },
+    {
+      "heading": "The mouse dependence comes from knockout mice, so the size of the receptor's role in mature monocytes is uncertain",
+      "body": "The marrow-exit defect was shown in mice lacking *S1pr5* from conception [1]. Receptor-deficient Ly6C-low monocytes injected into the blood survived as well as normal ones, so the defect has been attributed to the cells' own exit from the marrow [2]. The knockout study [1] did not remove the receptor in adult mice. It also found that S1P did not attract these cells and that disrupting S1P gradients did not alter their trafficking, so it is unclear how S1P5 acts in them. The receptor's role in mice may thus be smaller than the knockout suggests, which would narrow the practical difference between the species."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure S1P5 protein on fresh CD16 monocytes",
+        "plan": "Stain fresh blood from at least 20 donors for S1P5 with an antibody validated on knockout or knockdown cells, gating CD16 monocytes, CD14 monocytes, and CD56dim NK cells as a positive control, and confirm in sorted CD16 monocytes by targeted mass spectrometry. Stain mouse Ly6C-low monocytes in parallel.",
+        "outcomes": "S1P5 on NK cells and mouse Ly6C-low monocytes but not on human CD16 monocytes would confirm the claim at the protein level. Protein in a minority of donors would make the difference one of degree, and protein at NK-like levels in most donors would mean the RNA understates the receptor."
+      },
+      {
+        "title": "Test S1P5 signaling",
+        "plan": "Treat fresh human CD16 monocytes, human CD56dim NK cells, and mouse Ly6C-low monocytes with an S1P5-selective agonist, with S1P1 blocked, and measure receptor signaling by phospho-flow cytometry for ERK and by agonist-induced receptor internalization. Migration toward S1P is not a usable readout, because mouse Ly6C-low monocytes do not migrate toward S1P [1].",
+        "outcomes": "Signaling in NK cells and mouse monocytes but not in human CD16 monocytes would show a functional species gap. A weak human response would suggest a small receptor pool, and an equal response would argue against the claim."
+      },
+      {
+        "title": "Count patrolling monocytes when S1P5 is lost or activated in people",
+        "plan": "Measure CD16 monocytes and NK cells by flow cytometry in carriers of loss-of-function *S1PR5* variants and in patients starting S1P5-active drugs, comparing with matched controls and with baseline counts.",
+        "outcomes": "Normal CD16 monocyte counts with changes in NK-cell distribution would fit a receptor absent from human monocytes. Lower CD16 monocyte counts in carriers would show a human role like the mouse one, and changes in both cell types would point to effects outside the monocytes."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would the two species differ?",
+      "a": "Human non-classical monocytes appear to form in the blood from classical monocytes [13], while mouse Ly6C-low monocytes leave the marrow in a step that needs S1P5 [1]. If human cells never make that exit, there may be no pressure to keep the receptor on them. A pathway that controls the generation of non-classical monocytes in both species has been described [22], so comparing where each species makes these cells would show whether the receptor follows the site of maturation."
+    },
+    {
+      "q": "What would S1P5 agonists do in people instead?",
+      "a": "Human NK cells need S1P5 to migrate toward S1P [23], and in human blood the receptor's RNA is concentrated in NK cells and cytotoxic T cells. S1P5 agonists given for cancer would therefore be expected to act on these lymphocytes rather than on patrolling monocytes, and trials would need to measure NK and T-cell trafficking to see the drugs' effect."
+    },
+    {
+      "q": "Do monkeys share the human pattern?",
+      "a": "A comparison of non-classical monocytes across mammals found that S1PR5 varies more in sequence than other receptors upstream of these cells [24], and mouse and human differ in expression as well. Blood single-cell data from macaques would show whether nonhuman primates resemble humans or mice, which matters for choosing a model for S1P5 drugs."
+    }
+  ],
+  "prior_art": "Debien et al. reported NK-like levels of *S1pr5* in mouse Ly6C-low monocytes and its role in their exit from the bone marrow [1], and S1P5 protein was not detected in unsorted human blood monocytes [6]. The values used here are public in the Human Protein Atlas, Schmiedel et al., AIDA, OneK1K, and Hao et al. data. We add the human-mouse contrast in CD16 monocytes across seven human and three mouse datasets, and its implication that *S1pr5* knockout mice and S1P5-agonist rationales built on patrolling monocytes may not transfer to people.",
+  "data": [
+    {
+      "name": "Human Protein Atlas release 26 immune-cell tables",
+      "detail": "Blood atlas (nTPM) with the Monaco et al. (nTPM) and Schmiedel et al. (TPM) datasets it redistributes.",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/about/download"
+        }
+      ]
+    },
+    {
+      "name": "ImmGen RNA-seq and microarrays (GEO GSE109125, GSE15907)",
+      "detail": "Raw counts of sorted mouse immune populations and RMA intensities of the earlier microarrays.",
+      "links": [
+        {
+          "label": "GSE109125",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109125"
+        },
+        {
+          "label": "GSE15907",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE15907"
+        }
+      ]
+    },
+    {
+      "name": "Haemopedia human RNA-seq (GEO GSE115736)",
+      "detail": "Sorted human blood cells (RPKM).",
+      "links": [
+        {
+          "label": "GSE115736",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115736"
+        }
+      ]
+    },
+    {
+      "name": "AIDA, OneK1K, and a mouse post-influenza lung atlas (CELLxGENE Discover)",
+      "detail": "Raw counts of human blood mononuclear cells from 508 and 981 donors and of 123,154 mouse lung cells from 25 mice, summed by donor and author cell type.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/datasets"
+        }
+      ]
+    },
+    {
+      "name": "Hao et al. 2021 PBMC CITE-seq (GEO GSE164378)",
+      "detail": "RNA counts of 161,764 blood mononuclear cells from eight donors with level-2 cell-type labels.",
+      "links": [
+        {
+          "label": "GSE164378",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164378"
+        }
+      ]
+    },
+    {
+      "name": "Human immune-cell proteome (PRIDE PXD004352)",
+      "detail": "MaxQuant label-free quantification of sorted human immune cell types from four donors.",
+      "links": [
+        {
+          "label": "PXD004352",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD004352"
+        }
+      ]
+    },
+    {
+      "name": "MGI homology tables",
+      "detail": "One-to-one human-mouse orthologs for the rank universe.",
+      "links": [
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/s1pr5-patrolling-monocytes.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Debien et al. 2013, European Journal of Immunology. “S1PR5 is pivotal for the homeostasis of patrolling monocytes.”",
+      "url": "https://doi.org/10.1002/eji.201343312"
+    },
+    {
+      "n": 2,
+      "text": "Thomas et al. 2015, Arteriosclerosis, Thrombosis, and Vascular Biology. “Nonclassical patrolling monocyte function in the vasculature.”",
+      "url": "https://doi.org/10.1161/atvbaha.114.304650"
+    },
+    {
+      "n": 3,
+      "text": "Mildner, Kim, and Yona 2024, Discovery Immunology. “Unravelling monocyte functions: from the guardians of health to the regulators of disease.”",
+      "url": "https://doi.org/10.1093/discim/kyae014"
+    },
+    {
+      "n": 4,
+      "text": "Liao et al. 2023, Frontiers in Immunology. “Modulating sphingosine 1-phosphate receptor signaling skews intrahepatic leukocytes and attenuates murine nonalcoholic steatohepatitis.”",
+      "url": "https://doi.org/10.3389/fimmu.2023.1130184"
+    },
+    {
+      "n": 5,
+      "text": "Ono Pharmaceutical Co. 2020, European patent application EP3757091A1 (WO2019/163917). “Compound having S1P5 receptor agonist activity.”",
+      "url": "https://patents.google.com/patent/EP3757091A1/en"
+    },
+    {
+      "n": 6,
+      "text": "Duong et al. 2004, Biochimica et Biophysica Acta. “Expression of the lysophospholipid receptor family and investigation of lysophospholipid-mediated responses in human macrophages.”",
+      "url": "https://doi.org/10.1016/j.bbalip.2004.03.002"
+    },
+    {
+      "n": 7,
+      "text": "Yoshida et al. 2019, Cell. “The cis-regulatory atlas of the mouse immune system.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.036"
+    },
+    {
+      "n": 8,
+      "text": "Uhlen et al. 2019, Science. “A genome-wide transcriptomic analysis of protein-coding genes in human blood cells.”",
+      "url": "https://doi.org/10.1126/science.aax9198"
+    },
+    {
+      "n": 9,
+      "text": "Heng et al. (Immunological Genome Project Consortium) 2008, Nature Immunology. “The Immunological Genome Project: networks of gene expression in immune cells.”",
+      "url": "https://doi.org/10.1038/ni1008-1091"
+    },
+    {
+      "n": 10,
+      "text": "Niethamer et al. 2025, Cell Stem Cell. “Longitudinal single-cell profiles of lung regeneration after viral infection reveal persistent injury-associated cell states.”",
+      "url": "https://doi.org/10.1016/j.stem.2024.12.002"
+    },
+    {
+      "n": 11,
+      "text": "Kock et al. 2025, Cell. “Asian diversity in human immune cells.”",
+      "url": "https://doi.org/10.1016/j.cell.2025.02.017"
+    },
+    {
+      "n": 12,
+      "text": "Rieckmann et al. 2017, Nature Immunology. “Social network architecture of human immune cells unveiled by quantitative proteomics.”",
+      "url": "https://doi.org/10.1038/ni.3693"
+    },
+    {
+      "n": 13,
+      "text": "Patel et al. 2017, Journal of Experimental Medicine. “The fate and lifespan of human monocyte subsets in steady state and systemic inflammation.”",
+      "url": "https://doi.org/10.1084/jem.20170355"
+    },
+    {
+      "n": 14,
+      "text": "Siegmund et al. 2026, Journal of Crohn's and Colitis. “Etrasimod reduces circulating and mucosal inflammatory lymphocyte populations and alters innate immune and non-immune cell signatures in intestinal mucosa: ELEVATE UC phase 3 clinical data.”",
+      "url": "https://doi.org/10.1093/ecco-jcc/jjag159"
+    },
+    {
+      "n": 15,
+      "text": "Gilenya (fingolimod) US prescribing information, NDA 022527, pharmacodynamics section (Drugs@FDA).",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022527"
+    },
+    {
+      "n": 16,
+      "text": "Monaco et al. 2019, Cell Reports. “RNA-Seq signatures normalized by mRNA abundance allow absolute deconvolution of human immune cell types.”",
+      "url": "https://doi.org/10.1016/j.celrep.2019.01.041"
+    },
+    {
+      "n": 17,
+      "text": "Schmiedel et al. 2018, Cell. “Impact of genetic polymorphisms on human immune cell gene expression.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.10.022"
+    },
+    {
+      "n": 18,
+      "text": "Choi et al. 2019, Nucleic Acids Research. “Haemopedia RNA-seq: a database of gene expression during haematopoiesis in mice and humans.”",
+      "url": "https://doi.org/10.1093/nar/gky1020"
+    },
+    {
+      "n": 19,
+      "text": "Yazar et al. 2022, Science. “Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease.”",
+      "url": "https://doi.org/10.1126/science.abf3041"
+    },
+    {
+      "n": 20,
+      "text": "Hao et al. 2021, Cell. “Integrated analysis of multimodal single-cell data.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.04.048"
+    },
+    {
+      "n": 21,
+      "text": "Harris et al. 2020, Neurology: Neuroimmunology & Neuroinflammation. “Effect of the sphingosine-1-phosphate receptor modulator ozanimod on leukocyte subtypes in relapsing MS.”",
+      "url": "https://doi.org/10.1212/nxi.0000000000000839"
+    },
+    {
+      "n": 22,
+      "text": "Selimoglu-Buet et al. 2018, Nature Communications. “A miR-150/TET3 pathway regulates the generation of mouse and human non-classical monocyte subset.”",
+      "url": "https://doi.org/10.1038/s41467-018-07801-x"
+    },
+    {
+      "n": 23,
+      "text": "Drouillard et al. 2018, Journal of Allergy and Clinical Immunology. “S1PR5 is essential for human natural killer cell migration toward sphingosine-1 phosphate.”",
+      "url": "https://doi.org/10.1016/j.jaci.2017.11.022"
+    },
+    {
+      "n": 24,
+      "text": "Araujo et al. 2022, bioRxiv. “Modeling the evolutionary history of nonclassical monocytes in mammals.”",
+      "url": "https://doi.org/10.1101/2022.10.12.511958"
+    }
+  ]
+}

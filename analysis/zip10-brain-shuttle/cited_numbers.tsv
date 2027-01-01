@@ -1,0 +1,25 @@
+number	field	source	note
+1	significance; summary; evidence[1].heading; evidence[1].body; figures[0].caption	parameter	top 1% of surface genes by abundance (07_rank.py top1pct); also residue 1 of the signal peptide (UniProt Q9ULF5)
+0.1	figures[0].caption; evidence[0].method	parameter	shading threshold of the top 0.1% in Fig. 1D (11_fig1.py); pseudocount 0.1 CP10K (07_rank.py)
+10	evidence[0].method	parameter	pseudocount 10 nCPM for HPA ratios (07_rank.py)
+200	evidence[0].method	parameter	at most 200 cells drawn per Census group (05_census_pull.py CAP)
+20	evidence[0].method; evidence[1].method	parameter	minimum 20 cells per Census pseudo-bulk (06_census_pb.py MIN_CELLS) and 20 endothelial nuclei per sample (common.py MIN_EC)
+3	evidence[0].method; evidence[1].method; figures[0].caption	parameter	at least 3 donors per peripheral tissue (06_census_pb.py MIN_PB_TISSUE); at least 3 of 7 pan-endothelial markers (03_yang_pb.py); 3 HPA brain endothelial clusters
+7	evidence[1].method; terms.levels[1].plan	parameter	7 pan-endothelial markers (common.py EC_MARKERS); day 7 readout of the proposed experiment
+12	evidence[0].method	parameter	12 marker genes left out of every ranking (common.py RANK_EXCLUDE)
+10,000	evidence[0].method; evidence[1].method	parameter	10,000 random gene sets in the permutation test (common.py perm_p); CP10K scale factor
+0.001	evidence[0].method	parameter	all calibration permutation p-values are below 0.001 (numbers.json 07_rank.perm_p_max = 0.0008)
+24	terms.levels[1].plan	parameter	24-hour time point of the proposed mouse experiment
+3	terms.levels[1].outcomes	parameter	3-fold threshold over the isotype control in the proposed mouse experiment
+37	followups[2].a	parameter	37 °C uptake assay of the proposed microvessel experiment
+90	evidence[1].method	parameter	90th percentile of peripheral endothelium, an alternative comparator (07_rank.py composite_p90)
+2	evidence[2].data; data	identifier	Ogata et al. 2024 Additional file 2
+1	evidence[3].data; data	identifier	Wu et al. 2026 Supplementary Table 1
+163577	evidence[1].data; data	identifier	GEO accession GSE163577
+173731	evidence[1].data; data	identifier	GEO accession GSE173731
+310554	evidence[1].body; evidence[1].data; data	identifier	GEO accession GSE310554
+26	evidence[0].body; evidence[0].data; data	identifier	Human Protein Atlas release v26
+2025-11-08	evidence[0].body; evidence[0].data; evidence[1].data; data	identifier	CELLxGENE Census release date
+2	evidence[1].method	parameter	nuclei with 2 or more UMI of any exclusion marker are not called endothelial (common.py EXCLUDE_MARKERS)
+5	evidence[1].method	parameter	number of exclusion markers (SNAP25, RBFOX3, SYT1, PTPRC, PDGFRB; common.py EXCLUDE_MARKERS)
+60	evidence[2].limitations	identifier	Zhou et al. 2025 sample group "Adult(>60 years)" (results/zhou2025_per_sample.tsv, age_group Elderly)

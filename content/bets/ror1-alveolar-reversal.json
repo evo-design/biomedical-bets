@@ -1,0 +1,213 @@
+{
+  "slug": "ror1-alveolar-reversal",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug safety",
+  "topics": [
+    "Species differences",
+    "CAR T cells",
+    "Lung toxicity"
+  ],
+  "title": "Mouse lungs may express the cancer target ROR1 mainly in type 2 alveolar cells, the reverse of human lungs",
+  "short": "ROR1 alveolar pattern reversed in mice",
+  "card": "Single-cell data show the human order in nearly every donor and the mouse order in every dataset. Mouse safety studies could then misjudge which human cells are at risk.",
+  "significance": "Mouse lungs may carry RNA for the cancer target ROR1 mainly in type 2 air-sac cells, which make surfactant, whereas human lungs carry it mainly in the thin type 1 cells that form the gas-exchange surface. ROR1 is targeted by CAR T cells and antibody-drug conjugates because few adult tissues carry it, and lung side effects were frequent in a trial of ROR1 CAR T cells. Single-cell data show the human order in nearly every donor and the mouse order, at low levels after birth, in every dataset examined. This matters because mice are a standard safety model. Detecting the target in mouse lung would not reveal that a different cell carries it, so lung damage in mice may not show which human cells are at risk.",
+  "summary": "We propose that mouse alveolar cells express *Ror1* mainly in type 2 (AT2) cells, the reverse of the human lung, where *ROR1* RNA is highest in type 1 (AT1) cells. AT1 cells are the thin cells that form the gas-exchange surface of the air sacs, and AT2 cells make surfactant and can replace AT1 cells after injury. ROR1 is a cell-surface receptor targeted by CAR T cells and antibody-drug conjugates in blood cancers and solid tumors. Its normal expression in adults is described as restricted primarily to the parathyroid, a subset of B-cell progenitors, and AT1 cells, and in a phase 1 trial of ROR1 CAR T cells 14 of 21 patients had grade 3 or 4 pulmonary adverse events [1]. A supplementary figure of an earlier study already showed, in a human lung dataset, *ROR1* RNA most prominently in AT1 cells and to a lesser extent in AT2 cells [2].\n\nThe human order holds per donor. In the lung study of Adams et al. [3], AT1 cells had more *ROR1* than AT2 cells in 24 of 24 donors with at least 10 cells of each type (8 control, 11 COPD, and 5 IPF), with medians of 581.6 and 74.5 counts per million (CPM) (Fig. 1A). The same held in 77 of 78 donors from 10 other datasets in CELLxGENE [4], each donor counted once (Fig. 1B). Mouse alveolar cells carry far less *Ror1* after birth, and type 2 cells carry more. In uninjured adult mice of a post-flu series [5], 312 AT1 cells held 0 *Ror1* counts in 2.93 million UMIs, where about 29 would be expected if AT1 matched the 9.89 CPM of AT2 cells. The same order appeared after influenza (1.73 against 10.95 CPM), in the LungMAP development series (1.03 against 4.62 CPM in adult lungs) [6], and in mouse embryos [7] (Fig. 1C). AT2 cells led in 43 of 43 single animals or stage groups (Fig. 1D).\n\nSorted mouse cells agree at four stages from embryonic day 15.5 to adulthood [8] (Fig. 1E). The reversal is not unique to *ROR1*. Of 1,826 genes at least 2-fold higher in human AT1 than AT2 cells, 62 (3.4%) were at least 2-fold higher in mouse AT2 cells in both mouse references (Fig. 1F). The consequences for safety testing are unknown. CAR T cells that recognize both human and mouse ROR1 have caused lethal lung toxicity in mice [2][9], so mice do show lung risk. Whether they show it through the same cells as in patients is untested. Staining matched human and mouse lungs for ROR1 protein would be the most direct test of the reversal itself.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: per-donor ROR1 in human type 2 and type 1 alveolar cells by disease; per-donor ROR1 in type 1 against type 2 cells in other human datasets; pooled Ror1 in mouse type 1 and type 2 cells in five dataset groups; per-animal Ror1 in mouse type 1 against type 2 cells; Ror1 in sorted mouse type 1 and type 2 cells at four stages; and, for expressed orthologs, the human type 1 to type 2 ratio against the mouse type 2 to type 1 ratio with ROR1 marked.",
+      "caption": "*ROR1* RNA favors type 1 alveolar cells in human lungs and type 2 cells in mouse lungs. (A) Per-donor *ROR1* in AT2 and AT1 cells of Adams et al. (donors with at least 10 cells of each type: 8 control, 11 COPD, and 5 IPF). (B) The same in 78 donors of 10 other human datasets from normal lung (cells or nuclei), one point per donor, leaving out integrated atlases that include donors of other studies; the dashed line marks equal values. (C) Pooled mouse *Ror1* in AT1 and AT2 cells: uninjured adult and influenza-infected mice of the post-flu series, adult and younger lungs of the LungMAP series, and mouse embryos. (D) Single animals or stage groups with at least 10 cells of each type; the dashed line marks equal values. (E) Sorted mouse AT1 (*Hopx* reporter) and AT2 (*Sftpc* reporter) samples, deposited log2 values, two per stage. (F) For 7,422 one-to-one orthologs expressed in alveolar cells of both species, the human AT1-to-AT2 ratio (Adams et al., control lungs) against the mean mouse AT2-to-AT1 ratio (uninjured adult post-flu mice and adult LungMAP lungs); dashed lines mark equal values in each species. Values of zero are drawn at the lowest tick.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Human AT1 cells carry more *ROR1* RNA than AT2 cells in 24 of 24 donors of one study and 77 of 78 donors of others.",
+      "body": "In the study of Adams et al. [3], pooled *ROR1* in control lungs was 533.7 CPM in 502 AT1 cells, compared with 79.7 in 2,655 AT2 cells. Per donor, AT1 exceeded AT2 in 8 of 8 control, 11 of 11 COPD, and 5 of 5 IPF donors with at least 10 cells of each type, with medians of 581.6 and 74.5 CPM (Fig. 1A). AT1 also exceeded AT2 in 12 of 12 donors with at least 20 cells of each type and in 43 of 46 with at least 3. In 10 other datasets in the 2025-11-08 release of the CELLxGENE Census [4], AT1 exceeded AT2 in 77 of 78 donors from normal lung that passed marker checks (Fig. 1B).",
+      "limitations": "RNA only. *ROR1* is a long gene, which favors detection in single-nucleus data, and nuclei groups show higher values than whole cells. The transcript variant ROR1v3, common in some tissues, makes no protein [10].",
+      "data": "GEO GSE136831 raw counts with the authors’ cell identities; CELLxGENE Census release 2025-11-08, alveolar type 1 and type 2 cells from normal lung tissue (organoids excluded).",
+      "method": "Pseudobulk CPM: summed raw counts over summed library sizes of a donor’s cells of one type. Streamed GSE136831 totals equal the authors’ UMI counts in all 312,928 cells. Census groups are dataset, donor, assay, and suspension type with at least 10 cells of each type, *AGER* higher in AT1 and *SFTPC* higher in AT2. Each donor counts once. Two integrated atlases that pool donors of other studies were left out, among them the integrated Human Lung Cell Atlas, whose groups include 10 Adams et al. donors and 12 donors of another dataset here. A donor profiled with more than one assay or suspension type keeps the group with the most alveolar cells."
+    },
+    {
+      "heading": "Mouse alveolar cells carry little *Ror1* RNA after birth, and AT2 cells lead in each of three mouse single-cell datasets, with zero AT1 counts in uninjured adult mice.",
+      "body": "In uninjured adult mice of the post-flu series of Niethamer et al. [5], 312 AT1 cells held 0 *Ror1* counts in 2.93 million UMIs, while 565 AT2 cells held 74 counts (9.89 CPM). AT1 cells at the AT2 level would hold about 29 counts, and the AT1 share of all 74 counts fell below the AT1 share of UMIs (two-sided binomial test on pooled counts, P = 3.6 × 10⁻¹¹). Neither mouse alone had an AT1 count, compared with 47 and 27 in AT2 cells. After influenza, AT1 and AT2 cells from 23 mice carried 1.73 and 10.95 CPM. Adult LungMAP lungs [6] gave 1.03 and 4.62 CPM, younger LungMAP lungs 2.77 and 6.54, and mouse embryos [7] 163.7 and 610.0 (Fig. 1C). Across 43 single animals or stage groups with at least 10 cells of each type, AT2 exceeded AT1 in 43 (Fig. 1D).",
+      "limitations": "After birth, levels are low in both mouse cell types, about 11 CPM in AT2 cells at most, so the order rests on modest counts. Embryonic values are higher and come from single nuclei. The uninjured adult group has two mice, and the LungMAP series pools animals per stage. Marker genes behave as expected in every group. A fourth dataset, Tabula Muris Senis, has too few AT1 cells to count: 4 AT1 cells sequenced by Smart-seq2 carried no *Ror1* reads, compared with 3.55 CPM in 167 AT2 cells, and its 10x data hold no AT1 cells.",
+      "data": "CELLxGENE Census release 2025-11-08: Mouse Post-Flu Time Series, LungMAP mouse lung development, and mouse embryo time-lapse.",
+      "method": "Pooled CPM per dataset, condition, age group (adult from 6 weeks), and cell type, from raw counts. The binomial test compares the AT1 share of all *Ror1* counts with the AT1 share of UMIs. It treats each count as independent, so it does not capture variation between animals."
+    },
+    {
+      "heading": "Sorted mouse AT2 cells carry more *Ror1* than sorted AT1 cells from embryonic day 15.5 to adulthood.",
+      "body": "Penkala et al. sorted mouse AT1 cells with a *Hopx* reporter and AT2 cells with an *Sftpc* reporter at embryonic day 15.5 and 18.5, postnatal day 4, and adulthood [8]. In the deposited log2 values, adult AT2 samples carried 11.71 and 11.81, compared with 8.85 and 8.88 in AT1 samples, and AT2 samples led at every stage (Fig. 1E).",
+      "limitations": "The AT1 sorts are impure. Adult *Hopx*-reporter samples also carry high *Sftpc* (17.4 and 18.7 log2) and more *Ptprc* than AT2 samples. Two samples per group.",
+      "data": "GEO GSE148487 per-sample tables.",
+      "method": "Deposited normalized log2 values, read as is."
+    },
+    {
+      "heading": "The reversal is uncommon but not unique, with 62 of 1,826 human-AT1 genes also reversed in mice.",
+      "body": "Among 7,422 one-to-one orthologs expressed in alveolar cells of both species, 1,826 were at least 2-fold higher in human AT1 than AT2 cells. Of these, 62 (3.4%) were at least 2-fold higher in mouse AT2 than AT1 cells in both uninjured adult post-flu mice and adult LungMAP lungs, *ROR1* among them (Fig. 1F). With a stricter mouse floor of 10 CPM, *ROR1* drops out, since its highest value in the two mouse references is 9.89 CPM, and 48 of 1,649 genes (2.9%) are reversed. Most human AT1 genes keep their order in mice, so the *ROR1* pattern is a gene-specific difference.",
+      "limitations": "The background uses one human study and two mouse references, and *Ror1* counts in mouse AT1 cells are low, so small count differences move it across the 2-fold line.",
+      "data": "GEO GSE136831 control cells; CELLxGENE Census mouse alveolar cells (all genes); MGI homology classes (December 21, 2026).",
+      "method": "One-to-one orthologs (MGI homology classes with one gene per species) at 10 CPM or more in human AT1 or AT2 cells and 5 CPM or more in mouse AT1 or AT2 cells of either reference; ratios with a pseudocount of 1 CPM."
+    }
+  ],
+  "against": [
+    {
+      "heading": "CAR T cells that recognize mouse ROR1 already cause lethal lung toxicity in mice, so mice do show the lung risk",
+      "body": "A CAR recognizing human and mouse ROR1 caused lethal on-target toxicity in the mouse lung, with infiltrates around vessels and bronchioles and perivascular edema [2]. The same group, reusing this model, again saw rapid weight loss and death from recognition of ROR1 on mouse lung tissue [9]. Mouse models therefore flag lung risk despite low alveolar *Ror1*. It is still unknown whether they flag it through the same cells as in patients. The RNA reversal suggests that they do not, but does not show it."
+    },
+    {
+      "heading": "The evidence is RNA, and ROR1 protein in normal lung is hard to detect",
+      "body": "Cell-surface immunostaining of normal human tissues found ROR1 absent from lung [11], and an abundant transcript variant, ROR1v3, makes no protein [10]. Single-cell RNA may thus overstate alveolar ROR1 protein in both species, and the order of AT1 and AT2 cells may differ at the protein level."
+    },
+    {
+      "heading": "Mouse alveolar *Ror1* is low in both cell types, so its order may matter less than its scarcity",
+      "body": "AT2 cells of uninjured adult mice carried 9.89 CPM, and AT1 cells carried none, compared with several hundred CPM in human AT1 cells. With so little in either mouse cell type, other lung cells may dominate mouse ROR1, including alveolar myofibroblasts, in which *Ror1* and *Ror2* act during alveolar development [12]. The species difference may then be more about amount than about which epithelial cell carries it."
+    },
+    {
+      "heading": "Primate and clinical data do not tie ROR1 lung toxicity to alveolar cells",
+      "body": "ROR1 CAR T cells in macaques, whose ROR1 resembles the human protein, caused no overt toxicity [13]. In the phase 1 trial, lung adverse events were frequent but were not associated with CAR T cell expansion, and the one dose-limiting toxicity occurred in a patient with extensive lung tumor [1]. A mouse-reactive ROR1 CAR in another study caused lethal bone marrow failure with only mild lung changes [14]. The link between alveolar ROR1 and lung toxicity in patients is therefore unproven."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Stain ROR1 protein in matched lungs",
+        "plan": "Stain normal human and mouse lung sections for ROR1 with antibodies validated on ROR1-negative and *Ror1*-deleted tissue, together with AT1 (AGER or RTKN2) and AT2 (SFTPC) markers, and add in situ hybridization for *ROR1* in both species.",
+        "outcomes": "AT1-predominant protein in human and AT2-predominant protein in mouse would extend the reversal to protein. Protein absent from alveoli in both would leave it an RNA difference, and matched patterns would contradict it."
+      },
+      {
+        "title": "Map where cross-reactive ROR1 CAR T cells attack",
+        "plan": "In mice given a human and mouse cross-reactive ROR1 CAR, map CAR T cell infiltrates and dying cells in the lung against AT1, AT2, endothelial, and myofibroblast markers, and expose human precision-cut lung slices to the same CAR.",
+        "outcomes": "Mouse damage centered on AT2 or nonepithelial cells and human damage on AT1 cells would show that the two species expose different cells. Damage to the same cell type in both would argue that the reversal does not change the toxicity."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does lung disease change the human order?",
+      "a": "No. AT1 cells exceeded AT2 cells in all 11 donors with COPD and all 5 with IPF that had at least 10 cells of each type, at 576.3 and 536.9 CPM in pooled AT1 cells, compared with 69.6 and 133.7 in AT2 cells."
+    },
+    {
+      "q": "Does injury change the mouse order?",
+      "a": "No. After influenza, mouse AT1 cells carried 1.73 CPM, compared with 10.95 in AT2 cells, so injury did not move *Ror1* into type 1 cells, even though new type 1 cells arise from type 2 cells during regeneration after infection [5]."
+    }
+  ],
+  "prior_art": "Labanieh et al. showed, in a supplementary figure drawn from a published human lung dataset, that *ROR1* RNA is most prominent in AT1 cells and lower in AT2 cells [2], and Jaeger-Ruckstuhl et al. list AT1 cells among the few normal sites of ROR1 [1]. Lethal mouse lung toxicity of cross-reactive ROR1 CAR T cells is also known [2][9]. We add the mouse direction, with *Ror1* low and AT2-skewed in independent datasets and in sorted cells, the per-donor replication of the human order, and how rarely such a reversal occurs among human AT1 genes.",
+  "data": [
+    {
+      "name": "GEO GSE136831 (Adams et al. 2020)",
+      "detail": "Raw UMI counts of 312,928 cells from control, COPD, and IPF lungs with the authors’ cell identities.",
+      "links": [
+        {
+          "label": "GSE136831",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136831"
+        }
+      ]
+    },
+    {
+      "name": "CELLxGENE Census",
+      "detail": "Release 2025-11-08: alveolar type 1 and type 2 cells of human and mouse (primary data), including the Mouse Post-Flu Time Series, the LungMAP mouse lung development series, and a mouse embryo time-lapse.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE148487 (Penkala et al. 2021)",
+      "detail": "Bulk RNA of sorted mouse AT1 and AT2 cells at four stages, deposited normalized values.",
+      "links": [
+        {
+          "label": "GSE148487",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148487"
+        }
+      ]
+    },
+    {
+      "name": "MGI homology",
+      "detail": "Mouse-human homology classes (HOM_MouseHumanSequence.rpt, December 21, 2026).",
+      "links": [
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Jaeger-Ruckstuhl et al. 2025, Clinical Cancer Research. “Phase I study of ROR1-specific CAR-T cells in advanced hematopoietic and epithelial malignancies.”",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-24-2172"
+    },
+    {
+      "n": 2,
+      "text": "Labanieh et al. 2022, Cell. “Enhanced safety and efficacy of protease-regulated CAR-T cell receptors.”",
+      "url": "https://doi.org/10.1016/j.cell.2022.03.041"
+    },
+    {
+      "n": 3,
+      "text": "Adams et al. 2020, Science Advances. “Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis.”",
+      "url": "https://doi.org/10.1126/sciadv.aba1983"
+    },
+    {
+      "n": 4,
+      "text": "CZI Cell Science Program et al. 2025, Nucleic Acids Research. “CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data.”",
+      "url": "https://doi.org/10.1093/nar/gkae1142"
+    },
+    {
+      "n": 5,
+      "text": "Niethamer et al. 2025, Cell Stem Cell. “Longitudinal single-cell profiles of lung regeneration after viral infection reveal persistent injury-associated cell states.”",
+      "url": "https://doi.org/10.1016/j.stem.2024.12.002"
+    },
+    {
+      "n": 6,
+      "text": "Zepp et al. 2021, Science. “Genomic, epigenomic, and biophysical cues controlling the emergence of the lung alveolus.”",
+      "url": "https://doi.org/10.1126/science.abc3172"
+    },
+    {
+      "n": 7,
+      "text": "Qiu et al. 2024, Nature. “A single-cell time-lapse of mouse prenatal development from gastrula to birth.”",
+      "url": "https://doi.org/10.1038/s41586-024-07069-w"
+    },
+    {
+      "n": 8,
+      "text": "Penkala et al. 2021, Cell Stem Cell. “Age-dependent alveolar epithelial plasticity orchestrates lung homeostasis and regeneration.”",
+      "url": "https://doi.org/10.1016/j.stem.2021.04.026"
+    },
+    {
+      "n": 9,
+      "text": "Tousley et al. 2023, Nature. “Co-opting signalling molecules enables logic-gated control of CAR T cells.”",
+      "url": "https://doi.org/10.1038/s41586-023-05778-2"
+    },
+    {
+      "n": 10,
+      "text": "Xian et al. 2024, Biomedicines. “Variant transcript of ROR1 ENST00000545203 does not encode ROR1 protein.”",
+      "url": "https://doi.org/10.3390/biomedicines12071573"
+    },
+    {
+      "n": 11,
+      "text": "Balakrishnan et al. 2017, Clinical Cancer Research. “Analysis of ROR1 protein expression in human cancer and normal tissues.”",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-16-2083"
+    },
+    {
+      "n": 12,
+      "text": "Li et al. 2020, Cells. “WNT5a-ROR signaling is essential for alveologenesis.”",
+      "url": "https://doi.org/10.3390/cells9020384"
+    },
+    {
+      "n": 13,
+      "text": "Berger et al. 2015, Cancer Immunology Research. “Safety of targeting ROR1 in primates with chimeric antigen receptor-modified T cells.”",
+      "url": "https://doi.org/10.1158/2326-6066.CIR-14-0163"
+    },
+    {
+      "n": 14,
+      "text": "Srivastava et al. 2019, Cancer Cell. “Logic-gated ROR1 chimeric antigen receptor expression rescues T cell-mediated toxicity to normal tissues and enables selective tumor targeting.”",
+      "url": "https://doi.org/10.1016/j.ccell.2019.02.003"
+    }
+  ],
+  "sketch": "sketches/ror1-alveolar-reversal.svg"
+}

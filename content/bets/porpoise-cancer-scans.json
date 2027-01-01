@@ -1,0 +1,194 @@
+{
+ "slug": "porpoise-cancer-scans",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Research data",
+ "modality": "Data quality",
+ "topics": [
+  "Comparative oncology",
+  "Gene loss",
+  "Influential data"
+ ],
+ "title": "One harbor porpoise entry with no neoplasms may create all gene hits in regression scans of cancer in mammals",
+ "short": "Porpoise in cancer scans",
+ "card": "In a regression scan of gene loss against cancer prevalence in 65 mammals, every significant gene depends on one harbor porpoise entry, 76 animals without neoplasms. Dropping any other species leaves hits.",
+ "significance": "In a standard regression scan of a public table of cancer in zoo and aquarium animals, every gene that passes multiple-testing correction may owe its signal to a single entry: 76 harbor porpoises, none recorded with a tumor, all from one source. Biologists look for natural cancer defenses by asking which gene losses track low cancer rates across species. Across 65 mammals, the scan returns nine significant genes. None survives setting aside the porpoise alone, while leaving out any other species keeps some. This matters because a common analysis of a widely reused resource could mislead. Gene losses shared across whales and dolphins would be proposed as cancer defenses on the basis of one uncertain zero. Leaving out each species in turn would expose this.",
+ "summary": "We propose that a single record set, the harbor porpoise with 0 neoplasms in 76 records from one source, may create every gene that passes correction for multiple testing in phylogenetic regression scans of gene loss against neoplasia prevalence. These scans run on a widely used public table of cancer across species. Compton and colleagues compiled necropsy records of 292 species from zoos, aquariums, and other facilities that keep animals, counting neoplasms (benign or malignant tumors). They named the porpoise, at under 1.3%, among the outliers for neoplasia prevalence and suggested that the scarcity of neoplasms in dolphins and porpoises may reflect cancer suppression inherited from large, long-lived ancestors [1]. A review cites the porpoise as a species with a neoplasia prevalence of about 1% [2], and genome-wide scans of the same table look for genes whose copy number tracks prevalence [3]. A natural version of such a scan uses TOGA, which calls each human gene intact or lost in hundreds of mammal assemblies [4]. It tests every gene by phylogenetic generalized least squares, a regression that allows for shared ancestry to a degree set by Pagel's lambda [5], and weights species by the square root of their number of records.\n\nWe ran that scan on the 65 mammals with both a TOGA assembly and the covariates. Pagel's lambda was fitted at 0 for these species, so the regression treated them as independent. Of 3,090 gene-loss tests, 11.4% had P < 0.05, and 3 loss genes and 6 copy-number genes passed correction for multiple testing (q < 0.1). Without the porpoise, 5.8% of 2,997 tests had P < 0.05 and no gene reached q < 0.1. Leaving out the naked mole-rat instead left 11.3% and all 3 loss hits. No other single species came close. The next lowest of 65 drops gave 10.6%, and every other drop kept at least 2 loss and 3 copy-number hits (Fig. 1B). The porpoise was the most extreme residual of the base model (Fig. 1A). It was in the minority class of a test (the rarer of lost and intact among the species tested, usually lost) in only 30% of loss tests but in 11 of the 12 tests with P < 0.001 (Fig. 1D). The genes behind the signal are real lineage losses. For the 72 genes with P < 0.01 that place the porpoise in the minority class, a median 97.8% of 52 other cetacean assemblies call the gene lost (Fig. 1F). The porpoise is the only cetacean among the 65 species, so the scan tests losses shared by whales and dolphins against one species' record.\n\nThe excess of nominal associations is modest, at an empirical P of 0.012 against 1,000 simulated traits (Fig. 1C). Under a count model, the porpoise has little influence, and the domestic ferret carries a different excess (Fig. 2B). The zero may also be partly real, since neoplasms are rarely found in stranded porpoises, although most stranded animals are young [6][7]. Still, any gene-level result from scans of this table that relies on the porpoise row would rest on one undocumented source. Reporting leave-one-species-out results, and testing whether a hit survives without single-source species, would be the most direct test of any such claim before a natural gene loss is proposed as a cancer defense.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Six-panel figure: studentized residuals of 65 mammals with the harbor porpoise lowest; the share of gene-loss tests with P below 0.05 after leaving out each species, lowest without the porpoise; a null distribution from 1,000 simulated traits; the share of tests placing the porpoise in the minority class rising with significance; P values of the nine q below 0.1 genes with and without the porpoise; and the share of other cetacean assemblies calling the driving genes lost.",
+   "caption": "One harbor porpoise row carries the excess of gene-loss associations with neoplasia prevalence and every q < 0.1 gene. (A) Studentized residuals of the base model (empirical logit of neoplasia prevalence on log mass, log longevity, and log contig N50, weighted by the square root of records) for 65 mammals; dashed line at −3. The porpoise (0 of 76) is at −4.49 and the field vole (0 of 62) at −3.41. (B) Share of the gene-loss tests with P < 0.05 after leaving out each species in turn (65 refits); dashed line, all 65 species (11.4%); gray line, the 5% expected by chance. Without the porpoise, 5.8%; without the naked mole-rat, 11.3%. (C) Share of loss tests with P < 0.05 for 1,000 traits simulated from the fitted covariate model (gray; lambda 0, so independent across species), with the observed values for all 65 species (magenta; 11 of 1,000 null traits reached it) and without the porpoise (blue). (D) Share of loss tests in which the porpoise is in the minority class (the rarer of lost and intact, usually lost), among all 3,090 tests and among those below each P threshold. (E) P values of the 3 loss and 6 copy-number genes with q < 0.1 in the full scan, with all 65 species (magenta) and without the porpoise (blue); open circles, genes no longer testable without it. No gene reaches q < 0.1 without the porpoise. (F) For the 72 genes with P < 0.01 that place the porpoise in the minority class, the share of 52 other cetacean assemblies in which TOGA calls the gene lost; dashed line, median (97.8%).",
+   "after": 2
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Four-panel figure: the share of loss tests with P below 0.05 with and without the porpoise under three weighting schemes and with two other porpoise assemblies; the same share under a count model after leaving out each species, lowest without the ferret; the share in genes with the porpoise in the minority and majority classes, with and without it; and neoplasia prevalence in mammals and birds recorded by one source or many.",
+   "caption": "The porpoise's influence holds across weights and assemblies but belongs to the regression model, and single-source species have low recorded prevalence. (A) Share of loss tests with P < 0.05 with all 65 species (magenta) and without the porpoise (blue) when species are weighted by the square root of records (the main analysis), by records, or equally; at right, the full scan with the porpoise assembly used (circle; contig N50 3.7 Mb) and with the two other harbor porpoise assemblies (diamonds; 89 kb and 58 kb); gray line, 5%. (B) A quasi-binomial count model without phylogeny, refitted after leaving out each species: 20.8% of loss tests have P < 0.05 with all species (dashed line), 19.4% without the porpoise, and 9.4% without the ferret; gray line, 5%. (C) Among 2,996 genes testable with and without the porpoise, the share with P < 0.05 in the full scan (magenta) and without the porpoise (blue), for genes with the porpoise in the minority class (835) and in the majority class (2,161); dashed line, 5%. (D) Exploratory. Neoplasia prevalence of Compton mammals (94) and birds (47) recorded by one source (magenta) or by more than one (gray); bars, medians.",
+   "after": 3
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Leaving out the harbor porpoise, and no other species, removes the excess of nominal gene-loss associations and every gene with q < 0.1.",
+   "body": "With all 65 species, 11.4% of 3,090 gene-loss tests had P < 0.05, compared with 5% expected by chance. Three loss genes (*PNPLA7*, *NAT8*, and *DEFB113*) passed q < 0.1, as did six copy-number genes (*KNOP1*, *OGT*, *TMEM37*, *NQO1*, *TRGJP1*, and *TRGJP2*), and each loss gene had lower prevalence in the species that lost it [1][4]. Without the porpoise, 5.8% of 2,997 tests had P < 0.05 and no loss or copy-number gene passed q < 0.1. The share of nominal loss associations pointing toward lower prevalence with loss fell from 72.2% to 32.2%. Leaving out the naked mole-rat, the best-known cancer-resistant mammal in the set, left 11.3% and all three loss hits.\n\nAmong all 65 single-species drops, only the porpoise brought the share below 10%. The next lowest was the meerkat (10.6%), the highest 14.2%, and every other drop kept between 2 and 16 loss hits and between 3 and 7 copy-number hits (Fig. 1B, E).",
+   "limitations": "The scan follows a common design rebuilt here from public data, and no published analysis used exactly this setup. Its gene-level results change with definitions. Counting genes without any ortholog as zero copies gives 4 copy-number hits rather than 6, all of which also vanish without the porpoise. Some associations stay nominally strong without it (*KNOP1* P = 1.1 × 10⁻⁴, *NQO1* P = 1.5 × 10⁻⁴). Without the porpoise, they no longer pass correction, and the genome-wide excess disappears.",
+   "data": "Compton et al. 2025 species table and tree (authors' repository, commit 4819e09); TOGA human hg38 gene-loss calls and orthology classification; HGNC symbols",
+   "method": "Outcome, the empirical logit of neoplasia prevalence with a 0.5 correction, weighted by the square root of records; covariates, log10 adult mass, log10 maximum longevity, and log10 contig N50 of the assembly; Pagel's lambda fitted on the covariate model (0 here) and held for every gene. Loss is TOGA lost (1) versus intact or partly intact (0); copy number is the number of orthologous loci, capped at 4. A gene was tested when at least 10 species had a value and the minor class had at least 4 species from at least 2 orders; q values are Benjamini-Hochberg within each feature."
+  },
+  {
+   "heading": "The porpoise's zero is the most extreme point of the base model, and the porpoise is in the minority class of 11 of the 12 strongest loss tests.",
+   "body": "The empirical logit, the log odds after adding 0.5 to each count, turns 0 of 76 into −5.03. With the largest weight of any zero-neoplasm species, the porpoise had a studentized residual of −4.49, the most extreme of 65. The next was the field vole at −3.41, also with no neoplasms (0 of 62) and a single source (Fig. 1A). TOGA calls 1,573 genes lost in the porpoise assembly, the 5th most of the 65. The porpoise was in the minority class (the rarer of lost and intact among the species tested, usually lost) of 30% of loss tests, 69% of those with P < 0.05, 77% of those with P < 0.01, and 11 of the 12 with P < 0.001 (Fig. 1D).\n\nAmong 2,996 genes testable with and without the porpoise, the 835 with the porpoise in the minority class had P < 0.05 in 22.4% of tests with it and 5.1% without it, while the 2,161 others stayed near chance (5.1% and 6.1%) (Fig. 2C). A further 94 tests could not be run without the porpoise, 88 because the minority class fell below four species and 6 because it was left with a single order, as the porpoise is the only cetacean.",
+   "limitations": "This influence is a property of this model. The 0.5 correction, the weights, and the logit scale together turn a zero into an extreme value. A count model treats the same zero differently (see the caveats).",
+   "data": "As above",
+   "method": "Studentized residuals were computed from the weighted covariate model with each species deleted in turn. The porpoise was counted in the minor class when it carried the rarer of the two loss states among the species tested for that gene."
+  },
+  {
+   "heading": "The genes behind the signal are losses shared by whales and dolphins, so the scan tests a lineage's losses against one species' record.",
+   "body": "For the 72 genes with P < 0.01 that place the porpoise in the minority class, we asked how often TOGA calls the same gene lost in the 52 other whale and dolphin assemblies. The median share was 97.8%, 84.7% of the genes were lost in at least half of them, and 80.6% were also lost in both other harbor porpoise assemblies (Fig. 1F). These are therefore not artifacts of one assembly. Because the porpoise is the only cetacean among the 65 species, each such gene loss is tested against a single cetacean prevalence, and that prevalence is the zero.",
+   "limitations": "This shows that the losses are real, but it does not show that they are unrelated to cancer. A cancer-suppressing effect shared by cetaceans cannot be separated from the porpoise's record when the scan contains one cetacean.",
+   "data": "TOGA human hg38 calls for 52 other cetacean assemblies and three harbor porpoise assemblies",
+   "method": "For each gene, the share of cetacean assemblies (excluding the three harbor porpoise assemblies) with a lost call among those with a lost, intact, or partly intact call."
+  },
+  {
+   "heading": "The genome-wide excess is modest and assembly-dependent, but the porpoise carries it under every weighting tried.",
+   "body": "Across 1,000 null traits simulated from the fitted covariate model, the share of loss tests with P < 0.05 averaged 5.0% (95th percentile 9.2%, 99th 11.4%, maximum 16.7%), and 11 of 1,000 reached the observed 11.4% (empirical P = 0.012). Without the porpoise, 5.8% was ordinary (P = 0.32) (Fig. 1C). Weighting species by records instead of the square root gave 14.5% and 16 loss hits, falling to 8.6% and none without the porpoise; equal weights gave 8.7% and 3 hits, falling to 5.5% and none. The two other harbor porpoise assemblies have contig N50 of 89 kb and 58 kb, compared with 3.7 Mb for the assembly used. With either of them, the full scan gave 9.8% with 4 loss hits, and leaving the porpoise out removed them as before (Fig. 2A).",
+   "limitations": "With the fitted lambda of 0, the null traits are independent across species, so the null may understate how often real traits, which cluster in lineages, produce excesses. With the other porpoise assemblies the excess lies between the null's 95th and 99th percentiles.",
+   "data": "As above",
+   "method": "Null traits were drawn from the fitted covariate model with its residual variance (Brownian motion on the tree transformed by the fitted lambda of 0, which makes species independent) and run through the same scan with lambda held fixed. Weighting variants changed only the weights."
+  }
+ ],
+ "against": [
+  {
+   "heading": "The porpoise's low prevalence may be partly real, so setting it aside could discard a true signal.",
+   "body": "Compton and colleagues suggested that the low prevalence of porpoises and dolphins may reflect cancer suppression inherited from large, long-lived ancestors [1]. Neoplasms in stranded harbor porpoises are documented but rare. Archives of German, Dutch, and Greenlandic post-mortem examinations from 1999 to 2018 contained neoplasms in 7 adult porpoises [6]. Of 128 porpoises stranded in Sweden, 87 were neonates, calves, or juveniles, and the only listed lesions that could be neoplasms were adrenal cortical hyperplasia, cyst, or adenoma in 4 animals [7]. The origin and ages of the 76 records behind the zero are not documented, so it could reflect young animals, a genuinely low rate, or both."
+  },
+  {
+   "heading": "The porpoise's influence belongs to one regression model, and a count model points to a different species.",
+   "body": "In a quasi-binomial count model of neoplasms out of records, without phylogeny, 20.8% of loss tests had P < 0.05, the porpoise was in the minority class of only 2.3% of the 43 tests with P < 0.001, and leaving it out gave 19.4%. Leaving out the domestic ferret instead gave 9.4%, and removing the 9 domestic or laboratory species gave 11.7% (8.8% with the porpoise also removed). So a single species can carry a scan of this table under either model, but the porpoise result is specific to the empirical-logit regression (Fig. 2B)."
+  },
+  {
+   "heading": "The excess is modest, and no published conclusion has been shown to rest on the porpoise.",
+   "body": "The genome-wide excess reaches an empirical P of 0.012 against null traits and weakens to 9.8% with the other porpoise assemblies. Published scans of this table use other features and models [3], and we have not shown that any published gene claim depends on the porpoise row. The bet concerns the design itself, in which a standard scan returns gene-level hits that would be interpreted as cancer-protective losses."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Rerun published scans species by species",
+    "plan": "Apply leave-one-species-out refits and a single-source exclusion to published gene-level scans of this table (copy number, selection, and retrotransposon features), and report which hits survive each drop and how often a single species carries a genome-wide excess.",
+    "outcomes": "Hits that survive every drop would gain support. Hits that depend on the porpoise or another single-source species would need new data, and a mix would show which features and models are most exposed."
+   },
+   {
+    "title": "Trace the porpoise records",
+    "plan": "Obtain the record-level data behind the porpoise row (contributing institution, ages, causes of death, and completeness of necropsy) and compare its neoplasia rate with stranding series of known age structure.",
+    "outcomes": "Mostly young animals or partial necropsies would mark the zero as a sampling artifact. Adult animals with full histology would support a genuinely low rate, and mixed results would call for an age-adjusted estimate."
+   },
+   {
+    "title": "Test lineage losses across cetaceans",
+    "plan": "Assemble neoplasia prevalence for many cetacean species from stranding networks and aquaria, and test whether the lineage losses that drove the scan track prevalence within cetaceans, where most species carry them.",
+    "outcomes": "An association within cetaceans would revive these genes as candidates. No association, with adequate records, would mark them as lineage markers rather than cancer defenses, and sparse data would show how many records such a test needs."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Should species recorded by a single source be set aside in such scans?",
+   "a": "Possibly. In an exploratory comparison across 94 Compton mammals, the 7 recorded by a single source had lower prevalence after adjusting for mass and longevity (β = −2.42 on the logit scale, P = 5.7 × 10⁻⁸; P = 5.6 × 10⁻⁵ without the porpoise and the common dolphin), and 4 of the 7 had no neoplasms (Fig. 2D). Among 47 birds, the 7 single-source species also had lower prevalence (β = −1.61, P = 9.0 × 10⁻⁴). These P values come from the empirical-logit model, which turns zero counts into extreme values. In the quasi-binomial count model, the difference remained for mammals (P = 0.0057) but not for birds (P = 0.20). Single-source species may be wild-caught or held by one institution, and tumor prevalence is underestimated for less popular mammals in such tables [8]."
+  },
+  {
+   "q": "Do cetaceans resist cancer?",
+   "a": "This analysis cannot say. With one cetacean among 65 species, any cetacean property, biological or in how records were collected, is confounded with the porpoise row. Prevalence estimates for several cetacean species with known age structure would be needed before lineage losses could be tied to cancer risk."
+  },
+  {
+   "q": "Could other species act like the porpoise?",
+   "a": "The field vole, also with no neoplasms in 62 records from one source, is the second most extreme residual (−3.41), and in the count model the ferret alone carries most of the excess. Leaving out each species in turn costs little and would expose such cases in any scan of this table."
+  }
+ ],
+ "prior_art": "Compton and colleagues name the common porpoise, at under 1.3%, among the outliers for neoplasia prevalence in the abstract of the paper that released the table and suggest that it may reflect cancer suppression in cetaceans [1]. A review repeats this [2]. An outlier screen of these data by studentized residuals removed three mammals, not including the porpoise [9], an analysis of MHC genes and cancer mortality excluded two rodents as influential outliers [10], and species popularity has been shown to bias comparative oncology tables [8]. We add that, in a standard phylogenetic regression scan of TOGA gene loss against this table, the porpoise row alone carries the excess of nominal associations and every gene passing correction, through losses shared by whales and dolphins.",
+ "data": [
+  {
+   "name": "Compton et al. 2025 species table and tree",
+   "detail": "Records, neoplasms, sources, adult mass, and maximum longevity for each species, with the authors' time-calibrated tree; 65 mammals entered the scan and 94 mammals and 47 birds the single-source comparison.",
+   "links": [
+    {
+     "label": "github.com/zacharycompton/cancerAcrossVertebrates",
+     "url": "https://github.com/zacharycompton/cancerAcrossVertebrates"
+    }
+   ]
+  },
+  {
+   "name": "TOGA, human hg38 reference",
+   "detail": "Gene-loss calls and orthology classifications for 162 assemblies: every assembly of a Compton mammal and every whale, dolphin, porpoise, and hippopotamus assembly; overview table for assembly contig N50.",
+   "links": [
+    {
+     "label": "genome.senckenberg.de/download/TOGA",
+     "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"
+    }
+   ]
+  },
+  {
+   "name": "HGNC complete set",
+   "detail": "Gene symbols for Ensembl gene identifiers.",
+   "links": [
+    {
+     "label": "genenames.org",
+     "url": "https://www.genenames.org/download/"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Compton et al. 2025, Cancer Discovery. “Cancer prevalence across vertebrates.”",
+   "url": "https://doi.org/10.1158/2159-8290.CD-24-0573"
+  },
+  {
+   "n": 2,
+   "text": "Bilder 2026, Annual Review of Cancer Biology. “Beyond mice and men: alternative vertebrate and invertebrate models in cancer biology.”",
+   "url": "https://doi.org/10.1146/annurev-cancerbio-070524-040234"
+  },
+  {
+   "n": 3,
+   "text": "Matthews et al. 2025, Molecular Biology and Evolution. “Variable gene copy number in cancer-related pathways is associated with cancer prevalence across mammals.”",
+   "url": "https://doi.org/10.1093/molbev/msaf056"
+  },
+  {
+   "n": 4,
+   "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+   "url": "https://doi.org/10.1126/science.abn3107"
+  },
+  {
+   "n": 5,
+   "text": "Pagel 1999, Nature. “Inferring the historical patterns of biological evolution.”",
+   "url": "https://doi.org/10.1038/44766"
+  },
+  {
+   "n": 6,
+   "text": "Gregor et al. 2022, Diseases of Aquatic Organisms. “Spontaneous neoplasms in harbour porpoises Phocoena phocoena.”",
+   "url": "https://doi.org/10.3354/dao03670"
+  },
+  {
+   "n": 7,
+   "text": "Neimanis et al. 2022, Animals. “Causes of death and pathological findings in stranded harbour porpoises (Phocoena phocoena) from Swedish waters.”",
+   "url": "https://doi.org/10.3390/ani12030369"
+  },
+  {
+   "n": 8,
+   "text": "Dujon et al. 2026, Proceedings of the Royal Society B. “The cost of fame for popular species: strong risk of biases in comparative oncology of captive species.”",
+   "url": "https://doi.org/10.1098/rspb.2026.0504"
+  },
+  {
+   "n": 9,
+   "text": "Butler et al. 2025, Proceedings of the National Academy of Sciences. “No evidence for Peto’s paradox in terrestrial vertebrates.”",
+   "url": "https://doi.org/10.1073/pnas.2422861122"
+  },
+  {
+   "n": 10,
+   "text": "Vincze et al. 2025, Nature Communications. “Immunological surveillance against cancer across mammals.”",
+   "url": "https://doi.org/10.1038/s41467-025-65286-x"
+  }
+ ],
+ "sketch": "sketches/porpoise-cancer-scans.svg"
+}

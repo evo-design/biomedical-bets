@@ -1,0 +1,230 @@
+{
+  "slug": "pnpla3-b6-exon",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Gastroenterology",
+  "modality": "Data quality",
+  "topics": [
+    "Mouse strains",
+    "Fatty liver disease",
+    "Animal models"
+  ],
+  "title": "C57BL/6 and 15 other inbred strains may lack *Pnpla3*'s last coding exon, making “mouse PNPLA3” a strain trait",
+  "short": "*Pnpla3* exon lost in C57BL/6",
+  "card": "C57BL/6 and 15 other strains may lack the last coding exon of *Pnpla3*, the mouse version of the leading inherited risk gene for fatty liver disease. Mixed-strain models may carry both forms.",
+  "significance": "The mouse version of PNPLA3, the protein behind the strongest common inherited risk factor for fatty liver disease, may differ in length from one mouse strain to another. In C57BL/6, the strain of the mouse reference genome and of most mouse research, a small deletion removes the gene's last coding exon, so the protein stops at 384 residues. Mice of the 129 strain and most other strains encode a 413-residue form whose extra tail is also found in rats. Reviews describe the short form as the mouse protein. The result matters beyond liver research because it shows how a quirk of one reference strain can pass for a fact about a species. Crosses and engineered lines that mix C57BL/6 with other strains may carry both forms without anyone checking.",
+  "summary": "We propose that the 384-residue protein usually described as mouse PNPLA3 is the product of a C57BL/6 allele that has lost the gene's last coding exon, and that 129 mice and most other strains make a 413-residue protein whose extra 29 residues are conserved in rats and in two other *Mus* species. The human I148M variant of PNPLA3 is the strongest common inherited risk factor for fatty liver disease [1], mice carrying the variant are its main animal models [2][3], and they are used to test drugs that lower PNPLA3 [3]. Reviews give the mouse protein as 384 residues long [4][5], and one notes that the human protein is “97 amino acids longer than its mouse counterpart” [6]. The longer form is public. The reviewed UniProt entry for mouse PNPLA3 is 413 residues long. It is built from a complementary DNA (cDNA) cloned from 3T3-L1 fat cells, a line from Swiss mice (given as SWR/J in UniProt) [7], and from a mammary cDNA labeled C57BL/6J. The Mouse Genomes Project lists the strain difference as variant rs227648187 [8], annotated by Ensembl only as a 3′ untranslated region variant. No one had described how the difference is distributed among strains or what it means for mouse studies.\n\nWe aligned 19 mouse genome assemblies in Ensembl release 116, most of them strain genomes [9]. In C57BL/6J, C57BL/6NJ, A/J, BALB/cJ, C3H/HeJ, CBA/J, and NOD/ShiLtJ, a 104-bp deletion removes the last 23 bases of intron 8, including the AG splice acceptor, and 81 of the 91 coding bases of exon 9 (Fig. 1A, C). The other 12 genomes keep the segment. All but *M. spretus*, whose exon has a stop at its second codon, encode a tail that closely matches rat residues 397 to 425. Without the exon, the C57BL/6J reading frame runs one base into intron 8 and stops at a TAA codon, ending the protein at residue 384, which aligns with human residue 406 (Fig. 1B). In the long form, residues 1 to 384 are identical to the C57BL/6J protein, and residues 385 to 413 correspond, with low similarity, to part of the human C-terminal region (residues 407 to 481). Genotypes of the 52 strains in the current Mouse Genomes Project release match the assembly calls wherever the two overlap. Across the panel, 16 strains share the C57BL/6J state and 36 carry the segment, including all three 129 substrains it holds (Fig. 1D).\n\nIf the claim is right, statements about the length and C-terminus of mouse PNPLA3 describe one group of strains. Crosses of C57BL/6 with 129, DBA/2J, or other long-allele strains would carry both forms. The BXD panel of C57BL/6J by DBA/2J recombinant strains [10] segregates them, as do the Collaborative Cross and Diversity Outbred mice, 3 of whose 8 founders carry the deletion [11]. The first I148M knock-in mice were kept on a mixed 129 and C57BL/6J background with littermate controls, and the study does not state which parental chromosome carries the targeted allele [2]. The consequences for the I148M models themselves are limited. A knock-in made in C57BL/6N embryonic stem cells, with no 129 sequence at the locus, still had more liver fat than wild-type littermates and responded to PNPLA3 silencing [3], so the I148M phenotype does not depend on the exon. The lost residues lie outside four helices that target PNPLA3 to lipid droplets [12], and no function is known for them. Genotyping the exon in engineered and panel mice, and comparing the two forms in liver cells, would be the most direct tests.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a schematic of the Pnpla3 3′ end in 129S1 and C57BL/6J with the 104-bp deletion over the last exon's acceptor, bars comparing human, rat, and the two mouse proteins, a table of 19 mouse genomes and rat with the segment present or deleted and the encoded tail, and lists of 52 Mouse Genomes Project strains by allele.",
+      "caption": "*Pnpla3*'s last coding exon is deleted in C57BL/6J and six other mouse genomes and kept, with a conserved coding tail, in the rest. (A) The 3′ end of *Pnpla3* (not to scale). In 129S1/SvImJ, exon 8 splices to exon 9 (dark blue, coding; light, untranslated). The dashed box marks the 104 bases missing from C57BL/6J (GRCm39 chr15, between 84,071,979 and 84,071,980): the last 23 intronic bases, including the AG acceptor, and 81 of the 91 coding bases of exon 9. In C57BL/6J the reading frame continues 1 base into intron 8 and stops at a TAA codon (asterisk). (B) Protein lengths. Green, the four amphipathic helices (human residues 345 to 402) that target PNPLA3 to lipid droplets [12]; blue, the residues encoded by the last exon in rat (397 to 425) and the long mouse form (385 to 413); light blue, the human residues after the one aligned with mouse residue 384 (407 to 481), to part of which the mouse tail corresponds with low similarity. The C57BL/6J protein ends at the residue aligned with human 406 (global alignment with BLOSUM62). (C) The deleted segment in 19 *Mus* genomes and rat: whether it is present, its identity to 129S1, and the residues encoded from the exon's acceptor (the codon split across the junction completes residue 384). (D) Mouse Genomes Project genotypes at the site (52 strains; the C57BL/6J reference is not among them). One wild-derived strain, LEWES/EiJ, is heterozygous.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "A 104-bp deletion removes the splice acceptor and most of the coding sequence of *Pnpla3*'s last exon in C57BL/6J.",
+      "body": "We aligned the C57BL/6J (GRCm39) and 129S1/SvImJ sequences downstream of exon 8, the last exon the two strains share, end to end. The only gap longer than 20 bases is a 104-base segment present in 129S1 (chr15, 81,198,397 to 81,198,500) and absent from C57BL/6J, between GRCm39 positions 84,071,979 and 84,071,980. A 1-base repeat at the junction lets the gap be placed one base further along. The segment holds the last 23 bases of intron 8, among them the AG acceptor, and the first 81 of the exon's 91 coding bases (89.0%), leaving 10. In 129S1, splicing exon 8 to this acceptor completes arginine 384 and adds 29 residues, SRASKDDHRMLKHGHHPSPHKPQGNSAGL, which are exactly residues 385 to 413 of the reviewed UniProt protein Q91WW7. Residues 1 to 384 of that protein match the C57BL/6J protein with 0 differences. The GRCm39 canonical model has 8 exons, compared with 9 for human *PNPLA3* [4]. Its reading frame runs 1 base past the exon-8 splice donor, completing arginine 384, and stops at the TAA codon that follows.",
+      "limitations": "The structure comes from genomic sequence and the reviewed protein. We did not examine liver RNA from long-allele strains to confirm that they splice the exon, although two cDNAs behind the reviewed entry contain all 81 coding bases.",
+      "data": "Ensembl release 116 (REST): GRCm39 and 129S1_SvImJ_v3 regions of *Pnpla3* (gene ± 5 kb), GRCm39 transcript models, the protein of transcript ENSMUST00000045289; UniProt Q91WW7 and E9QNZ9.",
+      "method": "Global alignment of 2.5 kb of C57BL/6J and 2.7 kb of 129S1 sequence starting at the last 40 bases of exon 8 (Biopython; match 2, mismatch −3, gap opening −8, extension −0.5, free end gaps). The acceptor is the AG inside the segment whose exon, spliced to the exon-8 donor, reproduces the C-terminus of Q91WW7 exactly; only one AG does. The C57BL/6J protein was rebuilt from the canonical model's exons and checked against the Ensembl protein."
+    },
+    {
+      "heading": "Seven of 19 mouse genomes carry the deletion, and the 12 that keep the segment encode a conserved C-terminal tail.",
+      "body": "The segment is absent, with identical breakpoints, from the assemblies of C57BL/6J, C57BL/6NJ, A/J, BALB/cJ, C3H/HeJ, CBA/J, and NOD/ShiLtJ. It is present, at 100% identity to 129S1, in AKR/J, DBA/2J, FVB/NJ, LP/J, NZO/HlLtJ, PWK/PhJ, and WSB/EiJ, and at 99% in CAST/EiJ. Three other *Mus* species and rat keep it at 88% to 96% identity, and in all of them the exon is preceded by an AG acceptor (Fig. 1C). The encoded tail is identical in eight lab and wild-derived strains, differs at one residue in CAST/EiJ, and keeps its final motif (PSxHKPQG) in *M. caroli*, *M. pahari*, and rat, where it is residues 397 to 425 of a 425-residue protein. *M. spretus* is the exception. Its exon has a stop at the second codon, so this species would make a short protein by a different route. Among the eight founders of the Collaborative Cross and Diversity Outbred mice [11], A/J, C57BL/6J, and NOD/ShiLtJ carry the deletion, and 129S1/SvImJ, NZO/HlLtJ, CAST/EiJ, PWK/PhJ, and WSB/EiJ do not.",
+      "limitations": "Each strain is represented by one assembly, so a local assembly error is possible in principle, although the strain calls match independent short-read genotypes (next item). The deletion's age and origin were not studied.",
+      "data": "Ensembl release 116 (REST): *Pnpla3* regions in GRCm39, 15 other mouse strain assemblies [9], *M. spretus*, *M. caroli*, *M. pahari*, and rat (GRCr8); rat protein ENSRNOT00000015767.",
+      "method": "The 129S1 sequence from 300 bases before to 300 bases after the segment was aligned locally to each gene region (match 2, mismatch −3, gap opening −6, extension −1). The segment is present when at least 90% of its bases align and deleted when at most 10% align while at least 250 bases of each flank do. The tail was translated from the aligned acceptor, in the frame set by the two bases of the split codon in exon 8."
+    },
+    {
+      "heading": "Mouse Genomes Project genotypes of 52 strains agree with the assemblies and place all three 129 substrains on the long side.",
+      "body": "The Mouse Genomes Project [8], in its current release (EVA study PRJEB53906), records the segment as an insertion relative to GRCm39 at the same position, in four slightly different versions. Of its 52 strains, 16 share the C57BL/6J state and 36 carry the segment, 1 of them (LEWES/EiJ) as a heterozygote (Fig. 1D). The 16 C57BL/6J-like strains include C57BL/6NJ, C57BL/10J, C57BL/10SnJ, C57L/J, C58/J, and B10.RIII, together with A/J, both BALB/c substrains, both C3H substrains, CBA/J, CE/J, NOD/ShiLtJ, NZW/LacJ, and ST/bJ. Among the 36 carrying the segment are 129P2/OlaHsd, 129S1/SvImJ, and 129S5/SvEvBrd, DBA/1J and DBA/2J, FVB/NJ, SWR/J (the strain UniProt gives for the first cDNA behind the reviewed entry [7]), and C57BR/cdJ, the one member of the C57 family that keeps the exon. For the 16 strains present in both sets, the genotype call and the assembly call agree in all 16. Ensembl lists the variant as rs227648187 with the consequence “3_prime_UTR_variant”, because in the C57BL/6J models the region lies outside the coding sequence.",
+      "limitations": "The genotypes come from short reads aligned to C57BL/6J, so a 104-base insertion is called by local assembly. The calls agree with the assemblies but are not fully independent of them. The panel holds one animal per strain, and substrains not in it (for example 129S6 or 129X1) are not covered.",
+      "data": "EVA REST, study PRJEB53906 (Mouse Genomes Project), records at GRCm39 chr15:84071900-84072060; Ensembl variation record rs227648187.",
+      "method": "A strain carries the segment if any of the four insertion records gives it a non-reference allele and shares the C57BL/6J state if all four give 0/0. Concordance compares these calls with the assembly calls for the 16 strains that have both."
+    },
+    {
+      "heading": "Reference records present the C57BL/6 protein as the mouse protein, although the reviewed protein entry is the long form.",
+      "body": "Reviews of PNPLA3 state that “mouse Pnpla3 (384 amino acids) is much smaller than human PNPLA3 protein” [4], that “the mouse PNPLA3 is 384” residues against 481 [5], and that the human protein is “97 amino acids longer than its mouse counterpart” [6], which is the difference between 481 and 384. The GRCm39 canonical protein and its UniProt model (E9QNZ9) are 384 residues long. The 6 other protein-coding GRCm39 models in Ensembl, of 332 to 432 residues, all end their coding sequences upstream of the deleted exon, although 2 have untranslated ends that run past it. The reviewed entry Q91WW7, in contrast, has 413 residues and rests on two cDNAs: AY037763, from 3T3-L1 fat cells, a line from Swiss mice (SWR/J in UniProt) [7], and BC028792, labeled C57BL/6J. Both contain all 81 coding bases that C57BL/6J lacks. The second record's label conflicts with both C57BL/6 assemblies and with the five other C57-family strains in the Mouse Genomes Project panel that share the deletion. Possible explanations are a strain mix-up in the cDNA library or mice from a colony that carried another allele, and the record cannot tell them apart.",
+      "limitations": "Statements in reviews about protein length are summaries, and their authors may have meant the reference strain. We read three reviews and the protein and cDNA records, not every source that describes the mouse protein.",
+      "data": "UniProt Q91WW7 (entry version 141) and E9QNZ9; GenBank AY037763 and BC028792; Ensembl release 116 GRCm39 *Pnpla3* transcript models; review texts [4][5][6] (read December 27, 2026).",
+      "method": "The 81 lost coding bases were aligned locally to each cDNA (81 of 81 identical in both). Strain labels were read from the GenBank source features and from UniProt's reference lines. Alternative models were taken from the Ensembl gene record, and their last coding base compared with the deletion's position."
+    },
+    {
+      "heading": "The first I148M knock-in lines carry a mixed 129 and C57BL/6J background whose chromosome at *Pnpla3* is not stated.",
+      "body": "Mouse Genome Informatics lists the background of every phenotyped genotype of the I148M and S47A knock-in alleles (Pnpla3<tm1.1Hobb> and Pnpla3<tm2.1Hobb>) as “involves: 129 * C57BL/6J”. The study that made them states that “the mice were on a mixed background (129/Sv and C57Bl/6J)”, that experiments used offspring crossed with C57BL/6J with littermate controls, and that “the 8 exons of Pnpla3” were sequenced in the lines (Supporting Information) [2]. If the targeted chromosome came from 129, knock-in mice would carry the long allele next to the mutation and their wild-type littermates mostly the C57BL/6 allele. Backcrossing would not separate the two, because the exon and the mutation lie in the same gene. A 2026 study of I148M knock-in mice obtained from Regeneron, the company of two authors of [2], bred them on C57BL/6 for more than ten generations and used C57BL/6 mice from a vendor, not littermates, as controls [13]. A second knock-in line was made in C57BL/6N embryonic stem cells and backcrossed to C57BL/6N, so its mutant and control mice share the deletion [3].",
+      "limitations": "None of the published methods we read report which chromosome was targeted in the mixed-background lines, so it is unknown whether they carry the long allele. A PCR across the deletion would answer the question.",
+      "data": "MGI_PhenoGenoMP report (Mouse Genome Informatics, downloaded December 24, 2026); methods and supplements of [2], [3], and [13].",
+      "method": "All MGI genotype rows naming a *Pnpla3* allele were extracted with their background strings. Methods and supplementary texts were read for embryonic stem cell origin, backcrossing, and controls."
+    }
+  ],
+  "against": [
+    {
+      "heading": "A knock-in made without any 129 sequence reproduced the main I148M phenotype, so the deletion cannot explain it.",
+      "body": "The knock-in made in C57BL/6N embryonic stem cells carries the C57BL/6 allele in both mutant and control mice, yet on a high-sucrose diet the mutant mice “had higher liver fat content than the wild-type littermates”, and silencing *Pnpla3* lowered liver fat by 25% only in them [3]. Mice carrying human PNPLA3 with I148M also accumulate the protein on lipid droplets [14]. Whatever the strain difference does, the core finding that I148M causes fatty liver in mice does not rest on it."
+    },
+    {
+      "heading": "The lost residues lie outside the helices known to target PNPLA3 to lipid droplets, and no function is known for them.",
+      "body": "Four amphipathic helices at human residues 345 to 402 target PNPLA3 to lipid droplets [12], and the C57BL/6 protein keeps their mouse counterparts, since it ends at the residue aligned with human 406. A structural model of human PNPLA3 dropped residues 409 to 481 as low-confidence [15], which suggests a flexible tail. No study has compared the 384- and 413-residue mouse proteins, so the deletion may change nothing that matters for liver biology."
+    },
+    {
+      "heading": "Which forms C57BL/6 and long-allele livers actually make has not been measured.",
+      "body": "Ensembl lists 6 other protein-coding C57BL/6J models of 332 to 432 residues, 5 of them with other C-terminal exons (the sixth skips an internal exon and keeps the canonical end), so C57BL/6 cells may make tails that our comparison ignores. A cDNA labeled C57BL/6J contains the full exon, contrary to both C57BL/6 assemblies. No liver RNA or protein data from 129, DBA/2J, or FVB mice were examined here, so the claim that these strains make the 413-residue protein rests on genomic sequence, two cDNAs, and conservation."
+    },
+    {
+      "heading": "The strain difference has been public for years in protein and variant databases, even if its pattern was not described.",
+      "body": "The 413-residue protein has been the reviewed UniProt entry since 2003, built on a 2001 cDNA [7], and the deletion is catalogued as rs227648187. Specialists who work with these databases may already account for the difference. This page adds the strain distribution, the mechanism, and the consequences for crosses and engineered lines rather than the sequences themselves."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check public liver RNA by strain",
+        "plan": "Count reads joining exon 8 to exon 9 in public liver RNA sequencing from 129, DBA/2J, FVB, and C57BL/6 mice, including BXD and Diversity Outbred liver data, and read the C-terminal peptides in public liver proteomics of the same strains.",
+        "outcomes": "Exon 8 to 9 junctions in long-allele strains only, with the 29-residue peptides detected, would confirm that the strains make different proteins. Junctions without peptides would point to an unstable tail, and no junctions in long-allele livers would make the exon a genomic feature without a liver product."
+      },
+      {
+        "title": "Genotype the exon in engineered and panel mice",
+        "plan": "Run a PCR across the deletion in the mixed-background I148M and S47A knock-in lines and their controls, in congenic and humanized *Pnpla3* lines, and in the BXD and Collaborative Cross strains used for liver-fat genetics.",
+        "outcomes": "A long allele linked to the knock-in in lines with C57BL/6 controls would call for re-testing their comparisons with matched controls. Linkage in some lines only would limit the concern to those, and the C57BL/6 allele throughout would leave the published comparisons unaffected."
+      },
+      {
+        "title": "Compare the two mouse proteins",
+        "plan": "Express the 384- and 413-residue mouse proteins, each with and without I148M, in hepatocytes, and measure lipid-droplet binding, protein turnover, triglyceride hydrolysis, and fatty-acid transfer. Restore the exon in C57BL/6J mice by genome editing and compare liver fat on a high-sucrose diet.",
+        "outcomes": "A difference in turnover or droplet binding between the two forms, larger with I148M, would make the strain allele a modifier of the model. Small differences in cells without an effect in edited mice would point to a minor role, and no differences would make the tail a curiosity for annotation only."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which mouse crosses carry both forms?",
+      "a": "Any cross between a deletion strain (the C57BL/6 family, A/J, BALB/c, C3H, CBA, NOD, NZW) and a long-allele strain (129, DBA, FVB, AKR, SWR, and most wild-derived strains) segregates the two. The BXD recombinant strains [10] and the Collaborative Cross and Diversity Outbred mice [11] are the most widely used examples, and liver-fat mapping in them could test whether the exon has an effect."
+    },
+    {
+      "q": "Do other C57BL/6 alleles stand in for the mouse protein in reference resources?",
+      "a": "The Mouse Genomes Project and strain assemblies [8][9] make such cases easy to find. A coding change present in C57BL/6J and absent in most other strains can be listed in the variant tables while being annotated against the C57BL/6J gene model, as rs227648187 is. Checking the reference proteins of genes used as disease models against the strain assemblies would show how often the species is described from one strain's allele."
+    }
+  ],
+  "prior_art": "The long form has been public for years. The reviewed UniProt protein Q91WW7 is the 413-residue form, built from a cDNA of 3T3-L1 fat cells, a line from Swiss mice [7], and a cDNA labeled C57BL/6J. The Mouse Genomes Project records the strain difference as rs227648187 [8], annotated by Ensembl as a 3′ untranslated region variant. Reviews give the 384-residue C57BL/6 protein as the mouse protein [4][5][6]. The methods of the knock-in studies record their backgrounds and stem cells [2][3], and the C57BL/6N-derived line shows that the I148M phenotype does not depend on the exon [3]. We add a description of the deletion that removes the exon's acceptor and its distribution across 19 assemblies and 52 strains, including the founders of widely used mouse panels. We also set out its consequences for how mouse PNPLA3 is described and how strain crosses and knock-in lines should be genotyped.",
+  "data": [
+    {
+      "name": "Ensembl release 116",
+      "detail": "*Pnpla3* gene regions in GRCm39, 15 other mouse strain assemblies, three other *Mus* species, and rat; GRCm39 transcript models; protein sequences; variant rs227648187.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    },
+    {
+      "name": "Mouse Genomes Project genotypes (EVA PRJEB53906)",
+      "detail": "Genotypes of 52 strains at the deletion site.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/eva",
+          "url": "https://www.ebi.ac.uk/eva/?eva-study=PRJEB53906"
+        }
+      ]
+    },
+    {
+      "name": "UniProt and GenBank",
+      "detail": "Mouse PNPLA3 entries Q91WW7 and E9QNZ9, human Q9NST1, and the cDNAs AY037763 and BC028792.",
+      "links": [
+        {
+          "label": "uniprot.org/uniprotkb/Q91WW7",
+          "url": "https://www.uniprot.org/uniprotkb/Q91WW7/entry"
+        }
+      ]
+    },
+    {
+      "name": "Mouse Genome Informatics",
+      "detail": "Genotype backgrounds of the *Pnpla3* knock-in alleles (MGI_PhenoGenoMP report).",
+      "links": [
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Romeo et al. 2008, Nature Genetics. “Genetic variation in PNPLA3 confers susceptibility to nonalcoholic fatty liver disease.”",
+      "url": "https://doi.org/10.1038/ng.257"
+    },
+    {
+      "n": 2,
+      "text": "Smagris et al. 2015, Hepatology. “Pnpla3I148M knockin mice accumulate PNPLA3 on lipid droplets and develop hepatic steatosis.”",
+      "url": "https://doi.org/10.1002/hep.27242"
+    },
+    {
+      "n": 3,
+      "text": "Lindén et al. 2019, Molecular Metabolism. “Pnpla3 silencing with antisense oligonucleotides ameliorates nonalcoholic steatohepatitis and fibrosis in Pnpla3 I148M knock-in mice.”",
+      "url": "https://doi.org/10.1016/j.molmet.2019.01.013"
+    },
+    {
+      "n": 4,
+      "text": "Dong 2019, Frontiers in Medicine. “PNPLA3, a potential therapeutic target for personalized treatment of chronic liver disease.”",
+      "url": "https://doi.org/10.3389/fmed.2019.00304"
+    },
+    {
+      "n": 5,
+      "text": "BasuRay 2019, Adipocyte. “PNPLA3-I148M: a problem of plenty in non-alcoholic fatty liver disease.”",
+      "url": "https://doi.org/10.1080/21623945.2019.1607423"
+    },
+    {
+      "n": 6,
+      "text": "Ramandi et al. 2025, Liver International. “Experimental models to investigate PNPLA3 in liver steatosis.”",
+      "url": "https://doi.org/10.1111/liv.70091"
+    },
+    {
+      "n": 7,
+      "text": "Baulande et al. 2001, Journal of Biological Chemistry. “Adiponutrin, a transmembrane protein corresponding to a novel dietary- and obesity-linked mRNA specifically expressed in the adipose lineage.”",
+      "url": "https://doi.org/10.1074/jbc.M105193200"
+    },
+    {
+      "n": 8,
+      "text": "Keane et al. 2011, Nature. “Mouse genomic variation and its effect on phenotypes and gene regulation.”",
+      "url": "https://doi.org/10.1038/nature10413"
+    },
+    {
+      "n": 9,
+      "text": "Lilue et al. 2018, Nature Genetics. “Sixteen diverse laboratory mouse reference genomes define strain-specific haplotypes and novel functional loci.”",
+      "url": "https://doi.org/10.1038/s41588-018-0223-8"
+    },
+    {
+      "n": 10,
+      "text": "Ashbrook et al. 2021, Cell Systems. “A platform for experimental precision medicine: the extended BXD mouse family.”",
+      "url": "https://doi.org/10.1016/j.cels.2020.12.002"
+    },
+    {
+      "n": 11,
+      "text": "Churchill et al. 2004, Nature Genetics. “The Collaborative Cross, a community resource for the genetic analysis of complex traits.”",
+      "url": "https://doi.org/10.1038/ng1104-1133"
+    },
+    {
+      "n": 12,
+      "text": "Teskey et al. 2025, Journal of Biological Chemistry. “Lipid droplet targeting of the lipase coactivator ABHD5 and the fatty liver disease-causing variant PNPLA3 I148M is required to promote liver steatosis.”",
+      "url": "https://doi.org/10.1016/j.jbc.2025.108186"
+    },
+    {
+      "n": 13,
+      "text": "Arthur et al. 2026, FASEB BioAdvances. “The human PNPLA3 I148M polymorphism alters the renal kinome and transporters to cause hyperfiltration and hypertension.”",
+      "url": "https://doi.org/10.1096/fba.2026-00222"
+    },
+    {
+      "n": 14,
+      "text": "BasuRay et al. 2019, PNAS. “Accumulation of PNPLA3 on lipid droplets is the basis of associated hepatic steatosis.”",
+      "url": "https://doi.org/10.1073/pnas.1901974116"
+    },
+    {
+      "n": 15,
+      "text": "Wang et al. 2025, Journal of Hepatology. “PNPLA3(148M) is a gain-of-function mutation that promotes hepatic steatosis by inhibiting ATGL-mediated triglyceride hydrolysis.”",
+      "url": "https://doi.org/10.1016/j.jhep.2024.10.048"
+    }
+  ],
+  "sketch": "sketches/pnpla3-b6-exon.svg"
+}

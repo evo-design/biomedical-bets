@@ -1,0 +1,250 @@
+{
+  "slug": "ltr10f-colonocytes",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Gene therapy",
+  "topics": [
+    "Chromatin accessibility",
+    "Endogenous retroviruses",
+    "Colorectal cancer"
+  ],
+  "title": "As a family, LTR10F elements called cancer-specific may be more open in mature colon cells than in tumors",
+  "short": "LTR10F in colonocytes",
+  "card": "In one single-cell study, these retroviral elements were 2.7-fold more open in mature colon cells than in colorectal tumor cells. Cancer-only therapies built on them would need testing against mature colon cells.",
+  "significance": "A family of ancient viral DNA switches, described as turned on specifically in colorectal cancer, appears to be more open in the healthy absorptive cells that line the colon than in the tumors themselves. Earlier work compared tumors with whole normal tissue, where these cells are a small minority, or with crypt epithelium, whose stem and progenitor cells tumors resemble. If the bet is right, anyone building a cancer-only gene therapy promoter, tumor sensor, or silencing strategy on this family should test it first against mature colon cells, where a family-wide switch could leak. The claim concerns open chromatin (DNA reachable by regulatory proteins), not proven switch activity, and it applies to the family as a whole. Copies known to drive two tumor genes, ATG12 and XRCC4, stay tumor-biased.",
+  "summary": "We propose that LTR10F, an endogenous retrovirus subfamily described as a colorectal cancer-specific enhancer family [1], is as a whole more accessible in normal mature colonocytes than in colorectal tumor cells. Mature colonocytes, not bulk normal colon or crypt stem cells, would then be the hardest negative control for any sensor, promoter, or switch built on LTR10F. This is a subfamily-level claim. The copies at *ATG12* and *XRCC4*, two genes these elements drive in cancer cells, stay more accessible in tumors (Fig. 1E). Ivancevic et al. showed that LTR10A and LTR10F copies gain enhancer marks in colorectal tumors, respond to MAPK signaling through AP-1, and regulate genes such as *ATG12* and *XRCC4* [1]. Their chromatin comparisons with normal tissue were all bulk: chromatin states of adult tissues, subtracted to define cancer-specific regions, and enhancer marks in healthy colon and in normal tissue next to tumors. They wrote: “We found no evidence for LTR10 enhancer activity in normal tissues” [1]. Their one single-cell comparison was RNA, in which LTR10 transcripts were found in tumor epithelium of 12 of 36 patients [1][2], and they noted that “analysis of single-cell ATAC-seq (scATAC-seq) datasets would be critical for identifying patient-relevant LTR10 regulatory elements” [1]. We did that analysis. We counted Tn5 insertions, the readout of chromatin accessibility, at the 384 LTR10F copies in each labeled cell type of public single-cell chromatin data.\n\nIn the one study that profiled both tumors and normal colon (Becker et al. [3]), mature colonocytes of two organ donors were 2.7-fold more accessible at LTR10F than the carcinoma epithelium of five patients (log2 −1.41, 95% CI −1.91 to −0.91; Fig. 1A, C). The difference held in a comparison with colonocytes of four familial adenomatous polyposis patients (2.2-fold), with genome or local background, after matching nuclei on quality, on uniquely mappable copies only, and with any one donor left out. Of 500 LTR subfamilies, LTR10F was the most colonocyte-biased, with LTR10A second (Fig. 1D). Accessibility rose 4.7-fold from crypt stem cells to colonocytes. Tumor epithelium was 1.8-fold above stem cells and level with transit-amplifying cells (Fig. 1A, Fig. 2B). Across laboratories, malignant cells of 12 TCGA colon cancers [4] were not more accessible than colonocytes of 15 ascending-colon donors [5] or of transverse colon [6]. Colonocytes were 1.13- and 1.33-fold higher after promoter normalization (CIs include parity) and about 2-fold higher with genome or local background (Fig. 1B, C). In both comparisons LTR10F ranked second of 500 subfamilies toward colonocytes, despite a laboratory offset that made the median subfamily 2.0- and 1.8-fold higher in tumors.\n\nBulk comparisons can hide this because colonocytes are few in whole tissue. In the organ donors' colon, colonocytes were 5% of nuclei and supplied 12% of LTR10F insertions, and tumor tissue and normal tissue were level (Fig. 2A, B). Colonocytes were a larger share only in the ascending-colon dataset (31% of nuclei, 47% of insertions). Of 126 copies open in colonocytes, 72 lie outside every active chromatin state in 37 adult tissues [7], so a bulk subtraction would keep them as cancer-specific (Fig. 2C). Two limits apply. First, accessibility is not activity. Copies open in both cell types often carry H3K27ac in normal mucosa [8], but copies open only in colonocytes seldom do (12.5%, against 4.1% of matched shuffled intervals). Nearby gene expression also followed copy accessibility no more than it does for other open regions (Fig. 2D-F). Second, the claim holds for the subfamily, not for every copy. The two copies that form the *ATG12* enhancer of Ivancevic et al. [1], and the two LTR10F copies nearest *XRCC4*, which overlap their *XRCC4* enhancer, were 6.7- and 2.9-fold more accessible in Becker tumors than in colonocytes (Fig. 1E). In TCGA tumors, compared with ascending colon, they were 2.6- and 3.0-fold more accessible (4.1- and 4.8-fold after promoter normalization). These pooled folds are exploratory. Open LTR10 chromatin in normal cells has been reported before. Senapati et al. found LTR10F among the young LTR subfamilies enriched in open chromatin of normal breast luminal epithelium [9], and Frost et al. showed LTR10A copies acting as enhancers in trophoblast [10]. We found no such report for colon epithelium. A reporter driven by LTR10F in differentiated colonocyte organoids, compared with tumor organoids from the same patients, would test most directly whether open copies in colonocytes are also active.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Dot plots, a forest plot, a histogram, and a scatter plot showing that LTR10F accessibility is higher in normal mature colonocytes than in colorectal tumor cells within one study and no lower across laboratories, rises along the crypt axis, and is not explained by normalization, quality, mappability, or donors.",
+      "caption": "LTR10F is more accessible in normal mature colonocytes than in colorectal tumor cells within one study, and tumor cells are no higher across laboratories. (A) Becker et al.: promoter-normalized LTR10F accessibility per donor (dots) and donor mean (bar) along the crypt axis of two organ donors, in colonocytes of four familial adenomatous polyposis (FAP) patients, in polyp epithelium of nine patients, and in five carcinomas (all tumor epithelium and its stem-like and transit-amplifying-like, TA-like, subsets). (B) Other laboratories: ascending colon of 15 donors, colonocyte-like cells of transverse colon, and malignant cells of 12 TCGA colon cancers. (C) Tumor minus colonocyte, log2, with 95% two-level bootstrap CIs (black, Becker et al.; magenta, TCGA against other laboratories; gray, LTR10A); the solid line marks no difference and the dashed line a 1.25-fold colonocyte excess (−0.32); all black intervals lie to its left. Leave one donor out shows the range of the seven estimates, and the uniquely mappable interval resamples copies, then donors. (D) The same contrast for 500 LTR subfamilies with at least 100 copies, and for 132 size-matched ERV1 subfamilies; LTR10F and LTR10A are the two most colonocyte-biased. (E) Each of 384 LTR10F copies in Becker et al., pooled over donors (log10 of promoter-normalized accessibility plus 0.01); open means at least 20 insertions and four times background. Circled: the two copies nearest each of *ATG12* and *XRCC4* (one label per gene).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Panels showing that colonocytes are a minority of normal tissue nuclei, that the choice of normal comparator decides the sign of the tumor contrast, that many colonocyte-open copies escape bulk active-state subtraction, and that H3K27ac and nearby gene expression do not show these copies to be active.",
+      "caption": "Why bulk comparisons called LTR10F cancer-specific, and what is known about activity. (A) Share of nuclei and of LTR10F insertions contributed by colonocytes in each normal donor of three datasets. (B) The comparator decides the sign: LTR10F, tumor minus normal (log2, 95% CI), for whole tissue and for three normal epithelial populations (Becker et al.). (C) Share of LTR10F copies, by accessibility class, that lie in an active Roadmap chromatin state (1_TssA, 6_EnhG, or 7_Enh) in any of 37 adult tissues or in colon or rectum; shuffled are GC- and length-matched intervals. (D) ENCODE H3K27ac at LTR10F copies (copy ± 1 kb) in five normal colon and rectal mucosa samples (mean) and in HCT116 cells, plotted as log2(fold over control + 0.1); dashed lines mark the 95th percentile of shuffled intervals matched to LTR10F and LTR10A copies. (E) Share of copies whose nearest protein-coding gene within 100 kb is expressed at 10 or more counts per million in colonocytes. (F) Spearman correlation between a copy's tumor-versus-colonocyte accessibility bias and its nearest gene's RNA bias, with bootstrap 95% CIs.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Within one study, mature colonocytes are 2.7-fold more accessible at LTR10F than colorectal carcinoma epithelium.",
+      "body": "Becker et al. profiled scATAC libraries from polyps, carcinomas, unaffected mucosa of familial adenomatous polyposis (FAP) patients, and normal colon of two organ donors [3]. Using the authors' cell labels, colonocytes of the two organ donors (2,300 nuclei) exceeded the carcinoma epithelium of five patients (21,872 nuclei) by log2 1.41 (95% CI 0.91 to 1.91; Welch t interval over donors 0.63 to 2.19), and both normal donors were above every carcinoma (Fig. 1A). The difference held with genome background (2.8-fold) or local flanks 5-25 kb from each copy (2.4-fold) as the reference. It also held after reweighting tumor nuclei to the colonocytes' quality distribution (log2 −1.32, CI −1.75 to −0.89), on the 381 uniquely mappable copies, in tumor stem-like and TA-like cells, with any one of seven donors left out (−1.60 to −1.23), and with the 20 most accessible copies removed (−1.28). Colonocytes from four FAP patients were 2.2-fold above the same carcinomas (Welch interval log2 0.42 to 1.80), although one patient supplied both a carcinoma and colonocytes to that comparison. The pooled colonocyte signal was 12.7 times the mean of 100 GC- and length-matched shuffled sets (none reached it). Colonocyte marker promoters were more accessible in colonocytes than in stem cells (relative accessibility 2.13 against 0.60), which confirms the labels.",
+      "limitations": "Only two organ donors supplied normal colonocytes, so the bootstrap interval understates the uncertainty between donors (the Welch interval is wider but still excludes zero), and organ-donor and surgical tissue may differ in handling. The FAP colonocytes come from patients with a germline APC mutation.",
+      "data": "GEO GSE201336 fragment files and the authors' cell labels (Becker et al. 2022); RepeatMasker hg38; GENCODE v44; ENCODE blacklist v2; Umap k100",
+      "method": "Insertions (fragment ends) in each set were divided by the genome background density and then by the same quantity for promoters. Contrasts are differences of donor-mean log2 values with 10,000 two-level bootstrap replicates (donors resampled, cells Poisson-weighted); because two organ donors allow only three distinct resamples, a Welch t interval over donor values is also given for the main contrasts. Quality matching reweighted tumor nuclei over 5 × 5 bins of TSS enrichment and fragment count, keeping the 1,841 colonocytes in bins that also hold tumor nuclei. One further sample labeled adenocarcinoma was left out of the carcinoma group because its metadata record no neoplasia in the profiled piece."
+    },
+    {
+      "heading": "Across laboratories, colon cancer cells are no more accessible at LTR10F than colonocytes, and LTR10F ranks second of 500 subfamilies toward colonocytes.",
+      "body": "Malignant cells of 12 TCGA colon adenocarcinomas (25,920 cells) [4] were compared with colonocytes from the ascending colon of 15 control donors (14,001 cells) [5] and with the colonocyte-like population of transverse colon from four GTEx donors [6]. After promoter normalization, the tumor minus colonocyte contrast was log2 −0.18 (CI −0.50 to 0.13) and −0.41 (CI −0.81 to 0.05). With genome background it was −0.90 and −1.03, and with local flanks −0.97 and −1.01, all with CIs below zero (Fig. 1B, C). Laboratory and protocol differences shift every subfamily: the median LTR subfamily was log2 +1.00 higher in TCGA tumors than in ascending-colon colonocytes, and only 1% were lower. LTR10F, at −0.18, ranked second of 500 toward colonocytes in both cross-laboratory comparisons, so its colonocyte bias survives a large batch offset. Colonocytes exceeded stem cells 3.7-fold in the 15-donor dataset, as in Becker et al.",
+      "limitations": "No cross-laboratory comparison can fully separate biology from protocol, and the promoter-normalized contrasts include parity. The transverse colon dataset holds few colonocyte-like cells (1,085).",
+      "data": "GDC TCGA scATAC fragments and cancer-cell object (Sundaram et al. 2024); GEO GSE273194 with Zenodo labels (Zhao et al. 2026); GEO GSE184462 (Zhang et al. 2021)",
+      "method": "Same statistic and bootstrap as above. The transverse colon group was chosen as the epithelial cluster with the highest colonocyte marker promoter accessibility. Subfamily contrasts used all 500 LTR subfamilies with at least 100 copies, pooled within donors."
+    },
+    {
+      "heading": "The bulk comparison misses colonocytes because they are a minority of whole normal tissue and because tumors resemble crypt cells.",
+      "body": "Colonocytes made up 5% of nuclei in the organ donors' colon and supplied 12% of its LTR10F insertions. In transverse colon the figures were 3% and 8%, and only in the ascending-colon dataset were colonocytes a larger share (31% and 47%; Fig. 2A). At the tissue level, Becker tumors and normal colon were level at LTR10F (log2 −0.12, CI −0.83 to 0.62). The comparator decides the sign: tumor epithelium was 1.8-fold above normal stem cells, level with transit-amplifying cells, and 2.7-fold below colonocytes (Fig. 2B). Polyp epithelium of nine patients was 2.5-fold below colonocytes. Ivancevic et al. defined cancer-specific regions by removing those in active chromatin states of adult tissues [1][7]. Of the 126 LTR10F copies open in colonocytes, 72 lie outside every active state in 37 adult Roadmap tissues and 94 outside every active state in colon and rectum, so such a subtraction would keep them (Fig. 2C).",
+      "limitations": "Ivancevic et al. also reported tumor-specific H3K27ac and RNA, which this accessibility analysis does not contradict. Roadmap states are bulk and lifted over from hg19.",
+      "data": "Becker et al. 2022, GSE184462 and GSE273194 cell labels; Roadmap 15-state chromHMM (hg38 liftover), 127 epigenomes",
+      "method": "Composition is the share of each normal donor's labeled nuclei and LTR10F insertions from colonocytes. Adult tissues are Roadmap primary tissues without gestational age, placenta excluded. A copy counts as active if any base overlaps 1_TssA, 6_EnhG, or 7_Enh."
+    },
+    {
+      "heading": "H3K27ac and nearby gene expression do not show that colonocyte-open copies are active, so their activity is unresolved.",
+      "body": "In five ENCODE colon and rectal mucosa samples [8], 32 of the 126 colonocyte-open copies carried H3K27ac above the 95th percentile of matched shuffled intervals. Most were copies open in both colonocytes and tumor (39% of these were marked). Copies open only in colonocytes were marked at 12.5%, compared with 4.1% of shuffled intervals and 1.2% of copies open in neither (Fig. 2D). Across copies, mucosal H3K27ac correlated with colonocyte accessibility (Spearman 0.64). For RNA, the nearest protein-coding gene of colonocyte-open copies was expressed in colonocytes for 60% of copies in Becker snRNA-seq and 47% in Pelka scRNA-seq [2], above closed copies (36% and 21%) but below open shuffled intervals (76% and 68%; Fig. 2E). A copy's tumor-versus-colonocyte accessibility bias correlated with its nearest gene's RNA bias (Spearman 0.33, CI 0.14 to 0.49, and 0.27, CI 0.07 to 0.46), no more than for open shuffled intervals (0.44 and 0.38; Fig. 2F).",
+      "limitations": "Bulk mucosa dilutes colonocyte marks. Per-cell LTR10F transcripts could not be counted, because the public Becker snRNA-seq reads lack cell barcodes and the Pelka reads are controlled access.",
+      "data": "ENCODE H3K27ac fold-change tracks ENCFF004SRJ, ENCFF650EZM, ENCFF220ZKF, ENCFF705FGY, ENCFF907XXC (mucosa) and ENCFF417BKP (HCT116); GEO GSE201348 (Becker snRNA-seq); GEO GSE178341 (Pelka et al. 2021, 36 normal and 62 tumor donors)",
+      "method": "H3K27ac is the mean fold change over each copy ± 1 kb, averaged over the five mucosa tracks. The marking threshold is the 95th percentile of the shuffled intervals matched to LTR10F and LTR10A copies together, which is why 4.1% of those matched to LTR10F exceed it. RNA pseudobulks summed counts per donor for colonocytes and tumor epithelium. The nearest-gene expression test (R1) and the bias correlation (R2) are primary tests; bias uses a 0.5-insertion pseudocount."
+    },
+    {
+      "heading": "The *ATG12* enhancer copies and the copies nearest *XRCC4* stay tumor-biased, so the claim holds for the subfamily, not for every copy.",
+      "body": "The two LTR10F copies about 87 kb from *ATG12*, which match the LTR10.ATG12 element of Ivancevic et al. [1], had 683 insertions in Becker tumor epithelium and 5 in colonocytes, which gives 6.7-fold higher accessibility in tumors (6.5-fold after promoter normalization). The two copies about 102 and 108 kb upstream of *XRCC4* were 2.9-fold higher in tumors. Compared with ascending-colon colonocytes, TCGA tumors were 2.6-fold (*ATG12*) and 3.0-fold (*XRCC4*) higher, and 4.1- and 4.8-fold after promoter normalization (Fig. 1E). Of 79 copies open in Becker tumor epithelium, 59 were more accessible in colonocytes and 15 were at least two-fold tumor-biased. Of 99 copies open in TCGA tumors, 21 were at least two-fold tumor-biased. Copy number did not explain the subfamily result: in each tumor, coverage of the 1-Mb bins holding LTR10F copies was at most 0.13 log2 units below the genome median.",
+      "limitations": "The *XRCC4* copies were chosen as the two nearest copies; both overlap the LTR10.XRCC4 enhancer regions listed in the supplement of Ivancevic et al. [1]. Copy-level counts are pooled over donors and carry no CI. The pooled folds at these copies are exploratory and descriptive.",
+      "data": "Becker et al. 2022, Sundaram et al. 2024, Zhao et al. 2026 counts; GENCODE v44 transcription start sites",
+      "method": "For each gene, insertions in its two nearest LTR10F copies were summed and divided by their summed length, then by genome background (raw) or promoter density (normalized), pooled over donors. A copy is open with at least 20 insertions and four times background."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Open chromatin is not enhancer activity, and the copies open only in colonocytes show little sign of being active.",
+      "body": "Ivancevic et al. based the cancer-specific label on enhancer marks and RNA as well as chromatin states [1], and this analysis does not contradict their activity data. Copies open only in colonocytes carried H3K27ac in bulk mucosa at 12.5%, compared with 4.1% of shuffled intervals, and nearby genes followed copy accessibility no more than they do for other open regions. If these copies are open but inactive, a sensor or promoter built on LTR10F might not leak in colonocytes at all. That would remove the practical consequence, although the accessibility finding would still stand. Bulk mucosa dilutes colonocyte marks, so the question is unresolved."
+    },
+    {
+      "heading": "The clear colonocyte excess comes from one study with two organ donors, and across laboratories the data show only that tumors are no higher.",
+      "body": "In Becker et al. [3], non-FAP colonocytes came from two organ donors, whose tissue may be handled differently from surgical tumor samples, and the four FAP patients carry a germline APC mutation. Across laboratories, the promoter-normalized contrasts were 1.13- and 1.33-fold toward colonocytes with intervals that include parity, while laboratory offsets moved the median subfamily about 2-fold. LTR10A, which looked similar within Becker, was 2.0-fold higher in TCGA tumors than in ascending-colon colonocytes. The direction for LTR10F is consistent, but the size of its colonocyte excess outside one study is uncertain."
+    },
+    {
+      "heading": "The copies a designer would pick are tumor-biased, so the family-level result may matter little for a real sensor.",
+      "body": "The copies at *ATG12* and *XRCC4* were 6.7- and 2.9-fold more accessible in Becker tumors than in colonocytes, and 15 of 79 tumor-open copies were at least two-fold tumor-biased. Sensors and promoters are usually built from chosen copies, not from a whole subfamily, so a design restricted to tumor-biased copies could avoid the problem. The caveat then applies mainly to approaches that act on the family as a whole, such as silencing strategies or sensors that read every copy. The main practical step is to test candidate copies in differentiated colonocytes."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Profile sorted colonocytes and tumor cells",
+        "plan": "From fresh resections, sort mature colonocytes from normal mucosa and epithelial cells from the tumor of the same patients, and profile LTR10F copies by ATAC and by H3K27ac CUT&Tag, so that colonocyte marks are not diluted by bulk mucosa. Include the *ATG12* and *XRCC4* copies as tumor-biased controls.",
+        "outcomes": "Colonocytes at least as open as tumor cells, with H3K27ac on their open copies, would show the family carries active marks in normal cells. Open chromatin without H3K27ac would suggest poised copies and make the reporter test the main step, and tumor cells more accessible by more than 1.25-fold would count against the family-level claim."
+      },
+      {
+        "title": "Compare reporters in matched organoids",
+        "plan": "Introduce a reporter driven by an LTR10F consensus, and one driven by a pool of colonocyte-open copies, into differentiated colonocyte organoids, stem-like organoids, and tumor organoids from the same patients, alongside ATAC and H3K27ac profiling of each. Compare reporter output across the three.",
+        "outcomes": "Output in differentiated colonocytes at least half that in tumor organoids, with H3K27ac on colonocyte-open copies, would show the family can switch on in normal cells. Output under one fifth despite open chromatin would mean the open copies are poised rather than active, and values in between would point to choosing individual copies rather than the family."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does the same hold for LTR10A?",
+      "a": "Not robustly. Within Becker et al., colonocytes were 2.5-fold above tumor epithelium at LTR10A, but TCGA tumors were 2.0-fold above ascending-colon colonocytes and level with transverse colon. The LTR10A result therefore depends on the laboratory, so LTR10A is left out of the claim."
+    },
+    {
+      "q": "Could a sensor built from selected copies keep tumor specificity?",
+      "a": "Possibly. The copies near *ATG12* and *XRCC4* and about one in five tumor-open copies were at least two-fold tumor-biased in each comparison. A design restricted to such copies would avoid the subfamily-wide problem, but it should be tested in differentiated colonocytes, which the bulk data never sampled."
+    },
+    {
+      "q": "Is open LTR chromatin in normal epithelium unusual?",
+      "a": "No. Senapati et al. found LTR10F and LTR10C accessible in normal breast luminal epithelium [9], Frost et al. showed LTR10A copies acting as enhancers in trophoblast [10], and other endogenous retrovirus LTRs mark or drive genes in normal colon epithelium [11][12]. Colonocyte accessibility of LTR10F fits that pattern."
+    }
+  ],
+  "prior_art": "Ivancevic et al. described LTR10A and LTR10F as colorectal cancer-specific enhancers using bulk normal comparators and a single-cell RNA comparison, and listed the lack of single-cell ATAC analysis as a limitation [1]. Karttunen et al. found LTR10F enriched in gastrointestinal cancer chromatin without normal epithelium data [13]. LTR10F is known to be accessible in normal breast luminal epithelium [9], and LTR10A copies act as enhancers in trophoblast [10]. We found no report of LTR10 accessibility in normal colonocytes or of a cell-resolved comparison with tumors.",
+  "data": [
+    {
+      "name": "Becker et al. 2022 scATAC and snRNA-seq (GEO GSE201336, GSE201348)",
+      "detail": "Fragment files with the authors' cell labels; per-sample gene matrices of normal and tumor samples.",
+      "links": [
+        {
+          "label": "GSE201336",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE201336"
+        },
+        {
+          "label": "GSE201348",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE201348"
+        }
+      ]
+    },
+    {
+      "name": "Zhao et al. 2026 ascending colon scATAC (GEO GSE273194)",
+      "detail": "15 control donors with the authors' cell metadata.",
+      "links": [
+        {
+          "label": "GSE273194",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273194"
+        }
+      ]
+    },
+    {
+      "name": "Zhang et al. 2021 adult tissue scATAC (GEO GSE184462)",
+      "detail": "Transverse colon libraries of five donors.",
+      "links": [
+        {
+          "label": "GSE184462",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE184462"
+        }
+      ]
+    },
+    {
+      "name": "TCGA scATAC (Sundaram et al. 2024)",
+      "detail": "Fragment files of 12 colon adenocarcinomas and the cancer-cell object.",
+      "links": [
+        {
+          "label": "GDC publication page",
+          "url": "https://gdc.cancer.gov/about-data/publications/scATAC-seq-2024"
+        }
+      ]
+    },
+    {
+      "name": "Pelka et al. 2021 scRNA-seq (GEO GSE178341)",
+      "detail": "Count matrix and cell annotations of normal colon and colorectal tumors.",
+      "links": [
+        {
+          "label": "GSE178341",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178341"
+        }
+      ]
+    },
+    {
+      "name": "Roadmap Epigenomics chromHMM and ENCODE H3K27ac",
+      "detail": "15-state hg38 liftover for 127 epigenomes; six H3K27ac fold-change tracks.",
+      "links": [
+        {
+          "label": "egg2.wustl.edu/roadmap",
+          "url": "https://egg2.wustl.edu/roadmap/web_portal/"
+        },
+        {
+          "label": "encodeproject.org",
+          "url": "https://www.encodeproject.org/"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/ltr10f-colonocytes.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Ivancevic et al. 2024, Science Advances. “Endogenous retroviruses mediate transcriptional rewiring in response to oncogenic signaling in colorectal cancer.”",
+      "url": "https://doi.org/10.1126/sciadv.ado1218"
+    },
+    {
+      "n": 2,
+      "text": "Pelka et al. 2021, Cell. “Spatially organized multicellular immune hubs in human colorectal cancer.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.08.003"
+    },
+    {
+      "n": 3,
+      "text": "Becker et al. 2022, Nature Genetics. “Single-cell analyses define a continuum of cell state and composition changes in the malignant transformation of polyps to colorectal cancer.”",
+      "url": "https://doi.org/10.1038/s41588-022-01088-x"
+    },
+    {
+      "n": 4,
+      "text": "Sundaram et al. 2024, Science. “Single-cell chromatin accessibility reveals malignant regulatory programs in primary human cancers.”",
+      "url": "https://doi.org/10.1126/science.adk9217"
+    },
+    {
+      "n": 5,
+      "text": "Zhao et al. 2026, Nature Genetics. “Single-cell analysis of chromatin accessibility in the human intestine identifies regulatory programs and clarifies genetic associations in Crohn’s disease.”",
+      "url": "https://doi.org/10.1038/s41588-026-02755-z"
+    },
+    {
+      "n": 6,
+      "text": "Zhang et al. 2021, Cell. “A single-cell atlas of chromatin accessibility in the human genome.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.10.024"
+    },
+    {
+      "n": 7,
+      "text": "Roadmap Epigenomics Consortium 2015, Nature. “Integrative analysis of 111 reference human epigenomes.”",
+      "url": "https://doi.org/10.1038/nature14248"
+    },
+    {
+      "n": 8,
+      "text": "ENCODE Project Consortium 2020, Nature. “Expanded encyclopaedias of DNA elements in the human and mouse genomes.”",
+      "url": "https://doi.org/10.1038/s41586-020-2493-4"
+    },
+    {
+      "n": 9,
+      "text": "Senapati et al. 2023, Genome Research. “Loss of epigenetic suppression of retrotransposons with oncogenic potential in aging mammary luminal epithelial cells.”",
+      "url": "https://doi.org/10.1101/gr.277511.122"
+    },
+    {
+      "n": 10,
+      "text": "Frost et al. 2023, Nature Structural & Molecular Biology. “Regulation of human trophoblast gene expression by endogenous retroviruses.”",
+      "url": "https://doi.org/10.1038/s41594-023-00960-6"
+    },
+    {
+      "n": 11,
+      "text": "Kanke et al. 2022, Cellular and Molecular Gastroenterology and Hepatology. “Single-cell analysis reveals unexpected cellular changes and transposon expression signatures in the colonic epithelium of treatment-naïve adult Crohn’s disease patients.”",
+      "url": "https://doi.org/10.1016/j.jcmgh.2022.02.005"
+    },
+    {
+      "n": 12,
+      "text": "Dunn, Medstrand & Mager 2003, PNAS. “An endogenous retroviral long terminal repeat is the dominant promoter for human β1,3-galactosyltransferase 5 in the colon.”",
+      "url": "https://doi.org/10.1073/pnas.2134464100"
+    },
+    {
+      "n": 13,
+      "text": "Karttunen et al. 2023, Nature Communications. “Transposable elements as tissue-specific enhancers in cancers of endodermal lineage.”",
+      "url": "https://doi.org/10.1038/s41467-023-41081-4"
+    }
+  ]
+}

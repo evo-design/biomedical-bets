@@ -1,0 +1,528 @@
+{
+ "coloc": {
+  "max_pp4_all": 0.103,
+  "mvp_cond_pp3_min": 0.19,
+  "mvp_pp3_max": 0.9997,
+  "mvp_pp3_min": 0.9996,
+  "mvp_pp4_max": 1.3e-05,
+  "n_glycaemic": 6,
+  "n_runs": 72,
+  "ukb_pp2_range": [
+   0.59,
+   0.91
+  ]
+ },
+ "conditional": {
+  "by_dataset": {
+   "magic_a1c": {
+    "cond_p": 0.13,
+    "cond_z": 1.5,
+    "n_signals": 10,
+    "qc": 0.86,
+    "z": 0.31,
+    "z_expected_from_ld": -1.19
+   },
+   "magic_fg": {
+    "cond_p": 0.42,
+    "cond_z": 0.81,
+    "n_signals": 10,
+    "qc": 0.53,
+    "z": -0.36,
+    "z_expected_from_ld": -1.17
+   },
+   "mvp_a1c": {
+    "cond_p": 0.85,
+    "cond_z": 0.19,
+    "n_signals": 4,
+    "qc": 0.87,
+    "z": -1.1,
+    "z_expected_from_ld": -1.28
+   },
+   "mvp_glu": {
+    "cond_p": 0.34,
+    "cond_z": -0.96,
+    "n_signals": 10,
+    "qc": 0.95,
+    "z": -2.88,
+    "z_expected_from_ld": -1.92
+   },
+   "ukb_a1c": {
+    "cond_p": 0.29,
+    "cond_z": 1.06,
+    "n_signals": 8,
+    "qc": 0.94,
+    "z": -0.46,
+    "z_expected_from_ld": -1.51
+   },
+   "ukb_glu": {
+    "cond_p": 0.45,
+    "cond_z": 0.75,
+    "n_signals": 6,
+    "qc": 0.95,
+    "z": -0.7,
+    "z_expected_from_ld": -1.44
+   }
+  },
+  "cond_z_range": [
+   -0.96,
+   1.5
+  ],
+  "hr_mvp": {
+   "cond_p": 1.2e-09,
+   "cond_z": -6.08,
+   "z": -6.27
+  },
+  "hr_ukb": {
+   "cond_p": 6.8e-05,
+   "cond_z": -3.98,
+   "z": -4.13
+  },
+  "max_abs_r_any": 0.78,
+  "n_cond_p_below_0p05": 0,
+  "n_datasets": 6,
+  "n_proxies_r2_gt_0p8": 0,
+  "qc_r_gck_pair": 0.998,
+  "r_G118S_gck_leads": [
+   -0.055,
+   -0.033
+  ]
+ },
+ "finemapping": {
+  "G118S_in_camk2b_set": false,
+  "G118S_pip": 0.995,
+  "camk2b_p": 2.6e-09,
+  "camk2b_pip": 0.999,
+  "distance_kb": 87.0
+ },
+ "gene_level": {
+  "az_flex": {
+   "G118S_qualifies": false,
+   "carriers": 942,
+   "n99s_carriers": 684,
+   "n99s_pct": 72.6,
+   "n_variants": 63,
+   "other_carriers": 258,
+   "other_variants": 62
+  },
+  "az_models": {
+   "flexdmg": {
+    "beta": -0.115,
+    "carriers": 411,
+    "p": 0.019,
+    "se": 0.049
+   },
+   "flexnonsynmtr": {
+    "beta": 0.194,
+    "carriers": 904,
+    "p": 5.2e-09,
+    "se": 0.033
+   },
+   "ptvraredmg": {
+    "beta": -0.104,
+    "carriers": 365,
+    "p": 0.046,
+    "se": 0.052
+   },
+   "raredmg": {
+    "beta": -0.132,
+    "carriers": 270,
+    "p": 0.03,
+    "se": 0.061
+   },
+   "raredmgmtr": {
+    "beta": -0.149,
+    "carriers": 125,
+    "p": 0.095,
+    "se": 0.089
+   }
+  },
+  "az_n_models": 11,
+  "az_n_public": 5,
+  "fig2a_n_variants": 29,
+  "fig2a_n_with_residue": 29,
+  "genebass_masks": {
+   "missense|LC": {
+    "burden_p": 0.57,
+    "n_variants": 92,
+    "skato_p": 1.3e-05
+   },
+   "pLoF": {
+    "burden_p": 0.81,
+    "n_variants": 14,
+    "skato_p": 1.0
+   },
+   "pLoF|missense|LC": {
+    "burden_p": 0.55,
+    "n_variants": 106,
+    "skato_p": 1.3e-05
+   },
+   "synonymous": {
+    "burden_p": 0.79,
+    "n_variants": 41,
+    "skato_p": 1.0
+   }
+  },
+  "strata": {
+   "AoU_EUR|missense_1e-4<=AF<1e-3": {
+    "beta": 0.006,
+    "n": 3,
+    "p": 0.91,
+    "se": 0.054
+   },
+   "AoU_EUR|missense_AF<1e-4": {
+    "beta": -0.164,
+    "n": 24,
+    "p": 0.0066,
+    "se": 0.06
+   },
+   "AoU_EUR|pLoF": {
+    "beta": -0.272,
+    "n": 1,
+    "p": 0.4,
+    "se": 0.32
+   },
+   "AoU_EUR|pLoF+missense_AF<1e-4": {
+    "beta": -0.168,
+    "n": 25,
+    "p": 0.0047,
+    "se": 0.059
+   },
+   "AoU_EUR|synonymous": {
+    "beta": 0.014,
+    "n": 8,
+    "p": 0.76,
+    "se": 0.045
+   },
+   "AoU_meta|missense_1e-4<=AF<1e-3": {
+    "beta": -0.078,
+    "n": 5,
+    "p": 0.0077,
+    "se": 0.029
+   },
+   "AoU_meta|missense_AF<1e-4": {
+    "beta": -0.077,
+    "n": 40,
+    "p": 0.052,
+    "se": 0.039
+   },
+   "AoU_meta|pLoF": {
+    "beta": -0.114,
+    "n": 2,
+    "p": 0.62,
+    "se": 0.229
+   },
+   "AoU_meta|pLoF+missense_AF<1e-4": {
+    "beta": -0.078,
+    "n": 42,
+    "p": 0.046,
+    "se": 0.039
+   },
+   "AoU_meta|synonymous": {
+    "beta": -0.011,
+    "n": 19,
+    "p": 0.74,
+    "se": 0.033
+   },
+   "Genebass|missense_1e-4<=AF<1e-3": {
+    "beta": 0.29,
+    "n": 1,
+    "p": 7.2e-15,
+    "se": 0.037
+   },
+   "Genebass|missense_AF<1e-4": {
+    "beta": -0.084,
+    "n": 90,
+    "p": 0.026,
+    "se": 0.038
+   },
+   "Genebass|pLoF": {
+    "beta": -0.026,
+    "n": 14,
+    "p": 0.81,
+    "se": 0.105
+   },
+   "Genebass|pLoF+missense_AF<1e-4": {
+    "beta": -0.077,
+    "n": 104,
+    "p": 0.03,
+    "se": 0.035
+   },
+   "Genebass|synonymous": {
+    "beta": 0.013,
+    "n": 41,
+    "p": 0.79,
+    "se": 0.05
+   }
+  },
+  "variant_level": {
+   "G118S|All of Us|AFR": {
+    "af": 0.0011,
+    "beta": -0.052,
+    "p": 0.5,
+    "se": 0.077
+   },
+   "G118S|All of Us|AMR": {
+    "af": 0.0021,
+    "beta": 0.021,
+    "p": 0.72,
+    "se": 0.058
+   },
+   "G118S|All of Us|EUR": {
+    "af": 0.0071,
+    "beta": -0.053,
+    "p": 0.0037,
+    "se": 0.018
+   },
+   "G118S|All of Us|meta": {
+    "af": 0.0046,
+    "beta": -0.049,
+    "p": 0.004,
+    "se": 0.017
+   },
+   "G118S|AstraZeneca 470k|European": {
+    "af": 0.0073,
+    "beta": -0.049,
+    "p": 0.00025,
+    "se": 0.013
+   },
+   "G118S|Genebass|EUR": {
+    "af": 0.0073,
+    "beta": -0.039,
+    "p": 0.0033,
+    "se": 0.013
+   },
+   "N99S|All of Us|AFR": {
+    "af": 8.6e-05,
+    "beta": 0.606,
+    "p": 0.027,
+    "se": 0.274
+   },
+   "N99S|All of Us|AMR": {
+    "af": 7.5e-05,
+    "beta": 0.251,
+    "p": 0.42,
+    "se": 0.308
+   },
+   "N99S|All of Us|EUR": {
+    "af": 0.00017,
+    "beta": 0.573,
+    "p": 1.3e-06,
+    "se": 0.118
+   },
+   "N99S|All of Us|meta": {
+    "af": 0.00013,
+    "beta": 0.542,
+    "p": 1.2e-07,
+    "se": 0.102
+   },
+   "N99S|AstraZeneca 470k|European": {
+    "af": 0.00084,
+    "beta": 0.301,
+    "p": 6.5e-15,
+    "se": 0.039
+   },
+   "N99S|Genebass|EUR": {
+    "af": 0.00093,
+    "beta": 0.29,
+    "p": 7.2e-15,
+    "se": 0.037
+   }
+  }
+ },
+ "glycaemic": {
+  "by_dataset": {
+   "aou_HbA1c": {
+    "beta": -0.0632,
+    "p": 0.038,
+    "se": 0.0304
+   },
+   "aou_glucose": {
+    "beta": -0.054,
+    "p": 0.015,
+    "se": 0.0222
+   },
+   "magic_a1c": {
+    "beta": 0.0044,
+    "p": 0.82,
+    "se": 0.0142
+   },
+   "magic_fg": {
+    "beta": -0.0067,
+    "p": 0.85,
+    "se": 0.0185
+   },
+   "mvp_a1c": {
+    "beta": -0.0187,
+    "p": 0.27,
+    "se": 0.017
+   },
+   "mvp_glu": {
+    "beta": -0.0442,
+    "p": 0.004,
+    "se": 0.0154
+   },
+   "ukb_a1c": {
+    "beta": -0.0066,
+    "p": 0.65,
+    "se": 0.0145
+   },
+   "ukb_glu": {
+    "beta": -0.01,
+    "p": 0.48,
+    "se": 0.0144
+   }
+  },
+  "glucose_pooled_mvp_aou": -0.047,
+  "magic_control_beta": 0.0613,
+  "magic_control_p": 1e-165,
+  "magic_fg_beta_sd": -0.012,
+  "magic_fg_neff": 68000.0,
+  "magic_fg_power": 0.42
+ },
+ "heart_rate": {
+  "aou_lambda_gc": 1.19,
+  "aou_n": 196883,
+  "aou_one_sided_p": 0.0019,
+  "aou_one_sided_p_after_gc": 0.004,
+  "aou_over_mvp": 0.54,
+  "aou_power": 0.946,
+  "by_cohort": {
+   "All_of_Us_Admixed_American": {
+    "beta": 0.02113,
+    "eaf": 0.00214,
+    "p": 0.72,
+    "se": 0.05824
+   },
+   "All_of_Us_African": {
+    "beta": -0.05167,
+    "eaf": 0.0011,
+    "p": 0.5,
+    "se": 0.07667
+   },
+   "All_of_Us_European": {
+    "beta": -0.05298,
+    "eaf": 0.00709,
+    "p": 0.0037,
+    "se": 0.01827
+   },
+   "All_of_Us_all_meta-analysis": {
+    "beta": -0.0488,
+    "eaf": 0.00462,
+    "p": 0.004,
+    "se": 0.01695
+   },
+   "MVP_African_American": {
+    "beta": -0.09546,
+    "eaf": 0.0014,
+    "p": 0.084,
+    "se": 0.05518
+   },
+   "MVP_European": {
+    "beta": -0.0983,
+    "eaf": 0.0071,
+    "p": 3.6e-10,
+    "se": 0.01568
+   },
+   "MVP_Hispanic": {
+    "beta": -0.01022,
+    "eaf": 0.0025,
+    "p": 0.86,
+    "se": 0.05888
+   },
+   "UK_Biobank_European": {
+    "beta": -0.06093,
+    "eaf": 0.00744,
+    "p": 3.7e-05,
+    "se": 0.01476
+   }
+  },
+  "het_p_mvp_ukb": 0.083,
+  "mvp_n": 425748,
+  "other_ancestry_power": {
+   "All of Us|Admixed American": 0.28,
+   "All of Us|African": 0.2,
+   "MVP|African American": 0.29,
+   "MVP|Hispanic": 0.27
+  },
+  "other_ancestry_power_max": 0.29,
+  "pooled_replication": {
+   "beta": -0.058,
+   "p": 4.8e-07,
+   "se": 0.0115
+  },
+  "pooled_three": {
+   "beta": -0.072,
+   "het_p": 0.11,
+   "p": 8.2e-15
+  },
+  "ukb_over_mvp": 0.62,
+  "ukb_power": 1.0
+ },
+ "locus": {
+  "G118S_to_GCK_kb": 3.4,
+  "MYL7_protein_length": 175,
+  "glucose_lead": "rs2971669",
+  "glucose_lead_p": 2.5e-239,
+  "n_hr_genome_wide": 2
+ },
+ "mediation": {
+  "ivw": {
+   "G118S_mvp_a1c": 5.27,
+   "G118S_mvp_glu": 2.22,
+   "G118S_ukb_glu": 6.07,
+   "mvp_a1c": 0.089,
+   "mvp_glu": 0.065,
+   "mvp_glu_ld": 0.066,
+   "mvp_glu_ld_se": 0.023,
+   "mvp_glu_se": 0.018,
+   "ukb_glu": 0.042
+  },
+  "lead": {
+   "beta_glu": 0.106,
+   "obs_over_pred": 0.019,
+   "observed": 0.0046,
+   "predicted": 0.236,
+   "rsid": "rs2971669",
+   "se": 0.0033
+  },
+  "lead_predicted_at_ratio_lo": 0.124,
+  "n_ci_excludes": 9,
+  "n_ci_excludes_all": 19,
+  "n_signals": 10,
+  "n_tests_all": 20,
+  "obs_over_pred_range": [
+   -0.34,
+   0.17
+  ],
+  "ratio_mvp": 2.22,
+  "ratio_mvp_ci": [
+   1.17,
+   7.13
+  ]
+ },
+ "rhythm": {
+  "min_p": 0.036,
+  "min_p_cohort": "All of Us",
+  "min_p_log_or": 0.181,
+  "min_p_phenotype": "Atrial fibrillation (or a-fib) or atrial flutter (or a-flutter) (PFHH survey)",
+  "n_aou": 8,
+  "n_mvp": 6,
+  "n_negative": 4,
+  "n_nominal": 1,
+  "n_positive": 10,
+  "n_tests": 14
+ },
+ "variant": {
+  "af_nfe": 0.0073,
+  "af_nfe_pct": 0.73,
+  "alphamissense": 0.135,
+  "cadd": 24.4,
+  "carrier_pct_nfe": 1.4,
+  "carriers_per_1000_nfe": 14.0,
+  "n99s_alphamissense": 0.094,
+  "n99s_revel": 0.095,
+  "polyphen": 0.146,
+  "revel": 0.24,
+  "sift": 0.01
+ }
+}

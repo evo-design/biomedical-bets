@@ -1,0 +1,285 @@
+{
+  "slug": "pigc-gpi-proteins",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "GPI anchors",
+    "Protein QTLs",
+    "Plasma proteomics"
+  ],
+  "title": "A common *PIGC* haplotype may shift many GPI-anchored plasma proteins beyond CD14, as well as α2δ-1 and α2δ-3",
+  "short": "PIGC and plasma GPI proteins",
+  "card": "A common *PIGC* variant moves seven fine-mapped plasma proteins, six of them GPI-anchored, and shifts other GPI-anchored proteins more than random ones. It also tracks α2δ-1, which the nerve-pain drug gabapentin binds.",
+  "significance": "Blood levels of many GPI-anchored proteins may depend on a common haplotype of *PIGC*, a gene needed for the first step of building the GPI anchor that holds these proteins to cells. Earlier work linked the haplotype to soluble CD14 [1]. In 47,745 UK Biobank participants it also moves contactin-3, NCAM1, ACHE, BST2, and EFNA1, and it shifts other GPI-anchored proteins more than random ones. In other cohorts it tracks two calcium channel subunits whose anchoring is debated, α2δ-3 and α2δ-1, the protein that gabapentin binds [12]. If confirmed, a variant carried by most people would give a natural readout of GPI anchor synthesis in humans, a pathway whose rare inherited defects cause developmental delay and seizures [17].",
+  "summary": "A common haplotype of *PIGC* may shift the plasma levels of many glycosylphosphatidylinositol (GPI)-anchored proteins beyond CD14, and of the calcium channel subunits α2δ-1 and α2δ-3. *PIGC* encodes part of the enzyme that carries out the first step in making the GPI anchor, a glycolipid that tethers many proteins to the cell surface [1]. The haplotype's tag, rs1063412, changes proline 266 of PIGC to serine. The serine allele A (frequency 56%) lowers *PIGC* RNA in whole blood in eQTLGen (z −14.7, where z is an effect divided by its standard error) [6]. It has the same effect in all 45 expression credible sets in Open Targets that contain the variant (9 at the gene level, 18 at the exon level, and 18 for one transcript) [4][5]. A credible set is the short list of variants that statistical fine-mapping finds likely to include the causal one. Reiner and colleagues linked this variant to soluble CD14 and proposed that defective GPI anchoring releases more CD14 into blood [1]. In UK Biobank Olink data from 47,745 people [2][3], seven proteins have fine-mapped credible sets that contain rs1063412. Six of them are GPI-anchored (ACHE, BST2, CD14, contactin-3, EFNA1, and NCAM1), compared with 75 of the 2,923 proteins on the panel (P = 1.6 × 10⁻⁹) [4][7]. The seventh, CD58, changes most (z −26.6).\n\nThe haplotype also shifts other GPI-anchored proteins, more weakly. Excluding these targets and the proteins with GWAS Catalog signals near *PIGC*, the 67 other GPI-anchored proteins on the panel shifted more than 199 random proteins (median |z| 1.15 against 0.61; P = 5.2 × 10⁻⁵). One of them, XPNPEP2, passed a panel-wide Bonferroni threshold (Figure 1B). In other cohorts, the A allele raised α2δ-1 measured by mass spectrometry in two samples of children and adolescents and one of adults (beta 0.53, 0.37, and 0.26) [8]. It lowered α2δ-3 on SomaScan in AGES-Reykjavik (beta −0.127, P = 1.9 × 10⁻¹¹), Fenland, and INTERVAL [9][10][11] (Figure 2B). Davies and colleagues found that α2δ subunits behave as GPI-anchored proteins in cells [13], although UniProt annotates them as single-pass transmembrane proteins [7].\n\nThe directions are mixed, which leaves the mechanism open. Among the seven fine-mapped proteins, the A allele raised CD14, contactin-3, and NCAM1 and lowered ACHE, BST2, CD58, and EFNA1. The two α2δ subunits also moved in opposite directions, so no single model of more or less release fits. In blood the A allele lowers *C1orf105*, which overlaps *PIGC* on the other strand, more strongly than it lowers *PIGC* (z −21.5) [6]. The plasma signals, however, colocalize (share a likely causal variant) more with *PIGC* QTLs. Two erythroid proteins without GPI anchors, KEL and cathepsin E, also move with the haplotype.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure: horizontal bars of z scores at rs1063412-A for plasma proteins near PIGC, colored by GPI anchoring, a swarm of z scores for 67 other GPI-anchored proteins against 199 random proteins, and the betas of 45 PIGC expression credible sets at the gene, exon, and transcript level, all below zero.",
+      "caption": "The *PIGC* haplotype moves GPI-anchored plasma proteins in both directions and shifts other GPI-anchored proteins more than random ones, and its A allele lowers *PIGC* RNA. (A) z (beta divided by its standard error) at rs1063412-A (serine 266) in UK Biobank Olink data (47,745 people) for the seven proteins whose Open Targets credible set contains rs1063412 (fine-mapped) and four other proteins with GWAS Catalog signals near *PIGC*. GPI-anchored proteins (UniProt) are colored. (B) z at rs1063412-A for the 67 other GPI-anchored proteins on the panel and 199 random proteins that are not GPI-anchored. The labeled protein passes a Bonferroni threshold across 2,923 proteins (two-sided P of z). (C) Beta of rs1063412-A in each *PIGC* expression credible set in Open Targets 26.12 that contains it, by level of quantification (gene, exon, or transcript; all 18 transcript sets measure ENST00000484368)."
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Two-panel figure: dot plot of the best colocalization of each of seven plasma protein credible sets with PIGC, C1orf105, and SUCO QTLs, and a forest plot of alpha2delta-1 and alpha2delta-3 effects of rs1063412-A in six cohort samples.",
+      "caption": "The plasma signals colocalize best with *PIGC* QTLs, and the haplotype moves α2δ-1 and α2δ-3 in opposite directions in other cohorts. (A) Best colocalization posterior probability (CLPP, the sum over shared variants of the products of posterior inclusion probabilities) of each fine-mapped UK Biobank protein credible set with any expression, splicing, or transcript-usage QTL credible set of *PIGC*, *C1orf105*, or *SUCO* (Open Targets 26.12). Each protein set shares variants with 75 to 85 *PIGC* QTL sets but with only 4 *C1orf105* sets and 1 *SUCO* set, and the only bulk gene-level eQTL set of either gene is from testis. (B) Beta and 95% confidence interval per rs1063412-A allele for α2δ-1 (CACNA2D1) by mass spectrometry in three samples (Niu et al.) and for α2δ-3 (CACNA2D3) on SomaScan in AGES-Reykjavik (read from the summary statistics) and in Fenland and INTERVAL (GWAS Catalog rows for rs1063412-A and for rs2269615-T, which is on the same haplotype). Labels give the sample and its size. Effects are in each study's units."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Seven UK Biobank proteins have fine-mapped signals at rs1063412, and six are GPI-anchored.",
+      "body": "In Open Targets, the UK Biobank protein QTL credible sets of seven proteins contain rs1063412 [4]. In the summary statistics of Loya and colleagues, the A allele lowered CD58 (z −26.6), ACHE (z −9.9), EFNA1 (z −8.9), and BST2 (z −8.2) and raised NCAM1 (z 9.7), contactin-3 (z 10.4), and CD14 (z 14.5) [2] (Figure 1A). All but CD58 are GPI-anchored in UniProt, compared with 75 of the 2,923 proteins on the panel (P = 1.6 × 10⁻⁹) [7]. Two more GPI-anchored proteins with catalog signals near *PIGC*, but no credible set containing the variant, also change. RGMA rises (z 6.3) and RTN4R falls (z −8.4). The CD14 direction matches the earlier report, in which the proline allele went with lower soluble CD14 [1].",
+      "limitations": "Credible-set membership depends on fine-mapping, and the posterior inclusion probability of rs1063412 is modest in every set (0.04 to 0.31). UniProt does not annotate CD58 as GPI-anchored. All data come from one cohort of European ancestry on one platform.",
+      "data": "UK Biobank Olink summary statistics (Loya et al. 2025) from the GWAS Catalog; Open Targets Platform 26.12 credible sets; UniProt",
+      "method": "The row at rs1063412 was read from each protein's harmonized file by remote tabix, with z = beta / SE for the A allele. The enrichment is a one-sided Fisher test against the Olink panel, with GPI anchoring taken from UniProt lipidation or keyword entries (75 proteins; lipidation entries alone give 70, and P = 1.0 × 10⁻⁹)."
+    },
+    {
+      "heading": "GPI-anchored proteins outside the fine-mapped set shift more than random proteins.",
+      "body": "The 67 GPI-anchored proteins on the panel that are neither fine-mapped targets nor named in the catalog near *PIGC* had a median |z| of 1.15 at rs1063412-A, compared with 0.61 for 199 random proteins that are not GPI-anchored (P = 5.2 × 10⁻⁵) (Figure 1B). Fourteen of the 67 reached P < 0.05, compared with 12 of the 199. One passed a Bonferroni threshold across the panel (XPNPEP2, z 5.8), and none of the random proteins did. Of the 14, 7 rose and 7 fell. In the same comparison, with the same random proteins, the common *PGAP6* haplotype shows no clear group shift, although it lowers a few GPI-anchored proteins strongly ([a separate bet on this site](https://bets.evodesign.org/bets/pgap6-gpi-release/)).",
+      "limitations": "The test uses the same cohort as the discovery of the targets, though on different proteins, and the random proteins were drawn once. The held-out shifts are small and go both ways. The Mann-Whitney test treats the proteins as independent, although plasma protein levels covary, so its P value may be too small.",
+      "data": "UK Biobank Olink summary statistics (Loya et al. 2025); UniProt; Lee et al. 2020, Table 1",
+      "method": "The random proteins are the same 200 as in the *PGAP6* comparison, drawn with a fixed seed from the Olink proteins that are neither GPI-anchored nor graded for release by PGAP6 in cells [23], less CD58, a target here. GPI anchoring is a UniProt lipidation or keyword entry, as in that comparison. The test is a one-sided Mann-Whitney test of |z|. Counts use the two-sided P of z, and the Bonferroni threshold is P < 0.05 divided by 2,923. The P values listed in the files come from the calibrated mixed-model test of Loya and colleagues [2] and are smaller than z implies for most proteins. With the listed P values, 16 of the 67 reach P < 0.05, compared with 18 of the 199, and two pass the Bonferroni threshold (XPNPEP2 and PSCA), while none of the random proteins do."
+    },
+    {
+      "heading": "The serine allele lowers *PIGC* RNA, and the plasma signals colocalize best with *PIGC* QTLs.",
+      "body": "All 45 *PIGC* expression credible sets in Open Targets that contain rs1063412, from 10 projects, give the A allele a negative beta (−0.87 to −0.16) [4][5] (Figure 1C). Of these, 9 are gene-level sets from 3 projects (−0.43 to −0.16), 18 are exon-level, and 18 measure the transcript ENST00000484368. In eQTLGen whole blood, the A allele lowers *PIGC* (z −14.7, 26,395 people) [6]. For all seven fine-mapped proteins, the best colocalization posterior probability was higher with *PIGC* QTLs (0.17 to 0.39) than with *C1orf105* (0.06 to 0.10) or *SUCO* QTLs (Figure 2A). rs1063412 changes proline 266 to serine, predicted tolerated by SIFT (0.06) and probably damaging by PolyPhen (1) [21].",
+      "limitations": "In eQTLGen the A allele lowers *C1orf105* more strongly (z −21.5, 30,838 people). Open Targets holds only 4 *C1orf105* QTL sets that share variants with these protein signals, among them one bulk gene-level eQTL set, from testis, and one single-cell set from CD4+ T cells. It holds 75 to 85 such sets for *PIGC*, including the blood and leukocyte sets that give every protein its highest value. This imbalance may favor *PIGC* in the colocalization. The A allele also shifts *PIGC* isoform use, raising use of the ENST00000344529 3′ end in all 6 transcript-usage sets that measure it and lowering use of the ENST00000484368 3′ end in all 7. Whether serine 266 changes PIGC activity has not been tested.",
+      "data": "Open Targets Platform 26.12 molecular QTL credible sets; eQTLGen phase I cis-eQTLs; Ensembl VEP",
+      "method": "CLPP is the sum over shared variants of the product of posterior inclusion probabilities, maximized over the expression, splicing, and transcript-usage QTL sets of each gene within 250 kb of rs1063412."
+    },
+    {
+      "heading": "In other cohorts the A allele raises α2δ-1 measured by mass spectrometry and lowers α2δ-3 measured by SomaScan.",
+      "body": "In plasma mass spectrometry from Niu and colleagues, each A allele raised α2δ-1 (CACNA2D1) by 0.529 in 1,909 children and adolescents (P = 2.6 × 10⁻⁶³), by 0.373 in a further 990 children and adolescents (P = 2.2 × 10⁻¹⁶), and by 0.257 in 554 adults (P = 5.2 × 10⁻⁵) [8]. On SomaScan it lowered α2δ-3 (CACNA2D3) in AGES-Reykjavik serum (beta −0.127, P = 1.9 × 10⁻¹¹, 5,360 people) [9]. The GWAS Catalog lists α2δ-3 decreases for rs1063412-A in Fenland (P = 9 × 10⁻⁵³, 10,708 people) and for rs2269615-T in INTERVAL (P = 3 × 10⁻¹⁵, 3,301 people) [10][11][20]. rs2269615 has r² 1.0 with rs1063412 in 1000 Genomes GBR [22], and in AGES-Reykjavik its T allele has the same effect and frequency as rs1063412-A (beta −0.126, frequency 0.54), so T lies on the A haplotype (Figure 2B). Yang and colleagues list an α2δ-3 signal 16 kb away (P = 3 × 10⁻¹¹) [19].",
+      "limitations": "Neither subunit is measured on Olink, so the α2δ results come from other platforms and cohorts and cannot be set beside the UK Biobank proteins directly. The Yang et al. lead could not be aligned to rs1063412.",
+      "data": "GWAS Catalog harmonized summary statistics (Niu et al. 2025; Gudjonsson et al. 2022) and associations (December 8, 2026 release); Ensembl LD",
+      "method": "Rows in chr1:172,441,500–172,449,500 were read from the harmonized files by sequential byte-range requests, and betas were aligned to the A allele."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The proteins move in both directions, so no single model of GPI anchoring explains them",
+      "body": "Of the eight GPI-anchored proteins with a fine-mapped or GWAS Catalog signal near *PIGC*, the A allele raised four (CD14, contactin-3, NCAM1, and RGMA) and lowered four (ACHE, BST2, EFNA1, and RTN4R), and α2δ-1 and α2δ-3 moved in opposite directions. Less GPI synthesis might lower anchored proteins on cells and raise their release, or lower both, but no single route predicts this mixture. In mouse brain, loss of GPI synthesis lowered α2δ-1, α2δ-2, and α2δ-3 together [17], while here α2δ-1 rose with the allele that lowers *PIGC*."
+    },
+    {
+      "heading": "The same allele lowers *C1orf105* more strongly than *PIGC*, so the gene is not settled",
+      "body": "rs1063412 lies where *PIGC* and *C1orf105* overlap on opposite strands. In eQTLGen whole blood, the A allele lowers *C1orf105* (z −21.5) more than *PIGC* (z −14.7) [6]. Colocalization favors *PIGC*, but Open Targets holds 45 *PIGC* expression sets containing the variant (9 of them gene-level) and only one *C1orf105* set, from testis, so the comparison is uneven. An eQTL study of CD4+ effector memory T cells reported that the A allele raises *PIGC* [15], the opposite of blood. No experiment has tested serine 266 in the enzyme."
+    },
+    {
+      "heading": "Proteins without GPI anchors move too, and the CD14 association was not seen in African Americans",
+      "body": "The erythroid proteins KEL (z −7.2) and cathepsin E (z −9.6) fall with the A allele, and neither is GPI-anchored, so the haplotype may act on red-cell or other pathways as well. In the Jackson Heart Study, rs1063412 showed no additive association with soluble CD14 in African Americans (P = 0.92) [16]. The variant may tag a causal change that differs between ancestries, or act recessively."
+    },
+    {
+      "heading": "Whether α2δ subunits carry a GPI anchor at all is debated",
+      "body": "Davies and colleagues reported that α2δ-1, α2δ-2, and α2δ-3, earlier described as transmembrane proteins, behave as GPI-anchored proteins in cells [13]. Later work found that cleavage of the hydrophobic C-terminal region of α2δ-1, consistent with GPI anchoring, improves channel assembly [14]. UniProt still annotates all three as single-pass transmembrane proteins [7]. A 2026 study describes soluble α2δ-1 as released mainly by GPI anchor cleavage [18]. If the subunits are not GPI-anchored, their association with *PIGC* would need another explanation, such as an effect on a neighboring gene."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Read the haplotype across cohorts and platforms",
+        "plan": "Test the seven fine-mapped proteins, the held-out GPI-anchored proteins, and α2δ-1 and α2δ-3 at rs1063412 in other proteomic cohorts, including people of African ancestry, and with mass spectrometry, and fit *PIGC* and *C1orf105* expression jointly with the protein effects.",
+        "outcomes": "Effects that recur with the same signs across assays and ancestries would show that the haplotype acts on many GPI-anchored proteins. Effects confined to one platform, or tracking *C1orf105* over *PIGC*, would point to assay binding or another gene."
+      },
+      {
+        "title": "Measure GPI anchoring on cells by genotype",
+        "plan": "Stain blood cells from people of known rs1063412 genotype with FLAER, a probe that binds GPI anchors, and measure surface CD14, CD58, and BST2, alongside the soluble forms of the same proteins and of α2δ-1 in matched plasma.",
+        "outcomes": "If A carriers show less surface GPI anchoring, with soluble proteins shifted in the same directions as in plasma, that would tie the plasma pattern to anchoring in people. No change on cells would point to effects on expression or another pathway."
+      },
+      {
+        "title": "Edit serine 266 into cells",
+        "plan": "Knock in the serine 266 change, and separately reduce *PIGC* and *C1orf105* expression, in human cell lines that make CD14, contactin-3, and α2δ-1, and measure GPI-anchor synthesis, surface anchoring, and release of each protein.",
+        "outcomes": "Changes that follow the knock-in or the reduction of *PIGC* would assign the haplotype's effect to PIGC. Changes that follow *C1orf105* alone would move the claim to that gene."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why might α2δ-1 and α2δ-3 move in opposite directions?",
+      "a": "The two subunits were measured on different platforms in different cohorts, α2δ-1 by mass spectrometry in the samples of Niu and colleagues and α2δ-3 by SomaScan in Icelandic and British cohorts [8][9][10][11]. Less GPI synthesis could reduce anchoring of one subunit while increasing the release of another, or one of the assays could detect a different form of the protein. Measuring both subunits in the same plasma samples, on the same platform, would separate biology from assay."
+    },
+    {
+      "q": "Why does α2δ-1 matter for health?",
+      "a": "α2δ-1 is the protein that gabapentin binds [12], and gabapentin and pregabalin are used for epilepsy and nerve pain. Soluble α2δ-1 has been reported as reduced in the cerebrospinal fluid of people with schizophrenia [18]. If soluble α2δ-1 is developed as a biomarker, studies would need to account for a common variant that changes plasma α2δ-1 by about half a unit per allele in the largest sample."
+    },
+    {
+      "q": "How does this relate to the GPI-cleaving enzymes?",
+      "a": "The *PIGC* haplotype would act on how GPI anchors are made, while lipases such as PGAP6 act on anchors already in place. Some proteins move at both loci. Contactin-3 rises with the *PIGC* A allele and falls with the *PGAP6* haplotypes examined in [a separate bet on this site](https://bets.evodesign.org/bets/pgap6-gpi-release/), EFNA1 falls at both, and NCAM1 rises here and falls with *PGAP6*. The breadth differs. The common *PGAP6* haplotype moves a few GPI-anchored proteins strongly but not the group as a whole, as expected of an enzyme with a narrow substrate range in cells [23]. RGMA, which rises here, is the subject of [another bet on this site](https://bets.evodesign.org/bets/tmem8b-rgma/) about a proposed GPI lipase. Together, these loci suggest that plasma levels of GPI-anchored proteins reflect both anchor synthesis and anchor cleavage."
+    }
+  ],
+  "prior_art": "Reiner and colleagues found rs1063412 associated with soluble CD14 in the Cardiovascular Health Study, noted that it changes proline 266 of PIGC, and proposed that defective GPI anchor synthesis releases more CD14 into blood [1]. Davies and colleagues reported that α2δ subunits are GPI-anchored in cells [13], and Murakami and colleagues found α2δ-1 to α2δ-3 and other GPI-anchored proteins reduced in the brains of mice lacking GPI synthesis [17]. The associations themselves appear in public protein QTL resources [2][3][8][9][10][11][19]. We extend the *PIGC* effect to many GPI-anchored plasma proteins, test it on held-out GPI-anchored proteins, and connect the haplotype to α2δ-1 and α2δ-3. The CD14 association and the proposed anchoring mechanism come from Reiner and colleagues.",
+  "data": [
+    {
+      "name": "UK Biobank Olink protein QTL summary statistics (Loya et al. 2025)",
+      "detail": "Harmonized GWAS Catalog files of 287 proteins (47,745 people), read at rs1063412 by remote tabix.",
+      "links": [
+        {
+          "label": "GWAS Catalog summary statistics",
+          "url": "https://www.ebi.ac.uk/gwas/downloads/summary-statistics"
+        }
+      ]
+    },
+    {
+      "name": "α2δ summary statistics (Niu et al. 2025; Gudjonsson et al. 2022)",
+      "detail": "Harmonized GWAS Catalog files GCST90453244, GCST90453655, and GCST90454030 (CACNA2D1) and GCST90090359 (CACNA2D3), read around rs1063412.",
+      "links": [
+        {
+          "label": "GWAS Catalog summary statistics",
+          "url": "https://www.ebi.ac.uk/gwas/downloads/summary-statistics"
+        }
+      ]
+    },
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "Study, credible set, credible set variant, and target tables (UK Biobank protein QTLs and molecular QTLs).",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/downloads"
+        }
+      ]
+    },
+    {
+      "name": "eQTLGen phase I cis-eQTLs",
+      "detail": "Whole-blood cis-eQTL file (release 2019-12-11), rows of rs1063412.",
+      "links": [
+        {
+          "label": "eqtlgen.org",
+          "url": "https://www.eqtlgen.org/cis-eqtls.html"
+        }
+      ]
+    },
+    {
+      "name": "GWAS Catalog (December 8, 2026 release), UniProt, and Ensembl REST",
+      "detail": "All associations and studies; reviewed human proteome (GPI-anchor annotations); pairwise LD in 1000 Genomes phase 3 GBR and the variant effect prediction for rs1063412.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/gwas",
+          "url": "https://www.ebi.ac.uk/gwas/docs/file-downloads"
+        },
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Reiner et al. 2013, Arteriosclerosis, Thrombosis, and Vascular Biology. “Soluble CD14: genomewide association analysis and relationship to cardiovascular risk and mortality in older adults.”",
+      "url": "https://doi.org/10.1161/ATVBAHA.112.300421"
+    },
+    {
+      "n": 2,
+      "text": "Loya et al. 2025, Nature Genetics. “A scalable variational inference approach for increased mixed-model association power.”",
+      "url": "https://doi.org/10.1038/s41588-024-02044-7"
+    },
+    {
+      "n": 3,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 4,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 5,
+      "text": "Kerimov et al. 2021, Nature Genetics. “A compendium of uniformly processed human gene expression and splicing quantitative trait loci.”",
+      "url": "https://doi.org/10.1038/s41588-021-00924-w"
+    },
+    {
+      "n": 6,
+      "text": "Võsa et al. 2021, Nature Genetics. “Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression.”",
+      "url": "https://doi.org/10.1038/s41588-021-00913-z"
+    },
+    {
+      "n": 7,
+      "text": "The UniProt Consortium 2025, Nucleic Acids Research. “UniProt: the Universal Protein Knowledgebase in 2025.”",
+      "url": "https://doi.org/10.1093/nar/gkae1010"
+    },
+    {
+      "n": 8,
+      "text": "Niu et al. 2025, Nature Genetics. “Plasma proteome variation and its genetic determinants in children and adolescents.”",
+      "url": "https://doi.org/10.1038/s41588-025-02089-2"
+    },
+    {
+      "n": 9,
+      "text": "Gudjonsson et al. 2022, Nature Communications. “A genome-wide association study of serum proteins reveals shared loci with common diseases.”",
+      "url": "https://doi.org/10.1038/s41467-021-27850-z"
+    },
+    {
+      "n": 10,
+      "text": "Pietzner et al. 2021, Science. “Mapping the proteo-genomic convergence of human diseases.”",
+      "url": "https://doi.org/10.1126/science.abj1541"
+    },
+    {
+      "n": 11,
+      "text": "Sun et al. 2018, Nature. “Genomic atlas of the human plasma proteome.”",
+      "url": "https://doi.org/10.1038/s41586-018-0175-2"
+    },
+    {
+      "n": 12,
+      "text": "Gee et al. 1996, Journal of Biological Chemistry. “The novel anticonvulsant drug, gabapentin (Neurontin), binds to the alpha2delta subunit of a calcium channel.”",
+      "url": "https://doi.org/10.1074/jbc.271.10.5768"
+    },
+    {
+      "n": 13,
+      "text": "Davies et al. 2010, Proceedings of the National Academy of Sciences. “The alpha2delta subunits of voltage-gated calcium channels form GPI-anchored proteins, a posttranslational modification essential for function.”",
+      "url": "https://doi.org/10.1073/pnas.0908735107"
+    },
+    {
+      "n": 14,
+      "text": "Segura et al. 2017, Journal of Biological Chemistry. “Proteolytic cleavage of the hydrophobic domain in the CaVα2δ1 subunit improves assembly and activity of cardiac CaV1.2 channels.”",
+      "url": "https://doi.org/10.1074/jbc.M117.784355"
+    },
+    {
+      "n": 15,
+      "text": "Hu et al. 2014, PLOS Genetics. “Regulation of gene expression in autoimmune disease loci and the genetic basis of proliferation in CD4+ effector memory T cells.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1004404"
+    },
+    {
+      "n": 16,
+      "text": "Stanislawski et al. 2021, Arteriosclerosis, Thrombosis, and Vascular Biology. “Soluble CD14 Levels in the Jackson Heart Study: Associations With Cardiovascular Disease Risk and Genetic Variants.”",
+      "url": "https://doi.org/10.1161/ATVBAHA.121.316035"
+    },
+    {
+      "n": 17,
+      "text": "Murakami et al. 2024, Molecular Therapy Methods & Clinical Development. “AAV-based gene therapy ameliorated CNS-specific GPI defect in mouse models.”",
+      "url": "https://doi.org/10.1016/j.omtm.2023.101176"
+    },
+    {
+      "n": 18,
+      "text": "Dos Santos et al. 2026, Neuron. “Soluble α2δ-1, altered in disease CSF, modulates network homeostasis and rescues deficits in a neuropsychiatric mouse model.”",
+      "url": "https://doi.org/10.1016/j.neuron.2026.02.004"
+    },
+    {
+      "n": 19,
+      "text": "Yang et al. 2025, Nature Communications. “European and African ancestry-specific plasma protein-QTL and metabolite-QTL analyses identify ancestry-specific T2D effector proteins and metabolites.”",
+      "url": "https://doi.org/10.1038/s41467-025-62463-w"
+    },
+    {
+      "n": 20,
+      "text": "Cerezo et al. 2025, Nucleic Acids Research. “The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity.”",
+      "url": "https://doi.org/10.1093/nar/gkae1070"
+    },
+    {
+      "n": 21,
+      "text": "McLaren et al. 2016, Genome Biology. “The Ensembl Variant Effect Predictor.”",
+      "url": "https://doi.org/10.1186/s13059-016-0974-4"
+    },
+    {
+      "n": 22,
+      "text": "The 1000 Genomes Project Consortium 2015, Nature. “A global reference for human genetic variation.”",
+      "url": "https://doi.org/10.1038/nature15393"
+    },
+    {
+      "n": 23,
+      "text": "Lee et al. 2020, Journal of Biological Chemistry. “PGAP6, a GPI-specific phospholipase A2, has narrow substrate specificity against GPI-anchored proteins.”",
+      "url": "https://doi.org/10.1074/jbc.RA120.014643"
+    }
+  ],
+  "sketch": "sketches/pigc-gpi-proteins.svg"
+}

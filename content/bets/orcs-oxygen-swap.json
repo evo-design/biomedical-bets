@@ -1,0 +1,122 @@
+{
+  "slug": "orcs-oxygen-swap",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": ["CRISPR screens", "Data curation", "Benchmarks"],
+
+  "title": "Two BioGRID-ORCS records of an oxygen CRISPR screen may hold each other's results, and a benchmark copied them",
+  "short": "Swapped oxygen screens",
+  "card": "The BioGRID-ORCS record labeled high oxygen matches the authors' low-oxygen results for 99.93% of matched genes. A benchmark built from it scores the published high-oxygen genes as wrong answers.",
+
+  "significance": "Anyone who asks the BioGRID-ORCS database which genes K562 leukemia cells need in normal air may be given the genes they need in low oxygen, and the reverse. The two records of a 2020 oxygen screen appear to hold each other's results, so mitochondrial iron-sulfur genes look dispensable in normal air while lipid and peroxisome genes look essential there. Such records feed gene-set analyses and, increasingly, benchmarks for language models and virtual-cell models. One benchmark now marks the published biology as the wrong answer. Exchanging the two records, and the benchmark entries copied from them, would correct the error. The case also shows that a benchmark check comparing each entry with its database record cannot catch a swapped label, whereas a check against the authors' tables can.",
+
+  "summary": "We propose that the two BioGRID-ORCS records of the Jain et al. 2020 oxygen screen carry each other's results, so that the record labeled high oxygen lists the genes K562 cells need in low oxygen (Fig. 1A). AssayBench, a benchmark for language models and agents, appears to have copied the swap and now scores the published biology as the wrong answer. Jain and colleagues grew K562 cells carrying a genome-wide CRISPR knockout library at 21% and 1% oxygen. They found that knockouts of mitochondrial pathways, such as iron-sulfur (Fe-S) cluster synthesis (*GLRX5*, *FXN*), grow relatively well in low oxygen, whereas lipid and peroxisome genes are needed mainly at 1% O₂ [1]. Hypoxia had earlier been shown to rescue frataxin loss [2]. BioGRID-ORCS, the CRISPR screen database of the BioGRID project, curates published screens into searchable records that keep the authors' own scores [3], and AssayBench turns 1,901 entries derived from them into gene-ranking questions [4].\n\nIn release 2.0.19, the record labeled \"High oxygen (21 %)\" (screen 1145) carries the authors' 1% oxygen p-values for 99.93% of 18,929 genes matched by symbol. Its 213 hit flags include 105 of the 109 genes the authors call essential at 1% O₂ and none of the 213 they call essential at 21% O₂ (Fig. 1B, C, E). Screen 1146, labeled low oxygen, is the mirror image. The authors' raw guide counts, whose columns are named by condition, agree with the paper. All 208 genes flagged in the high-oxygen record that have guides in the count table have lower guide counts at 1% than at 21% O₂, and all 108 such genes of the low-oxygen record have lower counts at 21% (Fig. 1D). In the AssayBench entry for screen 1145, ranking genes by the authors' own 21% oxygen test puts none of the entry's hits in the top 100, while ranking by the 1% test puts 100 there (Fig. 1F).\n\nOne plausible innocent cause is the naming of the source columns. The statistic that defines the authors' 1% list is called pval_21v1, a name easily taken for the 21% result. The latest release listed on December 24, 2026, is still 2.0.19, and the live record pages carry no correction note. The two records are 2 of the 2,325 human screens in the release, and no other record was checked against its source. For these two, the biology is inverted, and a benchmark check that compares each entry with the ORCS hit labels cannot detect the error. Re-running the authors' analysis on their deposited guide counts would be the most direct test. If the swap is confirmed, exchanging the two score tables and recomputing the hit flags would restore the published result in the database, and the two benchmark entries would need the same change.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six panels: a schematic of the swapped records, two scatter plots comparing ORCS p-values with the authors' two tests, guide count ratios for genes flagged in each record, the composition of flagged genes in the ORCS records and AssayBench entries, and benchmark hits among the top 100 genes for two rankings.",
+      "caption": "The BioGRID-ORCS record labeled high oxygen carries the authors' low-oxygen results, and the benchmark built from it rewards the inverted biology. (A) The swap: the authors' genes needed at 21% O₂ (blue) appear as hits of record 1146, labeled low oxygen, and their genes needed at 1% O₂ (magenta) as hits of record 1145, labeled high oxygen. (B) −log₁₀ p in ORCS 1145 against the authors' test that defines their 1% list (Table S1 column pval_21v1); values are equal for 99.93% of 18,929 genes matched by symbol, and the dashed line is identity. (C) The same ORCS values against the authors' test that defines their 21% list (pval_1v21); Spearman correlation −0.41. Magenta, the authors' 109 genes needed at 1% O₂; blue, their 213 genes needed at 21% O₂; gray, other genes. (D) For each gene, the median over its guides of log₂ normalized counts at day 15 in 21% over 1% O₂ (three replicates each): genes flagged in ORCS 1145 (magenta; 208 with guides; median 0.49), genes flagged in ORCS 1146 (blue; 108; median −0.92), and a random 600 of 19,796 other genes (gray); bars mark medians, and the dashed line marks equal counts. (E) Genes flagged as hits in the two ORCS records and the two AssayBench entries built from them: in the authors' 1% list (magenta), in their 21% list (blue), or in neither (gray). (F) Hits of each AssayBench entry among the top 100 genes when genes are ranked by the authors' 21% test (blue) or 1% test (magenta), over 18,028 genes present in both sources; zero bars are drawn as a thin line. The top-100 count is exploratory; the primary measure is the area under the ROC curve (given in the text)."
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "The record labeled high oxygen carries the authors' low-oxygen statistics gene for gene.",
+      "body": "The BioGRID-ORCS screen index [3] describes screen 1145 as \"High oxygen\", 21 %, with 213 hits at p ≤ 0.0038175 and the note that knockouts \"show a decreased fitness in high oxygen conditions (21%) compared to low oxygen conditions (1%)\". Screen 1146 is \"Low oxygen\", 1 %, with 109 hits. The authors' Table S1 holds two one-sided tests of the day-15 comparison. Their \"selectively essential\" sheet lists 213 genes needed at 21% O₂ (first *GLRX5*) and 109 needed at 1% O₂ (first *AMFR*), exactly the genes at FDR ≤ 0.10 on pval_1v21 and on pval_21v1 [1]. In ORCS 1145, the p-values equal pval_21v1, the test behind the 1% list, for 99.93% of 18,929 symbol-matched genes (Spearman 0.9999), and the FDR column equals its FDR for 100%. With pval_1v21, the Spearman correlation is −0.41 (Fig. 1B, C). The 213 hit flags of 1145 include 105 of the authors' 109 low-oxygen genes and 0 of their 213 high-oxygen genes. In this record, *PEX5* has p 2.46 × 10⁻⁷ and *VHL* 7.63 × 10⁻⁶, whereas *GLRX5* and *FXN* have p 1. Screen 1146 is the mirror image: its p-values equal pval_1v21 for 99.92% of genes, and its 109 flags include 108 of the 213 high-oxygen genes and none of the low-oxygen genes.",
+      "limitations": "Genes were matched by symbol, and the comparison takes the authors' processed table as the reference. The per-screen download from ORCS was refused, so the 2.0.19 bulk archive was used; the live pages show the same labels and hit counts.",
+      "data": "BioGRID-ORCS 2.0.19 screens 1145 and 1146 and the screen index; Jain et al. 2020 Table S1 (mmc1.xlsx)",
+      "method": "Values were called equal within a relative tolerance of 0.001 (with an absolute tolerance of 1 × 10⁻⁹ for p-values and 1 × 10⁻⁶ for FDR values). The authors' two gene lists were read from the \"MAGeCK selectively essential\" sheet and checked against FDR ≤ 0.10 on the two tests of the \"MAGeCK 21% vs 1% O2 (day15)\" sheet."
+    },
+    {
+      "heading": "The authors' raw guide counts, named by condition, agree with the paper and not with the ORCS labels.",
+      "body": "The column names of the two processed tests are the obvious place for a mix-up, so we also examined the raw guide counts, whose columns are named by condition and day (for example day15.21_O2.rep1). For each of 77,441 guides we computed the log₂ ratio of normalized counts at day 15 in 21% over 1% O₂, averaging three replicates per condition, and took the median per gene. If the ORCS labels were right, genes flagged in the high-oxygen record would drop out at 21% O₂ and have negative values. Instead, all 208 flagged genes of record 1145 that have guides have positive values (median 0.49), and all 108 flagged genes of record 1146 have negative values (median −0.92), compared with a median near zero for the other 19,796 genes (Fig. 1D). The gene medians are −2.70 for *GLRX5* and −0.84 for *FXN*, compared with 1.15 for *PEX5* and 0.55 for *VHL*. This matches the paper's conclusion that knockouts of Fe-S cluster genes grow relatively well in low oxygen [1] and an earlier report that hypoxia rescues frataxin loss [2].",
+      "limitations": "This is a simple count ratio, and we did not re-run the authors' MAGeCK analysis. The ratio tests the direction of each flagged gene and does not reproduce its exact p-value.",
+      "data": "Jain et al. 2020 Table S1, sheet sgRNA_raw_counts",
+      "method": "Counts were scaled to counts per million per sample, averaged over the three day-15 replicates of each condition, and compared as log₂(21% + 1) minus log₂(1% + 1); genes are the authors' annotated symbols. Groups were compared with a two-sided Mann-Whitney test (record 1145 flags against other genes, p = 6.1 × 10⁻¹³²). Because the flags were chosen by tests on the same counts, this P value describes the separation and is not independent evidence."
+    },
+    {
+      "heading": "Each record's number of hit flags matches its label and disagrees with its FDR, which points to a single exchange of score tables.",
+      "body": "Record 1145 has 109 genes at FDR ≤ 0.10 but 213 genes flagged as hits. The threshold p ≤ 0.0038175 is met by exactly 213 genes, so 104 flagged genes have FDR above 0.10, up to 0.36. Record 1146 has 213 genes at FDR ≤ 0.10 but flags only 109, leaving 104 genes at FDR ≤ 0.10 unflagged, the one with the lowest FDR being *COQ6* (0.012). The simplest explanation is that the two score tables were attached to each other's records, and each record's hit count was then set from its correct label, 213 for high oxygen and 109 for low oxygen. That explanation also accounts for the 104 of the 213 flags in 1145, those with FDR above 0.10, that fall in neither of the authors' lists. Another 4 flags in neither list have FDR ≤ 0.10 but symbols that differ between ORCS and the authors' table (Fig. 1E).",
+      "limitations": "The cause is inferred from the numbers and the column names. The curation record was not seen. The data cannot show whether the hit counts were taken from the labels or from the paper's text.",
+      "data": "BioGRID-ORCS 2.0.19 screens 1145 and 1146",
+      "method": "Counts of hit flags against FDR ≤ 0.10, the largest p and FDR among flagged genes, and the number of genes at or below the stated p threshold."
+    },
+    {
+      "heading": "AssayBench copied the swapped records, so its two oxygen entries reward the inverted biology.",
+      "body": "AssayBench builds gene-ranking questions from ORCS screens and scores the top 100 genes a model names [4]. Its entry 1145, condition \"High oxygen\" with the rationale \"Increased sensitivity to high oxygen\", has 212 hits, of which 207 are flagged in ORCS 1145. Of the entry's hits, 102 are in the authors' 1% list and none in their 21% list. Entry 1146 has 109 hits, 105 shared with ORCS, 104 in the 21% list, and none in the 1% list (Fig. 1E). A model that ranked genes by the authors' own test for fitness loss at 21% O₂ would place 0 of the entry 1145 hits in its top 100 (area under the ROC curve 0.10 over 18,028 genes), whereas ranking by the 1% test would place 100 (Fig. 1F). Entry 1146 is the mirror image (0.03 for the 1% test). Both entries are in the training split of the benchmark's recommended temporal split, and entry 1145 is in the validation split of 2 of its 3 random splits. According to its dataset card, AssayBench keeps a screen only if its scores reproduce the ORCS hit labels (area under the curve ≥ 0.95) [4]. A swapped record passes this check, because its scores and hit labels were moved together.",
+      "limitations": "Two of 1,901 benchmark entries are affected, and we did not measure how far any published model's overall score would change. The ranking test uses the authors' statistics as a stand-in for a model that knows the biology.",
+      "data": "AssayBench biogrid subset (Hugging Face Genentech/assaybench, commit fa2ed41)",
+      "method": "Entries were selected by screen identifier. Top-100 hits and the area under the ROC curve use the entry's binary hit labels; ties in p-values were broken by gene name."
+    },
+    {
+      "heading": "The records are unchanged in the current release.",
+      "body": "On December 24, 2026, the BioGRID-ORCS release archive listed 2.0.19 as its latest release, and the live pages for screens 1145 and 1146 showed release 2.0.19, \"High oxygen (21 %)\" with 213 hits and \"Low oxygen (1 %)\" with 109 hits, and no correction note. We found no published report of the swap. The authors' supplementary file linked from the ORCS pages is the source of the comparison in this bet, so the records can be corrected from material the database already holds.",
+      "limitations": "Only these two records were checked against their source; how many other records with directional column names were curated the same way is not known.",
+      "data": "BioGRID-ORCS release archive and screen pages, accessed December 24, 2026",
+      "method": "Release numbers, condition labels, and hit counts were parsed from the saved pages; the pages were searched for the word stems correct, errat, retract, and swap."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The swap is inferred without re-running the authors' analysis, so the corrected values are not yet in hand.",
+      "body": "The raw-count check is a simple ratio of normalized counts and tests only the direction of each flagged gene. The main comparison takes the authors' processed table as the reference, with genes matched by symbol. ORCS could be right only if the raw-count columns were themselves mislabeled, which would contradict the paper's text and the earlier finding that hypoxia rescues frataxin loss [2]. That alternative is unlikely, but recomputing the hit flags still needs a re-run of the authors' MAGeCK analysis."
+    },
+    {
+      "heading": "The practical damage may be small, since two of thousands of records and benchmark entries are affected.",
+      "body": "The two records are 2 of 2,325 human screens in the release, and the benchmark entries are 2 of 1,901, both in the training split of the recommended temporal split. How far any published model's overall score would change was not measured, and a gene-set analysis that pools many screens may barely move. The error matters most for anyone who queries these two records directly or uses them to study oxygen biology."
+    },
+    {
+      "heading": "How the swap arose is inferred from the numbers, and no similar record was checked.",
+      "body": "The column names offer a plausible cause, and the hit counts fit a single exchange of score tables. But the curation record was not seen, so the data cannot show whether the hit counts came from the labels or from the paper's text. No other record was checked against its source, so this may be an isolated slip or one case of a wider pattern in multi-condition records, and the evidence here cannot say which."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Re-run the authors' analysis",
+        "plan": "Re-run MAGeCK negative selection on the authors' deposited day-15 guide counts, testing depletion at 21% relative to 1% O₂ and the reverse, and compare each gene's p-value with the p-values in ORCS records 1145 and 1146.",
+        "outcomes": "ORCS 1145 p-values matching the test for depletion at 1% O₂ (Spearman correlation above 0.99), with *PEX5* and *VHL* significant and *GLRX5* and *FXN* not, would confirm the swap. A weaker match to either test would point to other processing differences. A match to the test for depletion at 21% O₂ would mean the ORCS label is right and the authors' processed table is mislabeled."
+      },
+      {
+        "title": "Correct the records and check their reuses",
+        "plan": "If the swap is confirmed, send the reanalysis to the BioGRID-ORCS curators and the AssayBench authors so that the two score tables and hit flags can be exchanged and the two benchmark entries rebuilt. Find papers and benchmarks that used records 1145 or 1146, and rescore affected models or rerun affected gene-set results with the corrected records.",
+        "outcomes": "Conclusions or model scores that change after correction would show how far the swap reached, and those uses would need notes. Unchanged results would confine the error to the records themselves. If the records stay unchanged in later releases, a note on the record pages would be needed to stop the inverted results from spreading."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Are other multi-condition records in BioGRID-ORCS affected in the same way?",
+      "a": "Source tables that name one-sided tests by direction (A versus B and B versus A) invite the same mix-up. A check of every record from a multi-condition screen against its supplementary table, or against condition-labeled raw counts where they exist, would estimate the error rate. A mismatch in the sign of the raw count ratio for most flagged genes is a cheap first screen."
+    },
+    {
+      "q": "Should benchmarks built from curated databases test their items against primary data?",
+      "a": "Checks that compare a benchmark entry with the database record it came from cannot find errors in the record. Sampling entries and comparing them with the primary supplementary tables would catch swaps like this one, and benchmark builders could report the share of entries checked this way."
+    }
+  ],
+
+  "prior_art": "We found no report of this swap. A 2026 assessment of reproducibility across CRISPR screen repositories, including BioGRID-ORCS, did not mention these records [5], the BioGRID description paper cites the oxygen screen as an example of a screen under an adverse environmental condition without examining its records [3], and AssayBench reuses both records without comment [4]. Errors that enter gene tables during data handling are well documented in general, for example gene symbols converted to dates by spreadsheets [6]. We report a specific exchange of two condition-labeled records, confirmed against the authors' raw counts, and its effect on a benchmark. Three other BioGRID-ORCS records in which large log2 fold changes may have lost their decimal points are the subject of [a separate bet on this site](https://bets.evodesign.org/bets/orcs-decimal-loss/).",
+
+  "data": [
+    {"name": "BioGRID-ORCS release 2.0.19", "detail": "Screen records 1145 and 1146 (Jain et al. 2020, K562 cells) and the index of 2,325 human screens, from the human bulk archive; live screen pages and the release archive accessed December 24, 2026.", "links": [{"label": "orcs.thebiogrid.org/Screen/1145", "url": "https://orcs.thebiogrid.org/Screen/1145"}, {"label": "Release archive", "url": "https://downloads.thebiogrid.org/BioGRID-ORCS/Release-Archive/"}]},
+    {"name": "Jain et al. 2020, Table S1", "detail": "The authors' MAGeCK tables for 21% against 1% O₂ at day 15, their lists of selectively essential genes, and raw counts for 77,441 guides.", "links": [{"label": "Supplementary file (via BioGRID-ORCS)", "url": "https://orcs.thebiogrid.org/uploads/processed/5ed1254fc9e07/1-s2.0-S0092867420303214-mmc1.xlsx"}]},
+    {"name": "AssayBench", "detail": "The biogrid subset (1,901 entries), Hugging Face commit fa2ed41; entries 1145 and 1146.", "links": [{"label": "huggingface.co/datasets/Genentech/assaybench", "url": "https://huggingface.co/datasets/Genentech/assaybench"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Jain et al. 2020, Cell. “Genetic screen for cell fitness in high or low oxygen highlights mitochondrial and lipid metabolism.”", "url": "https://doi.org/10.1016/j.cell.2020.03.029"},
+    {"n": 2, "text": "Ast et al. 2019, Cell. “Hypoxia rescues frataxin loss by restoring iron sulfur cluster biogenesis.”", "url": "https://doi.org/10.1016/j.cell.2019.03.045"},
+    {"n": 3, "text": "Oughtred et al. 2021, Protein Science. “The BioGRID database: a comprehensive biomedical resource of curated protein, genetic, and chemical interactions.”", "url": "https://doi.org/10.1002/pro.3978"},
+    {"n": 4, "text": "De Brouwer et al. 2026, arXiv:2605.10876. “AssayBench: an assay-level virtual cell benchmark for LLMs and agents.”", "url": "https://arxiv.org/abs/2605.10876"},
+    {"n": 5, "text": "Gumbis and Russo 2026, International Journal of Molecular Sciences. “A systematic multi-repository assessment of reproducibility in cancer CRISPR knockout screens.”", "url": "https://doi.org/10.3390/ijms272310581"},
+    {"n": 6, "text": "Ziemann, Eren and El-Osta 2016, Genome Biology. “Gene name errors are widespread in the scientific literature.”", "url": "https://doi.org/10.1186/s13059-016-1044-7"}
+  ],
+
+  "sketch": "sketches/orcs-oxygen-swap.svg"
+}

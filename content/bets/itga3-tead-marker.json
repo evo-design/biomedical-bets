@@ -1,0 +1,279 @@
+{
+  "slug": "itga3-tead-marker",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Biomarkers",
+  "topics": [
+    "TEAD inhibitors",
+    "Genetic dependencies",
+    "Biomarkers"
+  ],
+  "title": "*ITGA3* RNA may mark TEAD1 dependency and IAG933 response in cancer cell lines, as broad YAP/TAZ signatures do",
+  "short": "ITGA3 and TEAD inhibitors",
+  "card": "Of 69 cancer cell lines lowest in *ITGA3* RNA, 61 resisted the TEAD inhibitor IAG933, compared with 7 of the 69 highest. *ITGA3* may flag resistance, as broad YAP/TAZ signatures do.",
+  "significance": "How much integrin α3 RNA a cancer cell makes may tell whether a drug that blocks TEAD transcription factors will stop it. Across 275 cancer cell lines, those making the least *ITGA3* RNA mostly kept growing at every dose of the TEAD inhibitor IAG933, and in genetic screens they almost never needed TEAD1. *ITGA3* is switched on by YAP and TAZ, the partners of TEAD, so it reflects the same program as larger gene panels and adds nothing measurable to the best of them. Its value would be practical: a single gene, less dependent on a tumor sample's cancer-cell content than a published four-gene score, could help select models or patients for TEAD inhibitor trials. The evidence comes from cell lines, and a small organoid test gave no support.",
+  "summary": "We propose that in cancer cell lines, low RNA levels of *ITGA3*, the gene for integrin α3, may mark resistance to the TEAD inhibitor IAG933 and independence from TEAD1, and high levels the reverse, because *ITGA3* reflects the YAP/TAZ program that these cells depend on. In our analysis it adds to a published four-gene score of TEAD activity but nothing measurable to a broad 80-gene YAP/TAZ signature, so it would serve as a one-gene stand-in for such signatures. TEAD transcription factors carry out the growth program of YAP and TAZ, which runs unchecked when Hippo signaling is lost. IAG933 blocks the YAP–TEAD interface. In a panel of 283 cancer cell lines (the count in their source data), Chapeau and colleagues found greater sensitivity to it in lines with high basal TEAD activity, measured from four target genes (*CCN1*, *CCN2*, *ANKRD1*, and *AMOTL2*) [1]. The IAG933 trial enrolled patients with mesothelioma or with other solid tumors carrying *NF2*, *LATS1*, or *LATS2* loss or *YAP* or *TAZ* fusions [2]. *ITGA3* is a known YAP/TEAD target [3]. Broader signatures of YAP/TAZ target genes [4][5] are used to read pathway activity, and some predict dependence on YAP/TAZ and TEAD across cell lines [4][6]. No one had reported whether *ITGA3* marks response to a TEAD inhibitor or what it adds to these scores.\n\nWe matched the published IAG933 data [1] to RNA from the Cancer Dependency Map (DepMap) [7], keeping one line per patient (275 lines). Of the 69 lines with the least *ITGA3* RNA, 61 never reached half-maximal growth inhibition (GI50 recorded at the 30 µM ceiling), compared with 7 of the 69 with the most (Fig. 1A, B). Blood cancer lines, all unresponsive, made up 30 of the low group. Among solid-tumor lines alone, with quartiles recut, the counts were 45 of 61 and 5 of 61. After adjustment for lineage and for the published four-gene score, *ITGA3* still tracked GI50 (partial Spearman ρ = −0.31). The drug comparison is exploratory, and it is not an unbiased test, because *ITGA3* was first identified in the analysis of TEAD1 dependency.\n\nThe link to TEAD1 comes from genetic screens. We found the pairing by scanning DepMap CRISPR screens (Chronos gene effects [8]) in a discovery set of two thirds of the donors. In the 347 donors held out from that scan, 15 of 46 lines with high *ITGA3* lost fitness strongly when *TEAD1* was knocked out, compared with none of 53 with low *ITGA3* (Fig. 1C). RNA interference screens [9] agreed, including in 105 lines from donors outside the CRISPR set (ρ = −0.44). Among all 17,102 knockouts, the fitness effects that correlated most closely with *ITGA3* RNA were those of the focal-adhesion genes *ILK* and *TLN1*. *WWTR1* (TAZ) ranked fifth and *TEAD1* sixteenth, whereas the effect of knocking out *ITGA3* itself was unrelated to its RNA level (Fig. 1D). One interpretation is that *ITGA3* reflects an adhesion-linked TAZ–TEAD program without being needed for it. Integrin α3 can signal to YAP [10][11], however, and other α integrins may stand in for it when it is knocked out.\n\n*ITGA3* overlaps broader YAP/TAZ signatures, and what it adds depends on the comparison (Fig. 2). It adds to the four-gene score: among the 137 lines above the median score, 7 of 11 with low *ITGA3* were not inhibited, compared with 4 of 58 with high *ITGA3*. Beyond the 57-gene YAP signature of Cordenonsi and colleagues [5], it kept a partial ρ of −0.24 with GI50. Beyond the 80-gene YAP/TAZ signature of Kanai and colleagues [4] (78 of its genes measured in DepMap), it kept −0.11 with GI50 and −0.05 with held-out TEAD1 dependency, both with intervals that include zero. Adding it also did not improve prediction of unresponsive lines in lineages left out of the fit (area under the curve 0.879 without and 0.880 with *ITGA3*). In cell lines, then, *ITGA3* works as a one-gene summary of the YAP/TAZ program and adds nothing measurable beyond the broadest signature.\n\nAny advantage would be practical. In The Cancer Genome Atlas (TCGA) [12][13], *ITGA3* measured in whole-tumor (bulk) RNA changed less with tumor purity, the share of cancer cells in the sample, than the four-gene score did in 22 of 32 cancer types (Fig. 2E). In breast, mesothelioma, esophageal, and stomach tumors it hardly changed at all, whereas the four-gene score fell as purity rose. [A separate bet on this site](https://bets.evodesign.org/bets/tead-score-stroma/) proposes that in breast tumors much of that score's RNA comes from fibroblasts and other non-cancer cells. The broad signatures were not tested against purity here, so the advantage is shown only against the four-gene score. A conference abstract reports that bulk scores of a 22-gene YAP/TAZ signature mainly reflect the cancer cells [14]. In tumor-derived organoids [15], neither *ITGA3* (ρ = −0.05) nor the broad signatures tracked TEAD1 dependency, although only 18 of 145 organoids depended strongly on TEAD1. The marker therefore has no support outside cell lines yet. Measuring IAG933 response in new models and comparing a four-gene score, the same score plus *ITGA3*, and a broad signature fixed in advance would show whether the one-gene marker is useful for patient selection.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure showing IAG933 GI50 against ITGA3 RNA in 275 cell lines, the share of lines not inhibited in each ITGA3 quartile for all lines and for solid tumors, TEAD1 knockout effect against ITGA3 RNA in 347 held-out donors, and partial correlations of ITGA3 RNA with twelve gene knockouts.",
+      "caption": "Low *ITGA3* RNA marks cell lines that IAG933 does not inhibit and that do not need TEAD1. (A) IAG933 GI50 from Chapeau et al. [1] against *ITGA3* RNA in 275 cell lines matched to DepMap 24Q4, one per patient; lines with GI50 at the 30 µM ceiling are drawn at the top with vertical jitter (gray, solid tumors; open, blood cancers); blue, inhibited lines; dashed lines mark *ITGA3* quartiles. (B) Share of lines not inhibited in each *ITGA3* quartile, for all 275 lines and with quartiles recut among the 244 solid-tumor lines; numbers give lines not inhibited (69 or 68 lines per quartile overall, 61 among solid tumors). (C) *TEAD1* knockout effect (Chronos) against *ITGA3* RNA in 347 donors held out from the discovery scan; magenta, gene effect ≤ −0.5 (horizontal line); vertical lines, 15th and 85th percentiles of *ITGA3* in the 700 discovery donors. (D) Partial Spearman correlation, adjusted for lineage, of *ITGA3* RNA with the knockout effect of focal-adhesion genes (green), *WWTR1* and *TEAD1* (magenta), and other genes, in the 347 held-out donors, with 95% intervals. The IAG933 analyses (A, B) are exploratory.",
+      "after": 3
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five-panel figure showing partial correlations of ITGA3 with IAG933 GI50 and TEAD1 dependency after adjustment for each YAP/TAZ score, the strength of each marker alone, the share of lines not inhibited by ITGA3 quartile within lines of high and low four-gene score, prediction accuracy of each score with and without ITGA3, and correlations of ITGA3 and the four-gene score with tumor purity in TCGA cancer types.",
+      "caption": "*ITGA3* adds to the four-gene score but not to an 80-gene YAP/TAZ signature. (A) Partial Spearman correlation of *ITGA3* RNA with IAG933 GI50 (blue; 275 lines) and with *TEAD1* knockout effect (magenta; 347 held-out donors), adjusted for lineage alone or with the four-gene score, the 57-gene YAP signature of Cordenonsi et al., the 80-gene YAP/TAZ signature of Kanai et al. (labeled by its 78 genes measured in DepMap), or all three; 95% intervals. (B) Each marker alone, adjusted for lineage. (C) Share of lines not inhibited by *ITGA3* quartile among the 137 lines above and the 138 lines below the median four-gene score; labels give lines not inhibited over lines. (D) Area under the ROC curve for lines not inhibited, from linear models of log GI50 fitted with each lineage left out in turn, for each score alone (gray) and with *ITGA3* added (blue); dashed line, *ITGA3* alone. (E) Spearman correlation with ABSOLUTE tumor purity of bulk *ITGA3* against that of the four-gene score in 32 TCGA cancer types with at least 30 tumors; magenta, breast and mesothelioma; dashed line, equal correlation. Analyses of IAG933 response are exploratory.",
+      "after": 4
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In 275 cell lines, low ITGA3 RNA marked lines that IAG933 did not inhibit, among solid tumors as well as overall.",
+      "body": "The source data for Fig. 1i of Chapeau et al. give IAG933 GI50 and maximal response for 283 lines, together with the four-gene score [1] (the figure legend also gives 283 lines; the main text gives 263). In all, 129 lines have a GI50 recorded at 30 µM, the highest value in the data. As a positive control, the published score correlated with GI50 at ρ = −0.662 across all 283 lines, as the source data state. Matching by name to DepMap 24Q4 [7] and keeping one line per patient left 275 lines in 20 lineages, 124 of them not inhibited. By *ITGA3* quartile, 61 of 69, 34 of 69, 22 of 68, and 7 of 69 lines were not inhibited (odds ratio for lowest against highest quartile 64; 95% CI 21 to 230). All 31 blood cancer lines were unresponsive, and 30 of them fell in the lowest quartile. With quartiles recut among the 244 solid-tumor lines, the counts were 45, 25, 18, and 5 of 61 (odds ratio 30; 95% CI 9.9 to 114).\n\nAdjusted for lineage, *ITGA3* correlated with GI50 at ρ = −0.50 and, with the four-gene score added, at −0.31 (95% CI −0.42 to −0.20). The value was −0.31 among solid-tumor lines alone and −0.34 for maximal response. Shuffling *ITGA3* within lineages 1,000 times never gave a value as low (null 95% range −0.13 to 0.12), and leaving out each lineage in turn gave −0.26 to −0.37. Among 12,395 expressed genes tested the same way, *ITGA3* ranked second.",
+      "limitations": "Much of the signal is resistance at the assay ceiling: among the 151 inhibited lines alone, the adjusted correlation was −0.16 (95% CI −0.32 to 0.00). This analysis is exploratory. Because *ITGA3* emerged from several analyses of the CRISPR pairing, the genome-wide rank overstates how surprising it is. Lines were matched by name, and 3 source names found no unique DepMap match.",
+      "data": "Chapeau et al. 2024 Source Data, sheet Fig 1i; DepMap Public 24Q4 (models, expression)",
+      "method": "GI50 of 30 µM, recorded for lines that never reached half-maximal growth inhibition, is called not inhibited. Partial correlations regress the ranks of GI50 and *ITGA3* on lineage indicators (lineages with fewer than 3 lines pooled) and the rank of the four-gene score, and correlate the residuals; Fisher 95% intervals. Odds ratios use the conditional maximum-likelihood estimate with exact intervals."
+    },
+    {
+      "heading": "In donors held out from the discovery scan, high ITGA3 marked TEAD1 dependency, and RNA interference agreed.",
+      "body": "The discovery scan split donors as follows: one unengineered model per patient with CRISPR and RNA data, lineages with at least 9 donors (1,047 donors in 24 lineages), and a seeded draw of a third of each lineage (347 held out, 700 for discovery). With cut-offs at the 15th and 85th percentiles of *ITGA3* in the discovery donors (log2(TPM + 1) of 2.28 and 8.49), 15 of 46 held-out lines in the high tail and none of 53 in the low tail had a *TEAD1* knockout effect of −0.5 or below (Fisher P = 2.4 × 10⁻⁶), compared with 43 of 248 in between. The held-out correlation was −0.44 unadjusted and −0.26 after lineage (95% CI −0.36 to −0.15), and −0.23 to −0.28 when each lineage was left out in turn. Among 12,310 expressed genes tested the same way in the held-out donors, *ITGA3* ranked 34th for correlation with *TEAD1* knockout, compared with 1st of 12,357 in the discovery donors. In DEMETER2 RNA interference scores [9], *ITGA3* tracked *TEAD1* knockdown at ρ = −0.46 after lineage in 640 lines, and at −0.44 (95% CI −0.59 to −0.27) in the 105 of them from donors without CRISPR data in the split. In 13 lines first screened in DepMap 26Q1, the correlation was −0.62.",
+      "limitations": "Cell lines only. The RNA interference and CRISPR sets share most lines, and the 26Q1 lines are too few for tail counts (none was TEAD1-dependent). Adjusted for the four-gene score as well as lineage, the held-out correlation fell to −0.14.",
+      "data": "DepMap Public 24Q4 (Chronos gene effects, expression, models); DepMap Public 26Q1 (Chronos); DEMETER2 combined RNAi scores, v6",
+      "method": "The split keeps the model with the lowest identifier per patient, drops fibroblast lines and engineered models, and draws round(0.33 n) donors per lineage without replacement with NumPy's default generator (seed 9013). The RNA interference set keeps one line per patient with DepMap RNA, excluding fibroblast, normal, and unannotated lines. Partial correlations as in the first item, with lineage indicators only."
+    },
+    {
+      "heading": "ITGA3 RNA correlates with dependence on focal-adhesion genes, TAZ, and TEAD1, but not with dependence on integrin α3 itself.",
+      "body": "Across all 17,102 knockouts in the held-out donors, the genes whose knockout effect *ITGA3* RNA tracked most closely after lineage were *ILK* (integrin-linked kinase; ρ = −0.40) and *TLN1* (talin; −0.36). *WWTR1*, which encodes TAZ, ranked fifth (−0.30), the focal-adhesion genes *VCL* (vinculin) and *PTK2* (focal adhesion kinase) ninth and seventeenth, and *TEAD1* sixteenth (−0.26) (Fig. 1D). *YAP1* (−0.11) and *TEAD3* (−0.16) were weaker, and *TEAD2* and *TEAD4* showed nothing. Knockout of *ITGA3* itself did not track its RNA (ρ = −0.04 across all 1,047 donors), nor did knockout of *ITGB1*, its partner chain. Lines high in *ITGA3* thus tend to depend more on the integrin adhesion machinery and on TAZ–TEAD1. We interpret *ITGA3* as a readout of this program. This interpretation is consistent with YAP1 activating *ITGA3* through TEAD sites [3] and with integrin α3β1 acting upstream of YAP in keratinocytes and pancreatic cancer cells [10][11].",
+      "limitations": "These are correlations across lines, and reading *ITGA3* as a readout is an interpretation. Redundancy among α integrins could hide a role for α3 in the knockout data. The adhesion dependencies may reflect an adherent, mesenchymal-leaning cell state in general, of which YAP/TAZ activity is one part.",
+      "data": "DepMap Public 24Q4 (Chronos gene effects for 17,102 genes without missing values in the held-out donors)",
+      "method": "Lineage-adjusted rank partial correlation of *ITGA3* RNA with every knockout in the 347 held-out donors; ranks are by the most negative correlation. Intervals in Fig. 1D are Fisher 95% intervals."
+    },
+    {
+      "heading": "ITGA3 adds to the four-gene score, less to a 57-gene YAP signature, and nothing measurable to an 80-gene YAP/TAZ signature.",
+      "body": "Alone and adjusted for lineage, *ITGA3* tracked GI50 about as well as each score: ρ = −0.50, against −0.54 for the four-gene score, −0.54 for the Cordenonsi signature [5], and −0.59 for the Kanai signature [4] (Fig. 2B). After the four-gene score, *ITGA3* kept −0.31 for GI50 and −0.14 for held-out TEAD1 dependency; after the Cordenonsi signature, −0.24 (95% CI −0.35 to −0.12) and −0.17; after the Kanai signature, −0.11 (95% CI −0.23 to 0.01) and −0.05 (95% CI −0.16 to 0.06); after all three, −0.14 for GI50 (Fig. 2A). The scores kept more beyond *ITGA3* than *ITGA3* kept beyond them (the four-gene score −0.38 and the Kanai signature −0.39 after *ITGA3*). Where the four-gene score was above its median, 7 of 11 lines with low *ITGA3* were not inhibited, compared with 4 of 58 with high *ITGA3*. Where it was below, 8 of 11 lines with high *ITGA3* were inhibited (Fig. 2C). In models fitted with one lineage left out at a time, adding *ITGA3* raised the area under the curve for unresponsive lines from 0.860 to 0.878 for the four-gene score (gain 0.017; 95% CI −0.005 to 0.039) and from 0.803 to 0.844 for the Cordenonsi signature, but not for the Kanai signature (0.879 and 0.880) or for all three scores together (0.886 and 0.883) (Fig. 2D). Scored within lineages, the gains were 0.031 for the four-gene score (95% CI −0.002 to 0.069) and 0.005 for the Cordenonsi signature (95% CI −0.039 to 0.051). *ITGA3* alone reached 0.825.",
+      "limitations": "The bootstrap intervals for prediction gains hold the fitted models fixed and so understate uncertainty. The Kanai signature was derived from melanoma cells, and other broad signatures [6] were not tested.",
+      "data": "Chapeau et al. 2024 Source Data; DepMap Public 24Q4; Kanai et al. 2024 Table S1 (YAP/TAZ Up, 78 of 80 genes in DepMap); MSigDB M2871 (57 genes)",
+      "method": "Signature scores are mean z scores of log2(TPM + 1) across all DepMap models with RNA; neither signature contains *ITGA3*. Prediction models are linear regressions of log10 GI50 on the score (log10 of the published four-gene score) with or without *ITGA3*, fitted with one lineage left out at a time; gains have percentile intervals from 2,000 bootstrap resamples of lines."
+    },
+    {
+      "heading": "In tumors, bulk ITGA3 follows purity less than the four-gene score does, but in organoids no marker tracked TEAD1 dependency.",
+      "body": "In TCGA PanCanAtlas RNA [12] with ABSOLUTE purity [13], bulk *ITGA3* correlated with purity at ρ = −0.07 in 1,021 breast cancers, 0.04 in 81 mesotheliomas, −0.04 in 161 esophageal cancers, and −0.04 in 397 stomach cancers, whereas the four-gene score gave −0.38, −0.38, −0.38, and −0.36 (Fig. 2E). Across 32 cancer types, *ITGA3* changed less with purity than the four-gene score in 22. In 145 tumor-derived organoids from individuals not in DepMap (79 colorectal, 50 esophageal, and 16 others) [15], *ITGA3* RNA did not track *TEAD1* knockout (ρ = −0.05 after tissue and library; 95% CI −0.21 to 0.12), and neither did the Kanai or Cordenonsi signatures (−0.04 each); the four-gene score gave −0.16 (95% CI −0.32 to 0.00). Only 18 organoids had a *TEAD1* log fold change of −0.5 or below.",
+      "limitations": "A flat correlation with purity suggests that bulk *ITGA3* is not dominated by stroma. It does not show that *ITGA3* measures YAP activity in the cancer cells. The broad signatures were not tested against purity. The organoid set is mostly colorectal and esophageal, with few strongly TEAD1-dependent organoids, so it is a weak test of transfer, and it gives no support to the marker outside cell lines.",
+      "data": "TCGA PanCanAtlas EB++ RNA-seq, ABSOLUTE purity, and sample annotations (GDC); Sanger tumor organoid biobank, supplementary tables 2, 3, and 6",
+      "method": "TCGA: primary tumors, expression clipped at 0 and log2(1 + x), aliquots averaged, Spearman correlation within each cancer type with at least 30 tumors with purity. Organoids: one per individual, individuals overlapping DepMap removed, the majority-library screen kept for organoids screened twice; signature scores z-scored within the organoid set; partial correlation with tissue and library indicators."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Beyond the broad 80-gene YAP/TAZ signature, *ITGA3* adds nothing measurable, so its case rests on practical advantages that are only partly shown.",
+      "body": "After the Kanai signature [4], *ITGA3* kept a partial ρ of −0.11 with GI50 and −0.05 with held-out TEAD1 dependency, both with intervals that include zero, and it did not improve prediction in left-out lineages (0.879 against 0.880). The scores keep more beyond *ITGA3* than it keeps beyond them. Its lower sensitivity to stroma was shown only against the four-gene score, and a 22-gene signature is reported to reflect mainly the cancer cells in bulk tumors [14]. A broad signature may serve just as well wherever RNA sequencing is done."
+    },
+    {
+      "heading": "The drug signal is mostly a split between lines at the assay ceiling and the rest, partly driven by blood cancers.",
+      "body": "All 31 blood cancer lines were unresponsive, and 30 of them fell in the lowest *ITGA3* quartile. Solid-tumor lines alone still showed the pattern, but among the 151 lines that IAG933 did inhibit, the adjusted correlation was only −0.16 (95% CI −0.32 to 0.00). *ITGA3* therefore says much less about how strongly a sensitive line responds. Lines high in *ITGA3* also depend more on *ILK* and *TLN1*, so part of the signal may reflect an adherent cell state in general rather than YAP/TAZ activity."
+    },
+    {
+      "heading": "The marker has no support outside cell lines, and the one test in organoids found nothing.",
+      "body": "In 145 tumor-derived organoids, *ITGA3* did not track *TEAD1* knockout (ρ = −0.05), although only 18 organoids depended strongly on TEAD1, so the test was weak. No patient response data were examined. A flat link between bulk *ITGA3* and tumor purity shows that stroma does not dominate the signal. It does not show that the gene measures YAP activity in cancer cells. Integrins also respond to matrix and growth conditions, which differ between plastic culture and tumors, so a marker calibrated in cell lines may shift in tissue."
+    },
+    {
+      "heading": "The drug test of *ITGA3* is exploratory, since the gene was chosen for its TEAD1 link, and the drug data come from one study.",
+      "body": "The drug test is exploratory. Because *ITGA3* emerged from several analyses of its CRISPR pairing with *TEAD1*, its second-place rank among 12,395 genes overstates how surprising the result is. All GI50 values come from a single published screen [1], matched to DepMap by line name. After the four-gene score, the held-out TEAD1 correlation fell to −0.14. These points reduce the size of the result but not its direction, which held in held-out donors and in RNA interference."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Test the broad signatures against purity",
+        "plan": "In TCGA, test how the 57-gene and 80-gene YAP/TAZ signatures change with tumor purity, cancer type by cancer type, exactly as *ITGA3* and the four-gene score were tested. In public single-cell tumor RNA data, check whether *ITGA3* RNA comes mainly from cancer cells or from stroma in the cancer types where its bulk level was flat.",
+        "outcomes": "If the broad signatures follow purity more than *ITGA3* does, the one-gene marker keeps a practical edge for bulk tumor samples. If they are as flat, *ITGA3* offers convenience only. Substantial stromal *ITGA3* in single-cell data would undercut its use in biopsies whatever the purity results."
+      },
+      {
+        "title": "Predict IAG933 response in new models",
+        "plan": "Fix three predictors in advance: the four-gene score, the four-gene score plus *ITGA3*, and a broad YAP/TAZ signature. Measure IAG933 dose response in 40 to 60 cancer models outside DepMap and the published panel, such as esophageal or gastric organoids and new mesothelioma lines, and compare how well each predictor separates unresponsive from responsive models.",
+        "outcomes": "Unresponsiveness at least three times as common in the lowest *ITGA3* quartile as in the highest (odds ratio interval above 1), with a gain in area under the curve over the four-gene score, would support *ITGA3* as a practical selector. A clear odds ratio with no gain would make it a stand-in only. Equal rates would confine the marker to the published cell lines."
+      },
+      {
+        "title": "Relate the marker to response in patients",
+        "plan": "In pretreatment biopsies from patients in TEAD inhibitor trials, measure *ITGA3* RNA, the four-gene score, and the broad signature, with cutoffs fixed before outcomes are seen, and estimate tumor purity in each sample. Relate each predictor to tumor response, within mesothelioma and within tumors with Hippo pathway loss, and compare them in low-purity samples.",
+        "outcomes": "If low *ITGA3* marks non-responders in patients as it did in lines, and holds up better than the four-gene score in low-purity biopsies, it could serve in patient selection. A signal that only matches the broad signature would favor using the signature. No relation to response in either group would leave the marker a cell-line finding."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Would integrin α3 protein in a biopsy work as well as the RNA?",
+      "a": "Integrin α3 is on the cell surface, so it can be stained in tissue sections and scored in cancer cells alone. A first test is whether staining in mesothelioma and upper gastrointestinal tumors tracks *ITGA3* RNA and nuclear YAP or TAZ in the same cancer cells, and whether it separates tumors with Hippo-pathway alterations from the rest."
+    },
+    {
+      "q": "Is integrin α3 part of the mechanism or only a readout?",
+      "a": "The knockout data suggest a readout: the effect of losing *ITGA3* did not track how much *ITGA3* RNA a line made, while the effects of losing the adhesion genes *ILK* and *TLN1*, or TAZ, did. Integrin α3β1 can drive YAP–TEAD transcription [10][11], so α3 may still contribute to the program, with other α chains compensating when it is lost. Knocking down *ITGA3* together with *ITGA6* in high-*ITGA3* lines and measuring TEAD target genes and IAG933 response would separate the two."
+    },
+    {
+      "q": "Does the marker apply to other TEAD inhibitors?",
+      "a": "Untested. IAG933 blocks the YAP–TEAD interface, whereas inhibitors such as VT104 and K-975 bind the TEAD lipid pocket [1]. The CRISPR result concerns dependence on TEAD1 and TAZ, so the marker should apply to any drug whose effect works through them. Chapeau and colleagues note that the activity of lipid-pocket inhibitors in a large cell-line screen followed TEAD1 activity [1], so per-line data from such screens would test the marker cheaply."
+    }
+  ],
+  "prior_art": "Chapeau and colleagues related IAG933 sensitivity to a four-gene TEAD activity score in the 283 cell lines of their source data and did not examine *ITGA3* [1]. Liu and colleagues showed that YAP1 with ZEB1 activates *ITGA3* transcription through TEAD binding sites in pancreatic cancer cells [3], and integrin α3β1 has been placed upstream of YAP–TEAD in keratinocytes and pancreatic cancer cells [10][11]. Expression signatures that predict dependence on YAP/TAZ or TEAD across cancer cell lines are established [4][6], and TEAD1 activity has been reported as a prominent dependency biomarker [16]. A 2026 conference abstract reports that a refined YAP/TAZ target-gene signature tracked response to IAG933 and VT107 in 23 cell lines and 30 patient-derived spheroid cultures [14]. The same abstract reports that bulk scores of a 22-gene YAP/TAZ signature mainly reflect the cancer cells. Literature searches found no report of *ITGA3* as a marker of TEAD1 dependency or IAG933 response, although the data are public. We add that single-gene marker, its value over the four-gene score, and the finding that it adds little or nothing to broad YAP/TAZ signatures.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos CRISPR gene effects for 1,178 screened models, expression, and model annotations; 1,047 donors in the donor split and 275 lines matched to the IAG933 data.",
+      "links": [
+        {
+          "label": "depmap.org/portal/data_page",
+          "url": "https://depmap.org/portal/data_page/"
+        }
+      ]
+    },
+    {
+      "name": "DepMap Public 26Q1",
+      "detail": "Chronos CRISPR gene effects, used only for 13 lines screened after 24Q4.",
+      "links": [
+        {
+          "label": "depmap.org/portal/data_page",
+          "url": "https://depmap.org/portal/data_page/"
+        }
+      ]
+    },
+    {
+      "name": "DEMETER2 combined RNAi scores (McFarland et al. 2018)",
+      "detail": "TEAD1 knockdown scores in 640 lines with DepMap RNA, one per patient.",
+      "links": [
+        {
+          "label": "figshare 6025238",
+          "url": "https://doi.org/10.6084/m9.figshare.6025238"
+        }
+      ]
+    },
+    {
+      "name": "IAG933 cell-line data (Chapeau et al. 2024, Source Data for Fig. 1i)",
+      "detail": "GI50, maximal response, and the four-gene score for 283 cell lines.",
+      "links": [
+        {
+          "label": "doi.org/10.1038/s43018-024-00754-9",
+          "url": "https://doi.org/10.1038/s43018-024-00754-9"
+        }
+      ]
+    },
+    {
+      "name": "YAP/TAZ signatures",
+      "detail": "Kanai et al. 2024 Table S1 (YAP/TAZ Up, 80 genes) and MSigDB CORDENONSI_YAP_CONSERVED_SIGNATURE (57 genes).",
+      "links": [
+        {
+          "label": "doi.org/10.3390/cancers16050852",
+          "url": "https://doi.org/10.3390/cancers16050852"
+        },
+        {
+          "label": "gsea-msigdb.org",
+          "url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/CORDENONSI_YAP_CONSERVED_SIGNATURE"
+        }
+      ]
+    },
+    {
+      "name": "TCGA PanCanAtlas (GDC publication page)",
+      "detail": "EB++ batch-corrected RNA-seq, ABSOLUTE purity calls, and sample annotations; 8,769 primary tumors with a purity call in 32 cancer types.",
+      "links": [
+        {
+          "label": "gdc.cancer.gov/about-data/publications/pancanatlas",
+          "url": "https://gdc.cancer.gov/about-data/publications/pancanatlas"
+        }
+      ]
+    },
+    {
+      "name": "Sanger tumor organoid biobank (Herranz-Ors et al. 2026)",
+      "detail": "Supplementary tables with sample availability, RNA-seq TPM, and CRISPR log fold changes; 145 organoids from individuals not in DepMap.",
+      "links": [
+        {
+          "label": "doi.org/10.1038/s41586-026-10830-y",
+          "url": "https://doi.org/10.1038/s41586-026-10830-y"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Chapeau et al. 2024, Nature Cancer. “Direct and selective pharmacological disruption of the YAP–TEAD interface by IAG933 inhibits Hippo-dependent and RAS–MAPK-altered cancers.”",
+      "url": "https://doi.org/10.1038/s43018-024-00754-9"
+    },
+    {
+      "n": 2,
+      "text": "ClinicalTrials.gov NCT04857372. “A phase I study of IAG933 in patients with advanced mesothelioma and other solid tumors.” Accessed 25 December 2026.",
+      "url": "https://clinicaltrials.gov/study/NCT04857372"
+    },
+    {
+      "n": 3,
+      "text": "Liu et al. 2021, Gastroenterology. “Zinc-dependent regulation of ZEB1 and YAP1 coactivation promotes epithelial-mesenchymal transition plasticity and metastasis in pancreatic cancer.”",
+      "url": "https://doi.org/10.1053/j.gastro.2020.12.077"
+    },
+    {
+      "n": 4,
+      "text": "Kanai et al. 2024, Cancers. “Identification of a gene signature that predicts dependence upon YAP/TAZ-TEAD.”",
+      "url": "https://doi.org/10.3390/cancers16050852"
+    },
+    {
+      "n": 5,
+      "text": "Cordenonsi et al. 2011, Cell. “The Hippo transducer TAZ confers cancer stem cell-related traits on breast cancer cells.”",
+      "url": "https://doi.org/10.1016/j.cell.2011.09.048"
+    },
+    {
+      "n": 6,
+      "text": "Pham et al. 2021, Cancer Discovery. “Machine-learning and chemicogenomics approach defines and predicts cross-talk of Hippo and MAPK pathways.”",
+      "url": "https://doi.org/10.1158/2159-8290.CD-20-0706"
+    },
+    {
+      "n": 7,
+      "text": "Broad DepMap 2024, Figshare+ (dataset). “DepMap 24Q4 Public.”",
+      "url": "https://doi.org/10.25452/figshare.plus.27993248"
+    },
+    {
+      "n": 8,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 9,
+      "text": "McFarland et al. 2018, Nature Communications. “Improved estimation of cancer dependencies from large-scale RNAi screens using model-based normalization and data integration.”",
+      "url": "https://doi.org/10.1038/s41467-018-06916-5"
+    },
+    {
+      "n": 10,
+      "text": "Longmate et al. 2024, Matrix Biology. “Keratinocyte integrin α3β1 induces expression of the macrophage stimulating factor, CSF-1, through a YAP/TEAD-dependent mechanism.”",
+      "url": "https://doi.org/10.1016/j.matbio.2024.02.003"
+    },
+    {
+      "n": 11,
+      "text": "Assi et al. 2026, Cell. “Extracellular matrix sensing regulates intratumoral heterogeneity of autophagic flux.”",
+      "url": "https://doi.org/10.1016/j.cell.2025.12.053"
+    },
+    {
+      "n": 12,
+      "text": "Hoadley et al. 2018, Cell. “Cell-of-origin patterns dominate the molecular classification of 10,000 tumors from 33 types of cancer.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.03.022"
+    },
+    {
+      "n": 13,
+      "text": "Carter et al. 2012, Nature Biotechnology. “Absolute quantification of somatic DNA alterations in human cancer.”",
+      "url": "https://doi.org/10.1038/nbt.2203"
+    },
+    {
+      "n": 14,
+      "text": "Wegert-Verhoeven et al. 2026, Cancer Research (AACR Annual Meeting abstract 1028). “A tumor-agnostic YAP/TAZ score predicts TEAD inhibitor sensitivity independent of Hippo alterations.”",
+      "url": "https://doi.org/10.1158/1538-7445.AM2026-1028"
+    },
+    {
+      "n": 15,
+      "text": "Herranz-Ors et al. 2026, Nature. “A tumour-derived organoid biobank maps cancer gene dependencies.”",
+      "url": "https://doi.org/10.1038/s41586-026-10830-y"
+    },
+    {
+      "n": 16,
+      "text": "Thatikonda et al. 2024, Cell Reports. “Genetic dependencies associated with transcription factor activities in human cancer cell lines.”",
+      "url": "https://doi.org/10.1016/j.celrep.2024.114175"
+    }
+  ],
+  "sketch": "sketches/itga3-tead-marker.svg"
+}

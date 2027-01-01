@@ -1,0 +1,214 @@
+{
+  "slug": "c2orf76-myeloma-clones",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Biomarkers",
+  "topics": [
+    "Multiple myeloma",
+    "MGUS",
+    "Single-cell RNA"
+  ],
+  "title": "*C2orf76* RNA may be about twofold higher in clonal than normal plasma cells sharing a marrow, from MGUS onward",
+  "short": "*C2orf76* in plasma-cell clones",
+  "card": "Clonal plasma cells may carry about twice the *C2orf76* RNA of normal plasma cells in the same marrow, from myeloma's precursor stage onward. If the protein follows, it could mark early clones.",
+  "significance": "Plasma-cell clones, from the quiet precursor stage called MGUS through myeloma, may make about twice as much RNA from an almost unstudied gene, *C2orf76*, as the normal antibody-making cells in the same marrow. Because the comparison stays within one marrow, it avoids the differences between people that blur most patient-versus-donor studies. The excess held in three independent studies, including precursor marrows. Clones are mostly recognized by proteins they lose, such as CD19 and CD27, and by a few they gain, such as KIT. If the protein follows the RNA, C2orf76 could join those gained markers, and its unknown function would become a lead on what early clones need. The difference is too small to sort single cells, and the protein has not yet been shown to follow it.",
+  "summary": "We propose that clonal plasma cells may carry about twice as much *C2orf76* RNA as the normal plasma cells of the same marrow, an excess already present at the precursor stages of myeloma. Monoclonal gammopathy of undetermined significance (MGUS) is a common condition in which a plasma-cell clone grows slowly in the marrow, and it progresses to myeloma or a related disease at about 1% per year [1]. Most of what is known about genes that separate clonal from normal plasma cells comes from comparing patients with healthy donors, which mixes the clone's own biology with differences between people and with changes that disease brings to the whole marrow. Single-cell studies that label each plasma cell as clonal or normal allow a cleaner comparison, within one marrow [2][3][4]. *C2orf76* encodes a small protein of unknown function whose few cancer reports concern pancreatic and colorectal tumors [5][6]. In a large single-cell study of myeloma and its precursors, the gene appears in a supplementary table of genes that differ between expanded clones and other plasma cells, as one significant row at a log2 fold change of 1.56 [3]. The text does not comment on it.\n\nIn each marrow we pooled the clonal and the normal plasma cells separately and compared their *C2orf76* counts. Each count was taken relative to the counts of three housekeeping genes (*GAPDH*, *ACTB*, and *PPIA*) in the same cells, so that sequencing depth and any general rise in RNA output cancel. Clones were higher in 10 of 11 marrows of a study that called clones from each cell's transcriptome [2] (rate ratio 1.69, 95% interval 1.26 to 2.23) and in 16 of 21 marrows of a study that called them from B-cell receptor sequences [3] (1.81, 1.12 to 4.05). They were also higher in 14 of 15 marrows with myeloma or AL amyloidosis in a third study [4], where we called clones from light-chain isotype and V gene (2.15, 1.30 to 3.81) (Fig. 1B, C). Across the three, 40 of 47 marrows went the same way, including 18 of 23 with MGUS or smoldering myeloma. The same comparison recovered the known losses of *CD27*, *CD19*, and *CD81* RNA and gains of *KIT* and *CCND1* in clones (Fig. 1C). Among genes of similar abundance, the *C2orf76* ratio ranked in the top 1.9% to 4.1% (Fig. 1D). In 42 of 47 marrows it exceeded the ratio of the expressed chromosome 2 genes around it, so a gain of that region does not explain the excess (Fig. 1E).\n\nClonal plasma cells usually lack CD19 and CD81, as the most mature normal plasma cells do, so part of the excess could reflect maturation rather than the clone itself. In sorted bulk RNA [7], clonal plasma cells from MGUS and myeloma carried 2.28 times the level found in those most mature normal cells. Normal maturation itself shifted the level by 1.44-fold, which was not significant (Fig. 2A). Adjusting single-cell models for maturation markers left rate ratios of 1.93 to 2.57. In cells lacking all four markers, however, the ratio was 1.64 with an interval reaching 0.98 (Fig. 2B), so a partial maturation effect remains possible. Patients' normal plasma cells were not clearly raised relative to those of healthy marrows (Fig. 2C), which places the excess in the clone. Such residual cells are known to be perturbed, however [8]. The gene is a weak classifier of single cells, and the available proteomes cannot yet show whether the protein follows the RNA (Fig. 2D, E). Measuring *C2orf76* RNA and its protein in sorted clonal and normal plasma cells from the same precursor marrows would be the most direct test of the claim.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of clonal and normal plasma cells in one marrow; per-marrow lines in three cohorts rising from normal to clonal C2orf76 levels; rate ratios with intervals for C2orf76 above 1, CD27, CD19 and CD81 below 1, and KIT and CCND1 above 1; histograms of rate ratios of abundance-matched genes with C2orf76 in the upper tail; and a scatter in which C2orf76 exceeds its chromosome 2 neighborhood in most marrows.",
+      "caption": "In three single-cell cohorts, clonal plasma cells carry about twice the *C2orf76* RNA of normal plasma cells from the same marrow. (A) The comparison. Within each marrow, clonal and normal plasma cells are pooled separately and *C2orf76* UMIs are counted relative to housekeeping UMIs (*GAPDH*, *ACTB*, and *PPIA*). (B) *C2orf76* per 1,000 housekeeping UMIs in the normal and clonal plasma cells of each marrow with at least 5 of each; lines join the two compartments of one marrow and are colored by diagnosis. Compartments without a *C2orf76* UMI are drawn on the 0 row. Clones were called from transcriptomes (GSE193531, 11 marrows), from B-cell receptor clonotypes (GSE232988, 21), and from light-chain isotype and V gene (GSE293872, 15). (C) Mantel–Haenszel rate ratio, clonal over normal, with marrow-bootstrap 95% intervals, for *C2orf76* (magenta), markers lost by clones (blue), and markers gained by clones (violet); dashed line, no difference. (D) Rate ratios of non-immunoglobulin genes whose pooled abundance lies within half to twice that of *C2orf76* (2,473, 4,187, and 3,963 genes); the magenta line marks *C2orf76*, with the share of genes at or above it. (E) Per marrow, the log2 clonal/normal ratio of *C2orf76* against the median of the 50 expressed chromosome 2 genes on each side of it, both relative to the genome-wide median; dashed line, equality; open symbols, marrows whose normal cells had no *C2orf76* UMI, where the ratio rests on a pseudocount. Symbols as in C, colors as in B.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five-panel figure: C2orf76 in sorted bulk RNA of five normal plasma-cell maturation stages, blood plasmablasts, and clonal plasma cells, highest in clones; rate ratios from adjusted models and marker strata, mostly above 1; per-marrow C2orf76 in patients' normal and healthy plasma cells, similar; AUCs showing C2orf76 a weak single-cell marker next to CD27 and CD19; and protein detection by stage.",
+      "caption": "Maturation explains at most part of the excess, patients' normal plasma cells are not clearly raised, and neither single cells nor current proteomes make *C2orf76* a usable marker yet. (A) *C2orf76* per 1,000 housekeeping counts in sorted bulk RNA (GSE175384): healthy marrow plasma cells by maturation stage (1, CD39+CD19+CD81+, least mature, to 5, CD19−CD81−CD56+), blood plasmablasts (PB), and clonal plasma cells of MGUS (6), myeloma (32), and AL amyloidosis (32); dark gray, the CD19−CD81− stages 4 and 5 compared with clones in the text; bars, medians (folds in the text are ratios of means). (B) Clonal/normal rate ratios with 95% intervals from cell-level Poisson models with marrow effects, before and after adjusting for detection of *CD19*, *CD27*, *CD81*, and *PTPRC* and for proliferation; then pooled housekeeping-referenced ratios within plasma cells with none (18 marrows) or some (41) of those four markers detected, and, in normal plasma cells only, marker-negative over marker-positive cells (32 marrows). (C) Exploratory: *C2orf76* per 1,000 housekeeping UMIs in the normal plasma cells of patients and of healthy marrows with at least 10 such cells, in each of the three cohorts; bars, medians. (D) Median over marrows with at least 20 clonal and 20 normal plasma cells (7, 2, and 13 marrows) of the AUC by which clonal plasma cells exceed normal ones, for single cells (pale) and for random pools of 20 cells; symbols as in Fig. 1C; dashed line, no separation. (E) Exploratory: share of 94 CD138-selected marrow proteomes (PRIDE PXD078279) in which each protein was detected, by stage (MM, newly diagnosed myeloma).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In three independent single-cell cohorts, clonal plasma cells carry more *C2orf76* RNA than the normal plasma cells of the same marrow.",
+      "body": "We used marrows with at least 5 clonal and 5 normal plasma cells. Relative to housekeeping UMIs, clones were higher in 10 of 11 marrows of GSE193531 [2] (rate ratio 1.69, 95% interval 1.26 to 2.23; 3 MGUS, 5 smoldering myeloma, 3 myeloma), 16 of 21 of GSE232988 [3] (1.81, 1.12 to 4.05; 10 MGUS, 5 smoldering, 6 myeloma), and 14 of 15 of GSE293872 [4] (2.15, 1.30 to 3.81). In that cohort, myeloma gave 9 of 10 (2.26, 1.15 to 4.92) and AL amyloidosis 5 of 5 (1.88, 1.58 to 5.22). In all, 40 of 47 marrows were higher (two-sided sign test P = 1.1 × 10⁻⁶), as were 18 of 23 precursor marrows (MGUS or smoldering myeloma) in the first two cohorts. With non-immunoglobulin UMIs as the reference the ratios were 1.83, 1.99, and 2.81. Positive controls behaved as expected: *CD27* was lower in clones in 11 of 11, 21 of 21, and 14 of 15 marrows (rate ratios 0.23 to 0.35), *CD19* fell to 0.07 to 0.26 of the normal level, and *KIT* rose 5.41- to 12.14-fold.",
+      "limitations": "The three cohorts called clones in different ways, and in GSE293872 the call rests on RNA alone because no B-cell receptor sequences are public. Restricting its normal cells to the light-chain isotype the clone lacks gave 2.38 (1.45 to 3.93). Normal compartments are small (2,889 cells in all, against 34,730 clonal cells), so per-marrow values are noisy, and GSE293872 has no precursor marrows. Requiring 10 cells in each compartment keeps 29 of 34 marrows higher, but GSE232988 then gives 6 of 9, with an interval of 0.93 to 4.21.",
+      "data": "GEO GSE193531 (Boiarsky et al. 2022); GEO GSE232988 (Bergiers et al. 2025); GEO GSE293872 (Gonzalez et al. 2026)",
+      "method": "Clonal and normal labels were the authors' calls in GSE193531, expanded and non-expanded B-cell receptor clonotypes in GSE232988 (authors' plasma-cell type and quality flag), and, in GSE293872, the most frequent pair of light-chain isotype and dominant V gene among RNA-gated plasma cells, with patients whose clone covered under 30% of plasma cells left out. Per marrow, UMIs were summed by compartment; the Mantel–Haenszel rate ratio uses housekeeping UMIs as offsets, intervals come from 4,000 resamples of marrows (seed 10), and the sign test counts marrows in which the clonal ratio exceeds the normal ratio."
+    },
+    {
+      "heading": "The excess is specific to *C2orf76* among genes of similar abundance and is not explained by a gain of chromosome 2.",
+      "body": "Across non-immunoglobulin genes whose pooled abundance was within half to twice that of *C2orf76*, only 2.6% of 2,473 genes in GSE193531, 4.1% of 4,187 in GSE232988, and 1.9% of 3,963 in GSE293872 had a housekeeping-referenced rate ratio at least as high. Of 962 genes abundance-matched in all three cohorts, 4 matched or beat it in every cohort (Fig. 1D). Among all genes with at least 20 UMIs it is less exceptional, ranking in the top 11.8% to 12.9% across cohorts, and 189 of 11,466 such genes (1.65%) matched or beat it in all three, many of them transcripts restricted to clones. To ask whether copy number drives the excess, we inferred copy number for each marrow from clonal/normal expression ratios. The method detected gain of 1q or loss of 13q, both common in myeloma, in 53% to 64% of marrows per cohort. By contrast, the chromosome 2 window around *C2orf76* reached a log2 gain of 0.15 in only 5 of 47, and *C2orf76* exceeded its window in 42 of 47 marrows (Fig. 1E).",
+      "limitations": "Expression-based copy-number inference is coarse and can miss small or subclonal gains. In 14 marrows whose normal cells had no *C2orf76* UMI, the ratio rests on a pseudocount. In the other 33 marrows, it exceeded its window in 28. Being rare among abundance-matched genes does not make the gene unique, and a gene-set view might place it within a broader program of the clone.",
+      "data": "As above; GENCODE v44 gene coordinates",
+      "method": "Abundance-matched genes had pooled UMIs (clonal plus normal compartments of the paired marrows) between half and twice those of *C2orf76* and at least 20 in total. Copy number per marrow is the log2 ratio of clonal to normal counts per million non-immunoglobulin UMIs for genes averaging at least 10, centered on the genome-wide median; arms use hg38 centromere positions, and the window is the median of the 50 expressed chromosome 2 genes on each side of *C2orf76*."
+    },
+    {
+      "heading": "Clonal plasma cells exceed even the most mature normal plasma cells, and the excess survives adjustment for maturation markers.",
+      "body": "In sorted bulk RNA of healthy marrow plasma-cell subsets and patients' clonal plasma cells [7], clones from MGUS and myeloma (38 samples) carried 2.28 times the *C2orf76* level of the CD19−CD81− normal subsets that share the clone's surface phenotype (7 samples; AUC 0.73, one-sided P = 0.027). MGUS clones alone gave 2.45-fold (AUC 0.76). Within normal cells, the most mature subsets exceeded the least mature by 1.44-fold (AUC 0.57), and marrow plasma cells exceeded blood plasmablasts by 1.56-fold (AUC 0.57). Neither difference was significant (Fig. 2A). In the single-cell cohorts, cell-level models with marrow effects gave clonal/normal rate ratios of 1.93 (1.53 to 2.43), 2.05 (1.14 to 3.68), and 2.57 (1.57 to 4.21) after adjusting for detection of *CD19*, *CD27*, *CD81*, and *PTPRC* and for proliferation. These are close to the unadjusted 1.85, 1.96, and 2.64. Among normal plasma cells, those lacking all four markers had no more *C2orf76* than the others (1.07, 0.82 to 1.38; 32 marrows) (Fig. 2B).",
+      "limitations": "In plasma cells lacking all four markers, the clonal excess was 1.64 with an interval of 0.98 to 2.92 (18 marrows, 10 higher and 7 lower; 11 of them from GSE293872, where 4 were higher and 6 lower), so a partial maturation effect is not excluded. The sorted analysis compares clones with different people's normal cells, with only 7 samples of the most mature subsets. The 4 CD56+ stage 5 samples alone have a median close to that of the clones (4.3 against 4.8 per 1,000 housekeeping counts). With *C2orf76* scaled to non-immunoglobulin counts per million in place of housekeeping counts, the comparison gives 1.81-fold (AUC 0.69, one-sided P = 0.061). The markers used for adjustment also help define clones.",
+      "data": "GEO GSE175384 (Alameda et al. 2021, bulk MARS-seq of sorted plasma cells); single-cell cohorts as above",
+      "method": "Bulk values are *C2orf76* counts over the sum of *GAPDH*, *ACTB*, and *PPIA* counts, compared by one-sided Mann–Whitney tests, with fold changes of group means. Cell-level Poisson models had marrow fixed effects, an offset of non-immunoglobulin UMIs, a covariate for the log housekeeping share, and marrow-clustered errors; the marker strata pool marrows with at least 5 clonal and 5 normal cells in the stratum."
+    },
+    {
+      "heading": "The excess is confined to the clone: patients' normal plasma cells are not clearly raised relative to healthy marrows.",
+      "body": "If disease raised *C2orf76* throughout the marrow, patients' remaining normal plasma cells would also be higher than those of healthy people. In GSE193531, the normal plasma cells of 13 patients were slightly above those of 9 healthy marrows, but the difference was not significant (AUC 0.57, P = 0.59). In GSE232988, those of 12 patients did not exceed those of 16 healthy volunteers (AUC 0.45), and in GSE293872, those of 15 patients did not exceed those of 3 healthy adults (AUC 0.33) (Fig. 2C). The housekeeping genes rise slightly in clones. Within marrows, *GAPDH* was 1.04 to 1.20 times as high in clonal as in normal plasma cells relative to non-immunoglobulin UMIs, and the supplementary table that lists *C2orf76* shows smaller rises for *GAPDH* and *PPIA* in clones [3]. Using them as the reference therefore makes the *C2orf76* ratios conservative.",
+      "limitations": "Few healthy marrows were available in GSE293872, and residual normal plasma cells in patients carry an inflamed, interferon-related profile [8], so they are an imperfect stand-in for normal cells. Per-marrow values rest on as few as 10 cells.",
+      "data": "GEO GSE193531; GEO GSE232988; GEO GSE293872",
+      "method": "For each marrow with at least 10 normal plasma cells, *C2orf76* UMIs were divided by housekeeping UMIs, and patients were compared with healthy donors by AUC (patients above healthy) and a two-sided Mann–Whitney test."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Part of the excess may reflect plasma-cell maturation rather than the clone itself.",
+      "body": "Clonal plasma cells usually lack CD19 and CD81, as the most mature normal plasma cells do. Among plasma cells lacking all four markers, the clonal excess fell to 1.64, with an interval from 0.98 to 2.92 (10 marrows higher, 7 lower). The sorted bulk analysis that favors the clone compares clones with other people's normal cells and has only 7 samples of the most mature subsets. Of these, the four CD56+ samples come close to the clones. The markers used for adjustment also help define clones. Maturation could explain part of the twofold excess, though probably not all of it."
+    },
+    {
+      "heading": "Many genes rise as much in clones, so the excess may not single out *C2orf76*.",
+      "body": "Among all genes with at least 20 UMIs, *C2orf76* ranked only in the top 11.8% to 12.9%, and 189 of 11,466 genes matched or beat it in all three cohorts, many of them transcripts restricted to clones. Its standing is better among genes of similar abundance, but it may be one member of a broad program of the clone, which would weaken its value as a lead on what early clones need."
+    },
+    {
+      "heading": "The evidence is RNA only, and public proteomes show no significant rise of the protein across disease stages.",
+      "body": "In 94 proteomes of CD138-selected marrow cells, C2orf76 was detected in 27, with no significant trend across stages (Spearman 0.10), while CD27 and CD19 fell and KIT rose as expected. These samples mix clonal and normal cells, and the protein is near the detection limit. The data therefore do not test the claim, but they give no sign that the protein follows the RNA. In single cells the RNA is detected in only 19% to 29% of clonal cells, so it cannot sort cells on its own."
+    },
+    {
+      "heading": "Normal plasma cells are few in these marrows, and the precursor result rests on two cohorts.",
+      "body": "Across the three studies there were 2,889 normal plasma cells, compared with 34,730 clonal ones, and some per-marrow values rest on as few as 5 normal cells. Clones were called in three different ways, in one cohort from RNA alone. The MGUS and smoldering myeloma result, 18 of 23 marrows, comes from the first two cohorts only. Residual normal plasma cells in patients also carry an inflamed profile [8], so they are an imperfect reference."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Sort clonal and normal cells from one marrow",
+        "plan": "Sort clonal (light-chain-restricted, CD19− CD27−) and normal plasma cells from the same marrow of 20 people with MGUS or smoldering myeloma, and measure *C2orf76* RNA by digital PCR against *GAPDH*, *ACTB*, and *PPIA*, with the protein by targeted mass spectrometry or a validated antibody. Include the CD19−CD81− plasma cells of healthy marrows as the maturation control.",
+        "outcomes": "Clonal cells at least 1.5-fold above normal cells in at least 15 of 20 marrows, also above the most mature healthy plasma cells, with protein moving the same way, would make C2orf76 a candidate gained marker. An RNA excess without a protein change would limit the finding to RNA. Fewer than 12 of 20 marrows higher, or an excess that vanishes against mature healthy cells, would count against the claim."
+      },
+      {
+        "title": "Test the protein as a marker and lead",
+        "plan": "If the protein follows the RNA, add C2orf76 staining to a standard plasma-cell flow cytometry panel in marrows across MGUS, smoldering myeloma, and myeloma, and measure whether it separates clonal from normal cells beyond CD19, CD27, CD81, and KIT. In parallel, knock down *C2orf76* in myeloma cell lines and measure growth and survival.",
+        "outcomes": "Better separation of clones in precursor marrows, with slower growth after knockdown, would make C2orf76 both a marker and a lead on what clones need. Better separation without a growth effect would make it a marker only. No gain over existing markers would leave it a modest RNA difference of uncertain use."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does the protein follow the RNA?",
+      "a": "The protein exists: the Human Protein Atlas lists two antibodies against it and places it in the endoplasmic reticulum [9]. In an exploratory look at 94 public proteomes of CD138-selected marrow cells, C2orf76 was detected in 27, in 21% of MGUS, 25% of smoldering myeloma, and 36% of myeloma samples. It showed no significant rise across stages once missing values were counted (Spearman 0.10, P = 0.34), while CD27 and CD19 fell (−0.42 each) and KIT rose (0.37) (Fig. 2E). These samples mix clonal and normal cells, and the protein is near the detection limit, so they neither support nor test the claim."
+    },
+    {
+      "q": "Why would clones make more of it?",
+      "a": "Nothing is known about *C2orf76* in plasma cells. In yeast, the related protein Aim29 is a co-chaperone that helps fold the translation elongation factor eEF1A, and the human protein partly substitutes for it when expressed in yeast [10]. Plasma cells are among the most secretory cells in the body, so a role in the translation machinery would fit, but that link is untested in human cells and is a question this observation raises."
+    },
+    {
+      "q": "Could it help follow early clones?",
+      "a": "It would not work alone. Single clonal cells exceeded normal ones with a median AUC of only 0.51 to 0.56, with detection in 19% to 29% of clonal and 6% to 10% of normal plasma cells. Pools of 20 cells did better in two cohorts (AUC 0.78 and 0.84) but not in the third (0.51, from the only 2 marrows there with 20 cells of each kind), whereas *CD27* and *CD19* separate such pools almost completely. Its value would be as a gained transcript added to the lost markers, in assays that read many cells at once."
+    }
+  ],
+  "prior_art": "The values are public: a large single-cell study of myeloma and its precursors lists *C2orf76*, at a log2 fold change of 1.56, among 439 genes that differ between expanded clones and other plasma cells in a supplementary file, but does not discuss it [3]. Comparing a patient's clonal plasma cells with the normal ones of the same marrow is an established design [2][8]. We found no publication that links *C2orf76* to plasma cells; its cancer literature concerns pancreatic and colorectal tumors [5][6]. We add the housekeeping-referenced, same-marrow excess replicated in three cohorts, its presence at the precursor stage, and the checks against maturation, copy number, and the general shift in patients' plasma cells.",
+  "data": [
+    {
+      "name": "Boiarsky et al. 2022 (GEO GSE193531)",
+      "detail": "10x single-cell UMI matrix and cell metadata of 29,387 CD138-selected marrow plasma cells from healthy donors and patients with MGUS, smoldering myeloma, and myeloma, with the authors' clonal or normal call per cell.",
+      "links": [
+        {
+          "label": "GSE193531",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193531"
+        }
+      ]
+    },
+    {
+      "name": "Bergiers et al. 2025 (GEO GSE232988)",
+      "detail": "The authors' integrated single-cell file with raw counts and B-cell receptor clonotype flags; 12,284 plasma cells from 120 donors that pass the authors' quality flag.",
+      "links": [
+        {
+          "label": "GSE232988",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232988"
+        }
+      ]
+    },
+    {
+      "name": "Gonzalez et al. 2026 (GEO GSE293872)",
+      "detail": "10x 5′ gene-expression matrices of sorted marrow B-lineage cells from 19 samples (myeloma, AL amyloidosis, and healthy adults); 29,915 plasma cells after our RNA gate.",
+      "links": [
+        {
+          "label": "GSE293872",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE293872"
+        }
+      ]
+    },
+    {
+      "name": "Alameda et al. 2021 (GEO GSE175384)",
+      "detail": "Bulk MARS-seq counts of sorted healthy plasma-cell maturation subsets, blood plasmablasts, and clonal plasma cells of MGUS, myeloma, and AL amyloidosis.",
+      "links": [
+        {
+          "label": "GSE175384",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175384"
+        }
+      ]
+    },
+    {
+      "name": "PRIDE PXD078279",
+      "detail": "Protein-group matrix of 94 data-independent acquisition proteomes of CD138-selected marrow cells from MGUS, smoldering myeloma, and newly diagnosed myeloma.",
+      "links": [
+        {
+          "label": "PXD078279",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD078279"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Kyle et al. 2002, New England Journal of Medicine. “A long-term study of prognosis in monoclonal gammopathy of undetermined significance.”",
+      "url": "https://doi.org/10.1056/NEJMoa01133202"
+    },
+    {
+      "n": 2,
+      "text": "Boiarsky et al. 2022, Nature Communications. “Single cell characterization of myeloma and its precursor conditions reveals transcriptional signatures of early tumorigenesis.”",
+      "url": "https://doi.org/10.1038/s41467-022-33944-z"
+    },
+    {
+      "n": 3,
+      "text": "Bergiers et al. 2025, PLoS Genetics. “Immunophenotypic changes in the tumor and tumor microenvironment during progression to multiple myeloma.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1011848"
+    },
+    {
+      "n": 4,
+      "text": "Gonzalez et al. 2026, Blood Cancer Discovery. “Genetic evidence against clonotypic B lymphocytes as a reservoir for plasma-cell cancers.”",
+      "url": "https://doi.org/10.1158/2643-3230.BCD-25-0102"
+    },
+    {
+      "n": 5,
+      "text": "Ershov et al. 2023, International Journal of Molecular Sciences. “Uncharacterized proteins CxORFx: subinteractome analysis and prognostic significance in cancers.”",
+      "url": "https://doi.org/10.3390/ijms241210190"
+    },
+    {
+      "n": 6,
+      "text": "Zhang et al. 2026, Frontiers in Oncology. “The chromosomal instability associated gene C2orf76 exerts dual roles in colorectal cancer through pyroptosis and chemotherapy response.”",
+      "url": "https://doi.org/10.3389/fonc.2026.1866584"
+    },
+    {
+      "n": 7,
+      "text": "Alameda et al. 2021, Blood. “Tumor cells in light-chain amyloidosis and myeloma show distinct transcriptional rewiring of normal plasma cell development.”",
+      "url": "https://doi.org/10.1182/blood.2020009754"
+    },
+    {
+      "n": 8,
+      "text": "Da Vià et al. 2025, Blood. “Aberrant single-cell phenotype and clinical implications of genotypically defined polyclonal plasma cells in myeloma.”",
+      "url": "https://doi.org/10.1182/blood.2024025643"
+    },
+    {
+      "n": 9,
+      "text": "Human Protein Atlas, release 26. C2orf76 (ENSG00000186132), antibodies HPA044977 and HPA055362 and subcellular location.",
+      "url": "https://www.proteinatlas.org/ENSG00000186132-C2orf76"
+    },
+    {
+      "n": 10,
+      "text": "McQuown et al. 2023, Molecular Cell. “A Zpr1 co-chaperone mediates folding of eukaryotic translation elongation factor 1A via a GTPase cycle.”",
+      "url": "https://doi.org/10.1016/j.molcel.2023.07.028"
+    }
+  ],
+  "sketch": "sketches/c2orf76-myeloma-clones.svg"
+}

@@ -1,0 +1,566 @@
+{
+ "cptac": {
+  "COAD": {
+   "eif2s1_log2": 0.27,
+   "fold": 1.1,
+   "median_log2": 0.18,
+   "n_pairs": 96,
+   "n_proteins": 3,
+   "pct_tumour_higher": 66.0,
+   "prolif_fold": 1.9,
+   "prolif_log2": 0.96
+  },
+  "LSCC": {
+   "eif2s1_log2": 1.04,
+   "fold": 4.6,
+   "median_log2": 2.2,
+   "n_pairs": 99,
+   "n_proteins": 6,
+   "pct_tumour_higher": 98.0,
+   "prolif_fold": 15.5,
+   "prolif_log2": 3.95
+  },
+  "LUAD": {
+   "eif2s1_log2": 1.05,
+   "fold": 2.4,
+   "median_log2": 1.28,
+   "n_pairs": 101,
+   "n_proteins": 5,
+   "pct_tumour_higher": 83.0,
+   "prolif_fold": 5.4,
+   "prolif_log2": 2.44
+  },
+  "OV": {
+   "eif2s1_log2": 0.24,
+   "fold": 1.3,
+   "median_log2": 0.36,
+   "n_pairs": 10,
+   "n_proteins": 5,
+   "pct_tumour_higher": 70.0,
+   "prolif_fold": 1.8,
+   "prolif_log2": 0.81
+  },
+  "PDAC": {
+   "eif2s1_log2": -0.13,
+   "fold": 0.4,
+   "median_log2": -1.24,
+   "n_pairs": 67,
+   "n_proteins": 6,
+   "pct_tumour_higher": 10.0,
+   "prolif_fold": 1.4,
+   "prolif_log2": 0.46
+  },
+  "UCEC": {
+   "eif2s1_log2": 0.4,
+   "fold": 1.5,
+   "median_log2": 0.59,
+   "n_pairs": 30,
+   "n_proteins": 6,
+   "pct_tumour_higher": 87.0,
+   "prolif_fold": 2.2,
+   "prolif_log2": 1.17
+  }
+ },
+ "cptac_n_cohorts": 6,
+ "cptac_n_proteins_range": [
+  3,
+  6
+ ],
+ "cptac_s51_cohorts": 0,
+ "genesets": {
+  "HALLMARK_UNFOLDED_PROTEIN_RESPONSE": {
+   "label": "Hallmark UPR",
+   "max_fold": 1.69,
+   "max_type": "ESCA",
+   "median_fold": 1.3,
+   "n_ge2": 0,
+   "n_genes": 113
+  },
+  "IGARASHI_ATF4_TARGETS_DN": {
+   "label": "ATF4 knockdown (Igarashi)",
+   "max_fold": 1.37,
+   "max_type": "ESCA",
+   "median_fold": 1.01,
+   "n_ge2": 0,
+   "n_genes": 97
+  },
+  "REACTOME_ATF4_ACTIVATES_GENES_IN_RESPONSE_TO_ENDOPLASMIC_RETICULUM_STRESS": {
+   "label": "Reactome ATF4 (ER stress)",
+   "max_fold": 1.8,
+   "max_type": "ESCA",
+   "median_fold": 1.14,
+   "n_ge2": 0,
+   "n_genes": 27
+  },
+  "REACTOME_PERK_REGULATES_GENE_EXPRESSION": {
+   "label": "Reactome PERK",
+   "max_fold": 1.75,
+   "max_type": "ESCA",
+   "median_fold": 1.17,
+   "n_ge2": 0,
+   "n_genes": 32
+  }
+ },
+ "genesets_max_fold": 1.8,
+ "genesets_median_fold_range": [
+  1.01,
+  1.3
+ ],
+ "hpa_tissue_states": {
+  "n_reach_half": 5,
+  "n_tissues": 27,
+  "pooled_n_types_reached": 2,
+  "reach_half": {
+   "brain": 22,
+   "esophagus": 16,
+   "prostate": 20,
+   "stomach": 12,
+   "thyroid": 22
+  },
+  "reach_half_n_max": 9,
+  "reach_half_n_min": 3
+ },
+ "ischaemia": {
+  "max_n": 639,
+  "max_rho": 0.56,
+  "max_tissue": "Skin - Not Sun Exposed (Suprapubic)",
+  "median_rho": 0.17,
+  "n_rho_gt_0_3": 15,
+  "n_tissues": 47,
+  "with_cultured_max_rho": 0.56,
+  "with_cultured_max_tissue": "Skin - Not Sun Exposed (Suprapubic)"
+ },
+ "no_atf3": {
+  "fold_by_type": {
+   "BLCA": 1.71,
+   "BRCA": 1.13,
+   "COAD": 2.76,
+   "ESCA": 2.59,
+   "HNSC": 1.74,
+   "KICH": 0.96,
+   "KIRC": 1.09,
+   "KIRP": 0.76,
+   "LIHC": 1.23,
+   "LUAD": 1.52,
+   "LUSC": 2.5,
+   "PRAD": 1.14,
+   "STAD": 1.58,
+   "THCA": 0.83,
+   "UCEC": 2.09
+  },
+  "median_fold": 1.52,
+  "n_ge2": 4,
+  "types_ge2": [
+   "COAD",
+   "ESCA",
+   "LUSC",
+   "UCEC"
+  ]
+ },
+ "offset_sensitivity": {
+  "0.01": {
+   "median_fold": 1.49,
+   "n_ge2": 4,
+   "n_lt1": 2,
+   "types_lt1": [
+    "KIRP",
+    "THCA"
+   ]
+  },
+  "0.1": {
+   "median_fold": 1.35,
+   "n_ge2": 4,
+   "n_lt1": 2,
+   "types_lt1": [
+    "KIRP",
+    "THCA"
+   ]
+  }
+ },
+ "offset_small_median_fold_range": [
+  1.35,
+  1.49
+ ],
+ "offset_small_n_ge2_range": [
+  4,
+  4
+ ],
+ "offset_small_n_lt1_range": [
+  2,
+  2
+ ],
+ "paired": {
+  "fold_by_type": {
+   "BLCA": 1.32,
+   "BRCA": 0.97,
+   "COAD": 2.55,
+   "ESCA": 2.19,
+   "HNSC": 1.57,
+   "KICH": 0.88,
+   "KIRC": 0.97,
+   "KIRP": 0.64,
+   "LIHC": 1.1,
+   "LUAD": 1.34,
+   "LUSC": 2.11,
+   "PRAD": 1.02,
+   "STAD": 1.41,
+   "THCA": 0.83,
+   "UCEC": 1.7
+  },
+  "frac_tumour_higher_by_type": {
+   "BLCA": 68.0,
+   "BRCA": 46.0,
+   "COAD": 95.0,
+   "ESCA": 85.0,
+   "HNSC": 79.0,
+   "KICH": 40.0,
+   "KIRC": 49.0,
+   "KIRP": 34.0,
+   "LIHC": 62.0,
+   "LUAD": 76.0,
+   "LUSC": 92.0,
+   "PRAD": 52.0,
+   "STAD": 82.0,
+   "THCA": 24.0,
+   "UCEC": 82.0
+  },
+  "max_below2_fold": 1.7,
+  "max_below2_type": "UCEC",
+  "max_fold": 2.55,
+  "max_type": "COAD",
+  "median_fold": 1.32,
+  "median_log2_by_type": {
+   "BLCA": 0.4,
+   "BRCA": -0.05,
+   "COAD": 1.35,
+   "ESCA": 1.13,
+   "HNSC": 0.65,
+   "KICH": -0.18,
+   "KIRC": -0.04,
+   "KIRP": -0.64,
+   "LIHC": 0.14,
+   "LUAD": 0.42,
+   "LUSC": 1.08,
+   "PRAD": 0.03,
+   "STAD": 0.5,
+   "THCA": -0.27,
+   "UCEC": 0.77
+  },
+  "min_fold": 0.64,
+  "min_type": "KIRP",
+  "n_down_p05": 2,
+  "n_ge1_5": 5,
+  "n_ge2": 3,
+  "n_gt1": 10,
+  "n_lt1": 5,
+  "n_pairs": 683,
+  "n_pairs_by_type": {
+   "BLCA": 19,
+   "BRCA": 112,
+   "COAD": 41,
+   "ESCA": 13,
+   "HNSC": 43,
+   "KICH": 25,
+   "KIRC": 72,
+   "KIRP": 32,
+   "LIHC": 50,
+   "LUAD": 58,
+   "LUSC": 51,
+   "PRAD": 52,
+   "STAD": 34,
+   "THCA": 59,
+   "UCEC": 22
+  },
+  "n_types": 15,
+  "n_up_p05": 8,
+  "pooled_median_fold": 1.12,
+  "pooled_median_log2": 0.17,
+  "pooled_pct_ge2fold": 21.4,
+  "pooled_pct_normal_ge_tumour": 39.5,
+  "pooled_pct_tumour_higher": 60.5,
+  "types_down_p05": [
+   "KIRP",
+   "THCA"
+  ],
+  "types_ge2": [
+   "COAD",
+   "ESCA",
+   "LUSC"
+  ],
+  "types_lt1": [
+   "BRCA",
+   "KICH",
+   "KIRC",
+   "KIRP",
+   "THCA"
+  ]
+ },
+ "pergene": {
+  "ATF3_median_log2_across_types": -1.29,
+  "TRIB3_range": [
+   0.07,
+   3.45
+  ],
+  "n_types_down": {
+   "ASNS": 0,
+   "ATF3": 12,
+   "CHAC1": 5,
+   "DDIT3": 5,
+   "PHGDH": 10,
+   "PSAT1": 6,
+   "SESN2": 6,
+   "SLC7A11": 1,
+   "TRIB3": 0,
+   "VEGFA": 5
+  },
+  "n_types_down_2fold": {
+   "ASNS": 0,
+   "ATF3": 10,
+   "CHAC1": 2,
+   "DDIT3": 0,
+   "PHGDH": 4,
+   "PSAT1": 5,
+   "SESN2": 2,
+   "SLC7A11": 0,
+   "TRIB3": 0,
+   "VEGFA": 1
+  },
+  "n_types_up": {
+   "ASNS": 15,
+   "ATF3": 3,
+   "CHAC1": 10,
+   "DDIT3": 10,
+   "PHGDH": 5,
+   "PSAT1": 9,
+   "SESN2": 9,
+   "SLC7A11": 14,
+   "TRIB3": 15,
+   "VEGFA": 10
+  }
+ },
+ "prolif": {
+  "fold_by_type": {
+   "BLCA": 8.32,
+   "BRCA": 6.16,
+   "COAD": 3.05,
+   "ESCA": 8.29,
+   "HNSC": 3.07,
+   "KICH": 1.14,
+   "KIRC": 2.35,
+   "KIRP": 2.23,
+   "LIHC": 3.97,
+   "LUAD": 5.37,
+   "LUSC": 11.69,
+   "PRAD": 1.74,
+   "STAD": 5.2,
+   "THCA": 1.31,
+   "UCEC": 11.39
+  },
+  "max_fold": 11.69,
+  "median_fold": 3.97,
+  "min_fold": 1.14,
+  "n_ge2": 12,
+  "n_types": 15
+ },
+ "references": {
+  "GTEx all": {
+   "fold_by_type": {
+    "ACC": 1.4,
+    "BLCA": 1.26,
+    "BRCA": 0.99,
+    "CESC": 1.88,
+    "CHOL": 1.14,
+    "COAD": 2.47,
+    "ESCA": 1.34,
+    "HNSC": 1.21,
+    "KICH": 1.15,
+    "KIRC": 1.26,
+    "KIRP": 0.85,
+    "LIHC": 0.84,
+    "LUAD": 0.92,
+    "LUSC": 1.51,
+    "OV": 1.53,
+    "PAAD": 1.16,
+    "PRAD": 1.16,
+    "READ": 2.47,
+    "STAD": 1.18,
+    "THCA": 0.79,
+    "UCEC": 1.53,
+    "UCS": 1.89
+   },
+   "max_fold": 2.47,
+   "median_fold": 1.23,
+   "min_fold": 0.79,
+   "n_ge2": 2,
+   "n_lt1": 5,
+   "n_ref_range": [
+    9,
+    706
+   ],
+   "n_types": 22,
+   "types_ge2": [
+    "COAD",
+    "READ"
+   ]
+  },
+  "GTEx lowest-ischaemia quartile": {
+   "fold_by_type": {
+    "ACC": 1.51,
+    "BLCA": 1.19,
+    "BRCA": 1.13,
+    "CESC": 1.27,
+    "CHOL": 1.24,
+    "COAD": 2.88,
+    "ESCA": 1.49,
+    "HNSC": 1.15,
+    "KICH": 1.22,
+    "KIRC": 1.34,
+    "KIRP": 0.91,
+    "LIHC": 0.92,
+    "LUAD": 0.91,
+    "LUSC": 1.5,
+    "OV": 1.67,
+    "PAAD": 1.33,
+    "PRAD": 1.34,
+    "READ": 2.88,
+    "STAD": 1.23,
+    "THCA": 0.81,
+    "UCEC": 1.81,
+    "UCS": 2.23
+   },
+   "max_fold": 2.88,
+   "median_fold": 1.3,
+   "min_fold": 0.81,
+   "n_ge2": 3,
+   "n_lt1": 4,
+   "n_ref_range": [
+    3,
+    178
+   ],
+   "n_types": 22,
+   "types_ge2": [
+    "COAD",
+    "READ",
+    "UCS"
+   ]
+  },
+  "Human Protein Atlas surgical": {
+   "fold_by_type": {
+    "ACC": 0.99,
+    "BLCA": 1.2,
+    "CHOL": 1.12,
+    "COAD": 2.42,
+    "ESCA": 1.02,
+    "KICH": 0.93,
+    "KIRC": 1.03,
+    "KIRP": 0.69,
+    "LIHC": 0.92,
+    "LUAD": 1.17,
+    "LUSC": 1.94,
+    "OV": 1.87,
+    "PAAD": 1.27,
+    "PRAD": 0.83,
+    "READ": 2.42,
+    "STAD": 0.88,
+    "THCA": 0.37,
+    "UCEC": 1.18,
+    "UCS": 1.46
+   },
+   "max_fold": 2.42,
+   "median_fold": 1.12,
+   "min_fold": 0.37,
+   "n_ge2": 2,
+   "n_lt1": 7,
+   "n_ref_range": [
+    2,
+    5
+   ],
+   "n_types": 19,
+   "types_ge2": [
+    "COAD",
+    "READ"
+   ]
+  },
+  "TCGA adjacent (unpaired)": {
+   "fold_by_type": {
+    "BLCA": 1.16,
+    "BRCA": 0.92,
+    "CESC": 1.66,
+    "CHOL": 1.59,
+    "COAD": 2.49,
+    "ESCA": 1.92,
+    "HNSC": 1.44,
+    "KICH": 0.71,
+    "KIRC": 0.9,
+    "KIRP": 0.55,
+    "LIHC": 1.12,
+    "LUAD": 1.36,
+    "LUSC": 2.21,
+    "PAAD": 1.0,
+    "PRAD": 0.91,
+    "READ": 1.95,
+    "STAD": 1.71,
+    "THCA": 0.82,
+    "UCEC": 1.46
+   },
+   "max_fold": 2.49,
+   "median_fold": 1.36,
+   "min_fold": 0.55,
+   "n_ge2": 2,
+   "n_lt1": 6,
+   "n_ref_range": [
+    3,
+    113
+   ],
+   "n_types": 19,
+   "types_ge2": [
+    "COAD",
+    "LUSC"
+   ]
+  }
+ },
+ "states": {
+  "activated_T_median": 4.49,
+  "activated_T_n": 408,
+  "adult_tissues": {
+   "GTEx: Skin - Not Sun Exposed (Suprapubic)": 11,
+   "GTEx: Thyroid": 12
+  },
+  "half_threshold": 3.882,
+  "lung_n_types_reached": 10,
+  "n_adjacent": 728,
+  "n_excluded": 2074,
+  "n_gtex_samples": 19214,
+  "n_gtex_tissue_states": 51,
+  "n_reach_all": 6,
+  "n_reach_half": 13,
+  "n_reach_half_not_adult_tissue": 11,
+  "n_samples": 26211,
+  "n_sra_runs_in_states": 7339,
+  "n_sra_samples": 9075,
+  "n_sra_studies": 76,
+  "n_sra_studies_in_states": 73,
+  "n_states": 85,
+  "n_tumour_types": 22,
+  "n_tumours": 8121,
+  "reach_half": [
+   "SRA: crypt_organoid",
+   "SRA: hepatocyte_culture",
+   "GTEx: Cells - Cultured fibroblasts",
+   "SRA: activated_T",
+   "SRA: senescence",
+   "SRA: lung_alveolar",
+   "SRA: benign_tumour",
+   "GTEx: Cells - EBV-transformed lymphocytes",
+   "SRA: cardiomyocyte",
+   "SRA: ifn",
+   "SRA: fetal_lung",
+   "GTEx: Thyroid",
+   "GTEx: Skin - Not Sun Exposed (Suprapubic)"
+  ],
+  "tumour_median_max": 4.47,
+  "tumour_median_max_type": "LUSC",
+  "tumour_median_min": 3.08
+ },
+ "steep_gate_hill4_output_ratio": 3.1
+}

@@ -1,0 +1,246 @@
+{
+  "slug": "one-donor-heart",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Data quality",
+  "topics": [
+    "On-target, off-tumor toxicity",
+    "Single-cell RNA",
+    "Errors in public data"
+  ],
+  "title": "Tabula Sapiens' cardiac signal for *CLDN6* and four other cancer targets may come from one fetal-like sample",
+  "short": "A one-donor heart signal",
+  "card": "Tabula Sapiens' heart-muscle signal for *CLDN6*, a target of CAR-T cancer therapies, may come from one donor's fetal-like sample. Other adult hearts lack it, so safety screens may flag a false liability.",
+  "significance": "Adult heart muscle is probably not an off-tumor site for therapies aimed at CLDN6, although a widely used reference of normal human cells suggests otherwise. In that reference, Tabula Sapiens, the cardiac signal for *CLDN6* and four other cancer targets comes almost entirely from one donor's heart sample, whose muscle cells make the fetal form of a contractile protein. Other donors in the same resource, 31 donors in four other heart studies, and bulk heart tissue show essentially none of it. Safety screens for CAR-T cells, antibody-drug conjugates, and T-cell engagers that read the reference at face value would flag a heart liability that adult hearts do not appear to have. Setting the sample aside removes the false signal without showing that these targets are safe in the heart.",
+  "summary": "We propose that the heart-muscle signal for *CLDN6* in Tabula Sapiens, one of the most used references of normal human cells [1][2], comes from a single donor's heart sample whose cells look fetal, and that adult heart muscle does not share it. Claudin-6 is an oncofetal membrane protein reported absent from healthy adult tissues, and CAR-T cells directed at it are in clinical trials [3][4]. Pipelines that nominate targets for such therapies screen normal single-cell references for on-target, off-tumor sites. At least one builds its heart-muscle reference partly from Tabula Sapiens [5]. In the current release, donor TSP12, whose only tissue in the first release was heart, supplies 7,885 of the 8,415 heart cardiomyocytes (93.7%). Of TSP12's 7,872 cardiomyocytes captured in droplets, 5,436 (69.05%) carry at least one *CLDN6* RNA count, compared with 1 of 530 cardiomyocytes from the five other heart donors (Fig. 1A, B). A screen that reads Tabula Sapiens heart at face value would therefore list heart muscle as a CLDN6 site.\n\nOther adult hearts do not show the signal. In four adult heart datasets [6][7][8][9], cardiomyocytes from donors without heart disease were 0.24% to 0.40% *CLDN6*-positive, and none of 31 donors with at least 50 cardiomyocytes, each counted once, exceeded 1.88% (Fig. 1B). Most of those cells are nuclei, whereas Tabula Sapiens captured whole cells. But in one dataset, 0 of 1,924 whole-cell cardiomyocytes were positive. Bulk RNA from GTEx [10] puts *CLDN6* at 0.020 and 0.023 transcripts per million (TPM) in left ventricle and atrial appendage, while all 10 genes matched to its level in TSP12 cardiomyocytes reach 11.9 to 171 TPM (Fig. 1C). Adult immunohistochemistry panels have found no CLDN6 [3][4]. The assays detect *CLDN6* in cardiomyocytes when it is present: fetal whole-cell cardiomyocytes are 26.4%, 19.7%, and 5.2% positive at 9, 10, and 12 weeks [11], so TSP12's level exceeds even the youngest fetal heart sampled.\n\nThe TSP12 cardiomyocytes look fetal. Fetal heart muscle uses troponin I1 (*TNNI1*) and switches to troponin I3 (*TNNI3*) after birth. In TSP12 cardiomyocytes the ratio of *TNNI1* to *TNNI3* RNA is 25.1, at least 911 times the highest of 25 adult donors in Tabula Sapiens and one reference dataset (0.028), and higher than the ratios of 2.35 to 4.48 in fetal cardiomyocytes (Fig. 2A). Failing adult hearts do not reproduce it: the highest of 45 adult hearts with dilated cardiomyopathy reaches 0.073, and of 6 younger ones 0.147. The cells are cardiac (*TNNT2* in 98.4%, *MYL7* in 99.9%), and their *CLDN6* is not ambient RNA from the hepatocyte-like cells that the same sample held in the first release. Transcripts of secreted liver proteins reach 1.8% to 4.2% of their level in those cells, the pattern expected of ambient RNA, while *CLDN6* reaches 36%. In plate-based Smart-seq2 cells, which share no droplet pool, *CLDN6* appears in 4 of 14 cardiomyocytes, in none of 214 other heart cells, and in none of 49 hepatocyte-like cells (Fig. 2B, C).\n\nThis sample has been questioned before. In 2023, two public issue threads reported the hepatocyte-like cells in it. One added that \"heart cardiomyocytes might be contaminated\" [12], and the other quoted the Tabula Sapiens team's view that \"the most likely reason seems to be technical errors/contamination\" [13]. The hepatocyte-like cells were relabeled and are absent from the current release, but the cardiomyocytes were kept. Neither thread looked at which genes those cardiomyocytes carry or compared them with other adult hearts, and neither considered therapy targets. This analysis adds those steps. The data cannot show whether the sample was contaminated or reflects the donor's own tissue, because TSP12 gave no other sample.\n\nThe problem extends beyond *CLDN6*. Four other targets of cancer therapies carry the same one-sample heart signal: *AFP*, *SALL4*, *DLL3*, and *GPC2* RNA appear in 41.8%, 22.7%, 17.5%, and 14.7% of TSP12 cardiomyocytes in the current release. The highest of the 31 reference donors is at most 0.80%, and GTEx heart stays below 1 TPM for each (Fig. 1D). Classic cancer-testis antigens such as *MAGEA4* and *CTAG1B* are absent from the same cells. If the claim is right, safety screens of single-cell references for therapies against these five targets should set TSP12 heart aside or flag it. Any cardiac signal for an oncofetal target in Tabula Sapiens should also be checked against other donors before it shapes a program. The correction removes a false liability and does not show that the targets are safe in the heart. A scan of newer adult heart datasets for donors with the same profile would test the claim.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four panels showing that one donor supplies nearly all Tabula Sapiens heart cardiomyocytes and CLDN6-positive cardiomyocytes, that other adult donors and bulk heart RNA show almost no CLDN6, and that four other cancer targets follow the same pattern.",
+      "caption": "One donor supplies the Tabula Sapiens heart *CLDN6* signal, which other adult hearts lack. (A) Share of the 8,415 cardiomyocytes in the current Tabula Sapiens heart release, and of the 5,442 with at least one *CLDN6* count, that come from donor TSP12 (93.7% and 99.98%) or from the five other donors. (B) Cardiomyocytes with at least one *CLDN6* count, per donor with at least 50 cardiomyocytes: TSP12 droplet cells (69.05%, n 7,872), the three other Tabula Sapiens donors with 50 or more (0 of 318, 75, and 97), and 31 adult donors without heart disease in four reference datasets (highest 1.88%), 14 of whom appear in both Heart Cell Atlas releases and so in two columns. Violet, fetal whole-cell cardiomyocytes at 9, 10, and 12 weeks. (C) GTEx v8 median TPM in left ventricle (circles) and atrial appendage (squares) for *CLDN6* (magenta) and 10 calibration genes matched to its detection and level in TSP12 cardiomyocytes (gray). Dashed line, 1 TPM. (D) Cardiomyocytes positive for five targets: TSP12 in the current release (circles) and the highest of the 31 reference donors (squares).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three panels showing a fetal-like troponin ratio in the TSP12 cardiomyocytes, CLDN6 lying above the ambient-RNA level of secreted liver transcripts, and CLDN6 in both droplet libraries and in plate-based cardiomyocytes.",
+      "caption": "TSP12 cardiomyocytes have a fetal troponin profile, and their *CLDN6* is not ambient RNA. (A) Ratio of mean *TNNI1* to mean *TNNI3* RNA in cardiomyocytes (an exploratory follow-up to the *CLDN6* result), per donor with at least 50 cardiomyocytes or per fetal stage: TSP12 (25.1), the three other Tabula Sapiens donors, 22 adult donors in Kanemaru et al., 6 adult donors without heart disease and 51 with dilated cardiomyopathy (DCM; 6 of them children or adolescents) in Reichart et al., and fetal whole cells at 9, 10, and 12 weeks (4.48, 2.52, and 2.35). One DCM donor with no *TNNI1* counts is drawn at the bottom of the axis. (B) For the 50 genes most expressed in the hepatocyte-like cells of the first release (n 1,040) among genes found in under 2% of reference cardiomyocytes, the mean level in TSP12 cardiomyocytes (n 7,191) and endothelial cells (n 2,557) divided by the level in the hepatocyte-like cells. Blue, 15 transcripts of secreted liver proteins (an exploratory grouping), at 1.8% to 4.2% in cardiomyocytes and 1.1% to 2.7% in endothelium. Magenta, *CLDN6* (36% and 5%). Gray, the other source genes. Dashed line, equal ratios. (C) Cells with at least one *CLDN6* count in the first release: cardiomyocytes of the two separately captured droplet (10x) libraries (atria, n 5,315; ventricle, n 1,876), Smart-seq2 cardiomyocytes (4 of 14), and other Smart-seq2 cells (0 of 214; the 49 hepatocyte-like cells, not counted here, also had none).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In the current release, one donor supplies 94% of Tabula Sapiens heart cardiomyocytes and all but one of those with *CLDN6* RNA.",
+      "body": "The current Tabula Sapiens heart dataset holds 25,832 cells from six donors [2]. Donor TSP12 contributes 12,047 of them, including 7,885 of the 8,415 cardiomyocytes (93.7%) and 5,441 of the 5,442 cardiomyocytes with at least one *CLDN6* count (99.98%). Of TSP12's 7,872 droplet-captured cardiomyocytes, 5,436 are positive (69.05%; 95% interval 68.02% to 70.08%), and positive cells carry a median of 3 counts. The other donors have 0 of 318, 0 of 75, 0 of 97, 0 of 36, and 1 of 4 positive cardiomyocytes. The signal would count as not specific to one donor if any other donor with at least 50 cardiomyocytes reached 30% or if three reached 10%. None did. In the first release, 5,037 of TSP12's 7,205 cardiomyocytes were positive (69.9%) [1].",
+      "limitations": "The other Tabula Sapiens heart donors have few cardiomyocytes (4 to 318 each). The dataset version analyzed is the one current on December 24, 2026; later revisions may change it.",
+      "data": "CZ CELLxGENE Discover, Tabula Sapiens - Heart (dataset version 82197577, collection revised June 11, 2026); Tabula Sapiens - All Cells, first release (CELLxGENE Census 2023-12-15 source file)",
+      "method": "Raw counts (before ambient-RNA correction) were read from each file. A cell is positive with at least one *CLDN6* count. Cardiomyocytes are cells whose cell type names cardiac muscle, cardiomyocyte, or cardiac myocyte. Intervals are Clopper-Pearson 95%."
+    },
+    {
+      "heading": "Adult hearts in four other datasets, bulk heart tissue, and adult protein panels show no comparable *CLDN6*.",
+      "body": "Adult cardiomyocytes from donors without heart disease were 404 of 148,772 positive in Litviňuková et al. (0.27%) [6], 382 of 160,620 in Kanemaru et al. (0.24%) [7], 89 of 27,728 in Reichart et al. (0.32%) [8], and 38 of 9,619 in Eraslan et al. (0.40%) [9]. Across the 31 donors with at least 50 cardiomyocytes, the highest value was 1.88%, less than a thirty-sixth of TSP12's. Because three of the datasets profile nuclei, the whole-cell cardiomyocytes of the Kanemaru dataset are the closest match to Tabula Sapiens, and 0 of 1,924 were positive (0 of the 868 marked as primary data, from 6 donors). In GTEx v8 [10], *CLDN6* has median 0.020 TPM in left ventricle and 0.023 TPM in atrial appendage. A calibration took the 10 genes nearest *CLDN6* in detection among TSP12 cardiomyocytes, with mean level within half to twice its own, and required at least 8 to reach 1 TPM. All 10 did (11.9 to 171 TPM). Adult immunohistochemistry agrees: one group reported that its \"previous IHC analysis of 40 normal tissue types from adults found no CLDN6 expression\" [4], and the first CAR-T trial describes CLDN6 as having \"no detectable CLDN6 expression in healthy adult human tissues\" [3].",
+      "limitations": "Most reference cardiomyocytes are nuclei, and the whole-cell comparison rests on 1,924 shallowly sequenced cells. GTEx medians would not move for one unusual donor. They describe adult heart in general.",
+      "data": "CELLxGENE Census 2023-12-15 source files of four adult heart datasets; GTEx v8 gene median TPM",
+      "method": "Reference cells were kept if they were primary data, from adults (18 years or older), labeled normal, and cardiomyocytes (Eraslan: heart samples only). Per-donor fractions use donors with at least 50 cardiomyocytes. Litviňuková et al. and Kanemaru et al. are two releases of the Heart Cell Atlas and share 14 donors, so the four datasets hold 45 donor profiles from 31 donors. Each donor counts once, at its highest value, and cardiomyocyte totals are given per dataset. GTEx calibration genes were matched in the first-release TSP12 droplet cardiomyocytes and had to carry a gene symbol present in GTEx. When matched in the current release instead, all 10 also reach 1 TPM."
+    },
+    {
+      "heading": "The TSP12 cardiomyocytes carry a fetal troponin profile that adult and failing hearts do not reproduce.",
+      "body": "Cardiomyocytes switch from troponin I1 (*TNNI1*) to troponin I3 (*TNNI3*) after birth. In TSP12 cardiomyocytes *TNNI1* is found in 99.2% of cells, and mean *TNNI1* and *TNNI3* levels are 36.41 and 1.45 counts per 10,000 (CP10K), a ratio of 25.1. The three other Tabula Sapiens donors reach at most 0.0057 and 22 adult Kanemaru donors at most 0.028. Fetal whole-cell cardiomyocytes give 4.48, 2.52, and 2.35 at 9, 10, and 12 weeks [11], so the ratio separates fetal from adult cells, and TSP12 exceeds the 9-week value. Heart disease does not produce the profile. Among Reichart et al.'s hearts [8], 6 adult donors without heart disease reach at most 0.024, 45 adults with dilated cardiomyopathy at most 0.073, and 6 children and adolescents with the disease at most 0.147, 170 times below TSP12. The cells are cardiac (*TNNT2* 98.4%, *MYL7* 99.9%, *NPPA* 64.5%) and carry almost no skeletal-muscle *MYH1* (2 of 7,872 cells) and no *MYOD1*. *LIN28A*, an early-embryonic gene, is found in 9.7% of them. Sex-chromosome genes match the male donor (*XIST* 0.1%, *DDX3Y* 47.4%).",
+      "limitations": "The troponin test is an exploratory follow-up to the *CLDN6* result and is descriptive. It shows that the cells are not adult-like. It cannot say where they came from.",
+      "data": "Tabula Sapiens - Heart (current release); Kanemaru, Reichart, and fetal heart datasets (Census 2023-12-15 source files)",
+      "method": "For each donor (or fetal stage) with at least 50 cardiomyocytes, mean CP10K of *TNNI1* was divided by mean CP10K of *TNNI3*; CP10K is a cell's count divided by its total count, times 10,000. Fetal cells are whole-cell cardiomyocytes labeled with a post-fertilization week. For Reichart et al., only cells marked as primary data were used, from donors of all ages."
+    },
+    {
+      "heading": "*CLDN6* in these cells is not ambient RNA from the hepatocyte-like cells of the same sample.",
+      "body": "In the first release, the TSP12 sample also held 1,089 cells first annotated as hepatocytes and relabeled in 2023 [13]; none remain in the current release. They were the obvious source of free-floating RNA. We took the 50 genes most expressed in them among genes found in under 2% of adult reference cardiomyocytes. Among these, transcripts of secreted liver proteins reach 1.8% to 4.2% of their source level in TSP12 cardiomyocytes and 1.1% to 2.7% in endothelial cells, the even, low spread that ambient RNA produces. *CLDN6* reaches 36% of its source level in cardiomyocytes, about 9 times the highest liver transcript (4.2%), and 5% in endothelial cells. The rank correlation between source and cardiomyocyte levels across the source genes other than *CLDN6* is 0.21. The signal is present in both droplet libraries, captured separately from atria (71.7% of 5,315 cardiomyocytes) and ventricle (65.1% of 1,876), so its source was present before capture. In plate-based Smart-seq2 cells, which have no shared droplet pool, *CLDN6* is found in 4 of 14 cardiomyocytes and in none of 214 other cells (the 49 hepatocyte-like Smart-seq2 cells, counted apart, also had none), and *AFP* in 1 of the 214.",
+      "limitations": "The grouping of source genes into a liver class is exploratory. These tests separate ambient RNA from RNA made inside the cells, but they cannot separate a contaminating fetal-like tissue from the donor's own tissue.",
+      "data": "Tabula Sapiens - All Cells, first release, donor TSP12 (Census 2023-12-15 source file); Litviňuková and Kanemaru adult cardiomyocytes for the gene filter",
+      "method": "Gene-wide mean CP10K was computed for TSP12 droplet cardiomyocytes, endothelial cells, and hepatocyte-like cells (free annotation \"Hepatocyte\"). Source genes are the 50 with the highest level in the hepatocyte-like cells among genes detected in under 2% of adult normal cardiomyocytes of both Heart Cell Atlas releases. Libraries were read from the cell barcodes."
+    },
+    {
+      "heading": "Four more targets of cancer therapies share the one-sample heart signal; classic cancer-testis antigens do not.",
+      "body": "In current-release TSP12 droplet cardiomyocytes, *AFP* is found in 41.8%, *SALL4* in 22.7%, *DLL3* in 17.5%, and *GPC2* in 14.7% (49.9%, 20.7%, 17.7%, and 15.4% in the first release). DLL3 is the target of the T-cell engager tarlatamab in small-cell lung cancer [14], and GPC2 has been proposed as an immunotherapy target in neuroblastoma [15]. The highest of the 31 reference donors is 0.80%, 0.80%, 0.57%, and 0.67%. GTEx medians in left ventricle and atrial appendage are 0 and 0.034 TPM for *AFP*, 0.045 and 0.074 for *SALL4*, 0.013 and 0.055 for *DLL3*, and 0.341 and 0.555 for *GPC2*, with 8 to 10 of 10 matched calibration genes reaching 1 TPM in each case. By contrast, *MAGEA1*, *MAGEA4*, *MAGEC2*, *CTAG1B*, and *CT83* are found in none of the 7,872 TSP12 cardiomyocytes and *PRAME* in one.",
+      "limitations": "The five targets come from a larger list of therapy targets that is not analyzed in full here, so other targets may share the signal. When calibration genes are matched in the current release instead of the first, the *AFP* calibration fails (5 of 10 reach 1 TPM), because genes matched to *AFP*'s level in these unusual cells are often absent from adult heart. The bulk comparison for *AFP* therefore rests on the first-release matching. *AFP* is also one of the secreted liver transcripts of the ambient-RNA test. In the first release, its level in TSP12 cardiomyocytes was 2.6% of that in the hepatocyte-like cells, within the range of the others. Its signal in these cardiomyocytes may therefore be ambient RNA from those cells rather than made by them. Setting this sample aside does not clear these targets elsewhere: [a separate bet on this site](https://bets.evodesign.org/bets/dll3-opcs/) argues that in adult brain, oligodendrocyte precursors are the cells with the most *DLL3* RNA.",
+      "data": "Tabula Sapiens - Heart (current release) and first release; four reference datasets; GTEx v8",
+      "method": "Fractions are cells with at least one count. Calibration followed the *CLDN6* rule for each target."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "If the fetal-like cells are the donor's own heart tissue, some adult hearts may carry the signal after all.",
+      "body": "The data cannot tell whether TSP12's cardiomyocytes came from contaminating fetal-like tissue or from the donor's own heart, because TSP12 gave no other tissue. If they are the donor's own, the profile is rare rather than absent: seen in one donor and in none of the five other Tabula Sapiens heart donors or the 31 reference donors. A therapy against CLDN6, AFP, SALL4, DLL3, or GPC2 could then meet target-positive heart muscle in an occasional patient. This would not restore the signal for adult hearts in general, but it would leave a rare liability that this analysis cannot exclude."
+    },
+    {
+      "heading": "The adult comparison rests mostly on nuclei, a small whole-cell control, and few cardiomyocytes from the other Tabula Sapiens donors.",
+      "body": "Three of the four reference datasets profile nuclei, which can detect fewer transcripts of some genes than whole cells do. The closest whole-cell match is 1,924 shallowly sequenced cardiomyocytes from one dataset, and the other Tabula Sapiens heart donors contribute only 4 to 318 cardiomyocytes each. Bulk GTEx levels and adult protein panels agree with the single-cell result, so this limitation is unlikely to explain the gap with TSP12. It does limit how precisely the low adult rate is known. Newer adult heart datasets were also not scanned."
+    },
+    {
+      "heading": "The fetal and ambient-RNA tests are exploratory, and the *AFP* calibration fails in the current release.",
+      "body": "The troponin test is an exploratory follow-up to the *CLDN6* result and is descriptive. The grouping of source genes into a liver class in the ambient-RNA test is also exploratory. When calibration genes are matched in the current release, only 5 of 10 genes matched to *AFP* reach 1 TPM in GTEx heart, so the bulk comparison for *AFP* rests on the first-release matching. These points weaken the explanations of where the signal came from more than the core finding that it comes from one sample."
+    },
+    {
+      "heading": "Removing the false signal says nothing about whether these targets are safe in the heart.",
+      "body": "All of the evidence is RNA. A small share of adult cardiomyocytes, 0.24% to 0.40% in the reference datasets, carry *CLDN6* counts, and it is unknown what such low-level detection means for protein on the cell surface. Potent therapies such as CAR-T cells can react to low antigen levels. Setting TSP12 aside corrects a reference, but cardiac safety for each target still needs protein measurements and clinical monitoring."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Scan other hearts and rerun a screen",
+        "plan": "Scan every adult heart dataset in the newest CELLxGENE Census that this analysis did not include, recording for each donor with at least 200 cardiomyocytes the fraction with *CLDN6* RNA and the *TNNI1* to *TNNI3* ratio. In parallel, re-run a published single-cell target screen with and without TSP12 heart and compare the cardiac scores of the five targets.",
+        "outcomes": "No other adult donor reaching 10% *CLDN6*-positive cardiomyocytes or a troponin ratio above 1, and cardiac scores that vanish without TSP12, would confirm a one-sample signal. One donor at 30%, three at 10%, or a troponin ratio above 1 with over 10% positive cells would show that the profile is a recurring adult state and that heart muscle is a real site to examine."
+      },
+      {
+        "title": "Audit references for one-donor signals",
+        "plan": "Across every tissue in Tabula Sapiens and other normal single-cell references, find target genes whose expression in a cell type comes mostly from one donor, compare each with other donors and with GTEx bulk tissue, and report flagged samples to the curators. Re-run published target-safety screens with flagged samples set aside, and list which targets gain or drop an off-tumor site.",
+        "outcomes": "Many targets whose off-tumor sites rest on one donor would argue for a donor-concentration check in every safety screen and flags in the references. Few beyond TSP12 heart would make it an isolated case, handled by flagging that sample. Sites that persist across donors would mark real liabilities to examine in tissue."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does this make CLDN6-directed therapies safe for the heart?",
+      "a": "No. It removes one false warning sign and leaves the question to more direct evidence. Adult immunohistochemistry is negative [4], and the first trial of CLDN6-directed CAR-T cells reported \"a lack of on-target/off-tumor toxicity attributable to cognate CLDN6 CAR-T cell activity at the tested DLs\" (dose levels) [3]. Cardiac monitoring in later trials, at higher doses or with more potent formats, remains the real test."
+    },
+    {
+      "q": "Was the sample contaminated, or did the donor have fetal-like tissue in the heart?",
+      "a": "The data cannot say. TSP12 gave only heart, so there is no second tissue for comparison. Sex-chromosome genes rule out a female source but not a male one. In 2023, the Tabula Sapiens team's view, as quoted in a public issue thread, left open \"some weird biological phenomenon that we can't explain/rule out\" for the hepatocyte-like cells [13]. Staining of retained tissue for CLDN6, AFP, and troponin I1, if any exists, would be the most direct test."
+    },
+    {
+      "q": "What other analyses include this sample?",
+      "a": "Any analysis that pools Tabula Sapiens heart muscle cells: comparisons of the sexes in heart contractile cells, gene sets built from Tabula Sapiens cell types, and cell-type annotation models trained on the reference. Because TSP12 supplies 93.7% of the cardiomyocytes, these results are worth re-checking without it."
+    }
+  ],
+  "prior_art": "Part of the problem was flagged in public before. In 2023, an issue in the Tabula Sapiens code repository, titled \"hepatocytes in heart\", added that \"heart cardiomyocytes might be contaminated\" [12]. A CELLxGENE curation issue quoted the Tabula Sapiens team's view that for the hepatocyte-like cells in the TSP12 heart \"the most likely reason seems to be technical errors/contamination\" [13]. Those cells were relabeled and later removed, while the cardiomyocytes were kept. Two papers noted quality problems in Tabula Sapiens heart without naming genes: one counted 1,782 of its 7,205 cardiac muscle cells as nuclei-free, low-quality cells [16], and a pacemaker study excluded the heart hepatocytes as not belonging in the atrium [17]. CLDN6-directed programs state as their premise that adult tissues lack CLDN6 [3][4]. We add the finding that the kept cardiomyocytes still carry the cardiac signal for *CLDN6*, *AFP*, *SALL4*, *DLL3*, and *GPC2* in the current release. We also compare them with other adult hearts and bulk heart tissue, show their fetal troponin profile, and give the evidence against ambient RNA.",
+  "data": [
+    {
+      "name": "Tabula Sapiens - Heart (CZ CELLxGENE Discover)",
+      "detail": "Current release, dataset version 82197577 (collection revised June 11, 2026, accessed December 24, 2026): 25,832 cells from six donors, raw counts.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/collections/e5f58829-1a66-40b5-a624-9046778e74f5"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Sapiens - All Cells, first release",
+      "detail": "CELLxGENE Census 2023-12-15 source file; the 11,505 cells of donor TSP12 (heart), including the 1,089 hepatocyte-like cells later removed.",
+      "links": [
+        {
+          "label": "chanzuckerberg.github.io/cellxgene-census",
+          "url": "https://chanzuckerberg.github.io/cellxgene-census/"
+        }
+      ]
+    },
+    {
+      "name": "Adult and fetal heart datasets (CELLxGENE Census 2023-12-15)",
+      "detail": "Litviňuková et al. 2020, Kanemaru et al. 2023, Reichart et al. 2022, and Eraslan et al. 2022 (adult cardiomyocytes), as well as an integrated adult and fetal heart dataset (fetal whole-cell cardiomyocytes).",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8",
+      "detail": "Gene median TPM by tissue; heart left ventricle and atrial appendage.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Tabula Sapiens Consortium 2022, Science. “The Tabula Sapiens: a multiple-organ, single-cell transcriptomic atlas of humans.”",
+      "url": "https://doi.org/10.1126/science.abl4896"
+    },
+    {
+      "n": 2,
+      "text": "CZ CELLxGENE Discover, Tabula Sapiens collection (revised 11 June 2026), dataset “Tabula Sapiens - Heart”, version 82197577. Accessed 24 December 2026.",
+      "url": "https://cellxgene.cziscience.com/collections/e5f58829-1a66-40b5-a624-9046778e74f5"
+    },
+    {
+      "n": 3,
+      "text": "Mackensen et al. 2023, Nature Medicine. “CLDN6-specific CAR-T cells plus amplifying RNA vaccine in relapsed or refractory solid tumors: the phase 1 BNT211-01 trial.”",
+      "url": "https://doi.org/10.1038/s41591-023-02612-0"
+    },
+    {
+      "n": 4,
+      "text": "Madsen et al. 2025, Journal for ImmunoTherapy of Cancer. “Claudin 6 is a suitable target for CAR T-cell therapy in atypical teratoid/rhabdoid brain tumors and other pediatric solid tumors.”",
+      "url": "https://doi.org/10.1136/jitc-2025-011709"
+    },
+    {
+      "n": 5,
+      "text": "Testa et al. 2025, Genome Medicine. “SCAN-ACT: adoptive T cell therapy target discovery through single-cell transcriptomics.”",
+      "url": "https://doi.org/10.1186/s13073-025-01514-9"
+    },
+    {
+      "n": 6,
+      "text": "Litviňuková et al. 2020, Nature. “Cells of the adult human heart.”",
+      "url": "https://doi.org/10.1038/s41586-020-2797-4"
+    },
+    {
+      "n": 7,
+      "text": "Kanemaru et al. 2023, Nature. “Spatially resolved multiomics of human cardiac niches.”",
+      "url": "https://doi.org/10.1038/s41586-023-06311-1"
+    },
+    {
+      "n": 8,
+      "text": "Reichart et al. 2022, Science. “Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies.”",
+      "url": "https://doi.org/10.1126/science.abo1984"
+    },
+    {
+      "n": 9,
+      "text": "Eraslan et al. 2022, Science. “Single-nucleus cross-tissue molecular reference maps toward understanding disease gene function.”",
+      "url": "https://doi.org/10.1126/science.abl4290"
+    },
+    {
+      "n": 10,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 11,
+      "text": "Knight-Schrijver et al. 2022, Nature Cardiovascular Research. “A single-cell comparison of adult and fetal human epicardium defines the age-associated changes in epicardial activity.”",
+      "url": "https://doi.org/10.1038/s44161-022-00183-w"
+    },
+    {
+      "n": 12,
+      "text": "GitHub issue czbiohub-sf/tabula-sapiens #39, “hepatocytes in heart” (opened 18 May 2023, closed 21 May 2023).",
+      "url": "https://github.com/czbiohub-sf/tabula-sapiens/issues/39"
+    },
+    {
+      "n": 13,
+      "text": "GitHub issue chanzuckerberg/single-cell-curation #509, “Potential annotation error: Tabula Sapiens hepatocytes annotated as heart cells” (13 June to 5 September 2023).",
+      "url": "https://github.com/chanzuckerberg/single-cell-curation/issues/509"
+    },
+    {
+      "n": 14,
+      "text": "Ahn et al. 2023, New England Journal of Medicine. “Tarlatamab for patients with previously treated small-cell lung cancer.”",
+      "url": "https://doi.org/10.1056/NEJMoa2307980"
+    },
+    {
+      "n": 15,
+      "text": "Bosse et al. 2017, Cancer Cell. “Identification of GPC2 as an oncoprotein and candidate immunotherapeutic target in high-risk neuroblastoma.”",
+      "url": "https://doi.org/10.1016/j.ccell.2017.08.003"
+    },
+    {
+      "n": 16,
+      "text": "Montserrat-Ayuso and Esteve-Codina 2024, BMC Genomics. “High content of nuclei-free low-quality cells in reference single-cell atlases: a call for more stringent quality control using nuclear fraction.”",
+      "url": "https://doi.org/10.1186/s12864-024-11015-5"
+    },
+    {
+      "n": 17,
+      "text": "Chelu et al. 2024, Scientific Reports. “Empowering artificial intelligence in characterizing the human primary pacemaker of the heart at single cell resolution.”",
+      "url": "https://doi.org/10.1038/s41598-024-63542-6"
+    }
+  ],
+  "sketch": "sketches/one-donor-heart.svg"
+}

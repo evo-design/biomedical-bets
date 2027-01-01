@@ -1,0 +1,399 @@
+{
+ "bulk": {
+  "mouse": {
+   "unit": "CPM",
+   "lung_median": 0.938,
+   "kidney_median": 303.977,
+   "lung_median_1": 0.9,
+   "kidney_median_1": 304.0,
+   "n_lung": 55,
+   "n_kidney": 55,
+   "lung_max": 2.85,
+   "kidney_min": 135.852,
+   "lung_max_2": 2.85,
+   "kidney_min_1": 135.9,
+   "disjoint": true,
+   "kidney_over_lung": 324.04,
+   "lung_over_kidney": 0.00309,
+   "lung_zero_samples": 1
+  },
+  "rat": {
+   "unit": "FPKM",
+   "lung_median": 21.106,
+   "kidney_median": 4759.6,
+   "lung_median_1": 21.1,
+   "kidney_median_1": 4759.6,
+   "n_lung": 32,
+   "n_kidney": 32,
+   "lung_max": 69.531,
+   "kidney_min": 2603.25,
+   "lung_max_2": 69.53,
+   "kidney_min_1": 2603.2,
+   "disjoint": true,
+   "kidney_over_lung": 225.51,
+   "lung_over_kidney": 0.00443
+  },
+  "human": {
+   "unit": "TPM",
+   "lung_median": 102.8,
+   "kidney_median": 49.4,
+   "lung_median_1": 102.8,
+   "kidney_median_1": 49.4,
+   "n_lung": 578,
+   "n_kidney": 85,
+   "lung_max": 306.0,
+   "kidney_min": 9.359,
+   "lung_max_2": 306.0,
+   "kidney_min_1": 9.4,
+   "disjoint": false,
+   "kidney_over_lung": 0.48,
+   "lung_over_kidney": 2.08097
+  },
+  "mouse_allrows": {
+   "lung_median": 0.339,
+   "kidney_median": 162.27,
+   "kidney_over_lung": 478.0
+  },
+  "human_hpa": {
+   "lung": 182.4,
+   "kidney": 142.6,
+   "lung_over_kidney": 1.28
+  }
+ },
+ "background": {
+  "n_expressed": 7399,
+  "n_human_lung_ge_kidney": 2760,
+  "n_mouse_le_1_50": 3,
+  "genes_mouse_le_1_50": "FOLR1,SOSTDC1,ALPL",
+  "n_mouse_le_1_10": 10,
+  "folr1_rank": 1,
+  "folr1_mouse_ratio": 0.00309,
+  "folr1_mouse_kidney_over_lung": 324.0,
+  "folr1_human_ratio": 1.28
+ },
+ "gse136831": {
+  "at1_control": {
+   "n_cells": 502,
+   "n_pos": 327,
+   "pct_pos": 65.1,
+   "cpm": 462.6,
+   "n_donors": 26
+  },
+  "at1_copd": {
+   "n_cells": 375,
+   "n_pos": 242,
+   "pct_pos": 64.5,
+   "cpm": 494.1,
+   "n_donors": 18
+  },
+  "at1_ipf": {
+   "n_cells": 176,
+   "n_pos": 127,
+   "pct_pos": 72.2,
+   "cpm": 371.3,
+   "n_donors": 28
+  },
+  "at2_control": {
+   "n_cells": 2655,
+   "n_pos": 1389,
+   "pct_pos": 52.3,
+   "cpm": 152.9,
+   "n_donors": 26
+  },
+  "at2_copd": {
+   "n_cells": 810,
+   "n_pos": 215,
+   "pct_pos": 26.5,
+   "cpm": 107.6,
+   "n_donors": 18
+  },
+  "at2_ipf": {
+   "n_cells": 496,
+   "n_pos": 194,
+   "pct_pos": 39.1,
+   "cpm": 147.9,
+   "n_donors": 30
+  },
+  "donors_min3": {
+   "n": 46,
+   "at1_gt_at2": 43
+  },
+  "donors_min10": {
+   "n": 24,
+   "at1_gt_at2": 23
+  },
+  "donors_min20": {
+   "n": 12,
+   "at1_gt_at2": 12
+  },
+  "donors_min10_control": {
+   "n": 8,
+   "at1_gt_at2": 7
+  },
+  "donors_min10_copd": {
+   "n": 11,
+   "at1_gt_at2": 11
+  },
+  "donors_min10_ipf": {
+   "n": 5,
+   "at1_gt_at2": 5
+  },
+  "donor_median_at1": 407.5,
+  "donor_median_at2": 120.1,
+  "donor_min_at2": 0.0,
+  "donor_markers_ok": 24,
+  "n_donors_total": 77,
+  "numi_match": 312928,
+  "n_cells_total": 312928
+ },
+ "census_human": {
+  "n_groups": 174,
+  "n_groups_markers_ok": 155,
+  "n_groups_integrated_left_out": 87,
+  "n_integrated_in_gse136831": 10,
+  "n_integrated_in_other_dataset": 12,
+  "n_groups_same_donor_merged": 6,
+  "n_donors": 78,
+  "n_reversed": 2,
+  "n_reversed_nuclei": 2,
+  "at1_gt_at2": 76,
+  "n_collections": 10,
+  "n_datasets": 10,
+  "median_at1": 714.7,
+  "median_at2": 273.3,
+  "n_at2_zero": 1,
+  "median_det_at2_pct": 71.3,
+  "median_det_at1_pct": 80.1
+ },
+ "mouse": {
+  "tm_facs_at2": {
+   "n_cells": 94,
+   "folr1_counts": 0,
+   "folr1_pos": 0,
+   "sftpc_cpm": 188891.0
+  },
+  "tm_droplet_at2": {
+   "n_cells": 89,
+   "folr1_counts": 0,
+   "folr1_pos": 0,
+   "sftpc_cpm": 189797.0
+  },
+  "tm_droplet_mesothelial": {
+   "n_cells": 24,
+   "folr1_pos": 8,
+   "cpm": 44.8
+  },
+  "tm_panel_f": {
+   "min_cells": 10,
+   "n_groups_shown": 7,
+   "n_groups_dropped": 1,
+   "min_cells_shown": 24,
+   "max_cells_shown": 2534,
+   "dropped": {
+    "FACS|mesothelial cell": 2
+   }
+  },
+  "census": {
+   "tms_10x_normal_young_at2": {
+    "n_cells": 7,
+    "n_donors": 1,
+    "umis": 55463,
+    "umis_millions": 0.06,
+    "folr1_counts": 0,
+    "folr1_pos": 0,
+    "pct_pos": 0.0,
+    "cpm": 0.0,
+    "expected_at_human_level": 8.0,
+    "ager_cpm": 1208.0,
+    "sftpc_cpm": 254782.0
+   },
+   "tms_10x_normal_adult_at2": {
+    "n_cells": 118,
+    "n_donors": 13,
+    "umis": 1095266,
+    "umis_millions": 1.1,
+    "folr1_counts": 1,
+    "folr1_pos": 1,
+    "pct_pos": 0.8,
+    "cpm": 0.91,
+    "expected_at_human_level": 167.0,
+    "ager_cpm": 887.0,
+    "sftpc_cpm": 210059.0
+   },
+   "tms_smartseq2_normal_adult_at1": {
+    "n_cells": 4,
+    "n_donors": 3,
+    "umis": 3966687,
+    "umis_millions": 3.97,
+    "folr1_counts": 0,
+    "folr1_pos": 0,
+    "pct_pos": 0.0,
+    "cpm": 0.0,
+    "expected_at_human_level": 1835.0,
+    "ager_cpm": 50070.0,
+    "sftpc_cpm": 0.0
+   },
+   "tms_smartseq2_normal_adult_at2": {
+    "n_cells": 167,
+    "n_donors": 14,
+    "umis": 194414627,
+    "umis_millions": 194.41,
+    "folr1_counts": 0,
+    "folr1_pos": 0,
+    "pct_pos": 0.0,
+    "cpm": 0.0,
+    "expected_at_human_level": 29726.0,
+    "ager_cpm": 2616.0,
+    "sftpc_cpm": 229933.0
+   },
+   "lungmap_normal_young_at1": {
+    "n_cells": 3072,
+    "n_donors": 1,
+    "umis": 28898023,
+    "umis_millions": 28.9,
+    "folr1_counts": 11,
+    "folr1_pos": 11,
+    "pct_pos": 0.4,
+    "cpm": 0.38,
+    "expected_at_human_level": 13368.0,
+    "ager_cpm": 8832.0,
+    "sftpc_cpm": 4709.0
+   },
+   "lungmap_normal_young_at2": {
+    "n_cells": 3094,
+    "n_donors": 1,
+    "umis": 27505339,
+    "umis_millions": 27.51,
+    "folr1_counts": 4,
+    "folr1_pos": 4,
+    "pct_pos": 0.1,
+    "cpm": 0.15,
+    "expected_at_human_level": 4206.0,
+    "ager_cpm": 1406.0,
+    "sftpc_cpm": 173526.0
+   },
+   "lungmap_normal_adult_at1": {
+    "n_cells": 355,
+    "n_donors": 1,
+    "umis": 1935682,
+    "umis_millions": 1.94,
+    "folr1_counts": 1,
+    "folr1_pos": 1,
+    "pct_pos": 0.3,
+    "cpm": 0.52,
+    "expected_at_human_level": 895.0,
+    "ager_cpm": 34070.0,
+    "sftpc_cpm": 2409.0
+   },
+   "lungmap_normal_adult_at2": {
+    "n_cells": 517,
+    "n_donors": 1,
+    "umis": 3244924,
+    "umis_millions": 3.24,
+    "folr1_counts": 1,
+    "folr1_pos": 1,
+    "pct_pos": 0.2,
+    "cpm": 0.31,
+    "expected_at_human_level": 496.0,
+    "ager_cpm": 1752.0,
+    "sftpc_cpm": 250099.0
+   },
+   "postflu_influenza_adult_at1": {
+    "n_cells": 2013,
+    "n_donors": 23,
+    "umis": 24241924,
+    "umis_millions": 24.24,
+    "folr1_counts": 2,
+    "folr1_pos": 2,
+    "pct_pos": 0.1,
+    "cpm": 0.08,
+    "expected_at_human_level": 11214.0,
+    "ager_cpm": 10394.0,
+    "sftpc_cpm": 1952.0
+   },
+   "postflu_influenza_adult_at2": {
+    "n_cells": 5951,
+    "n_donors": 23,
+    "umis": 84869402,
+    "umis_millions": 84.87,
+    "folr1_counts": 5,
+    "folr1_pos": 3,
+    "pct_pos": 0.1,
+    "cpm": 0.06,
+    "expected_at_human_level": 12977.0,
+    "ager_cpm": 703.0,
+    "sftpc_cpm": 123304.0
+   },
+   "postflu_normal_adult_at1": {
+    "n_cells": 312,
+    "n_donors": 2,
+    "umis": 2932975,
+    "umis_millions": 2.93,
+    "folr1_counts": 0,
+    "folr1_pos": 0,
+    "pct_pos": 0.0,
+    "cpm": 0.0,
+    "expected_at_human_level": 1357.0,
+    "ager_cpm": 13692.0,
+    "sftpc_cpm": 155.0
+   },
+   "postflu_normal_adult_at2": {
+    "n_cells": 565,
+    "n_donors": 2,
+    "umis": 7485463,
+    "umis_millions": 7.49,
+    "folr1_counts": 0,
+    "folr1_pos": 0,
+    "pct_pos": 0.0,
+    "cpm": 0.0,
+    "expected_at_human_level": 1145.0,
+    "ager_cpm": 724.0,
+    "sftpc_cpm": 131295.0
+   },
+   "embryo_normal_young_at1": {
+    "n_cells": 14321,
+    "n_donors": 14,
+    "umis": 36193476,
+    "umis_millions": 36.19,
+    "folr1_counts": 15,
+    "folr1_pos": 12,
+    "pct_pos": 0.1,
+    "cpm": 0.41,
+    "expected_at_human_level": 16743.0,
+    "ager_cpm": 1340.0,
+    "sftpc_cpm": 3350.0
+   },
+   "embryo_normal_young_at2": {
+    "n_cells": 21443,
+    "n_donors": 12,
+    "umis": 38906103,
+    "umis_millions": 38.91,
+    "folr1_counts": 23,
+    "folr1_pos": 17,
+    "pct_pos": 0.1,
+    "cpm": 0.59,
+    "expected_at_human_level": 5949.0,
+    "ager_cpm": 157.0,
+    "sftpc_cpm": 8088.0
+   }
+  },
+  "tms_older_10x": {
+   "n_mice": 9,
+   "n_at2": 64,
+   "n_at1": 0,
+   "folr1_counts_at2": 1,
+   "folr1_pos_at2": 1
+  },
+  "tms_older_smartseq2": {
+   "n_mice": 8,
+   "n_at2": 71,
+   "n_at1": 0,
+   "folr1_counts_at2": 0,
+   "folr1_pos_at2": 0
+  }
+ },
+ "human_ref": {
+  "at1_control_cpm": 462.6,
+  "at2_control_cpm": 152.9
+ }
+}

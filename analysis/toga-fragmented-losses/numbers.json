@@ -1,0 +1,466 @@
+{
+ "any_bin_ratio10": {
+  "ci_hi": 0.221231,
+  "ci_lo": 0.087896,
+  "median_excess": 0.153641,
+  "median_f": 0.261227,
+  "median_r": 0.073414,
+  "n_pairs": 66,
+  "n_species": 48,
+  "n_species_ge_020": 19,
+  "pooled_excess": 0.20084,
+  "pooled_f": 0.312002,
+  "pooled_r": 0.111161
+ },
+ "bin_50_500kb": {
+  "ci_hi": 0.129143,
+  "ci_lo": 0.011535,
+  "median_excess": 0.074203,
+  "median_f": 0.191067,
+  "median_r": 0.119461,
+  "n_pairs": 20,
+  "n_species": 17,
+  "n_species_ge_020": 3,
+  "pooled_excess": 0.03335,
+  "pooled_f": 0.162553,
+  "pooled_r": 0.129203
+ },
+ "bin_ge_5Mb": {
+  "ci_hi": 0.423941,
+  "ci_lo": 0.163007,
+  "median_excess": 0.290837,
+  "median_f": 0.391789,
+  "median_r": 0.070641,
+  "n_pairs": 22,
+  "n_species": 14,
+  "n_species_ge_020": 10,
+  "n_with_t2t_comparison": 22,
+  "pooled_excess": 0.446405,
+  "pooled_f": 0.531766,
+  "pooled_r": 0.085361
+ },
+ "bins": {
+  "0.5-5Mb": {
+   "L": 37037,
+   "median_L_inflation": 0.976,
+   "n_assemblies": 34,
+   "share": 0.062238,
+   "share_pct": 6.2
+  },
+  "50-500kb": {
+   "L": 210311,
+   "median_L_inflation": 0.997,
+   "n_assemblies": 243,
+   "share": 0.35341,
+   "share_pct": 35.3
+  },
+  "<50kb": {
+   "L": 218122,
+   "median_L_inflation": 1.006,
+   "n_assemblies": 244,
+   "share": 0.366536,
+   "share_pct": 36.7
+  },
+  ">=5Mb": {
+   "L": 123918,
+   "median_L_inflation": 1.022,
+   "n_assemblies": 139,
+   "share": 0.208234,
+   "share_pct": 20.8
+  },
+  "no N50": {
+   "L": 5703,
+   "median_L_inflation": 0.779,
+   "n_assemblies": 21,
+   "share": 0.009583,
+   "share_pct": 1.0
+  }
+ },
+ "floor_all": {
+  "ci_hi": 0.034138,
+  "ci_lo": 0.005627,
+  "median_excess": 0.021965,
+  "median_f": 0.04878,
+  "median_r": 0.0279,
+  "n_pairs": 39,
+  "n_species": 39,
+  "n_species_ge_020": 2,
+  "pooled_excess": 0.020446,
+  "pooled_f": 0.07192,
+  "pooled_r": 0.051475
+ },
+ "floor_nonhap": {
+  "ci_hi": 0.028875,
+  "ci_lo": 0.004099,
+  "median_excess": 0.019947,
+  "median_f": 0.045031,
+  "median_r": 0.023493,
+  "n_pairs": 35,
+  "n_species": 35,
+  "n_species_ge_020": 1,
+  "pooled_excess": 0.012139,
+  "pooled_f": 0.064804,
+  "pooled_r": 0.052665
+ },
+ "headline": {
+  "ci_hi": 0.273438,
+  "ci_lo": 0.126384,
+  "mandrill_excess": -0.091985,
+  "median_excess": 0.202482,
+  "median_f": 0.27817,
+  "median_r": 0.061633,
+  "n_fwd": 6389,
+  "n_pairs": 23,
+  "n_species": 20,
+  "n_species_ge_020": 10,
+  "n_species_negative": 2,
+  "n_test_L": 19466,
+  "negative_species": {
+   "Mandrillus_sphinx": -0.091985,
+   "Sciurus_carolinensis": -0.059334
+  },
+  "pooled_excess": 0.225693,
+  "pooled_f": 0.328213,
+  "pooled_r": 0.10252,
+  "primate_reverse": {
+   "Cebus_albifrons": 0.33,
+   "Erythrocebus_patas": 0.39,
+   "Mandrillus_sphinx": 0.36
+  },
+  "species_max_excess": 0.735419,
+  "species_min_excess": -0.091985,
+  "test_n50_max_kb": 46.0,
+  "test_n50_min_kb": 3.0
+ },
+ "known_losses": {
+  "failures": [
+   "Physeter_catodon KLK8"
+  ],
+  "n_instances": 43,
+  "n_never_intact": 42,
+  "n_species": 19
+ },
+ "newer": {
+  "NMR_2025": {
+   "control_intact": 0.902027,
+   "control_intact_floor": 0.85473,
+   "excess_consistent": 0.039551,
+   "excess_first_rule": 0.086848,
+   "identity_floor": 0.68347,
+   "label": "Naked mole-rat (2025)",
+   "loss_intact_frac": 0.184821,
+   "n_loss_genes": 1120,
+   "n_loss_intact": 207,
+   "old_max_contig_n50_kb": 47.8,
+   "old_min_contig_n50_kb": 40.1,
+   "positive_controls": "UCP1:intact;KLK8:partial;MMP12:intact"
+  },
+  "NMR_2026": {
+   "control_intact": 0.949495,
+   "control_intact_floor": 0.89899,
+   "excess_consistent": 0.098097,
+   "excess_first_rule": 0.148602,
+   "identity_floor": 0.669435,
+   "label": "Naked mole-rat (2026)",
+   "loss_intact_frac": 0.199107,
+   "n_loss_genes": 1120,
+   "n_loss_intact": 223,
+   "old_max_contig_n50_kb": 47.8,
+   "old_min_contig_n50_kb": 40.1,
+   "positive_controls": "UCP1:intact;KLK8:intact;MMP12:intact"
+  },
+  "asianelephant": {
+   "control_intact": 0.962963,
+   "control_intact_floor": 0.912458,
+   "excess_consistent": 0.173451,
+   "excess_first_rule": 0.223956,
+   "identity_floor": 0.694525,
+   "label": "Asian elephant",
+   "loss_intact_frac": 0.260993,
+   "n_loss_genes": 705,
+   "n_loss_intact": 184,
+   "old_max_contig_n50_kb": 57.1,
+   "old_min_contig_n50_kb": 57.1,
+   "positive_controls": "UCP1:frameshift or stop;KLK8:intact;MMP12:intact"
+  },
+  "bactriancamel": {
+   "control_intact": 0.952703,
+   "control_intact_floor": 0.902027,
+   "excess_consistent": 0.274381,
+   "excess_first_rule": 0.325056,
+   "identity_floor": 0.680345,
+   "label": "Bactrian camel",
+   "loss_intact_frac": 0.372354,
+   "n_loss_genes": 803,
+   "n_loss_intact": 299,
+   "old_max_contig_n50_kb": 139.0,
+   "old_min_contig_n50_kb": 139.0,
+   "positive_controls": "UCP1:intact;KLK8:intact;MMP12:intact"
+  },
+  "beaver": {
+   "control_intact": 0.932886,
+   "control_intact_floor": 0.885906,
+   "excess_consistent": 0.276035,
+   "excess_first_rule": 0.323015,
+   "identity_floor": 0.6589,
+   "label": "American beaver",
+   "loss_intact_frac": 0.390129,
+   "n_loss_genes": 851,
+   "n_loss_intact": 332,
+   "old_max_contig_n50_kb": 266.4,
+   "old_min_contig_n50_kb": 266.4,
+   "positive_controls": "UCP1:intact;KLK8:intact;MMP12:intact"
+  },
+  "blackbear": {
+   "control_intact": 0.936027,
+   "control_intact_floor": 0.888889,
+   "excess_consistent": 0.315916,
+   "excess_first_rule": 0.363054,
+   "identity_floor": 0.677005,
+   "label": "American black bear",
+   "loss_intact_frac": 0.427027,
+   "n_loss_genes": 740,
+   "n_loss_intact": 316,
+   "old_max_contig_n50_kb": 27.2,
+   "old_min_contig_n50_kb": 25.4,
+   "positive_controls": "UCP1:intact;KLK8:intact;MMP12:intact"
+  },
+  "brownbear": {
+   "control_intact": 0.909699,
+   "control_intact_floor": 0.862876,
+   "excess_consistent": 0.184136,
+   "excess_first_rule": 0.230959,
+   "identity_floor": 0.69217,
+   "label": "Brown bear",
+   "loss_intact_frac": 0.32126,
+   "n_loss_genes": 635,
+   "n_loss_intact": 204,
+   "old_max_contig_n50_kb": 314.8,
+   "old_min_contig_n50_kb": 314.8,
+   "positive_controls": "UCP1:intact;KLK8:intact;MMP12:intact"
+  },
+  "finwhale": {
+   "control_intact": 0.926174,
+   "control_intact_floor": 0.879195,
+   "excess_consistent": 0.188419,
+   "excess_first_rule": 0.235399,
+   "identity_floor": 0.65045,
+   "label": "Fin whale",
+   "loss_intact_frac": 0.309224,
+   "n_loss_genes": 954,
+   "n_loss_intact": 295,
+   "old_max_contig_n50_kb": 4.5,
+   "old_min_contig_n50_kb": 4.5,
+   "positive_controls": "UCP1:frameshift or stop;KLK8:intact;MMP12:frameshift or stop"
+  },
+  "humpback": {
+   "control_intact": 0.932432,
+   "control_intact_floor": 0.885135,
+   "excess_consistent": 0.10993,
+   "excess_first_rule": 0.157227,
+   "identity_floor": 0.675175,
+   "label": "Humpback whale",
+   "loss_intact_frac": 0.224795,
+   "n_loss_genes": 1339,
+   "n_loss_intact": 301,
+   "old_max_contig_n50_kb": 55.2,
+   "old_min_contig_n50_kb": 12.3,
+   "positive_controls": "UCP1:frameshift or stop;KLK8:frameshift or stop;MMP12:frameshift or stop"
+  },
+  "narwhal": {
+   "control_intact": 0.879725,
+   "control_intact_floor": 0.835052,
+   "excess_consistent": -0.068216,
+   "excess_first_rule": -0.023543,
+   "identity_floor": 0.683675,
+   "label": "Narwhal",
+   "loss_intact_frac": 0.096732,
+   "n_loss_genes": 1530,
+   "n_loss_intact": 148,
+   "old_max_contig_n50_kb": 255.3,
+   "old_min_contig_n50_kb": 255.3,
+   "positive_controls": "UCP1:intact;KLK8:frameshift or stop;MMP12:frameshift or stop"
+  },
+  "polarbear": {
+   "control_intact": 0.939394,
+   "control_intact_floor": 0.892256,
+   "excess_consistent": 0.345983,
+   "excess_first_rule": 0.393121,
+   "identity_floor": 0.64519,
+   "label": "Polar bear",
+   "loss_intact_frac": 0.453728,
+   "n_loss_genes": 778,
+   "n_loss_intact": 353,
+   "old_max_contig_n50_kb": 46.5,
+   "old_min_contig_n50_kb": 46.5,
+   "positive_controls": "UCP1:intact;KLK8:intact;MMP12:intact"
+  }
+ },
+ "newer_summary": {
+  "cetacean_controls_broken": 7,
+  "cetacean_controls_total": 9,
+  "consistent_max": 0.345983,
+  "consistent_min_pos": 0.039551,
+  "control_intact_max": 0.962963,
+  "control_intact_min": 0.879725,
+  "first_max": 0.393121,
+  "first_min_pos": 0.086848,
+  "lt50_consistent_median": 0.188419,
+  "lt50_targets": [
+   "NMR_2025",
+   "NMR_2026",
+   "blackbear",
+   "finwhale",
+   "polarbear"
+  ],
+  "n_positive_consistent": 10,
+  "n_positive_first": 10,
+  "n_species": 10,
+  "n_targets": 11,
+  "narwhal_consistent": -0.068216,
+  "narwhal_first": -0.023543
+ },
+ "pairs": {
+  "n_pairs": 136,
+  "n_pairs_plotted": 135,
+  "n_same_assembly": 5,
+  "n_same_assembly_floor": 5,
+  "n_species": 104
+ },
+ "ratio_2_10_lt50kb": {
+  "ci_hi": 0.224972,
+  "ci_lo": 0.126779,
+  "median_excess": 0.168312,
+  "median_f": 0.242857,
+  "median_r": 0.050279,
+  "n_pairs": 12,
+  "n_species": 11,
+  "n_species_ge_020": 4,
+  "pooled_excess": 0.206668,
+  "pooled_f": 0.261415,
+  "pooled_r": 0.054747
+ },
+ "refseq": {
+  "HLcamBac1": {
+   "I": {
+    "intact_frac": 0.860327,
+    "label": "Bactrian camel",
+    "n_calls": 13818,
+    "n_intact": 11888
+   },
+   "L": {
+    "intact_frac": 0.206054,
+    "label": "Bactrian camel",
+    "n_calls": 859,
+    "n_intact": 177
+   },
+   "UL": {
+    "intact_frac": 0.763418,
+    "label": "Bactrian camel",
+    "n_calls": 1919,
+    "n_intact": 1465
+   }
+  },
+  "HLcamFer3": {
+   "I": {
+    "intact_frac": 0.871359,
+    "label": "wild camel (control)",
+    "n_calls": 16651,
+    "n_intact": 14509
+   },
+   "L": {
+    "intact_frac": 0.133416,
+    "label": "wild camel (control)",
+    "n_calls": 802,
+    "n_intact": 107
+   },
+   "UL": {
+    "intact_frac": 0.740283,
+    "label": "wild camel (control)",
+    "n_calls": 1698,
+    "n_intact": 1257
+   }
+  },
+  "HLcasCan3": {
+   "I": {
+    "intact_frac": 0.856999,
+    "label": "American beaver",
+    "n_calls": 14867,
+    "n_intact": 12741
+   },
+   "L": {
+    "intact_frac": 0.226415,
+    "label": "American beaver",
+    "n_calls": 901,
+    "n_intact": 204
+   },
+   "UL": {
+    "intact_frac": 0.774928,
+    "label": "American beaver",
+    "n_calls": 2417,
+    "n_intact": 1873
+   }
+  },
+  "HLeleMax1": {
+   "I": {
+    "intact_frac": 0.859055,
+    "label": "Asian elephant",
+    "n_calls": 16063,
+    "n_intact": 13799
+   },
+   "L": {
+    "intact_frac": 0.071618,
+    "label": "Asian elephant",
+    "n_calls": 754,
+    "n_intact": 54
+   },
+   "UL": {
+    "intact_frac": 0.325386,
+    "label": "Asian elephant",
+    "n_calls": 713,
+    "n_intact": 232
+   }
+  }
+ },
+ "refseq_summary": {
+  "control_I_max": 0.860327,
+  "control_I_min": 0.856999,
+  "miniprot_consistent": {
+   "HLcamBac1": 0.274381,
+   "HLcasCan3": 0.276035,
+   "HLeleMax1": 0.173451
+  },
+  "miniprot_first": {
+   "HLcamBac1": 0.325056,
+   "HLcasCan3": 0.323015,
+   "HLeleMax1": 0.223956
+  },
+  "old_n50_max_kb": 266.4,
+  "old_n50_min_kb": 57.1
+ },
+ "robustness": {
+  "core_genes": 0.1947,
+  "intact_I_or_PI": 0.195819,
+  "loso_max": 0.216907,
+  "loso_min": 0.188057,
+  "no_t2t": {
+   "ci_hi": 0.239683,
+   "ci_lo": 0.107142,
+   "median_excess": 0.188014,
+   "median_f": 0.269087,
+   "median_r": 0.061633,
+   "n_pairs": 21,
+   "n_species": 18,
+   "n_species_ge_020": 8,
+   "pooled_excess": 0.180334,
+   "pooled_f": 0.284855,
+   "pooled_r": 0.104521
+  }
+ },
+ "toga": {
+  "n_assemblies": 681,
+  "n_genes": 19464,
+  "n_species_dirs": 545,
+  "total_L": 595091
+ }
+}

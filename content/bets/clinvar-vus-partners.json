@@ -1,0 +1,192 @@
+{
+  "slug": "clinvar-vus-partners",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Diagnostics",
+  "topics": [
+    "ClinVar",
+    "Variant classification",
+    "Genetic testing"
+  ],
+  "title": "When one of two uncertain ClinVar labs reclassifies, the other's rare move may almost always go the same way",
+  "short": "Uncertain-variant partners",
+  "card": "When one of two genetic testing labs reclassified an uncertain ClinVar variant, the other rarely moved, but all 290 that did agreed. The conflict flag, read as expert disagreement, often persisted anyway.",
+  "significance": "When two genetic testing laboratories call a DNA variant of uncertain significance and one later calls it disease-causing or harmless, the second may almost never reach the opposite verdict. It usually keeps its uncertain call, and when it changes, it agrees. That would be interesting because ClinVar, the public archive of these calls, labels such variants as conflicting, and studies, software, and clinicians treat the label as disagreement between experts. The label may more often mark a laboratory that has not yet updated its call, and it stayed on about half of the variants after the pair agreed. Reclassification forecasts and benchmarks could treat whether a laboratory revisits a variant separately from which way it moves, and laboratories could use the pattern to choose which uncertain calls to revisit first.",
+  "summary": "We propose that when two clinical laboratories have both classified a variant as of uncertain significance and one of them later moves it to pathogenic or benign, the other laboratory's own later reclassification, although rare, may almost always go the same way. We also propose that ClinVar's conflict flag often persists after the two agree. ClinVar collects classifications of human variants from laboratories and shows an aggregate call for each variant, labeled conflicting when submissions disagree [1]. Uncertain calls should not guide clinical decisions [2], and in one large study only about one in ten uncertain ClinVar submissions had been reclassified years later [3]. When prompted to reassess, laboratories resolve most of their differences [4][5], shared case data can move a variant that two laboratories both called uncertain [6], and a conflicting record stays conflicting until the dissenting submitter changes its call [7]. No one had measured what the second of two uncertain laboratories does, unprompted, after the first has moved.\n\nWe followed variants that exactly two laboratories had called uncertain in December 2020 (28,340) or December 2022 (38,715, of which 13,776 were also in the first set) through monthly ClinVar releases about two and four years later (Fig. 1A). In 4,791 of them, one laboratory had moved to pathogenic or benign by the middle release while the other still called the variant uncertain. By the end release, 4,402 of these partners (91.9%) still called it uncertain. Another 99 were no longer on the variant's record (withdrawn or moved) or no longer met the inclusion rules, 69 of them after a first move to pathogenic. All 290 partners that moved went the same way as the first laboratory, 84 to pathogenic and 206 to benign, and none went the other way (95% CI for the share in the same direction, 98.7% to 100%; Fig. 1B). Each of the 290 came with a new version of the partner's submission. We also ran a broader test of every uncertain clinical submission on single-nucleotide variants flagged as conflicting with calls in only one direction. There, 9,303 of 9,365 later moves between January 2025 and December 2026 (99.34%) and 7,124 of 7,227 between December 2022 and January 2025 (98.57%) went the existing way, so the rule is near universal but not absolute (Fig. 1E).\n\nAgreement is partly expected, since most reclassified uncertain calls go toward benign. Among pairs in which both laboratories stayed uncertain, 11.0% and 21.9% of later moves were to pathogenic, yet after a first move to pathogenic all 84 partner moves were to pathogenic (Fig. 1C). Partners moved to pathogenic at 14.6% and 15.2% in the two cohorts, compared with 1.35% and 0.38% in pairs with the same laboratories and gene that had both stayed uncertain (Fig. 1D). One corporate group of laboratories took part in 286 of the 290 moves, as the first mover only in 124, as the partner only in 147, and as both in 15. Its own study attributes about half of its uncertain-variant reclassifications to computational modeling [8], a shared source of evidence that could produce agreement without either laboratory reacting to the other [9]. Outside the group the paired design has only 4 moves, but the broader test without it found 176 of 176 moves in the existing direction. In 153 of the 288 pairs that ended in agreement, the variant was still flagged as conflicting, in 150 of them because other laboratories still called it uncertain (Fig. 1F). If the pattern holds, a partner's eventual call is predictable in direction but not in timing, reclassification forecasts should model the two separately, and the conflict flag is a poor measure of whether two laboratories disagree. The most direct test would be to follow the pairs that had split by December 2026 through later releases.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of two laboratories whose uncertain calls split; the share of partners that followed the first mover, by direction; the share of later moves going to pathogenic in control pairs and after a first move; move rates against matched control pairs; the share of later moves in the existing direction in a broader test, with and without one corporate group; and the share of agreeing pairs still flagged as conflicting alongside the group's role in the moves.",
+      "caption": "After one of two uncertain ClinVar submissions moves, the other rarely moves, and when it does it goes the same way. (A) Variants with exactly two clinical submissions, both uncertain, in December 2020 or December 2022 were followed to a middle release (December 2022 or January 2025), where one laboratory had moved to pathogenic or benign and the variant was flagged as conflicting, and to an end release (January 2025 or December 2026). (B) Partner outcomes at the end release by the first mover's direction, pooled over both cohorts (4,791 trajectories); no partner moved the opposite way. (C) Share of later moves going to pathogenic among control pairs in which both laboratories stayed uncertain at the middle release, and among partner moves after a first move to pathogenic or to benign. (D) Share of partners moving in the first mover's direction (filled), among those with at least one control pair matched on the ordered pair of laboratories and the gene, against the mean rate in those control pairs (open), by cohort; log scale. (E) Share of later moves in the existing direction among all uncertain clinical submissions on single-nucleotide variants flagged as conflicting with calls in only one direction, for all variants (filled) and for variants without eligible clinical submissions from the corporate group at either release (open), with Wilson 95% CIs. (F) Of the 288 pairs that ended in agreement, those still flagged as conflicting at the end release; and the role of the corporate group in the 290 partner moves. The study is retrospective, and all comparisons are exploratory.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "All 290 partners that left uncertain significance moved in the first laboratory's direction, and none moved the other way.",
+      "body": "Of 28,340 variants with two uncertain laboratories in December 2020, 1,378 had split by December 2022, and of 38,715 in December 2022, 3,413 had split by January 2025. At the end releases, 159 partners in the first cohort had moved (132 to benign, 27 to pathogenic) and 131 in the second (74 and 57), all in the first mover's direction, across 129 genes. No partner moved to the opposite family, so 290 of 290 moved in the same direction (95% CI 98.7% to 100%).\n\nThe partner's submission carried a higher version number at the end in all 290 moves, so each reflects a resubmission rather than a change in how ClinVar maps terms. Reassessment itself stayed rare: 4,402 of the 4,791 partners (91.9%) still called the variant uncertain at the end, 66 no longer met the inclusion rules, and 33 were no longer present on the variant's record (withdrawn or moved to another record). Partners dropped out far more often after a first move to pathogenic (69 of 684, 10.1%) than after one to benign (30 of 4,107, 0.73%). Of the 66 that no longer met the rules, 65 still recorded uncertain significance and 1 recorded pathogenic, the first mover's direction.",
+      "limitations": "Snapshots about two years apart show the direction of a move but not its timing or how often a submission changed in between. One gene, *PTCH1*, contributed 45 of the 290 moves, and the moves are concentrated in one corporate group. The moves are therefore not independent, and the interval, which treats them as independent, is too narrow. The 33 partners withdrawn or moved cannot be scored.",
+      "data": "ClinVar monthly releases of December 2020, December 2022, January 2025, and December 2026 (variant_summary and submission_summary)",
+      "method": "Baseline variants had a two-star uncertain aggregate call, two submitters, one gene, germline origin, and exactly two eligible submissions (clinical testing with assertion criteria) from different submitters, both uncertain. A trajectory needed a conflicting aggregate at the middle release with one submission in the pathogenic family (pathogenic or likely pathogenic) or the benign family and the other still uncertain. Submissions were tracked by SCV accession; the interval is a Wilson score interval."
+    },
+    {
+      "heading": "After a first move toward pathogenic, partners followed far more often than matched pairs moved that way, while agreement toward benign was largely expected.",
+      "body": "In pairs where both laboratories stayed uncertain at the middle release, later moves went to pathogenic in 324 of 2,944 cases (11.0%) in the first cohort and 277 of 1,266 (21.9%) in the second, and the rest went to benign. After a first move to pathogenic, all 84 partner moves were to pathogenic, far above that base rate. After a first move to benign, all 206 went to benign, compared with a base rate of 89.0% and 78.1%, so the benign direction carries less information (Fig. 1C).\n\nWe compared partners with control pairs matched on the ordered pair of laboratories and the gene. Partners moved toward pathogenic in 14.6% of cases against 1.35% for controls in the first cohort and 15.2% against 0.38% in the second, and toward benign in 12.8% against 5.8% and 2.4% against 1.02% (Fig. 1D).",
+      "limitations": "Matching on laboratory pair and gene cannot remove evidence that accrues to a variant itself, such as new case reports, which would move both laboratories. Matched comparisons cover the cases with at least one control of the same laboratory pair and gene. The two cohorts share the December 2022 and January 2025 releases, and 12,709 of the 25,304 first-cohort control variants (50.2%) appear again in the second cohort, so the cohorts are not independent replicates.",
+      "data": "ClinVar monthly releases of December 2020, December 2022, January 2025, and December 2026",
+      "method": "Control pairs met the baseline rules and had both submissions still uncertain, and the aggregate still uncertain, at the middle release; each submission was scored at the end release. Submitter names were normalized, with the corporate group's names merged, and each case was compared with the mean rate of its matched controls."
+    },
+    {
+      "heading": "Across conflicting variants with calls in only one direction, more than 98% of later moves by uncertain submissions went that way, including outside the dominant group.",
+      "body": "We followed every uncertain clinical submission on single-nucleotide variants flagged as conflicting, whose other clinical calls lay in only one of the pathogenic and benign families, to the next release analyzed, about two years later. Between January 2025 and December 2026, 9,303 of 9,365 moves (99.34%, 95% CI 99.2% to 99.5%) went the existing way, 2,511 of 2,544 toward pathogenic (98.7%) and 6,792 of 6,821 toward benign (99.6%). Between December 2022 and January 2025, 7,124 of 7,227 did (98.57%), with 103 moves the other way.\n\nOn variants without any eligible clinical submission from the corporate group at either release, 176 of 176 moves went the existing way in the later interval, 113 of them toward pathogenic, and 110 of 112 in the earlier one (Fig. 1E).",
+      "limitations": "The broader test includes variants with many submitters, where the existing direction may reflect a consensus rather than one laboratory. The two intervals share the January 2025 release, and the result without the group rests on a few hundred moves. The confidence intervals treat moves as independent, although many come from the same laboratories and genes.",
+      "data": "ClinVar monthly releases of December 2022, January 2025, and December 2026",
+      "method": "Variants were GRCh38 single-nucleotide variants with a conflicting aggregate at the start release and eligible clinical calls that included an uncertain call and calls in exactly one of the two families. Each uncertain submission's family at the end release was compared with that direction; submissions no longer present on the variant or no longer eligible were not counted as moves."
+    },
+    {
+      "heading": "In about half of the pairs that came to agree, ClinVar still flagged the variant as conflicting.",
+      "body": "Of the 290 partner moves, 288 ended with the first mover still in the same family, so the original pair agreed. In 153 of these (53.1%), the aggregate call at the end release was still conflicting. In 150 of the 153, the flag rested on uncertain calls by other laboratories, in 1 on a call in the opposite family, and in 2 on other submissions (Fig. 1F). Across all 4,791 trajectories, 4,565 (95.3%) were still flagged as conflicting at the end release.\n\nAn analysis that scores resolution by the disappearance of the flag would therefore miss the agreement of the original pair in about half of the cases where it occurred, and would count most pairs as unresolved for years.",
+      "limitations": "The persisting flags mostly reflect real uncertain calls by other laboratories, so they record genuine uncertainty, though not between the original two. ClinVar's rules for the aggregate call have changed over the period studied.",
+      "data": "ClinVar monthly releases of January 2025 and December 2026",
+      "method": "For agreeing pairs, the other eligible clinical submissions on the variant at the end release were listed, excluding the original two, and the conflicting flag was attributed to an opposite-family call if any, else to uncertain calls."
+    }
+  ],
+  "against": [
+    {
+      "heading": "One corporate group of laboratories took part in 286 of the 290 paired moves, so the pattern may describe its re-review program",
+      "body": "The group was only the first mover in 124 pairs, only the partner in 147, and both in 15. Only 4 paired moves involve neither of its laboratory names. Its own study attributes about half of its uncertain-variant reclassifications to computational modeling [8]. The paired result may therefore reflect how one organization updates its calls more than how laboratories respond to each other. The broader test without the group agrees (176 of 176 and 110 of 112 moves), but it is small and includes variants with many submitters."
+    },
+    {
+      "heading": "Agreement in direction may come from shared evidence rather than from one laboratory following another",
+      "body": "Laboratories read the same population data, case reports, and computational predictors, and a preprint finds that one major submitter's likely benign calls show a sharp step at a calibrated predictor threshold [9]. Two laboratories applying the same evidence would move the same way without either reacting to the other. The claim here concerns the direction of the second move, which predicts the partner's eventual call, and does not establish that one laboratory influenced the other."
+    },
+    {
+      "heading": "Most moves toward benign would be expected whatever the partner had done",
+      "body": "In control pairs where both laboratories stayed uncertain, 89.0% and 78.1% of later moves went to benign. Agreement after a first move to benign (206 of 206) is therefore only modestly above what the base rate alone would give. The informative part of the result is the pathogenic direction, where all 84 partner moves followed, compared with a base rate of 11.0% to 21.9%. That part rests on fewer moves."
+    },
+    {
+      "heading": "The analysis is retrospective, uses four snapshots, and the absolute version fails in the broader test",
+      "body": "The cohorts, controls, and broader test all draw on past releases, so the study is retrospective and its comparisons are exploratory. Snapshots about two years apart cannot show when a partner moved or whether it moved twice. In the broader test, 62 and 103 moves went against the existing direction, so the rule is near universal, not absolute. The paired result of 290 of 290 should be taken as a high rate with a lower 95% bound of 98.7%."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Follow the pairs that split by December 2026",
+        "plan": "Take every pair of uncertain laboratories that had split by the December 2026 release and follow the partners through monthly releases for two years. Record the direction and month of each partner move, separately for the pathogenic and benign directions and with and without the corporate group.",
+        "outcomes": "Same-direction shares above about 97% in both directions and outside the group would extend the pattern forward in time. High shares only within the group would make it a property of one organization's re-review, and a pathogenic-direction share near the base rate would leave only the expected benign agreement."
+      },
+      {
+        "title": "Separate timing from direction in forecasts",
+        "plan": "Fit reclassification forecasts with two parts, the hazard that a submission is revisited and the direction given a revision, using a partner's move as a predictor of direction. Compare them with single-outcome models on held-out releases.",
+        "outcomes": "Better calibrated direction forecasts with no loss in timing would support modeling the two separately. A partner's move that adds little beyond variant-level evidence would point to shared evidence as the explanation, and gains confined to one laboratory group would limit the use of the pattern."
+      },
+      {
+        "title": "Trace the evidence behind agreeing moves",
+        "plan": "For partner moves, compare the evidence summaries and criteria the two laboratories cite, their submission dates, and their membership in data-sharing programs, and contrast them with the rare opposite moves in the broader test.",
+        "outcomes": "Shared predictors or case data behind most agreeing moves would mean the pattern comes from common evidence, and independent evidence would mean the laboratories converge. Opposite moves that cite distinct evidence would show where laboratories still differ in applying the classification criteria."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Should a laboratory revisit its uncertain call when another laboratory has moved?",
+      "a": "The data suggest that if it does, it will almost always agree, which makes such variants natural candidates for early re-review. Re-review would still have to rest on the evidence, and an uncertain call should not guide clinical decisions until it changes [2]. Prompted reassessment programs resolved most of the differences that laboratories reassessed [4][5], and a partner's move could help choose which uncertain calls to send through them."
+    },
+    {
+      "q": "Why does the conflict flag stay after the original laboratories agree?",
+      "a": "In 150 of the 153 persisting flags, other laboratories still called the variant uncertain. ClinVar keeps a record conflicting until a dissenting submitter changes its call [7], older classifications are more often in conflict [10], and few conflicts reach consensus: 3.8% of 450 conflicting *BRCA1* missense variants had by May 2024 [11]. The flag therefore tracks the slowest submitter, so it measures disagreement between a given pair poorly."
+    },
+    {
+      "q": "Does the pattern hold outside the dominant group?",
+      "a": "Only 4 paired moves involve neither of the group's laboratory names, too few to judge alone. In the broader test, variants without any eligible group submission gave 176 of 176 and 110 of 112 moves in the existing direction, and in prompted reassessment, more than half of the differences between an uncertain outlier call and a pathogenic majority were resolved [5]. A prospective test stratified by laboratory would most directly measure the group's share in the pattern."
+    }
+  ],
+  "prior_art": "Prompted reassessment resolves most differences between laboratories [4][5], and more than half of the differences between an uncertain outlier call and a pathogenic majority were resolved when the outlier laboratory was prompted [5]. An editorial described shared case data moving a variant that two laboratories had both called uncertain [6]. ClinVar records stay conflicting until a dissenting submitter changes its call [7], older classifications are more often in conflict [10], and few conflicts reach consensus [11]. Earlier work described submission-level reclassification rates and directions [3], evidence-based subclasses of uncertain calls that predict the direction of reclassification at four laboratories [12], and transitions of aggregate calls between releases [13][14]. We add the paired, unprompted result: a still-uncertain partner's later move follows the first laboratory's direction, reassessment itself stays rare, and the aggregate flag hides the pair's agreement in about half of the cases.",
+  "data": [
+    {
+      "name": "ClinVar monthly releases (NCBI archive)",
+      "detail": "variant_summary and submission_summary tables of December 2020, December 2022, January 2025, and December 2026 (released December 3, 2026): aggregate calls and review status per variant, and classification, review status, collection method, submitter, and SCV accession and version per submission.",
+      "links": [
+        {
+          "label": "ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/archive",
+          "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/archive/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Landrum et al. 2018, Nucleic Acids Research. “ClinVar: improving access to variant interpretations and supporting evidence.”",
+      "url": "https://doi.org/10.1093/nar/gkx1153"
+    },
+    {
+      "n": 2,
+      "text": "Richards et al. 2015, Genetics in Medicine. “Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology.”",
+      "url": "https://doi.org/10.1038/gim.2015.30"
+    },
+    {
+      "n": 3,
+      "text": "Walsh and Heron 2026, Genetics in Medicine. “Profiling the reclassification rates and directions for germline single nucleotide variants in the ClinVar database.”",
+      "url": "https://doi.org/10.1016/j.gim.2026.102797"
+    },
+    {
+      "n": 4,
+      "text": "Harrison et al. 2017, Genetics in Medicine. “Clinical laboratories collaborate to resolve differences in variant interpretations submitted to ClinVar.”",
+      "url": "https://doi.org/10.1038/gim.2017.14"
+    },
+    {
+      "n": 5,
+      "text": "Harrison et al. 2018, Human Mutation. “Scaling resolution of variant classification differences in ClinVar between 41 clinical laboratories through an outlier approach.”",
+      "url": "https://doi.org/10.1002/humu.23643"
+    },
+    {
+      "n": 6,
+      "text": "Rehm 2018, Cold Spring Harbor Molecular Case Studies. “Rapid communication of efforts to resolve differences or update variant interpretations in ClinVar through case-level data sharing.”",
+      "url": "https://doi.org/10.1101/mcs.a003467"
+    },
+    {
+      "n": 7,
+      "text": "Sharo et al. 2023, Genome Medicine. “ClinVar and HGMD genomic variant classification accuracy has improved over time, as measured by implied disease burden.”",
+      "url": "https://doi.org/10.1186/s13073-023-01199-y"
+    },
+    {
+      "n": 8,
+      "text": "Kobayashi et al. 2024, JAMA Network Open. “Clinical variant reclassification in hereditary disease genetic testing.”",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2024.44526"
+    },
+    {
+      "n": 9,
+      "text": "Tao and Marsh 2026, bioRxiv (preprint). “Variant effect predictors are shaping the ClinVar classifications used to train and evaluate them.”",
+      "url": "https://doi.org/10.64898/2026.10.24.761512"
+    },
+    {
+      "n": 10,
+      "text": "Yang et al. 2017, Genetics in Medicine. “Sources of discordance among germ-line variant classifications in ClinVar.”",
+      "url": "https://doi.org/10.1038/gim.2017.60"
+    },
+    {
+      "n": 11,
+      "text": "So et al. 2024, Diagnostics. “Reinterpretation of conflicting ClinVar BRCA1 missense variants using VarSome and CanVIG-UK gene-specific guidance.”",
+      "url": "https://doi.org/10.3390/diagnostics14242821"
+    },
+    {
+      "n": 12,
+      "text": "Bennett et al. 2025, Genetics in Medicine. “Distinct rates of VUS reclassification are observed when subclassifying VUS by evidence level.”",
+      "url": "https://doi.org/10.1016/j.gim.2025.101400"
+    },
+    {
+      "n": 13,
+      "text": "Davidson et al. 2022, Human Mutation. “Analysis of hereditary cancer gene variant classifications from ClinVar indicates a need for regular reassessment of clinical assertions.”",
+      "url": "https://doi.org/10.1002/humu.24468"
+    },
+    {
+      "n": 14,
+      "text": "Ruscheinski et al. 2023, bioRxiv (preprint). “Towards analyzing the reclassification dynamics of ClinVar variants.”",
+      "url": "https://doi.org/10.1101/2023.01.24.525342"
+    }
+  ],
+  "sketch": "sketches/clinvar-vus-partners.svg"
+}

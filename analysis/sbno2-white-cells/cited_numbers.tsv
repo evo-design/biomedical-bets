@@ -1,0 +1,19 @@
+number	field	source	note
+86,213	summary	[4]	Zhu et al. 2026 (medRxiv), abstract: "whole-exome and whole-genome sequencing data from 86,213 IBD cases and 478,363 controls of European ancestry"; text: "four genes showed significant gene-level burden driven only by high-confidence protein-truncating variants: SBNO2, IL12RB1, ZC3H13, and MST1R"
+394,841	summary; evidence[0].body	[5]	Karczewski et al. 2022, title: "... in 394,841 UK Biobank exomes"
+145,735	prior_art	[3]	McCaw et al. 2023, abstract: "five cell-count traits among 145,735 subjects with available whole-exome sequencing data from the UK Biobank"
+1885	evidence[1].body	identifier	HGVS coding position of the splice-donor variant c.1885+1G>A (ENST00000361757.8), from Genebass variant QC
+1	evidence[1].body	identifier	intronic offset in c.1885+1G>A
+1.96	figures[0].caption	parameter	dashed reference lines at z = +/-1.96 (two-sided 5%)
+0.8	summary; evidence[2].method	parameter	FinnGen imputation INFO threshold (at least 0.8)
+1	evidence[2].method	parameter	FinnGen rare-variant threshold (minor allele frequency below 1%)
+0.05	evidence[3].body	parameter	nominal one-sided significance level
+50	evidence[3].method; terms.levels[0].plan	parameter	matching window for the genome-wide null (within 50%); germline allele fraction near 50%
+12	evidence[2].body	identifier	FinnGen release 12
+3010813	evidence[2].data	identifier	FinnGen OMOP lab id, leukocytes
+3013650	evidence[2].data	identifier	FinnGen OMOP lab id, neutrophils
+3019198	evidence[2].data	identifier	FinnGen OMOP lab id, lymphocytes
+0.2	terms.levels[0].outcomes	parameter	per-allele neutrophil rise (SD) that would replicate the inherited effect in the proposed cohort test
+0.01	terms.levels[0].outcomes	parameter	one-sided P that would replicate the inherited effect in the proposed cohort test
+0.1	terms.levels[0].outcomes	parameter	upper 95% bound (SD per allele) below which the proposed cohort test would count against the claim
+95	terms.levels[0].outcomes; figures[0].caption; evidence[1].body	parameter	interval coverage

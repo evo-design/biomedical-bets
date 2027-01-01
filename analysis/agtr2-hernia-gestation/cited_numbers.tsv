@@ -1,0 +1,21 @@
+number	field	source	note
+12	summary	parameter	FinnGen data release 12
+10	summary; figures; evidence	parameter	P-value threshold 10^-5 for associated variants; coloc priors 10^-4 and 10^-5
+115.9	figures; evidence[1]; data	parameter	colocalization window start (Mb, GRCh38)
+116.2	figures; evidence[1]; data	parameter	colocalization window end (Mb, GRCh38)
+115.85	data	parameter	FinnGen region extract start (Mb)
+116.4	data	parameter	FinnGen region extract end (Mb)
+116050678	evidence[0].method	parameter	GRCh38 position of rs6608476
+1.96	evidence[0].method	parameter	normal quantile for 95% intervals
+95	evidence; figures	parameter	confidence level of intervals
+0.15	evidence[1].method	parameter	prior effect standard deviation for eQTLs (coloc ABF)
+0.2	evidence[1].method	parameter	prior effect standard deviation for case-control log odds ratios (coloc ABF)
+4	evidence[1].method	parameter	prior exponent p1 = p2 = 10^-4
+5	evidence[1].method	parameter	prior exponent p12 = 10^-5
+0.94	summary; evidence[0]; prior_art	[4]	Choquet et al. 2022 Table 1: odds ratio for G at rs140000208 (GERA+UKB, and 23andMe replication)
+7.3e-20	evidence[0].body	[4]	Choquet et al. 2022 Table 1: P in the GERA+UKB meta-analysis
+1.14e-20	evidence[0].body	[4]	Choquet et al. 2022 Table 1: P in the 23andMe replication
+0.486	evidence[0].body	[2]	Sole-Navais et al. 2023: days of gestation per expression-raising T allele of the lead variant rs5991030
+0.96	against[2].body	[11]	Raisanen et al. 2025: odds ratio at rs6608476 for uterine leiomyoma
+1.9e-8	against[2].body	[11]	Raisanen et al. 2025: P at rs6608476 for uterine leiomyoma
+87966	data	parameter	MGI accession of Agtr2

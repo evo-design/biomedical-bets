@@ -1,0 +1,14 @@
+number	field	source	note
+5000	summary	[1]	"Deep proteome profiling of over 5,000 cerebrospinal fluid samples" (In brief); 5,045 discovery donors
+2017	summary	identifier	year of the McDonald criteria revision (Thompson et al. 2018)
+29	data[0]	[1]	"We built a targeted assay for the 29 proteins on the recently introduced Stellar mass spectrometer"; also 29 rows of the Stellar sheet
+30	evidence[1].body	[1]	"a 30-feature proteomic panel" (Astral model); 30 SHAP feature columns in Table S7 'MarkerPanel_SHAP_Astral_rep' including age and sex
+95	figures[0].caption; evidence[0].body; evidence[3].body	parameter	confidence level of bootstrap intervals
+2000	evidence[0].method; evidence[3].method	parameter	bootstrap resamples (02_classifier.py)
+0.1	evidence[0].method	parameter	inverse L2 penalty C of the logistic regression (02_classifier.py)
+0.5	summary; figures[0].caption	parameter	chance AUC
+60	terms.levels[1].plan	parameter	proposed patients per group in the validation experiment
+0.4	terms.levels[0].outcomes; terms.levels[1].outcomes	parameter	threshold AUC for confirming the reversal
+0.6	terms.levels[1].outcomes	parameter	threshold AUC that would count against the claim
+1	figures[0].caption	identifier	Figure 1 panel references
+25	data[0]	identifier	download date (25 December 2026)

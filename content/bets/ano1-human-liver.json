@@ -1,0 +1,275 @@
+{
+  "slug": "ano1-human-liver",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Gastroenterology",
+  "modality": "Drug targets",
+  "topics": [
+    "Species differences",
+    "Ion channels",
+    "Liver disease"
+  ],
+  "title": "Adult human hepatocytes may carry far more mRNA for the chloride channel TMEM16A than mouse and rat livers do",
+  "short": "TMEM16A in human liver",
+  "card": "Human liver may carry 7 to 42 times more mRNA for the chloride channel TMEM16A than mouse liver. Mouse studies tying it to fatty liver disease may misjudge its role in people.",
+  "significance": "Adult human hepatocytes may carry far more mRNA for TMEM16A, a calcium-activated chloride channel encoded by *ANO1*, than mouse hepatocytes, with rat liver similarly low. Human liver carried 7 to 42 times the mouse level in two comparisons. Within every study, human and macaque livers held 3.2 to 10 times their heart’s level, compared with 0.37 or less in mouse and rat. Reads were found in 11 to 67 percent of human hepatocytes, compared with 8 of 4,091 mouse hepatocytes. This would be interesting because the channel’s roles in fatty liver disease and liver injury come from deleting it in mouse hepatocytes, which carry little of it. The standard model may therefore misjudge its importance in people. Yet mouse hepatocytes show TMEM16A currents, so the channel works even when scarce.",
+  "summary": "We propose that adult human hepatocytes carry far more mRNA for the calcium-activated chloride channel TMEM16A, encoded by *ANO1* [1][2][3], than mouse hepatocytes, with rat liver similarly low. If so, mouse models of hepatocyte TMEM16A may misjudge the channel’s importance in human liver. In mice, deleting TMEM16A from hepatocytes slowed fatty liver disease [4] and protected the liver from injury after interrupted blood flow [5], and calcium-dependent chloride transport was missing or largely reduced in hepatocytes of mice lacking the channel [6]. Strong TMEM16A mRNA has been reported in primary human hepatocytes [7], and immunofluorescence of human liver placed the protein in hepatocytes, with more of it in patients with fatty liver disease [4]. In liver the channel had earlier been characterized in bile duct epithelium [8]. The amounts in human and rodent hepatocytes have not been compared.\n\nIn a developmental series that sequenced the organs of six mammals with one protocol [9], adult liver carried 27.1 reads per kilobase per million (RPKM) of *ANO1* in human, 45.4 in macaque, and 53.2 in rabbit, compared with 0.65 in mouse, 0.91 in rat, and 0.56 in opossum, a 42-fold gap between human and mouse (Fig. 1A). Human liver *ANO1* rose after birth, from 0.81 to 2.6 before birth and 2.2 in newborns to 21.7 in toddlers and 20.0 to 35.1 in adults, whereas mouse liver fell from 5.6 at embryonic day 10.5 to between 0.63 and 0.94 after birth (Fig. 1B). In GTEx [10], human liver carried 18.1 transcripts per million (TPM), 7.2 times the 2.49 TPM of mouse liver in Tabula Muris Senis [11]. Because units differ between studies, we also divided liver by heart *ANO1* within each study, adding a nine-tissue study [12] reprocessed by Expression Atlas [13], the rat BodyMap [14], and the Human Protein Atlas (HPA) [15]. Human and macaque livers carried 3.2 to 10 times their heart’s level across six measurements, and mouse and rat livers 0.08 to 0.37 times (Fig. 1C).\n\nIn single-cell data from three human studies [16][17][18], 11.4% to 67.1% of hepatocytes had at least one *ANO1* read, and hepatocytes had the highest detection of any liver cell type in each; HPA’s single-cell data rank hepatocytes first among all human cell types [15]. In Tabula Muris Senis [19], 8 of 4,091 mouse hepatocytes had *Ano1* reads, while 25.5% and 9.9% of hepatocytes in its two assays had reads for *Clcn2*, which encodes the chloride channel ClC-2, and 20.5% of 39 mouse stellate cells had *Ano1* reads (Fig. 1D). A rat BodyMap value of 335.5 FPKM that seemed to contradict the pattern reflects that table’s scale: its values sum to about 38.8 million FPKM per liver sample, and once each sample is rescaled to one million, rat liver has the lowest *ANO1* of 11 organs (Fig. 1E). HPA staining finds medium TMEM16A in human hepatocytes. Otherwise the evidence is mRNA. Mouse hepatocytes also carry working TMEM16A [4][6], and no one has tested whether the abundance gap changes what the channel does. Comparing TMEM16A protein and calcium-activated chloride current in matched human and mouse hepatocytes would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-part figure: adult liver ANO1 in six species of the developmental series, high in human, macaque, and rabbit and low in opossum, rat, and mouse; liver ANO1 across development, rising after birth in human and falling from the embryo in mouse; liver-to-heart ANO1 ratios across datasets, above one in primates, rabbit, and cow and below one in rodents and opossum; the share of hepatocytes with ANO1 and CLCN2 reads in four human and two mouse single-cell groups, with mouse stellate cells as a control; and rat ANO1 across 11 organs after rescaling, lowest in liver.",
+      "caption": "Human hepatocytes carry far more *ANO1* (TMEM16A) mRNA than mouse hepatocytes, and rat liver is similarly low. (A) Adult liver *ANO1* in the developmental series (human teenager to senior, 7 samples; macaque 12; rabbit 8; opossum 7; rat 8; mouse 4); bars, medians. (B) Median liver *ANO1* at each sampled stage against days after conception (exploratory); open circles mark the stage nearest birth. (C) Liver *ANO1* divided by heart *ANO1* of the same species and study, with marker shape giving the study. The dashed line marks equal levels. (D) Share of cells with one or more reads of *ANO1* or *CLCN2* among hepatocytes of each single-cell dataset (bars), of *ANO1* per donor with at least 20 hepatocytes (dots), and of *ANO1* among 39 mouse hepatic stellate cells (hatched), which shows that the mouse data can detect the transcript. (E) Rat BodyMap *ANO1* by organ, with each sample’s FPKM rescaled to one million; liver in green. TMS, Tabula Muris Senis; SS2, Smart-seq2; 10x, 10x Genomics droplet assay.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In one study that sequenced six species the same way, adult human liver carries 42 times more *ANO1* mRNA than mouse liver and 30 times more than rat liver.",
+      "body": "The developmental series of Cardoso-Moreira and colleagues sequenced liver and heart across development with one library protocol and one analysis [9]. Adult liver *ANO1* was 27.1 RPKM in human (7 samples, range 8.9 to 40.5), 45.4 in macaque (12 samples, 25.2 to 60.5), and 53.2 in rabbit (8 samples, 31.1 to 81.7), compared with 0.65 in mouse (4 samples, 0.53 to 1.00), 0.91 in rat (8 samples, 0.74 to 1.22), and 0.56 in opossum. Every mouse and rat sample fell below every human sample (Fig. 1A).\n\nHeart carried 1.6 to 8.4 RPKM of *ANO1* across the six species, with mouse (6.7) and rat (4.7) inside that range, so the split is specific to liver.",
+      "limitations": "RPKM values from different genomes are only roughly comparable, which is why the within-study ratios below are the main between-study test. Opossum liver is also low, so the low state is not unique to rodents.",
+      "data": "Cardoso-Moreira et al. 2019 developmental series (ArrayExpress E-MTAB-6814, 6813, 6798, 6811, 6782, 6833), authors’ RPKM tables",
+      "method": "Genes were matched by Ensembl one-to-one orthologs (release 75). Adult stages were human teenager to senior, macaque 3 to 22 years, mouse postnatal day 63, rat days 42 and 112, rabbit days 84 and 186, and opossum the two oldest stages. Medians are over samples, with no rescaling between species."
+    },
+    {
+      "heading": "The gap opens after birth, as human liver *ANO1* rises tenfold between birth and early childhood while mouse liver *ANO1* stays low.",
+      "body": "Human liver carried 0.81 to 2.6 RPKM of *ANO1* at every fetal stage, 2.2 in newborns, 6.4 in infancy, and 21.7 in toddlers, and stayed between 20.0 and 35.1 in adults. Mouse liver carried 5.6 at embryonic day 10.5, fell to 0.82 by day 17.5, and stayed between 0.63 and 0.94 after birth. Rat liver stayed between 0.50 and 1.45 after birth (Fig. 1B).\n\nFetal human liver thus resembles adult rodent liver, and the species difference arises from a rise in human liver after birth rather than a postnatal loss in rodents.",
+      "limitations": "Stage medians rest on 1 to 5 samples, and the human postnatal stages have one to three samples each. The timing is an exploratory observation from one study.",
+      "data": "Developmental series (ArrayExpress E-MTAB-6814, 6813, 6798, 6811)",
+      "method": "Median RPKM of all liver samples at each sampled stage, plotted against days after conception (gestation taken as 266 days in human, 165 in macaque, 22 in rat, and 19.5 in mouse; postnatal human stages at the middle of their age range)."
+    },
+    {
+      "heading": "Within each study, human and macaque livers carry 3.2 to 10 times their heart’s *ANO1*, and mouse and rat livers 0.08 to 0.37 times.",
+      "body": "A ratio between two organs of the same animals and study cancels differences in units, sequencing depth, and annotation. Human liver carried 3.2 times the heart level in the developmental series, 3.7 in the GTEx portal, 3.2 in the HPA processing of GTEx, and 3.3 in HPA’s own samples. Macaque liver carried 10.0 times in the developmental series and 8.7 in the nine-tissue study [12][13], where macaque liver held 61 TPM, compared with 0.9 in mouse (a 68-fold gap) and 0.6 in rat. Mouse and rat livers carried 0.097 and 0.19 times the heart level in the developmental series, 0.23 in Tabula Muris Senis (49 mice), 0.37 in the rat BodyMap, and 0.08 and 0.24 in the nine-tissue study (Fig. 1C). Cow and rabbit livers carried 7.5 and 11.5 times their heart’s level, like the primates. In an exploratory comparison with lung, human liver held 1.49 times the lung level in GTEx, and mouse and rat livers 0.011 to 0.074 times.\n\nAcross studies with comparable units, GTEx liver carried 18.1 TPM, compared with 2.49 in Tabula Muris Senis, a 7.2-fold gap and the smallest of the human-to-mouse comparisons.",
+      "limitations": "Human *ANO1* is not liver-enriched. Liver ranks 17th of 54 GTEx tissues, led by aorta at 113.7 TPM. Bulk liver includes stellate and bile duct cells that carry *ANO1*, and GTEx and Tabula Muris Senis were processed by different pipelines. The lung comparison is exploratory.",
+      "data": "Merkin et al. 2012 (GEO GSE41637) via Expression Atlas E-MTAB-2798, 2799, 2800, 2801; Tabula Muris Senis bulk (GEO GSE132040); rat BodyMap (GEO GSE53960); HPA release 26 tissue RNA; GTEx v8 portal medians; developmental series",
+      "method": "Expression Atlas values are the middle of the five quantiles reported for each animal group, with the median taken over strains. Tabula Muris Senis used mice aged 3 months or more, with counts per million for ratios and TPM from median mm10 refGene transcript lengths for the GTEx comparison. The rat BodyMap used FPKM rescaled to one million per sample at 6, 21, and 104 weeks, and HPA normalized TPM. Human heart is the left ventricle in the GTEx portal and heart muscle in HPA."
+    },
+    {
+      "heading": "In three human single-cell studies, 11.4% to 67.1% of hepatocytes carry *ANO1* reads, compared with 8 of 4,091 mouse hepatocytes, which readily show *Clcn2*.",
+      "body": "Hepatocytes with one or more *ANO1* reads were 33.5% of 1,551 in Tabula Sapiens [16], 11.4% of 19,811 whole cells and 65.3% of 30,576 nuclei in Andrews et al. [17], and 67.1% of 10,991 nuclei in Guilliams et al. [18]. In each of the three human datasets, a hepatocyte group had the highest *ANO1* detection of any liver cell type with at least 100 cells, and HPA’s single-cell data give hepatocytes 423.5 normalized counts per million, the highest of any human cell type. In Tabula Muris Senis [19], 0.69% of 1,162 Smart-seq2 hepatocytes and 0 of 2,929 droplet hepatocytes had *Ano1* reads, and no mouse exceeded 4.8%. In the Smart-seq2 and droplet assays, 25.5% and 9.9% of hepatocytes had *Clcn2* reads, and 20.5% of 39 droplet stellate cells had *Ano1* reads (Fig. 1D).\n\nThe two species also differ for *CLCN2*. At most 1.5% of human hepatocytes carried its reads, so the chloride-channel transcripts of human and mouse hepatocytes appear reversed.",
+      "limitations": "Whole-cell droplet data from one human study gave 11.4%, and donors across the four human groups ranged from 6.0% to 81.4%. Tabula Sapiens contributes 2 liver donors. Counts were not corrected for ambient RNA, which is heavy in some of these data. Almost every nonhepatocyte cell in the whole-cell data of Andrews et al. and Tabula Sapiens carried albumin reads, and some carried *ANO1* reads. In the nucleus data, immune, endothelial, and other nonhepatocyte nuclei also had *ANO1* reads, so part of the detection in hepatocytes, and more of it in nuclei, may come from ambient RNA. Detecting one read says little about how much protein a cell makes, and the reversal of *CLCN2* is exploratory.",
+      "data": "CELLxGENE Census 2023-12-15 source files: Tabula Sapiens (53d208b0), Andrews et al. 2022 (ddb22b3d), Guilliams et al. 2022 (e84f2780), Tabula Muris Senis liver Smart-seq2 (4546e757) and droplet (6202a243); HPA release 26 single-cell types",
+      "method": "Raw counts of cells from donors without disease (Tabula Sapiens liver cells only), grouped by the authors’ cell-type label, assay, and suspension type; share of cells with at least one count, and per donor for donors with at least 20 hepatocytes [20]."
+    },
+    {
+      "heading": "Rat liver is also low once the rat BodyMap’s FPKM values are rescaled to a common total.",
+      "body": "The rat BodyMap [14] reports a median of 335.5 FPKM of *ANO1* in liver (24 samples), far above the human value in any dataset. Its FPKM tables, however, sum to about 38.8 million per liver sample, whereas TPM values sum to one million, so the raw values cannot be compared with TPM. Rescaled to one million per sample, rat liver carried 8.83, the lowest of 11 organs, against 119.5 in lung (Fig. 1E). The developmental series gives 0.91 RPKM for adult rat liver, 30 times below human, and the nine-tissue study 0.6 TPM.",
+      "limitations": "No rat single-cell liver data were examined, so the rat result rests on bulk liver. FPKM totals vary between organs, and rescaling assumes that each sample’s total reflects depth rather than biology. On that scale rat liver (8.83) lies between GTEx human liver (18.1 TPM) and Tabula Muris Senis mouse liver (2.49 TPM), so in this table the rat result rests on the comparison with other rat organs.",
+      "data": "Rat BodyMap (GEO GSE53960); developmental series (E-MTAB-6811); Merkin et al. 2012 via Expression Atlas (E-MTAB-2800)",
+      "method": "Per-sample FPKM of 11 organs of rats aged 6, 21, and 104 weeks, divided by the sample’s FPKM total and multiplied by one million; medians per organ. The BodyMap lists *ANO1* under its older symbol, *Tmem16a*."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Mouse hepatocytes carry working TMEM16A despite little mRNA, so what the abundance gap does is unknown",
+      "body": "In freshly isolated mouse hepatocytes, TMEM16A was reported to be as abundant as ClC-2 and about 38-fold above CFTR, with calcium-activated chloride currents reduced by a TMEM16A inhibitor and by knockdown [4]. Calcium-dependent chloride transport was missing or largely reduced in hepatocytes of knockout mice [6], and hepatocyte-specific deletion changed fatty liver and injury outcomes [4][5]. If the scarce mouse channel already does its job, more of it in human hepatocytes may change little, or it may matter more. Neither possibility has been tested."
+    },
+    {
+      "heading": "The evidence is mRNA, and TMEM16A protein has not been quantified side by side in human and mouse hepatocytes",
+      "body": "HPA staining finds medium TMEM16A in human hepatocytes and none in bile duct cells, and a study of stem cell-derived liver cells reported strong TMEM16A mRNA in primary human hepatocytes [7]. Immunofluorescence with one antibody placed TMEM16A in hepatocytes of both mouse and human liver [4], but no study has quantified the protein side by side in the two species, with a validated antibody or by mass spectrometry. Protein could be more similar between the species than mRNA, as the mouse functional data suggest."
+    },
+    {
+      "heading": "The low state is shared by opossum and is not seen in rabbit or cow, so its evolutionary history is unclear",
+      "body": "Opossum liver carries as little *ANO1* as mouse and rat liver, while rabbit, cow, and macaque livers carry primate-like levels. These species cannot show whether rodents lost hepatic *ANO1*, other lineages gained it, or both. The result also says nothing about rodents outside mouse and rat."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Compare species with one protocol",
+        "plan": "Reanalyze human and mouse livers profiled with the same single-nucleus protocol, as in Guilliams et al. [18], counting the share of hepatocytes with *ANO1* and *CLCN2* reads and their levels per donor and per mouse.",
+        "outcomes": "A human-to-mouse ratio of ten or more in hepatocyte detection, with *CLCN2* following the opposite pattern, would confirm the gap without cross-study comparisons. A ratio of a few fold would narrow the claim, and similar detection would point to differences between the original datasets."
+      },
+      {
+        "title": "Measure protein and current",
+        "plan": "In primary human and mouse hepatocytes, quantify TMEM16A by targeted mass spectrometry and by an antibody validated on knockout tissue, and record calcium-activated chloride currents with and without a TMEM16A inhibitor.",
+        "outcomes": "Several-fold more protein and inhibitor-sensitive current in human cells would show that the gap extends to function. Similar protein with different mRNA would point to translational control, and similar currents would mean the abundance gap has little functional effect."
+      },
+      {
+        "title": "Test function in a shared host",
+        "plan": "In mice whose livers are repopulated with human hepatocytes, compare human and mouse hepatocytes in the same animal under a fatty-liver diet or after interrupted blood flow, with and without TMEM16A inhibition.",
+        "outcomes": "A larger effect of inhibition on human than on mouse hepatocytes would show that mouse models understate the channel’s role. Equal effects would mean the scarce mouse channel is representative, and a smaller human effect would point to compensation by other channels."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Do human and mouse hepatocytes rely on different chloride channels?",
+      "a": "The mRNA suggests so. Mouse hepatocytes carry *Clcn2* reads far more often than *Ano1* reads, and mouse liver held 33.8 TPM of *Clcn2* in Tabula Muris Senis, whereas human hepatocytes carry *ANO1* far more often than *CLCN2* and human liver held 1.26 TPM of *CLCN2* in GTEx. If protein levels follow the mRNA, chloride handling in the two species’ hepatocytes would rest on different channels, and results from mouse knockouts of either gene would need checking in human cells."
+    },
+    {
+      "q": "Do models made from stem cells or fetal liver resemble rodent liver here?",
+      "a": "Human liver *ANO1* stays low before birth and rises between infancy and early childhood, so hepatocytes that keep fetal features, as cells derived from stem cells often do, may carry little TMEM16A. One study found less TMEM16A mRNA in stem cell-derived hepatocytes than in adult primary hepatocytes [7]. Measuring *ANO1* in such models against fetal and adult hepatocytes would show how far they share the rodent pattern."
+    }
+  ],
+  "prior_art": "Strong TMEM16A mRNA in primary human hepatocytes was reported in a study of stem cell-derived liver cells [7]. A study of fatty liver disease placed TMEM16A in hepatocytes of human and mouse liver by immunofluorescence, with more in patients [4], and mouse hepatocyte TMEM16A has been studied functionally, in chloride transport [6], fatty liver disease [4], and liver injury [5]. In liver, the channel had been characterized in bile duct epithelium [8]. The values used here are public in the developmental series, GTEx, Tabula Muris Senis, HPA, and the rat BodyMap, but the species contrast has not been reported. We add the human-versus-mouse-and-rat contrast in hepatocyte *ANO1* mRNA across bulk and single-cell datasets, its postnatal origin in human liver, and the explanation of an apparent rat contradiction as a units artifact.",
+  "data": [
+    {
+      "name": "Cardoso-Moreira et al. 2019 developmental series (ArrayExpress)",
+      "detail": "Authors’ RPKM tables for liver and heart across development in human, macaque, mouse, rat, rabbit, and opossum (E-MTAB-6814, 6813, 6798, 6811, 6782, 6833).",
+      "links": [
+        {
+          "label": "ebi.ac.uk/biostudies (E-MTAB-6814)",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6814"
+        }
+      ]
+    },
+    {
+      "name": "Merkin et al. 2012 via Expression Atlas",
+      "detail": "Tissue TPM for cow, rhesus macaque, rat, and mouse (GEO GSE41637), reprocessed as E-MTAB-2798, 2799, 2800, and 2801.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/gxa (E-MTAB-2799)",
+          "url": "https://www.ebi.ac.uk/gxa/experiments/E-MTAB-2799"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Muris Senis bulk RNA-seq (GEO GSE132040)",
+      "detail": "Gene counts for liver, heart, and lung of mice aged 3 months or more, with UCSC mm10 refGene transcript lengths for TPM.",
+      "links": [
+        {
+          "label": "GSE132040",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"
+        }
+      ]
+    },
+    {
+      "name": "Rat BodyMap (GEO GSE53960)",
+      "detail": "Per-sample FPKM for 11 organs of adult rats.",
+      "links": [
+        {
+          "label": "GSE53960",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53960"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 portal and Human Protein Atlas release 26",
+      "detail": "GTEx median gene TPM per tissue; HPA tissue RNA from its own samples and from its processing of GTEx, single-cell type values, and normal tissue staining for TMEM16A.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        },
+        {
+          "label": "v26.proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/"
+        }
+      ]
+    },
+    {
+      "name": "CELLxGENE Census 2023-12-15 source files",
+      "detail": "Liver single-cell data of Tabula Sapiens (53d208b0), Andrews et al. 2022 (ddb22b3d), Guilliams et al. 2022 (e84f2780), and Tabula Muris Senis Smart-seq2 (4546e757) and droplet (6202a243).",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Caputo et al. 2008, Science. “TMEM16A, a membrane protein associated with calcium-dependent chloride channel activity.”",
+      "url": "https://doi.org/10.1126/science.1163518"
+    },
+    {
+      "n": 2,
+      "text": "Yang et al. 2008, Nature. “TMEM16A confers receptor-activated calcium-dependent chloride conductance.”",
+      "url": "https://doi.org/10.1038/nature07313"
+    },
+    {
+      "n": 3,
+      "text": "Schroeder et al. 2008, Cell. “Expression cloning of TMEM16A as a calcium-activated chloride channel subunit.”",
+      "url": "https://doi.org/10.1016/j.cell.2008.09.003"
+    },
+    {
+      "n": 4,
+      "text": "Guo et al. 2020, Advanced Science. “Hepatocyte TMEM16A deletion retards NAFLD progression by ameliorating hepatic glucose metabolic disorder.”",
+      "url": "https://doi.org/10.1002/advs.201903657"
+    },
+    {
+      "n": 5,
+      "text": "Guo et al. 2022, Cell Death & Disease. “Hepatocyte-specific TMEM16A deficiency alleviates hepatic ischemia/reperfusion injury via suppressing GPX4-mediated ferroptosis.”",
+      "url": "https://doi.org/10.1038/s41419-022-05518-w"
+    },
+    {
+      "n": 6,
+      "text": "Ousingsawat et al. 2009, Journal of Biological Chemistry. “Loss of TMEM16A causes a defect in epithelial Ca²⁺-dependent chloride transport.”",
+      "url": "https://doi.org/10.1074/jbc.M109.012120"
+    },
+    {
+      "n": 7,
+      "text": "Florentino et al. 2022, Hepatology Communications. “Transmembrane channel activity in human hepatocytes and cholangiocytes derived from induced pluripotent stem cells.”",
+      "url": "https://doi.org/10.1002/hep4.1920"
+    },
+    {
+      "n": 8,
+      "text": "Dutta et al. 2011, Journal of Biological Chemistry. “Identification and functional characterization of TMEM16A, a Ca²⁺-activated Cl⁻ channel activated by extracellular nucleotides, in biliary epithelium.”",
+      "url": "https://doi.org/10.1074/jbc.M110.164970"
+    },
+    {
+      "n": 9,
+      "text": "Cardoso-Moreira et al. 2019, Nature. “Gene expression across mammalian organ development.”",
+      "url": "https://doi.org/10.1038/s41586-019-1338-5"
+    },
+    {
+      "n": 10,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 11,
+      "text": "Schaum et al. 2020, Nature. “Ageing hallmarks exhibit organ-specific temporal signatures.”",
+      "url": "https://doi.org/10.1038/s41586-020-2499-y"
+    },
+    {
+      "n": 12,
+      "text": "Merkin et al. 2012, Science. “Evolutionary dynamics of gene and isoform regulation in mammalian tissues.”",
+      "url": "https://doi.org/10.1126/science.1228186"
+    },
+    {
+      "n": 13,
+      "text": "Papatheodorou et al. 2020, Nucleic Acids Research. “Expression Atlas update: from tissues to single cells.”",
+      "url": "https://doi.org/10.1093/nar/gkz947"
+    },
+    {
+      "n": 14,
+      "text": "Yu et al. 2014, Nature Communications. “A rat RNA-Seq transcriptomic BodyMap across 11 organs and 4 developmental stages.”",
+      "url": "https://doi.org/10.1038/ncomms4230"
+    },
+    {
+      "n": 15,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.”",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 16,
+      "text": "Tabula Sapiens Consortium 2022, Science. “The Tabula Sapiens: a multiple-organ, single-cell transcriptomic atlas of humans.”",
+      "url": "https://doi.org/10.1126/science.abl4896"
+    },
+    {
+      "n": 17,
+      "text": "Andrews et al. 2022, Hepatology Communications. “Single-cell, single-nucleus, and spatial RNA sequencing of the human liver identifies cholangiocyte and mesenchymal heterogeneity.”",
+      "url": "https://doi.org/10.1002/hep4.1854"
+    },
+    {
+      "n": 18,
+      "text": "Guilliams et al. 2022, Cell. “Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.12.018"
+    },
+    {
+      "n": 19,
+      "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”",
+      "url": "https://doi.org/10.1038/s41586-020-2496-1"
+    },
+    {
+      "n": 20,
+      "text": "CZI Cell Science Program et al. 2025, Nucleic Acids Research. “CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data.”",
+      "url": "https://doi.org/10.1093/nar/gkae1142"
+    }
+  ],
+  "sketch": "sketches/ano1-human-liver.svg"
+}

@@ -1,0 +1,265 @@
+{
+  "slug": "folr1-mouse-alveoli",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug safety",
+  "topics": [
+    "Species differences",
+    "Lung toxicity",
+    "Folate receptor"
+  ],
+  "title": "Mouse alveolar cells may lack the FOLR1 of human ones, so rodent kidney binding cannot vouch for lung safety",
+  "short": "FOLR1 missing from mouse alveoli",
+  "card": "Human alveolar cells carry RNA for the cancer drug target FOLR1, but mouse alveolar cells carry almost none. Rodent kidney binding may therefore say little about the lung safety of FOLR1-directed drugs.",
+  "significance": "Mouse air-sac (alveolar) cells may lack the folate receptor FOLR1 that human ones carry, so a FOLR1-directed drug that binds only the kidney in rodents could still bind human lung. FOLR1 is the target of the ovarian cancer drug mirvetuximab soravtansine and of conjugates, T-cell engagers, engineered T cells, and radioligands in development, and lung inflammation has followed several of them. In public data, both types of human alveolar cell carry the gene, while five mouse datasets show almost none and whole rodent lung has a few thousandths of the level in rodent kidney. This would matter because the gap lies in the organ where these drugs have caused inflammation. Rodent studies, even in mice carrying the human gene under mouse control, could therefore look reassuring whatever the human risk.",
+  "summary": "We propose that mouse alveolar cells, which line the air sacs of the lung, carry almost no *Folr1* RNA, whereas human alveolar type 1 (AT1) and type 2 (AT2) cells carry *FOLR1*. Binding to rodent kidney, where the receptor is abundant, therefore cannot vouch for the lung safety of FOLR1-directed drugs. FOLR1 (folate receptor alpha) is the target of the antibody-drug conjugate mirvetuximab soravtansine, approved for ovarian cancer, and of further conjugates, T-cell engagers, engineered (CAR) T cells, and radioligands. Lung inflammation is a recurring side effect. Pneumonitis occurred in 10% of the primary safety population in the European assessment of mirvetuximab [1], and a near-fatal case of interstitial lung disease has been described [2]. Interstitial lung disease or pneumonitis affected 5 of 15 patients with lung cancer given farletuzumab ecteribulin [3], and a FOLR1 T-cell bispecific antibody caused severe on-target lung toxicity in cynomolgus monkeys [4]. In 2005, Parker et al. measured folate receptor by radioligand binding and found high levels in normal human lung but negligible levels in the lungs of the other species tested, and they judged the difference not to be of clinical concern [5].\n\nSingle-cell data trace that difference to the alveolar cells. In the human lung study of Adams et al. [6], 65.1% of 502 AT1 cells and 52.3% of 2,655 AT2 cells from control lungs carried *FOLR1* reads, and AT1 cells had more *FOLR1* than AT2 cells in 23 of 24 donors with or without lung disease (Fig. 1D). Donors from 10 other human datasets in CELLxGENE [7], fetal to adult and each counted once, showed the same order in 76 of 78 (Fig. 1E). In mice, by contrast, alveolar cells were essentially negative in five datasets [8][9][10][11][12]. In the uninjured adult mice of one series [9], 312 AT1 and 565 AT2 cells held no *Folr1* counts at all, where about 1,357 and 1,145 would be expected at human levels. The alveolar cells of the other four datasets gave at most 0.91 counts per million (CPM; Fig. 1C).\n\nWhole organs agree. Median *Folr1* in mouse lung was 0.94 CPM, compared with 304.0 in kidney [13], and in rat lung 21.1 compared with 4,759.6 fragments per kilobase per million reads (FPKM) [14]. Lung and kidney values did not overlap in either species. Human lung (102.8 transcripts per million, TPM), by contrast, exceeded kidney cortex (49.4) [15] (Fig. 1A). Among 2,760 genes that have a single mouse counterpart and are expressed at least as highly in human lung as in kidney, *FOLR1* had the most kidney-biased pattern in mouse (Fig. 1B).\n\nTwo kinds of preclinical tool would inherit this gap. Mice whose own *Folr1* promoter drives human *FOLR1* were built to test off-tumor binding of a FOLR1 radioligand [16], and a CAR T program chose binders that also recognize mouse FOLR1 to anticipate off-tumor effects in mice [17]. In both, the kidney would show binding and the lung would be expected to show little or none whatever the human risk. Testing in human lung tissue, such as the lung-chip of Kerns et al. [4], or staining human and rodent alveoli side by side would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: FOLR1 RNA in lung relative to kidney in mouse, rat, and human samples; lung-to-kidney ratios of all expressed orthologs in human and mouse with FOLR1 marked; Folr1 in mouse alveolar type 1 and type 2 cells of five dataset groups against human levels; per-donor FOLR1 in human type 2 and type 1 cells by disease; per-donor-group FOLR1 in type 1 against type 2 cells in other human datasets; and the share of mouse lung cells with Folr1 reads by cell type.",
+      "caption": "Human alveolar cells carry *FOLR1* RNA, mouse alveolar cells almost none, and rodent lung far less than rodent kidney. (A) *FOLR1* in each lung and kidney sample relative to the median kidney of the same species (55 mouse lungs and 55 kidneys, counts per million; 32 rat lungs and 32 kidneys, FPKM; 578 human lungs and 85 kidney cortex samples, TPM); bars are medians, zero values sit on the lowest tick. (B) Lung-to-kidney ratio in human (Human Protein Atlas consensus) against mouse for 7,399 one-to-one orthologs expressed in both species; dashed lines mark equal human lung and kidney and a mouse ratio of 1/50, and ratios beyond the plotted range sit at its edges. (C) Pooled mouse *Folr1* in AT1 and AT2 cells: uninjured adult and influenza-infected mice of the post-flu series, adult and younger lungs of the LungMAP development series, and mouse embryos; vertical lines show human control AT1 and AT2 values, and zero values sit on the lowest tick. (D) Per-donor *FOLR1* in AT2 and AT1 cells (donors with at least 10 cells of each type: 8 control, 11 COPD, and 5 IPF); zero values sit on the lowest tick. (E) The same in 78 donors of 10 other human datasets (normal lung, fetal to adult; cells or nuclei; one group per donor, integrated atlases left out); zero values sit on the lowest tick. (F) Mouse lung cells with at least one *Folr1* read in Tabula Muris, for AT2, endothelial, stromal, and mesothelial cells by assay, in groups of at least 10 cells (24 to 2,534 cells per group; the 2 mesothelial cells profiled by Smart-seq2 are not shown).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Human AT1 and AT2 cells both carry *FOLR1* RNA, AT1 more than AT2, in 23 of 24 donors of one study and 76 of 78 donors of others.",
+      "body": "The study of Adams et al. [6] covers control lungs and lungs with chronic obstructive pulmonary disease (COPD) or idiopathic pulmonary fibrosis (IPF). From control lungs, 327 of 502 AT1 cells and 1,389 of 2,655 AT2 cells carried *FOLR1* reads, at 462.6 and 152.9 CPM. Per donor, AT1 exceeded AT2 in 23 of 24 donors with at least 10 cells of each type (7 of 8 control, 11 of 11 COPD, and 5 of 5 IPF), with medians of 407.5 and 120.1 CPM, and in all 12 donors with at least 20 cells of each (Fig. 1D). In 10 other datasets served by CELLxGENE [7], AT1 exceeded AT2 in 76 of 78 donors from normal lung, fetal to adult, with medians of 714.7 and 273.3 CPM (Fig. 1E).",
+      "limitations": "The data are RNA only. Cell labels are the authors’, and they agree with marker genes (*AGER* higher in AT1 and *SFTPC* higher in AT2 in all 24 donors). Values from single nuclei are lower than from whole cells, although the order is the same, and 2 of the 78 donors, both profiled as nuclei, go the other way.",
+      "data": "GEO GSE136831 raw counts with the authors’ cell identities; CELLxGENE Census release 2025-11-08, alveolar type 1 and type 2 cells from normal lung tissue (organoids excluded).",
+      "method": "Pseudobulk CPM: summed raw *FOLR1* counts over the summed library sizes of a donor’s cells of one type. Streamed GSE136831 totals equal the authors’ UMI counts in all 312,928 cells. Census groups are dataset, donor, assay, and suspension type with at least 10 cells of each type and passing marker checks. Each donor counts once. Two integrated atlases that pool donors of other studies were left out. One is the integrated Human Lung Cell Atlas, whose groups include 10 GSE136831 donors and 12 donors of another dataset here. A donor profiled with more than one assay or suspension type keeps the group with the most alveolar cells."
+    },
+    {
+      "heading": "Mouse alveolar cells carry almost no *Folr1* RNA in five datasets, with zero counts in uninjured adult mice where over a thousand were expected.",
+      "body": "In Tabula Muris [8], none of 94 Smart-seq2 and none of 89 10x AT2 cells had a *Folr1* read, although 8 of 24 mesothelial cells from the same lungs did (Fig. 1F). In the post-flu series of Niethamer et al. [9], 312 AT1 and 565 AT2 cells from uninjured adult mice held no *Folr1* counts in 2.93 and 7.49 million UMIs, where the human control levels would give about 1,357 and 1,145 counts. After influenza, 2,013 AT1 and 5,951 AT2 cells from 23 mice held 2 and 5 counts. The LungMAP series [10] gave 0.52 and 0.31 CPM in adult AT1 and AT2 cells and 0.38 and 0.15 CPM before adulthood, and mouse embryos [11] gave 0.41 and 0.59 CPM (Fig. 1C). Tabula Muris Senis [12] includes the 3-month Tabula Muris data. In its mice aged 18 months or more, AT2 cells held 1 count in 64 cells by 10x and none in 71 cells by Smart-seq2.",
+      "limitations": "Marker genes behave as expected (*Ager* high in AT1 and *Sftpc* in AT2), and *Folr1* is detected in mouse mesothelium, so the assays can detect it. Scarce RNA, however, does not exclude a stable protein. The uninjured post-flu group has two mice and the LungMAP series one pooled sample per stage.",
+      "data": "Tabula Muris lung counts (figshare); CELLxGENE Census release 2025-11-08: Mouse Post-Flu Time Series, LungMAP mouse lung development, mouse embryo time-lapse, and Tabula Muris Senis lung.",
+      "method": "Pooled CPM per dataset, condition, age group (adult from 6 weeks), and cell type, from raw counts. The expected count is the human control CPM of the same cell type times the group’s total UMIs."
+    },
+    {
+      "heading": "Rodent lung holds a few thousandths of rodent kidney *Folr1*, whereas human lung matches or exceeds kidney, the most extreme such split among 2,760 genes.",
+      "body": "In Tabula Muris Senis bulk RNA of Schaum et al. [13], median *Folr1* was 0.94 CPM in 55 mouse lungs, compared with 304.0 in 55 kidneys, with no overlap (highest lung 2.85, lowest kidney 135.9). Rat BodyMap [14] gave 21.1 and 4,759.6 FPKM in 32 samples of each, again without overlap. In human GTEx [15], lung (102.8 TPM, 578 samples) exceeded kidney cortex (49.4, 85 samples), as in the Human Protein Atlas consensus [18] (182.4 against 142.6 nTPM) (Fig. 1A). Among 2,760 one-to-one orthologs expressed in both species with human lung at or above kidney, *FOLR1* had the lowest mouse lung-to-kidney ratio, and only 3 genes (*FOLR1*, *SOSTDC1*, and *ALPL*) fell at 1/50 or below (Fig. 1B).",
+      "limitations": "Bulk organs mix cell types, and the resources differ in units and pipelines, so each comparison is within a species. Mouse CPM uses gene counts only. With every HTSeq row counted in the library size, the medians are 0.34 and 162.3 CPM.",
+      "data": "GEO GSE132040 (Tabula Muris Senis bulk), GEO GSE53960 (Rat BodyMap), GTEx v8 gene TPM, Human Protein Atlas consensus tissue RNA (file of November 10, 2026), and MGI homology classes (December 21, 2026).",
+      "method": "Medians over every lung and kidney sample. Background: one-to-one orthologs expressed in lung or kidney in both species (at least 10 nTPM in human and a median of at least 10 CPM in mouse), ranked by mouse lung-to-kidney ratio among those with human lung at or above kidney."
+    },
+    {
+      "heading": "Preclinical models built on mouse *Folr1* control or rodent cross-reactivity would inherit the lung gap, and FOLR1 programs already use both.",
+      "body": "Dewulf et al. made mice in which human *FOLR1* cDNA is inserted in exon 4 of the mouse gene, driven by the endogenous mouse promoter, and used them to assess off-tumor binding and radiotoxicity of a FOLR1 radioligand [16]. Their staining results list kidney tubules, choroid plexus, ovary, spleen, and acinar cells, but not lung. If the mouse promoter is silent in alveolar cells, as the data above suggest, these mice would express the human receptor in kidney and not in alveoli. A fully human FOLR1 CAR T program chose binders that cross-react with mouse FOLR1 “to be able to anticipate potential off-tumor reactivity in mouse studies” [17].",
+      "limitations": "Lung staining of the knock-in mice was not reported in the main text, so their lung pattern is a prediction. We have not shown that any rodent study of a FOLR1 drug missed a lung effect that later appeared in patients.",
+      "data": "Published papers.",
+      "method": "Reading of the cited papers; no new analysis."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Alveolar FOLR1 lies on the apical surface, which blood-borne drugs may rarely reach, and Parker et al. judged the species gap clinically unimportant",
+      "body": "In human lung, FOLR1 protein lines the air side of alveolar and bronchial cells [2][19], and Parker et al. noted that folate conjugates do not accumulate in patients’ lungs [5]. A folate receptor PET tracer even treats normal human lung as low background [20]. If drugs reach only receptors exposed to blood, a lung-rich human pattern may matter little. Against this, Kerns et al. traced the lung toxicity of a FOLR1 T-cell bispecific antibody in monkeys to the receptor on alveolar cells [4], so at least one agent reaches it. Pneumonitis and interstitial lung disease also occur with FOLR1-directed conjugates [1][2][3], although their mechanism is not clearly understood [3]."
+    },
+    {
+      "heading": "The data are RNA only, and in humans FOLR1 protein appears lower in lung than in kidney even though lung RNA is as high",
+      "body": "Immunostaining by O’Shannessy et al. scored normal lung 2+ and kidney 3+ [19], whereas GTEx RNA places lung above kidney. Rodent alveolar protein was not measured here, and Parker’s radioligand assay, which measured functional receptor, agrees with the RNA at the tissue level only [5]. The claim therefore concerns where the gene is transcribed. Mouse and rat alveoli have yet to be stained for the protein with antibodies that recognize the rodent receptor."
+    },
+    {
+      "heading": "Some FOLR1 antibodies, mirvetuximab among them, bind only primate FOLR1, so rodent kidney binding is not the safety evidence for those drugs",
+      "body": "Mirvetuximab and its parent antibody cross-react only with rhesus and cynomolgus monkey FOLR1 among toxicology species [1], so rodents could not test their on-target effects. The rodent gap matters for cross-reactive agents, folate conjugates, CAR T cells with mouse-reactive binders, and humanized mice. Monkeys are imperfect as well, since monkey pneumocytes stain more weakly than human ones while kidney stains alike [1]. Human lung tissue models may be the closer test bed."
+    },
+    {
+      "heading": "Data on adult uninjured mouse alveoli come from few animals, and other rodent strains and species were not examined",
+      "body": "The uninjured post-flu group has two mice, and the adult LungMAP group one pooled sample. Beyond the 3-month mice of Tabula Muris, Tabula Muris Senis adds 9 and 8 mice with few alveolar cells each. The bulk data add 55 mouse and 32 rat lungs, all low, which argues against a sampling accident. Other rodents used in toxicology, such as hamsters and guinea pigs, and wild-derived mouse strains were not examined, so the claim is limited to laboratory mice and rats."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Stain alveolar FOLR1 across species",
+        "plan": "Stain matched lung and kidney sections of mouse, rat, cynomolgus monkey, human, and the human *FOLR1* knock-in mouse with antibodies validated on knockout tissue, alongside in situ hybridization for *FOLR1* and AT1 and AT2 markers, and measure folate binding in lung and kidney membranes of each species.",
+        "outcomes": "Human alveolar staining with little or none in rodent and knock-in lungs, and similar kidney staining, would extend the hypothesis to protein. Rodent alveolar protein despite scarce RNA would weaken it, and intermediate monkey staining would place primates between the two."
+      },
+      {
+        "title": "Compare a cross-reactive agent on mouse and human lung tissue",
+        "plan": "Expose human precision-cut lung slices or a lung-chip and the matching mouse tissue to a FOLR1-directed agent that binds both species, such as a cross-reactive CAR T cell or T-cell engager, and measure binding, killing of AT1 and AT2 cells, and cytokine release, with kidney tubule cells as a reference.",
+        "outcomes": "Alveolar damage in human but not mouse tissue would show that rodent studies miss the lung effect. Comparable effects in both, or none in either, would argue that alveolar FOLR1 does not drive lung toxicity."
+      },
+      {
+        "title": "Check preclinical records against clinical lung events",
+        "plan": "Collect rodent and primate toxicology summaries and clinical rates of pneumonitis for FOLR1-directed drugs from regulatory assessments and publications, noting which agents bind rodent FOLR1.",
+        "outcomes": "Lung events in patients that rodent studies of cross-reactive agents did not flag would support the hypothesis in practice. Rodent studies that did flag lung findings would narrow its reach."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does lung disease change the human pattern?",
+      "a": "In the study of Adams et al. [6], AT1 cells exceeded AT2 cells in all 11 donors with COPD and all 5 with IPF that had at least 10 cells of each type, and pooled AT1 cells held 494.1 CPM in COPD and 371.3 in IPF, compared with 462.6 in controls. In mice, alveolar cells stayed nearly free of *Folr1* after influenza, with 2 and 5 counts in 2,013 AT1 and 5,951 AT2 cells, so influenza injury did not induce it."
+    },
+    {
+      "q": "Where do monkeys fall?",
+      "a": "The European assessment of mirvetuximab reports similar kidney staining in monkeys and humans but weaker pneumocyte and absent bronchial staining in monkeys [1], while a FOLR1 T-cell bispecific antibody still caused lung toxicity in cynomolgus monkeys [4]. Monkeys thus appear to fall between rodents and humans and may understate human lung exposure less than rodents do."
+    }
+  ],
+  "prior_art": "In 2005, Parker et al. used radioligand binding to find high folate receptor levels in normal human lung and negligible levels in the lungs of other species, and they judged the difference not of clinical concern because folate conjugates do not accumulate in lung [5]. Human alveolar and bronchial FOLR1 protein [19], *FOLR1* RNA in human AT1 and AT2 cells in a single-cell survey of CAR T targets [21], weaker pneumocyte staining in monkeys than in humans [1], and lung toxicity of a FOLR1 T-cell bispecific antibody in monkeys and on a human lung-chip [4] were also known. We add the cell-resolved absence in mouse alveolar cells across five datasets, the AT1 over AT2 order across human donors, the rodent lung-to-kidney contrast measured against all orthologs, and the consequence that rodent kidney binding, including in knock-in mice driven by the mouse promoter, cannot vouch for the lung.",
+  "data": [
+    {
+      "name": "GEO GSE136831 (Adams et al. 2020)",
+      "detail": "Raw UMI counts of 312,928 cells from control, COPD, and IPF lungs with the authors’ cell identities.",
+      "links": [
+        {
+          "label": "GSE136831",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136831"
+        }
+      ]
+    },
+    {
+      "name": "CELLxGENE Census",
+      "detail": "Release 2025-11-08: alveolar type 1 and type 2 cells of human and mouse (primary data), including the Mouse Post-Flu Time Series, the LungMAP mouse lung development series, a mouse embryo time-lapse, and Tabula Muris Senis.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Muris (2018)",
+      "detail": "Lung Smart-seq2 and 10x counts with cell annotations.",
+      "links": [
+        {
+          "label": "tabula-muris.ds.czbiohub.org",
+          "url": "https://tabula-muris.ds.czbiohub.org/"
+        }
+      ]
+    },
+    {
+      "name": "Bulk organ RNA",
+      "detail": "Tabula Muris Senis bulk counts (GEO GSE132040), Rat BodyMap FPKM (GEO GSE53960), GTEx v8 gene TPM, and Human Protein Atlas consensus tissue RNA, with MGI mouse-human homology classes.",
+      "links": [
+        {
+          "label": "GSE132040",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"
+        },
+        {
+          "label": "GSE53960",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53960"
+        },
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/"
+        },
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "European Medicines Agency 2024. Elahere (mirvetuximab soravtansine) European public assessment report, EMA/473768/2024.",
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/elahere-epar-public-assessment-report_en.pdf"
+    },
+    {
+      "n": 2,
+      "text": "Clark et al. 2024, Gynecologic Oncology Reports. “Near fatal case of mirvetuximab soravtansine-gynx induced interstitial lung disease and a review of the primary literature.”",
+      "url": "https://doi.org/10.1016/j.gore.2024.101486"
+    },
+    {
+      "n": 3,
+      "text": "Yoshida et al. 2026, JTO Clinical and Research Reports. “Safety and antitumor activity of farletuzumab ecteribulin in patients with NSCLC: phase I expansion results.”",
+      "url": "https://doi.org/10.1016/j.jtocrr.2026.100962"
+    },
+    {
+      "n": 4,
+      "text": "Kerns et al. 2021, eLife. “Human immunocompetent Organ-on-Chip platforms allow safety profiling of tumor-targeted T-cell bispecific antibodies.”",
+      "url": "https://doi.org/10.7554/eLife.67106"
+    },
+    {
+      "n": 5,
+      "text": "Parker et al. 2005, Analytical Biochemistry. “Folate receptor expression in carcinomas and normal tissues determined by a quantitative radioligand binding assay.”",
+      "url": "https://doi.org/10.1016/j.ab.2004.12.026"
+    },
+    {
+      "n": 6,
+      "text": "Adams et al. 2020, Science Advances. “Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis.”",
+      "url": "https://doi.org/10.1126/sciadv.aba1983"
+    },
+    {
+      "n": 7,
+      "text": "CZI Cell Science Program et al. 2025, Nucleic Acids Research. “CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data.”",
+      "url": "https://doi.org/10.1093/nar/gkae1142"
+    },
+    {
+      "n": 8,
+      "text": "Tabula Muris Consortium 2018, Nature. “Single-cell transcriptomics of 20 mouse organs creates a Tabula Muris.”",
+      "url": "https://doi.org/10.1038/s41586-018-0590-4"
+    },
+    {
+      "n": 9,
+      "text": "Niethamer et al. 2025, Cell Stem Cell. “Longitudinal single-cell profiles of lung regeneration after viral infection reveal persistent injury-associated cell states.”",
+      "url": "https://doi.org/10.1016/j.stem.2024.12.002"
+    },
+    {
+      "n": 10,
+      "text": "Zepp et al. 2021, Science. “Genomic, epigenomic, and biophysical cues controlling the emergence of the lung alveolus.”",
+      "url": "https://doi.org/10.1126/science.abc3172"
+    },
+    {
+      "n": 11,
+      "text": "Qiu et al. 2024, Nature. “A single-cell time-lapse of mouse prenatal development from gastrula to birth.”",
+      "url": "https://doi.org/10.1038/s41586-024-07069-w"
+    },
+    {
+      "n": 12,
+      "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”",
+      "url": "https://doi.org/10.1038/s41586-020-2496-1"
+    },
+    {
+      "n": 13,
+      "text": "Schaum et al. 2020, Nature. “Ageing hallmarks exhibit organ-specific temporal signatures.”",
+      "url": "https://doi.org/10.1038/s41586-020-2499-y"
+    },
+    {
+      "n": 14,
+      "text": "Yu et al. 2014, Nature Communications. “A rat RNA-Seq transcriptomic BodyMap across 11 organs and 4 developmental stages.”",
+      "url": "https://doi.org/10.1038/ncomms4230"
+    },
+    {
+      "n": 15,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 16,
+      "text": "Dewulf et al. 2024, Journal of Nanobiotechnology. “Development and evaluation of a single domain antibody targeting folate receptor alpha for radioligand therapy.”",
+      "url": "https://doi.org/10.1186/s12951-024-03008-z"
+    },
+    {
+      "n": 17,
+      "text": "Bethke et al. 2024, Cells. “Identification and characterization of fully human FOLR1-targeting CAR T cells for the treatment of ovarian cancer.”",
+      "url": "https://doi.org/10.3390/cells13221880"
+    },
+    {
+      "n": 18,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.”",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 19,
+      "text": "O’Shannessy et al. 2012, Oncotarget. “Folate receptor alpha expression in lung cancer: diagnostic and prognostic significance.”",
+      "url": "https://doi.org/10.18632/oncotarget.519"
+    },
+    {
+      "n": 20,
+      "text": "Gnesin et al. 2020, EJNMMI Research. “Radiation dosimetry of 18F-AzaFol: a first in-human use of a folate receptor PET tracer.”",
+      "url": "https://doi.org/10.1186/s13550-020-00624-2"
+    },
+    {
+      "n": 21,
+      "text": "Zhang et al. 2021, Frontiers in Immunology. “Single-cell analysis of target antigens of CAR-T reveals a potential landscape of ‘on-target, off-tumor toxicity’.”",
+      "url": "https://doi.org/10.3389/fimmu.2021.799206"
+    }
+  ],
+  "sketch": "sketches/folr1-mouse-alveoli.svg"
+}

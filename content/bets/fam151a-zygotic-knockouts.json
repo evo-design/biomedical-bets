@@ -1,0 +1,212 @@
+{
+ "slug": "fam151a-zygotic-knockouts",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Cell biology",
+ "modality": "Gene function",
+ "topics": [
+  "Early embryo",
+  "Human genetics",
+  "Loss-of-function alleles"
+ ],
+ "title": "*FAM151A*, among the most strongly induced genes of the human 8-cell embryo, may be dispensable for development",
+ "short": "FAM151A knockouts in gnomAD",
+ "card": "*FAM151A*, sharply induced in the 8-cell human embryo, may be dispensable, as 1,281 people carry two predicted loss-of-function copies. Ranking by induction may mislead searches for why some IVF embryos stop developing.",
+ "significance": "Human embryos may develop normally without *FAM151A*, although it is among the genes most sharply switched on when the embryo's own genome starts working. Its expression rises from almost nothing in the egg to a high level at the 8-cell stage, the 21st largest rise among 628 genes switched on then. Yet 1,281 people in gnomAD, a database of human genetic variation, carry two copies predicted to be broken, from five independent alleles. This count matches or exceeds expectations summed within ancestry groups, and mice lacking the gene show no discernible phenotype. This would be interesting beyond embryology because a gene switched on this sharply at the start of development is usually assumed to matter, and such genes are natural candidates in searches for why some IVF embryos stop developing.",
+ "summary": "We propose that *FAM151A*, one of the most strongly induced genes when the human embryo activates its own genome, may be dispensable for human development. It would then be one case in which strong induction at this stage does not mark a gene as essential. Human embryos switch from maternal transcripts to their own genome at around the 8-cell stage, when hundreds of genes turn on together [1, 2]. Sharply induced genes at this stage include markers of this early embryonic program, such as the DUX4 target *ZSCAN4* [3] and the PRD-like homeobox genes *DUXA* and *LEUTX* [4]. In single-cell RNA sequencing of human oocytes and preimplantation embryos [1], *FAM151A* rises from 0.008 RPKM (a normalized unit of expression) in oocytes and 0.010 in zygotes to 324 RPKM at the 8-cell stage. This induction ranks 21st among 628 genes switched on at that stage, close to *ZSCAN4* (10th), *DUXA* (12th), and *LEUTX* (13th). In a second dataset [2], 93% of 81 day-3 embryo cells express it, with a median of 421 RPKM, and expression peaks at day 4 and falls by day 7 (Figure 1).\n\nHuman genetics suggests the gene is nonetheless not needed. In gnomAD v4.1, which has genotype calls at the main frameshift site for 804,102 people, 1,281 people are homozygous for high-confidence predicted loss-of-function variants in *FAM151A*, across five independent alleles. Most (1,266) carry p.Pro335AlafsTer4, a 29-bp frameshift deletion with an allele frequency of 3.3% that ends the protein after the first of its two Pfam domains, but 13 people are homozygous for three different truncations inside the first domain. When expectations are summed within genetic ancestry groups, homozygotes for the main allele are at or above Hardy-Weinberg expectation (observed to expected 1.21 in exomes and 1.10 in genomes). Over every variant, 1,281 homozygotes are observed and 1,066.8 expected, with no deficit to suggest lost embryos. Because *FAM151A* is barely detectable in the egg, a requirement in the embryo would depend on the embryo's own genotype and should deplete adult homozygotes. Mice homozygous for a *Fam151a* knockout that removes the protein have no discernible phenotype [5]. The frameshift itself has been reported before. In a cohort from northern and eastern Finland it is 6.7 times more frequent than in the non-Finnish Europeans of that study, and it is associated with lower cholesterol in intermediate-density lipoprotein (IDL) and a lower risk of myocardial infarction [6]. A survey of homozygous loss-of-function variants confirmed one homozygous carrier [7].\n\nIf the hypothesis holds, *FAM151A* is a clear case in which a gene switched on sharply at genome activation is not required. That would caution against ranking candidate embryo-arrest genes by their expression. The case has limits. gnomAD holds adults without reproductive histories, so the fertility of homozygous women and men is unknown. The main allele keeps the first domain and could leave a partly working protein, especially because the second, C-terminal domain lacks critical active-site residues [5]. The 13 people homozygous for truncations inside the first domain are the cleaner test. The gene also has adult roles, since deleting it in mouse β cells reduced insulin secretion [8]. A recent genetic survey of oocyte and embryo defects analyzed recessive variants rarer than 1% in gnomAD [9], so it would not have nominated the common frameshift in any case. The practical point concerns rare alleles and the weight given to zygotic induction.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Six-panel figure: a schematic of the FAM151A protein with two domains and five truncating alleles labeled with their numbers of homozygous carriers; FAM151A expression per cell across human preimplantation stages, near zero before the 8-cell stage and hundreds of RPKM from the 8-cell stage on; the 628 genes induced at the 8-cell stage ranked by induction, with FAM151A at rank 21 near known 8-cell genes; FAM151A per cell from day 3 to day 7, high to day 5 and falling by day 7; observed and expected homozygotes for the main frameshift in exomes and genomes; and observed against expected homozygotes by ancestry group, close to the line of equality.",
+   "caption": "*FAM151A* is among the most strongly induced genes of the human 8-cell embryo, yet 1,281 people in gnomAD are homozygous for its predicted loss-of-function alleles, at or above the numbers expected when summed within ancestry groups. (A) FAM151A (585 residues) with its two Pfam PF10223 domains and the five predicted loss-of-function alleles with homozygous carriers in gnomAD v4.1, in short protein notation (P335Afs*4 is p.Pro335AlafsTer4); n, homozygotes in exomes and genomes; stalk height scales with log n. (B) *FAM151A* expression per cell across human preimplantation stages (GSE36552); bars, medians; magenta, the 8-cell stage; in B and D the axis is logarithmic with a small offset so that cells with zero expression can be shown. (C) The 628 genes induced at the 8-cell stage ranked by log2 induction over the higher of the oocyte and zygote means (pseudocount 1); blue, *ZSCAN4*, *DUXA*, and *LEUTX*. (D) *FAM151A* per cell by embryonic day (E-MTAB-3929; up to 150 cells shown per day); bars, medians. (E) Observed homozygotes for p.Pro335AlafsTer4 against Hardy-Weinberg expectation summed within ancestry groups and from pooled allele frequencies; numbers of people with a genotype call at this site in parentheses. (F) Observed against expected homozygotes for p.Pro335AlafsTer4 by genetic ancestry group; groups with no homozygotes and fewer than one expected are not shown; dashed line, equality.",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "*FAM151A* rises from 0.008 RPKM in the egg to 324 RPKM in the 8-cell embryo, 21st by induction among 628 genes switched on at that stage.",
+   "body": "In single-cell RNA sequencing of human preimplantation embryos [1], mean *FAM151A* expression is 0.008 RPKM in 3 oocytes and 0.010 in 3 zygotes, 0.011 at the 2-cell stage (6 cells) and 0.16 at the 4-cell stage (12 cells), then 324 RPKM at the 8-cell stage (20 cells), 552 in morulae (16 cells), and 106 in late blastocysts (30 cells). Of the 8-cell blastomeres, 95% have at least 5 RPKM.\n\nAmong 628 genes that meet the definition of 8-cell induction below, *FAM151A* ranks 21st by fold induction (322-fold after adding one RPKM to each mean, in the top 3.3%) and 50th by 8-cell expression. Known 8-cell genes rank nearby, with *ZSCAN4* 10th, *DUXA* 12th, and *LEUTX* 13th.",
+   "limitations": "The dataset is small, with 3 oocytes and 3 zygotes, and cells from one embryo are not independent. The 628-gene set and the rank depend on the expression thresholds and the pseudocount, so the rank describes the gene's place in this program rather than a calibrated score.",
+   "data": "GEO GSE36552 per-cell RPKM tables [1]; ArrayExpress E-MTAB-3929 RPKM table and sample annotation [2]; HGNC complete gene set.",
+   "method": "Gene symbols were mapped to current HGNC protein-coding symbols (approved symbol, then a unique previous symbol, then a unique alias), and genes that are not protein-coding were dropped, which left 17,642 genes; where several source symbols map to one HGNC symbol, the highest value is kept. A gene counts as 8-cell-induced if its mean at the 8-cell stage is at least 5 RPKM, log2((8-cell mean + 1)/(higher of oocyte and zygote means + 1)) is at least 3, and at least half of the day-3 cells in E-MTAB-3929 have at least 1 RPKM. Genes are ranked by that log2 fold change."
+  },
+  {
+   "heading": "A second embryo dataset shows the same high expression from day 3 to day 5, falling by day 7.",
+   "body": "In single-cell RNA-seq of human embryos from day 3 to day 7 [2], *FAM151A* has a median of 421 RPKM in 81 day-3 cells, 93% of which have at least 1 RPKM, then 1,188 RPKM at day 4 (190 cells, 100%) and 257 at day 5 (377 cells, 97%), before falling to 13.3 at day 6 (415 cells, 74%) and 1.6 at day 7 (466 cells, 52%). The rise and fall match the 8-cell to morula peak in the first dataset, with expression fading as the first lineages form.",
+   "limitations": "Day-3 embryos are near the 8-cell stage but were not staged by cell number. The day-3 cells of this dataset also enter the definition of 8-cell induction, so the two datasets are not fully independent for the rank.",
+   "data": "ArrayExpress E-MTAB-3929 RPKM table and sample annotation [2].",
+   "method": "Cells were grouped by embryonic day from the sample annotation. Medians and the share of cells with at least 1 RPKM are computed per day."
+  },
+  {
+   "heading": "gnomAD lists 1,281 people homozygous for predicted loss-of-function *FAM151A* variants, across five independent alleles.",
+   "body": "Of 80 high-confidence predicted loss-of-function variants in *FAM151A* in gnomAD v4.1 (727,969 exomes and 76,133 genomes with a call at the main frameshift site), five have homozygous carriers, 1,134 in exomes and 147 in genomes, for 1,281 in all. The 29-bp deletion p.Pro335AlafsTer4 (c.1003_1031del) accounts for 1,266 (1,126 in exomes and 140 in genomes; 98.8%), followed by p.Trp273Ter with 7, p.Gln192ThrfsTer75 with 5, the splice-donor variant c.940+1G>A with 2, and p.Asn181ThrfsTer82 with 1. The three alleles that truncate inside the first Pfam domain (residues 66 to 305) account for 13 homozygotes. The highest homozygote frequency is 1.09%, in Finnish genomes (58 of 5,307 people).",
+   "limitations": "These are LOFTEE predictions, and gnomAD does not release individual genotypes, so homozygous calls cannot be checked person by person. The main frameshift removes the last 251 codons and could leave a partial protein, and the 13 people with earlier truncations are few, with no health information.",
+   "data": "gnomAD v4.1 variant table for *FAM151A* with homozygote counts; InterPro Pfam matches and UniProt entry Q8WW52.",
+   "method": "Variants on the MANE Select transcript (ENST00000302250) with a high-confidence LOFTEE call, no LOFTEE or variant flags, and a PASS filter were kept. Homozygote counts are summed over exomes and genomes. Domain boundaries are Pfam PF10223 matches from InterPro."
+  },
+  {
+   "heading": "Summed within ancestry groups, homozygotes for the main allele are at or above Hardy-Weinberg expectation, with no sign of lost embryos.",
+   "body": "From pooled allele frequencies of 3.3% in both exomes and genomes, Hardy-Weinberg expectation is 798.1 homozygotes in exomes and 85.0 in genomes, compared with 1,126 and 140 observed (ratios 1.41 and 1.65). Summing expectations within genetic ancestry groups, which differ widely in frequency, gives 929.8 and 127.3 (ratios 1.21 and 1.10). The allele frequency is 7.0% in Finnish exomes, with 192 homozygotes observed and 129.5 expected (1.48), and 3.7% in non-Finnish European exomes, with 878 observed and 764.2 expected (1.15). A requirement in the embryo would give a deficit. Each of these comparisons instead shows an excess, much of it explained by population structure. Over all 80 variants, 1,281 homozygotes are observed and 1,066.8 expected within ancestry groups (ratio 1.20). The other 79 variants together carry 15 homozygotes, compared with 9.6 expected, although p.Trp273Ter in exomes falls slightly short (2 against 3.1).",
+   "limitations": "Substructure within ancestry groups and consanguinity raise homozygote counts and could hide a modest loss of homozygous embryos. The comparison cannot exclude a partial or sex-limited effect, and it says nothing about fertility.",
+   "data": "gnomAD v4.1 allele counts, allele numbers, and homozygote counts by genetic ancestry group for p.Pro335AlafsTer4 and every other high-confidence variant.",
+   "method": "Expected homozygotes are N p squared, with N the number of people (allele number divided by two) and p the allele frequency, computed for the pooled sample and summed over gnomAD's genetic ancestry groups, separately for exomes and genomes; for all variants together, the within-ancestry expectations are summed over variants. The small Amish group of the genomes, in which the allele is almost absent, is left out."
+  }
+ ],
+ "against": [
+  {
+   "heading": "gnomAD holds adults without reproductive histories, so the fertility of homozygous people is unknown",
+   "body": "The genetic argument covers survival to adulthood and says nothing about reproduction. gnomAD records almost nothing about fertility, pregnancy loss, or IVF outcomes. *FAM151A* is barely detectable in oocytes, which argues against a role as a maternal transcript, but an effect on eggs or sperm made by homozygous parents, or on implantation, would not deplete adult homozygotes. Fertility records of homozygous women and men in a biobank, or IVF outcomes in homozygous couples, would be the most direct test."
+  },
+  {
+   "heading": "The common frameshift truncates after the first domain and could leave a partly working protein",
+   "body": "p.Pro335AlafsTer4 keeps the first 334 of 585 residues, including all of the first Pfam domain, and accounts for 98.8% of the homozygotes. Findlay and colleagues noted that the C-terminal domain lacks critical active-site residues [5], which suggests that any enzymatic function lies in the first domain that the frameshift keeps. If the truncated protein is made, carriers may retain partial activity. The best evidence against this comes from the 13 people homozygous for three truncations inside the first domain, but they are too few to rule out a mild developmental effect."
+  },
+  {
+   "heading": "Dispensable for development is not the same as harmless, since the gene has adult roles",
+   "body": "Deleting *Fam151a* in mouse pancreatic β cells reduced insulin secretion [8], and the frameshift is linked to lower IDL cholesterol and lower myocardial infarction risk in Finland [6], although those authors noted that the deletion also falls in the overlapping gene *ACOT11* and lies near a protective *PCSK9* variant. These adult effects say nothing about a need in the embryo, but they show that the gene is not inert, and homozygotes in gnomAD may differ in metabolic traits. The hypothesis concerns development only."
+  },
+  {
+   "heading": "Embryo-arrest studies already filter out the common frameshift, so the practical stakes concern rare alleles",
+   "body": "A recent genetic survey of oocyte and embryo defects analyzed recessive variants rarer than 1% in gnomAD [9], a filter that removes p.Pro335AlafsTer4 (3.3%) before any candidate list is built. The practical consequence is narrower: rare *FAM151A* truncations found in arrested embryos or their parents should carry little weight, and induction at genome activation should be a modest prior for other genes. One gene also cannot show how often strongly induced genes are dispensable. That question needs a survey across the induced set."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Count homozygous embryos and parents",
+    "plan": "In IVF programs that genotype embryos for preimplantation testing, compare the share of p.Pro335AlafsTer4 homozygotes among embryos that reach the blastocyst stage with the share expected from parental genotypes. In biobanks with reproductive records, compare fertility, miscarriage, and number of children between homozygous and noncarrier women and men.",
+    "outcomes": "Homozygous blastocysts at the expected share and normal fertility in homozygous adults would support dispensability through implantation. A modest deficit of homozygous blastocysts would point to a partial requirement hidden in adult counts, and lower fertility only in homozygous women would point to a role in the ovary rather than the embryo."
+   },
+   {
+    "title": "Delete the gene in human embryo models",
+    "plan": "Knock out *FAM151A* on both alleles in naive human pluripotent stem cells, then measure the transcriptome of 8-cell-like cells and the efficiency of blastoid formation. Where regulations allow, edit donated zygotes and compare cleavage timing, compaction, and blastocyst formation with zygotes edited at a neutral site.",
+    "outcomes": "Normal 8-cell-like transcription and normal blastoid or blastocyst formation would support dispensability in the embryo itself. Delayed activation of other genes of the program would suggest a role masked by redundancy, and arrest at compaction would conflict with the human genetic data and point to compensation in carriers."
+   },
+   {
+    "title": "Measure how often strongly induced genes are dispensable",
+    "plan": "For the 628 genes induced at the 8-cell stage, collect homozygous predicted loss-of-function counts from gnomAD and other large sequenced cohorts, mouse knockout viability, and loss-of-function constraint, and compare them with genes that are expressed at the 8-cell stage but not induced, matched for gene length and coding variant counts.",
+    "outcomes": "Tolerated homozygous loss as common among induced genes as among matched genes would make induction a weak marker of essential function and argue for giving it less weight in embryo-arrest gene lists. A clear depletion among induced genes would keep induction a useful prior and make *FAM151A* an exception worth explaining."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "What does FAM151A do?",
+   "a": "Its function is unknown. *FAM151A* and its paralog *FAM151B* are mammalian homologs of the *C. elegans* gene menorin, which is needed for dendrite branching in worm sensory neurons. Mice lacking *Fam151b* lose photoreceptors, while *Fam151a* mutant mice have no discernible phenotype [5]. Sequence analysis places the family among phospholipase C-like phosphodiesterases, and in FAM151A the C-terminal copy of the family's domain lacks critical active-site residues [5]. Outside the embryo, it has been linked to insulin secretion in pancreatic β cells [8]."
+  },
+  {
+   "q": "Why is a loss-of-function allele so common in Finland?",
+   "a": "The 29-bp deletion has a frequency of 7.0% in Finnish exomes and 3.7% in non-Finnish European exomes, and 1.09% of Finnish genomes in gnomAD are homozygous. Finland's population history has raised the frequency of many rare alleles [6], and this one was linked to lower IDL cholesterol and lower myocardial infarction risk [6], but whether selection played a part is not known. Its frequency makes Finnish biobanks the natural place to study homozygous adults."
+  }
+ ],
+ "prior_art": "Mice homozygous for a *Fam151a* mutation were reported to have no discernible phenotype [5]. The 29-bp frameshift was reported as a deletion enriched in Finland and associated with lower IDL cholesterol and lower myocardial infarction risk [6], and one homozygous carrier was confirmed in an earlier survey of homozygous loss-of-function variants [7]. gnomAD homozygote counts are public, and genome-wide analyses of common homozygous loss-of-function variants have described many dispensable human genes [10]. *FAM151A* expression in early embryos is visible in the public single-cell datasets [1, 2]. We add the gene's place near the top of the 8-cell induction program, 21st of 628 genes, and set it against 1,281 homozygous carriers across five alleles, at or above expected counts summed within ancestry groups.",
+ "data": [
+  {
+   "name": "GEO GSE36552",
+   "detail": "Per-cell RPKM tables for human oocytes and preimplantation embryo cells [1].",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/geo",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE36552"
+    }
+   ]
+  },
+  {
+   "name": "ArrayExpress E-MTAB-3929",
+   "detail": "RPKM table and sample annotation for cells of human embryos from day 3 to day 7 [2].",
+   "links": [
+    {
+     "label": "ebi.ac.uk/biostudies",
+     "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-3929"
+    }
+   ]
+  },
+  {
+   "name": "gnomAD v4.1",
+   "detail": "Predicted loss-of-function variants in *FAM151A* on the MANE Select transcript, with homozygote counts, and allele counts by genetic ancestry group.",
+   "links": [
+    {
+     "label": "gnomad.broadinstitute.org",
+     "url": "https://gnomad.broadinstitute.org/gene/ENSG00000162391?dataset=gnomad_r4"
+    }
+   ]
+  },
+  {
+   "name": "HGNC",
+   "detail": "Complete gene set (December 2026 monthly archive) for mapping gene symbols between datasets.",
+   "links": [
+    {
+     "label": "genenames.org",
+     "url": "https://www.genenames.org/"
+    }
+   ]
+  },
+  {
+   "name": "InterPro and UniProt",
+   "detail": "Pfam PF10223 domain boundaries and protein length for FAM151A (Q8WW52).",
+   "links": [
+    {
+     "label": "ebi.ac.uk/interpro",
+     "url": "https://www.ebi.ac.uk/interpro/protein/UniProt/Q8WW52/"
+    },
+    {
+     "label": "uniprot.org",
+     "url": "https://www.uniprot.org/uniprotkb/Q8WW52/entry"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Yan et al. 2013, Nature Structural & Molecular Biology. “Single-cell RNA-Seq profiling of human preimplantation embryos and embryonic stem cells.”",
+   "url": "https://doi.org/10.1038/nsmb.2660"
+  },
+  {
+   "n": 2,
+   "text": "Petropoulos et al. 2016, Cell. “Single-Cell RNA-Seq Reveals Lineage and X Chromosome Dynamics in Human Preimplantation Embryos.”",
+   "url": "https://doi.org/10.1016/j.cell.2016.03.023"
+  },
+  {
+   "n": 3,
+   "text": "Hendrickson et al. 2017, Nature Genetics. “Conserved roles of mouse DUX and human DUX4 in activating cleavage-stage genes and MERVL/HERVL retrotransposons.”",
+   "url": "https://doi.org/10.1038/ng.3844"
+  },
+  {
+   "n": 4,
+   "text": "Töhönen et al. 2015, Nature Communications. “Novel PRD-like homeodomain transcription factors and retrotransposon elements in early human development.”",
+   "url": "https://doi.org/10.1038/ncomms9207"
+  },
+  {
+   "n": 5,
+   "text": "Findlay et al. 2020, Scientific Reports. “Fam151b, the mouse homologue of C.elegans menorin gene, is essential for retinal function.”",
+   "url": "https://doi.org/10.1038/s41598-019-57398-4"
+  },
+  {
+   "n": 6,
+   "text": "Locke et al. 2019, Nature. “Exome sequencing of Finnish isolates enhances rare-variant association power.”",
+   "url": "https://doi.org/10.1038/s41586-019-1457-z"
+  },
+  {
+   "n": 7,
+   "text": "Kaiser et al. 2015, Human Molecular Genetics. “Homozygous loss-of-function variants in European cosmopolitan and isolate populations.”",
+   "url": "https://doi.org/10.1093/hmg/ddv272"
+  },
+  {
+   "n": 8,
+   "text": "Zhu et al. 2026, Diabetes & Metabolism Journal. “FAM151A Regulates Insulin Secretion in Pancreatic β-Cells and Is Implicated in Pathogenesis of Type 2 Diabetes Mellitus.”",
+   "url": "https://doi.org/10.4093/dmj.2025.1061"
+  },
+  {
+   "n": 9,
+   "text": "Chen et al. 2026, Cell Genomics. “Genetic landscape of human oocyte/embryo defects.”",
+   "url": "https://doi.org/10.1016/j.xgen.2025.101012"
+  },
+  {
+   "n": 10,
+   "text": "Rausell et al. 2020, PNAS. “Common homozygosity for predicted loss-of-function variants reveals both redundant and advantageous effects of dispensable human genes.”",
+   "url": "https://doi.org/10.1073/pnas.1917993117"
+  }
+ ],
+ "sketch": "sketches/fam151a-zygotic-knockouts.svg"
+}

@@ -1,0 +1,184 @@
+{
+  "slug": "mediator-knockdown-isgs",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "Interferon signaling",
+    "CRISPR screens",
+    "Transcription"
+  ],
+  "title": "Knockdown of several Mediator subunits may raise interferon-stimulated genes in HCT116 and K562 cells",
+  "short": "Mediator knockdown and interferon genes",
+  "card": "Mediator, a transcription coactivator complex, may keep antiviral genes, which slow cell growth and draw immune attack, quiet at rest. Several Mediator knockdowns raised them in two public CRISPR screens.",
+  "significance": "Mediator, the protein complex that relays instructions from gene-specific transcription factors to RNA polymerase II, may keep the cell's antiviral genes quiet when no virus is present. These interferon-stimulated genes slow cell growth and draw immune attack, so cells normally hold them low at rest. Earlier studies saw a few Mediator subunits dampen the response only after a virus or viral RNA mimic had set it off. Two public gene-silencing screens, in colon cancer and leukemia cells, point to a wider role: losing any of several subunits raises these genes in resting cells. If this holds, analyses of these screens should expect an interferon signal in Mediator knockdown profiles. Mediator would become an entry point for asking how cells keep antiviral genes off. Whether the rise needs interferon is untested.",
+  "summary": "We propose that knocking down several subunits of Mediator, the coactivator complex that connects gene-specific transcription factors to RNA polymerase II, raises the expression of interferon-stimulated genes (ISGs) in cancer cells that have met no virus and received no interferon. We scored each knockdown in the genome-wide CRISPR interference (CRISPRi) Perturb-seq screen of HCT116 colon cancer cells [1] by the mean change of the 39 ISGs measured there, expressed as a robust z-score across all 8,987 knocked-down genes. *MED29* knockdown gave the third-highest score (robust z 11.3), *MED9* the ninth (9.3), *MED20* the 25th (7.3), and *MED24* the 35th (6.4). In all, 8 of the 9 MED subunits in the screen scored above 3.3 (Fig. 1A). The rise is broad. Under *MED29* knockdown, 23 of the 28 ISGs measured in its cells moved up (8 at adjusted p below 0.05), and *IFIT1* rose by 1.45 to 2.28 log2 units under each of the four subunits (Fig. 1C).\n\nKnocking down Mediator changes hundreds of genes (435 to 1,119 for these four subunits), and broad disruption of transcription might raise ISGs by itself. Mediator nonetheless stands out among knockdowns of similar strength. In the primary test, the nine MED subunits had a median ISG score at the 96th percentile among the tenth of knockdowns with the most differentially expressed genes. Among the 146 knockdowns with at least 400 such genes, *MED29* and *MED9* ranked at the 99th percentile, *MED20* at the 95th, and *MED24* at the 94th (Fig. 1B). Knockdowns of other general transcription machinery gave a median robust z of 1.68 (18 knockdowns with a phenotype), compared with 4.16 for Mediator (8 MED subunits and *CCNC*). A few of the other machinery knockdowns, such as *POLR2H* (7.4), *INTS5* (6.5), and *TAF12* (5.6), also scored high.\n\nThe HCT116 screen cannot show on its own that it detects an interferon response. Its positive controls, knockdowns of genes whose loss is known to set off interferon signaling [3], should raise the ISG score, yet none of the 4 scored above 2.9. The genome-wide K562 screen [2] supplies this check. On a score built from the 10 ISGs measured there, 2 of its 12 positive controls passed robust z 3 (*SKIV2L* at 6.4 and *LSM11* at 3.9) (Fig. 2D). There, Mediator knockdowns again ranked near the top: *MED30* third (robust z 22.5), *MED9* fourth (19.3), *MED12* sixth (18.5), and *MED21* tenth (15.6). Of the four subunits that led in HCT116, *MED9*, *MED20* (7.8), and *MED29* (6.4) scored high again, but *MED24* did not replicate (2.3) (Fig. 2C). The 29 Mediator knockdowns with a phenotype had a median of 7.11, compared with 3.09 for 71 knockdowns of other transcription machinery and 0.32 for all knockdowns with a phenotype (Fig. 2B). Among the tenth of perturbations with the strongest overall effect on expression, 19 of 25 MED subunit perturbations scored at least 5, compared with 221 of 1,101 others (odds ratio 12.6, one-sided Fisher p = 4.9 × 10⁻⁹) (Fig. 2A).\n\nMediator subunits were already known to restrain antiviral genes once cells are stimulated. Loss of *MED23* raises type I interferon and ISGs after virus infection or synthetic double-stranded RNA [4], and knockout of *MED16* or *MED24* raises ISGs after Sendai virus infection or a synthetic hairpin RNA that mimics viral RNA [5]. The screens add a rise at rest, under many more subunits, in two independent data sets. *MED23* knockdown itself did not raise the K562 score (−1.6). Smaller essential-gene screens in four cell lines measure only 6 ISGs, and none of their positive controls responded, so they cannot test the idea [2][6] (Fig. 2D). Whether the rise runs through interferon is untested. Part of it may belong to a general stress reaction, since *MED29*, *MED9*, and *MED20* knockdowns also raise p53 target genes (robust z 4.1 to 6.0). Knocking these subunits down one at a time in unstimulated cells, with and without a JAK inhibitor, and measuring ISGs by quantitative PCR would address both questions most directly.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure: a ranked curve of interferon-stimulated gene scores for all HCT116 knockdowns with MED29, MED9, MED20, and MED24 near the top and the positive controls lower down; a scatter of the score against the number of changed genes in which Mediator knockdowns sit above most knockdowns of similar strength; and a heatmap showing that most measured interferon-stimulated genes rise under the four Mediator knockdowns.",
+      "caption": "Mediator knockdowns raise interferon-stimulated genes in the HCT116 screen. (A) ISG score (robust z) of all 8,987 knockdowns ranked from highest (log scale), with the 9 MED subunits (blue) and the 4 positive controls (open violet). (B) ISG score against the number of differentially expressed genes, a measure of knockdown strength, for Mediator (blue; the MED subunits and *CCNC*), other general transcription machinery (magenta), and all other knockdowns (gray); dashed line, 400 genes; the comparison with transcription machinery is exploratory. (C) Exploratory: log2 fold change of the 29 ISGs measured under the four highest-scoring MED subunits and two high-scoring transcription machinery knockdowns (color scale capped at ±3); gray, not measured in those cells.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: a scatter of K562 perturbations showing Mediator knockdowns among the strongest and highest-scoring, below two ESCRT knockdowns; strip plots in which Mediator knockdowns score above other transcription machinery and all others; paired dots comparing ten Mediator genes between HCT116 and K562, with MED24 falling in K562; and bars showing that only the K562 genome-wide screen has positive controls above the threshold.",
+      "caption": "In the K562 genome-wide screen, whose positive controls respond, Mediator knockdowns again raise the ISG score. (A) ISG score against knockdown strength (mean absolute z over all measured genes) for each of 11,258 perturbations, MED subunits in blue; shading, the strongest 10%; dashed line, robust z 5; this comparison is exploratory. (B) ISG score of knockdowns with a phenotype, one per gene: Mediator (29), other transcription machinery (71), and all others (4,148; 2 above 30 drawn at 30); bars, medians. (C) The 10 Mediator genes knocked down in both screens, scored in HCT116 (filled) and K562 (open); dashed line, robust z 3. (D) Highest ISG score among each screen's positive controls, with the number of ISGs measured in parentheses; blue, at least 3.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In the HCT116 screen, knockdown of 8 of the 9 MED subunits raises an ISG score, led by *MED29*, *MED9*, *MED20*, and *MED24*.",
+      "body": "Across 8,987 knockdowns of the X-Atlas/Orion HCT116 screen [1], *MED29* scored 11.31 (rank 3), *MED9* 9.33 (rank 9), *MED20* 7.30 (rank 25), and *MED24* 6.37 (rank 35), followed by *MED31* (4.16), *MED8* (3.71), *MED18* (3.44), and *MED16* (3.31). *MED25* scored 1.10 (rank 1,279). The rise is spread over the gene set: 23 of the 28 ISGs measured in *MED29* knockdown cells moved up, as did 25 of 27 under *MED9*, 24 of 27 under *MED20*, and 26 of 27 under *MED24* (8, 3, 3, and 5 of them at adjusted p below 0.05). *IFIT1* rose by 1.45 to 2.28 log2 units, *RIGI* rose by 1.73 under *MED29*, and *HERC5* was among the few that fell (Fig. 1C).",
+      "limitations": "None of the 4 positive controls in this screen reached robust z 3 (best, *LSM11* at 2.89), so the screen is not shown to detect interferon responses. *MED29* knockdown was measured in only 36 cells. Weakly expressed ISGs appear in the released table only for knockdowns in which they pass its expression filter, so they enter the score only when they rise (all 11,017 such values are positive). Over the 22 ISGs measured for every knockdown, *MED9*, *MED29*, *MED20*, and *MED24* still ranked 2nd, 3rd, 9th, and 12th, with 17 to 21 of the 22 rising under each. The upper tail of the score is heavy: 53 knockdowns reached 5 or more.",
+      "data": "X-Atlas/Orion HCT116 differential-expression table (PIE release)",
+      "method": "For each target, the ISG score is the mean log2 fold change against non-targeting cells over the measured members of a list of 46 ISG symbols for 45 genes (*RIGI* is also listed under its former symbol *DDX58*; each value clipped at ±5; the target's own gene excluded), converted to a robust z-score using the median and 1.4826 times the median absolute deviation across all targets. Former gene symbols were mapped to current HGNC symbols."
+    },
+    {
+      "heading": "In HCT116 cells, Mediator knockdowns score higher than other knockdowns of similar strength, including most other transcription machinery.",
+      "body": "All nine MED subunits had at least 14 differentially expressed genes and fell in the tenth of knockdowns with the most (899 knockdowns, with the 43 knockdowns tied at 14 split alphabetically). Within that tenth their median percentile was 96, as it was among all 907 knockdowns with at least 14, above the 90th percentile used as the threshold for support. Among the 146 knockdowns with at least 400 differentially expressed genes, *MED29* ranked at the 99th percentile, *MED9* at the 99th, *MED20* at the 95th, *MED24* at the 94th, *MED31* at the 86th, and *MED8* at the 84th (Fig. 1B). Knockdowns of other general transcription machinery with a phenotype had a median robust z of 1.68 (18 knockdowns), compared with 4.16 for the 9 Mediator knockdowns with a phenotype (8 MED subunits and *CCNC*). Among the other machinery, the highest were *POLR2H* (7.4), *INTS5* (6.5), and *TAF12* (5.6). *MED29*, *MED9*, and *MED20* knockdowns also raised p53 target genes (robust z 4.08, 4.46, and 5.98), whereas *MED24* did not (0.84).",
+      "limitations": "The number of differentially expressed genes is only one measure of knockdown strength. Some strong knockdowns of RNA polymerase II, Integrator, and TFIID subunits also raise the score, so part of the response may be shared with general transcriptional disruption. The comparison with transcription machinery is exploratory.",
+      "data": "X-Atlas/Orion HCT116 differential-expression table (PIE release)",
+      "method": "Differentially expressed genes have adjusted p below 0.05 and an absolute log2 fold change of at least 0.25; a knockdown has a phenotype with at least 20 of them. Percentiles compare each subunit's score with knockdowns in the same tenth of the distribution of differentially expressed gene counts, or with all knockdowns with at least 400 such genes. Transcription machinery covers RNA polymerase II, Integrator, TAFs, the other general transcription factors, SPT factors, P-TEFb, NELF, ELL, AFF4, and TFIIH subunits; Mediator covers the MED subunits, *CCNC*, *CDK8*, and *CDK19*."
+    },
+    {
+      "heading": "In the K562 genome-wide screen, whose positive controls respond, Mediator knockdowns again raise the ISG score beyond other knockdowns of similar strength.",
+      "body": "The K562 screen [2] measures 10 ISGs (*ISG15*, *CMPK2*, *STAT1*, *SP110*, *PARP14*, *PLSCR1*, *ZC3HAV1*, *IFITM1*, *IFI35*, and *BST2*). Of its 12 positive controls, *SKIV2L* (6.38) and *LSM11* (3.91) passed robust z 3, and the next was *PNPT1* (2.49). *MED30* scored 22.5 (rank 3), *MED9* 19.3 (rank 4), *MED12* 18.5 (rank 6), *MED21* 15.6 (rank 10), *MED20* 7.8, and *MED29* 6.4. The knockdowns of *MED30*, *MED9*, *MED12*, and *MED21* each moved 8 to 10 of the 10 ISGs up. The 29 Mediator knockdowns with a phenotype had a median of 7.11 (mean percentile 88 among all knockdowns with a phenotype), compared with 3.09 for 71 knockdowns of other transcription machinery and 0.32 for all knockdowns with a phenotype (Fig. 2B). Among the 1,126 perturbations in the strongest 10%, 19 of 25 MED subunit perturbations scored at least 5, compared with 221 of 1,101 others (odds ratio 12.6, one-sided Fisher p = 4.9 × 10⁻⁹) (Fig. 2A). With one guide pair per gene, z clipped, and the target's own gene excluded, 19 of 24 against 209 of 963 scored at least 5 (odds ratio 13.7, p = 6.0 × 10⁻⁹). Within that tenth the MED perturbations were themselves stronger (median strength 0.19 against 0.15). Among the 50 other perturbations closest in strength to each MED perturbation, 33% scored at least 5 on average, compared with 76% of MED perturbations. Of the 10 Mediator genes knocked down in both screens, *MED9*, *MED20*, *MED29*, *MED31*, *MED8*, and *MED18* scored at least 3 in both (Fig. 2C).",
+      "limitations": "Only 10 ISGs are measured and only 2 of 12 positive controls respond, so the calibration is thin. *MED24* did not replicate (2.3) and *MED16* reached 2.7. The two highest scores in the screen belong to the ESCRT genes *CHMP6* (49.2) and *VPS28* (31.9), far above any Mediator subunit.",
+      "data": "Replogle et al. 2022 K562 genome-wide Perturb-seq, z-normalized pseudobulk (figshare 20029387)",
+      "method": "The score is the mean z over the measured ISGs (z clipped at ±10; the target's own gene excluded), with one guide pair per gene (the one with the most cells) and a robust z-score across genes; knockdowns with a phenotype pass the screen's energy test at a Benjamini–Hochberg q below 0.05. Mediator again covers the MED subunits, *CCNC*, *CDK8*, and *CDK19*; the strength comparison counts MED subunits only. For the strength comparison, every perturbation in the released table was scored without clipping and without excluding the target's own gene, strength is the mean absolute z over all measured genes, and the one-sided Fisher exact test compares MED subunits with all other perturbations among the strongest 10%; the nearest-strength comparison averages, over MED perturbations, the share of the 50 other perturbations of that tenth closest in strength that scored at least 5. The replication test and its calibration rule form the primary analysis; the strength comparison is exploratory."
+    },
+    {
+      "heading": "The other public screens that were checked cannot test the idea, because their positive controls do not respond.",
+      "body": "In the HEK293T arm of X-Atlas/Orion [1], which measures 32 ISGs, the only positive control (*TREX1*) scored −0.41 and the only Mediator gene targeted, *MED16*, scored 0.80. The essential-gene screens in K562, RPE1, HepG2, and Jurkat cells [2][6] measure 6 ISGs (*IFI35*, *ISG15*, *PARP14*, *PLSCR1*, *STAT1*, and *ZC3HAV1*), and their best positive controls reached 0.98, 1.33, 1.90, and −0.14 (Fig. 2D).",
+      "limitations": "A screen whose positive controls do not respond can miss a real rise, so these results neither support nor contradict the claim.",
+      "data": "X-Atlas/Orion HEK293T differential-expression table; essential-gene CRISPRi screens in K562, RPE1, HepG2, and Jurkat cells (PIE release)",
+      "method": "The same ISG score as in HCT116, computed over each screen's measured ISGs. A screen counts as able to detect an interferon response if at least one positive control reaches robust z 3."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The rise may be a general reaction to strong transcriptional disruption or stress rather than a specific Mediator role.",
+      "body": "Mediator knockdowns change hundreds of genes, and strong knockdowns of *POLR2H* (7.4), *INTS5* (6.5), and *TAF12* (5.6) also raised the HCT116 score. *MED29*, *MED9*, and *MED20* knockdowns raised p53 target genes as well (scores of 4.1 to 6.0). In K562 the highest ISG scores belonged to the ESCRT genes *CHMP6* (49.2) and *VPS28* (31.9), so many kinds of cell damage move this score. Knockdown strength was judged only by the number of differentially expressed genes, and the comparison with transcription machinery is exploratory. Part or much of the Mediator signal could therefore come from shared disruption."
+    },
+    {
+      "heading": "Neither screen is shown to measure an interferon response well, and interferon dependence is untested.",
+      "body": "In HCT116 none of the 4 positive controls, knockdowns known to set off interferon signaling [3], scored above 2.9, so that screen gives no evidence that it detects the response it is scored for. K562 measures only 10 ISGs, and 2 of its 12 positive controls scored above 3. ISGs can also rise through routes that bypass interferon, such as direct activation of IRF or STAT transcription factors by stress, so until a JAK inhibitor is tested, the rise cannot be called an interferon response."
+    },
+    {
+      "heading": "Which subunits score differs between the two screens, and *MED23*, the best-known restraining subunit, does not score at all.",
+      "body": "*MED24*, fourth in HCT116, did not replicate in K562 (2.3), and *MED16* reached only 2.7. The K562 leaders *MED30*, *MED12*, and *MED21* were not among the 9 Mediator subunits scored in HCT116. *MED23*, whose loss raises ISGs after virus infection [4], scored −1.6 in K562, though only 21 cells carried its knockdown. The HCT116 score also has a heavy upper tail, with 53 knockdowns at 5 or more, so its z values overstate how unusual a given score is. Both screens use cancer cell lines, and the claim has not been tested in non-cancer cells."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Adjust for stress and knockdown strength",
+        "plan": "In the HCT116 and K562 screens, refit each knockdown's ISG score with its p53-target score and number of differentially expressed genes as covariates, and compare Mediator with other transcription machinery again. Check whether the rise is spread across cells or confined to a subset, and repeat the scoring in any further public Perturb-seq screen whose interferon positive controls respond.",
+        "outcomes": "Mediator scores that stay high after adjustment, and recur in a further screen with responsive controls, would support a specific effect worth testing at the bench. Scores that fall to the level of other transcription machinery would point to general disruption, and a rise in only a few cells per knockdown would call for single-cell follow-up."
+      },
+      {
+        "title": "Repeat the knockdowns with ruxolitinib",
+        "plan": "In HCT116 and K562 cells carrying dCas9-KRAB, knock down *MED29*, *MED9*, and *MED20* with two guides each, alongside non-targeting guides, a *SKIV2L* positive control, and *POLR2H* and *TAF12* knockdowns that slow growth as much. Without stimulation, measure *IFIT1*, *ISG15*, *IFI6*, and *OASL* by quantitative PCR, then repeat in the presence of the JAK inhibitor ruxolitinib.",
+        "outcomes": "In both lines, a twofold or larger rise in the four-gene mean under at least two subunits with both guides, beyond the *POLR2H* and *TAF12* knockdowns, would confirm the rise at rest. A rise that ruxolitinib removes would place it downstream of interferon, and one no larger than after growth-matched knockdowns would favor general transcriptional disruption."
+      },
+      {
+        "title": "Trace the route to the ISGs",
+        "plan": "In both lines, combine knockdown of the responsive Mediator subunits with knockout of *IFNAR1*, *MAVS*, *STING1*, or *IRF3*, and measure secreted interferon alongside ISGs. Map Mediator, STAT1, and IRF3 occupancy at ISG promoters before and after knockdown, and repeat the knockdowns in a panel of cancer and non-cancer cell lines.",
+        "outcomes": "A rise that needs one sensor would show that Mediator loss releases a nucleic-acid alarm, while a rise needing none, with Mediator present at ISG promoters at rest, would point to direct repression at the genes. A rise only in some lines would tie the effect to cell state and narrow how screen analyses should treat it."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does the rise need interferon?",
+      "a": "This is untested. If a JAK inhibitor or interferon receptor blockade leaves the rise intact, Mediator would more likely hold these genes down at their own promoters. *MED23* restricts expression of the RNA sensor RIG-I [4], and *RIGI* rises under *MED29* knockdown in HCT116 cells, so increased sensing of the cell's own RNA is another route to test."
+    },
+    {
+      "q": "Could the rise be a general response to strong transcriptional disruption?",
+      "a": "In part, perhaps. Some knockdowns of RNA polymerase II, Integrator, and TFIID subunits raise the score, and ESCRT knockdowns raise it most in K562 cells. Mediator knockdowns score higher than knockdowns of similar strength in both screens, however. Knocking down Mediator and RNA polymerase II subunits side by side in one experiment, matched for growth loss, would separate a Mediator-specific effect from a general one."
+    },
+    {
+      "q": "What does this mean for analyses of these screens?",
+      "a": "Profiles of Mediator knockdowns carry an interferon component that most other knockdowns lack. Analyses that group genes by the similarity of their knockdown profiles, or models trained to predict knockdown effects, may therefore link Mediator subunits with innate immune genes. That link should be read as a feature of Mediator loss in these cells."
+    }
+  ],
+  "prior_art": "Mediator subunits were known to restrain antiviral genes after stimulation. Xiong and colleagues showed that loss of *MED23* raises type I interferon, inflammatory cytokines, and ISGs after RNA virus infection or synthetic double-stranded RNA, by allowing more RIG-I expression [4]. Carlson and colleagues found in an optical pooled screen that knockouts of Mediator-associated genes, among them *MED13*, *MED16*, *MED24*, and *CCNC*, increase IRF3 translocation to the nucleus after Sendai virus infection. They also found that *MED16* or *MED24* knockout raises ISGs after Sendai virus infection or stimulation with a synthetic hairpin RNA [5]. The screen data used here are public [1][2], but the pattern has not been reported. We add a rise at rest, under many Mediator subunits, in two independent screens, and above knockdowns of similar strength.",
+  "data": [
+    {
+      "name": "X-Atlas/Orion HCT116 and HEK293T (Huang et al. 2025), PIE release",
+      "detail": "Differential-expression tables (log2 fold change and adjusted p-value for every knockdown and measured gene) of 8,987 HCT116 and 4,297 HEK293T knockdowns.",
+      "links": [
+        {
+          "label": "huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion",
+          "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion"
+        }
+      ]
+    },
+    {
+      "name": "Genome-scale Perturb-seq, K562 (Replogle et al. 2022)",
+      "detail": "z-normalized pseudobulk profiles of 11,258 perturbations (figshare 20029387).",
+      "links": [
+        {
+          "label": "figshare 20029387",
+          "url": "https://plus.figshare.com/articles/dataset/_Mapping_information-rich_genotype-phenotype_landscapes_with_genome-scale_Perturb-seq_Replogle_et_al_2022_processed_Perturb-seq_datasets/20029387"
+        }
+      ]
+    },
+    {
+      "name": "Essential-gene CRISPRi screens in K562, RPE1, HepG2, and Jurkat cells (Replogle et al. 2022; Nadig et al. 2025), PIE release",
+      "detail": "Differential-expression tables of 1,314, 1,453, 1,253, and 1,439 knockdowns.",
+      "links": [
+        {
+          "label": "huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential",
+          "url": "https://huggingface.co/datasets/arcinstitute/PIE_replogle_nadig_essential"
+        }
+      ]
+    },
+    {
+      "name": "HGNC complete set",
+      "detail": "Current and former gene symbols, used to match gene names across screens.",
+      "links": [
+        {
+          "label": "genenames.org",
+          "url": "https://www.genenames.org/download/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Huang AC et al. 2025, bioRxiv. “X-Atlas/Orion: Genome-wide Perturb-seq datasets via a scalable fix-cryopreserve platform for training dose-dependent biological foundation models.”",
+      "url": "https://doi.org/10.1101/2025.06.11.659105"
+    },
+    {
+      "n": 2,
+      "text": "Replogle JM et al. 2022, Cell. “Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.”",
+      "url": "https://doi.org/10.1016/j.cell.2022.05.013"
+    },
+    {
+      "n": 3,
+      "text": "Crow YJ and Stetson DB 2022, Nature Reviews Immunology. “The type I interferonopathies: 10 years on.”",
+      "url": "https://doi.org/10.1038/s41577-021-00633-9"
+    },
+    {
+      "n": 4,
+      "text": "Xiong DF et al. 2025, PLOS Biology. “Mediator complex subunit MED23 dampens antiviral innate immunity by restricting RIG-I expression.”",
+      "url": "https://doi.org/10.1371/journal.pbio.3003294"
+    },
+    {
+      "n": 5,
+      "text": "Carlson RJ et al. 2023, Proceedings of the National Academy of Sciences. “A genome-wide optical pooled screen reveals regulators of cellular antiviral responses.”",
+      "url": "https://doi.org/10.1073/pnas.2210623120"
+    },
+    {
+      "n": 6,
+      "text": "Nadig A et al. 2025, Nature Genetics. “Transcriptome-wide analysis of differential expression in perturbation atlases.”",
+      "url": "https://doi.org/10.1038/s41588-025-02169-3"
+    }
+  ],
+  "sketch": "sketches/mediator-knockdown-isgs.svg"
+}

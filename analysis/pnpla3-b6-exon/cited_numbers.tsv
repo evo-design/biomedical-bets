@@ -1,0 +1,21 @@
+number	field	source	note
+8	summary, evidence, figures, terms	identifier	exon 8 of mouse Pnpla3 (exon numbering of the 129S1 gene structure)
+9	summary, evidence, figures, terms	identifier	exon 9, the last coding exon (absent from the C57BL/6J model); also 9 exons of human PNPLA3 per [4]
+97	summary, evidence	[6]	Ramandi et al. 2025: human protein "97 amino acids longer than its mouse counterpart" (also 481 - 384 in numbers.json)
+345	figures, against	[12]	Teskey et al. 2025: amphipathic helices at human residues 345-368, 369-376, 377-387, 388-402
+402	figures, against	[12]	Teskey et al. 2025: as above
+409	against	[15]	Wang et al. 2025: "Low confidence C-terminal region (residue 409 to 481) have been removed" (figure legend)
+25	against	[3]	Linden et al. 2019: "Pnpla3 suppression specifically resulted in a 25% reduction in hepatic steatosis in Pnpla3 mutant knock-in mice"
+20	evidence	parameter	only gap longer than 20 bases in the C57BL/6J vs 129S1 alignment (01_locus.py, gaps of at least 20)
+2.5	evidence	parameter	length of the C57BL/6J window in the global alignment (01_locus.py)
+2.7	evidence	parameter	length of the 129S1 window in the global alignment (01_locus.py)
+40	evidence	parameter	anchor: last 40 bases of exon 8 (01_locus.py)
+−0.5	evidence	parameter	gap extension score of the global alignment
+5	evidence	parameter	gene regions fetched with 5 kb on each side (00_fetch.py FLANK)
+90	evidence	parameter	segment present when at least 90% of its bases align (01_locus.py)
+250	evidence	parameter	flank bases that must align before a genome is called deleted (01_locus.py)
+116	summary, evidence, data	identifier	Ensembl release 116
+141	evidence	identifier	UniProt Q91WW7 entry version 141
+84071900	evidence	identifier	query region of the EVA lookup (GRCm39 chr15:84071900-84072060)
+27	evidence	identifier	date of reading (December 27, 2026)
+24	evidence	identifier	date of the MGI report download (December 24, 2026)

@@ -1,0 +1,294 @@
+{
+  "slug": "gat1-human-liver",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Gastroenterology",
+  "modality": "Drug safety",
+  "topics": [
+    "Species differences",
+    "Transporters",
+    "GABA"
+  ],
+  "title": "Human hepatocytes may make mRNA for the GABA transporter GAT1, which mouse and rat livers lack at every stage",
+  "short": "GAT1 in human liver",
+  "card": "In three single-cell studies, 8.6% to 75.0% of human hepatocytes had *SLC6A1* (GAT1) reads, compared with under 1% in mouse. Rodent tests of GAT1-blocking antiseizure drugs may thus miss liver effects.",
+  "significance": "Human hepatocytes may make mRNA for GAT1, the brain’s main GABA transporter, which mouse and rat livers do not make at any age. Across six human and macaque measurements, liver carried 6 to 141 percent of the brain’s level of *SLC6A1*, the gene for GAT1, compared with 0.34 percent or less in mouse and rat. Between 9 and 75 percent of human hepatocytes had *SLC6A1* reads, compared with under 1 percent in mouse. This would be interesting because the standard list of liver GABA transporters, built largely from rodent work, leaves GAT1 out. Drugs that block GAT1, such as the antiseizure drug tiagabine, are also safety-tested in rodents, whose livers lack the target, so any effect on human liver would go unseen. Whether human hepatocytes make the protein is unresolved.",
+  "summary": "We propose that adult human hepatocytes make mRNA for the γ-aminobutyric acid (GABA) transporter GAT1, encoded by *SLC6A1*, and that mouse and rat livers do not make it at any stage of development. If so, the liver’s handling of GABA, and of drugs that act on GAT1, may differ between people and the rodents used to study them. GAT1 is the main GABA transporter of the brain, and a review states that it is not expressed in liver [1]. In mouse, its gene was described as expressed only in brain [2]. A study of hepatic GABA release lists four other members of the same family as the liver’s GABA transporters, *SLC6A12*, *SLC6A13*, *SLC6A6*, and *SLC6A8* [3], and a review credits GAT2 (*SLC6A13*) with taurine uptake into rodent hepatocytes [4]. *SLC6A1* mRNA has been reported in normal human liver in a study of liver cancer [5], but the species contrast has not been drawn.\n\nIn a developmental series that sequenced the organs of six mammals with one protocol [6], adult liver carried 66.1 reads per kilobase per million (RPKM) of *SLC6A1* in human and 28.7 in macaque, compared with 0.46 in rat, 0.009 in mouse, 0.58 in rabbit, and 0.12 in opossum (Fig. 1A). No mouse or rat liver stage, from early embryo to adult, had a median above 0.85, whereas human liver rose from 0.59 or less before 12 weeks after conception to between 3.4 and 22.7 at 12 to 20 weeks and between 53.8 and 113.5 from infancy on (Fig. 1B). Because units differ between studies, we also divided liver by brain *SLC6A1* within each study. Human and macaque livers held 6.0% to 141% of their brain’s level across six measurements, and mouse and rat livers 0.34% or less across six, two of them zero (Fig. 1C). The measurements came from the developmental series, a nine-tissue study [7] reprocessed by Expression Atlas [8], Tabula Muris Senis [9], the rat BodyMap [10], GTEx [11], and the Human Protein Atlas (HPA) [12].\n\nIn human liver, *SLC6A1* mRNA levels were comparable to or higher than those of the transporters credited to hepatocytes: 31.8 transcripts per million (TPM) in GTEx, compared with 18.0 for *SLC6A12* and 15.2 for *SLC6A13*. In mouse and rat liver, both of those genes exceeded *Slc6a1* at least 81-fold (Fig. 1D). In single-cell data from three human studies [13][14][15], 8.6% to 75.0% of hepatocytes had at least one *SLC6A1* read, compared with 0.86% and 0% of mouse hepatocytes in two Tabula Muris Senis assays (4,091 cells in all) [16]. In those mouse assays, 47.8% and 74.3% of hepatocytes had *Slc6a13* reads (Fig. 1E). These are RNA measurements, and the protein evidence conflicts. HPA’s consensus staining call for hepatocytes is not detected, although one of its two antibodies scored them as medium [12]. The cancer study interpreted HPA’s images from the same antibodies as showing staining in normal human liver, and it reported staining of normal mouse liver with a third antibody [5]. Measuring GAT1 protein and tiagabine-sensitive GABA uptake in human and rodent hepatocytes would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-part figure: adult liver SLC6A1 in six species of the developmental series, high in human and macaque and near zero in rat and mouse; liver SLC6A1 across development, rising in human and macaque from mid-gestation and staying low in rat and mouse; liver-to-brain SLC6A1 ratios across datasets, high in primates and far lower or zero in rodents and cow; SLC6A1, SLC6A12, and SLC6A13 in human, mouse, and rat liver; and the share of hepatocytes with SLC6A1 and SLC6A13 reads in four human and two mouse single-cell datasets.",
+      "caption": "Human and macaque livers carry *SLC6A1* (GAT1) mRNA that mouse and rat livers lack at every stage. (A) Adult liver *SLC6A1* in the developmental series (human teenager to senior, 7 samples; macaque 12; rabbit 8; opossum 7; rat 8; mouse 4); bars, medians. (B) Median liver *SLC6A1* at each sampled stage against days after conception; open circles mark the stage nearest birth. In A and B, 0.01 RPKM is added so that zeros can be drawn on the log scale. (C) Liver *SLC6A1* divided by brain *SLC6A1* of the same species and study, with marker shape giving the study (HPA tissues, HPA’s own samples; GTEx, HPA, HPA’s processing of GTEx); zeros are drawn on the bottom line. The dashed line marks equal levels. (D) *SLC6A1* and the two GABA transporters credited to rodent hepatocytes, *SLC6A12* (BGT1) and *SLC6A13* (GAT2), in adult liver, each dataset in its own units (RPKM, TPM, HPA consensus normalized TPM, counts per million, or FPKM rescaled per million), with 0.01 added to each value as in A and B. (E) Share of hepatocytes with one or more reads of *SLC6A1* or *SLC6A13* in each single-cell dataset (bars) and of *SLC6A1* per donor with at least 20 hepatocytes (dots). TMS, Tabula Muris Senis; SS2, Smart-seq2.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In one study that sequenced six species the same way, adult human liver carries 145 times more *SLC6A1* mRNA than rat liver, and macaque liver carries it too.",
+      "body": "The developmental series of Cardoso-Moreira and colleagues sequenced liver and brain across development with one library protocol and one analysis [6]. Adult liver *SLC6A1* was 66.1 RPKM in human (7 samples, range 47.9 to 113.5) and 28.7 in macaque (12 samples, 10.6 to 231.4), compared with 0.46 in rat (8 samples, 0.03 to 4.0) and 0.009 in mouse (4 samples, 0 to 0.14). Rabbit (0.58) and opossum (0.12) were also low (Fig. 1A).\n\nThe gene is measured well in every species: adult brain carried 63.2 RPKM in human, 91.6 in macaque, 135.5 in rat, 117.4 in mouse, 39.4 in rabbit, and 143.0 in opossum. The difference is therefore specific to liver, where the human level matched that of brain.",
+      "limitations": "RPKM values from different genomes are only roughly comparable, which is why the liver-to-brain ratios below are the main between-study test. Macaque liver samples vary more than twentyfold, and the human value rests on 7 samples from teenagers to seniors.",
+      "data": "Cardoso-Moreira et al. 2019 developmental series (ArrayExpress E-MTAB-6814, 6813, 6798, 6811, 6782, 6833), authors’ RPKM tables",
+      "method": "Genes were matched by Ensembl one-to-one orthologs (release 75). Adult stages were human teenager to senior, macaque 3 to 22 years, mouse postnatal day 63, rat days 42 and 112, rabbit days 84 and 186, and opossum the two oldest stages. Medians are over samples, with no rescaling between species."
+    },
+    {
+      "heading": "Mouse and rat livers stay near zero at every stage from embryo to adult, while human liver gains *SLC6A1* from mid-gestation and reaches adult levels in infancy.",
+      "body": "Across 14 sampled stages of mouse liver, the highest median was 0.22 RPKM (embryonic day 17.5), and across 15 stages of rat liver it was 0.85 (postnatal day 112). Human liver was at 0.59 or less before 12 weeks after conception, between 3.4 and 22.7 at 12 to 20 weeks, 7.0 in newborns, and between 53.8 and 113.5 from infancy to old age. Macaque liver followed the human pattern, reaching 87.2 at its highest stage (Fig. 1B).\n\nThe rodent result is therefore not a matter of sampling the wrong age. No stage of mouse or rat liver approaches the level human liver reaches by infancy.",
+      "limitations": "Stage medians rest on 1 to 5 samples. Single rodent samples reach 2.6 RPKM in mouse and 4.0 in rat, so rodent liver carries trace amounts rather than none.",
+      "data": "Developmental series (ArrayExpress E-MTAB-6814, 6813, 6798, 6811)",
+      "method": "Median RPKM of all liver samples at each sampled stage, plotted against days after conception (gestation taken as 266 days in human, 165 in macaque, 22 in rat, and 19.5 in mouse; postnatal human stages at the middle of their age range)."
+    },
+    {
+      "heading": "Within each study, human and macaque livers hold 6.0% to 141% of their brain’s *SLC6A1* mRNA, and mouse and rat livers hold 0.34% or less.",
+      "body": "A ratio between two organs of the same animals and study cancels differences in units, sequencing depth, and annotation. Human liver held 105% of the brain level in the developmental series, 29% in the GTEx portal (31.8 against 111.2 TPM), 32% in the HPA processing of GTEx, and 141% in HPA’s own samples. Macaque liver held 31% in the developmental series and 6.0% in the nine-tissue study [7][8], where macaque liver carried 23 TPM. Mouse and rat livers held 0.34% (rat) and 0.008% (mouse) in the developmental series, 0.045% in Tabula Muris Senis (0.33 against 718 counts per million, 49 and 50 mice) [9], 0.066% in the rat BodyMap (24 samples each) [10], and zero in the nine-tissue study, where all three mouse strains and all three rat strains gave 0.1 TPM or less, compared with 216 and 280 TPM in brain (Fig. 1C).\n\nCow liver in the nine-tissue study also carried none, so the pattern may reflect a gain in primates rather than a loss in rodents.",
+      "limitations": "The ratio assumes that brain *SLC6A1* is comparable across species, but brain levels vary nearly fourfold between them. Two of the six human and macaque values, the GTEx portal and HPA’s processing of GTEx, rest on the same GTEx samples. The nine-tissue study has one macaque and one cow group. In the rat BodyMap, raw liver values rose with age, from 1.7 to 13.6 FPKM between 6 and 104 weeks, still a small fraction of the brain level.",
+      "data": "Merkin et al. 2012 (GEO GSE41637) via Expression Atlas E-MTAB-2798, 2799, 2800, 2801; Tabula Muris Senis bulk (GEO GSE132040); rat BodyMap (GEO GSE53960); HPA release 26 tissue RNA; GTEx v8 portal medians; developmental series",
+      "method": "Expression Atlas values are the middle of the five quantiles reported for each animal group, with the median taken over strains. Tabula Muris Senis used counts per million in mice aged 3 months or more, the rat BodyMap FPKM rescaled to one million per sample at 6, 21, and 104 weeks, HPA normalized TPM (cerebral cortex for its own samples), and GTEx brain cortex."
+    },
+    {
+      "heading": "In three human single-cell studies, 8.6% to 75.0% of hepatocytes carry *SLC6A1* reads, compared with under 1% of mouse hepatocytes that readily show *Slc6a13*.",
+      "body": "Hepatocytes with one or more *SLC6A1* reads were 42.6% of 1,551 in Tabula Sapiens [13], 8.6% of 19,811 whole cells and 50.3% of 30,576 nuclei in Andrews et al. [14], and 75.0% of 10,991 nuclei in Guilliams et al. [15]. In each of the three human datasets, a hepatocyte group had the highest *SLC6A1* detection of any liver cell type with at least 100 cells. In Tabula Muris Senis [16], 0.86% of 1,162 Smart-seq2 hepatocytes and 0 of 2,929 droplet hepatocytes had *Slc6a1* reads (no mouse above 5.1%), while 47.8% and 74.3% had *Slc6a13* reads (Fig. 1E). HPA’s single-cell data (release 26) give hepatocytes 47.2 normalized counts per million of *SLC6A1* [12].",
+      "limitations": "Detection depends on assay. Whole-cell droplet data from one human study gave 8.6%, compared with 50.3% for nuclei from the same four donors, and donors ranged from 4.0% to 89.6%. The two highest human values come from nuclei, and no mouse nuclei were compared, although whole human cells alone (8.6% and 42.6%) still exceed mouse cells. Tabula Sapiens contributes 2 liver donors. Detecting one read says little about how much protein a cell makes.",
+      "data": "CELLxGENE Census 2023-12-15 source files: Tabula Sapiens (53d208b0), Andrews et al. 2022 (ddb22b3d), Guilliams et al. 2022 (e84f2780), Tabula Muris Senis liver Smart-seq2 (4546e757) and droplet (6202a243); HPA release 26 single-cell types",
+      "method": "Raw counts of cells from donors without disease (Tabula Sapiens liver cells only), grouped by the authors’ cell-type label, assay, and suspension type; share of cells with at least one count, and per donor for donors with at least 20 hepatocytes [17]."
+    },
+    {
+      "heading": "In human liver, *SLC6A1* mRNA is comparable to or above that of the GABA transporters credited to hepatocytes, whereas rodent livers carry those transporters without *Slc6a1*.",
+      "body": "In the developmental series, adult human liver carried 66.1 RPKM of *SLC6A1*, compared with 19.9 of *SLC6A12* and 17.2 of *SLC6A13*. GTEx liver gave 31.8, 18.0, and 15.2 TPM, and HPA’s hepatocytes 47.2, 39.8, and 39.1 normalized counts per million. HPA’s consensus liver values were 82.4, 68.3, and 36.8 normalized TPM, although its processing of GTEx alone gave 27.7, 11.3, and 36.8, the one human bulk measure in which *SLC6A13* exceeded *SLC6A1*. In mouse liver, the same genes were 0.009, 81.5, and 173.0 RPKM in the developmental series and 0.33, 77.6, and 209.9 counts per million in Tabula Muris Senis; in rat liver, 0.46, 37.1, and 245.9 RPKM and 0.25, 38.0, and 188.0 per million in the BodyMap (Fig. 1D). In three of the four human single-cell datasets, more hepatocytes carried *SLC6A1* than *SLC6A13* reads.\n\nThe account of hepatic GABA uptake built in rodents rests on GAT2 and BGT1 [3][4]. It therefore leaves out the transporter that is the most abundant of the three in most human datasets.",
+      "limitations": "Transcript levels do not give transport capacity, and the transporters differ in affinity and substrate range. *SLC6A6* and *SLC6A8*, which also carry GABA-related substrates, were not compared.",
+      "data": "Developmental series; GTEx v8 portal medians; HPA release 26 tissue RNA and single-cell types; Tabula Muris Senis bulk; rat BodyMap; CELLxGENE single-cell files above",
+      "method": "Adult liver medians of the three genes within each dataset, compared only within that dataset. HPA’s consensus value for each gene is the higher of its own and its GTEx value."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Antibody staining has not confirmed GAT1 protein in human hepatocytes, and the published staining results conflict",
+      "body": "HPA’s consensus staining call is not detected in hepatocytes and cholangiocytes, with its reliability rated enhanced, although one of its two antibodies scored hepatocytes as medium and the other as not detected [12]. A liver cancer study interpreted HPA’s images from the same two antibodies as showing staining in normal human liver and reported staining of normal mouse liver with a third antibody [5]. Mouse hepatocytes carry almost no *Slc6a1* mRNA in any dataset, which casts doubt on that antibody’s specificity. A protein abundance database lists GAT1 in some human liver proteomes and in none from mouse or rat liver [18]. If human hepatocytes translate little of the mRNA, the species difference would not matter for function."
+    },
+    {
+      "heading": "Rodent livers carry trace *Slc6a1* rather than none, and some rodent samples reach a few RPKM",
+      "body": "Single liver samples reached 2.6 RPKM in mouse and 4.0 in rat in the developmental series, and raw rat BodyMap values rose to 13.6 FPKM at 104 weeks. A few mouse hepatocytes carried reads (up to 5.1% in one mouse). The contrast is therefore one of level, 145-fold between adult human and rat liver in the developmental series. These healthy-tissue data also cannot exclude a rodent hepatocyte program induced by stress or disease."
+    },
+    {
+      "heading": "The consequence for GABA handling and drugs is untested, and tiagabine blocks GAT1 rather than entering cells through it",
+      "body": "No study has measured GAT1-dependent GABA uptake, tiagabine binding, or tiagabine effects in human hepatocytes. Tiagabine is an inhibitor rather than a substrate, so it would be expected to bind hepatocytes and block their GABA uptake without itself being carried into the cells. Tiagabine exposure rises in people with impaired liver function because the liver eliminates the drug [19], a link that does not involve GAT1."
+    },
+    {
+      "heading": "Only two primates were sampled, so when and why liver gained GAT1 is unknown",
+      "body": "Human and macaque carry hepatic *SLC6A1*, while rabbit, opossum, cow, mouse, and rat do not. These species cannot show whether the gain is shared by all primates, arose in the primate lineage, or occurred more than once, and the macaque values vary more than twentyfold between animals."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure GAT1 protein in liver",
+        "plan": "In liver from human surgical resections, macaques, mice, and rats, quantify GAT1 by targeted mass spectrometry of conserved peptides, and stain with an antibody validated on brain and on *Slc6a1* knockout tissue, scaling each to hepatocyte content.",
+        "outcomes": "GAT1 peptides in human and macaque hepatocytes and none in rodent liver would extend the claim to protein. Low or patchy human protein would limit it to a subset of cells or donors, and no protein in any species would leave an mRNA difference of no functional consequence."
+      },
+      {
+        "title": "Test GABA uptake in hepatocytes",
+        "plan": "In primary human, mouse, and rat hepatocytes, measure uptake of labeled GABA with and without tiagabine or another selective GAT1 blocker, and with a GAT2 blocker, across donors.",
+        "outcomes": "A tiagabine-sensitive share of uptake in human but not rodent hepatocytes would show that the extra transporter works. A small share would suggest that GAT2 and BGT1 dominate despite the RNA, and none would point to a translational or trafficking block."
+      },
+      {
+        "title": "Image hepatic GAT1 in primates",
+        "plan": "Use a GAT1 PET tracer already evaluated in macaque brain [23] to measure liver uptake in macaques and rats, with and without tiagabine blockade.",
+        "outcomes": "Blockable liver signal in macaques and not in rats would show GAT1 in living primate liver and make human imaging possible. Unblockable signal would reflect nonspecific binding, and no signal would argue against meaningful hepatic protein."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could drugs that block GAT1 act on the human liver?",
+      "a": "If human hepatocytes make the protein, tiagabine and other GAT1 inhibitors could bind there and change how the liver takes up and releases GABA. Hepatic GABA release has been tied to hyperinsulinemia in diet-induced obesity, and in people with obesity, liver expression of GABA transporters tracked glucose disposal [3], but GAT1 is not among the liver transporters that study names. An effect of GAT1 blockers on this pathway would not appear in rodent tests. Glucose and insulin measures in patients starting tiagabine would be a first, indirect check."
+    },
+    {
+      "q": "Which rodent findings on liver GABA and taurine transport might not carry over?",
+      "a": "Rat hepatic taurine uptake has been assigned to GAT2 [20], and mice lacking GAT2 change their liver taurine levels [21]. Reviews of peripheral GABA list the hepatocyte transporters without GAT1 [22]. In human liver, a second GABA transporter, GAT1, could share these jobs, so human hepatocyte or liver-slice experiments would be needed before transferring rodent conclusions."
+    }
+  ],
+  "prior_art": "*SLC6A1* mRNA in normal human liver was reported in a study of liver cancer, which found it lower in tumors and described staining in HPA’s images of normal human liver and in normal mouse liver [5]. HPA release 26 groups the gene’s tissue RNA as enriched in brain, liver, and retina and lists it in hepatocytes in its single-cell data [12]. The mouse gene was described as expressed only in brain by Northern and Western blots [2], a review states that GAT1 is not expressed in liver [1], and studies of hepatic GABA transport list other family members [3][22]. Rodent hepatic GABA and taurine uptake has been attributed to GAT2 [4][20][21]. We add an explicit contrast between human and rodent hepatocytes, replicated across bulk and single-cell datasets, in which rodent liver lacks the mRNA at every stage and human liver gains it from mid-gestation. We also point out that the rodent-based account of hepatic GABA transport omits a transporter that human hepatocytes carry.",
+  "data": [
+    {
+      "name": "Cardoso-Moreira et al. 2019 developmental series (ArrayExpress)",
+      "detail": "Authors’ RPKM tables for liver and brain across development in human, macaque, mouse, rat, rabbit, and opossum (E-MTAB-6814, 6813, 6798, 6811, 6782, 6833).",
+      "links": [
+        {
+          "label": "ebi.ac.uk/biostudies (E-MTAB-6814)",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6814"
+        }
+      ]
+    },
+    {
+      "name": "Merkin et al. 2012 via Expression Atlas",
+      "detail": "Tissue TPM for cow, rhesus macaque, rat, and mouse (GEO GSE41637), reprocessed as E-MTAB-2798, 2799, 2800, and 2801.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/gxa (E-MTAB-2799)",
+          "url": "https://www.ebi.ac.uk/gxa/experiments/E-MTAB-2799"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Muris Senis bulk RNA-seq (GEO GSE132040)",
+      "detail": "Gene counts for liver of 49 mice and brain of 50 mice aged 3 months or more.",
+      "links": [
+        {
+          "label": "GSE132040",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"
+        }
+      ]
+    },
+    {
+      "name": "Rat BodyMap (GEO GSE53960)",
+      "detail": "Per-sample FPKM for liver and brain of 24 rats each, aged 6, 21, and 104 weeks.",
+      "links": [
+        {
+          "label": "GSE53960",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53960"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 portal and Human Protein Atlas release 26",
+      "detail": "GTEx median gene TPM per tissue; HPA tissue RNA from its own samples and from its processing of GTEx, single-cell type values, and normal tissue staining for GAT1.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        },
+        {
+          "label": "v26.proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/"
+        }
+      ]
+    },
+    {
+      "name": "CELLxGENE Census 2023-12-15 source files",
+      "detail": "Liver single-cell data of Tabula Sapiens (53d208b0), Andrews et al. 2022 (ddb22b3d), Guilliams et al. 2022 (e84f2780), and Tabula Muris Senis Smart-seq2 (4546e757) and droplet (6202a243).",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Zhou and Danbolt 2013, Frontiers in Endocrinology. “GABA and glutamate transporters in brain.”",
+      "url": "https://doi.org/10.3389/fendo.2013.00165"
+    },
+    {
+      "n": 2,
+      "text": "Cai et al. 1998, Neuroreport. “Nuclear proteins from liver and kidney bind a 37 bp sequence in the 5′ upstream region of the mGAT1 gene.”",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9926847/"
+    },
+    {
+      "n": 3,
+      "text": "Geisler et al. 2021, Cell Reports. “Hepatocyte membrane potential regulates serum insulin and insulin sensitivity by altering hepatic GABA release.”",
+      "url": "https://doi.org/10.1016/j.celrep.2021.109298"
+    },
+    {
+      "n": 4,
+      "text": "Kubo et al. 2016, Biological and Pharmaceutical Bulletin. “Impact of SLC6A transporters in physiological taurine transport at the blood–retinal barrier and in the liver.”",
+      "url": "https://doi.org/10.1248/bpb.b16-00597"
+    },
+    {
+      "n": 5,
+      "text": "Zhang et al. 2021, Cancer Management and Research. “A miR-212-3p/SLC6A1 regulatory sub-network for the prognosis of hepatocellular carcinoma.”",
+      "url": "https://doi.org/10.2147/CMAR.S308986"
+    },
+    {
+      "n": 6,
+      "text": "Cardoso-Moreira et al. 2019, Nature. “Gene expression across mammalian organ development.”",
+      "url": "https://doi.org/10.1038/s41586-019-1338-5"
+    },
+    {
+      "n": 7,
+      "text": "Merkin et al. 2012, Science. “Evolutionary dynamics of gene and isoform regulation in mammalian tissues.”",
+      "url": "https://doi.org/10.1126/science.1228186"
+    },
+    {
+      "n": 8,
+      "text": "Papatheodorou et al. 2020, Nucleic Acids Research. “Expression Atlas update: from tissues to single cells.”",
+      "url": "https://doi.org/10.1093/nar/gkz947"
+    },
+    {
+      "n": 9,
+      "text": "Schaum et al. 2020, Nature. “Ageing hallmarks exhibit organ-specific temporal signatures.”",
+      "url": "https://doi.org/10.1038/s41586-020-2499-y"
+    },
+    {
+      "n": 10,
+      "text": "Yu et al. 2014, Nature Communications. “A rat RNA-Seq transcriptomic BodyMap across 11 organs and 4 developmental stages.”",
+      "url": "https://doi.org/10.1038/ncomms4230"
+    },
+    {
+      "n": 11,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 12,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.”",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 13,
+      "text": "Tabula Sapiens Consortium 2022, Science. “The Tabula Sapiens: a multiple-organ, single-cell transcriptomic atlas of humans.”",
+      "url": "https://doi.org/10.1126/science.abl4896"
+    },
+    {
+      "n": 14,
+      "text": "Andrews et al. 2022, Hepatology Communications. “Single-cell, single-nucleus, and spatial RNA sequencing of the human liver identifies cholangiocyte and mesenchymal heterogeneity.”",
+      "url": "https://doi.org/10.1002/hep4.1854"
+    },
+    {
+      "n": 15,
+      "text": "Guilliams et al. 2022, Cell. “Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.12.018"
+    },
+    {
+      "n": 16,
+      "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”",
+      "url": "https://doi.org/10.1038/s41586-020-2496-1"
+    },
+    {
+      "n": 17,
+      "text": "CZI Cell Science Program et al. 2025, Nucleic Acids Research. “CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data.”",
+      "url": "https://doi.org/10.1093/nar/gkae1142"
+    },
+    {
+      "n": 18,
+      "text": "Huang et al. 2025, Nucleic Acids Research. “PaxDb v6.0: reprocessed, LLM-selected, curated protein abundance data across organisms.”",
+      "url": "https://doi.org/10.1093/nar/gkaf1066"
+    },
+    {
+      "n": 19,
+      "text": "Lau et al. 1997, Epilepsia. “Pharmacokinetics and safety of tiagabine in subjects with various degrees of hepatic function.”",
+      "url": "https://doi.org/10.1111/j.1528-1157.1997.tb01734.x"
+    },
+    {
+      "n": 20,
+      "text": "Ikeda et al. 2012, American Journal of Physiology–Gastrointestinal and Liver Physiology. “Involvement of γ-aminobutyric acid transporter 2 in the hepatic uptake of taurine in rats.”",
+      "url": "https://doi.org/10.1152/ajpgi.00388.2011"
+    },
+    {
+      "n": 21,
+      "text": "Zhou et al. 2012, Journal of Biological Chemistry. “Deletion of the γ-aminobutyric acid transporter 2 (GAT2 and SLC6A13) gene in mice leads to changes in liver and brain taurine contents.”",
+      "url": "https://doi.org/10.1074/jbc.M112.368175"
+    },
+    {
+      "n": 22,
+      "text": "Saliu et al. 2026, International Journal of Molecular Sciences. “Peripheral GABA signaling in metabolic adaptation and maladaptation.”",
+      "url": "https://doi.org/10.3390/ijms27167141"
+    },
+    {
+      "n": 23,
+      "text": "Gravel et al. 2025, Journal of Nuclear Medicine. “Toward imaging of the GABA transporter type 1 in vivo: quantitative evaluation of 4 novel PET radiotracers in nonhuman primates.”",
+      "url": "https://doi.org/10.2967/jnumed.125.270332"
+    }
+  ],
+  "sketch": "sketches/gat1-human-liver.svg"
+}

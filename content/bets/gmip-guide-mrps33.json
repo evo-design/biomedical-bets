@@ -1,0 +1,220 @@
+{
+  "slug": "gmip-guide-mrps33",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "CRISPR screens",
+    "Off-target effects",
+    "Mitochondrial ribosome"
+  ],
+  "title": "A *GMIP* CRISPRi guide may silence *MRPS33* by a seed match, making *GMIP* falsely resemble mitoribosome genes",
+  "short": "GMIP guide silences MRPS33",
+  "card": "A *GMIP* CRISPRi guide may also silence *MRPS33*, making *GMIP* falsely resemble mitoribosome genes in public screens. Such errors may affect about 5% of one screen's profiles, used to annotate genes.",
+  "significance": "The mitochondrial ribosome profile recorded for *GMIP* by public gene-silencing screens may belong to a different gene, *MRPS33*, which one *GMIP* guide RNA silences by mistake. These screens switch off thousands of genes one at a time and read each cell's RNA. Biologists use them to infer what little-studied genes do, and modelers train prediction programs on them. In leukemia cells that barely express *GMIP*, its profile matched those of the mitochondrial ribosome's small-subunit genes more closely than any other gene's did. If the profile comes from the guide, *GMIP* has no mitochondrial role to explain and the reference data contain a misattributed entry. A scan of that screen suggests that about 5% of its profiles may share this explanation and could be flagged before others build on them.",
+  "summary": "We propose that the mitochondrial ribosome-like profile recorded for *GMIP* in public Perturb-seq screens, which silence one gene per cell by CRISPR interference (CRISPRi) and read each cell's RNA, may be an off-target effect of one of its two guide RNAs. That guide matches the promoter of *MRPS33*, a protein of the small (28S) subunit of the mitochondrial ribosome, and silences it. In the genome-wide K562 screen [1], the 182 cells carrying the *GMIP* guide pair correlate with *MRPS35* knockdown at r = 0.84, 13 of their 20 most similar knockdowns are MRPS genes, and mitochondrially encoded transcripts fall (*MT-CO3* z = −1.35). By mean correlation with the 29 MRPS knockdowns, *GMIP* is the most mitoribosome-like of the 4,286 non-MRPS knockdowns with a phenotype (Fig. 1B). The screen's cluster table lists *GMIP* beside its 28S mitoribosome cluster without comment [1]. Yet K562 cells barely express *GMIP* (0.055 transcripts per control cell), knocking *GMIP* out has no growth effect in DepMap's 1,208 cancer cell lines (mean gene effect 0.16), and the protein is known to carry an interferon-regulating motif [2] and to inactivate the GTPase RhoA [3].\n\nThe guide can explain the profile. *GMIP* guide A matches the *MRPS33* promoter over its 11 nucleotides next to the protospacer-adjacent motif (PAM), the short sequence Cas9 needs beside its target, and ends 10 bp upstream of the start site (Fig. 1A). The same site is the target of the most active of 24 scored *MRPS33* CRISPRi guides [4], which *MRPS33*'s own guide pair in the screen uses. Such PAM-proximal seed matches are the main known source of CRISPRi off-target silencing [5][6]. Under the *GMIP* pair, *MRPS33* mRNA falls to z = −0.80, third lowest of 9,866 knockdowns and close to *MRPS33*'s own guides (−0.86). The other 32 small-subunit knockdowns leave it at a median of −0.005 (Fig. 1C), so the loss is not a downstream effect of mitoribosome failure. The same pair lowers *MRPS33* in three more screens: in RPE1 cells (z = −0.81, sixth of 2,393) [1] and in HEK293T and HCT116 cells (log2 fold changes −1.2 and −1.16, first of 4,297 and of 8,987 perturbed genes) [7] (Fig. 1D). Such a match can arise by chance in a guide chosen for its intended gene. Because K562 cells barely express *GMIP*, the screen data gave no sign that the profile came from another gene.\n\nA guide for an unrelated gene supports this explanation. One guide of the *PDLIM2* P2 pair matches the same *MRPS33* site over 8 PAM-proximal nucleotides. In K562 cells [1], in an exploratory comparison, this pair lowers *MRPS33* (z = −0.87, second of 10,673 guide pairs, behind one measured in 6 cells), its profile correlates with *MRPS35* knockdown at r = 0.68, and it slows growth (γ = −0.31). The seed-free *PDLIM2* P1 pair does none of these (*MRPS33* z = 0.05, γ = 0.03) [8]. In a primary test in HCT116 single cells, the P2 pair lowered *MRPS33* by 1.13 log2 units, the most of 17,537 guide pairs with at least 50 cells other than *MRPS33*'s own. P1 left it unchanged (−0.01), and *MRPS33*'s own pair gave −1.57 (Fig. 1E). The *GMIP* pair also slows K562 growth (γ = −0.3) [8], so its growth phenotype may share the same cause (Fig. 1F).\n\n*GMIP* is one case of a common pattern. Across the 21,418 guides of the K562 library, an 11- or 12-nucleotide seed match near another gene's start site was accompanied by that gene's knockdown and by a profile resembling that gene's own knockdown in 5.9% of eligible cases, compared with 0.17% for matches 1 to 3 kb away (Fig. 2A). Counting seeds of 11 to 16 nucleotides, 236 guide pairs, 5.2% of those with a phenotype, fit this pattern. In 51 of them the intended target is barely expressed (under 0.1 transcripts per control cell), so their whole profiles are probably off-target. None of these 51 off-target events appears among the candidates of a published seed off-target pipeline, which requires measurable knockdown of the intended target and lists only 2 of these guide pairs at all [6] (Fig. 2B). If the claim holds, *GMIP* does not belong in the mitoribosome module of these screens, and profiles like it could be flagged before they are used to annotate genes or train models. A seed-mutated *GMIP* guide A tested by quantitative PCR would check the case most directly.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: the MRPS33 promoter site with the MRPS33, GMIP, and PDLIM2 guides aligned and their seed matches boxed; a histogram in which GMIP is more similar to MRPS knockdowns than any other knockdown; MRPS33 mRNA across all K562 knockdowns with GMIP near the bottom and other small-subunit knockdowns near zero; MRPS33 under GMIP in four cell lines; and bars showing that the PDLIM2 P2 pair, but not P1, lowers MRPS33 and slows growth like the GMIP and MRPS33 pairs.",
+      "caption": "The *GMIP* guide pair silences *MRPS33*, and its effects follow the seed match. (A) The *MRPS33* promoter site bound by *MRPS33*'s own guide B (protospacer and AGG PAM from −29 to −7 bp of the start site, drawn in the direction of transcription), with *GMIP* guide A (11-nucleotide seed) and *PDLIM2* P2 guide A (8-nucleotide seed at the same site, shifted by one base, with a GGG PAM). (B) Mean correlation of each K562 knockdown profile with the 29 MRPS knockdowns, for the 4,286 non-MRPS knockdowns with a phenotype, *GMIP* among them (gray), and for the MRPS knockdowns themselves, each leaving out its correlation with itself (blue); log scale. (C) *MRPS33* mRNA under each of 9,866 K562 knockdowns, ranked from lowest; the other 32 small-subunit knockdowns in blue. (D) *MRPS33* change under the *GMIP* pair (magenta), *MRPS33*'s own guides where measured (dark), and other small-subunit knockdowns (light blue) in four screens: z-scores for K562 and RPE1, log2 fold changes for HEK293T and HCT116. (E) *MRPS33* change under four guide pairs in K562 (z) and in HCT116 single cells (log2 ratio to non-targeting cells). (F) K562 CRISPRi growth phenotype of the same pairs (γ, mean of two replicates) [8]. In (E) and (F), magenta marks pairs with a seed match at the *MRPS33* site, blue the seed-free *PDLIM2* P1 pair, and dark gray *MRPS33*'s own pair.",
+      "after": 3
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: bars showing that seed matches near start sites explain far more profiles than matches 1 to 3 kb away; a scatter of the 236 explained knockdowns by target expression, with 51 barely expressed targets none of which is in the published candidates; and the 15 knockdowns whose seed-matched gene is a mitochondrial ribosome gene, GMIP to MRPS33 among them.",
+      "caption": "Seed matches near start sites explain about 5% of phenotypic K562 profiles, including some whose intended target is barely expressed. (A) Share of eligible perturbation and gene pairs in which the seed-matched gene falls into its bottom 1% under the perturbation and the perturbation's nearest neighbor is that gene's knockdown or a knockdown resembling it, for matches from 100 bp upstream to 300 bp downstream of the gene's start site (3,661 cases with 11- or 12-nucleotide seeds, 292 with 13 to 16) and for matches 1 to 3 kb away (4,758 and 271). (B) The 236 knockdowns explained this way except one whose target, the *ST20-MTHFS* readthrough, has no expression value, by expression of the intended target in control cells (values below 0.0001 drawn at 0.0001; shading, under 0.1 transcripts per cell) and by correlation with the off-target gene's own knockdown; blue, listed among the candidates of a published pipeline [6]. (C) The 15 knockdowns whose seed-matched gene encodes a mitochondrial ribosome protein (exploratory; 16 matches, as *POLL* has two), with the change in the off-target mRNA; blue, small subunit; violet, large subunit; magenta, *GMIP*.",
+      "after": 4
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In K562 cells, *GMIP* knockdown looks like loss of the mitochondrial small ribosomal subunit, although the cells barely express *GMIP*.",
+      "body": "In the genome-wide K562 screen [1], the *GMIP* guide pair (182 cells) correlated with knockdown of *MRPS35* at r = 0.84, *MRPS21* at 0.82, and *MRPS28* at 0.81, and 13 of its 20 nearest neighbors among the 4,314 other knockdowns with a phenotype were MRPS genes. Mitochondrially encoded transcripts fell (*MT-CO3* z = −1.35, *MT-CO1* −0.94, *MT-ND3* −0.82). Its mean correlation with the 29 MRPS knockdowns, 0.65, was the highest of the 4,286 non-MRPS knockdowns (next, *LONP1* at 0.59; median 0.04) and close to the MRPS knockdowns' own median of 0.56, each leaving out its correlation with itself (Fig. 1B). The screen's Table S3 lists *GMIP* among the 51 genes near its cluster annotated as the 28S mitochondrial ribosomal subunit. Its notes mention off-targets for 2 of its 64 clusters, neither of them this one [1]. *GMIP* RNA averaged 0.055 transcripts per control cell and *GMIP* is not among the measured genes, so its own knockdown cannot be seen. Cas9 knockout of *GMIP* in DepMap 26Q1 gave a mean gene effect of 0.16 across 1,208 cell lines, none below −0.5.",
+      "limitations": "All small-subunit knockdowns resemble one another, so the similarity alone cannot say which subunit is lost. Knockout in cancer cell lines does not rule out a role for *GMIP* in other cells.",
+      "data": "Replogle et al. 2022 K562 genome-wide Perturb-seq pseudobulk (figshare 20029387) and Table S3; DepMap Public 26Q1 Chronos gene effects",
+      "method": "One guide pair per target was kept (the one with most cells); knockdowns with a phenotype passed the screen's energy test at a Benjamini–Hochberg q below 0.05. Correlations are Pearson on the released z-normalized profiles. The pairwise values use the 2,000 genes most variable across all 9,866 knockdowns, and the mean correlations and nearest neighbors the 2,000 most variable across the 4,315 knockdowns with a phenotype, with z clipped at ±10."
+    },
+    {
+      "heading": "*GMIP* guide A seed-matches the most active *MRPS33* CRISPRi site, and *MRPS33* mRNA falls under the *GMIP* pair in four screens but not under other small-subunit knockdowns.",
+      "body": "Guide A (GACGCAGCAGAGCCGGGTAG) is identical to the *MRPS33* promoter at its 11 PAM-proximal positions, beside an AGG PAM, and differs at 8 of 20 positions, all outside the seed. Its partner, guide B, matches there over at most 6 nucleotides. The guide designed for this site is the most active of 24 scored *MRPS33* CRISPRi guides (activity 1.29) [4] and serves as *MRPS33* guide B in the screen. In K562 cells, *MRPS33* mRNA under the *GMIP* pair was z = −0.8, third lowest of 9,866 knockdowns (0.03%), behind *MRPS33*'s own pair (−0.86) and *PABPC4* (−0.81). The other 32 small-subunit knockdowns gave a median of −0.005 (range −0.16 to 0.22) (Fig. 1C). In RPE1 cells [1] it was −0.81, sixth of 2,393 (0.3%), compared with −0.93 for *MRPS33*'s own pair and a median of 0.01 for 30 other small-subunit knockdowns, one of which (*MRPS34*) also lowered *MRPS33*. In the X-Atlas/Orion screens [7], it was −1.2 log2 units in HEK293T (190 cells; first of 4,297 perturbed genes) and −1.16 in HCT116 (121 cells; first of 8,987), with medians of 0.051 and −0.001 for the other 4 and 24 small-subunit knockdowns (Fig. 1D). Guide A also matches the *ARL2* promoter over 11 nucleotides (GGG PAM, 444 bp upstream) and the *ELF3* promoter over 12 (22 bp downstream). In HCT116 the pair lowers *ARL2* by 2.52 (first) and *ELF3* by 2.05 (second).",
+      "limitations": "All four screens use the same guide pair, so they confirm the reagent's effect without testing the mechanism independently. The fall in mitochondrially encoded transcripts seen in K562 cells did not appear in RPE1 cells (*MT-CO3* z = 0.24) or HCT116 cells (*MT-CO1*, *MT-CO3*, and *MT-ND3* log2 changes of −0.09 to 0.01 under the *GMIP* pair, and 0.03 to 0.09 under *PDLIM2* P2), where *MRPS33*'s own pair lowered them only modestly (−0.27 to −0.12). The two guides are delivered together, no public data separate them, and none of the public screens we examined pairs a seed-free *GMIP* guide with an *MRPS33* readout.",
+      "data": "hg38 and MANE Select v1.5; hCRISPRi-v2 activity scores (Horlbeck et al. 2016, supplementary file 1); Replogle et al. 2022 K562 and RPE1 pseudobulk; X-Atlas/Orion differential-expression tables (PIE release)",
+      "method": "Each guide was compared with every NGG protospacer within 600 bp of the start site on both strands; the seed is the run of identical positions next to the PAM. The primary test is the K562 test that *MRPS33* falls under the *GMIP* pair but not under the other small-subunit knockdowns; the other cell lines are exploratory checks. HEK293T and HCT116 values are log2 fold changes against non-targeting cells, clipped at ±5 before ranking."
+    },
+    {
+      "heading": "An unrelated *PDLIM2* guide that seeds the same site lowers *MRPS33* in K562 and HCT116 cells, while a seed-free *PDLIM2* guide does not.",
+      "body": "*PDLIM2* P2 guide A matches the *MRPS33* site over 8 PAM-proximal nucleotides, shifted by one base, beside a GGG PAM; the *PDLIM2* P1 guides match at most 5. In K562 cells [1] the P2 pair (43 cells) lowered *MRPS33* to z = −0.87, second of 10,673 guide pairs, behind one measured in 6 cells, reduced *MT-CO3* (−1.36), and correlated with *MRPS35* knockdown at r = 0.68. The P1 pair (242 cells) gave 0.05 and −0.03. In HCT116 single cells [7], in a primary test, the P2 pair (180 cells) lowered *MRPS33* by 1.13 log2 units, 15th of the 19,820 targeting pairs other than *MRPS33*'s and the lowest of 17,537 with at least 50 cells (every pair below it had 9 cells or fewer). P1 (113 cells) gave −0.01 and *MRPS33*'s own pair −1.57. The *GMIP* pair gave −1.08, third among pairs with at least 50 cells (Fig. 1E). P2 did not lower *PDLIM2* itself (−0.08, against −0.59 for P1), *ARL2* (0.00), or *ELF3* (0.09). In the K562 growth screen [8], P2 slowed growth (γ = −0.31), as did the *GMIP* (−0.3) and *MRPS33* (−0.57) pairs, and P1 did not (0.03) (Fig. 1F).",
+      "limitations": "The K562 comparison is exploratory. The *PDLIM2* guides, like those of *GMIP*, are delivered as pairs in both screens, so the seed guide's effect has not been separated from its partner's.",
+      "data": "Replogle et al. 2022 K562 pseudobulk; X-Atlas/Orion HCT116 single cells (Hugging Face, 109 files); K562 CRISPRi growth phenotypes (Replogle et al. 2022, eLife supplementary file 2)",
+      "method": "For each HCT116 guide pair, UMIs of a gene were summed over cells passing the dataset's guide filter and compared with the count expected from the pair's total UMIs and the gene's share in 165,777 non-targeting cells, as log2((observed + 0.5)/(expected + 0.5)). The primary prediction was *MRPS33* at or below −0.5 and in the bottom 1% of targeting pairs for P2, above −0.2 for P1, with *MRPS33*'s own pair at or below −0.5 as the control."
+    },
+    {
+      "heading": "Seed matches near start sites explain about 5% of phenotypic K562 profiles, 51 of them for barely expressed targets.",
+      "body": "We scanned all 21,418 guides of the K562 library for seed matches of at least 11 nucleotides with an NGG PAM within 3 kb of every MANE Select start site. A case counted when the matched gene fell into its bottom 1% under the perturbation and the perturbation's nearest neighbor was that gene's knockdown or a knockdown correlating with it at r of 0.5 or more. For 11- or 12-nucleotide seeds between 100 bp upstream and 300 bp downstream of the start site, 217 of 3,661 eligible cases met both conditions (5.9%) in 210 knockdowns, against 8 of 4,758 (0.17%) for matches 1 to 3 kb away, about 211 more than the 6.2 expected. For 13 to 16 nucleotides, the counts were 26 of 292 (8.9%) and 2 of 271 (0.74%) (Fig. 2A). The scan recovered *GMIP* to *MRPS33*, its positive control. In all, 236 of 4,509 phenotypic guide pairs (5.2%) met both conditions. In 51 of them the intended target averaged under 0.1 transcripts per control cell. None of these 51 events is among the 212,053 rows of a published pipeline's K562 candidate table, which lists only 2 of the 51 guide pairs at all (with other off-target genes), has no *GMIP* row, and does list *PDLIM2* P2 to *MRPS33* [6]. Of all 243 explained cases, 86 appear in that table (Fig. 2B). An exploratory count found 15 knockdowns whose seed-matched gene encodes a mitochondrial ribosome protein. They include two knockdowns, *PGAM5* and *RMDN3*, whose clustering with the mitochondrial ribosome the screen's authors had attributed to suspected off-target knockdown [1] (Fig. 2C).",
+      "limitations": "The criteria count resemblance to one gene's knockdown, so off-targets of genes without a phenotype of their own are missed, and correlated modules can produce chance agreements. The count of mitochondrial ribosome cases is exploratory.",
+      "data": "K562 genome-wide library (sgrna_replogle.csv, perturb_seed repository); hg38; MANE Select v1.5; Replogle et al. 2022 K562 pseudobulk; published K562 seed off-target candidate table (perturb_seed_reproduce repository)",
+      "method": "Matches identical to a guide over all 20 positions, matches at the target's own gene, genes with a near-perfect match of either guide in the window, and genes whose start site lies within 5 kb of the target's own were excluded. Nearest neighbors were found among phenotypic knockdowns of other genes by Pearson r on the 2,000 most variable genes; the bottom 1% was taken over all targeting knockdowns except the gene's own. The scan, with these window bounds, strata, criteria, and calibration case, is the primary analysis."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Every *GMIP* profile with *MRPS33* measured comes from one co-delivered guide pair, so the seed match itself has not been tested.",
+      "body": "All four screens use the same two guides, delivered together, so their agreement shows what this reagent does without showing why. No public screen we examined pairs a seed-free *GMIP* guide with an *MRPS33* readout. The *PDLIM2* P2 guide supports the seed mechanism, but its K562 comparison is exploratory, and it too is delivered as a pair, so its seed guide has not been tested alone. The off-target loss of *MRPS33* is well supported, but its mechanism remains inferred."
+    },
+    {
+      "heading": "Guide A also silences *ARL2* and *ELF3*, so the *GMIP* profile may mix the loss of several genes.",
+      "body": "Guide A seeds the *ARL2* and *ELF3* promoters as well, and with UMIs summed per guide pair over HCT116 single cells, the pair lowers *ARL2* by 2.74 and *ELF3* by 1.89 log2 units, more than it lowers *MRPS33* (1.08). *MRPS33*'s own reference pair, measured the same way, also lowers *ARL2* (2.08) and *ELF3* (1.35), so the two profiles may match closely partly because both remove these genes. The resemblance to other small-subunit knockdowns, which leave *MRPS33* unchanged, still points to *MRPS33* as the main cause, but how much each off-target gene contributes to the *GMIP* profile is unknown."
+    },
+    {
+      "heading": "The estimate that about 5% of profiles share this explanation rests on loose criteria and may include chance agreements.",
+      "body": "A case counted when a seed-matched gene fell into its bottom 1% and the profile resembled that gene's knockdown or one correlating with it at r of 0.5 or more. Knockdowns in large correlated modules, such as the ribosome or mitoribosome, can meet this by chance, and distant matches give a background of 0.17%. For the 51 knockdowns with barely expressed targets, the whole profile is called probably off-target based only on single-cell RNA counts, which may understate expression. The figure could be too high for these reasons, or too low because off-targets of genes with no phenotype of their own are missed."
+    },
+    {
+      "heading": "Showing that this profile is misattributed does not show that *GMIP* lacks a mitochondrial role.",
+      "body": "The case against a mitochondrial role rests on low *GMIP* RNA in K562 cells and on no growth effect of knockout across 1,208 cancer cell lines. Neither says much about other cell types or about effects that do not slow growth. In HCT116 cells, which express *GMIP*, the pair lowers it by 2.79 log2 units, so any phenotype there mixes on-target and off-target loss. The claim removes the evidence for a mitochondrial role but leaves the possibility of one open."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Separate the two *GMIP* guides",
+        "plan": "In K562 cells with dCas9-KRAB, deliver *GMIP* guide A alone, guide A with its seed mutated, *GMIP* guide B, *MRPS33* guide B, and a non-targeting guide, each in triplicate. Measure *MRPS33* and *GMIP* mRNA by quantitative PCR together with mitochondrially encoded transcripts.",
+        "outcomes": "A fall of at least 40% in *MRPS33* mRNA under guide A alone, with no fall under the seed-mutated guide A or guide B, would tie the profile to the seed match. A smaller fall would suggest a partial contribution. A seed-mutated guide that still lowers *MRPS33*, or a guide A that leaves it unchanged, would call for another explanation."
+      },
+      {
+        "title": "Rescue and profile single guides",
+        "plan": "Express *MRPS33* from a cDNA that lacks its promoter in K562 cells and run single-guide Perturb-seq on *GMIP* guide A, seed-mutated guide A and guide B, and the *PDLIM2* P1 and P2 guides, with and without the cDNA. Measure each guide's correlation with the small-subunit knockdowns, mitochondrially encoded transcripts, and growth.",
+        "outcomes": "If the cDNA reverses the mitoribosome-like profile and slower growth under guide A and *PDLIM2* P2, while guide B shows no mitoribosome signal, the *GMIP* entry is misattributed. Partial reversal would leave room for a second off-target site. A mitoribosome profile under guide B alone would reopen a mitochondrial role for *GMIP*."
+      },
+      {
+        "title": "Audit seed matches across the screen",
+        "plan": "For a sample of the 236 flagged knockdowns, starting with the 51 whose targets are barely expressed, build a pooled single-guide library that pairs each guide with a seed-mutated version, and profile them in K562 cells. Release confirmed cases as flags for the public screens, and recheck gene annotations and model benchmarks that rely on these profiles.",
+        "outcomes": "If most sampled profiles disappear when the seed is mutated, the estimate of about 5% stands and the flags belong in the reference data. If only some do, the criteria need tightening before flags are issued. If few do, the scan mostly picks up correlated modules, and *GMIP* would remain a single case."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could *GMIP* still have a mitochondrial role?",
+      "a": "Nothing here supports one. Every *GMIP* profile with *MRPS33* measured comes from the same guide pair, and none of the public screens we examined pairs a seed-free *GMIP* guide with an *MRPS33* readout. HCT116 cells express *GMIP*, and the pair lowers it there by 2.79 log2 units. A Cas9 knockout of *GMIP* in those cells, read by RNA sequencing, would show whether losing the gene affects mitochondrial transcripts at all."
+    },
+    {
+      "q": "What should users of these screens do with such profiles?",
+      "a": "Flag knockdowns whose intended target is not detectably expressed and whose guide seeds the promoter of a gene whose own knockdown the profile resembles. In the K562 screen 51 knockdowns fit that description, and a pipeline that requires measurable knockdown of the intended target calls none of them [6]. Models trained to predict knockdown effects from these screens would otherwise learn the *MRPS33* profile as the effect of losing *GMIP*."
+    },
+    {
+      "q": "Is the *MRPS33* reference knockdown itself clean?",
+      "a": "Not entirely. *MRPS33* guide B shares 12 PAM-proximal nucleotides with the *ARL2* promoter site that *GMIP* guide A also seeds, and in HCT116 single cells *MRPS33*'s own pair lowers *ARL2* by 2.08 log2 units. Both reagents therefore remove *ARL2* as well as *MRPS33*, which makes the *GMIP* profile match the *MRPS33* reference especially closely. Its resemblance to the other small-subunit knockdowns, which leave *MRPS33* unchanged, points to *MRPS33* loss as the shared cause."
+    }
+  ],
+  "prior_art": "Seed-driven off-target silencing by CRISPRi is established. In a systematic study most off-targets were explained by matches between the PAM-proximal half of the guide and genomic sequence near start sites [5]. Hartman, Blair, and colleagues built a pipeline that nominates such events in Perturb-seq data when cells carrying a guide resemble cells in which the seed-matched gene is silenced [6]. Their K562 candidate table lists the *PDLIM2* P2 to *MRPS33* event but has no *GMIP* row, because the method requires measurable knockdown of the intended target. The original screen paper attributed the clustering of two knockdowns, *PGAM5* and *RMDN3*, with the large mitochondrial ribosomal subunit to suspected off-target knockdown. Its cluster table lists *GMIP* beside the 28S mitoribosome cluster without comment [1]. We add the *GMIP* to *MRPS33* attribution, its replication in four screens and with an unrelated guide at the same site, and an estimate of how many profiles in the K562 screen may share this explanation, including those of barely expressed targets that the published pipeline does not nominate.",
+  "data": [
+    {
+      "name": "Genome-scale Perturb-seq, K562 and RPE1 (Replogle et al. 2022)",
+      "detail": "z-normalized pseudobulk profiles of 10,673 K562 and the RPE1 guide pairs (figshare 20029387) and the cluster table (Table S3). Accessed December 2026.",
+      "links": [
+        {
+          "label": "figshare 20029387",
+          "url": "https://plus.figshare.com/articles/dataset/_Mapping_information-rich_genotype-phenotype_landscapes_with_genome-scale_Perturb-seq_Replogle_et_al_2022_processed_Perturb-seq_datasets/20029387"
+        }
+      ]
+    },
+    {
+      "name": "X-Atlas/Orion HCT116 and HEK293T (Huang et al. 2025)",
+      "detail": "109 HCT116 single-cell files (3,409,169 cells) read for eight genes and total UMIs per guide pair, and the PIE differential-expression tables of both cell lines. Accessed December 2026.",
+      "links": [
+        {
+          "label": "huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion",
+          "url": "https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion"
+        },
+        {
+          "label": "huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion",
+          "url": "https://huggingface.co/datasets/arcinstitute/PIE_x_atlas_orion"
+        }
+      ]
+    },
+    {
+      "name": "Guide library, activity scores, and growth screen",
+      "detail": "K562 dual-guide library sequences, hCRISPRi-v2 activity scores (Horlbeck et al. 2016) and K562 growth phenotypes (Replogle et al. 2022, eLife).",
+      "links": [
+        {
+          "label": "github.com/AustinHartman/perturb_seed",
+          "url": "https://github.com/AustinHartman/perturb_seed"
+        },
+        {
+          "label": "elifesciences.org/articles/81856",
+          "url": "https://elifesciences.org/articles/81856"
+        }
+      ]
+    },
+    {
+      "name": "Published seed off-target candidates (Hartman et al. 2026)",
+      "detail": "The K562 candidate table, 212,053 rows.",
+      "links": [
+        {
+          "label": "github.com/AustinHartman/perturb_seed_reproduce",
+          "url": "https://github.com/AustinHartman/perturb_seed_reproduce"
+        }
+      ]
+    },
+    {
+      "name": "DepMap Public 26Q1, hg38, and MANE Select v1.5",
+      "detail": "Chronos gene effects of 1,208 cell lines; reference genome and start sites for the seed scans.",
+      "links": [
+        {
+          "label": "depmap.org",
+          "url": "https://depmap.org/portal/"
+        },
+        {
+          "label": "MANE",
+          "url": "https://www.ncbi.nlm.nih.gov/refseq/MANE/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Replogle JM et al. 2022, Cell. “Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.”",
+      "url": "https://doi.org/10.1016/j.cell.2022.05.013"
+    },
+    {
+      "n": 2,
+      "text": "Landau LM et al. 2024, Molecular Cell. “pLxIS-containing domains are biochemically flexible regulators of interferons and metabolism.”",
+      "url": "https://doi.org/10.1016/j.molcel.2024.05.030"
+    },
+    {
+      "n": 3,
+      "text": "Aresta S et al. 2002, Biochemical Journal. “A novel Rho GTPase-activating-protein interacts with Gem, a member of the Ras superfamily of GTPases.”",
+      "url": "https://doi.org/10.1042/bj20020829"
+    },
+    {
+      "n": 4,
+      "text": "Horlbeck MA et al. 2016, eLife. “Compact and highly active next-generation libraries for CRISPR-mediated gene repression and activation.”",
+      "url": "https://doi.org/10.7554/eLife.19760"
+    },
+    {
+      "n": 5,
+      "text": "Rohatgi N et al. 2024, Cell Genomics. “Seed sequences mediate off-target activity in the CRISPR-interference system.”",
+      "url": "https://doi.org/10.1016/j.xgen.2024.100693"
+    },
+    {
+      "n": 6,
+      "text": "Hartman A, Blair JD et al. 2026, bioRxiv. “Systematic identification of seed-driven off-target effects in Perturb-seq experiments.”",
+      "url": "https://doi.org/10.64898/2026.03.27.714658"
+    },
+    {
+      "n": 7,
+      "text": "Huang AC et al. 2025, bioRxiv. “X-Atlas/Orion: Genome-wide Perturb-seq datasets via a scalable fix-cryopreserve platform for training dose-dependent biological foundation models.”",
+      "url": "https://doi.org/10.1101/2025.06.11.659105"
+    },
+    {
+      "n": 8,
+      "text": "Replogle JM et al. 2022, eLife. “Maximizing CRISPRi efficacy and accessibility with dual-sgRNA libraries and optimal effectors.”",
+      "url": "https://doi.org/10.7554/eLife.81856"
+    }
+  ],
+  "sketch": "sketches/gmip-guide-mrps33.svg"
+}

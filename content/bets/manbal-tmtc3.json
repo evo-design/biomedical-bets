@@ -1,0 +1,268 @@
+{
+  "slug": "manbal-tmtc3",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "Uncharacterized proteins",
+    "O-mannosylation",
+    "Protein co-abundance"
+  ],
+  "title": "The uncharacterized protein MANBAL may depend on TMTC3, an enzyme that adds mannose to E-cadherin",
+  "short": "MANBAL and TMTC3",
+  "card": "MANBAL, an uncharacterized protein, tracks TMTC3 in cancer proteomes and is largely lost from E-cadherin pull-downs of cells lacking TMTC3. TMTC3 loss causes a brain malformation that MANBAL might help detect.",
+  "significance": "MANBAL, a small membrane protein with no known function, may rely on TMTC3, an enzyme that attaches mannose sugars to the adhesion protein E-cadherin. Two independent kinds of public data connect them. In cancer cell lines and most tumor types tested, TMTC3 tracks MANBAL more closely than any of thousands of other proteins do. In a published experiment, cells lacking TMTC3 largely lost MANBAL from E-cadherin pull-downs, whereas cells lacking its relative TMTC2 kept it. Proteins linked this tightly often work together, so the pairing would be a first clue to what MANBAL does, perhaps as part of a recently found pathway that puts mannose on cadherins, the proteins that hold cells together. Because losing TMTC3 causes a brain malformation, MANBAL levels could also reveal TMTC3 loss in patient cells.",
+  "summary": "We propose that MANBAL, an uncharacterized membrane protein, may depend on the O-mannosyltransferase TMTC3 for its abundance or for its association with E-cadherin. TMTC1 to TMTC4 are endoplasmic reticulum enzymes that attach single mannose sugars to cadherins and protocadherins [1], and TMTC3 modifies E-cadherin and supports cell adhesion [2]. Biallelic *TMTC3* variants cause cobblestone lissencephaly [3] and periventricular nodular heterotopia with epilepsy [4]. MANBAL is an 85-residue protein with one membrane-spanning segment and no assigned function [5]. Proteins whose abundance covaries closely across many samples often work together [6]. In the CCLE [7] and ProCan [8] cell-line proteomes, TMTC3 tracked MANBAL more closely than any other protein (r = 0.85 across 234 samples from 233 lines and 0.62 across 693 lines), and MANBAL was TMTC3's closest partner in return (Fig. 1A, B). In the CPTAC pan-cancer proteomes [9], TMTC3 ranked first among MANBAL's partners in 7 of 10 tumor types (6 with rank correlation) and within the top 5% in all 10. Outside CPTAC, it ranked 28th of 6,377 proteins in lung squamous carcinoma [10] and 139th of 9,994 in breast cancer [11] (Fig. 1C).\n\nThe second line of evidence comes from a study of E-cadherin pull-downs in BG1 cancer cells lacking different TMTC enzymes [12]. It reported that P-cadherin came down less with E-cadherin in several knockouts and that seven other proteins did so only when TMTC3 was missing. MANBAL appears only as rows in its supplementary tables. In the authors' data, MANBAL gave a signal in 47 of 48 runs from the parental and *TMTC2* knockout clones, which keep TMTC3, compared with 15 of 65 runs from the three clones lacking *TMTC3*, and all of those signals were low-confidence calls (Fig. 1D). Among the 1,014 proteins seen in at least 44 of the 48 TMTC3-intact runs, MANBAL had the largest drop. Of all 3,101 proteins, it was the only one kept in both TMTC3-intact clones and lost in all three TMTC3-deficient clones (Fig. 1E, F).\n\nThese runs measure how much MANBAL comes down with E-cadherin rather than how much the cells contain. Each genotype is a single clone, and MANBAL is missing from the study's whole-cell proteome. Its location is also unsettled. Immunofluorescence places it in mitochondria [13], while pull-downs of the endoplasmic reticulum proteins calnexin and CCDC47 recover both MANBAL and TMTC3 [14]. If the dependence is real, MANBAL could be a small subunit of a TMTC3 complex, like the DPM3 subunit that tethers and stabilizes the mannose-donor enzyme DPM1 [15], or a readout of TMTC3 loss in patient cells. Measuring total MANBAL in *TMTC3* knockout cells with and without restored TMTC3 would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a scatter plot of MANBAL against TMTC3 protein in cancer cell lines, the distribution of all proteins' correlations with MANBAL, TMTC3's rank among MANBAL's partners in cell-line, tumor, and adjacent normal proteomes, MANBAL detection in E-cadherin pull-downs of five BG1 clones, the drop in detection for well-detected proteins, and a heat map of detection by clone for the proteins with the largest drops.",
+      "caption": "MANBAL tracks TMTC3 in cell-line and tumor proteomes and is lost from E-cadherin pull-downs of cells lacking *TMTC3*. (A) MANBAL against TMTC3 protein in the 234 CCLE samples (233 cell lines) with both measured (r = 0.85). (B) Correlation of each of 9,396 proteins with MANBAL in CCLE; TMTC3 is first and YIPF5 second (r = 0.69). (C) TMTC3's rank among MANBAL's partners, as the top percentage of candidate proteins, in CCLE and ProCan cell lines, 10 CPTAC tumor cohorts, three tumor cohorts outside CPTAC, and adjacent normal tissue (six CPTAC cohorts and esophagus); rank 1 lies near 0.01%, and the dashed line marks the top 1%. Unlabeled gray points are adjacent kidney and lung tissue. Open circles, the esophageal cohort, whose positive control (RPN2 among the top 1% of RPN1's partners) failed. (D) Share of each BG1 clone's E-cadherin pull-down runs with any MANBAL signal and with signal from two or more measurements; counts are for any signal. Clones are parental or knockouts of the genes shown. (E) Drop in the share of runs with signal (TMTC3-intact clones minus TMTC3-deficient clones) for the 1,014 proteins seen in at least 44 of 48 TMTC3-intact runs. (F) Share of runs with signal in each clone for the eight proteins with the largest drop among all 3,101 proteins; MANBAL is boxed. AASS, TSC1, and EXOSC6 also fall in the *TMTC2* knockout.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In two cell-line proteome collections, TMTC3 is the protein that tracks MANBAL most closely, and MANBAL is TMTC3's closest partner in return.",
+      "body": "In the CCLE proteome [7], MANBAL was quantified in 234 of 378 samples (233 cell lines, one of them profiled twice). Its abundance correlated with TMTC3 at r = 0.848, first among 9,396 proteins with at least 90 shared samples, and the next was YIPF5 (r = 0.693). Blood-cancer lines lie at the low end for both proteins. Without their 21 samples, r was 0.78, with TMTC3 still first of 9,092 proteins (next ATP2A2, r = 0.49). In ProCan [8], the correlation was 0.624 across 693 cell lines, again first of 6,785 proteins, ahead of RAB15 (r = 0.468). Ranked the other way, MANBAL was the protein most correlated with TMTC3 in both collections (Fig. 1A, B). The two collections used different mass spectrometry methods (isobaric labeling in CCLE, data-independent acquisition in ProCan) and partly different sets of cell lines.",
+      "limitations": "Cell-line correlations can reflect shared regulation, a common cell state, or joint detection, and they cannot show which protein, if either, controls the other.",
+      "data": "CCLE proteomics (Nusinow et al. 2020, protein_quant_current_normalized); ProCan-DepMapSanger averaged protein matrix (Gonçalves et al. 2022, figshare 19345397).",
+      "method": "Pearson r over pairwise-complete samples, with duplicate gene symbols averaged; partners needed at least 90 (CCLE) or 150 (ProCan) shared samples. ProCan accessions were mapped to gene symbols through the CCLE table. Rank 1 is the protein most correlated with MANBAL; the reverse rank places MANBAL among TMTC3's partners."
+    },
+    {
+      "heading": "In tumors, TMTC3 is MANBAL's top partner in 7 of 10 CPTAC cohorts and ranks in the top 1.4% in two cohorts outside CPTAC.",
+      "body": "In the harmonized CPTAC proteomes [9], TMTC3 ranked first among MANBAL's partners in clear cell renal carcinoma, glioblastoma, head and neck, lung squamous, lung adenocarcinoma, ovarian, and endometrial tumors (r = 0.52 to 0.87). It ranked 41st of 9,516 proteins in breast cancer, 106th of 8,531 in pancreatic cancer, and 277th of 6,634 in colon cancer, so all 10 cohorts placed it within the top 5% and 8 within the top 1% (Fig. 1C). In two tumor proteomes from other groups, where the positive control passed (RPN2 second among RPN1's partners in both), TMTC3 ranked 28th of 6,377 in 108 lung squamous carcinomas (98 with both proteins; rho = 0.393) [10] and 139th of 9,994 in 45 breast cancers (rho = 0.465) [11]. In 124 esophageal squamous carcinomas [16], TMTC3 was MANBAL's top partner of 8,894 (rho = 0.636), but the positive control failed there (RPN2 ranked 161st), so that cohort is not counted.",
+      "limitations": "Breast and colon tumors show the weakest coupling in CPTAC, and breast cancer narrowly misses the top 1% outside CPTAC. TMTC3's lead in lung adenocarcinoma is narrow (r = 0.64 against 0.60 for the next protein), so its first place there is fragile. With Spearman correlation, it ranks 4th there and first in 6 of 10 cohorts, but all 10 then fall within the top 1%. Tumor composition, such as the share of epithelial cells, could drive both proteins together.",
+      "data": "CPTAC pan-cancer data freeze v1.2 (harmonized BCM proteome, GENCODE v34); Stewart et al. 2019 Supplementary Data (TMT expression); Johansson et al. 2019 Supplementary Data (protein quantification); Liu et al. 2021 Supplementary Data (protein matrix).",
+      "method": "CPTAC: Pearson r within each cohort over partners quantified in at least 60% of samples, with at least 25 pairs. Other cohorts: Spearman rho over partners quantified in at least 60% of samples, with at least 30 pairs; a cohort counts only if RPN2 ranks within the top 1% of RPN1's partners. Ranks exclude the focal protein."
+    },
+    {
+      "heading": "Cells lacking TMTC3 largely lose MANBAL from E-cadherin pull-downs, and cells lacking only TMTC2 keep it.",
+      "body": "The pull-down study captured tagged E-cadherin from five BG1 clones (parental, and knockouts of *TMTC2*, *TMTC3*, *TMTC2* and *TMTC3*, or all four *TMTC* genes) in six extraction buffers [12]. The paper reports 120 pull-down experiments, and the authors' deposited export holds 113 runs. E-cadherin was detected in every run. MANBAL gave a signal in 24 of 24 parental runs and 23 of 24 *TMTC2* knockout runs, but in only 7 of 23, 3 of 21, and 5 of 21 runs of the three clones lacking *TMTC3* (Fig. 1D). All 15 residual signals were low-confidence calls, and none was rated high confidence. Requiring abundance from two or more measurements gave 36 of 48 TMTC3-intact runs against 0 of 65 TMTC3-deficient runs. The deficit held in each of the six buffers, where MANBAL appeared in at least 7 of 8 TMTC3-intact runs and at most 4 of 10 or 11 TMTC3-deficient runs.",
+      "limitations": "Even TMTC3, which was knocked out, left low-level signal in 64 of 65 deficient runs, although its high-confidence calls fell from 29 of 48 to 0 of 65. Residual signal in this export is therefore weak evidence of protein. A loss from pull-downs can reflect lost association, extraction, or detection as well as lost protein.",
+      "data": "Xie et al. 2026 Proteome Discoverer protein export of the E-cadherin pull-downs (authors' GitHub repository, commit 357b337); Supplementary Tables of the same study.",
+      "method": "TMTC3-intact runs are the parental and *TMTC2* knockout clones, and TMTC3-deficient runs are the other three. A run has signal when the export reports a positive abundance, and the stricter rule requires an abundance count of at least 2. Confidence calls are the export's found-in-sample labels, High when the protein was identified in that run and Peak Found (the low-confidence calls) when only a peak matched from other runs supports it."
+    },
+    {
+      "heading": "Among consistently detected proteins, MANBAL's loss is the largest, and only MANBAL shows the clone pattern of TMTC3 loss.",
+      "body": "Among the 1,014 non-contaminant proteins seen in at least 44 of the 48 TMTC3-intact runs, MANBAL had the largest drop in the share of runs with signal (0.748; next CCZ1B, 0.532). It also ranked first when each clone was weighted equally and when the weakest of the six intact-against-deficient clone pairs was compared (Fig. 1E). Across all 3,101 proteins, it ranked second behind AASS (0.844), with TSC1 (0.746) and EXOSC6 (0.737) just below. But these three also dropped in the *TMTC2* knockout clone (79%, 71%, and 75% of runs, against 96% for MANBAL) (Fig. 1F). Of the ten ways to keep a protein in two clones and lose it in the other three, only the pattern that matches TMTC3 loss contained any protein, and that protein was MANBAL.",
+      "limitations": "MANBAL is one of the faintest proteins in these pull-downs (the second lowest in median abundance across the TMTC3-intact runs among the 1,014 consistently detected proteins), and under stricter detection rules it ranked lower (19th of 1,014 with three or more measurements and 12th with high-confidence calls). The detection rules are exploratory, and each genotype is a single clone.",
+      "data": "Xie et al. 2026 E-cadherin pull-down export (113 runs).",
+      "method": "Drop = share of TMTC3-intact runs with signal minus share of TMTC3-deficient runs with signal. Clone patterns count proteins detected in at least 85% of runs of each of two clones and at most 35% of runs of each of the other three, over all ten choices of the three clones."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The pull-downs measure how much MANBAL comes down with E-cadherin, and total MANBAL in cells lacking TMTC3 has not been measured.",
+      "body": "MANBAL is absent from the study's whole-cell proteome of the same clones, which lists 5,203 proteins [12], so the knockout data cannot separate lost MANBAL from lost association, extraction, or detection. A change in association is plausible on its own, because the same study found seven other proteins that came down less with E-cadherin only when TMTC3 was missing, as E-cadherin lost mannose from its G-strands [12]. MANBAL could follow under-mannosylated E-cadherin without depending on TMTC3 for its stability."
+    },
+    {
+      "heading": "Each genotype is a single knockout clone, and MANBAL is among the faintest proteins in the pull-downs.",
+      "body": "The 113 runs are repeated measures of five clones, so a clone-specific change in MANBAL expression could mimic a genotype effect, although three independent TMTC3-deficient clones all lost it. MANBAL has the second-lowest median abundance of the 1,014 consistently detected proteins, which limits how far its loss can be ranked on intensity. Stricter detection rules moved it to 19th or 12th of 1,014 proteins."
+    },
+    {
+      "heading": "The coupling is weak in most normal tissues sampled next to tumors and in some tumor types.",
+      "body": "In adjacent normal tissue, TMTC3 ranked 1,839th, 1,373rd, 2,963rd, and 5,534th among MANBAL's partners in kidney, colon, lung squamous, and lung adenocarcinoma cohorts, and 993rd in esophagus, where the positive control also failed. Head and neck (36th) and pancreas (99th) kept a strong coupling. Breast and colon tumors were weaker than other tumor types. The pairing may depend on cell state, on the range of TMTC3 levels in a tissue, or on the cell types present, rather than on a fixed dependence."
+    },
+    {
+      "heading": "MANBAL's location in the cell is unsettled, and a mitochondrial protein would be an unlikely partner of TMTC3.",
+      "body": "The Human Protein Atlas places MANBAL mainly in mitochondria by immunofluorescence [13], whereas OpenCell pull-downs of the endoplasmic reticulum proteins calnexin and CCDC47 recover both MANBAL and TMTC3 [14]. If most MANBAL is mitochondrial, a direct partnership in the endoplasmic reticulum would be less likely, and the co-abundance would need another explanation."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure total MANBAL in TMTC3-deficient cells",
+        "plan": "Re-search the deposited whole-cell DIA files of the parental and TMTC knockout BG1 clones with a library that includes MANBAL peptides, and measure MANBAL by immunoblot or targeted mass spectrometry in *TMTC3* knockout cells with and without re-expressed TMTC3.",
+        "outcomes": "Total MANBAL falling by half or more and recovering with TMTC3 would support dependence on TMTC3. A smaller or partial fall would suggest a minor effect on stability, and unchanged total MANBAL would point to a change in its association with E-cadherin."
+      },
+      {
+        "title": "Test binding, stability, and patient cells",
+        "plan": "Co-immunoprecipitate tagged MANBAL and TMTC3 from endoplasmic reticulum membranes, follow MANBAL turnover by cycloheximide chase with and without TMTC3, and test whether a catalytically inactive TMTC3 restores MANBAL. Measure MANBAL in cells from people with biallelic *TMTC3* variants.",
+        "outcomes": "Direct binding with faster MANBAL turnover without TMTC3 would make MANBAL a candidate subunit. Rescue by inactive TMTC3 would separate the partnership from mannose transfer. Low MANBAL in patient cells would make it a readout of TMTC3 loss, and no binding would favor an indirect link."
+      },
+      {
+        "title": "Ask what MANBAL does for cadherins",
+        "plan": "Knock out *MANBAL* in BG1 or other epithelial cells and measure TMTC3 levels, O-mannose occupancy at the E-cadherin sites TMTC3 modifies, P-cadherin association, and cell-cell adhesion.",
+        "outcomes": "Lower TMTC3 or reduced mannose occupancy at its sites would place MANBAL in the TMTC3 pathway. Changes in adhesion without changes in mannosylation would suggest another role at cadherins, and no change would leave MANBAL a passenger that depends on TMTC3 without serving it."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could MANBAL be a small subunit that stabilizes a TMTC3 complex?",
+      "a": "Small membrane proteins stabilize several glycosylation enzymes of the endoplasmic reticulum. For example, DPM3, which has two membrane-spanning segments, tethers DPM1, the enzyme that makes the mannose donor used by O-mannosyltransferases, through a coiled-coil domain near its C-terminus and protects it from degradation [15]. MANBAL has one membrane-spanning segment near its N-terminus (residues 24 to 44) and no cadherin-type domain. It is therefore an unlikely substrate of TMTC3, and a structural partnership is the simpler explanation."
+    },
+    {
+      "q": "Could MANBAL report TMTC3 loss in patients?",
+      "a": "Biallelic *TMTC3* variants cause cobblestone lissencephaly [3] and periventricular nodular heterotopia [4], and three disease variants reduce TMTC3 stability [2]. If MANBAL falls when TMTC3 is lost, its level in patient-derived cells could show whether a variant of uncertain significance removes TMTC3 function."
+    }
+  ],
+  "prior_art": "The pull-down data come from Xie et al., who reported a TMTC-dependent loss of P-cadherin from E-cadherin pull-downs and, for seven other proteins, a loss that followed TMTC3 and not TMTC2 [12]. MANBAL is not mentioned in their text or figures and appears only as rows in their Supplementary Tables S6, S9, and S10. The TMTC pathway and TMTC3's role at E-cadherin were established by Larsen et al. [1] and Graham et al. [2]. The CCLE, ProCan, and CPTAC values are public [7][8][9], and OpenCell lists MANBAL and TMTC3 among the interactors of calnexin and CCDC47 [14]. No publication links MANBAL to TMTC3, O-mannosylation, or cadherins. We add the pairing across cell-line and tumor proteomes and the TMTC3-specific loss in the knockout pull-downs, and we propose MANBAL as a candidate member of the TMTC3 pathway.",
+  "data": [
+    {
+      "name": "Xie et al. 2026 E-cadherin pull-downs",
+      "detail": "Proteome Discoverer protein export of 113 pull-down runs from five BG1 clones (authors' GitHub repository) and the study's Supplementary Tables.",
+      "links": [
+        {
+          "label": "github.com/XieShaoshuai/E-Cadherin-interactome",
+          "url": "https://github.com/XieShaoshuai/E-Cadherin-interactome"
+        },
+        {
+          "label": "PMC13123603",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13123603/"
+        }
+      ]
+    },
+    {
+      "name": "CCLE proteomics",
+      "detail": "Normalized protein quantification of 375 cancer cell lines (Nusinow et al. 2020).",
+      "links": [
+        {
+          "label": "gygi.hms.harvard.edu",
+          "url": "https://gygi.hms.harvard.edu/publications/ccle.html"
+        }
+      ]
+    },
+    {
+      "name": "ProCan-DepMapSanger proteomics",
+      "detail": "Averaged protein matrix of 949 cancer cell lines (Gonçalves et al. 2022).",
+      "links": [
+        {
+          "label": "figshare 19345397",
+          "url": "https://doi.org/10.6084/m9.figshare.19345397"
+        }
+      ]
+    },
+    {
+      "name": "CPTAC pan-cancer data freeze v1.2",
+      "detail": "Harmonized proteomes of 10 tumor cohorts and the adjacent normal tissue of 8 (Li et al. 2023).",
+      "links": [
+        {
+          "label": "LinkedOmicsKB",
+          "url": "https://kb.linkedomics.org/"
+        }
+      ]
+    },
+    {
+      "name": "Tumor proteomes outside CPTAC",
+      "detail": "Supplementary protein tables of lung squamous carcinoma (Stewart et al. 2019), breast cancer (Johansson et al. 2019), and esophageal squamous carcinoma with adjacent tissue (Liu et al. 2021).",
+      "links": [
+        {
+          "label": "PMC6687710",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6687710/"
+        },
+        {
+          "label": "PMC6453966",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6453966/"
+        },
+        {
+          "label": "PMC8368010",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8368010/"
+        }
+      ]
+    },
+    {
+      "name": "OpenCell, Human Protein Atlas, and UniProt",
+      "detail": "OpenCell interactions, Human Protein Atlas subcellular locations, and the UniProt entry of MANBAL (Q9NQG1).",
+      "links": [
+        {
+          "label": "opencell.czbiohub.org",
+          "url": "https://opencell.czbiohub.org/"
+        },
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/"
+        },
+        {
+          "label": "uniprot.org",
+          "url": "https://www.uniprot.org/uniprotkb/Q9NQG1"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Larsen et al. 2017, Proceedings of the National Academy of Sciences USA. “Discovery of an O-mannosylation pathway selectively serving cadherins and protocadherins.”",
+      "url": "https://doi.org/10.1073/pnas.1708319114"
+    },
+    {
+      "n": 2,
+      "text": "Graham et al. 2020, Molecular Biology of the Cell. “Endoplasmic reticulum transmembrane protein TMTC3 contributes to O-mannosylation of E-cadherin, cellular adherence, and embryonic gastrulation.”",
+      "url": "https://doi.org/10.1091/mbc.E19-07-0408"
+    },
+    {
+      "n": 3,
+      "text": "Jerber et al. 2016, American Journal of Human Genetics. “Biallelic mutations in TMTC3, encoding a transmembrane and TPR-containing protein, lead to cobblestone lissencephaly.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2016.09.007"
+    },
+    {
+      "n": 4,
+      "text": "Farhan et al. 2017, Human Molecular Genetics. “Identification of a novel synaptic protein, TMTC3, involved in periventricular nodular heterotopia with intellectual disability and epilepsy.”",
+      "url": "https://doi.org/10.1093/hmg/ddx316"
+    },
+    {
+      "n": 5,
+      "text": "The UniProt Consortium 2025, Nucleic Acids Research. “UniProt: the Universal Protein Knowledgebase in 2025.”",
+      "url": "https://doi.org/10.1093/nar/gkae1010"
+    },
+    {
+      "n": 6,
+      "text": "Kustatscher et al. 2019, Nature Biotechnology. “Co-regulation map of the human proteome enables identification of protein functions.”",
+      "url": "https://doi.org/10.1038/s41587-019-0298-5"
+    },
+    {
+      "n": 7,
+      "text": "Nusinow et al. 2020, Cell. “Quantitative proteomics of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.12.023"
+    },
+    {
+      "n": 8,
+      "text": "Gonçalves et al. 2022, Cancer Cell. “Pan-cancer proteomic map of 949 human cell lines.”",
+      "url": "https://doi.org/10.1016/j.ccell.2022.06.010"
+    },
+    {
+      "n": 9,
+      "text": "Li et al. 2023, Cancer Cell. “Proteogenomic data and resources for pan-cancer analysis.”",
+      "url": "https://doi.org/10.1016/j.ccell.2023.06.009"
+    },
+    {
+      "n": 10,
+      "text": "Stewart et al. 2019, Nature Communications. “Proteogenomic landscape of squamous cell lung cancer.”",
+      "url": "https://doi.org/10.1038/s41467-019-11452-x"
+    },
+    {
+      "n": 11,
+      "text": "Johansson et al. 2019, Nature Communications. “Breast cancer quantitative proteome and proteogenomic landscape.”",
+      "url": "https://doi.org/10.1038/s41467-019-09018-y"
+    },
+    {
+      "n": 12,
+      "text": "Xie et al. 2026, Molecular & Cellular Proteomics. “O-mannose glycosylations influence E-cadherin functional interactions.”",
+      "url": "https://doi.org/10.1016/j.mcpro.2026.101559"
+    },
+    {
+      "n": 13,
+      "text": "Thul et al. 2017, Science. “A subcellular map of the human proteome.”",
+      "url": "https://doi.org/10.1126/science.aal3321"
+    },
+    {
+      "n": 14,
+      "text": "Cho et al. 2022, Science. “OpenCell: endogenous tagging for the cartography of human cellular organization.”",
+      "url": "https://doi.org/10.1126/science.abi6983"
+    },
+    {
+      "n": 15,
+      "text": "Ashida, Maeda, and Kinoshita 2006, Journal of Biological Chemistry. “DPM1, the catalytic subunit of dolichol-phosphate mannose synthase, is tethered to and stabilized on the endoplasmic reticulum membrane by DPM3.”",
+      "url": "https://doi.org/10.1074/jbc.M511311200"
+    },
+    {
+      "n": 16,
+      "text": "Liu et al. 2021, Nature Communications. “Large-scale and high-resolution mass spectrometry-based proteomics profiling defines molecular subtypes of esophageal cancer for therapeutic targeting.”",
+      "url": "https://doi.org/10.1038/s41467-021-25202-5"
+    }
+  ],
+  "sketch": "sketches/manbal-tmtc3.svg"
+}

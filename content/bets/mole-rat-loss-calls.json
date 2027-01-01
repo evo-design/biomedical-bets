@@ -1,0 +1,215 @@
+{
+  "slug": "mole-rat-loss-calls",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Genome assembly",
+    "Gene loss",
+    "Errors in public data"
+  ],
+  "title": "Six genes reported as inactivated in the 2011 naked mole-rat genome paper may be intact",
+  "short": "Mole-rat gene-loss calls",
+  "card": "Six genes listed as inactivated by the 2011 genome paper of the naked mole-rat, a model of long life and cancer resistance, may be intact. Two newer genomes show full reading frames.",
+  "significance": "Naked mole-rats may still carry intact copies of six genes reported as broken in their first genome paper. This matters because that paper's list of lost genes is a widely cited reference for a leading model of long life and cancer resistance. Its gene losses are treated as natural experiments that explain the animal's traits, and an intact gene explains none. The correction would remove two of the seven genes behind the paper's spermatogenesis enrichment and two of the six RING-domain genes it linked to the animals' low levels of protein ubiquitination. The 2011 assembly also left about twice as many ordinary genes without an intact reading frame as newer long-read assemblies, so a loss inferred from one older genome deserves a check in a second assembly.",
+  "summary": "We propose that six genes reported as inactivated in the 2011 naked mole-rat genome paper, *GUCY2D*, *SLC24A1*, *AZIN2*, *DEDD*, *CNOT4*, and *RNF5*, are intact, and that the calls arose from errors in the gene annotation or in that assembly. The paper listed frameshifts and premature stops in visual genes (its Table 2) and grouped 244 pseudogenes into enriched functions. These included spermatogenesis (P = 0.044, seven genes) and, more tentatively, proteins with a RING domain (P = 0.142, six genes), which the paper connected to the low and stable levels of ubiquitinated proteins in these animals [1]. Two independent long-read assemblies have since appeared. Using miniprot [3], we aligned the human proteins of the 34 named genes that could be tested to the 2011 assembly, to a second short-read assembly from 2012 [2], and to the long-read assemblies from 2025 and 2026. We compared the results with TOGA ortholog classes [4] and NCBI RefSeq gene models.\n\nFor 23 of these genes, no assembly holds an intact copy at the identity expected of an ortholog. This fits real loss for all but the very short *PRCD*, for which the test is uninformative (Fig. 1D). Six behave differently. *GUCY2D*, *SLC24A1*, *AZIN2*, *DEDD*, *CNOT4*, and *RNF5* have full-length reading frames without frameshifts or stops in both long-read assemblies and in the 2012 assembly. TOGA classes all six as intact in two assemblies, and RefSeq models of *AZIN2*, *DEDD*, *CNOT4*, and *RNF5* have every intron supported by RNA sequencing in 59 to 92 samples (Fig. 1A,B). Four of the six are intact even in the 2011 assembly, which points to the annotation. *GUCY2D* and *SLC24A1* carry 2 and 1 frameshifts in the 2011 assembly only, which points to that assembly or to the animal sequenced. The 2011 assembly also shows broken reading frames in ordinary genes more often: 28.4% of 197 random human control proteins lacked an intact frame in it, compared with 13.7% in each long-read assembly (Fig. 1C). For *DEDD*, a processed single-exon copy with frameshifts and a stop, present in both the 2011 and 2025 assemblies, is a plausible source of the call.\n\nTwo other calls from the vision table, *GNAT2* and *CRYBA4*, keep intact reading frames but share a non-canonical splice donor in all four assemblies. TOGA classes both as uncertain losses, and cone phototransduction genes are widely lost in this species [5], so we make no claim about them. If the six calls are wrong, the paper's conclusion that vision genes decayed still stands. But these six should not be cited as losses, and the paper's spermatogenesis and RING-domain lists each rest partly on intact genes. Sequencing *GUCY2D* and *SLC24A1* across the reported lesions in animals from several colonies, and reading the transcripts of all six in tissue RNA, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Grid showing six naked mole-rat genes with intact reading frames in later genome assemblies, two with a non-canonical splice donor, RNA-seq support bars, the share of control genes intact per assembly, and the status of every gene named in the 2011 paper's loss calls.",
+      "caption": "Six genes reported as inactivated in 2011 have intact reading frames in later naked mole-rat assemblies. (A) Best alignment of each human MANE Select protein in four assemblies (HetGla_1.0 of 2011, the assembly of the original paper; HetGla_female_1.0 of 2012; GCF_053883595.1 of 2025; GCA_988278965.1 of 2026), and TOGA gene classes for two assemblies. An intact frame covers at least 90% of the protein with no frameshift (fs) or premature stop; TT and AT mark the non-canonical splice donors after coding exon 1 of *GNAT2* and coding exon 4 of *CRYBA4*. The paper's gene symbols are in parentheses, and row labels give the list in which the paper named each gene (Sperm., spermatogenesis). (B) Among RefSeq models on the 2025 assembly that encode at least 90% of the human protein length, the largest number of RNA-seq samples supporting every annotated intron; for genes without such support, the share of the model covered by RNA-seq alignments. (C) Share of the 197 aligned random human control proteins (of 200) with an intact frame in each assembly. (D) The 35 genes named in the paper's inactivation calls (Table 2, the vision and melatonin text, and the spermatogenesis and RING-domain pseudogene lists), by status across the four assemblies. No intact ortholog-level copy means no intact alignment at or above the 5th percentile of control-protein identity in any assembly; the three unresolved genes have intact alignments that could be a paralog or that differ between assemblies.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Six named genes have full-length reading frames in both long-read assemblies and in the 2012 assembly.",
+      "body": "The human proteins of *GUCY2D*, *SLC24A1*, *AZIN2*, *DEDD*, *CNOT4*, and *RNF5* aligned over their full length, with no frameshift and no premature stop, to the 2025 and 2026 long-read assemblies and to the 2012 short-read assembly [2] (Fig. 1A). The paper named *GUCY2D* by its mouse symbol *GUCY2E* and *AZIN2* as *ADC*. In each assembly, each gene scored higher at the locus it aligned to than any related human protein tested, so the intact copies are not paralogs standing in for a lost gene. Mouse proteins of the same genes gave the same result. In the 2025 assembly, protein identity to human ranged from 73.0% for *SLC24A1* to 99.2% for *CNOT4*.",
+      "limitations": "An intact reading frame shows only that the gene can encode a full protein. Alignments cannot exclude a lesion that preserves the frame, such as a broken splice site outside the aligned exons or a promoter deletion. The paralog check is weakest for *CNOT4*, whose comparison proteins share its domains but are not close relatives.",
+      "data": "NCBI genome assemblies GCA_000230445.1, GCF_000247695.1, GCF_053883595.1, and GCA_988278965.1; MANE Select v1.5 human proteins; reviewed mouse UniProt proteins.",
+      "method": "Protein-to-genome alignment with miniprot 0.18 (up to five alignments per protein). A gene is intact in an assembly when its best alignment covers at least 90% of the protein with no frameshift and no in-frame stop. Paralog check: related human proteins (1 to 7 per gene, chosen from Ensembl paralogues; for *CNOT4*, which has none, two proteins that share its domains) were aligned at the same time, and the named gene had to give the highest score at its locus."
+    },
+    {
+      "heading": "Two independent annotations, TOGA and NCBI RefSeq, also find the six genes intact.",
+      "body": "TOGA, which projects human genes onto other genomes and classifies them [4], calls all six genes intact in both naked mole-rat assemblies in its public tables (hetGla2 and HLhetGla3). NCBI's RefSeq annotation of the 2025 assembly models all six as protein-coding. For *AZIN2*, *DEDD*, *CNOT4*, and *RNF5*, models encoding at least 90% of the human protein length have every annotated intron supported by RNA sequencing, in 59, 92, 85, and 69 samples (Fig. 1B). The *GUCY2D* and *SLC24A1* models encode 1,099 and 1,080 residues (human 1,103 and 1,099), with 99% and 70% of each model covered by RNA-seq alignments. NCBI's curated record for naked mole-rat *Azin2*, NM_001293743.1, built from the 2012 assembly, also encodes a protein of 460 residues, the length of human AZIN2.",
+      "limitations": "RNA support for *GUCY2D* and *SLC24A1* is partial, probably because these retinal genes are rarely sampled. TOGA's hetGla2 run uses the same 2012 assembly that we aligned to, so it is not fully independent of our alignments.",
+      "data": "NCBI RefSeq annotation of GCF_053883595.1 (GFF model evidence); GenBank record NM_001293743.1; TOGA human hg38 gene classes for hetGla2 and HLhetGla3.",
+      "method": "RNA-seq support is read from the model_evidence attribute of each RefSeq mRNA model (samples with support for all annotated introns; percent of the model covered by RNA-seq alignments), keeping models whose coding sequence is at least 90% of the human MANE protein length. TOGA classes are the gene-level calls in the TOGA loss summary tables (I intact, UL uncertain loss)."
+    },
+    {
+      "heading": "Four of the six are intact even in the 2011 assembly, which points to the original annotation rather than the sequence.",
+      "body": "*AZIN2*, *DEDD*, *CNOT4*, and *RNF5* align as intact to the assembly the 2011 paper used, so the sequence the paper analyzed already contained full reading frames (Fig. 1A). *DEDD* has a single-exon copy with 2 frameshifts and a stop in the 2011 assembly (3 frameshifts and a stop in the 2025 assembly). This copy is 87.6% identical to human DEDD, compared with 98.7% for the multi-exon gene, and looks like a processed pseudogene that may have been taken for the gene itself. *GUCY2D* and *SLC24A1* carry 2 and 1 frameshifts in the 2011 assembly only. That assembly is error-prone in general: 71.6% of 197 random human control proteins aligned as intact to it, compared with 84.8% for the 2012 assembly and 86.3% for each long-read assembly (Fig. 1C).",
+      "limitations": "The causes of the four annotation calls other than *DEDD* are not known. The frameshifts in *GUCY2D* and *SLC24A1* could be real variants carried by the animal sequenced in 2011 rather than assembly errors.",
+      "data": "The four assemblies and MANE proteins listed above; 200 random MANE Select proteins of 150 to 1,500 residues as controls.",
+      "method": "Further copies of the eight genes were found with miniprot keeping secondary alignments down to 20% of the best score. Controls were drawn at random (seed 217) from MANE Select proteins of 150 to 1,500 residues that are not among the named genes; 197 of 200 aligned to every assembly, and shares are of those 197."
+    },
+    {
+      "heading": "The same method confirms most of the paper's other loss calls, so it is not biased toward finding intact genes.",
+      "body": "Of the 35 genes named in the paper's inactivation calls, 34 had a human MANE protein to test. Besides the six intact genes and the two with a shared non-canonical splice donor, 23 of the remaining 26 have no intact copy at ortholog-level identity in any of the four assemblies, which agrees with the paper (Fig. 1D). Most carry frameshifts or stops wherever they align, and the best alignments of the opsins *OPN1LW* and *OPN1MW* and of *GUCA1C* fall below ortholog-level identity, as expected of matches to related genes. The exception is *PRCD*, a very short protein that aligns nowhere although TOGA classes it as intact, so for this gene the alignment test is uninformative. Three genes could not be resolved: *CCIN* and *CCT6B* align as intact at high identity but may be matching paralogs, and *RD3* aligns in the three later assemblies but not in the 2011 one. We make no claim about these three.",
+      "limitations": "The identity cutoff that separates orthologs from related genes is set from control proteins and could misclassify fast-evolving genes. The paralog check was run only for the eight genes in Fig. 1A.",
+      "data": "Gene lists from the 2011 paper (Table 2 and main text); the four assemblies; MANE Select v1.5.",
+      "method": "A gene has no intact ortholog-level copy when, in every assembly, its best alignment either has a frameshift or stop, covers less than 90% of the protein, is missing, or falls below the 5th percentile of identity among intact control alignments in that assembly (52.3% to 60.4%)."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The frameshifts in *GUCY2D* and *SLC24A1* may be real in the animal sequenced in 2011",
+      "body": "Both lesions appear only in the 2011 assembly, which is consistent with an assembly error but also with real null alleles segregating among naked mole-rats. Captive and wild naked mole-rats may belong to more than one species [6], so animals from different sources can differ. If the variants are real, the 2011 calls were correct for that animal, and the error lies only in reading them as losses for the species."
+    },
+    {
+      "heading": "Intact frames do not show that the proteins work, and the 2011 paper saw relaxed constraint on two of these genes",
+      "body": "The 2011 paper estimated faster protein change on the naked mole-rat branch for *GUCY2E* (ratio 0.182 against 0.105 in other branches, P = 0.002) and *SLC24A1* (0.517 against 0.355, P = 0.035) [1]. This faster change could mean decay under way without a broken frame. For *GUCY2D*, a later study concluded that naked mole-rats retain a functional visual guanylyl cyclase [7], but no such evidence exists for the other five."
+    },
+    {
+      "heading": "A 2014 analysis from an overlapping group still lists *CNOT4* as a frameshifted pseudogene",
+      "body": "A supplementary table of the 2014 Damaraland mole-rat genome paper lists *CNOT4* among pseudogenes shared by both mole-rats, with a frameshift marked as one that alternative splicing can compensate [8]. The canonical *CNOT4* isoform is intact in all four assemblies, and its full-length (713-residue) RefSeq model has RNA support for every intron in 83 samples, so the frameshift may lie in an alternative exon. That would make the call true for one isoform and misleading as a gene loss."
+    },
+    {
+      "heading": "Two further vision calls, *GNAT2* and *CRYBA4*, could not be checked cleanly and may well be real losses",
+      "body": "Both genes keep intact reading frames, but each uses a non-canonical splice donor (TT after coding exon 1 of *GNAT2*, AT after coding exon 4 of *CRYBA4*) in all four assemblies. Only 1 of 197 aligned control proteins showed such a donor in each long-read assembly. TOGA calls both uncertain losses, and cone phototransduction genes are widely lost in this species [5]. A shared splice-site mutation is a plausible real lesion, so these two are left out of the claim."
+    },
+    {
+      "heading": "The six calls are a small part of the paper, and its main conclusions do not depend on them",
+      "body": "The paper's conclusion that vision genes decayed rests on many genes, most of which we confirm (Fig. 1D), and the spermatogenesis and RING-domain enrichments were secondary observations, the latter described as possible. The consequence is narrow and does not point to a general flaw in the paper. It matters for anyone who cites these particular genes as naked mole-rat losses, and for screens that copy loss lists from older genome papers."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check the lesions in existing data",
+        "plan": "Map public naked mole-rat RNA-seq reads (retina for *GUCY2D* and *SLC24A1*, testis for *AZIN2* and *DEDD*, any tissue for *CNOT4* and *RNF5*) across the positions of the 2011 lesions, and compare the 2011 paper's supplementary pseudogene coordinates with the four assemblies.",
+        "outcomes": "Reads spanning each position in frame would show the genes are transcribed intact. Reads that carry the 2011 frameshifts in some animals would point to segregating null alleles, and no reads would leave the retinal genes open."
+      },
+      {
+        "title": "Genotype animals from several colonies",
+        "plan": "Sequence *GUCY2D* and *SLC24A1* across the 2011 lesion sites in naked mole-rats from several colonies and wild sources, including animals related to the one sequenced in 2011.",
+        "outcomes": "No animal with the frameshifts would make the 2011 calls assembly errors. The frameshifts at low frequency would make them real but rare alleles, and a high frequency in one population would make them a population difference worth studying."
+      },
+      {
+        "title": "Measure the proteins and redo the enrichments",
+        "plan": "Detect GUCY2D in retina and AZIN2 and DEDD in testis by mass spectrometry or antibodies, and recompute the spermatogenesis and RING-domain enrichments with the corrected pseudogene list.",
+        "outcomes": "Proteins of normal size would show that the genes are expressed in full. Absent proteins despite intact frames would point to regulatory loss, and enrichments that fade without these genes would no longer count as findings."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Would the spermatogenesis and RING-domain enrichments survive without these genes?",
+      "a": "The spermatogenesis enrichment (P = 0.044) rested on seven genes, and *AZIN2* and *DEDD* are intact, while *CCIN* and *CCT6B* are unresolved and *OAZ3* could not be tested [1]. The RING-domain enrichment was already weak (P = 0.142) and loses *CNOT4* and *RNF5*. Recomputing either needs the paper's background gene list, which we did not have."
+    },
+    {
+      "q": "Do gene losses reported from other early genome assemblies need the same check?",
+      "a": "Probably. Short-read assemblies of long-lived and unusual mammals were the basis of many loss claims, and 28.4% of random control proteins lacked an intact frame in the 2011 naked mole-rat assembly, compared with 13.7% in long-read assemblies of the same species. A 2022 study of vision-gene loss cites the 2011 paper among its sources for eye-disease genes inactivated in subterranean mammals, such as *SLC24A1* [9]. Checking each reported loss in a second, independent assembly is cheap now that long-read genomes exist for many of these species."
+    },
+    {
+      "q": "How could an annotation pipeline call an intact gene a pseudogene?",
+      "a": "For *DEDD*, a processed copy with frameshifts sits elsewhere in the genome and may have been mistaken for the gene. Alignments that cross a gap or a misassembled exon, or that follow an alternative isoform, can also produce false frameshifts, a risk noted for the naked mole-rat genome in general [10]. The exact cause for *AZIN2*, *CNOT4*, and *RNF5* is unknown. The coordinates in the paper's supplementary pseudogene tables would show which sequence each call rested on."
+    }
+  ],
+  "prior_art": "A 2020 study of guanylyl cyclase genes concluded that the naked mole-rat, like other subterranean mammals, retains a functional visual cyclase, the product of *GUCY2D*, without discussing the 2011 call [7]. A 2016 review noted that some reported features of the naked mole-rat genome result from incorrect or imprecise annotation and assembly, without naming these genes [10], and a 2022 rescreen of gene losses noted that earlier pseudogene lists include genes with functionally redundant paralogs [11]. Intact models for these genes are public in NCBI RefSeq, including a curated *Azin2* record, and in TOGA, but have not been compared with the 2011 calls. We add the gene-level check of six named calls against four assemblies and two annotations, the finding that four are intact in the 2011 assembly itself, and the consequence for the paper's gene lists.",
+  "data": [
+    {
+      "name": "Naked mole-rat genome assemblies (NCBI)",
+      "detail": "HetGla_1.0 (GCA_000230445.1, 2011), HetGla_female_1.0 (GCF_000247695.1, 2012), H.glaber_assembly_v1.0 (GCF_053883595.1, 2025, with its RefSeq annotation), and mHetGla1.1.hap1 (GCA_988278965.1, 2026).",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/datasets",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/?taxon=10181"
+        }
+      ]
+    },
+    {
+      "name": "MANE Select v1.5 and UniProt",
+      "detail": "Human proteins of the 34 testable named genes, related proteins of eight of them, and 200 random control proteins; reviewed mouse proteins of eight genes.",
+      "links": [
+        {
+          "label": "MANE (NCBI)",
+          "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.5/"
+        },
+        {
+          "label": "uniprot.org",
+          "url": "https://www.uniprot.org/"
+        }
+      ]
+    },
+    {
+      "name": "TOGA gene classes (human hg38 reference)",
+      "detail": "Gene-level loss classes for the naked mole-rat assemblies hetGla2 and HLhetGla3.",
+      "links": [
+        {
+          "label": "genome.senckenberg.de/download/TOGA",
+          "url": "https://genome.senckenberg.de/download/TOGA/"
+        }
+      ]
+    },
+    {
+      "name": "NCBI RefSeq record NM_001293743.1",
+      "detail": "Curated naked mole-rat *Azin2* mRNA and its encoded protein.",
+      "links": [
+        {
+          "label": "NM_001293743.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_001293743.1"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/mole-rat-loss-calls.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Kim et al. 2011, Nature. “Genome sequencing reveals insights into physiology and longevity of the naked mole rat.”",
+      "url": "https://doi.org/10.1038/nature10533"
+    },
+    {
+      "n": 2,
+      "text": "Keane et al. 2014, Bioinformatics. “The Naked Mole Rat Genome Resource: facilitating analyses of cancer and longevity-related adaptations.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btu579"
+    },
+    {
+      "n": 3,
+      "text": "Li 2023, Bioinformatics. “Protein-to-genome alignment with miniprot.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btad014"
+    },
+    {
+      "n": 4,
+      "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+      "url": "https://doi.org/10.1126/science.abn3107"
+    },
+    {
+      "n": 5,
+      "text": "Emerling and Springer 2014, Molecular Phylogenetics and Evolution. “Eyes underground: regression of visual protein networks in subterranean mammals.”",
+      "url": "https://doi.org/10.1016/j.ympev.2014.05.016"
+    },
+    {
+      "n": 6,
+      "text": "Uhrová et al. 2025, Communications Biology. “More than one species of the naked mole-rat, a new biomedical model.”",
+      "url": "https://doi.org/10.1038/s42003-025-09338-4"
+    },
+    {
+      "n": 7,
+      "text": "Gesemann and Neuhauss 2020, Genome Biology and Evolution. “Selective gene loss of visual and olfactory guanylyl cyclase genes following the two rounds of vertebrate-specific whole-genome duplications.”",
+      "url": "https://doi.org/10.1093/gbe/evaa192"
+    },
+    {
+      "n": 8,
+      "text": "Fang et al. 2014, Cell Reports. “Adaptations to a subterranean environment and longevity revealed by the analysis of mole rat genomes.”",
+      "url": "https://doi.org/10.1016/j.celrep.2014.07.030"
+    },
+    {
+      "n": 9,
+      "text": "Indrischek et al. 2022, eLife. “Vision-related convergent gene losses reveal SERPINE3’s unknown role in the eye.”",
+      "url": "https://doi.org/10.7554/eLife.77999"
+    },
+    {
+      "n": 10,
+      "text": "Lewis et al. 2016, Mammalian Genome. “Unraveling the message: insights into comparative genomics of the naked mole-rat.”",
+      "url": "https://doi.org/10.1007/s00335-016-9648-5"
+    },
+    {
+      "n": 11,
+      "text": "Zheng et al. 2022, BMC Biology. “Gene losses may contribute to subterranean adaptations in naked mole-rat and blind mole-rat.”",
+      "url": "https://doi.org/10.1186/s12915-022-01243-0"
+    }
+  ]
+}

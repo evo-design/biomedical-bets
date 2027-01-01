@@ -1,0 +1,28 @@
+# Confirmed figures (category a or b after both judgments) in sampled records without a flag (results/open_reading.tsv,
+# kind "unflagged"), classed by the kind of error and by the rule of the screen that targets that kind, if any.
+# rule "none": no rule of the screen tests this kind of error; otherwise the rule and why it did not fire.
+# Classes written by a large language model, Claude Opus 5.5 (Anthropic), from the reasons recorded with each figure.
+frame	nct	figure	kind	rule
+primary	NCT00041119	1	4-year rates below 5-year rates of the same participants grouped differently	none (monotone_across compares measures of one group and N)
+primary	NCT00041119	2	4-year rates below 5-year rates of the same participants grouped differently	none (monotone_across compares measures of one group and N)
+primary	NCT00257608	1	hazard ratio labeled as a log hazard ratio	none (hr_info skips log hazard ratios)
+primary	NCT00385996	1	median of observed times beside a Kaplan-Meier rate of the same measure	median_landmark (third tier; the median and the rate are in one measure)
+primary	NCT00508001	1	medians labeled as means	none
+primary	NCT00890929	1	smallest survival time contradicts early deaths in another measure	none
+primary	NCT02186847	1	median in months printed under a landmark-rate unit	none (unit tests proportions against percentages)
+primary	NCT02186847	2	median in months printed under a landmark-rate unit	none (unit tests proportions against percentages)
+primary	NCT02487095	1	printed N of a combined group under a single-cohort label	none
+primary	NCT03219333	1	median and limits identical across two assessments	none (copy compares rate cells)
+primary	NCT03910387	1	median in months printed in days	none
+primary	NCT03910387	2	median in months printed in days	none
+secondary	NCT00578786	1	estimate inconsistent with its interval and standard error	none
+secondary	NCT01289041	1	interval limit beyond the stated follow-up	none
+secondary	NCT01289041	2	interval limit beyond the stated follow-up	none
+secondary	NCT01289041	3	interval limit beyond the stated follow-up	none
+secondary	NCT01362608	1	count printed with a percentage interval	none
+secondary	NCT01362608	2	count printed with a percentage interval	none
+secondary	NCT01852071	1	crude percentage of a smaller denominator	none (grid: the value is attainable as a Kaplan-Meier estimate)
+secondary	NCT01852071	2	crude percentage of a smaller denominator	none (grid: the value is attainable as a Kaplan-Meier estimate)
+secondary	NCT02596958	1	standard error labeled as a standard deviation	none
+secondary	NCT02979977	1	median and limits identical across endpoints and groups	none (copy compares rate cells)
+secondary	NCT03830866	1	subgroup printed with the N of the full analysis set	none

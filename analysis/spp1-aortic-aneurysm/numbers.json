@@ -1,0 +1,401 @@
+{
+ "cohorts": {
+  "AAAgen": {
+   "beta_G": 0.0584,
+   "cases": null,
+   "controls": null,
+   "hi95": 1.0777372427001406,
+   "independent_of_mvp": false,
+   "lo95": 1.0428280509910806,
+   "n_cohorts": 17,
+   "n_cohorts_G_raises": 15,
+   "note": "cohorts with G raising risk 15 of 17; direction string for A --+-------------+",
+   "or_G": 1.0601389664970762,
+   "p": 3.728e-12,
+   "se": 0.0084,
+   "source": "AAAgen meta-analysis (includes MVP and UK Biobank)"
+  },
+  "FinnGen": {
+   "G_freq": 0.681,
+   "beta_G": 0.082822,
+   "cases": 4439.0,
+   "controls": 463106.0,
+   "hi95": 1.137899442494195,
+   "independent_of_mvp": true,
+   "lo95": 1.0371328506093038,
+   "note": "G frequency 0.681",
+   "or_G": 1.0863484213182906,
+   "p": 0.000462956,
+   "se": 0.0236545,
+   "source": "FinnGen R12 I9_ABAORTANEUR"
+  },
+  "FinnGen + UK Biobank": {
+   "beta_G": 0.071847039241829,
+   "cases": 5745.0,
+   "controls": 871671.0,
+   "hi95": 1.1188309606783382,
+   "independent_of_mvp": true,
+   "lo95": 1.031908214234055,
+   "note": "Cochran Q 0.900 (1 df)",
+   "or_G": 1.0744909765388242,
+   "p": 0.0004970003749979,
+   "se": 0.0206316625374294,
+   "source": "fixed-effect inverse-variance pool"
+  },
+  "MVP": {
+   "beta_G": 0.0684929964453004,
+   "cases": 16289.0,
+   "controls": 427111.0,
+   "hi95": 1.0968912309012404,
+   "independent_of_mvp": false,
+   "lo95": 1.0455112162245164,
+   "note": null,
+   "or_G": 1.0708931248661384,
+   "p": 3.306e-09,
+   "se": 0.0122385046460817,
+   "source": "Open Targets 26.12, GCST90475994"
+  },
+  "UK Biobank": {
+   "beta_G": 0.03695,
+   "cases": 1306.0,
+   "controls": 408565.0,
+   "hi95": 1.1270699285324672,
+   "independent_of_mvp": true,
+   "lo95": 0.955308187133935,
+   "note": null,
+   "or_G": 1.0376411374842098,
+   "p": 0.381065823393773,
+   "se": 0.04218,
+   "source": "Pan-UKB phecode 442.11, EUR"
+  }
+ },
+ "coloc": {
+  "max_group": "LCL",
+  "max_pp4": 0.7979053414931003,
+  "max_study": "GTEx_v10",
+  "max_top_snp": "rs1471401",
+  "n_pp4_05": 48,
+  "n_pp4_05_concordant": 48,
+  "n_pp4_05_gtex": 8,
+  "n_pp4_05_studies": 11,
+  "n_pp4_08": 0,
+  "n_tested": 173,
+  "other_genes": {
+   "DMP1": {
+    "max_group": "artery_aorta",
+    "max_study": "GTEx_v10",
+    "n_pp4_05": 0,
+    "n_pp4_05_concordant": 0,
+    "n_tested": 31,
+    "studies_pp4_05": []
+   },
+   "IBSP": {
+    "max_group": "Ctrl_6",
+    "max_study": "MacroMap",
+    "n_pp4_05": 1,
+    "n_pp4_05_concordant": 1,
+    "n_tested": 85,
+    "studies_pp4_05": [
+     "MacroMap"
+    ]
+   },
+   "MEPE": {
+    "max_group": "PIC_24",
+    "max_study": "MacroMap",
+    "n_pp4_05": 4,
+    "n_pp4_05_concordant": 4,
+    "n_tested": 58,
+    "studies_pp4_05": [
+     "MacroMap"
+    ]
+   }
+  },
+  "other_genes_max_pp4": {
+   "DMP1": 0.056861562371059,
+   "IBSP": 0.6019781344179675,
+   "MEPE": 0.7817095711652242
+  },
+  "pp3_at_max": 0.035143259120945,
+  "tibial_artery_pp4": 0.7961909613239715
+ },
+ "eqtl": {
+  "artery": {
+   "artery_aorta": {
+    "beta_G": -0.20365,
+    "n": 472,
+    "p": 1.85126e-06,
+    "se": 0.0420902
+   },
+   "artery_coronary": {
+    "beta_G": -0.121881,
+    "n": 268,
+    "p": 0.0257482,
+    "se": 0.0542991
+   },
+   "artery_tibial": {
+    "beta_G": -0.247106,
+    "n": 689,
+    "p": 6.49104e-13,
+    "se": 0.0336528
+   }
+  },
+  "exception": null,
+  "exceptions": [
+   {
+    "beta_G": 0.260275,
+    "group": "blood",
+    "p": 1.97099e-41,
+    "study": "INTERVAL_RNA"
+   },
+   {
+    "beta_G": 0.238727,
+    "group": "blood",
+    "p": 2.37081e-22,
+    "study": "INTERVAL_RNA_WGS"
+   },
+   {
+    "beta_G": 0.291553,
+    "group": "blood",
+    "p": 2.54429e-05,
+    "study": "Lepik_2017"
+   }
+  ],
+  "gtex_blood": {
+   "beta_G": -0.189354,
+   "p": 1.17947e-09
+  },
+  "n_datasets": 148,
+  "n_datasets_read": 171,
+  "n_datasets_read_no_gene_rows": 22,
+  "n_datasets_selected": 171,
+  "n_datasets_unavailable": 0,
+  "n_datasets_window": 149,
+  "n_datasets_with_gene_rows": 149,
+  "n_sig": 54,
+  "n_sig_G_lowers": 51,
+  "n_sig_studies": 14,
+  "n_traits": 173,
+  "other_genes_sig": {
+   "DMP1": {
+    "n_sig": 0,
+    "n_sig_G_lowers": 0,
+    "n_traits": 31
+   },
+   "IBSP": {
+    "n_sig": 16,
+    "n_sig_G_lowers": 16,
+    "n_traits": 85
+   },
+   "MEPE": {
+    "n_sig": 8,
+    "n_sig_G_lowers": 7,
+    "n_traits": 58
+   }
+  },
+  "strongest": {
+   "beta_G": -1.11138,
+   "group": "monocyte_IAV",
+   "p": 6.145369999999999e-45,
+   "study": "Quach_2016"
+  },
+  "unavailable_by_study": {}
+ },
+ "ot": {
+  "aaagen_unsigned_rows": 139,
+  "methods": [
+   "COLOC_PIP_ECAVIAR"
+  ],
+  "mvp_eqtl": {
+   "h4_max": 0.9842565485041608,
+   "h4_min": 0.9514132072327556,
+   "n_exon_tx_level": 36,
+   "n_gene_level": 37,
+   "n_gtex": 11,
+   "n_gtex_tissues": 6,
+   "n_macrophage": 38,
+   "n_monocyte": 18,
+   "n_other_cells_tissues": 17,
+   "n_pairs_3_phecodes": 219,
+   "n_pairs_broader_codes": 146,
+   "n_projects": 10,
+   "n_sets": 73,
+   "pairs_raise_lowers_risk": 219,
+   "pairs_raise_raises_risk": 0,
+   "pairs_unsigned": 0,
+   "projects": {
+    "Alasoo_2018": 3,
+    "FUSION": 2,
+    "Fairfax_2014": 3,
+    "GENCORD": 2,
+    "GTEx_v10": 11,
+    "MacroMap": 29,
+    "Nassiri_2025": 5,
+    "Nedelec_2016": 6,
+    "Quach_2016": 10,
+    "TwinsUK": 2
+   },
+   "quant": {
+    "exon": 35,
+    "ge": 34,
+    "microarray": 3,
+    "tx": 1
+   }
+  },
+  "n_rows": 556,
+  "n_rows_h4_08": 552,
+  "neighbor_genes": {
+   "DMP1": {
+    "n_coloc_rows_aneurysm": 0,
+    "n_qtl_credible_sets": 20,
+    "n_qtl_studies": 2
+   },
+   "IBSP": {
+    "n_coloc_rows_aneurysm": 0,
+    "n_qtl_credible_sets": 61,
+    "n_qtl_studies": 50
+   },
+   "MEPE": {
+    "n_coloc_rows_aneurysm": 0,
+    "n_qtl_credible_sets": 41,
+    "n_qtl_studies": 16
+   }
+  },
+  "neighbor_genes_coloc_rows": 0,
+  "per_gwas": {
+   "GCST90432152": {
+    "cases": 39221,
+    "controls": 1086107,
+    "eqtl": {
+     "n": 73,
+     "raise_lowers_risk": 0,
+     "raise_raises_risk": 0,
+     "unsigned": 73
+    },
+    "pqtl": {
+     "n": 1,
+     "raise_lowers_risk": 0,
+     "raise_raises_risk": 0,
+     "unsigned": 1
+    },
+    "pubmed": "37845353",
+    "sqtl": {
+     "n": 52,
+     "raise_lowers_risk": 0,
+     "raise_raises_risk": 0,
+     "unsigned": 52
+    },
+    "trait": "Abdominal aortic aneurysm",
+    "tuqtl": {
+     "n": 12,
+     "raise_lowers_risk": 0,
+     "raise_raises_risk": 0,
+     "unsigned": 12
+    }
+   },
+   "GCST90475992": {
+    "cases": 24982,
+    "controls": 414741,
+    "eqtl": {
+     "n": 73,
+     "raise_lowers_risk": 73,
+     "raise_raises_risk": 0,
+     "unsigned": 0
+    },
+    "pqtl": {
+     "n": 1,
+     "raise_lowers_risk": 1,
+     "raise_raises_risk": 0,
+     "unsigned": 0
+    },
+    "pubmed": "39024449",
+    "sqtl": {
+     "n": 52,
+     "raise_lowers_risk": 2,
+     "raise_raises_risk": 50,
+     "unsigned": 0
+    },
+    "trait": "Other aneurysm (PheCode 442)",
+    "tuqtl": {
+     "n": 12,
+     "raise_lowers_risk": 4,
+     "raise_raises_risk": 8,
+     "unsigned": 0
+    }
+   },
+   "GCST90475993": {
+    "cases": 22049,
+    "controls": 419651,
+    "eqtl": {
+     "n": 73,
+     "raise_lowers_risk": 73,
+     "raise_raises_risk": 0,
+     "unsigned": 0
+    },
+    "pqtl": {
+     "n": 1,
+     "raise_lowers_risk": 1,
+     "raise_raises_risk": 0,
+     "unsigned": 0
+    },
+    "pubmed": "39024449",
+    "sqtl": {
+     "n": 52,
+     "raise_lowers_risk": 2,
+     "raise_raises_risk": 50,
+     "unsigned": 0
+    },
+    "trait": "Aortic aneurysm (PheCode 442.1)",
+    "tuqtl": {
+     "n": 12,
+     "raise_lowers_risk": 4,
+     "raise_raises_risk": 8,
+     "unsigned": 0
+    }
+   },
+   "GCST90475994": {
+    "cases": 16289,
+    "controls": 427111,
+    "eqtl": {
+     "n": 73,
+     "raise_lowers_risk": 73,
+     "raise_raises_risk": 0,
+     "unsigned": 0
+    },
+    "pqtl": {
+     "n": 1,
+     "raise_lowers_risk": 1,
+     "raise_raises_risk": 0,
+     "unsigned": 0
+    },
+    "pubmed": "39024449",
+    "sqtl": {
+     "n": 52,
+     "raise_lowers_risk": 2,
+     "raise_raises_risk": 50,
+     "unsigned": 0
+    },
+    "trait": "Abdominal aortic aneurysm (PheCode 442.11)",
+    "tuqtl": {
+     "n": 12,
+     "raise_lowers_risk": 4,
+     "raise_raises_risk": 8,
+     "unsigned": 0
+    }
+   }
+  },
+  "pqtl": {
+   "n_mvp_codes_raise_lowers_risk": 3,
+   "studies": [
+    "UKB_PPP_EUR_SPP1_P10451_OID20322_v1"
+   ]
+  }
+ },
+ "window": {
+  "finngen_lead_p": 0.000462956,
+  "finngen_lead_rsid": "rs1471401",
+  "finngen_n_variants": 4532,
+  "kb_to_mepe_end": 6.374,
+  "kb_to_spp1_start": 122.479,
+  "n_shared_tibial": 2157
+ }
+}

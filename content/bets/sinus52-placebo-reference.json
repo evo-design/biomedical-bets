@@ -1,0 +1,209 @@
+{
+  "slug": "sinus52-placebo-reference",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Respiratory",
+  "modality": "Data quality",
+  "topics": [
+    "Errors in public data",
+    "Nasal polyps",
+    "Placebo-controlled signatures"
+  ],
+  "title": "Dupilumab's nasal-polyp gene signature may be inflated by placebo changes measured from a sex-mismatched array",
+  "short": "SINUS-52 placebo reference",
+  "card": "All 187 placebo values in a published table of nasal-polyp gene changes under dupilumab are reproduced only with one sex-mismatched array as reference. Correctly paired, 6 of 28 named genes stay significant.",
+  "significance": "The gene signature reported for dupilumab compared with placebo in nasal polyps may owe most of its size to one sex-mismatched sample used as the placebo reference. Every printed placebo value is reproduced with one patient's early-termination array as reference, and that array's sex-chromosome genes do not match the patient's other samples. Measured from each patient's own baseline, as the methods describe, the drug's effects beyond placebo shrink, and only 6 of the 28 genes the study named pass a false discovery test, none of them mast-cell genes. The drug's clinical benefit is not in question. The result matters because the 28 genes have been reused to compare patient subtypes. The problem is also invisible in the printed table and shows only when the table is recomputed from deposited data.",
+  "summary": "We propose that the placebo column of Table E4 in a study of nasal brushings from the SINUS-52 trial [1] was computed against a single early-termination array rather than against each patient's baseline. This array appears to come from a person of the other sex. The placebo-controlled gene signature that the table reports would then be inflated. Dupilumab blocks the receptor shared by interleukin-4 (IL-4) and IL-13 and shrinks nasal polyps in chronic rhinosinusitis [2]. The study profiled nasal brushings taken before and after 24 weeks of treatment on microarrays and deposited 172 arrays in GEO (GSE267331). It defined placebo-controlled effects as the difference between the arms' paired changes from baseline, computed with limma [3] and tested by permutation [1]. It named 28 genes shared with its disease-subtype signatures, among them three mast-cell genes [1].\n\nWe recomputed Table E4 from the deposited matrix. The dupilumab column matched the mean paired change of 47 patients in all 197 rows, to the two printed decimals, whereas the mean paired change of the 19 placebo patients matched none of the 187 numeric placebo entries. All 187 matched, with a largest deviation of 0.00498, when a model with one intercept per patient used the early-termination visit as its reference level (Fig. 1B). Only one placebo patient with a complete pair has such a visit, so in this model every printed value is half the sum of that patient's baseline value, week-24 value, and the mean paired change, minus the early-termination value. Noise in that one array enters every placebo value in full. Ten other constructions of the placebo column, among them dropping that patient, treating the extra array as baseline or week 24, and using medians, matched at most 1 of 187 entries. Assigning the extra array to any of the 18 other paired placebo patients matched at most 5 (Fig. 1C). Forty-nine printed values cannot be averages of the patients' own changes at all, because they lie outside the range of all 19 individual changes (Fig. 1D). The printed P values follow the same construction. In an exploratory comparison, the early-termination difference, tested against a null built from correctly paired changes, reproduces them (Pearson r = 0.998; 154 of 187 within 0.0005), while the paired difference does not (r = 0.06) (Fig. 1E).\n\nThe early-termination array also appears not to come from its patient. A sex score from Y-chromosome genes and *XIST* reproduced the article's counts of men and women in both arms exactly. Of 67 patients with more than one array, only 2 had arrays of discordant sex. One is this patient, whose baseline and week-24 arrays agree with each other while the early-termination array shows the opposite pattern (Fig. 1F). The array alone cannot explain the table, because a model referenced to baseline never uses it. Reproducing the table also requires the early-termination visit as the model's reference level, and software that orders visit labels alphabetically would put \"Early Termination\" first by default. A sample swap or a labeling slip at collection would explain the sex mismatch. Table E4 can be reproduced with the deposited labels, so the analysis used the same labels as the deposit.\n\nRecomputed with correct pairing, the placebo-controlled signature is small. A limma model of paired changes found 16 of 54,613 probes at a false discovery rate (FDR) below 0.05, compared with a median of 0 in 1,000 random reassignments of the arm labels (P = 0.003) (Fig. 2B). Only 10 of the 187 Table E4 entries and 6 of the 28 named genes (*CDH26*, *CST1*, *CST2*, *CST4*, *FETUB*, and *SERPINB10*) passed. Across the 7 Table E4 probes of the mast-cell genes *CPA3*, *TPSAB1*, and *TPSB2*, the differences shrank from −3.44 to −5.22 as printed to between −0.51 and −0.99, with FDR of at least 0.69 (Fig. 2A, C). The corrected differences also track the reverse of the IL-13 response of nasal epithelial cells [4] more closely than the printed ones (Spearman ρ −0.40 against −0.26 over 95 genes), as expected for a drug that blocks IL-13 signaling (Fig. 2D, E). The changes within the dupilumab arm, the disease subtypes, the responder analyses, and the clinical results do not depend on the placebo column. The 28-gene overlap, its heatmap, and the study's figure of overlapping signatures do [1]. A 2026 letter used the 28 genes to compare subtypes of eosinophilic chronic rhinosinusitis [5]. The study's design matrices, or a recomputed supplement, would be the most direct check.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of paired placebo changes and the single early-termination array, a scatter showing that printed placebo values match an early-termination-referenced fit and not the paired mean, bars of matched entries for twelve constructions, ranges of individual placebo changes with printed values outside them, printed against recomputed P values, and sex-score differences between arrays of the same patient.",
+      "caption": "The placebo column of Table E4 is reproduced only with one early-termination array as reference, and that array's sex does not match its patient's. (A) Schematic. The stated design averages each placebo patient's change from baseline to week 24 (gray arrows; 19 pairs). The fit that reproduces Table E4 compares week 24 with the single early-termination (ET) array (magenta), which belongs to one placebo patient with a complete pair and whose sex-chromosome genes do not match that patient's other two arrays. (B) Printed placebo changes against the paired baseline mean (gray; 0 of 187 within 0.005) and against the week-24 coefficient of a patient-intercept model with the ET visit as reference (magenta; 187 of 187, largest deviation 0.00498). Dashed line, identity. (C) Printed entries matched within 0.005 by each construction of the placebo column. The last bar is the best of the 18 other paired placebo patients when the ET array is assigned to each of them in turn. (D) For each of the 187 numeric entries, the range of the 19 individual paired changes (gray bars), their mean (blue), and the printed value (dark gray inside the range, magenta outside; 49 outside). (E) Printed P values against one-sided permutation P values (exploratory; 10,000 random assignments of the 66 pairs to the arms) for the ET-referenced difference (magenta; Pearson r = 0.998, 154 of 187 within 0.0005) and for the paired difference (gray; r = 0.06). Dashed line, identity. (F) Absolute difference in sex score (mean z-score of Y-chromosome probes minus that of *XIST* probes) between arrays of the same patient: 65 baseline and week-24 pairs with matching sex calls, one dupilumab pair with mismatched calls, the ET array against its patient's baseline and week-24 arrays, and the other ET array (from a dupilumab patient without a week-24 array) against its baseline.",
+      "after": 3
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five-panel figure: printed against paired drug-minus-placebo differences for 187 Table E4 entries, the permutation null of genome-wide significant probes, printed and paired differences for the 28 named genes, paired differences against the IL-13 response of nasal epithelial cells, and bars of Spearman correlations.",
+      "caption": "With correct pairing, a small placebo-controlled signature remains, and it mirrors the IL-13 response of nasal epithelial cells. Difference, the log2 change from baseline to week 24 with dupilumab minus that with placebo. (A) Printed differences of the 187 numeric Table E4 entries against paired differences from limma. Magenta, FDR below 0.05 (10 entries). Dashed line, identity. (B) Probes at FDR below 0.05 genome-wide in each of 1,000 random reassignments of the arm labels to the 66 pairs (counts above bars), against 16 observed (P = 0.003). (C) The 28 genes named in the article. Printed difference (open circles) and paired difference (filled) of the Table E4 probe with the lowest corrected FDR. Magenta, FDR below 0.05 (6 genes); blue, the mast-cell genes *CPA3*, *TPSAB1*, and *TPSB2*. (D) Paired differences of 95 Table E4 genes against their mean within-donor log2 response to IL-13 in cultured nasal epithelial cells from three donors (GSE19182). (E) Spearman correlations over the 95 genes of paired differences with the IL-13, IL-4, and IFN-γ responses and of printed differences with the IL-13 response. Magenta, paired differences against the IL-13 and IL-4 responses; light gray, the IFN-γ control; dark gray, printed differences. Blue, the correlation of paired differences with the IL-13 response over the 32 genes changed by IL-13 by at least 1 log2 unit.",
+      "after": 4
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The dupilumab column of Table E4 is reproduced by paired changes from baseline, and the placebo column only by a model referenced to the early-termination array.",
+      "body": "The deposited matrix holds 172 arrays: 89 baseline arrays, 81 week-24 arrays, and 2 early-termination arrays. Matching arrays by patient and visit gives 47 dupilumab and 19 placebo pairs, the paired counts in the article's Table I [1]. Table E4 lists 197 probes. The mean paired change of the 47 dupilumab patients reproduced all 197 printed dupilumab values within 0.005, the rounding of the table. The mean paired change of the 19 placebo patients reproduced 0 of the 187 numeric placebo values (10 are printed as not available), and the two correlate weakly (r = 0.41, slope 2.58), so no rescaling explains the difference. A least-squares model with one intercept per placebo patient and a visit factor was fitted to the 39 arrays of the paired placebo patients, with the early-termination visit as reference. It reproduced 187 of 187 placebo values (largest deviation 0.00498) and, when subtracted from the dupilumab column, 187 of 187 printed drug-minus-placebo differences, compared with 0 of 187 for the paired construction. The explicit fit and the closed form, half the sum of the patient's baseline value, week-24 value, and the mean paired change, minus the early-termination value, agreed within 1.5 × 10⁻¹⁴.\n\nTen other constructions, including the unpaired difference between the placebo arm's week-24 and baseline means, the median paired change, the reversed change, and treating the extra array as baseline or as week 24, matched at most 1 entry (Fig. 1C). Placing the early-termination array with each of the 18 other paired placebo patients matched at most 5, so the table reflects this one array and this one patient.",
+      "limitations": "The study's code is not public, so the software step that set the reference is inferred from the arithmetic. Agreement within 0.005 is the precision the table allows. It identifies the construction, but it cannot show which other analyses of the study used it.",
+      "data": "GEO GSE267331 series matrix (Affymetrix HG-U133 Plus 2.0, GPL570; series last updated September 2, 2024); Table E4 of Gayvert et al. 2024 (journal supplement, identical file downloaded December 29, 2026).",
+      "method": "Paired change = week-24 minus baseline value per patient and probe, averaged over patients. A printed entry is matched when the recomputed value lies within 0.005 of it. The reference-level model was fitted by least squares with patient indicator columns and indicators for the week-24 and baseline visits (39 arrays, 21 columns, full rank); its week-24 coefficient is the reconstructed placebo change."
+    },
+    {
+      "heading": "Forty-nine printed placebo values cannot be averages of the patients' changes, and the printed P values follow the early-termination construction.",
+      "body": "Any mean of the 19 paired placebo changes must lie between the smallest and the largest of them. For 49 of the 187 numeric entries, the printed placebo value lies outside that range by more than the rounding (Fig. 1D). The median absolute printed placebo change is 1.95 log2 units, compared with 0.23 for the paired changes. Of the 187 printed drug-minus-placebo differences, 177 are larger in magnitude than the paired ones (medians 2.53 and 0.63).\n\nThe article computed P values by randomly reassigning patients to the two arms while keeping each patient's samples together [1]. In an exploratory comparison, testing the early-termination difference against a null built from correctly paired changes, with null differences counted in the direction of the observed one, reproduced the printed P values (Pearson r = 0.998; 154 of 187 within 0.0005, 174 within 0.005, and all 187 on the same side of 0.05). The paired difference against the same null did not (r = 0.06; 92 of 187 on the same side of 0.05). The table prints P = 0 for 153 entries, and 89 of these reach 0.05 or more when the paired difference is tested. Applied literally, the printed selection rule (absolute difference of at least 1.5 and P below 0.05) admits 140 entries, and 117 of them fall below 1.5 when changes are paired, 10 with the sign reversed.",
+      "limitations": "The exact permutation code is unknown, and 13 P values differ from ours by more than 0.005 (at most 0.03), which could reflect different random draws or details of the implementation. The selection rule is applied here to the rounded table and may not match the study's original list of significant probes.",
+      "data": "GEO GSE267331; Table E4.",
+      "method": "Range test: printed value below the minimum or above the maximum of the 19 individual paired changes by more than 0.005. Permutation P: 10,000 random assignments of the 66 pairs to arms of 47 and 19 (fixed seed), counting null differences at least as extreme as the observed one in its direction, without a pseudocount, as the printed zeros imply. For the 153 zeros, the paired difference was tested two-sided with a pseudocount."
+    },
+    {
+      "heading": "The reference array's sex-chromosome genes disagree with those of its patient's baseline and week-24 arrays.",
+      "body": "A sex score, the mean z-score of 23 probes for nine Y-chromosome genes minus that of 8 *XIST* probes, separated the 172 arrays at a gap of 2.31, with the next largest gap 0.37 and no ambiguous array. The calls on baseline arrays reproduced the article's Table I exactly, with 39 men and 19 women in the dupilumab arm and 21 men and 10 women in the placebo arm [1]. Of 67 patients with more than one array, 2 had arrays of discordant sex. One is the placebo patient with the early-termination array, whose baseline and week-24 arrays agree with each other while the early-termination array has the opposite pattern. Score differences within the 65 matched baseline and week-24 pairs were at most 1.24, and those between the early-termination array and its patient's two arrays at least 2.87 (Fig. 1F). The other discordant patient is a dupilumab pair whose two arrays disagree, so it is unclear which of them is misattributed. The printed dupilumab column includes this pair.\n\nTwo expression fingerprints that ignore the sex chromosomes were too weak to find the array's true source. A panel of 49 probes for 20 genes with common deletions or strong expression variants, and the 500 probes most stable within other patients' pairs, placed only 33 and 40 of the 66 labeled pairs above the 99th percentile of unrelated pairs, short of the 90% that a usable fingerprint should reach. Descriptively, the early-termination array resembled its patient's arrays less (0.02 and 0.03) than the 99th percentile of unrelated pairs (0.25), whereas that patient's own two arrays reached 0.43, and no other patient's array came above that percentile (closest 0.20).",
+      "limitations": "Sex is inferred from expression, which is reliable for Y-chromosome genes and *XIST* but cannot name the person the array came from. Because both fingerprints failed their own control, the data cannot distinguish a swap with an unprofiled person from a labeling slip.",
+      "data": "GEO GSE267331; GPL570 annotation (GEO); Table I of Gayvert et al. 2024.",
+      "method": "Probes were z-scored across all arrays; arrays were called at the largest gap in the sorted scores, and an array within a quarter of the gap width of its midpoint would have counted as ambiguous. Fingerprint similarity is the Pearson correlation of z-scored probes, with the stable-probe panel chosen leaving each patient out; the control required 90% of labeled pairs above the 99th percentile of between-patient similarities."
+    },
+    {
+      "heading": "With correct pairing, a small placebo-controlled signature remains, and 6 of the 28 named genes pass a false discovery test.",
+      "body": "A limma model of paired changes with arm as the only covariate found 16 of 54,613 probes at FDR below 0.05, 9 of them with an absolute difference of at least 1.5 log2 units. In 1,000 random reassignments of the arm labels, the median count was 0 (987 permutations gave none), and 2 permutations reached 16 or more (P = 0.003) (Fig. 2B). Of the 187 numeric Table E4 entries, 10 passed with the printed sign (null median 0, maximum 2; P = 0.001), 66 reached nominal P below 0.05, and 26 reversed sign. Of the 140 entries that meet the printed rule, 10 passed (Fig. 2A).\n\nOf the 28 named genes, 21 reached nominal P below 0.05 and 6 passed the FDR threshold through at least one probe (*CDH26*, *CST1*, *CST2*, *CST4*, *FETUB*, and *SERPINB10*). *AKR1B10*, *CPA3*, *HHLA2*, *KCNJ16*, *SPRR3*, *TPSAB1*, and *TPSB2* did not reach nominal significance through any probe (Fig. 2C). *CST1* fell from −11.63 as printed to −5.62 (FDR 0.023) and *POSTN* from −10.11 to −3.50 (P = 0.00013; FDR 0.11). Without the discordant dupilumab pair (46 against 19 pairs), the counts were 17 probes, 10 entries, and 6 genes. Also leaving out the placebo patient with the early-termination array (46 against 18 pairs) gave 22, 10, and 6. As a positive control, the change within the dupilumab arm reached FDR below 0.05 for 7,313 probes, including *POSTN* (FDR 0.00021) and *CST1* (FDR 4.8 × 10⁻⁶), and the change within the placebo arm for none.",
+      "limitations": "With 19 placebo pairs, a gene that misses the FDR threshold may still respond to dupilumab, so the count of 6 is a lower bound on what the trial could detect. Choices of probe, threshold, and normalization move individual genes in and out.",
+      "data": "GEO GSE267331; GPL570 annotation.",
+      "method": "limma 3.58.1: lmFit and eBayes on week-24 minus baseline differences with an intercept and a dupilumab indicator, Benjamini-Hochberg FDR over all probes except Affymetrix controls [3]. A named gene passes when any of its probes passes with the printed sign. The null reassigns arm labels among the 66 pairs 1,000 times with arm sizes fixed (fixed seed); P = (1 + permutations at or above the observed count) / 1,001."
+    },
+    {
+      "heading": "The corrected signature mirrors the IL-13 response of nasal epithelial cells more closely than the printed one.",
+      "body": "Dupilumab blocks IL-4 and IL-13 signaling, so a genuine drug-minus-placebo change should oppose the response of nasal epithelium to these cytokines. In GSE19182, differentiated nasal epithelial cells from three donors per cytokine were treated with IL-4, IL-13, or interferon-γ (IFN-γ) alongside untreated cells from the same donors [4]. IL-13 raised *POSTN* by 3.4, *CST1* by 3.9, and *CDH26* by 3.1 log2 units. Over the 95 Table E4 genes measured in both studies, the paired differences correlated with the IL-13 response at Spearman ρ = −0.40 (P = 5 × 10⁻⁵) and with the IL-4 response at −0.42, whereas the IFN-γ response, a negative control, gave −0.15 (Fig. 2D, E). The printed differences gave −0.26, and the part of the printed difference removed by correct pairing gave −0.20. Over the 32 genes changed by IL-13 by at least 1 log2 unit, the correlation was −0.73 (P = 3 × 10⁻⁶), and 23 of the 28 genes raised by IL-13 were lower after dupilumab than after placebo.",
+      "limitations": "The comparison uses cultured cells from three donors per cytokine, and across all 17,076 shared genes the correlation was weakly positive (0.15; exploratory), so the agreement is specific to cytokine-responsive genes.",
+      "data": "GEO GSE19182 series matrix (Affymetrix Human Gene 1.0 ST, GPL6244) and its GEO annotation; GEO GSE267331.",
+      "method": "Cytokine response = mean over donors of the log2 difference between treated and untreated cells of the same donor; probes mapping to one gene were averaged and probes mapping to several genes dropped. Table E4 values were averaged per gene before computing Spearman correlations."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Neither the software step nor the true source of the reference array can be identified from public data",
+      "body": "The study's code and design matrices are not public. The arithmetic shows that the placebo column equals a model with the early-termination visit as reference, and a model referenced to baseline cannot produce it. But whether a default ordering of visit labels, a deliberate choice, or another step set the reference can only be inferred. Whether the array is another person's sample, a swap with an unprofiled patient, or a labeling slip cannot be decided either, because the expression fingerprints failed their own control. The study's sample records would settle the source."
+    },
+    {
+      "heading": "With 19 placebo pairs, genes that miss the corrected threshold may still respond, and histology from the same trial found fewer mast cells",
+      "body": "In brushings from the same trial, dupilumab reduced mast cell counts measured by immunohistochemistry (65 interpretable patients) [6]. The corrected differences for *CPA3*, *TPSAB1*, and *TPSB2* remain negative (−0.51 to −0.99), and 21 of the 28 named genes reach nominal significance. Only the placebo-controlled support in these transcripts at the stated thresholds is lost. A larger placebo group could restore some of the named genes."
+    },
+    {
+      "heading": "Technical differences between the arms may also shape the corrected signature",
+      "body": "The 24 poly-A spike-in control probes, which should not change with treatment, fell by 1.15 log2 units more in the dupilumab arm than in the placebo arm (P = 0.001), all 24 in the same direction, while 16 hybridization controls shifted by −0.19 (P = 0.13). Differences in the amount or quality of RNA between visits can produce such shifts. They do not explain the placebo column, but they may move individual genes in the corrected comparison."
+    },
+    {
+      "heading": "Most of the study's conclusions and the drug's clinical benefit do not rest on the placebo column",
+      "body": "The two disease subtypes found at baseline, their link to the size of the clinical response, and the responder analyses use baseline data or changes within the dupilumab arm [1]. A 2026 analysis of dupilumab across type 2 diseases also used the within-arm changes of these brushings [7]. Clinical efficacy comes from the randomized trial [2]. The affected results are the placebo-controlled table, the 28-gene overlap, and figures built on them."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Recompute from the study's own files",
+        "plan": "Rerun the study's analysis code on the deposited matrix with baseline set explicitly as the reference in both arms, and compare its design matrices and contrast vectors with those that produced Table E4. Check the sample-tracking records of the early-termination array and of the dupilumab pair with mismatched sex calls.",
+        "outcomes": "Code that reproduces Table E4 only with the early-termination reference would confirm the construction and allow a corrected supplement. Records showing a swap would locate the error, and records showing a deliberate design would call for that design to be stated and justified."
+      },
+      {
+        "title": "Test the identity of the stored samples",
+        "plan": "Genotype stored RNA or DNA from the early-termination sample and from the baseline and week-24 samples of its patient, and of the dupilumab patient with mismatched arrays, with a single-nucleotide polymorphism panel or variant calls from RNA sequencing.",
+        "outcomes": "A genotype that differs from the patient's would confirm a foreign sample, and a match to another enrolled patient would identify the swap. A matching genotype with a sex mismatch would point to an expression or labeling artifact."
+      },
+      {
+        "title": "Rebuild the placebo-controlled signature",
+        "plan": "Repeat the paired drug-minus-placebo analysis in nasal brushings from another placebo-controlled trial of IL-4 receptor blockade. Test whether the 6 genes that survive here replicate, and whether the mast-cell genes that do not survive here change.",
+        "outcomes": "Replication of the 6 genes with weak mast-cell transcripts would support the corrected signature. Strong mast-cell changes would show that the loss here reflects the small placebo group, and no replication would leave only the changes within the dupilumab arm."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which published results depend on the placebo column?",
+      "a": "In the study itself, Table E4, the overlap of the drug signature with the subtype signatures, the 28 named genes and their heatmap, and the gene-set test of the 28 genes, whose members were selected using the placebo-controlled differences [1]. A 2026 letter used the 28 genes to compare subtypes of eosinophilic chronic rhinosinusitis [5]. A 2026 analysis across type 2 diseases used changes within the dupilumab arm and does not depend on the placebo column [7]."
+    },
+    {
+      "q": "Which routine checks detect this kind of problem?",
+      "a": "Two simple checks flag it. Recomputing a published table from the deposited data shows that the placebo column cannot come from paired changes, and an expression-based sex check, an established way to detect mislabeled samples in public transcriptomic data [8], flags the early-termination array. Setting the reference level of every factor explicitly, rather than relying on a default ordering, would prevent the model step."
+    },
+    {
+      "q": "What remains of the mast-cell findings?",
+      "a": "Histology from the same trial found fewer mast cells in brushings after dupilumab [6], so a real effect is plausible. In these arrays, the paired differences for *CPA3*, *TPSAB1*, and *TPSB2* are negative but small and far from significant, so the transcripts no longer provide placebo-controlled support for it."
+    }
+  ],
+  "prior_art": "The deposited matrix and Table E4 have been public since 2024, the GEO series was last updated on September 2, 2024, and no correction or update to the article was registered in Crossref as of December 29, 2026; the supplement downloaded that day was unchanged. Expression-based sex checks for mislabeled samples in public transcriptomic data are established [8], and the same trial's histology has been reported [6]. We add the finding that the placebo column equals a fit referenced to one early-termination array, the impossibility of 49 printed values, the sex mismatch of that array, and the size of the placebo-controlled signature once changes are paired.",
+  "data": [
+    {
+      "name": "GEO GSE267331",
+      "detail": "Series matrix of the SINUS-52 nasal-brushing microarrays (172 arrays, 54,675 probes, GPL570), with treatment, patient, and visit labels; series last updated September 2, 2024.",
+      "links": [
+        {
+          "label": "GSE267331",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267331"
+        }
+      ]
+    },
+    {
+      "name": "Table E4 of Gayvert et al. 2024",
+      "detail": "Journal supplement listing 197 probes with dupilumab, placebo, and drug-minus-placebo changes and P values; the file downloaded on December 29, 2026 was identical to the one analyzed.",
+      "links": [
+        {
+          "label": "Table E4 (mmc5.xlsx)",
+          "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0091674924006067-mmc5.xlsx"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE19182",
+      "detail": "Differentiated human nasal epithelial cells treated with IL-4, IL-13, or IFN-γ, with untreated cells from the same donors (GPL6244).",
+      "links": [
+        {
+          "label": "GSE19182",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19182"
+        }
+      ]
+    },
+    {
+      "name": "GEO platform annotations",
+      "detail": "GPL570 and GPL6244 annotation files, used to map probes to genes and chromosomes.",
+      "links": [
+        {
+          "label": "GPL570",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570"
+        },
+        {
+          "label": "GPL6244",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6244"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Gayvert et al. 2024, Journal of Allergy and Clinical Immunology. “Nasal brushing molecular endotyping distinguishes patients with chronic rhinosinusitis with nasal polyps with better response to dupilumab.”",
+      "url": "https://doi.org/10.1016/j.jaci.2024.05.030"
+    },
+    {
+      "n": 2,
+      "text": "Bachert et al. 2019, The Lancet. “Efficacy and safety of dupilumab in patients with severe chronic rhinosinusitis with nasal polyps (LIBERTY NP SINUS-24 and LIBERTY NP SINUS-52): results from two multicentre, randomised, double-blind, placebo-controlled, parallel-group phase 3 trials.”",
+      "url": "https://doi.org/10.1016/S0140-6736(19)31881-1"
+    },
+    {
+      "n": 3,
+      "text": "Ritchie et al. 2015, Nucleic Acids Research. “limma powers differential expression analyses for RNA-sequencing and microarray studies.”",
+      "url": "https://doi.org/10.1093/nar/gkv007"
+    },
+    {
+      "n": 4,
+      "text": "Giovannini-Chami et al. 2012, European Respiratory Journal. “Distinct epithelial gene expression phenotypes in childhood respiratory allergy.”",
+      "url": "https://doi.org/10.1183/09031936.00070511"
+    },
+    {
+      "n": 5,
+      "text": "Nakashima et al. 2026, Allergy. “Comparative transcriptomic analysis of eosinophilic chronic rhinosinusitis with nasal polyps (CRSwNP) using nasal tissue and brushing samples.”",
+      "url": "https://doi.org/10.1111/all.70227"
+    },
+    {
+      "n": 6,
+      "text": "Bachert et al. 2023, Annals of Otology, Rhinology & Laryngology. “Effect of dupilumab on type 2 biomarkers in chronic rhinosinusitis with nasal polyps: SINUS-52 study results.”",
+      "url": "https://doi.org/10.1177/00034894231176334"
+    },
+    {
+      "n": 7,
+      "text": "Hamilton et al. 2026, Allergy. “Type-2-inflammatory-diseases share comorbidities, molecular signatures, IL4/IL13 genetics, and response to IL4/IL13 blockade.”",
+      "url": "https://doi.org/10.1111/all.70380"
+    },
+    {
+      "n": 8,
+      "text": "Toker et al. 2016, F1000Research. “Whose sample is it anyway? Widespread misannotation of samples in transcriptomics studies.”",
+      "url": "https://doi.org/10.12688/f1000research.9471.2"
+    }
+  ],
+  "sketch": "sketches/sinus52-placebo-reference.svg"
+}

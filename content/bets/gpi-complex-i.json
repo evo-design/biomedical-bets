@@ -1,0 +1,241 @@
+{
+  "slug": "gpi-complex-i",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug targets",
+  "topics": [
+    "Cancer metabolism",
+    "Genetic dependencies",
+    "Proteomics"
+  ],
+  "title": "Many cancers low in complex I protein may depend selectively on the glycolytic enzyme GPI",
+  "short": "GPI in complex I-low cancers",
+  "card": "Tumors that make little complex I may need the glycolytic enzyme GPI. In 25 cancer cell lines from 12 lineages, GPI was the strongest selective dependency of 17,916 genes.",
+  "significance": "Tumors that make too little complex I, the first enzyme of cellular respiration, may come to rely on one enzyme of sugar breakdown, glucose-6-phosphate isomerase (GPI). This reliance was first seen in a rare thyroid cancer with mutations that disable complex I. Data from cancer cell lines suggest that it extends to cancers of the lung, blood, kidney, and other tissues whose complex I protein is low without such a mutation. If so, measuring complex I protein in a biopsy could select patients for a future GPI-blocking drug far beyond thyroid cancer, and glycolysis-directed drugs for these tumors would have a reason to aim at GPI rather than its neighbors. No such drug exists, and the link comes from a search across thousands of genes, so it needs direct testing.",
+  "summary": "We propose that cancer cells with low levels of complex I protein depend selectively on glucose-6-phosphate isomerase (GPI), the second enzyme of glycolysis, and that this holds across many cancer types. Complex I passes electrons from NADH into the respiratory chain. Hürthle cell (oncocytic) carcinomas of the thyroid carry mitochondrial DNA mutations in complex I subunits [1], and a CRISPR screen showed that complex I-mutant Hürthle carcinoma cells selectively need glycolytic enzymes, with GPI and triose-phosphate isomerase (TPI1) among the five strongest hits [2]. GPI was also among the genes whose loss worsens drug-induced mitochondrial dysfunction in a leukemia cell line [3]. Across hundreds of cell lines, a low-respiration state defined from RNA was linked to dependence on another glycolytic enzyme, enolase (ENO1) [4]. Whether cancers outside the thyroid that have lost complex I protein without a mutation share the GPI dependence had not been tested.\n\nIn proteomic profiles of cancer cell lines [5][6], 25 of the 1,103 lines in the Cancer Dependency Map with CRISPR screens and RNA and DNA data had far less NDUFS4, NDUFS7, or NDUFV2 protein than other lines. These three subunits make up an assembly intermediate of complex I [7]. The 25 lines came from 12 lineages, none carried a genetic loss of these genes, and none is a Hürthle carcinoma line. Their other complex I subunits were also low (Fig. 2A, B), as expected when the complex fails to assemble [8]. Compared with other lines of the same lineage, the 25 lines depended more on GPI (Fig. 1C), and GPI ranked first among 17,916 genes for this difference (Fig. 1B). The other glycolytic enzymes changed less (Fig. 1D), and the closest of them, the hexokinase *HK1*, ranked 23rd. The association replicated in RNA interference screens and tracked a continuous complex I protein score in two proteomic datasets, including among lines that were not called low (Fig. 1E, F; Fig. 2C).\n\nThe pairing comes from a genome-wide scan, so the result is exploratory. Within this one comparison, shuffling the 25 labels within lineage gave some gene a result as extreme as GPI's in 3.1% of 2,000 permutations (Fig. 2D). The same scan also tested many other candidate deficiencies. The RNA interference screens largely re-test the same lines. Lines with mutations or deletions in complex I genes showed no GPI dependency. In ProCan, complex I protein was much lower in the lines called protein-low than in lines with those lesions. But the three lines with nuclear gene loss measured in CCLE came close to the protein-low level (Fig. 2A, B), a discrepancy that only a direct test can resolve. A broader definition, in which any complex I subunit is low (107 lines), also implicated GAPDH, PKM, and ENO1, so the selectivity for GPI holds only for the narrow definition. The most direct test is whether GPI loss is more toxic in complex I-low lines than in matched lines, and whether an enzyme that bypasses complex I removes the difference.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of glycolysis and complex I; a histogram of t statistics for 17,916 genes with GPI alone at the extreme; GPI gene effects in 25 complex I-low and 1,078 other cell lines; t statistics of glycolytic genes for the narrow and broad complex I-low sets; sensitivity, RNA interference, and genetic-loss tests; and t statistics of glycolytic genes against a continuous complex I protein score in two proteomic datasets.",
+      "caption": "Cell lines with low complex I protein depend selectively on GPI. (A) GPI converts glucose-6-phosphate (G6P) to fructose-6-phosphate (F6P) in glycolysis; complex I (I) passes electrons from NADH toward oxygen in mitochondria. A line was called complex I-low when NDUFS4, NDUFS7, or NDUFV2 protein had a z score below −2.5 in CCLE or ProCan proteomics. (B) Difference in CRISPR gene effect between the 25 complex I-low lines and the other 1,078 lines (t from least squares with lineage and growth-rate covariates) for 17,916 genes; GPI ranks first and CEACAM1 second. (C) *GPI* gene effect, centered within lineage; bars show medians and interquartile ranges. (D) t for the glucose transporter *SLC2A1*, the glycolytic genes tested (mostly one isoform per step; *HK1* is not among them), and *G6PD* in the narrow set (25 lines) and in the broad set of lines low in any of 36 measured complex I subunits (107 lines). (E) *GPI* t under sensitivity checks, in DEMETER2 RNA interference screens (18 low lines of 643), and for lines with loss-of-function mutations or deep deletions in nuclear complex I subunit genes (13 lines) or loss-of-function mutations in mitochondrial ND genes (10 lines). (F) t for each gene against the mean z score of complex I subunit proteins, signed so that a positive t means lower complex I protein goes with stronger dependency, in CCLE (308 lines) and ProCan (530 lines).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five-panel figure: other complex I subunits are low in protein-low lines, while the few lines with genetic complex I loss are barely lower in ProCan and lower in CCLE; GPI dependency tracks a continuous complex I protein score; a permutation null for the most negative t across all genes; and GPI t when each lineage is left out.",
+      "caption": "What the protein-low call measures and how far the scan result holds. (A, B) Mean z score of complex I subunits other than NDUFS4, NDUFS7, and NDUFV2 in CCLE (A) and ProCan (B), for lines called protein-low, lines with nuclear complex I gene loss, lines with mitochondrial ND gene loss, and all other screened lines; bars show medians. (C) *GPI* gene effect, centered within lineage, against the mean complex I protein z score in CCLE (308 lines); complex I-low lines in magenta, least-squares line fitted to the other lines. (D) Most negative t over 17,087 genes with complete data in each of 2,000 permutations of the 25-line call within lineage groups; the line marks GPI (t = −5.79). (E) *GPI* t with each lineage that contains a complex I-low line left out; the dashed line marks the estimate from all lines.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Twenty-five cell lines from 12 lineages have low complex I protein without a genetic lesion.",
+      "body": "We called a cell line complex I-low when the protein level of NDUFS4, NDUFS7, or NDUFV2, the three subunits of a complex I assembly intermediate listed in CORUM [7], fell more than 2.5 standard deviations below the mean of DepMap lines in CCLE [5] or ProCan [6] proteomics. Of 1,103 lines with RNA, DNA, and CRISPR data, 25 (2.3%) qualified: 21 through ProCan and 5 through CCLE, one line through both. They span 12 lineages (5 lung, 5 lymphoid, 3 myeloid, 3 thyroid, 2 kidney, and one each of bone, breast, brain, esophagus or stomach, head and neck, liver, and pancreas). None carried a likely biallelic loss-of-function mutation, deep deletion, or absent RNA of the three genes, or a loss-of-function mutation or deep deletion in any other complex I subunit gene. The three thyroid lines are annotated as follicular or poorly differentiated carcinomas, and no line in the analysis is annotated as Hürthle or oncocytic.\n\nThe call marks a reduction of the whole complex. We averaged each line's z scores for the remaining complex I subunits. The median of this mean was −0.93 in the 10 called lines measured by CCLE, compared with 0.00 in other lines (Mann–Whitney P = 0.005), and −1.25 in the 23 called lines measured by ProCan, compared with 0.13 (P = 2.5 × 10⁻¹³). Loss of a subunit in one module destabilizes the other subunits of that module and of the complex [8], so a coordinated drop fits a complex that fails to assemble or is degraded.",
+      "limitations": "Protein z scores are noisy, and most calls rest on ProCan alone. No respiration was measured, so low complex I activity is inferred from protein. The cause of the low protein in these lines is unknown.",
+      "data": "DepMap 24Q4 (models, mutations, copy number, expression); CCLE proteomics (Nusinow et al. 2020); ProCan-DepMapSanger proteomics (Gonçalves et al. 2022)",
+      "method": "For each dataset, protein levels of DepMap lines with RNA, copy-number, and mutation data were z-scored per protein, using proteins measured in at least 80% of those lines; a call was z below −2.5. Genetic routes were a LikelyLoF mutation not classed as benign in ClinVar, with allele fraction at least 0.6, loss of heterozygosity, or two hits; relative copy number below 0.25; or log2(TPM+1) below 1 for a gene with median 3 or more."
+    },
+    {
+      "heading": "GPI is the strongest selective dependency of these lines among 17,916 genes, and the other glycolytic enzymes change much less.",
+      "body": "In DepMap 24Q4 CRISPR screens [9], the *GPI* gene effect was 0.391 lower in the 25 complex I-low lines than in other lines of the same lineage (95% CI 0.26 to 0.52; t = −5.79; P = 9.5 × 10⁻⁹), with a median of −0.88, compared with −0.40. When the same model was fitted to every gene, *GPI* had the most negative t of 17,916, and the next was *CEACAM1* (t = −4.60). Among the other glycolytic genes tested, only *PFKP* reached t = −3.52, and *GAPDH*, *TPI1*, *PGK1*, and *ENO1* lay between −1.60 and −0.29 (Fig. 1D). Outside that set, the hexokinase *HK1* ranked 23rd (t = −3.73), with an effect of −0.10, compared with −0.39 for *GPI*.\n\nThe result differs for a broader definition. Lines low in any of 36 measured complex I subunits (107 lines, all 25 included) also depended more on GPI (t = −4.64, second of 17,916 after *TMX1*), but *GAPDH* (t = −3.93), *ENO1* (−3.73), and *PKM* (−3.54) moved too. A broader glycolytic dependence thus appears with the looser definition, while the narrow definition singles out GPI. Frank and colleagues found GPI and TPI1 among the five strongest selective dependencies of complex I-mutant Hürthle carcinoma cells [2]. Here, TPI1 did not stand out.",
+      "limitations": "The complex I-GPI pairing comes from a scan and is exploratory. Why the narrow and broad definitions differ is not explained. The 1,078 comparison lines include 512 with no measurement of NDUFS4, NDUFS7, or NDUFV2 protein, whose complex I status is unknown. When the comparison was restricted to the 591 lines with a measurement, *GPI* stayed first of 17,916 genes (t = −6.36).",
+      "data": "DepMap 24Q4 CRISPR gene effects (Chronos), inferred growth rates, and model annotations",
+      "method": "Ordinary least squares of each gene effect on the call, with indicators for lineages of at least 10 lines (others pooled), the inferred growth rate (missing values filled with the lineage median), and a missing-growth indicator. Genes with missing values were fitted on the lines where they were measured."
+    },
+    {
+      "heading": "The association survives lineage, patient, and screen-quality controls and replicates in RNA interference screens.",
+      "body": "Keeping one line per patient gave t = −5.76 (1,061 lines). Excluding blood cancers left 17 low lines and gave t = −5.65; excluding thyroid lines, −5.36; excluding both, −5.18 with 14 low lines. Adding each line's share of measured proteins called low (a proxy for proteomic noise, fitted with indicators for the proteomic data sets that measured it) and its mean effect on common essential genes (a proxy for screen strength) gave t = −6.12, while *GAPDH* stayed null (t = −0.66). Leaving out each lineage in turn gave t between −6.19 and −3.48. The weakest result came from removing the five lung lines, which reduced the effect by about a third.\n\nIn the DEMETER2 combined RNA interference data [10], the 18 complex I-low lines among 643 had a *GPI* effect 0.217 lower than other lines of the same lineage (t = −6.15). Among 6,134 genes measured in at least 90% of these lines, *GPI* ranked second, after *FLT3*. Because the result came from a scan, we also shuffled the 25-line call within lineage 2,000 times and recorded the most negative t over all genes with complete data. This value reached −5.79 in 62 shuffles (3.1%), and its median was −4.35.",
+      "limitations": "Sixteen of the 18 RNA interference lines are also among the 25 CRISPR lines, so the RNA interference result is a second assay, mostly in the same lines. The permutation addresses the genome-wide search for this one call, and the same scan also tested many other calls. All checks are exploratory.",
+      "data": "DepMap 24Q4 CRISPR gene effects and common essential genes; DEMETER2 combined RNAi scores (McFarland et al. 2018)",
+      "method": "Covariates were rebuilt within each subset. One line per patient kept the non-engineered, untreated model with the lowest identifier. The RNA interference model had lineage indicators only. Permutations shuffled the call within lineage groups (seed fixed) and used the same covariates."
+    },
+    {
+      "heading": "A continuous complex I protein score tracks GPI dependency in two proteomic datasets, also outside the 25 lines.",
+      "body": "Instead of a cutoff, we averaged the z scores of all complex I subunits measured in each dataset (35 in CCLE, 32 in ProCan). Lower complex I protein went with stronger GPI dependency in CCLE (t = 5.08, 308 lines) and in ProCan (t = 7.81, 530 lines), and the association remained after removing the 25 called lines (t = 3.86 and 6.16). CCLE is the more independent check, since ProCan supplied 21 of the 25 calls. In CCLE, *GPI* had the largest t of the 12 glycolysis-related genes tested (including the glucose transporter *SLC2A1* and *G6PD*), followed by *PFKP* (4.05) and *ALDOA* (3.20), while *GAPDH* (0.93) and *TPI1* (−0.02) did not move. In ProCan, *GPI* again had the largest t, but *GAPDH* (5.38), *ALDOA* (4.54), *PKM* (4.53), and several others also tracked the score.",
+      "limitations": "The two scores agree only moderately (r = 0.54 in 247 lines measured in both). The same CRISPR outcomes are used throughout, and in ProCan the specificity for GPI is weak.",
+      "data": "CCLE proteomics; ProCan-DepMapSanger proteomics; DepMap 24Q4 CRISPR gene effects",
+      "method": "The score is the mean z of the nuclear-encoded complex I subunits measured in at least 80% of lines (NDUF proteins, excluding assembly factors and NDUFA4, which belongs to complex IV). Gene effects were regressed on the score with the lineage and growth covariates; a positive t means that lower complex I protein goes with a more negative gene effect."
+    },
+    {
+      "heading": "Genetic loss of complex I genes does not mark the dependency, although the few such lines measured in CCLE have low complex I protein.",
+      "body": "Lines with a likely biallelic loss-of-function mutation or deep deletion in a nuclear complex I subunit gene (13 lines) showed no GPI dependency (effect 0.03, 95% CI −0.15 to 0.21; t = 0.32), nor did lines with loss-of-function mutations in mitochondrial ND genes (10 lines; −0.03, 95% CI −0.24 to 0.18; t = −0.31). Both intervals exclude the effect seen in the protein-low lines. How much these lesions lower complex I protein differs between the two datasets, and few of the lines were measured. In ProCan, the median score of complex I subunits other than NDUFS4, NDUFS7, and NDUFV2 was −0.01 in 2 lines with nuclear gene loss and −0.01 in 1 line with mitochondrial gene loss, compared with −1.25 in protein-low lines. In CCLE, the values were −0.86 in 3 lines and −0.61 in 2 lines, compared with −0.93, so the nuclear-loss lines measured there come close to the protein-low level, although their group shows no dependency. Many genetic calls may be heterozygous, subclonal, or in subunits the complex can partly do without.",
+      "limitations": "The genetic groups are small, and only 3 and 2 of their lines have CCLE proteomics, so the protein comparison is fragile. The three nuclear-loss lines in CCLE have complex I protein close to the protein-low level, yet their group shows no GPI dependency. These lines are hard to reconcile with the hypothesis, and they restrict the claim to a protein-low state that genetic loss in these lines does not reproduce.",
+      "data": "DepMap 24Q4 mutations (LikelyLoF), loss of heterozygosity, and relative copy number; CCLE and ProCan proteomics",
+      "method": "Nuclear complex I genes were the nuclear-encoded subunit genes (NDUF symbols, excluding assembly factors, NDUFA4, pseudogenes, and antisense or readthrough transcripts); mitochondrial ND genes were MT-ND1 to MT-ND6 and MT-ND4L. Loss-of-function and deep-deletion rules were as for the main call, so variants classed as benign in ClinVar, such as a common start-codon variant of MT-ND1, were not counted."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The complex I and GPI pairing comes from a scan over many candidate deficiencies, so it may be a chance hit.",
+      "body": "Shuffling the 25-line call within lineage produced a gene as extreme as GPI in 3.1% of permutations, but that figure covers only this one call, and the same scan tested many other deficiencies. The RNA interference result rests mostly on the same lines, and the continuous scores reuse the same CRISPR outcomes. Each check is consistent with a real effect, yet none is an independent test of a pairing selected by the scan."
+    },
+    {
+      "heading": "Low complex I protein has not been shown to mean low respiration, and genetic loss of complex I does not mark the dependency.",
+      "body": "No respiration was measured, most calls rest on ProCan alone, and protein z scores are noisy, so the low-protein state could mark something other than failed respiration, such as a cell state or a measurement artifact. Lines with mutations or deletions in complex I genes show no GPI dependency. In ProCan, those lesions lower complex I protein only a little. But the three lines with nuclear gene loss measured in CCLE come close to the protein-low level, and the genetic-loss groups still show no dependency. These are small groups, but they argue against complex I as the cause."
+    },
+    {
+      "heading": "The specificity for GPI rests on a narrow definition and weakens in one of the two proteomic datasets.",
+      "body": "Lines low in any complex I subunit also depended more on GAPDH, PKM, and ENO1, and in ProCan the continuous score tracked several glycolytic genes besides *GPI*. TPI1, a top hit in complex I-mutant Hürthle cells [2], did not stand out here. Removing the five lung lines cut the effect by about a third. The finding may reflect a general reliance on glycolysis, of which GPI is the most visible part, rather than a selective need that a GPI drug could exploit."
+    },
+    {
+      "heading": "No GPI inhibitor exists, and red blood cells, which rely on glycolysis alone, would be at risk.",
+      "body": "Inherited GPI deficiency causes chronic hemolytic anemia and, in severe cases, neurological impairment [12]. Red cells have no mitochondria, so a drug that blocks GPI throughout the body could harm them before it harms tumors. How often tumors in patients, as opposed to cell lines, are low in complex I protein is unknown, so both the size of the population and the safety margin for such a drug are open."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Confirm low respiration in the lines",
+        "plan": "Measure complex I-dependent oxygen consumption and complex I protein in several of the 25 lines and in complex I-normal lines of the same lineages. In parallel, test whether the GPI association holds in an independent CRISPR screen set such as the Sanger Project Score.",
+        "outcomes": "Lower complex I-dependent respiration in the protein-low lines, with the GPI dependency repeated in the second screen set, would justify the knockout test. Low respiration without a repeated dependency would suggest a screen-specific result. Normal respiration would mean low protein does not mark a respiratory defect, and the GPI link would need another explanation."
+      },
+      {
+        "title": "Knock out *GPI* with a complex I bypass",
+        "plan": "Take three of the 25 lines with the strongest GPI dependency, for example LOU-NH91, B-CPAP, and Calu-1, and three complex I-normal lines of the same lineages. Knock out *GPI* in a competitive growth assay, with and without expression of yeast NDI1, an NADH dehydrogenase that bypasses complex I.",
+        "outcomes": "*GPI* loss depleting the protein-low lines at least twice as fast as the matched lines, with NDI1 removing at least half of that excess, would tie the dependency to complex I. An excess that NDI1 does not reverse would point to another feature of these lines, and depletion no more than 1.5-fold that of matched lines would confine the link to the screens."
+      },
+      {
+        "title": "Test GPI loss in tumors",
+        "plan": "Grow xenografts of complex I-low and matched lines with inducible *GPI* knockdown, with NDI1 rescue arms, and measure tumor growth and glycolytic flux by isotope tracing. Repeat in patient-derived organoids or xenografts from several lineages chosen for low and normal complex I protein.",
+        "outcomes": "Slower growth after *GPI* knockdown in complex I-low tumors, reversed by NDI1, would support complex I protein as a marker for a future GPI-blocking drug across lineages. An effect only in some lineages would narrow the population. No difference in tumors would suggest that glycolysis in vivo compensates in ways culture does not show."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Can complex I-low tumors be found in patients?",
+      "a": "Complex I subunits can be measured in tumor tissue by mass spectrometry or immunohistochemistry. How often tumors, as opposed to cell lines, have low NDUFS4, NDUFS7, or NDUFV2 protein is not known. Tumor proteomic cohorts could size this population before a GPI inhibitor exists."
+    },
+    {
+      "q": "Why GPI rather than the rest of glycolysis?",
+      "a": "GPI sits at the branch point where glucose-6-phosphate either continues down glycolysis or enters the pentose phosphate pathway. Cancer cells without GPI reroute glucose-6-phosphate into that pathway and fall back on respiration to survive [11], an escape that cells with weak complex I may lack. This is a possible explanation that the present data do not test."
+    },
+    {
+      "q": "Which normal cells would a GPI inhibitor affect?",
+      "a": "Inherited GPI deficiency causes chronic hemolytic anemia, with jaundice and, in severe cases, neurological impairment [12]. Red blood cells have no mitochondria and rely on glycolysis alone, so they would be the first normal cells to watch."
+    }
+  ],
+  "prior_art": "Frank and colleagues showed by CRISPR screening that complex I-mutant Hürthle carcinoma cells selectively depend on glycolytic enzymes, with GPI and TPI1 among the five strongest hits, and suggested implications for other tumors whose mutations damage respiration [2]. A companion study named GPI as a possible vulnerability of these tumors from expression data [13]. GPI scored among genes whose loss aggravates chemical inhibition of mitochondria in K562 cells [3], cell lines with complex I mitochondrial DNA mutations are sensitive to glucose limitation [14], and Abecunas and colleagues linked an RNA-defined low-respiration state in 495 DepMap lines to dependence on ENO1 [4]. We add a protein-defined complex I-low state in 12 lineages, with no Hürthle lines and no genetic lesion, in which GPI is the top selective dependency genome-wide. The result replicates in RNA interference screens and shows a graded relation in two proteomic datasets. Complete loss of complex I can also blunt the glycolytic shift in tumors [15], so the mechanism is still open.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos CRISPR gene effects for 1,103 lines with RNA, copy-number, and mutation data; inferred growth rates; common essential genes; mutations, loss of heterozygosity, relative copy number, expression, and model annotations.",
+      "links": [
+        {
+          "label": "depmap.org/portal/data_page",
+          "url": "https://depmap.org/portal/data_page/"
+        }
+      ]
+    },
+    {
+      "name": "CCLE proteomics (Nusinow et al. 2020)",
+      "detail": "Normalized TMT protein abundance; 370 DepMap lines and 7,372 proteins measured in at least 80% of them.",
+      "links": [
+        {
+          "label": "gygi.hms.harvard.edu",
+          "url": "https://gygi.hms.harvard.edu/publications/ccle.html"
+        }
+      ]
+    },
+    {
+      "name": "ProCan-DepMapSanger proteomics (Gonçalves et al. 2022)",
+      "detail": "Averaged protein matrix (8,498 proteins); 696 DepMap lines and 3,616 proteins measured in at least 80% of them.",
+      "links": [
+        {
+          "label": "figshare 19345397",
+          "url": "https://doi.org/10.6084/m9.figshare.19345397"
+        }
+      ]
+    },
+    {
+      "name": "DEMETER2 combined RNAi scores (McFarland et al. 2018)",
+      "detail": "Gene dependency scores combining the Achilles, DRIVE, and Marcotte RNAi screens; 643 lines with a GPI score were used.",
+      "links": [
+        {
+          "label": "figshare 6025238",
+          "url": "https://doi.org/10.6084/m9.figshare.6025238"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Gopal et al. 2018, Cancer Cell. “Widespread chromosomal losses and mitochondrial DNA alterations as genetic drivers in Hürthle cell carcinoma.”",
+      "url": "https://doi.org/10.1016/j.ccell.2018.06.013"
+    },
+    {
+      "n": 2,
+      "text": "Frank et al. 2023, Cancer Discovery. “Mitochondrial-encoded complex I impairment induces a targetable dependency on aerobic fermentation in Hürthle cell carcinoma of the thyroid.”",
+      "url": "https://doi.org/10.1158/2159-8290.CD-22-0982"
+    },
+    {
+      "n": 3,
+      "text": "To et al. 2019, Cell. “A compendium of genetic modifiers of mitochondrial dysfunction reveals intra-organelle buffering.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.10.032"
+    },
+    {
+      "n": 4,
+      "text": "Abecunas et al. 2024, Cell Reports. “Multivariate analysis of metabolic state vulnerabilities across diverse cancer contexts reveals synthetically lethal associations.”",
+      "url": "https://doi.org/10.1016/j.celrep.2024.114775"
+    },
+    {
+      "n": 5,
+      "text": "Nusinow et al. 2020, Cell. “Quantitative proteomics of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.12.023"
+    },
+    {
+      "n": 6,
+      "text": "Gonçalves et al. 2022, Cancer Cell. “Pan-cancer proteomic map of 949 human cell lines.”",
+      "url": "https://doi.org/10.1016/j.ccell.2022.06.010"
+    },
+    {
+      "n": 7,
+      "text": "Tsitsiridis et al. 2023, Nucleic Acids Research. “CORUM: the comprehensive resource of mammalian protein complexes–2022.”",
+      "url": "https://doi.org/10.1093/nar/gkac1015"
+    },
+    {
+      "n": 8,
+      "text": "Stroud et al. 2016, Nature. “Accessory subunits are integral for assembly and function of human mitochondrial complex I.”",
+      "url": "https://doi.org/10.1038/nature19754"
+    },
+    {
+      "n": 9,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 10,
+      "text": "McFarland et al. 2018, Nature Communications. “Improved estimation of cancer dependencies from large-scale RNAi screens using model-based normalization and data integration.”",
+      "url": "https://doi.org/10.1038/s41467-018-06916-5"
+    },
+    {
+      "n": 11,
+      "text": "de Padua et al. 2017, Oncotarget. “Disrupting glucose-6-phosphate isomerase fully suppresses the ‘Warburg effect’ and activates OXPHOS with minimal impact on tumor growth except in hypoxia.”",
+      "url": "https://doi.org/10.18632/oncotarget.21007"
+    },
+    {
+      "n": 12,
+      "text": "Holme et al. 2024, Journal of Medical Case Reports. “Glucose phosphate isomerase deficiency demasked by whole-genome sequencing: a case report.”",
+      "url": "https://doi.org/10.1186/s13256-024-04466-7"
+    },
+    {
+      "n": 13,
+      "text": "Gopal et al. 2023, Cancer Discovery. “Effectors enabling adaptation to mitochondrial complex I loss in Hürthle cell carcinoma.”",
+      "url": "https://doi.org/10.1158/2159-8290.CD-22-0976"
+    },
+    {
+      "n": 14,
+      "text": "Birsoy et al. 2014, Nature. “Metabolic determinants of cancer cell sensitivity to glucose limitation and biguanides.”",
+      "url": "https://doi.org/10.1038/nature13110"
+    },
+    {
+      "n": 15,
+      "text": "Calabrese et al. 2013, Cancer & Metabolism. “Respiratory complex I is essential to induce a Warburg profile in mitochondria-defective tumor cells.”",
+      "url": "https://doi.org/10.1186/2049-3002-1-11"
+    }
+  ],
+  "sketch": "sketches/gpi-complex-i.svg"
+}

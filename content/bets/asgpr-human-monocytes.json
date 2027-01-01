@@ -1,0 +1,315 @@
+{
+  "slug": "asgpr-human-monocytes",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Drug delivery",
+  "topics": [
+    "Species differences",
+    "GalNAc conjugates",
+    "Monocytes"
+  ],
+  "title": "Human, not mouse, monocytes make GalNAc receptor RNA, so GalNAc drugs may reach cells missed by mouse studies",
+  "short": "ASGPR in human monocytes",
+  "card": "Human blood monocytes make RNA for both subunits of the receptor used by GalNAc-linked drugs to enter liver cells. Mouse monocytes lack one transcript, so mouse studies could miss drug uptake there.",
+  "significance": "Monocytes in human blood make RNA for both parts of the receptor that pulls GalNAc-tagged drugs into the liver, while mouse blood monocytes lack RNA for one part. These drugs may therefore reach human cells that mouse studies cannot show. Several siRNA and antisense drugs carry the sugar GalNAc so that this receptor, abundant on liver cells, takes them up, and their distribution is studied mainly in rodents. The species difference holds in eight human and four mouse datasets. This would matter because rodent studies could not reveal such a compartment for these drugs or for protein degraders that use the same receptor. Any effect on monocytes might then first appear in people. Testing GalNAc uptake by fresh human monocytes would show whether the compartment exists.",
+  "summary": "We propose that human blood monocytes, unlike mouse ones, make RNA for both subunits of the asialoglycoprotein receptor (ASGPR), so drugs that enter cells through this receptor may reach a human blood-cell compartment that mouse studies cannot show. ASGPR, built from ASGR1 and ASGR2, sits on hepatocytes in large numbers and binds glycans that end in galactose or N-acetylgalactosamine (GalNAc), which is why GalNAc-conjugated siRNAs and antisense oligonucleotides concentrate in the liver [1]. *ASGR1* and *ASGR2* transcripts were reported in human blood monocytes at levels 4 to 6 orders of magnitude below a hepatoma cell line [2], and monocyte *ASGR1* was later linked to blood cholesterol [3] and found enriched in classical monocytes [4]. A safety review of GalNAc-siRNAs noted the monocyte reports and set them aside, citing unpublished data that ASGPR1 RNA is unique to the liver across species [5]. The tissue distribution of these drugs is studied mainly in rodents [6]. Whether mouse blood monocytes share the human signal has not been reported.\n\nWe compared eight human and four mouse datasets of sorted or single blood cells. In the blood atlas of the Human Protein Atlas [7], classical monocytes carried *ASGR1* at 115.4 normalized transcripts per million (nTPM) and *ASGR2* at 110.6, myeloid dendritic cells 41.2 and 64.9, and neutrophils, T cells, B cells, and NK cells almost none (Fig. 1A). In ImmGen RNA-seq of mouse cells [8], Ly6C-high blood monocytes, the mouse counterpart of classical monocytes, had 0.0 counts per million (CPM) of *Asgr1* and 0.64 of *Asgr2* (Fig. 1B). Within each dataset, human classical monocytes ranked *ASGR1* at the 65th to 97th percentile and *ASGR2* at the 84th to 94th among one-to-one orthologs, while mouse classical monocytes ranked *Asgr1* at the 5th to 23rd and *Asgr2* at the 30th to 43rd. None of 87 mouse monocyte, macrophage, dendritic-cell, or granulocyte populations ranked *Asgr1* above the 28th percentile (Fig. 1C). In a comparison of OneK1K monocytes [9] with ImmGen, *ASGR1* had the fourth-largest human-over-mouse difference in rank of 15,855 orthologs (Fig. 1D). In a mouse atlas that also sampled the liver [10], hepatocytes carried *Asgr1* at 607 CPM, while 16,157 blood monocytes yielded no *Asgr1* counts at all (Fig. 1E).\n\nThe evidence is RNA only, at less than a tenth of the hepatocyte level, and no monocyte protein has been shown. The Human Protein Atlas detected neither subunit by immunostaining in bone marrow, spleen, or lymph node. A study of ASGR1 assays used blood mononuclear cells as a negative control [11], and a GalNAc-conjugated siRNA was not taken up by human macrophages or dendritic cells grown from monocytes [12]. On the mouse side, cultured bone-marrow macrophages made ASGR1 protein [13], so mouse myeloid cells can make it under some conditions even though mouse blood monocytes carry no *Asgr1* RNA. No test of GalNAc uptake by fresh human monocytes has been reported. If fresh human monocytes take up GalNAc conjugates, monocyte exposure to these drugs would need to be measured in people or in nonhuman primates rather than inferred from mice. Uptake of a labeled GalNAc conjugate by fresh human and mouse blood monocytes would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: bars of ASGR1 and ASGR2 in human blood cells and of Asgr1 and Asgr2 in the matching mouse cells; percentile ranks of both subunits in human and mouse classical monocytes and in mouse myeloid populations; ranks of every ortholog in human against mouse monocytes; and both subunits in hepatocytes and monocytes of each species on a log scale.",
+      "caption": "Human classical monocytes make RNA for both subunits of the asialoglycoprotein receptor, and mouse blood monocytes make almost none. (A) *ASGR1* and *ASGR2* in sorted human blood cells (Human Protein Atlas blood atlas, nTPM); dendritic cells are myeloid dendritic cells. (B) *Asgr1* and *Asgr2* in the matching mouse cells on the same scale (ImmGen RNA-seq, CPM, mean of replicates); monocytes are from blood and the other cells, including CD4+ dendritic cells, from spleen. (C) Percentile ranks of *ASGR1* and *ASGR2* within classical monocytes of eight human datasets (magenta) and four mouse datasets (blue), and in 87 mouse monocyte, macrophage, dendritic-cell, and granulocyte populations of ImmGen and Haemopedia (light blue). Symbols mark datasets: circle, Human Protein Atlas or ImmGen RNA-seq; square, Monaco or ImmGen microarrays; diamond, Schmiedel or the mouse atlas of panel E; upward triangle, Haemopedia; downward triangle, sorted cells of four donors (GSE60424); plus, AIDA; cross, OneK1K; hexagon, Hao et al. (D) Percentile ranks of the 15,855 one-to-one orthologs measured in both datasets and expressed in at least one, in human CD14 monocytes (OneK1K) and mouse Ly6C-high blood monocytes (ImmGen); the dashed line marks equal ranks. (E) Liver controls on a log scale: human hepatocytes and monocytes (pooled from blood and other tissues) in the Human Protein Atlas single-cell data (nCPM), and mouse hepatocytes and blood monocytes in one mouse atlas (CPM); the open circle marks zero *Asgr1* counts in 16,157 mouse blood monocytes.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Human classical monocytes carry both receptor subunits in eight datasets, including three single-cell cohorts.",
+      "body": "Classical monocytes carried *ASGR1* and *ASGR2* at 115.4 and 110.6 nTPM in the Human Protein Atlas v26 blood atlas [7], 42.7 and 109.0 nTPM in the Monaco data [14] as redistributed in that release, 21.3 and 67.4 RPKM in Haemopedia [15], and 47.1 and 105.9 CPM in cells sorted from four healthy donors [16]. The Schmiedel data [17] complete the bulk set. In single-cell cohorts, classical monocytes of 1,172 donors carried 146.2, 170.6, and 160.3 CPM of *ASGR1* and 53.8, 33.8, and 54.7 CPM of *ASGR2* in AIDA [18], OneK1K [9], and Hao et al. [19]. *ASGR1* counts appeared in 51%, 44%, and 74% of all classical monocytes in each cohort. Both subunits ranked above the 60th percentile in classical monocytes of every human dataset (Fig. 1C). *ASGR2* ranked lower in non-classical monocytes (17th to 48th percentile), and type 2 dendritic cells of the single-cell cohorts carried both subunits at 20.7 to 45.0 CPM.",
+      "limitations": "Bulk profiles depend on sorting purity, and the Schmiedel data rank *ASGR1* lowest (65th percentile). *ASGR2* counts appear in only 12% to 38% of single monocytes, so whether each cell makes both subunits is uncertain.",
+      "data": "Human Protein Atlas release 26 blood atlas, Monaco, and Schmiedel tables; Haemopedia human RNA-seq (GEO GSE115736); sorted blood cells (GEO GSE60424); AIDA and OneK1K (CELLxGENE Discover); Hao et al. 2021 (GEO GSE164378)",
+      "method": "Bulk values are in each study's unit. Single-cell values are the mean over donors of each donor's counts per million, using donors with at least 10 cells of the type; detection is the fraction of cells with at least one count, over all cells of the type from every donor. GSE60424 gives total blood monocytes, which stand in for classical monocytes. Percentile ranks are within each cell type among MGI one-to-one human-mouse orthologs with a nonzero value in the dataset."
+    },
+    {
+      "heading": "Mouse blood monocytes lack *Asgr1* in four datasets on two platforms, and no mouse myeloid population carries both subunits.",
+      "body": "Ly6C-high blood monocytes had 0.0 CPM of *Asgr1* and 0.64 of *Asgr2* in ImmGen RNA-seq [8], and blood monocytes had 0.0 and 1.56 TPM in Haemopedia [15]. In a single-cell atlas of mouse blood and organs [10], 16,157 blood monocytes from six pools of mice yielded no *Asgr1* counts and 125 *Asgr2* counts. Across the four datasets, which include the ImmGen microarrays [20], mouse classical monocytes ranked *Asgr1* at the 5th to 23rd percentile and *Asgr2* at the 30th to 43rd. Of 87 monocyte, macrophage, dendritic-cell, and granulocyte populations in ImmGen and Haemopedia, none ranked *Asgr1* at or above the 50th percentile, and none ranked both subunits at or above the 60th (Fig. 1C).",
+      "limitations": "Mouse tissue macrophages and dendritic cells carry trace *Asgr2*, and microarray intensities have a background floor, so array ranks near the 25th percentile cannot separate low expression from none. The mouse blood monocytes come only from laboratory mice at rest or after sham surgery or heart injury.",
+      "data": "ImmGen RNA-seq (GEO GSE109125) and microarrays (GEO GSE15907); Haemopedia mouse RNA-seq (GEO GSE116177); Cortada et al. 2024 mouse atlas (CELLxGENE Discover)",
+      "method": "RNA-seq counts were scaled to counts per million and averaged over replicates or pools of mice; array values are the deposited RMA intensities, highest probe set per gene. The mouse atlas gives total blood monocytes, which stand in for Ly6C-high monocytes. Myeloid populations are every ImmGen population labeled as a monocyte, macrophage, dendritic cell, or neutrophil (Mo, MF, DC, or GN) and ten Haemopedia myeloid populations. Ranks as in the first item."
+    },
+    {
+      "heading": "The human-over-mouse difference for *ASGR1* is among the largest of any gene in monocytes.",
+      "body": "For each pairing of a human and a mouse classical-monocyte profile, we subtracted each ortholog's mouse rank from its human rank. In a comparison of OneK1K CD14 monocytes [9] with ImmGen Ly6C-high monocytes [8], *ASGR1* had the fourth-largest difference of 15,855 orthologs and *ASGR2* the 165th (Fig. 1D). In a comparison of the Human Protein Atlas with ImmGen, *ASGR1* ranked 9th of 15,765. Across all 32 pairings of the eight human and four mouse datasets, *ASGR1* fell within the top 1.67% of orthologs, with a median of 0.21%. The monocyte marker *CSF1R*, by contrast, ranked high in both species, at the 88th percentile or higher in classical monocytes of every dataset.",
+      "limitations": "Ranks from different platforms are not strictly comparable, and genes with poorly annotated mouse orthologs can produce spurious differences. Pairings with microarrays and with the Schmiedel data give the weakest placements.",
+      "data": "The eight human and four mouse datasets of the first two items",
+      "method": "Rank difference is the human percentile rank minus the mouse percentile rank, for MGI one-to-one orthologs measured in both datasets and above zero in at least one, with both monocyte profiles ranked within that shared set so that genes silent throughout one dataset tie at its bottom rank. Placement counts the orthologs with a difference at least as large, the gene itself included."
+    },
+    {
+      "heading": "Liver controls show that both genes are detectable in each species and put monocyte RNA below a tenth of hepatocyte levels.",
+      "body": "In the same mouse atlas as the monocytes [10], 11,152 hepatocytes carried *Asgr1* at 607 CPM, with counts in 86% of cells, and *Asgr2* at 120 CPM, so the absence from blood monocytes is not a failure to detect mouse transcripts. In the Human Protein Atlas v26 single-cell data [21], hepatocytes carried 1323.3 and 978.4 nCPM of *ASGR1* and *ASGR2*, and monocytes, pooled from blood and other tissues, carried 107.7 and 63.5, ratios of 0.081 and 0.065. Liver tissue carried 1142.4 and 559.0 nTPM in the same release's tissue consensus [22]. Hepatocyte RNA does not explain the human monocyte signal, since classical monocytes of the three single-cell cohorts carried at most 0.01 CPM of *ALB*. In mouse liver monocytes, by contrast, *Asgr1* at 49 CPM came with *Alb* at 3,951 CPM, a sign of hepatocyte RNA carried into the droplets.",
+      "limitations": "RNA ratios do not convert directly into receptor numbers. Immunostaining in the Human Protein Atlas detected neither subunit in bone marrow, spleen, or lymph node while staining hepatocytes, so monocyte protein may be below that method's limit or absent.",
+      "data": "Human Protein Atlas release 26 tissue consensus, single-cell type, and normal-tissue immunohistochemistry tables; Cortada et al. 2024 mouse atlas (CELLxGENE Discover)",
+      "method": "Mouse atlas counts were summed per pool of mice, cell type, and tissue; CPM is the mean over pools with at least 10 cells, and detection is the fraction of cells with at least one count. Human values are as published by the Human Protein Atlas."
+    }
+  ],
+  "against": [
+    {
+      "heading": "No study has shown the receptor protein on human blood monocytes, and immunostaining finds none in blood-forming tissue",
+      "body": "Immunostaining in the Human Protein Atlas, with antibodies of enhanced reliability that stained hepatocytes, detected neither subunit in bone-marrow blood-forming cells, spleen, or lymph node. A study developing ASGR1 assays used blood mononuclear cells from a healthy donor as a negative control, while noting some ASGR1 in cells of some individuals [11]. The first report of monocyte transcripts placed them 4 to 6 orders of magnitude below a hepatoma line [2]. Without surface protein, the RNA would give drugs no way in, so the lack of protein data is the main gap in the claim."
+    },
+    {
+      "heading": "A GalNAc-conjugated siRNA was not taken up by human macrophages and dendritic cells grown from monocytes",
+      "body": "A tetra-GalNAc siRNA entered HepG2 hepatoma cells but not human monocyte-derived macrophages or dendritic cells [12]. Tissue macrophages carry much less *ASGR2* than monocytes in the Human Protein Atlas single-cell data (8.3 against 63.5 nCPM), so the negative result may not extend to fresh monocytes, which were not tested. Still, it is the closest functional test so far, and it was negative."
+    },
+    {
+      "heading": "Monocyte RNA is below a tenth of the hepatocyte level, and the liver may capture nearly all of a GalNAc dose",
+      "body": "Human hepatocytes carry several hundred thousand ASGR1 molecules each [23], and the liver holds far more receptor than blood monocytes could. Even if monocytes display it, the share of a subcutaneous GalNAc-siRNA dose that reaches them could be too small to matter for knockdown or toxicity. The claim concerns a compartment that mouse studies cannot see, not its size. Measuring drug in monocytes of treated people would show whether the compartment is large enough to matter."
+    },
+    {
+      "heading": "Mouse myeloid cells can make ASGR1 protein in culture, so the mouse side may depend on conditions",
+      "body": "Cultured mouse bone-marrow macrophages made ASGR1 protein that was absent from knockout cells [13], and a sepsis study attributed effects of *Asgr1* knockdown in mice to monocyte-to-macrophage differentiation [4]. The blood data here show no *Asgr1* in circulating mouse monocytes, but activation, culture, or disease could induce it. Mouse experiments under such conditions might then reveal a monocyte compartment, and the contrast would hold only for resting blood."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure the receptor on fresh blood monocytes",
+        "plan": "Stain fresh human and mouse blood with antibodies to ASGR1 and ASGR2 validated on knockout or knockdown cells, using bead-calibrated flow cytometry with human hepatocytes or HepG2 cells as positive controls, and check sorted classical monocytes by targeted mass spectrometry.",
+        "outcomes": "Thousands of receptors per human monocyte and none on mouse monocytes would confirm the compartment at the protein level. Low but measurable human receptor numbers would mean the compartment is small, and no protein in either species would mean the RNA does not yield a usable receptor."
+      },
+      {
+        "title": "Test GalNAc uptake in fresh blood",
+        "plan": "Incubate fresh human, macaque, and mouse whole blood with a fluorescent tri-GalNAc conjugate, with and without excess free GalNAc or asialofetuin as competitors, and measure uptake by classical monocytes, other leukocytes, and spiked-in HepG2 cells.",
+        "outcomes": "Uptake by human and macaque but not mouse monocytes, blocked by the competitors, would show a working receptor and a gap in the mouse model. Uptake that the competitors do not block would point to another route, and no uptake would mean the RNA has no consequence at these concentrations."
+      },
+      {
+        "title": "Look for drug in monocytes of treated patients",
+        "plan": "In blood from patients receiving approved GalNAc-conjugated siRNAs, quantify the antisense strand in sorted classical monocytes, lymphocytes, and neutrophils by stem-loop PCR, and measure knockdown of the drug's target in monocytes where the target is expressed.",
+        "outcomes": "Drug enriched in monocytes over lymphocytes would show that the compartment is reached in people. The same low level in all leukocytes would suggest uptake without the receptor, and no detectable drug would suggest that hepatocytes capture nearly all of the dose."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would human monocytes make a liver receptor?",
+      "a": "One proposal is that monocytes carry a mobile pool of the receptor [2], and monocyte *ASGR1* RNA was associated with blood cholesterol in one cohort [3]. In the liver the receptor clears desialylated glycoproteins and lipoproteins, so monocyte receptors could take up such particles in blood or in plaques. Comparing uptake of desialylated lipoproteins by human and mouse monocytes would show whether the RNA has a function."
+    },
+    {
+      "q": "Do antibodies to DC-ASGPR measure this receptor?",
+      "a": "No. The lectin called DC-ASGPR or MGL is encoded by *CLEC10A*, a different gene [24][25], and it is common on human dendritic cells. GalNAc binding by human myeloid cells can therefore reflect CLEC10A rather than ASGR1 and ASGR2, and experiments on the monocyte compartment would need to block or remove each lectin separately."
+    },
+    {
+      "q": "Do monkeys share the human pattern?",
+      "a": "Toxicology studies of GalNAc drugs often include nonhuman primates, while tissue distribution is studied mainly in rodents [6]. If macaque monocytes make both subunits, monkey studies may already capture monocyte exposure. If not, the compartment would be unique to humans among the usual test species. Blood leukocyte RNA or protein data from macaques would answer this quickly."
+    }
+  ],
+  "prior_art": "Transcripts of both subunits in human blood monocytes were reported in 2012 [2], and later work linked monocyte *ASGR1* to cholesterol [3] and found it enriched in classical monocytes [4]. The values also appear in public tables of the Human Protein Atlas, ImmGen, AIDA, and OneK1K. A safety review of GalNAc-siRNAs mentioned the monocyte reports and set them aside on the basis of unpublished data on liver-restricted expression across species [5]. We add the contrast with mouse blood monocytes, which lack *Asgr1* in four datasets, and its consequence that rodent studies of GalNAc drugs and receptor-based degraders cannot reveal a monocyte compartment.",
+  "data": [
+    {
+      "name": "Human Protein Atlas release 26",
+      "detail": "Blood atlas, Monaco, and Schmiedel immune-cell tables; tissue consensus and single-cell type RNA tables; normal-tissue immunohistochemistry.",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/about/download"
+        }
+      ]
+    },
+    {
+      "name": "ImmGen RNA-seq and microarrays (GEO GSE109125, GSE15907)",
+      "detail": "Raw counts of sorted mouse immune populations and RMA intensities of the earlier microarrays.",
+      "links": [
+        {
+          "label": "GSE109125",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109125"
+        },
+        {
+          "label": "GSE15907",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE15907"
+        }
+      ]
+    },
+    {
+      "name": "Haemopedia RNA-seq (GEO GSE115736, GSE116177)",
+      "detail": "Sorted human (RPKM) and mouse (TPM) blood cells.",
+      "links": [
+        {
+          "label": "GSE115736",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115736"
+        },
+        {
+          "label": "GSE116177",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116177"
+        }
+      ]
+    },
+    {
+      "name": "Sorted human blood cells (GEO GSE60424)",
+      "detail": "Normalized counts of monocytes, neutrophils, B cells, CD4 T cells, and NK cells from four healthy donors.",
+      "links": [
+        {
+          "label": "GSE60424",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60424"
+        }
+      ]
+    },
+    {
+      "name": "AIDA, OneK1K, and a mouse heart-injury atlas (CELLxGENE Discover)",
+      "detail": "Raw counts of human blood mononuclear cells from 508 and 981 donors, and of 194,315 mouse blood, heart, liver, pancreas, and kidney cells, summed by donor or pool and by the authors' cell type (for the mouse atlas, the standardized cell type and tissue).",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/datasets"
+        }
+      ]
+    },
+    {
+      "name": "Hao et al. 2021 PBMC CITE-seq (GEO GSE164378)",
+      "detail": "RNA counts of 161,764 blood mononuclear cells from eight donors with level-2 cell-type labels.",
+      "links": [
+        {
+          "label": "GSE164378",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164378"
+        }
+      ]
+    },
+    {
+      "name": "MGI homology and Ensembl tables",
+      "detail": "One-to-one human-mouse orthologs for the rank universe and Ensembl-to-symbol mapping of mouse genes.",
+      "links": [
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/asgpr-human-monocytes.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Springer and Dowdy 2018, Nucleic Acid Therapeutics. “GalNAc-siRNA conjugates: leading the way for delivery of RNAi therapeutics.”",
+      "url": "https://doi.org/10.1089/nat.2018.0736"
+    },
+    {
+      "n": 2,
+      "text": "Harris, van den Berg, and Bowen 2012, Molecular Biology International. “ASGR1 and ASGR2, the genes that encode the asialoglycoprotein receptor (Ashwell receptor), are expressed in peripheral blood monocytes and show interindividual differences in transcript profile.”",
+      "url": "https://doi.org/10.1155/2012/283974"
+    },
+    {
+      "n": 3,
+      "text": "Zhao et al. 2020, Chinese Medical Journal. “Asialoglycoprotein receptor 1 gene expression in peripheral blood monocytes associates with serum total cholesterol and low-density lipoprotein cholesterol levels.”",
+      "url": "https://doi.org/10.1097/cm9.0000000000000862"
+    },
+    {
+      "n": 4,
+      "text": "Shi et al. 2023, Life Sciences. “ASGR1 promotes liver injury in sepsis by modulating monocyte-to-macrophage differentiation via NF-κB/ATF5 pathway.”",
+      "url": "https://doi.org/10.1016/j.lfs.2022.121339"
+    },
+    {
+      "n": 5,
+      "text": "Janas et al. 2018, Toxicologic Pathology. “The nonclinical safety profile of GalNAc-conjugated RNAi therapeutics in subacute studies.”",
+      "url": "https://doi.org/10.1177/0192623318792537"
+    },
+    {
+      "n": 6,
+      "text": "Christensen et al. 2025, Nucleic Acids Research. “Translational and clinical development of therapeutic siRNA and ASOs: current industry practices, perspectives, and recommendations.”",
+      "url": "https://doi.org/10.1093/nar/gkaf778"
+    },
+    {
+      "n": 7,
+      "text": "Uhlen et al. 2019, Science. “A genome-wide transcriptomic analysis of protein-coding genes in human blood cells.”",
+      "url": "https://doi.org/10.1126/science.aax9198"
+    },
+    {
+      "n": 8,
+      "text": "Yoshida et al. 2019, Cell. “The cis-regulatory atlas of the mouse immune system.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.036"
+    },
+    {
+      "n": 9,
+      "text": "Yazar et al. 2022, Science. “Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease.”",
+      "url": "https://doi.org/10.1126/science.abf3041"
+    },
+    {
+      "n": 10,
+      "text": "Cortada et al. 2024, Communications Biology. “Cross-species single-cell RNA-seq analysis reveals disparate and conserved cardiac and extracardiac inflammatory responses upon heart injury.”",
+      "url": "https://doi.org/10.1038/s42003-024-07315-x"
+    },
+    {
+      "n": 11,
+      "text": "Roa-Colomo et al. 2022, Frontiers in Molecular Biosciences. “Hepatocellular carcinoma risk-stratification based on ASGR1 in circulating epithelial cells for cancer interception.”",
+      "url": "https://doi.org/10.3389/fmolb.2022.1074277"
+    },
+    {
+      "n": 12,
+      "text": "Ye et al. 2023, Molecular Therapy. “Combination treatment of mannose and GalNAc conjugated small interfering RNA protects against lethal Marburg virus infection.”",
+      "url": "https://doi.org/10.1016/j.ymthe.2022.09.009"
+    },
+    {
+      "n": 13,
+      "text": "Demina et al. 2021, Journal of the American Heart Association. “Neuraminidases 1 and 3 trigger atherosclerosis by desialylating low-density lipoproteins and increasing their uptake by macrophages.”",
+      "url": "https://doi.org/10.1161/jaha.120.018756"
+    },
+    {
+      "n": 14,
+      "text": "Monaco et al. 2019, Cell Reports. “RNA-Seq signatures normalized by mRNA abundance allow absolute deconvolution of human immune cell types.”",
+      "url": "https://doi.org/10.1016/j.celrep.2019.01.041"
+    },
+    {
+      "n": 15,
+      "text": "Choi et al. 2019, Nucleic Acids Research. “Haemopedia RNA-seq: a database of gene expression during haematopoiesis in mice and humans.”",
+      "url": "https://doi.org/10.1093/nar/gky1020"
+    },
+    {
+      "n": 16,
+      "text": "Linsley et al. 2014, PLoS ONE. “Copy number loss of the interferon gene cluster in melanomas is linked to reduced T cell infiltrate and poor patient prognosis.”",
+      "url": "https://doi.org/10.1371/journal.pone.0109760"
+    },
+    {
+      "n": 17,
+      "text": "Schmiedel et al. 2018, Cell. “Impact of genetic polymorphisms on human immune cell gene expression.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.10.022"
+    },
+    {
+      "n": 18,
+      "text": "Kock et al. 2025, Cell. “Asian diversity in human immune cells.”",
+      "url": "https://doi.org/10.1016/j.cell.2025.02.017"
+    },
+    {
+      "n": 19,
+      "text": "Hao et al. 2021, Cell. “Integrated analysis of multimodal single-cell data.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.04.048"
+    },
+    {
+      "n": 20,
+      "text": "Heng et al. (Immunological Genome Project Consortium) 2008, Nature Immunology. “The Immunological Genome Project: networks of gene expression in immune cells.”",
+      "url": "https://doi.org/10.1038/ni1008-1091"
+    },
+    {
+      "n": 21,
+      "text": "Karlsson et al. 2021, Science Advances. “A single-cell type transcriptomics map of human tissues.”",
+      "url": "https://doi.org/10.1126/sciadv.abh2169"
+    },
+    {
+      "n": 22,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.”",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 23,
+      "text": "Devanaboyina et al. 2024, mAbs. “Rapid depletion of ‘catch-and-release’ anti-ASGR1 antibody in vivo.”",
+      "url": "https://doi.org/10.1080/19420862.2024.2383013"
+    },
+    {
+      "n": 24,
+      "text": "Valladeau et al. 2001, Journal of Immunology. “Immature human dendritic cells express asialoglycoprotein receptor isoforms for efficient receptor-mediated endocytosis.”",
+      "url": "https://doi.org/10.4049/jimmunol.167.10.5767"
+    },
+    {
+      "n": 25,
+      "text": "Hoober 2020, International Journal of Molecular Sciences. “ASGR1 and its enigmatic relative, CLEC10A.”",
+      "url": "https://doi.org/10.3390/ijms21144818"
+    }
+  ]
+}

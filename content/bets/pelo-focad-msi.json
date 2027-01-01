@@ -1,0 +1,203 @@
+{
+  "slug": "pelo-focad-msi",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Biomarkers",
+  "topics": [
+    "Synthetic lethality",
+    "Biomarkers",
+    "Microsatellite instability"
+  ],
+  "title": "Cancers that have lost *FOCAD* may depend on PELO more strongly, as a group, than cancers labeled MSI-high",
+  "short": "FOCAD loss, MSI, and PELO",
+  "card": "*FOCAD*-deleted cancer models may show about twice the extra PELO dependence of MSI-high models as a group, many of which keep *TTC37* intact. The gap matters for choosing patients for PELO-pathway drugs.",
+  "significance": "Drugs aimed at the PELO ribosome-rescue pathway may work more consistently in tumors that have lost *FOCAD* than in tumors chosen because they are MSI-high. Both changes can disable the SKI complex, which clears faulty messenger RNA, and cells without it need PELO. In public gene-knockout screens, however, MSI-high cancer models as a group showed about half the extra PELO dependence of *FOCAD*-deleted models, mostly because nearly half of them keep an intact *TTC37* gene and behave like ordinary cancer cells. If this holds in patients, a trial that enrolls MSI-high tumors on the routine clinical label would dilute its effect. Testing *TTC37*, already proposed by the discoverers of this vulnerability, would matter more than the label. An oral degrader of PELO's partner HBS1L is in development.",
+  "summary": "We propose that cancers with a homozygous deletion of *FOCAD* depend more strongly on the ribosome rescue factor PELO, taken as a group, than cancers with high microsatellite instability (MSI-high), mostly because many MSI-high cancers keep an intact *TTC37* gene. Selecting patients by the MSI-high label alone may therefore capture only about half the extra dependence. FOCAD stabilizes the SKI complex, which extracts messenger RNA from stalled ribosomes for degradation. Two studies published in 2025 showed that losing the complex, either by deletion of *FOCAD* on chromosome 9p21.3 or through MSI-high, which damages the SKI subunit TTC37, makes cancer cells depend on PELO and its partner HBS1L [1][2]. Borck et al. also found that *TTC37* mutation predicted PELO dependence in *FOCAD*-intact cell lines more specifically than MSI-high status alone, and named MSI-high cancers with damaging *TTC37* mutations, along with *FOCAD*-deleted cancers, as the population for PELO-directed therapy [1]. Neither study compared the two clinical groups across the large public screens. A trial would face exactly that comparison, because MSI status is tested routinely and *TTC37* is not. The comparisons they did make, a CRISPR interference panel of three lines per group and proteomic profiles, pointed toward parity [1][2].\n\nIn DepMap 24Q4 CRISPR screens of 1,060 cancer cell lines, one per patient [3][4], knocking out *PELO* reduced fitness more in the 37 *FOCAD*-deleted lines than in the 63 MSI-high lines (Fig. 1B). Compared with lines with neither marker, the adjusted effects were −0.911 and −0.462 Chronos units, so the MSI-high group showed about half the extra dependence. The gap held in a held-out 30% of patients (−1.034 against −0.423; difference −0.595, 95% confidence interval −1.119 to −0.070; Fig. 1C). It pointed the same way, without statistical support, in Sanger organoids never screened by DepMap [5]. There, 3 *FOCAD*-deleted organoids came from only 2 patients (an ovarian tumor and its omental metastasis, and an esophageal tumor). Counting each patient once, they lost more fitness than 20 MSI-high organoids by −0.348 in log2 fold change (one-sided P = 0.15; Fig. 1E), a difference driven by the ovarian patient alone. *WRN*, the known MSI-high dependency [6], fell on the MSI side. *PELO* ranked first of 17,089 genes for extra dependence in lines with either marker (Fig. 1D). On the *FOCAD* side, co-deletion of the neighboring gene *MTAP* should add a dependence on PRMT5 and its partner WDR77. *WDR77* came out as expected, but *PRMT5* only weakly.\n\nIn an exploratory analysis following Borck et al. [1], splitting the MSI-high lines by *TTC37* status accounts for most of the gap (Fig. 2). The 34 MSI-high lines with a shortened *TTC37* intron poly-T tract or a damaging SKI-gene mutation were as PELO-dependent as *FOCAD*-deleted lines (difference −0.090, interval −0.403 to 0.224). The 29 that kept *TTC37* (46% of MSI-high lines) looked like lines with neither marker (−0.076; Fig. 2A, B). A PELO effect below −1 was seen in 88% of MSI-high lines that had lost *TTC37* and in 31% of those that kept it (Fig. 2C). Once *TTC37* status is matched, the remaining gap ranges from +0.001 to −0.513, depending on the definition and the subset, and every interval includes zero (Fig. 2D). A difference due to the route of SKI loss itself is therefore neither shown nor excluded. If the group gap holds in patients, a trial of a PELO-pathway drug that enrolls MSI-high tumors by the label alone should expect roughly half the extra PELO dependence of a *FOCAD*-deleted cohort, and genotyping *TTC37* should recover most of it. A lineage-balanced panel of *FOCAD*-deleted and *TTC37*-genotyped MSI-high models would test both points.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of the two routes to SKI complex loss; PELO gene effect in DepMap lines with neither marker, FOCAD deletion, or MSI-high; adjusted effects in discovery, held-out, and all lines; a genome-wide scatter in which PELO, HBS1L, and WRN stand out; and PELO fold change in held-out Sanger organoids, one point per patient.",
+      "caption": "As groups, *FOCAD*-deleted cancer models depend more on PELO than MSI-high models. (A) *FOCAD* deletion and loss of *TTC37* in MSI-high cells both remove the SKI complex and create a need for PELO; MSI-high cells that keep *TTC37* keep the complex, and the MSI-high label pools both kinds. (B) DepMap 24Q4 Chronos gene effect of *PELO* in 1,060 cell lines, one per patient, with neither marker (956), *FOCAD* deletion (37), or MSI-high (63), and 4 with both not shown; more negative means a stronger dependency. Boxes show quartiles and medians. (C) Effect of each marker against lines with neither, adjusted for lineage, median gene effect, and *MKI67* expression, in the discovery split, the held-out split (30% of patients), and all lines; bars are 95% confidence intervals with HC3 errors. Held-out difference, *FOCAD* minus MSI-high, −0.595 (−1.119 to −0.070). (D) For each of 17,089 genes, t statistics for the *FOCAD*-minus-MSI-high contrast and for either marker against neither. *PELO* ranks first for either marker; *WRN* ranks 6th on the MSI side, and *HBS1L* ranks 4th on the *FOCAD* side (an exploratory observation). (E) *PELO* fold change in Sanger organoids and cell lines not screened by DepMap, one point per patient (168 models from 161 patients; models from one patient averaged): neither (139), *FOCAD* deleted (2 patients, 3 organoids), MSI-high (20); boxes show quartiles and medians, with only the median for the 2 *FOCAD*-deleted patients. Difference −0.348, one-sided P = 0.15; with lineage terms P = 0.22.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: PELO gene effect against TTC37 intron poly-T length in MSI-high lines; PELO effect in four groups; bars showing the share of lines with a strong PELO effect; and a forest plot of the route gap and of the residual difference under several definitions.",
+      "caption": "In an exploratory split, most of the gap comes from MSI-high lines that keep *TTC37*. (A) *PELO* gene effect against the *TTC37* intron poly-T length (mean repeat count per line, slightly jittered; reference 11 repeats) in 63 MSI-high DepMap lines. Lines with 9 repeats or fewer, or with a damaging *SKIC2*, *SKIC3*, or *SKIC8* mutation, count as having lost *TTC37*/SKI (dark), the rest as intact (light). Dashed lines mark the medians of *FOCAD*-deleted lines and of lines with neither marker. (B) *PELO* gene effect in lines with neither marker and no *TTC37*/SKI loss (945), *FOCAD* deletion (37), and MSI-high with *TTC37*/SKI lost (34) or intact (29). (C) Share of lines with a *PELO* effect below −1. (D) Adjusted differences with 95% confidence intervals: the route gap (*FOCAD* minus all MSI-high) in all lines and in the held-out split, then *FOCAD* minus MSI-high with *TTC37*/SKI loss under the main definition (−0.090), poly-T ≤ 9 alone (+0.001), poly-T ≤ 10 or a coding mutation (−0.274), the held-out split (−0.375), and the 6 lineages that contain both groups (−0.513).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In a held-out split of DepMap lines, *FOCAD*-deleted lines depend more on PELO than MSI-high lines.",
+      "body": "Among 1,060 DepMap cell lines (one per patient), 37 had a *FOCAD* deletion without MSI-high, 63 were MSI-high without a *FOCAD* deletion, and 4 had both [3]. Compared with lines with neither marker, *PELO* knockout had an adjusted effect of −0.879 (*FOCAD*) and −0.480 (MSI-high) in the discovery split, and −1.034 (9 lines) and −0.423 (22 lines) in the held-out split of 325 lines. The direct contrast was −0.595 (−1.119 to −0.070) in the held-out split and −0.450 (−0.724 to −0.177) in all lines. Replacing the proliferation terms by the inferred growth rate gave −0.578 and −0.442. Restricting to the 9 lineages that contain both groups gave −0.671 (−1.103 to −0.239; 18 against 41 lines). Only 5 of 10,000 random shuffles of the *FOCAD* and MSI-high labels among marker-positive lines gave a contrast as negative (one-sided P = 0.0006). In Sanger Project Score, a separate screen and processing of largely the same cell lines [7], the contrast pointed the same way (+0.581 standard deviations of the scaled Bayes factor, where positive means more essential in *FOCAD*-deleted lines; −0.0006 to +1.163; 12 against 29 lines) but shrank to +0.182 with lineage terms.",
+      "limitations": "The *FOCAD*-deleted group is small (9 lines in the held-out split), and the two groups come from different tissues: 9 of the 37 *FOCAD*-deleted lines are brain tumors, while 22 of the 34 MSI-high lines that lost *TTC37* are bowel or uterine. Knockout screens measure complete loss of PELO, which a drug may not achieve.",
+      "data": "DepMap Public 24Q4 (CRISPRGeneEffect, OmicsCNGene, OmicsSignatures, expression, Model); Sanger Project Score 2019 scaled Bayes factors.",
+      "method": "*FOCAD* deletion: relative copy number below 0.25; MSI-high: MSIsensor2 score of 20 or more. Held-out split: patients whose SHA-256 hash of the patient identifier falls in the top 30%. Ordinary least squares of the Chronos gene effect on group indicators, lineage indicators, median gene effect, and *MKI67* log2(TPM + 1), with HC3 errors; Project Score with an either-marker indicator and a proliferation score, then lineages with at least 3 lines."
+    },
+    {
+      "heading": "In organoids that DepMap never screened, *FOCAD*-deleted organoids from two patients pointed the same way, without statistical support.",
+      "body": "Sanger has screened cancer organoids and cell lines that DepMap has not [5]. Of 168 such models (160 organoids and 8 cell lines) with a PELO score and both markers called, from 161 patients, 3 organoids had a *FOCAD* deletion and 20 organoids from 20 patients were MSI-high (15 colorectal). None of these shares a patient with a DepMap-screened line. Two of the *FOCAD*-deleted organoids come from one patient, an ovarian tumor and its omental metastasis sampled on the same day, and the third from an esophageal tumor. Each patient was therefore counted once by averaging its models. Patients with either marker lost more fitness on *PELO* knockout than patients with neither (−0.216 log2 fold change, one-sided P = 0.019). The 2 *FOCAD*-deleted patients lost more than the MSI-high patients (−0.348, 95% confidence interval −1.010 to 0.315, one-sided P = 0.15), but only because of the ovarian patient, whose two organoids were strongly dependent (−1.512 and −1.308). The esophageal organoid was not (−0.256). In all Sanger-run Project Score 2 screens, which overlap the DepMap lines, the contrast was −0.820 (13 against 31 lines), and −0.780 with lineage terms.",
+      "limitations": "Two *FOCAD*-deleted patients cannot test the gap: with lineage terms P was 0.22, keeping only the first organoid of each patient gave −0.296 (P = 0.19), and without the ovarian patient the difference reversed (+0.230). The 8 cell lines all lacked both markers and were more dependent than organoids with neither marker (mean −1.248 against −0.243). Fitting the organoids alone gave −0.274 for either marker (one-sided P < 0.001) and −0.348 for the 2 *FOCAD*-deleted patients against the MSI-high ones (95% confidence interval −0.799 to 0.103, P = 0.065). *TTC37* status was not available for the organoids, so this test cannot separate the route from *TTC37*.",
+      "data": "Cell Model Passports organoid fitness scores (release 2026-07-23), Project Score 2 combined fitness scores, WGS copy number, and model list (2026-10-13).",
+      "method": "Models screened by Sanger (quality control passed) and absent from DepMap 24Q4 CRISPR. *FOCAD* deletion from DepMap copy number where available, otherwise WGS total copy number below 0.5 or a deletion call; MSI from DepMap where available, otherwise the Cell Model Passports status. Each patient counts once: models from the same patient (Cell Model Passports patient identifier) are averaged, which merged 7 of 168 models. Ordinary least squares with classical standard errors of the *PELO* fold change on an either-marker and a *FOCAD* indicator, one-sided P; secondary fit with lineage indicators for lineages with at least 5 patients. Project Score 2 screens: one line per patient."
+    },
+    {
+      "heading": "In an exploratory split, MSI-high lines that have lost *TTC37* are as PELO-dependent as *FOCAD*-deleted lines, and those that keep it are not.",
+      "body": "Borck et al. linked a shortened poly-T tract in *TTC37* intron 29, found almost only in MSI-high lines, to lower TTC37 protein and stronger PELO dependence [1]. Using 9 repeats or fewer (reference 11) or a damaging *SKIC2*, *SKIC3*, or *SKIC8* mutation, 34 MSI-high lines had lost *TTC37*/SKI and 29 had not. Compared with lines with neither marker, the adjusted *PELO* effects were −0.915 (*FOCAD*), −0.825 (MSI-high, *TTC37* lost), and −0.076 (−0.207 to 0.056; MSI-high, *TTC37* intact). *FOCAD*-deleted lines differed from MSI-high lines with *TTC37* loss by −0.090 (−0.403 to 0.224) and from those that kept it by −0.840 (−1.102 to −0.577). On this definition *TTC37* status accounts for about 80% of the route gap in all lines and 37% in the held-out split, where the residual was −0.375 (−0.910 to 0.160). Project Score ranks the groups the same way (mean z of +1.575, +1.295, +0.222, and −0.233 for *FOCAD*, *TTC37* lost, *TTC37* intact, and neither).",
+      "limitations": "The split is exploratory and follows a published finding. *TTC37* status is inferred from a repeat length or a mutation call. TTC37 protein and SKI activity were not measured, and the residual estimates are imprecise. The 46% is a share of cell lines. The share of MSI-high tumors in patients that keep *TTC37* was not measured here and may differ.",
+      "data": "DepMap Public 24Q4 OmicsMicrosatelliteRepeatsProfile (chr5:95507014) and OmicsSomaticMutationsMatrixDamaging; Sanger Project Score 2019.",
+      "method": "The same regression with indicators for *FOCAD* deletion, MSI-high with *TTC37*/SKI loss, and MSI-high with *TTC37* intact; contrasts from the coefficient covariance. Sensitivity: poly-T alone, a cut-off of 10 repeats, the held-out split, and the 6 lineages that contain both *FOCAD*-deleted and *TTC37*-lost MSI-high lines."
+    },
+    {
+      "heading": "The comparison recovers known dependencies on both sides (*PRMT5* only weakly and *MAT2A* not at all), and neighboring 9p21.3 genes do not explain the *FOCAD* signal.",
+      "body": "*WRN*, the established dependency of MSI-high cells [6], showed a strong opposite contrast (+0.759, 0.546 to 0.973; 6th of 17,089 genes on the MSI side). On the *FOCAD* side, *WDR77*, which MTAP-deleted cells need together with its partner PRMT5 [8][9], gave −0.306 (−0.471 to −0.140), close to the effect that MTAP deletion has on it in all non-MSI lines (−0.371). Of the 37 *FOCAD*-deleted lines, 36 had also lost *MTAP*. *PRMT5* gave only −0.076 (−0.201 to 0.049), compared with a calibration of −0.227, so that control was weak. *MAT2A*, a third dependency of *MTAP*-deleted lines here (calibration −0.142), showed no contrast (−0.198 to 0.197). Lines that had lost *MTAP* but kept *FOCAD* (142) were barely more PELO-dependent than lines with neither marker (−0.083). *FOCAD*-deleted lines exceeded them by −0.846 (−1.085 to −0.608), as expected if the loss of FOCAD itself drives the dependence, which Borck et al. showed by knocking out *FOCAD* [1].",
+      "limitations": "These controls test the method and the 9p21.3 confound. They do not test whether a PELO-pathway drug would show the same gap.",
+      "data": "DepMap Public 24Q4.",
+      "method": "The *FOCAD*-minus-MSI-high regression repeated for every gene with complete data (17,089). *MTAP* deletion: relative copy number below 0.25. Calibration: *MTAP*-deleted against intact lines, MSI-high lines excluded, same covariates."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The gap is mostly the published *TTC37* finding restated, and its size in patients depends on a share measured only in cell lines.",
+      "body": "Borck et al. already showed that *TTC37* mutation predicts PELO dependence better than MSI-high status and named *TTC37*-deficient MSI-high cancers as the population to treat [1]. Once *TTC37* status is matched, no gap by route is shown. The dilution estimate rests on 46% of MSI-high cell lines keeping *TTC37*, inferred from repeat length or mutation rather than protein. That share was not measured in patients' tumors. If most MSI-high tumors lose *TTC37*, the label would dilute little."
+    },
+    {
+      "heading": "The two groups come from different tissues, and lineage adjustment shrinks the gap in one of the screens.",
+      "body": "Nine of the 37 *FOCAD*-deleted lines are brain tumors, while most MSI-high lines that lost *TTC37* are bowel or uterine, so tissue could shape how much each group needs PELO. The contrast held within the 9 lineages containing both groups, but in Sanger Project Score it fell from +0.581 to +0.182 with lineage terms. The held-out split rests on 9 *FOCAD*-deleted lines, and the earlier, smaller comparisons in the discovery papers pointed toward parity [1][2]."
+    },
+    {
+      "heading": "The organoid comparison rests on one ovarian patient and does not reach significance.",
+      "body": "The 3 *FOCAD*-deleted organoids come from 2 patients: an ovarian tumor and its metastasis, both strongly dependent, and an esophageal tumor that was not. Counted per patient, the gap was −0.348 with a one-sided P of 0.15 (0.22 with lineage terms), and without the ovarian patient it reversed. *TTC37* status was not available for the organoids, so this test cannot say whether any gap reflects the route or *TTC37*."
+    },
+    {
+      "heading": "Knockout screens measure complete loss of PELO, and the drug in development targets HBS1L instead.",
+      "body": "A drug may not remove PELO as completely as a knockout, and the gap at partial inhibition is unknown. The oral degrader in development acts on HBS1L [10], and in an exploratory look at the same DepMap screens its pattern by route differed from PELO's. On the *FOCAD* side, the *PRMT5* control came out at about a third of its expected size and the *MAT2A* control not at all, so the method's sensitivity there is uncertain. A protein test for SKI subunits [1] could select both routes and make the label question moot."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure *TTC37* status in tumors and organoids",
+        "plan": "Estimate, by tissue, the share of MSI-high tumors that keep an intact *TTC37*, by the intron poly-T tract and SKI-gene mutations, in public tumor sequencing data that cover the tract. Genotype the same features in the Sanger organoids and repeat the organoid comparison with *TTC37* status as a covariate.",
+        "outcomes": "A share of intact *TTC37* near the 46% seen in cell lines would mean a label-based trial could dilute the extra dependence about twofold. A much smaller share in tumors would make the gap mostly a cell-line feature. Organoids that split by *TTC37* as the lines do would support genotyping over the label."
+      },
+      {
+        "title": "Titrate PELO in a balanced panel",
+        "plan": "Assemble a lineage-balanced panel of at least 8 *FOCAD*-deleted microsatellite-stable models and at least 8 MSI-high models from tissues where both occur (stomach and esophagus, ovary, pancreas, and colon), with the *TTC37* intron poly-T tract genotyped. Knock out *PELO* in competitive growth assays and titrate it with CRISPR interference or a degron, measuring residual PELO and SKI protein.",
+        "outcomes": "A larger fitness drop in *FOCAD*-deleted than MSI-high models, with an interval excluding zero, and *TTC37*-intact MSI-high models behaving like models with neither marker, would confirm the gap and its cause. A gap at full knockout but not at partial depletion would matter for dosing. Parity throughout, or equal dependence with intact *TTC37*, would mean the label selects well."
+      },
+      {
+        "title": "Compare the groups in tumors",
+        "plan": "Grow xenografts or patient-derived models from shared tissues in three groups, *FOCAD*-deleted, MSI-high with damaged *TTC37*, and MSI-high with intact *TTC37*, and deplete PELO with an inducible degron or treat with a PELO-pathway drug such as the HBS1L degrader in development. In any early trial of such a drug, record *FOCAD* and *TTC37* status alongside MSI.",
+        "outcomes": "Stronger responses in *FOCAD*-deleted and *TTC37*-damaged tumors than in MSI-high tumors with intact *TTC37* would support selecting patients by *TTC37* rather than the label. Similar responses in all three groups would weaken the case for genotyping. Weak responses even in *FOCAD*-deleted tumors would suggest that partial pathway inhibition falls short of the knockout effect."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does the same pattern hold for HBS1L, the target of the degrader in development?",
+      "a": "It may differ more, but this observation is exploratory and is not part of the bet. In DepMap, *HBS1L* knockout had an adjusted effect of −0.264 in *FOCAD*-deleted lines and −0.123 in MSI-high lines that lost *TTC37*, a gap of −0.140 (−0.238 to −0.043) at matched *TTC37* status that the PELO comparison does not show. The gap was −0.290 in the held-out split. *HBS1L* ranked 4th of 17,089 genes on the *FOCAD* side of the route contrast. The developers of the oral HBS1L degrader TNG961 reported that other routes of SKI inactivation did not score in their cell-line screen and suggested that this may reflect their low representation or annotation in cell lines [10]. The same company had also reported HBS1L as the top synthetic lethal target of *FOCAD* loss in a genome-wide screen [11]."
+    },
+    {
+      "q": "Could a protein test select patients by either route?",
+      "a": "Borck et al. found that the lowest of the three SKI-subunit protein levels predicted PELO dependence (Pearson R = 0.514 in 302 lines) and proposed immunostaining for SKI subunits to select patients [1], and Prindle et al. found low SKIV2L and TTC37 protein among the top predictors [2]. Such a test could pick out both *FOCAD*-deleted and *TTC37*-deficient MSI-high tumors and would avoid the dilution described here."
+    },
+    {
+      "q": "Is there any difference by route once *TTC37* is matched?",
+      "a": "The data cannot say. The residual ranged from +0.001 to −0.513 across definitions and subsets, with every interval including zero. Knockout screens report complete loss only, so a dose-titration experiment in matched models, with residual SKI protein measured, is needed before anyone adjusts dose by route."
+    }
+  ],
+  "prior_art": "Borck et al. 2025 [1] and Prindle et al. 2025 [2] discovered that SKI-complex loss, through *FOCAD* deletion or MSI-high, makes cancer cells depend on PELO and HBS1L. Borck et al. also showed that *TTC37* mutation predicts PELO dependence more specifically than MSI-high status in *FOCAD*-intact lines and named MSI-high cancers with damaging *TTC37* mutations as a target population. Their work supplies both the explanation and the remedy this page relies on. Neither study compared *FOCAD*-deleted with MSI-high models as groups across the large public screens, and the comparisons they did make pointed toward parity. The developers of the HBS1L degrader TNG961 noted in passing that other routes of SKI loss did not score in their drug screen, possibly because such lines are few or poorly annotated [10]. We add the size of the group-level gap, its agreement in held-out DepMap lines, and an estimate of how much of it *TTC37* status explains. That estimate sets how much selection by the MSI-high label dilutes the effect.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos CRISPR gene effects, gene-level copy number, MSIsensor2 scores and microsatellite repeat lengths, damaging-mutation calls, expression, growth rates, and model annotations; 1,060 screened cell lines, one per patient.",
+      "links": [
+        {
+          "label": "depmap.org/portal/data_page",
+          "url": "https://depmap.org/portal/data_page/"
+        }
+      ]
+    },
+    {
+      "name": "Sanger Project Score 2019",
+      "detail": "Scaled Bayes factors from CRISPR screens; 246 lines matched to DepMap by name, one per patient.",
+      "links": [
+        {
+          "label": "cog.sanger.ac.uk",
+          "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+        }
+      ]
+    },
+    {
+      "name": "Cell Model Passports",
+      "detail": "Organoid fitness scores (release 2026-07-23), Project Score 2 combined fitness scores, WGS copy number, and the model list (2026-10-13); 168 models from 161 patients outside DepMap with both markers called.",
+      "links": [
+        {
+          "label": "cellmodelpassports.sanger.ac.uk",
+          "url": "https://cellmodelpassports.sanger.ac.uk/downloads"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Borck et al. 2025, Nature. “SKI complex loss renders 9p21.3-deleted or MSI-H cancers dependent on PELO.”",
+      "url": "https://doi.org/10.1038/s41586-024-08509-3"
+    },
+    {
+      "n": 2,
+      "text": "Prindle et al. 2025, Nature. “Synthetic lethality of mRNA quality control complexes in cancer.”",
+      "url": "https://doi.org/10.1038/s41586-024-08398-6"
+    },
+    {
+      "n": 3,
+      "text": "Tsherniak et al. 2017, Cell. “Defining a cancer dependency map.”",
+      "url": "https://doi.org/10.1016/j.cell.2017.06.010"
+    },
+    {
+      "n": 4,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 5,
+      "text": "van der Meer et al. 2019, Nucleic Acids Research. “Cell Model Passports: a hub for clinical, genetic and functional datasets of preclinical cancer models.”",
+      "url": "https://doi.org/10.1093/nar/gky872"
+    },
+    {
+      "n": 6,
+      "text": "Chan et al. 2019, Nature. “WRN helicase is a synthetic lethal target in microsatellite unstable cancers.”",
+      "url": "https://doi.org/10.1038/s41586-019-1102-x"
+    },
+    {
+      "n": 7,
+      "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR–Cas9 screens.”",
+      "url": "https://doi.org/10.1038/s41586-019-1103-9"
+    },
+    {
+      "n": 8,
+      "text": "Kryukov et al. 2016, Science. “MTAP deletion confers enhanced dependency on the PRMT5 arginine methyltransferase in cancer cells.”",
+      "url": "https://doi.org/10.1126/science.aad5214"
+    },
+    {
+      "n": 9,
+      "text": "Mavrakis et al. 2016, Science. “Disordered methionine metabolism in MTAP/CDKN2A-deleted cancers leads to dependence on PRMT5.”",
+      "url": "https://doi.org/10.1126/science.aad5944"
+    },
+    {
+      "n": 10,
+      "text": "Nicholson et al. 2026, Cancer Discovery. “TNG961 Is a Selective Oral HBS1L Molecular Glue Degrader for the Treatment of FOCAD-Deleted Cancers.”",
+      "url": "https://doi.org/10.1158/2159-8290.cd-26-0040"
+    },
+    {
+      "n": 11,
+      "text": "Zhang et al. 2026, Biochimica et Biophysica Acta (BBA) - Molecular Cell Research. “Tumor suppressor collateral damage screens reveal mRNA homeostasis protein HBS1L as a novel vulnerability in ch9p21 driven FOCAD deleted cancer.”",
+      "url": "https://doi.org/10.1016/j.bbamcr.2025.120070"
+    }
+  ],
+  "sketch": "sketches/pelo-focad-msi.svg"
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "pisd-pten-window",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug targets",
+  "topics": [
+    "Cancer dependencies",
+    "Synthetic lethality",
+    "Lipid metabolism"
+  ],
+  "title": "*PTEN*-deficient cancer cell lines may depend only marginally more on *PISD*, leaving no apparent selective window",
+  "short": "PISD and PTEN loss",
+  "card": "In 1,113 cancer cell lines, *PTEN* loss barely deepens dependence on *PISD*, a mitochondrial lipid enzyme that nearly every line needs, so PISD may offer no PTEN-selective window.",
+  "significance": "Losing the tumor suppressor *PTEN* may barely change how much cancer cells need PISD, the mitochondrial enzyme that makes the membrane lipid phosphatidylethanolamine. PISD is therefore unlikely to be a PTEN-selective drug target, at least in the cancer cells themselves. The question arises from a 2026 mouse study in which liver tumors lacking *Pten* were selectively slowed when phosphatidylethanolamine synthesis was blocked. Across more than a thousand human cancer cell lines, *PTEN* loss deepened dependence on *PISD* only slightly, while nine in ten lines depended on it strongly whatever their *PTEN* status. Any selectivity would have to come from dosing or from the immune effects seen in mice, which screens of cells in culture cannot measure.",
+  "summary": "We propose that loss of the tumor suppressor *PTEN* may make cancer cells only marginally more dependent on PISD, the mitochondrial enzyme that converts phosphatidylserine into phosphatidylethanolamine (PE). PISD would then offer no evident PTEN-selective window, at least in the cancer cells themselves. The question arises from a 2026 study of MYC-driven mouse liver cancers, in which tumors lacking *Pten* accumulated mitochondrial phosphoethanolamine, a PE precursor, and blocking PE synthesis slowed them selectively, partly through CD8 T cells and TNF-α [1]. Cells make most of their PE by two routes: PISD in mitochondria, and the CDP-ethanolamine pathway in the endoplasmic reticulum, which runs through ETNK1 and PCYT2 [2] (Fig. 1A). In DepMap CRISPR screens of 1,113 cancer cell lines from 24 lineages, one per patient [3][4], the 128 lines with a damaging *PTEN* mutation or a deletion had a median *PISD* knockout effect of −0.728, compared with −0.691 in the other 985 (Fig. 1B). Adjusted for lineage, sex, and screen efficacy and growth, the partial correlation between *PTEN* loss and *PISD* effect was −0.081 (P = 0.0073). Meanwhile, 89.2% of all lines scored below −0.5, a common threshold for dependency, including 93.0% of *PTEN*-loss lines and 88.7% of the others.\n\nThe same test readily finds a known *PTEN*-loss dependency. Tumor cells lacking PTEN rely on the PI3K isoform encoded by *PIK3CB* [5]. *PIK3CB* knockout hit *PTEN*-loss lines harder (median −0.266 against −0.155; partial correlation −0.141), with 16.4% of them below −0.5, compared with 4.7% of other lines (Fig. 1C). Among 17,109 genes, the association of *PISD* with *PTEN* loss ranked 165, within the top 1.0%, so the shift is small but probably real (Fig. 1D). The argument against a window rests on the baseline: *PTEN* loss moves the median *PISD* effect by 0.037 on a scale where the typical line is already at −0.70. *Pisd* knockout mice die as embryos [6], and silencing PISD slowed the proliferation of mouse hepatocellular carcinoma cells [7], so a PISD inhibitor would be expected to hit most cancer cells, with or without *PTEN*.\n\nThe shift is also fragile. It shrank to −0.038 (P = 0.41) in lines whose MYC RNA was above their lineage median, the closest match to the MYC-driven mouse tumors, and was −0.150 in the others. It was −0.056 (P = 0.063) in gene effects before DepMap's corrections (Fig. 1E). Project Score, whose CRISPR screens are processed separately [8], gave a similar −0.076 for *PISD* in 291 lines (P = 0.21), but there even *PIK3CB* showed no association (−0.002), so that panel cannot judge an effect of this size. RNAi screens [9] never scored *PISD* as essential (0 of 501 lines below −0.5) and cannot address the question. Two further limits apply to the premise. In the preprint of the mouse study, PE synthesis was blocked by knocking out *Pcyt2* [10]. PCYT2 is an enzyme of the CDP-ethanolamine pathway, which has phosphoethanolamine as an intermediate and does not use PISD. In cell lines, *PCYT2* dependency showed no association with *PTEN* loss overall (+0.012) and only a weak one in lines with high MYC RNA (−0.094, P = 0.038). The selectivity in mice was also partly immune, and screens of cells in culture cannot capture immune effects. The claim is therefore restricted to cell-autonomous dependence on PISD in cancer cell lines.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Schematic of the mitochondrial and endoplasmic-reticulum routes to phosphatidylethanolamine; nearly overlapping cumulative distributions of PISD knockout effects in PTEN-loss and other cell lines; clearly separated distributions for PIK3CB; a histogram of PTEN-loss associations across 17,109 genes with PTEN, PIK3CB, PISD, PCYT2, and PIK3CA marked; and partial correlations for PISD and PIK3CB across seven analyses.",
+      "caption": "*PTEN*-loss cell lines depend on *PISD* only slightly more than other lines, while the known *PTEN*-loss dependency *PIK3CB* separates clearly. (A) The two main routes to phosphatidylethanolamine (PE): PISD decarboxylates phosphatidylserine (PS) in mitochondria, and the CDP-ethanolamine pathway in the endoplasmic reticulum runs from ethanolamine (Etn) through phosphoethanolamine (P-Etn), made by ETNK1, and CDP-ethanolamine (CDP-Etn), made by PCYT2 [2]. The question is whether *PTEN* loss raises dependence on the mitochondrial route. (B, C) Cumulative distributions of *PISD* (B) and *PIK3CB* (C) knockout effects (Chronos) in 128 *PTEN*-loss lines and 985 other lines; the dashed line marks −0.5. (D) Lineage-adjusted partial correlation of *PTEN* loss with the knockout effect of each of 17,109 genes; negative values mean stronger dependency in *PTEN*-loss lines; the vertical axis is logarithmic. (E) Partial correlations with 95% intervals for *PISD* and *PIK3CB*: all 1,113 lines adjusted for lineage, sex, and screen efficacy and growth; adjusted for lineage only; biallelic *PTEN* loss (101 lines); lines with MYC RNA at or below their lineage median and above it (529 and 514 lines); gene effects before DepMap's corrections; and Project Score screens of 291 lines adjusted for lineage and sex. Analyses without a stated adjustment use lineage only. Exploratory analyses: the *PIK3CB* control (C, E), the gene-wide comparison (D), and the biallelic, MYC RNA, and uncorrected rows of E.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Lines that have lost *PTEN* depend on *PISD* only slightly more than other lines.",
+      "body": "Among 1,113 DepMap 24Q4 cell lines [3][4], 128 carried a damaging *PTEN* mutation or a deletion (relative copy number below 0.2), and 101 of them had lost both copies. Their median *PISD* knockout effect was −0.728, compared with −0.691 in the other 985 lines (Mann-Whitney P = 0.033). The partial correlation between *PTEN* loss and *PISD* effect was −0.080 adjusted for lineage, −0.081 (95% interval −0.14 to −0.022; P = 0.0073) with sex and screen efficacy and growth added, and −0.087 when each line's median effect of common essential genes was added as well. Biallelic loss gave −0.082. A second, separately written set of rules for choosing lines (127 *PTEN*-loss lines) gave −0.088 (P = 0.0038).",
+      "limitations": "Mutation and copy-number calls miss other ways of losing PTEN, such as promoter silencing or loss of the protein, which would dilute the comparison. All the screens come from one consortium and one processing pipeline.",
+      "data": "DepMap Public 24Q4: CRISPRGeneEffect, Model, OmicsSomaticMutationsMatrixDamaging, OmicsCNGene, CRISPRInferredModelEfficacy, CRISPRInferredModelGrowthRate, CRISPRInferredCommonEssentials",
+      "method": "Lines with a *PISD* effect and *PTEN* mutation and copy-number calls, excluding engineered derivatives, one per patient (the model with the highest mean screen efficacy), from lineages with at least eight such lines. Partial Spearman correlation: the ranks of the loss indicator and of the gene effect were regressed on lineage indicators and the other covariates (sex indicators, ranked efficacy and growth rate), and the residuals were correlated. P values are two-sided; intervals use Fisher's z."
+    },
+    {
+      "heading": "Nearly every line depends on *PISD*, whatever its *PTEN* status.",
+      "body": "*PISD* scored below −0.5 in 993 of the 1,113 lines (89.2%), including 93.0% of *PTEN*-loss lines and 88.7% of the others, and DepMap lists it among its common essential genes. The median effect across all lines was −0.70. Only 14.8% of *PTEN*-loss lines fell below the 10th percentile of all lines (−0.94), little more than the 10% expected without any genotype effect. In mice, loss of both copies of *Pisd* is lethal in the embryo [6], and silencing PISD in mouse hepatocellular carcinoma cells reduced DNA synthesis and proliferation [7].",
+      "limitations": "A cut-off of −0.5 is a convention, and dependence in culture does not determine the dose a patient would tolerate. Mice lacking one copy of *Pisd* appear normal [6], so partial inhibition might be tolerated. A small difference between genotypes could then matter at a carefully titrated dose, which these data cannot assess.",
+      "data": "DepMap Public 24Q4 (CRISPRGeneEffect, CRISPRInferredCommonEssentials)",
+      "method": "Fractions of lines with a gene effect below −0.5, by *PTEN* status, in the same 1,113 lines."
+    },
+    {
+      "heading": "The same test recovers the known *PTEN*-loss dependency *PIK3CB* and places *PISD* in the top 1% of 17,109 genes.",
+      "body": "Tumor cells lacking PTEN depend on the PI3K catalytic subunit p110β, encoded by *PIK3CB* [5]. With the same lines and covariates, *PIK3CB* gave a partial correlation of −0.141 (P = 3.1 × 10⁻⁶), a median shift of −0.111, and 16.4% of *PTEN*-loss lines below −0.5, compared with 4.7% of others. *PIK3CA* moved the other way (+0.178). When the lineage-adjusted test was repeated for every gene, *PTEN* itself ranked first, *PIK3CB* fourth, and *PISD* at 165 of 17,109 (−0.080; the median gene gave −0.001). The genes of the CDP-ethanolamine route showed nothing when adjusted for lineage, sex, and screen efficacy and growth: *PCYT2* gave +0.012 (1,113 lines) and *ETNK1* −0.021 (337 lines, the only ones in which it was scored).",
+      "limitations": "The gene-wide comparison is exploratory and adjusts for lineage only. It shows that the *PISD* shift, though small, is unlikely to be noise. The case against a window rests on the baseline dependence.",
+      "data": "DepMap Public 24Q4 (CRISPRGeneEffect)",
+      "method": "For each gene scored in more than 95% of the lines and missing from no more than five, the lineage-adjusted partial Spearman correlation with *PTEN* loss; rank 1 is the most negative."
+    },
+    {
+      "heading": "The small shift fades in some subsets, and other screen sets cannot check it.",
+      "body": "In lines whose MYC RNA was above the median of their lineage (514 lines, 48 with *PTEN* loss), the partial correlation was −0.038 (P = 0.41), compared with −0.150 (P = 0.00071) in the other 529 lines. *PIK3CB* gave −0.125 and −0.159. In the high-MYC lines *PCYT2* dependency was slightly stronger with *PTEN* loss (−0.094, P = 0.038; median −0.20 against −0.14, but 6.2% against 6.4% below −0.5). This result was not corrected for the subsets tested, and it was absent from the low-MYC lines (+0.039) and Project Score (+0.063). In gene effects before DepMap's corrections, *PISD* gave −0.056 (P = 0.063) and *PIK3CB* −0.140. Project Score screens [8] gave −0.076 for *PISD* (291 lines, 39 with *PTEN* loss; P = 0.21) but −0.002 for *PIK3CB*. In RNAi screens [9], *PISD* knockdown never reached −0.5 in 501 lines (median −0.04, lowest −0.48). Of the 8 lineages compared, the largest shifts were in lymphoid lines (−0.18; 10 *PTEN*-loss lines; P = 0.024) and ovarian lines (−0.12; 6 *PTEN*-loss lines; P = 0.0025), while uterine lines, with 18 *PTEN*-loss lines, showed none.",
+      "limitations": "The subsets are exploratory and contain few *PTEN*-loss lines. Project Score shares many lines with DepMap but fails the *PIK3CB* positive control, so it neither confirms nor refutes the *PISD* shift.",
+      "data": "DepMap Public 24Q4 (OmicsExpressionProteinCodingGenesTPMLogp1, CRISPRGeneEffectUncorrected); Project Score 2019 corrected log fold changes; DEMETER2 v6 Achilles RNAi scores",
+      "method": "Same eligibility and lineage-adjusted test. MYC strata use each lineage's median MYC RNA among the 1,043 lines with RNA data. Project Score lines were matched to DepMap by name and also adjusted for sex. Lineages with at least five *PTEN*-loss and five other lines were compared by Mann-Whitney test."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Knockout screens measure complete loss, while a drug window depends on partial inhibition, which these data cannot assess.",
+      "body": "Nearly every line needs *PISD* when it is knocked out entirely, but mice lacking one copy appear normal [6], so partial inhibition may be tolerated. Differences between genotypes can widen at intermediate doses, where cells with more reserve keep growing and those with less do not. A median shift of 0.037 near the floor of the knockout scale could hide a larger difference in sensitivity to partial loss. The screens therefore argue against a large window but do not rule out a usable one."
+    },
+    {
+      "heading": "The shift is small but probably real, and it is larger in some groups of lines.",
+      "body": "*PISD* ranked 165th of 17,109 genes for association with *PTEN* loss, within the top 1%. In lines with MYC RNA below their lineage median, the partial correlation was −0.150, close to that of the positive control *PIK3CB* in the same lines (−0.159). Lymphoid and ovarian lines showed shifts of −0.18 and −0.12. These subsets are exploratory and hold few *PTEN*-loss lines, but a window confined to certain tumor types is not excluded."
+    },
+    {
+      "heading": "The mouse finding concerned the other PE route, and its selectivity was partly immune, so this test does not address it.",
+      "body": "Phosphoethanolamine, which accumulated in the *Pten*-null mouse tumors, is an intermediate of the CDP-ethanolamine route that PISD does not use. The study's preprint blocked PE synthesis by knocking out *Pcyt2* in that route [10]. Its selectivity also worked partly through CD8 T cells and TNF-α. A null result for cell-autonomous PISD dependence therefore leaves the broader idea of a PTEN-selective PE-synthesis target open."
+    },
+    {
+      "heading": "Mutation and copy-number calls miss other ways of losing PTEN, and culture differs from tumors in lipid supply.",
+      "body": "Lines that have lost PTEN through promoter silencing or loss of the protein fall into the comparison group, which would shrink the apparent shift. Screens run in rich culture medium may also not reflect the lipid and ethanolamine supply of tumors in the liver, where the mouse result was found. Either could change the size of the effect, although neither would easily turn near-universal dependence on *PISD* into a clear window."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Redefine PTEN loss and widen the pathway",
+        "plan": "Redefine *PTEN* loss using PTEN protein in public cell-line proteomes, where measured, and promoter methylation, alongside mutation and deletion calls. Repeat the lineage-adjusted test for *PISD*, *PCYT2*, and *ETNK1*, with *PIK3CB* as the positive control, and report liver lines and lines with high MYC RNA separately.",
+        "outcomes": "A *PISD* shift that stays near −0.08, with nine in ten lines dependent, would confirm that no window appears under a fuller definition of PTEN loss. A clearly larger shift with protein-defined loss would suggest that mutation calls diluted it. A PTEN-selective dependency on *PCYT2* or *ETNK1* would show a cell-autonomous window in the route blocked in mice."
+      },
+      {
+        "title": "Titrate PISD in isogenic pairs",
+        "plan": "In two pairs of cancer cell lines that differ only in PTEN (*PTEN* knocked out in a PTEN-intact line, and PTEN restored in a PTEN-null line), measure growth across graded *PISD* knockdown, with *PIK3CB* knockout as a positive control, and measure mitochondrial PE.",
+        "outcomes": "Less than a twofold difference in the knockdown needed to halve growth, while *PIK3CB* knockout selectively slows PTEN-null cells, would confirm the absence of a cell-autonomous window. A twofold or larger difference in one pair only would suggest a narrow, context-dependent window. If PTEN-null cells needed at most half as much knockdown in both pairs, that would contradict the claim."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could the mouse result still point to a PTEN-selective lipid target?",
+      "a": "Possibly, but probably not PISD in the cancer cells themselves. Phosphoethanolamine, which accumulated in the *Pten*-deficient mouse tumors, is an intermediate of the CDP-ethanolamine pathway, which the mouse study blocked by knocking out *Pcyt2* [10]. Yet in cell lines, *PCYT2* dependency showed no association with *PTEN* loss (+0.012), apart from a weak one in the exploratory high-MYC subset (−0.094, P = 0.038). The mouse effect also worked partly through CD8 T cells and TNF-α [1]. Testing this requires tumors grown in mice with an intact immune system, with each PE-synthesis enzyme removed in turn."
+    },
+    {
+      "q": "Why does the association weaken in lines with high MYC RNA?",
+      "a": "The mouse tumors were driven by MYC [1], so lines with high MYC RNA are the closest match to them. Yet the association was weakest there (−0.038) and strongest in lines with lower MYC RNA (−0.150). The split is exploratory and holds only 48 and 72 *PTEN*-loss lines, so the difference may be chance. But it gives no sign that a MYC background strengthens a *PISD* liability."
+    },
+    {
+      "q": "Is a dosing window still possible?",
+      "a": "These data cannot exclude one. Mice lacking one copy of *Pisd* appear normal [6], and 14.8% of *PTEN*-loss lines fell below the 10th percentile of all lines, so a carefully dosed inhibitor could in principle favor some PTEN-deficient tumors. The shift in the median, 0.037, is small compared with the spread between lines, so any window would be narrow."
+    }
+  ],
+  "prior_art": "We found no study that tests whether *PTEN* status changes dependence on *PISD* in human cancer cells. The essentiality of PISD is public: DepMap lists it among common essential genes, and *Pisd* knockout mice die as embryos [6]. Silencing PISD slowed mouse hepatocellular carcinoma cells, without a comparison by genotype [7]. The premise comes from the 2026 study of MYC-driven mouse liver cancers, which found a PTEN-selective dependence on PE synthesis that acted partly through the immune system [1]. Its preprint blocked PE synthesis by knocking out *Pcyt2*, in the endoplasmic-reticulum route [10]. The dependence of *PTEN*-null cells on *PIK3CB* is established [5] and serves here as a positive control. We add a pan-cancer test of whether the mouse result transfers to PISD, with that control, and the conclusion that cancer cells show no evident PTEN-selective window.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos gene effects (corrected and uncorrected), model table, damaging mutations, relative copy number, RNA, screen efficacy and growth rate, and common essential genes; 1,113 cell lines used.",
+      "links": [
+        {
+          "label": "plus.figshare.com (24Q4)",
+          "url": "https://plus.figshare.com/articles/dataset/DepMap_24Q4_Public/27993248"
+        }
+      ]
+    },
+    {
+      "name": "Project Score 2019",
+      "detail": "Corrected log fold changes (essentiality matrices); 291 lines used after matching to DepMap.",
+      "links": [
+        {
+          "label": "cellmodelpassports.sanger.ac.uk",
+          "url": "https://cellmodelpassports.sanger.ac.uk/downloads"
+        }
+      ]
+    },
+    {
+      "name": "DEMETER2 v6",
+      "detail": "Achilles RNAi gene dependency scores; *PISD* is absent from the combined file.",
+      "links": [
+        {
+          "label": "figshare 6025238",
+          "url": "https://doi.org/10.6084/m9.figshare.6025238"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Ünlü et al. 2026, Science. “Mitochondrial profiling links tumor genotype to metabolic and immune vulnerabilities in liver cancer.”",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097621/"
+    },
+    {
+      "n": 2,
+      "text": "Vance and Tasseva 2013, Biochimica et Biophysica Acta. “Formation and function of phosphatidylserine and phosphatidylethanolamine in mammalian cells.”",
+      "url": "https://doi.org/10.1016/j.bbalip.2012.08.016"
+    },
+    {
+      "n": 3,
+      "text": "Tsherniak et al. 2017, Cell. “Defining a cancer dependency map.”",
+      "url": "https://doi.org/10.1016/j.cell.2017.06.010"
+    },
+    {
+      "n": 4,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 5,
+      "text": "Wee et al. 2008, Proceedings of the National Academy of Sciences. “PTEN-deficient cancers depend on PIK3CB.”",
+      "url": "https://doi.org/10.1073/pnas.0802655105"
+    },
+    {
+      "n": 6,
+      "text": "Steenbergen et al. 2005, Journal of Biological Chemistry. “Disruption of the phosphatidylserine decarboxylase gene in mice causes embryonic lethality and mitochondrial defects.”",
+      "url": "https://doi.org/10.1074/jbc.M506510200"
+    },
+    {
+      "n": 7,
+      "text": "Mancini et al. 2025, Oncogenesis. “Targeting mitochondrial phosphatidylethanolamine alters mitochondrial metabolism and proliferation in hepatocellular carcinoma.”",
+      "url": "https://doi.org/10.1038/s41389-025-00593-y"
+    },
+    {
+      "n": 8,
+      "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR–Cas9 screens.”",
+      "url": "https://doi.org/10.1038/s41586-019-1103-9"
+    },
+    {
+      "n": 9,
+      "text": "McFarland et al. 2018, Nature Communications. “Improved estimation of cancer dependencies from large-scale RNAi screens using model-based normalization and data integration.”",
+      "url": "https://doi.org/10.1038/s41467-018-06916-5"
+    },
+    {
+      "n": 10,
+      "text": "Ünlü et al. 2025, bioRxiv (preprint). “Tumor genotype dictates mitochondrial and immune vulnerabilities in liver cancer.”",
+      "url": "https://doi.org/10.1101/2025.09.10.675369"
+    }
+  ],
+  "sketch": "sketches/pisd-pten-window.svg"
+}

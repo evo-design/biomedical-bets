@@ -1,0 +1,135 @@
+{
+  "slug": "tm9sf3-cog",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": ["Orphan genes", "Golgi glycosylation", "Genetic interactions"],
+
+  "title": "*TM9SF3* may act in the COG-dependent Golgi pathway, as its fitness and genetic-interaction profiles track COG",
+  "short": "TM9SF3 and the COG tether",
+  "card": "*TM9SF3*, known to be needed for glycosylation, may work in the COG Golgi pathway, as two kinds of genetic screen suggest. It would be a candidate gene for congenital disorders of glycosylation.",
+
+  "significance": "TM9SF3, a little-studied membrane protein of the Golgi apparatus, may work in the same pathway as COG, the eight-part complex that keeps the Golgi's sugar-adding enzymes in their proper place. Two kinds of genetic screen, one across 1,178 cancer cell lines and one mapping how pairs of gene losses combine in a single human cell line, show cells responding to the loss of *TM9SF3* much as they respond to the loss of each COG subunit. Inherited COG defects cause severe congenital disorders of glycosylation, and TM9SF3 is already known to be needed for normal glycosylation. If the two act together, *TM9SF3* would become a candidate gene for unexplained glycosylation disorders that resemble COG deficiency, and the COG pathway would be the place to look for its function.",
+
+  "summary": "We propose that TM9SF3, a Golgi membrane protein with nine transmembrane segments, may act in the pathway of the conserved oligomeric Golgi (COG) complex. COG is the eight-subunit tether that captures vesicles recycling glycosylation enzymes within the Golgi [1] (Fig. 1A). Defects in COG subunits cause congenital disorders of glycosylation [2]. TM9SF3's role in glycosylation is already known. It was one of the strongest hits in CRISPR screens for regulators of high-mannose N-glycans (immature sugar chains on proteins), in which all eight COG subunits also scored [3]. It is also a Golgi-resident receptor for the selective autophagy of Golgi membranes that is needed for normal glycosylation [4][5]. None of these studies proposed that TM9SF3 and COG act together, and none asked whether cells treat the loss of one like the loss of the other.\n\nWe compared genes by the similarity of their knockout profiles in two kinds of screen. We analyzed 1,178 cancer cell lines in DepMap [6], removing screen artifacts and down-weighting related lines as in a published study of co-essential modules [7]. *TM9SF3*'s fitness profile resembled those of the eight COG subunits more closely than all but 11 of 17,205 genes did (set score Zc 7.66), and 8 of those 11 were COG subunits themselves (Fig. 1B). Every subunit contributed, with similarity z-scores of 2.13 to 6.18 (Fig. 1D). A different data type, genetic-interaction profiles from 222 query knockouts in HAP1, a near-haploid human cell line [8], gave the same result. *TM9SF3* again tracked the complex (Zc 4.54, all eight subunits at z 2.71 to 4.24), in data where each COG subunit recovers the rest of the complex (Fig. 1C, D). A second set of cancer-cell screens, Project Score [9], agreed (Zc 4.52).\n\nThe coupling extends beyond COG to a wider Golgi trafficking module. *TM9SF3*'s closest DepMap partners are *SLC39A9*, *UNC50*, *SURF4*, *MON2*, and *TMED10*, with *COG1* sixth (Fig. 1E). Its paralog *TM9SF2*, found together with all eight COG subunits in a screen for glycolipid regulators [10], is coupled to COG about as strongly (Fig. 1F). Neither OpenCell [11] nor BioPlex [12] records a physical contact between TM9SF3 and any COG subunit, so the link rests on genetics. If TM9SF3 acts in the COG pathway, losing it together with a COG subunit should cause no more glycosylation damage than losing the COG subunit alone. Testing this epistasis would address the question most directly.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of the COG complex tethering a vesicle above Golgi cisternae that contain TM9SF3; histograms of the COG set score across all genes in DepMap and in HAP1 genetic-interaction data, with TM9SF3, TM9SF2, and the COG subunits in the upper tail; TM9SF3's similarity to each of the eight COG subunits in three datasets, all positive; TM9SF3's twelve closest DepMap partners, with COG1 sixth; and COG set scores of the four TM9SF paralogs in three datasets.",
+      "caption": "*TM9SF3*'s fitness and genetic-interaction profiles track all eight COG subunits. (A) The question. The COG complex (lobes A and B) tethers vesicles that recycle glycosylation enzymes between Golgi cisternae; TM9SF3 is a nine-pass Golgi membrane protein. (B) COG set score (Zc, the mean similarity of a gene's profile to the eight subunits, as a robust z across genes) for 17,205 genes in decorrelated DepMap data (gene counts on a log scale). *TM9SF3* (magenta, Zc 7.66) ranks 12th; the eight COG subunits (violet ticks, each scored against the other seven), *UNC50*, *PTAR1*, and *GET3* score higher; *TM9SF2* is blue. (C) The same for 17,718 genes in HAP1 genetic-interaction profiles across 222 query screens; *TM9SF3* scores 4.54 and ranks 44th. (D) *TM9SF3*'s similarity (row z) to each COG subunit in DepMap, HAP1, and Project Score. (E) *TM9SF3*'s twelve closest DepMap partners; COG1 in violet. (F) COG set scores of the four TM9SF paralogs, colors as in D.",
+      "after": 2
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "Across 1,178 cancer cell lines, *TM9SF3*'s knockout profile tracks all eight COG subunits, ranking 12th of 17,205 genes.",
+      "body": "We processed DepMap 24Q4 Chronos scores [6] as in the co-essential module study of Wainberg et al. [7], projecting out four principal components of olfactory-receptor genes and whitening cell lines by generalized least squares, and then removed the profile component shared by all genes. *TM9SF3* then had a COG set score of Zc 7.66, 12th of 17,205 genes. The 11 genes above it were the eight COG subunits, each scored against the other seven (Zc 14.83 to 24.90), together with *UNC50*, *PTAR1*, and *GET3*. *TM9SF3*'s similarity to the individual subunits ranged from z 2.13 to 6.18, and *COG1* was its sixth partner overall. The result does not depend on the correction. Plain Pearson correlation of the Chronos scores gave Zc 8.30, and the correction without removal of the shared component gave 8.51.",
+      "limitations": "Shared fitness effects across cancer lines can arise from pathways that are parallel rather than shared. The decorrelation follows a published approach, but its steps involve choices, so the rank among all genes is a fairer summary than any significance level.",
+      "data": "DepMap Public 24Q4, CRISPRGeneEffect (Chronos), 1,178 cell lines",
+      "method": "Genes with at most 5% missing values were kept (17,205) and gaps filled with the gene's mean; olfactory-receptor components came from 315 receptor genes with at most 20% missing values, and the mean whitened profile, shared by all genes, was removed last. z is a gene's Pearson correlation with a partner, standardized within the gene's row; the set score is the mean z over the eight subunits, expressed as a robust z (median and 1.4826 × MAD) across all genes."
+    },
+    {
+      "heading": "The coupling recurs in HAP1 genetic-interaction profiles, an independent data type, and in a second set of cancer-cell screens.",
+      "body": "Billmann et al. knocked out 222 query genes in HAP1 cells and screened each knockout line genome-wide, scoring how every second knockout changed growth [8]. When genes' interaction profiles were correlated across these screens, *TM9SF3* had a COG set score of Zc 4.54 (44th of 17,718 library genes), and all eight subunits scored positively (z 2.71 to 4.24). The data recover the complex itself, since each COG subunit scored Zc 6.16 to 7.89 against the other seven. In Project Score, CRISPR screens of cancer lines from another center [9] (325 lines in the released matrix), *TM9SF3* scored Zc 4.52 (22nd of 17,995 genes), with *COG1* fourth among its partners.",
+      "limitations": "The HAP1 data come from one cell line, and similarity of genetic-interaction profiles, like co-essentiality, points to shared function without showing a physical or mechanistic link. Project Score shares many cell lines with DepMap and is better read as a technical replicate than as independent evidence.",
+      "data": "BioGRID ORCS release 2.0.19, the 222 HAP1 qGI screens of Billmann et al. 2026; Sanger Project Score corrected log fold changes (Behan et al. 2019)",
+      "method": "Interaction profiles were correlated over the queries measured for both genes (at least 50), and the same row z and set score were computed as for DepMap. Project Score genes with at most 5% missing values were kept, gaps filled with the gene's mean, and profiles compared by plain Pearson correlation."
+    },
+    {
+      "heading": "*TM9SF3* belongs to a COG-containing Golgi trafficking module, and its paralog *TM9SF2* shares the coupling.",
+      "body": "*TM9SF3*'s strongest DepMap partners were *SLC39A9* (z 10.08), *UNC50* (7.45), *SURF4*, *MON2*, and *TMED10*, with *COG1* sixth at 6.18 (Fig. 1E). In HAP1 its closest partners were *TMED9*, *MON2*, *DMXL1*, and *SLC39A9*, and the best-placed COG subunit ranked 29th. Among the four TM9SF paralogs, *TM9SF2* was coupled to COG nearly as strongly as *TM9SF3* in DepMap (Zc 6.89) and more strongly in HAP1 (5.31), while *TM9SF4* (3.36 and 1.15) and *TM9SF1* (0.70 and 3.86) were weaker or inconsistent (Fig. 1F). In Project Score only *TM9SF3* scored (*TM9SF2*, 1.44). *TM9SF2* and all eight COG subunits were hits together in a screen for regulators of a cell-surface glycolipid [10], so the coupling may mark a shared role of the two paralogs in COG-dependent Golgi glycosylation.",
+      "limitations": "A module of many Golgi trafficking genes is a broader target than COG itself, so the profiles cannot show whether TM9SF3 works alongside COG, upstream of it, or downstream of it.",
+      "data": "As in the two items above",
+      "method": "Partners were ranked by row z in the decorrelated DepMap data (shared component removed) and in the HAP1 profiles; paralog set scores used the same COG set and the same column-wise null."
+    },
+    {
+      "heading": "No interaction map places TM9SF3 in physical contact with COG, so the link rests on genetics.",
+      "body": "In OpenCell's affinity-purification data, TM9SF3 is linked to 5 proteins, CANX, COPE, RAB1B, SACM1L, and SLC35E1 [11], and BioPlex 3.0 lists 29 partners in two cell lines [12]. None of these is a COG subunit. A genome-wide K562 Perturb-seq screen [13] lowered *TM9SF3* RNA by 85% without a detectable transcriptional phenotype (energy test P = 0.053), so that dataset cannot test the link. Tsui et al. saw mild or no glycan change after *TM9SF3* knockdown in K562 and Jurkat cells [3], so any phenotype TM9SF3 shares with COG may depend on cell type.",
+      "limitations": "Absence from interaction maps is weak evidence, because membrane proteins and brief tethering contacts are often missed by affinity purification.",
+      "data": "OpenCell protein interactions (Cho et al. 2022); BioPlex 3.0, 293T and HCT116 networks; Replogle et al. 2022, K562 genome-wide Perturb-seq pseudobulk",
+      "method": "Edges involving TM9SF3 were taken from both columns of each table. For K562, the knockdown and energy-test P value are those recorded for the *TM9SF3* perturbation in the pseudobulk file."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The profiles may show only that losing TM9SF3 and losing COG both damage Golgi glycosylation, not that they act in one pathway.",
+      "body": "TM9SF3 is already known to be needed for glycosylation [3]. Its closest partners form a wider Golgi trafficking module (*SLC39A9*, *UNC50*, *SURF4*, *MON2*, and *TMED10*), with *COG1* only sixth in DepMap and the best COG subunit 29th in HAP1. Any gene whose loss disturbs Golgi glycosylation by a separate route could track COG in fitness and genetic-interaction screens. This alternative could explain all of the coupling, so the proposed epistasis test, not more profile data, would be the most direct test."
+    },
+    {
+      "heading": "TM9SF3's published roles in Golgiphagy and lipid flipping offer routes to the same phenotypes without COG.",
+      "body": "TM9SF3 is a Golgi-resident receptor for the selective autophagy of Golgi membranes [4][5], and its loss lets the glycosylation enzyme MGAT5 accumulate [5]. It has also been reported to flip PI(4,5)P2 across the membrane when cells face acidic pH [14]. Either role could alter glycosylation and cell fitness in ways that resemble COG loss. If so, the genetic coupling would reflect a shared outcome rather than shared machinery. That would refute the pathway claim but leave TM9SF3's role in glycosylation intact."
+    },
+    {
+      "heading": "The shared phenotype may depend on cell type, and no physical link has been seen.",
+      "body": "*TM9SF3* knockdown caused mild or no glycan change in K562 and Jurkat cells [3], and an 85% knockdown in K562 Perturb-seq had no detectable transcriptional effect. Neither OpenCell nor BioPlex places TM9SF3 near a COG subunit [11][12]. Project Score shares many lines with DepMap, so the independent support comes from DepMap and one haploid line. The link may hold in some cell types and not others, which would narrow the claim."
+    },
+    {
+      "heading": "Its paralog *TM9SF2* couples to COG about as strongly and could mask a *TM9SF3* defect in patients.",
+      "body": "*TM9SF2* scores Zc 6.89 in DepMap and 5.31 in HAP1, close to or above *TM9SF3*, and was a hit with all eight COG subunits in a glycolipid screen [10]. If the two paralogs share the role, losing *TM9SF3* alone may cause only a partial defect. This would not weaken the genetic coupling, but it could make *TM9SF3* a weaker candidate for COG-like glycosylation disorders than the significance suggests."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Compare COG with the wider module",
+        "plan": "In the published screens for high-mannose N-glycan and glycolipid regulators, compare the strength and direction of the *TM9SF3* and *TM9SF2* hits with those of the COG subunits. In DepMap and HAP1, test with a rule set in advance whether *TM9SF3* tracks COG more closely than the other members of its Golgi module, such as *SURF4*, *TMED10*, and *UNC50*.",
+        "outcomes": "*TM9SF3* scoring like COG across glycan reporters, and closer to COG than to the rest of the module, would focus the cell work on COG. Equal coupling to the whole module would point to a broader Golgi trafficking role, and glycan hits that differ in direction would suggest that the two act by separate routes."
+      },
+      {
+        "title": "Test epistasis with a COG subunit",
+        "plan": "In HAP1 cells, knock out *TM9SF3*, a COG subunit such as *COG3* or *COG4*, and both together, and compare glycan profiles by lectin binding or glycomics, the levels and Golgi localization of COG-dependent glycosylation enzymes, and growth. Repeat in a second cell line in which *TM9SF3* loss is known to change glycans.",
+        "outcomes": "*TM9SF3* loss reproducing part of the COG-loss defect, with a double knockout no worse than the COG knockout in at least two cell lines, would place TM9SF3 in the COG pathway. Additive glycosylation or growth defects would point to a parallel route, and no change in COG-dependent readouts where COG loss changes them would leave the screen coupling unexplained."
+      },
+      {
+        "title": "Find TM9SF3's place in Golgi recycling",
+        "plan": "Map TM9SF3's Golgi neighbors by proximity labeling, with and without COG, and test whether it travels in the vesicles that COG captures. Knock out *TM9SF3* and *TM9SF2* together to test whether the paralogs share the role, and sequence *TM9SF3* in people with unexplained glycosylation disorders that resemble COG deficiency.",
+        "outcomes": "TM9SF3 in COG-dependent vesicles, with a stronger defect when both paralogs are removed, would give it a defined place in the pathway and a reason to look for patients. Shared neighbors without vesicle travel would suggest it acts on the Golgi membrane, and no added effect of *TM9SF2* loss would argue against redundancy."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Could *TM9SF3* be a disease gene?",
+      "a": "Defects in COG subunits cause congenital disorders of glycosylation [2]. If TM9SF3 acts in the COG pathway, biallelic *TM9SF3* variants would be candidates in unsolved glycosylation disorders whose glycan pattern resembles COG deficiency. Two facts temper this: the paralog *TM9SF2* shares the coupling and might partly compensate, and the glycan change after *TM9SF3* knockdown varied between cell types [3]."
+    },
+    {
+      "q": "How could a nine-pass membrane protein work with a vesicle tether?",
+      "a": "TM9SF3 is a receptor for Golgi-selective autophagy, needed when glycosylation inside the Golgi is disrupted [4]. It limits the abundance of Golgi glycosylation enzymes by sending them for degradation, so the enzyme MGAT5 accumulates in cells lacking it [5]. It has also been reported to move the lipid PI(4,5)P2 across membranes [14]. TM9SF3 might sense or clear Golgi membranes whose enzyme content depends on COG recycling, or it might travel as cargo or cofactor in COG-dependent vesicles. The genetic profiles cannot tell these apart. Enzyme-localization assays in single and double knockouts can."
+    }
+  ],
+
+  "prior_art": "TM9SF3's role in glycosylation is published. Tsui et al. found it among the strongest hits in CRISPR screens for high-mannose N-glycan regulators, reported all eight COG subunits among regulators of the same glycan, and showed that TM9SF3 loss impairs complex N-glycan formation, without linking TM9SF3 to COG [3]. Later work identified TM9SF3 as a Golgiphagy receptor needed for normal glycosylation [4][5], and Yamaji et al. found *TM9SF2* with the COG subunits in a glycolipid screen [10]. The co-essential module catalog of Wainberg et al. lists *TM9SF3* with COG subunits in several modules, and the HAP1 study's own clustering groups *TM9SF3*, *TM9SF2*, and most COG subunits, both without comment [7][8]. We add the explicit genetic coupling of *TM9SF3* to the COG complex in two independent screen types, ranked against every gene, the finding that *TM9SF2* shares it, and the proposal that TM9SF3 acts in the COG-dependent pathway.",
+
+  "data": [
+    {"name": "DepMap Public 24Q4", "detail": "CRISPRGeneEffect (Chronos) for 1,178 cancer cell lines; 17,205 genes with at most 5% missing values.", "links": [{"label": "depmap.org", "url": "https://depmap.org/portal/"}, {"label": "figshare 27993248", "url": "https://figshare.com/articles/dataset/_/27993248"}]},
+    {"name": "HAP1 genetic-interaction screens (Billmann et al. 2026)", "detail": "qGI scores of 222 query-knockout screens, from BioGRID ORCS release 2.0.19.", "links": [{"label": "orcs.thebiogrid.org", "url": "https://orcs.thebiogrid.org/"}]},
+    {"name": "Sanger Project Score (Behan et al. 2019)", "detail": "CRISPR-corrected log fold changes for 325 cancer cell lines.", "links": [{"label": "depmap.sanger.ac.uk", "url": "https://depmap.sanger.ac.uk/programmes/#project-score"}]},
+    {"name": "OpenCell and BioPlex 3.0", "detail": "Protein interaction tables (OpenCell interactions; BioPlex 293T and HCT116 networks).", "links": [{"label": "opencell.czbiohub.org", "url": "https://opencell.czbiohub.org/"}, {"label": "bioplex.hms.harvard.edu", "url": "https://bioplex.hms.harvard.edu/"}]},
+    {"name": "K562 genome-wide Perturb-seq (Replogle et al. 2022)", "detail": "Pseudobulk z-normalized profiles; used only for the TM9SF3 knockdown record.", "links": [{"label": "figshare 20029387", "url": "https://plus.figshare.com/articles/dataset/_/20029387"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Blackburn et al. 2019, FEBS Letters. “Maintaining order: COG complex controls Golgi trafficking, processing, and sorting.”", "url": "https://doi.org/10.1002/1873-3468.13570"},
+    {"n": 2, "text": "Wu et al. 2004, Nature Medicine. “Mutation of the COG complex subunit gene COG7 causes a lethal congenital disorder.”", "url": "https://doi.org/10.1038/nm1041"},
+    {"n": 3, "text": "Tsui et al. 2024, Nature Communications. “CRISPR screens and lectin microarrays identify high mannose N-glycan regulators.”", "url": "https://doi.org/10.1038/s41467-024-53225-1"},
+    {"n": 4, "text": "Yang et al. 2025, Developmental Cell. “TM9SF3 is a Golgi-resident ATG8-binding protein essential for Golgi-selective autophagy.”", "url": "https://doi.org/10.1016/j.devcel.2025.06.017"},
+    {"n": 5, "text": "Xu et al. 2026, EMBO Journal. “A USP28-TM9SF3-Golgiphagy axis maintains glycosylation homeostasis and promotes breast cancer progression.”", "url": "https://doi.org/10.1038/s44318-026-00947-1"},
+    {"n": 6, "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”", "url": "https://doi.org/10.1186/s13059-021-02540-7"},
+    {"n": 7, "text": "Wainberg et al. 2021, Nature Genetics. “A genome-wide atlas of co-essential modules assigns function to uncharacterized genes.”", "url": "https://doi.org/10.1038/s41588-021-00840-z"},
+    {"n": 8, "text": "Billmann et al. 2026, Cell. “Global genetic interaction network of a human cell maps conserved principles and informs functional interpretation of gene co-essentiality profiles.”", "url": "https://doi.org/10.1016/j.cell.2026.03.044"},
+    {"n": 9, "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR–Cas9 screens.”", "url": "https://doi.org/10.1038/s41586-019-1103-9"},
+    {"n": 10, "text": "Yamaji et al. 2019, iScience. “A CRISPR screen identifies LAPTM4A and TM9SF proteins as glycolipid-regulating factors.”", "url": "https://doi.org/10.1016/j.isci.2018.12.039"},
+    {"n": 11, "text": "Cho et al. 2022, Science. “OpenCell: Endogenous tagging for the cartography of human cellular organization.”", "url": "https://doi.org/10.1126/science.abi6983"},
+    {"n": 12, "text": "Huttlin et al. 2021, Cell. “Dual proteome-scale networks reveal cell-specific remodeling of the human interactome.”", "url": "https://doi.org/10.1016/j.cell.2021.04.011"},
+    {"n": 13, "text": "Replogle et al. 2022, Cell. “Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.”", "url": "https://doi.org/10.1016/j.cell.2022.05.013"},
+    {"n": 14, "text": "Sako et al. 2025, Nature Communications. “Cells adapt to extracellular acidic pH through TM9SF3-mediated PI(4,5)P2 flop.”", "url": "https://doi.org/10.1038/s41467-025-63524-w"}
+  ],
+
+  "sketch": "sketches/tm9sf3-cog.svg"
+}

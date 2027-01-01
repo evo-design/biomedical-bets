@@ -1,0 +1,25 @@
+number	field	source	note
+46566391	summary; figures[0].caption; evidence[0].method	identifier	target junction, Snaptron intron coordinates chr20:46566391-46571015 (GRCh38, minus strand)
+5890937	evidence[0].method	identifier	reference MLANA junction chr9:5890937-5892449 (plus strand)
+55955864	evidence[1].method	identifier	reference PMEL junction chr12:55955864-55956102 (minus strand)
+10	summary; evidence[4].body	identifier	SLC13A3 intron 10 (GENCODE v44 MANE Select ENST00000279027)
+11	summary; figures[0].caption; evidence; followups	identifier	SLC13A3 exon 11; 11 membrane-spanning segments is in numbers.json (protein.tm_segments)
+1	prior_art; data	identifier	Supplementary Table 1 of Shah et al. 2023; Fig. 1
+2	prior_art; data	identifier	Supplementary Table 2 of Shah et al. 2023; Fig. 2
+5	summary; figures[0].caption; evidence[0].method; figures[0].caption	parameter	positive: at least 5 junction reads; also lines with at least 5 reads
+5	summary	parameter	positive: share at least 0.05 of the reads at either splice site
+0.05	figures[0].caption; evidence[0].method	parameter	positive: share at least 0.05
+2	summary; figures; evidence	parameter	detected: at least 2 junction reads
+20	figures[1].caption; evidence[2].body	parameter	SRA run informative: at least 20 reads on the reference MLANA or PMEL junction
+95	figures[0].caption; figures[1].caption; evidence[2].method	parameter	Wilson 95% intervals
+1,000	evidence[1].body	parameter	unit for the junction-to-MLANA read ratio (7.2 per 1,000)
+8	evidence[4].body; evidence[4].method	parameter	peptides of 8 to 11 residues containing a new residue
+11	evidence[4].body	parameter	peptides of 8 to 11 residues containing a new residue
+83	evidence[3].body; followups	[12]	Bogdan et al. 2020 abstract: NF-kB motifs present in 83% of accessible THE1C instances
+944	evidence[0].body	identifier	cell line name Hs 944.T
+829	evidence[0].body	identifier	cell line name COLO 829
+44	figures	identifier	v44 (GENCODE release)
+5	terms.levels	parameter	proposed experiment: at least 5 donors
+2	terms.levels	parameter	proposed experiment: 2 weeks in culture
+10	terms.levels	parameter	decision threshold: junction level in uncultured melanocytes relative to junction-positive melanoma lines
+38	data	identifier	hg38 genome build

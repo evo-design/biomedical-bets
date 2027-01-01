@@ -1,0 +1,21 @@
+number	field	source	note
+48	card; summary; evidence; figures; terms; followups	parameter	read length of most TCGA projects (2x48 nt) and the read length for the copy fraction f48 (06_kmer_scan.py); also stated for TCGA by Huang et al. 2023 [5] ("48 bp for most cancer types")
+50	evidence[1].method; figures[1].caption	parameter	BCGSC 2x50-nt read length (copy fraction f50 as the copy-free reference) and the 50% copy-fraction class boundary in Fig. 2C (07_junction_loss.py, 10_fig2.py)
+75	summary; prior_art	[5]	Huang et al. 2023: TCGA ESCA and STAD "had a read length of 75 bp" (Results); also our long-read cutoff (LONG_MIN in srn.py)
+6	summary; figures[0].caption	identifier	the NJ acceptor lies 6 nt inside RPL22 exon 3 (junction geometry, srn.py)
+194	summary	identifier	the RPL7 alternative acceptor lies 194 nt into intron 1 (junction geometry, srn.py)
+41	summary; evidence[2]	parameter	lower edge of the 41-52 nt mate-length bin (05_sra.py BINS)
+64	summary; evidence[2]	parameter	upper edge of the 53-64 nt mate-length bin (05_sra.py BINS)
+65	summary; evidence[2]	parameter	lower edge of the 65-74 nt mate-length bin (05_sra.py BINS)
+74	evidence[2]	parameter	upper edge of the 65-74 nt mate-length bin (05_sra.py BINS)
+80	summary; evidence; figures[1].caption; prior_art	parameter	upper edge of the 75-80 nt bin; split of SRA runs in Fig. 2A (08_numbers.py)
+81	summary; evidence; figures[1].caption	parameter	lower edge of the 81-100 nt bin (05_sra.py BINS)
+101	evidence[2]	parameter	lower edge of the 101-125 nt bin (05_sra.py BINS)
+125	evidence[2]	parameter	upper edge of the 101-125 nt bin and copy-fraction read length f125 (05_sra.py, 06_kmer_scan.py)
+30	evidence[3].method; figures[1].caption	parameter	minimum tumors per TCGA project-by-read-configuration group (04_tcga.py)
+0.1	terms.levels[0].outcomes	parameter	threshold for the NJ share in full-length reads
+1.5	terms.levels[0].outcomes	parameter	threshold for canonical-junction loss
+94	followups[0].a	[1]	Kwok et al. 2025: "On average, 94 public NJs were identified per TCGA tumour type" (Results)
+12	summary; evidence[3].body	[1]	Kwok et al. 2025: 12 TCGA cohorts analysed (Extended Data Fig. 1); our count of these cohorts in recount3 is kwok12.n_projects
+400	figures[0].caption	parameter	at most 400 tumors per group drawn as points in Fig. 1D (09_fig1.py; boxes use all tumors)
+13	evidence[1].method	identifier	TCGA aliquot-barcode center code of BCGSC used for the stomach contrast (04_tcga.py, 07_junction_loss.py)

@@ -1,0 +1,829 @@
+{
+ "age_brackets": {
+  "20-29": 22,
+  "30-39": 14,
+  "40-49": 36,
+  "50-59": 60,
+  "60-69": 42,
+  "70-79": 4
+ },
+ "dof": {
+  "comp_all": 157,
+  "comp_post": 86,
+  "comp_pre": 55,
+  "cov_all": 168,
+  "cov_post": 96,
+  "cov_pre": 65,
+  "nocov_all": 176,
+  "nocov_post": 104,
+  "nocov_pre": 70
+ },
+ "follicle": {
+  "granulosa_all": {
+   "p": 0.1889734503176465,
+   "rho": -0.09891537186393538
+  },
+  "granulosa_post": {
+   "p": 0.746849996242172,
+   "rho": 0.03172090744559389
+  },
+  "granulosa_pre": {
+   "p": 0.017564916960320396,
+   "rho": -0.2791544139040663
+  },
+  "oocyte_all": {
+   "p": 0.011379636396241307,
+   "rho": -0.18930821585287452
+  },
+  "oocyte_post": {
+   "p": 0.05787081838061754,
+   "rho": 0.1848223654052444
+  },
+  "oocyte_pre": {
+   "p": 3.1622482451914087e-06,
+   "rho": -0.5179783334568474
+  },
+  "theca_all": {
+   "p": 0.8009761218527357,
+   "rho": 0.01902683459589259
+  },
+  "theca_post": {
+   "p": 0.21433804798856024,
+   "rho": 0.12160067368478943
+  },
+  "theca_pre": {
+   "p": 0.12378571378930402,
+   "rho": -0.18304919759961094
+  }
+ },
+ "follicle_n_genes": {
+  "granulosa": 5,
+  "oocyte": 8,
+  "theca": 3
+ },
+ "inputs_sha256": {
+  "GTEx_Analysis_v8_Annotations_SampleAttributesDS.txt": "74f6ab4c34ed2648d708a0ae6e6dff324f6c86ea723ae7d1c37d76f5221148f0",
+  "GTEx_Analysis_v8_Annotations_SubjectPhenotypesDS.txt": "821bdaff39e7a9a1d166919b3c786724c2b79c2861aeb936a2537a0f59b066f7",
+  "ovary_tpm.tsv.gz": "487d84b51417bd597da96297d82c13802344803a7be55892a9d943c40c7fea94"
+ },
+ "n_donors": 178,
+ "n_genes_modelled": 28009,
+ "n_ovary_tpm_columns": 180,
+ "n_perm": 10000,
+ "n_post": 106,
+ "n_pre": 72,
+ "n_universe": 17566,
+ "named": {
+  "ACADL": {
+   "comp_all": 5.614346185348538,
+   "comp_post": 2.1447356101752857,
+   "comp_post_pct": 0.97700102470682,
+   "comp_post_rank": 404,
+   "comp_pre": 3.8688307656408627,
+   "comp_pre_pct": 0.9993737902766708,
+   "comp_pre_rank": 11,
+   "cov_all": 8.14993732797755,
+   "cov_post": 3.0531593396600525,
+   "cov_post_pct": 0.997609017420016,
+   "cov_post_rank": 42,
+   "cov_pre": 4.009276420067957,
+   "cov_pre_pct": 0.9996584310600023,
+   "cov_pre_rank": 6,
+   "gene_id": "ENSG00000115361.7",
+   "median_tpm": 29.064999999999998,
+   "nocov_all": 9.906191173277266,
+   "nocov_post": 3.4096133811482874,
+   "nocov_post_pct": 0.9956165319366959,
+   "nocov_post_rank": 77,
+   "nocov_pre": 4.0268231054228245,
+   "nocov_pre_pct": 0.9996015029033359,
+   "nocov_pre_rank": 7
+  },
+  "LINC00954": {
+   "comp_all": 6.7947998223696615,
+   "comp_post": 2.242976860271297,
+   "comp_post_pct": 0.9806444267334624,
+   "comp_post_rank": 340,
+   "comp_pre": 4.500671077906905,
+   "comp_pre_pct": 0.9998292155300011,
+   "comp_pre_rank": 3,
+   "cov_all": 7.897927670168759,
+   "cov_post": 3.3443052996526643,
+   "cov_post_pct": 0.9989183650233405,
+   "cov_post_rank": 19,
+   "cov_pre": 3.935124705259986,
+   "cov_pre_pct": 0.9994876465900034,
+   "cov_pre_rank": 9,
+   "gene_id": "ENSG00000228784.7",
+   "median_tpm": 1.8679999999999999,
+   "nocov_all": 9.967887634959654,
+   "nocov_post": 4.066718554655675,
+   "nocov_post_pct": 0.9996015029033359,
+   "nocov_post_rank": 7,
+   "nocov_pre": 3.8935057609597385,
+   "nocov_pre_pct": 0.9994307184333371,
+   "nocov_pre_rank": 10
+  },
+  "LMO3": {
+   "comp_all": 8.746595867323046,
+   "comp_post": 3.8088442756741183,
+   "comp_post_pct": 0.9990891494933394,
+   "comp_post_rank": 16,
+   "comp_pre": 5.969725980499434,
+   "comp_pre_pct": 0.9999430718433338,
+   "comp_pre_rank": 1,
+   "cov_all": 7.770487646678345,
+   "cov_post": 3.0429502040263707,
+   "cov_post_pct": 0.9974951611066833,
+   "cov_post_rank": 44,
+   "cov_pre": 5.143101271425545,
+   "cov_pre_pct": 0.9999430718433338,
+   "cov_pre_rank": 1,
+   "gene_id": "ENSG00000048540.14",
+   "median_tpm": 2.185,
+   "nocov_all": 8.681359180509967,
+   "nocov_post": 3.466036854386919,
+   "nocov_post_pct": 0.9964704542866902,
+   "nocov_post_rank": 62,
+   "nocov_pre": 4.849286611495619,
+   "nocov_pre_pct": 0.9999430718433338,
+   "nocov_pre_rank": 1
+  },
+  "PLAG1": {
+   "comp_all": 6.441034290660366,
+   "comp_post": 1.7801616205907553,
+   "comp_post_pct": 0.9565638164636229,
+   "comp_post_rank": 763,
+   "comp_pre": 4.853375277860504,
+   "comp_pre_pct": 0.9998861436866674,
+   "comp_pre_rank": 2,
+   "cov_all": 8.767070630721646,
+   "cov_post": 2.8285706505013577,
+   "cov_post_pct": 0.995445747466697,
+   "cov_post_rank": 80,
+   "cov_pre": 4.3673448315227645,
+   "cov_pre_pct": 0.9997722873733349,
+   "cov_pre_rank": 4,
+   "gene_id": "ENSG00000181690.7",
+   "median_tpm": 4.7780000000000005,
+   "nocov_all": 11.36447972971566,
+   "nocov_post": 3.5256141437991744,
+   "nocov_post_pct": 0.9970966640100194,
+   "nocov_post_rank": 51,
+   "nocov_pre": 4.5196284398855475,
+   "nocov_pre_pct": 0.9997722873733349,
+   "nocov_pre_rank": 4
+  }
+ },
+ "named_genes": [
+  "LMO3",
+  "PLAG1",
+  "ACADL",
+  "LINC00954"
+ ],
+ "named_rule": "top 15 by age t in donors 20-49 under all of ['cov', 'nocov', 'comp']; ordered by age t (cov, 20-49)",
+ "selection": {
+  "comp": {
+   "genomewide_p": 1.7010555606050687e-169,
+   "genomewide_rho": 0.2071227139206633,
+   "post_to_pre_background": 0.5409313446430605,
+   "post_to_pre_top15": [
+    {
+     "gene_id": "ENSG00000111319.12",
+     "symbol": "SCNN1A",
+     "t_sel": 4.557124308947927,
+     "t_test": 0.4217641408679596
+    },
+    {
+     "gene_id": "ENSG00000172260.14",
+     "symbol": "NEGR1",
+     "t_sel": 4.500823398252575,
+     "t_test": 1.013735123530034
+    },
+    {
+     "gene_id": "ENSG00000106025.8",
+     "symbol": "TSPAN12",
+     "t_sel": 4.405573918820905,
+     "t_test": 0.6902160233031898
+    },
+    {
+     "gene_id": "ENSG00000155011.8",
+     "symbol": "DKK2",
+     "t_sel": 4.247085085249235,
+     "t_test": 1.603911644964736
+    },
+    {
+     "gene_id": "ENSG00000122420.9",
+     "symbol": "PTGFR",
+     "t_sel": 4.04718489404889,
+     "t_test": 0.6962564139631323
+    },
+    {
+     "gene_id": "ENSG00000135333.13",
+     "symbol": "EPHA7",
+     "t_sel": 4.0288384973972295,
+     "t_test": 2.0718858348936937
+    },
+    {
+     "gene_id": "ENSG00000163347.5",
+     "symbol": "CLDN1",
+     "t_sel": 3.960773816909856,
+     "t_test": 1.5150212018387972
+    },
+    {
+     "gene_id": "ENSG00000100505.13",
+     "symbol": "TRIM9",
+     "t_sel": 3.9340239883419907,
+     "t_test": 0.4462185399084234
+    },
+    {
+     "gene_id": "ENSG00000153993.13",
+     "symbol": "SEMA3D",
+     "t_sel": 3.917594868971276,
+     "t_test": 2.780949027857251
+    },
+    {
+     "gene_id": "ENSG00000124749.16",
+     "symbol": "COL21A1",
+     "t_sel": 3.9158445491873333,
+     "t_test": 1.0791324189033487
+    },
+    {
+     "gene_id": "ENSG00000167614.13",
+     "symbol": "TTYH1",
+     "t_sel": 3.839845229961266,
+     "t_test": 0.6992523425325378
+    },
+    {
+     "gene_id": "ENSG00000144891.17",
+     "symbol": "AGTR1",
+     "t_sel": 3.839019413476817,
+     "t_test": 2.16864057439392
+    },
+    {
+     "gene_id": "ENSG00000122756.14",
+     "symbol": "CNTFR",
+     "t_sel": 3.8332820958554206,
+     "t_test": 0.9296468938832637
+    },
+    {
+     "gene_id": "ENSG00000047365.11",
+     "symbol": "ARAP2",
+     "t_sel": 3.8241423868581625,
+     "t_test": 0.14137764097323074
+    },
+    {
+     "gene_id": "ENSG00000171757.15",
+     "symbol": "LRRC34",
+     "t_sel": 3.8171449482485413,
+     "t_test": -0.03332303788750276
+    }
+   ],
+   "post_to_pre_top15_p": 0.0013639587020648708,
+   "post_to_pre_top15_perm_null_mean": 7.8321,
+   "post_to_pre_top15_perm_p": 0.023797620237976203,
+   "post_to_pre_top15_pos": 14,
+   "post_to_pre_top200_p": 4.4750750590018684e-11,
+   "post_to_pre_top200_perm_null_mean": 105.9352,
+   "post_to_pre_top200_perm_p": 0.0537946205379462,
+   "post_to_pre_top200_pos": 153,
+   "post_to_pre_top50_p": 0.00012468541028334444,
+   "post_to_pre_top50_perm_null_mean": 26.3016,
+   "post_to_pre_top50_perm_p": 0.0542945705429457,
+   "post_to_pre_top50_pos": 40,
+   "pre_to_post_background": 0.4251394739838324,
+   "pre_to_post_top15": [
+    {
+     "gene_id": "ENSG00000048540.14",
+     "symbol": "LMO3",
+     "t_sel": 5.969725980499434,
+     "t_test": 3.8088442756741183
+    },
+    {
+     "gene_id": "ENSG00000181690.7",
+     "symbol": "PLAG1",
+     "t_sel": 4.853375277860504,
+     "t_test": 1.7801616205907553
+    },
+    {
+     "gene_id": "ENSG00000228784.7",
+     "symbol": "LINC00954",
+     "t_sel": 4.500671077906905,
+     "t_test": 2.242976860271297
+    },
+    {
+     "gene_id": "ENSG00000055732.12",
+     "symbol": "MCOLN3",
+     "t_sel": 4.245875644980621,
+     "t_test": 1.339494925096838
+    },
+    {
+     "gene_id": "ENSG00000237807.3",
+     "symbol": "RP11-400K9.4",
+     "t_sel": 4.088834700984096,
+     "t_test": 0.49975316782689694
+    },
+    {
+     "gene_id": "ENSG00000217648.1",
+     "symbol": "RP1-95L4.4",
+     "t_sel": 4.083618273139234,
+     "t_test": 1.0129806323570576
+    },
+    {
+     "gene_id": "ENSG00000066629.16",
+     "symbol": "EML1",
+     "t_sel": 4.0716459720495966,
+     "t_test": 1.9933093167558165
+    },
+    {
+     "gene_id": "ENSG00000155008.13",
+     "symbol": "APOOL",
+     "t_sel": 3.9955703922904453,
+     "t_test": 1.365812313209167
+    },
+    {
+     "gene_id": "ENSG00000128573.24",
+     "symbol": "FOXP2",
+     "t_sel": 3.9662894650632876,
+     "t_test": 0.8819945075592001
+    },
+    {
+     "gene_id": "ENSG00000118961.14",
+     "symbol": "LDAH",
+     "t_sel": 3.8820699949068747,
+     "t_test": 1.5777648948637797
+    },
+    {
+     "gene_id": "ENSG00000115361.7",
+     "symbol": "ACADL",
+     "t_sel": 3.8688307656408627,
+     "t_test": 2.1447356101752857
+    },
+    {
+     "gene_id": "ENSG00000197296.5",
+     "symbol": "FITM2",
+     "t_sel": 3.7901621201969773,
+     "t_test": 0.3962567479258064
+    },
+    {
+     "gene_id": "ENSG00000137642.12",
+     "symbol": "SORL1",
+     "t_sel": 3.724268898904971,
+     "t_test": 1.6690736550930076
+    },
+    {
+     "gene_id": "ENSG00000196109.6",
+     "symbol": "ZNF676",
+     "t_sel": 3.7237818566635768,
+     "t_test": 2.3680710834645162
+    },
+    {
+     "gene_id": "ENSG00000198848.12",
+     "symbol": "CES1",
+     "t_sel": 3.6938669103465274,
+     "t_test": -1.3564182109635432
+    }
+   ],
+   "pre_to_post_top15_p": 5.701575733594786e-05,
+   "pre_to_post_top15_perm_null_mean": 7.2723,
+   "pre_to_post_top15_perm_p": 0.014998500149985002,
+   "pre_to_post_top15_pos": 14,
+   "pre_to_post_top200_p": 6.482885560400116e-19,
+   "pre_to_post_top200_perm_null_mean": 92.2955,
+   "pre_to_post_top200_perm_p": 0.022397760223977603,
+   "pre_to_post_top200_pos": 147,
+   "pre_to_post_top50_p": 1.196087455218742e-08,
+   "pre_to_post_top50_perm_null_mean": 23.7163,
+   "pre_to_post_top50_perm_p": 0.020097990200979902,
+   "pre_to_post_top50_pos": 41
+  },
+  "cov": {
+   "genomewide_p": 0.00023654002790546747,
+   "genomewide_rho": -0.027735420805393686,
+   "post_to_pre_background": 0.3446999886143687,
+   "post_to_pre_top15": [
+    {
+     "gene_id": "ENSG00000171757.15",
+     "symbol": "LRRC34",
+     "t_sel": 4.42505940369229,
+     "t_test": -0.2327229835785953
+    },
+    {
+     "gene_id": "ENSG00000206878.1",
+     "symbol": "SNORA51",
+     "t_sel": 4.046133265548965,
+     "t_test": -0.024191221654113405
+    },
+    {
+     "gene_id": "ENSG00000154655.15",
+     "symbol": "L3MBTL4",
+     "t_sel": 3.8786878693859843,
+     "t_test": 0.609832186399676
+    },
+    {
+     "gene_id": "ENSG00000134042.12",
+     "symbol": "MRO",
+     "t_sel": 3.8744840002093572,
+     "t_test": -1.000876855647874
+    },
+    {
+     "gene_id": "ENSG00000135333.13",
+     "symbol": "EPHA7",
+     "t_sel": 3.8650493764382383,
+     "t_test": 1.0288247801754118
+    },
+    {
+     "gene_id": "ENSG00000278192.1",
+     "symbol": "RP5-1056H1.2",
+     "t_sel": 3.8066079141344855,
+     "t_test": 0.3186900772349565
+    },
+    {
+     "gene_id": "ENSG00000101311.15",
+     "symbol": "FERMT1",
+     "t_sel": 3.7750743081749776,
+     "t_test": 0.8717698334668207
+    },
+    {
+     "gene_id": "ENSG00000169885.9",
+     "symbol": "CALML6",
+     "t_sel": 3.727917631513356,
+     "t_test": -0.30214504549313576
+    },
+    {
+     "gene_id": "ENSG00000143502.14",
+     "symbol": "SUSD4",
+     "t_sel": 3.7198293800406477,
+     "t_test": -2.182691823276939
+    },
+    {
+     "gene_id": "ENSG00000100505.13",
+     "symbol": "TRIM9",
+     "t_sel": 3.700759234323888,
+     "t_test": 1.0133804367667518
+    },
+    {
+     "gene_id": "ENSG00000073067.13",
+     "symbol": "CYP2W1",
+     "t_sel": 3.699374298943865,
+     "t_test": -0.20526447752914367
+    },
+    {
+     "gene_id": "ENSG00000187554.11",
+     "symbol": "TLR5",
+     "t_sel": 3.6756839705618707,
+     "t_test": -1.1159955393783465
+    },
+    {
+     "gene_id": "ENSG00000205363.5",
+     "symbol": "C15orf59",
+     "t_sel": 3.56285568727536,
+     "t_test": -0.8642357733231507
+    },
+    {
+     "gene_id": "ENSG00000271614.1",
+     "symbol": "ATP2B1-AS1",
+     "t_sel": 3.5390640809215963,
+     "t_test": -1.0678723987397458
+    },
+    {
+     "gene_id": "ENSG00000156968.8",
+     "symbol": "MPV17L",
+     "t_sel": 3.454160955803559,
+     "t_test": 0.7556989039419334
+    }
+   ],
+   "post_to_pre_top15_p": 0.41842927737022695,
+   "post_to_pre_top15_perm_null_mean": 5.8626,
+   "post_to_pre_top15_perm_p": 0.5153484651534846,
+   "post_to_pre_top15_pos": 6,
+   "post_to_pre_top200_p": 0.34925593145523554,
+   "post_to_pre_top200_perm_null_mean": 75.2033,
+   "post_to_pre_top200_perm_p": 0.5108489151084892,
+   "post_to_pre_top200_pos": 72,
+   "post_to_pre_top50_p": 0.24765121036523013,
+   "post_to_pre_top50_perm_null_mean": 19.2035,
+   "post_to_pre_top50_perm_p": 0.45335466453354667,
+   "post_to_pre_top50_pos": 20,
+   "pre_to_post_background": 0.4876465900034157,
+   "pre_to_post_top15": [
+    {
+     "gene_id": "ENSG00000048540.14",
+     "symbol": "LMO3",
+     "t_sel": 5.143101271425545,
+     "t_test": 3.0429502040263707
+    },
+    {
+     "gene_id": "ENSG00000172667.10",
+     "symbol": "ZMAT3",
+     "t_sel": 4.9771865435921425,
+     "t_test": -0.10176467931345616
+    },
+    {
+     "gene_id": "ENSG00000154153.13",
+     "symbol": "FAM134B",
+     "t_sel": 4.6201372989420895,
+     "t_test": 0.1851279755317444
+    },
+    {
+     "gene_id": "ENSG00000181690.7",
+     "symbol": "PLAG1",
+     "t_sel": 4.3673448315227645,
+     "t_test": 2.8285706505013577
+    },
+    {
+     "gene_id": "ENSG00000160808.9",
+     "symbol": "MYL3",
+     "t_sel": 4.277095240052684,
+     "t_test": 2.7245823031281926
+    },
+    {
+     "gene_id": "ENSG00000115361.7",
+     "symbol": "ACADL",
+     "t_sel": 4.009276420067957,
+     "t_test": 3.0531593396600525
+    },
+    {
+     "gene_id": "ENSG00000253159.2",
+     "symbol": "PCDHGA12",
+     "t_sel": 3.999804004842274,
+     "t_test": -0.036577244183918306
+    },
+    {
+     "gene_id": "ENSG00000158813.17",
+     "symbol": "EDA",
+     "t_sel": 3.951464357034619,
+     "t_test": 1.331828439116883
+    },
+    {
+     "gene_id": "ENSG00000228784.7",
+     "symbol": "LINC00954",
+     "t_sel": 3.935124705259986,
+     "t_test": 3.3443052996526643
+    },
+    {
+     "gene_id": "ENSG00000169218.13",
+     "symbol": "RSPO1",
+     "t_sel": 3.794189292032167,
+     "t_test": 0.29978200544301226
+    },
+    {
+     "gene_id": "ENSG00000218336.8",
+     "symbol": "TENM3",
+     "t_sel": 3.788613104502938,
+     "t_test": 2.3261100917328004
+    },
+    {
+     "gene_id": "ENSG00000163071.10",
+     "symbol": "SPATA18",
+     "t_sel": 3.695588638101239,
+     "t_test": 0.9485009739901136
+    },
+    {
+     "gene_id": "ENSG00000257681.1",
+     "symbol": "RP11-341G23.4",
+     "t_sel": 3.596054020528663,
+     "t_test": 1.1373853173143171
+    },
+    {
+     "gene_id": "ENSG00000128573.24",
+     "symbol": "FOXP2",
+     "t_sel": 3.5653553133010374,
+     "t_test": 1.59779652471722
+    },
+    {
+     "gene_id": "ENSG00000174307.6",
+     "symbol": "PHLDA3",
+     "t_sel": 3.5523347154204985,
+     "t_test": -0.5684301522822207
+    }
+   ],
+   "pre_to_post_top15_p": 0.013847736775378067,
+   "pre_to_post_top15_perm_null_mean": 7.8364,
+   "pre_to_post_top15_perm_p": 0.13558644135586442,
+   "pre_to_post_top15_pos": 12,
+   "pre_to_post_top200_p": 0.0014804423281085692,
+   "pre_to_post_top200_perm_null_mean": 100.0975,
+   "pre_to_post_top200_perm_p": 0.28847115288471153,
+   "pre_to_post_top200_pos": 119,
+   "pre_to_post_top50_p": 5.519899018969598e-06,
+   "pre_to_post_top50_perm_null_mean": 25.6025,
+   "pre_to_post_top50_perm_p": 0.0565943405659434,
+   "pre_to_post_top50_pos": 40
+  },
+  "nocov": {
+   "genomewide_p": 0.2065301593375786,
+   "genomewide_rho": 0.009531130767496688,
+   "post_to_pre_background": 0.33143572811112376,
+   "post_to_pre_top15": [
+    {
+     "gene_id": "ENSG00000206878.1",
+     "symbol": "SNORA51",
+     "t_sel": 4.780670206194308,
+     "t_test": 0.3762464078040401
+    },
+    {
+     "gene_id": "ENSG00000171757.15",
+     "symbol": "LRRC34",
+     "t_sel": 4.468081416682809,
+     "t_test": 0.27850220359167405
+    },
+    {
+     "gene_id": "ENSG00000169885.9",
+     "symbol": "CALML6",
+     "t_sel": 4.318323691563242,
+     "t_test": -0.7542179914402708
+    },
+    {
+     "gene_id": "ENSG00000154655.15",
+     "symbol": "L3MBTL4",
+     "t_sel": 4.263337598310962,
+     "t_test": 0.5796895263737006
+    },
+    {
+     "gene_id": "ENSG00000246695.7",
+     "symbol": "RASSF8-AS1",
+     "t_sel": 4.247104503223963,
+     "t_test": -0.4520392497460361
+    },
+    {
+     "gene_id": "ENSG00000263276.1",
+     "symbol": "RP11-96D1.10",
+     "t_sel": 4.158805988823928,
+     "t_test": -0.33613579834291923
+    },
+    {
+     "gene_id": "ENSG00000228784.7",
+     "symbol": "LINC00954",
+     "t_sel": 4.066718554655675,
+     "t_test": 3.8935057609597385
+    },
+    {
+     "gene_id": "ENSG00000277566.1",
+     "symbol": "RP11-545P7.9",
+     "t_sel": 4.056421623738052,
+     "t_test": 1.075156630424522
+    },
+    {
+     "gene_id": "ENSG00000107147.12",
+     "symbol": "KCNT1",
+     "t_sel": 4.011851120009517,
+     "t_test": 0.4983457679553331
+    },
+    {
+     "gene_id": "ENSG00000278192.1",
+     "symbol": "RP5-1056H1.2",
+     "t_sel": 3.961525799074955,
+     "t_test": 0.9424739172991521
+    },
+    {
+     "gene_id": "ENSG00000214575.9",
+     "symbol": "CPEB1",
+     "t_sel": 3.9369020589048813,
+     "t_test": 1.1156811569864455
+    },
+    {
+     "gene_id": "ENSG00000178201.4",
+     "symbol": "VN1R1",
+     "t_sel": 3.9251491040050435,
+     "t_test": -0.09615171612851699
+    },
+    {
+     "gene_id": "ENSG00000166669.13",
+     "symbol": "ATF7IP2",
+     "t_sel": 3.9211791535123575,
+     "t_test": -0.2548451572660936
+    },
+    {
+     "gene_id": "ENSG00000159588.14",
+     "symbol": "CCDC17",
+     "t_sel": 3.8901143553008013,
+     "t_test": -1.7051793982875618
+    },
+    {
+     "gene_id": "ENSG00000279457.4",
+     "symbol": "RP11-34P13.18",
+     "t_sel": 3.8891065428981846,
+     "t_test": -1.03514642480216
+    }
+   ],
+   "post_to_pre_top15_p": 0.08564328476375124,
+   "post_to_pre_top15_perm_null_mean": 5.4614,
+   "post_to_pre_top15_perm_p": 0.24197580241975802,
+   "post_to_pre_top15_pos": 8,
+   "post_to_pre_top200_p": 0.012066935658900095,
+   "post_to_pre_top200_perm_null_mean": 71.3342,
+   "post_to_pre_top200_perm_p": 0.34206579342065796,
+   "post_to_pre_top200_pos": 82,
+   "post_to_pre_top50_p": 0.0007362255725709352,
+   "post_to_pre_top50_perm_null_mean": 18.0739,
+   "post_to_pre_top50_perm_p": 0.1371862813718628,
+   "post_to_pre_top50_pos": 28,
+   "pre_to_post_background": 0.5833428213594444,
+   "pre_to_post_top15": [
+    {
+     "gene_id": "ENSG00000048540.14",
+     "symbol": "LMO3",
+     "t_sel": 4.849286611495619,
+     "t_test": 3.466036854386919
+    },
+    {
+     "gene_id": "ENSG00000172667.10",
+     "symbol": "ZMAT3",
+     "t_sel": 4.632264475305735,
+     "t_test": 0.9798183101383973
+    },
+    {
+     "gene_id": "ENSG00000154153.13",
+     "symbol": "FAM134B",
+     "t_sel": 4.552798012834046,
+     "t_test": 1.581527035306385
+    },
+    {
+     "gene_id": "ENSG00000181690.7",
+     "symbol": "PLAG1",
+     "t_sel": 4.5196284398855475,
+     "t_test": 3.5256141437991744
+    },
+    {
+     "gene_id": "ENSG00000160808.9",
+     "symbol": "MYL3",
+     "t_sel": 4.302849299017194,
+     "t_test": 2.805284848476395
+    },
+    {
+     "gene_id": "ENSG00000218336.8",
+     "symbol": "TENM3",
+     "t_sel": 4.033295061897289,
+     "t_test": 1.8641212684283819
+    },
+    {
+     "gene_id": "ENSG00000115361.7",
+     "symbol": "ACADL",
+     "t_sel": 4.0268231054228245,
+     "t_test": 3.4096133811482874
+    },
+    {
+     "gene_id": "ENSG00000253159.2",
+     "symbol": "PCDHGA12",
+     "t_sel": 3.933635761067125,
+     "t_test": -1.1342101538776255
+    },
+    {
+     "gene_id": "ENSG00000158813.17",
+     "symbol": "EDA",
+     "t_sel": 3.9332143230576926,
+     "t_test": 1.127088819048318
+    },
+    {
+     "gene_id": "ENSG00000228784.7",
+     "symbol": "LINC00954",
+     "t_sel": 3.8935057609597385,
+     "t_test": 4.066718554655675
+    },
+    {
+     "gene_id": "ENSG00000163071.10",
+     "symbol": "SPATA18",
+     "t_sel": 3.8221120509309023,
+     "t_test": 2.391302061157807
+    },
+    {
+     "gene_id": "ENSG00000111907.20",
+     "symbol": "TPD52L1",
+     "t_sel": 3.766049338515439,
+     "t_test": 2.1132789827483163
+    },
+    {
+     "gene_id": "ENSG00000070193.4",
+     "symbol": "FGF10",
+     "t_sel": 3.6649893775103584,
+     "t_test": 1.3121508436833853
+    },
+    {
+     "gene_id": "ENSG00000169218.13",
+     "symbol": "RSPO1",
+     "t_sel": 3.6116234957495954,
+     "t_test": 0.2692575959412427
+    },
+    {
+     "gene_id": "ENSG00000196109.6",
+     "symbol": "ZNF676",
+     "t_sel": 3.485720453759051,
+     "t_test": 2.794034630299134
+    }
+   ],
+   "pre_to_post_top15_p": 0.0036104237145325084,
+   "pre_to_post_top15_perm_null_mean": 8.3084,
+   "pre_to_post_top15_perm_p": 0.072992700729927,
+   "pre_to_post_top15_pos": 14,
+   "pre_to_post_top200_p": 0.010955999652891799,
+   "pre_to_post_top200_perm_null_mean": 108.854,
+   "pre_to_post_top200_perm_p": 0.3163683631636836,
+   "pre_to_post_top200_pos": 133,
+   "pre_to_post_top50_p": 0.00033550874907182083,
+   "pre_to_post_top50_perm_null_mean": 27.4096,
+   "pre_to_post_top50_perm_p": 0.13438656134386562,
+   "pre_to_post_top50_pos": 41
+  }
+ }
+}

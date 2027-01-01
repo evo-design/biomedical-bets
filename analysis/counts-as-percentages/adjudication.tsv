@@ -1,0 +1,34 @@
+sample	k	nct	idx	result	basis
+flagged	0	NCT00453362	8	false_positive	The two classes are CT-response subgroups (n=4 and n=20) and the values are the share of each subgroup with an FLT-PET response (50 = 2 of 4, 0 = 0 of 20); the categories are not one distribution, so a sum equal to the 50 analysed is a coincidence
+flagged	1	NCT00835380	0	confirmed_internal	Seronegative and seropositive at month 7 are exclusive and exhaustive for the 70 analysed; 2 + 68 = 70, while percentages of one distribution would sum to 100 (2.9 and 97.1)
+flagged	2	NCT01265992	2	false_positive	The classes are two time points (baseline and 6 months), not exclusive categories; the population text says percentages are of the 40 analysed and 15.0 and 25.0 equal 6/40 and 10/40
+flagged	3	NCT02002689	0	confirmed_internal	Response categories CR, PR, SD, PD and NE are exclusive (ORR and CBR rows are 0); with 10 analysed, percentages would be multiples of 10, so PD 8 and NE 2 are impossible as percentages and equal counts summing to 10
+flagged	4	NCT01472081	1	confirmed_external	The record's own objective response rate outcome (85.7, 42.3, 45.0, 40.4, 40.4, 0) equals (CR + PR) divided by the arm's N computed from these values in all six arms; each arm sums to its N
+flagged	5	NCT00666926	19	confirmed_internal	RECIST best-response categories are exclusive and every one of the 16 arms sums to its N; small arms are impossible as percentages (N = 4 with 0/0/1/3/0 would need multiples of 25)
+flagged	6	NCT00106353	9	confirmed_internal	Best-response categories are exclusive and each arm sums to its N; values of 1, 2 and 3 in arms of 3, 4 and 7 participants cannot be whole-number percentages of those N
+flagged	7	NCT00644787	14	confirmed_internal	Title and description call the values the number of participants; effective and ineffective are exclusive; 53 + 1 = 54 and 58 + 0 = 58, the two N
+flagged	8	NCT02989844	3	false_positive	Grade 2-4 and grade 3-4 acute GVHD are nested, not exclusive; 15 and 5 are attainable percentages of 20 (3/20 and 1/20), and other outcomes of the record are percentages of 20, so the sum equal to N is a coincidence
+flagged	9	NCT05446129	1	confirmed_internal	Pathological response categories are exclusive with one participant per arm; 'No response' = 1 would be 100 as a percentage, and the record's radiographic response outcome writes 100 for one of one
+flagged	10	NCT03808883	6	confirmed_internal	The description defines the value as the number of medical providers expressing each theme; confidence and no confidence are exclusive; 6 + 2 = 8, the N
+flagged	11	NCT00822770	1	confirmed_internal	The title calls the value a number of participants; in complete remission and not in complete remission are exclusive and exhaustive; 16 + 16 = 32, the N
+flagged	12	NCT00664534	1	confirmed_internal	Each participant ends on one insulin regimen and the list includes 'Other', so categories are exclusive and exhaustive; sums 130 and 137 equal the two N, while percentages would sum to 100
+unflagged	0	NCT00655499	1	genuine_percent	Non-integer rates in subgroups with their own N (63.1 = 41/65)
+unflagged	1	NCT01271712	3	genuine_percent	Best-response distribution with decimals summing to 100 in both arms
+unflagged	2	NCT04722250	13	genuine_percent	Kaplan-Meier re-intervention rates by time point (0.3 to 1.2)
+unflagged	3	NCT02146378	4	genuine_percent	Transition percentages of 214 (15.0 = 32/214, 0.5 = 1/214)
+unflagged	4	NCT00310388	26	unclear	Integers 13, 12 and 0 with class N of 38, 34 and 34; equal to rounded percentages 5/38 and 4/34 or to counts, and the record text does not decide
+unflagged	5	NCT01017601	2	genuine_percent	Decimals summing to about 100 (3.9 = 1/26)
+unflagged	6	NCT00737048	9	genuine_percent	Decimals summing to about 100 in every arm
+unflagged	7	NCT02918968	3	genuine_percent	Decimal response rates within disease-stage subgroups (83.3 = 20/24)
+unflagged	8	NCT02449239	3	unclear	Integers 28 to 12 over time points with N = 93; each equals a rounded percentage of 93 and could also be a count, and the description (a proportion) does not decide
+unflagged	9	NCT01285076	8	genuine_percent	Each questionnaire item sums to about 100
+unflagged	10	NCT01511809	0	genuine_percent	Decimals (27.5 = 14/51)
+unflagged	11	NCT00442416	1	genuine_percent	All eight integers equal rounded percentages of 38 or 40 (34 = 13/38, 13 = 5/38, 20 = 8/40), which counts would rarely do
+unflagged	12	NCT00872833	1	genuine_percent	Percentages of participant-cycles, not of participants, with their own denominators
+unflagged	13	NCT00567190	3	genuine_percent	Decimal best-response percentages summing to about 100
+unflagged	14	NCT04091217	4	genuine_percent	Decimal adverse-event percentages (95.3 = 41/43)
+unflagged	15	NCT00853957	5	genuine_percent	Decimal cumulative percentages
+unflagged	16	NCT00482703	11	genuine_percent	Values exceed the arm N (55 and 92 with N = 11 and 12) and equal rounded percentages (6/11, 11/12)
+unflagged	17	NCT01671059	6	unclear	Integers 3 and 1 with N = 80; equal to rounded percentages (2/80, 1/80) or to counts
+unflagged	18	NCT00261833	11	genuine_percent	A mean percentage of treatment duration, not a percentage of participants (the unit passed the filter through 'men' in 'treatment')
+unflagged	19	NCT03078478	9	genuine_percent	Yes and no sum to 100

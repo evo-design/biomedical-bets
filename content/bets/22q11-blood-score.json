@@ -1,0 +1,212 @@
+{
+ "slug": "22q11-blood-score",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Psychiatry",
+ "modality": "Diagnostics",
+ "topics": [
+  "Copy number",
+  "Schizophrenia",
+  "Blood transcriptomes"
+ ],
+ "title": "A 22q11.21 gene score in blood may separate 22q11.2 deletion carriers, but inflamed samples give false calls",
+ "short": "22q11.2 deletions in blood RNA",
+ "card": "A blood score of 22q11.21 genes almost perfectly separated carriers of the 22q11.2 deletion, a major schizophrenia risk, in one cohort. Its threshold failed in another; most general-population calls would be false.",
+ "significance": "Blood RNA data that research studies already hold may point to participants who carry the 22q11.2 deletion, the largest single genetic risk factor for schizophrenia, provided the cut-off is set within each cohort, carriers are fairly common, and the blood is not inflamed. Many psychiatric studies measured gene expression in blood without testing DNA, and some of their patients may be unrecognized carriers whose data mix a known genetic cause into studies of illness of unknown cause. A regional score could flag them for DNA testing or for analyses run with and without them. But the score has limits. A cut-off chosen in one cohort found only 4 of 13 carriers in another, and in the general population about nine in ten flags would be wrong.",
+ "summary": "We propose that the average expression of the protein-coding genes in chromosome band 22q11.21, measured in blood transcriptomes that research cohorts already hold, may separate people who carry the 22q11.2 deletion from non-carriers. The separation may be good enough to flag possible unrecognized carriers in psychiatric research cohorts. The threshold has to be set anew in each cohort, inflamed blood also triggers the score, and outside carrier-enriched cohorts most flags would be wrong. The deletion removes one copy of a stretch of chromosome 22, occurs in about 1 in 2,000 to 4,000 births, and can cause heart defects, low calcium, and immune deficiency [1]. It is the largest single genetic risk factor for schizophrenia, and a DNA screen of 1,177 psychiatric patients without a prior diagnosis found it in 6 (0.5%) [2]. On average, carriers' blood shows lower expression of the deleted genes [3][4], and Hou and colleagues saw the same in the blood RNA of individual patients, six with smaller deletions and one with the 22q11.2 deletion [5]. A blood DNA methylation signature already identifies typical deletions in individual samples [6], and blood RNA sequencing of 5,412 people with rare diseases has been combined with structural-variant calls to find candidate diagnoses [7]. No one had tested how such a regional score performs sample by sample across cohorts, what else triggers it, and how often a call is right at realistic prevalence.\n\nWe rebuilt the score in GSE59216, the one public whole-blood cohort with genotyped carriers [3]. On the Illumina HT-12 v4 array it separated 30 carriers from 61 non-carriers with an area under the curve (AUC) of 0.9995, and the best of 383 other chromosome bands reached 0.70 (Fig. 1D). The primary threshold, an average gene z-score below −3 (three standard deviations below the non-carriers), called none of the 30 carriers, because carriers score near −1.5 on that scale (Fig. 1B). Re-scaling the score by the spread of the non-carriers' scores called 29 of 30 carriers and no non-carrier (Fig. 1C), but this working threshold is exploratory. In an independent cohort of purified blood T cells sequenced at another clinic (GSE184790 [8]), the ranking held (AUC 0.962), but the re-scaled threshold called only 4 of 13 carriers. The success criterion for that cohort required 70% of carriers to be called, so it was not met (Fig. 1E).\n\nAcross 41 public blood series (5,319 samples, counting both GSE59216 platforms), the score called 5 of 2,211 non-inflamed non-carriers (healthy controls and people with schizophrenia, bipolar disorder, or major depression) but 34 of 166 children with Kawasaki disease and 22 of 368 people with lupus (Fig. 2A). Most Kawasaki disease and lupus calls depended on processing. Without quantile normalization within the cohort (a step that forces every sample onto the same distribution of values), Kawasaki calls in one series fell from 27 of 89 to none, while carrier calls stayed at 29 of 30 (Fig. 2B). Inflamed scores also fell as the expression signature of neutrophils rose relative to that of lymphocytes (Fig. 2C). Dropping the normalization, however, raised false calls among healthy controls from 4 to 6 of 1,642 (Fig. 2B).\n\nWith 37 of 46 carriers called and false calls at 0.23%, about 8% of calls would be carriers at a prevalence of 1 in 4,000, compared with about 64% at the 0.5% prevalence of undiagnosed carriers among psychiatric patients (Fig. 2D). With the T-cell cohort's sensitivity, these shares fall to 0.8% and 15% when its calls must pass the same global check as the false calls (1 of 13 carriers), or to 2.1% and 30% when neither side applies the check (4 of 13). If the claim holds, the score is a cheap quality-control check for existing psychiatric expression cohorts, in which unrecognized carriers mix a known genetic cause into studies of illness of unknown cause. Each flag would be a hypothesis to confirm by DNA testing where consent allows. Applying the frozen score blind to a whole-blood cohort with DNA-confirmed carrier status would be the clearest test.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-part figure: a schematic of the regional score; histograms of the raw and re-scaled 22q11.21 score in carriers and non-carriers of one blood cohort; the area under the curve of the 22q11.21 score against all other cytobands in four carrier cohorts; and the share of carriers called at two thresholds, with the share required in the T-cell cohort marked.",
+   "caption": "The 22q11.21 score separates known carriers, but its threshold does not carry over between cohorts. (A) The score: carriers have one copy of band 22q11.21, so each band gene is expressed at about half the usual level; each expressed gene is z-scored against the cohort's non-carriers, the z-scores are averaged, and the average is re-scaled by the non-carriers' spread (exploratory). (B) Mean gene z in GSE59216 on HT-12 v4 (30 carriers, magenta; 61 non-carriers, gray); the dashed line is the primary threshold, which called no carrier. (C) The same samples after re-scaling; the dashed line is the exploratory re-scaled threshold (29 of 30 carriers and 0 of 61 non-carriers called). (D) AUC of carriers against non-carriers for the 22q11.21 score (filled, the primary setting: quantile normalization for the arrays and none for the RNA-seq cohorts; open, the other setting) and for every other cytoband with at least 8 expressed genes (box, 5th to 95th percentile; line, range; tick, median). Cohorts: GSE59216 HT-12 v4 (30 carriers, 61 non-carriers) and HT-12 v3 (16, 5), GSE184790 (13, 6), and GSE76922 (5, 9). (E) Carriers called at the re-scaled (magenta) and primary (gray) thresholds, rows as in D; no non-carrier was called in any cohort. The dashed line marks the 70% of carriers required by the success criterion for GSE184790. In GSE184790, 1 of the 4 re-scaled calls also passed the global-expression check used in the scan.",
+   "after": 2
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Four-part figure: the share of blood samples called by diagnosis across 41 public series; calls with and without quantile normalization in carriers, in Kawasaki disease and lupus series, and in healthy controls; correlations of the score with a lymphocyte-minus-neutrophil gene signature; and the share of calls that are carriers against carrier prevalence.",
+   "caption": "False calls in inflamed blood depend on processing, and the base rate confines use to carrier-enriched cohorts. (A) Share of samples called by the re-scaled score in the 41 blood series of the scan, by diagnosis, with quantile normalization as scanned; gray, non-inflamed non-carriers; blue, inflammatory or infectious disease. Most sarcoidosis and tuberculosis calls (18 of 21 and 8 of 13) come from one series (GSE34608). (B) Samples called with (filled) and without (open) quantile normalization among GSE59216 carriers (HT-12 v4), in two Kawasaki disease and two SLE series rebuilt from their GEO series matrices, and among healthy controls of the 41 blood series, whose false calls rose from 4 to 6 of 1,642 without it. (C) Spearman correlation between the 22q11.21 score and a lymphocyte-minus-neutrophil gene signature within each series and diagnosis with at least 10 samples: healthy controls of the 38 blood series in which the signature could be formed (bar, median), carriers on the two GSE59216 platforms, and two Kawasaki disease and four SLE series. (D) Share of calls that are carriers (positive predictive value) against carrier prevalence, for the GSE59216 sensitivity (37 of 46) and the T-cell sensitivity (1 of 13; calls that also pass the global check, as the false calls do), with the false-call rate of non-inflamed non-carriers in blood (5 of 2,211); bands span the Wilson 95% interval of that rate only. Dashed lines: 1 in 4,000 and 0.5% (undiagnosed carriers among psychiatric patients)."
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "In the one public whole-blood cohort with genotyped carriers, the score separated carriers almost perfectly, and no other cytoband came close.",
+   "body": "GSE59216 holds blood expression from people with array-confirmed 22q11.2 deletions, their relatives, and controls on two Illumina platforms [3]. On HT-12 v4 (30 carriers, 61 non-carriers; 34 expressed 22q11.21 genes) the AUC was 0.9995 with or without quantile normalization, and the best of 383 other cytobands reached 0.70 (Fig. 1D). The primary threshold called 0 of 30 carriers (median mean z −1.53), and the re-scaled threshold called 29 of 30 with no false call among 61 non-carriers, again with or without quantile normalization. On HT-12 v3 (16 carriers, 5 non-carriers; 28 genes) the AUC was 0.875 (0.900 without quantile normalization) and 8 of 16 carriers were called, but 5 of 349 other bands separated the groups at least as well, so that batch says little about where the signal comes from.",
+   "limitations": "This is one cohort from one clinic, the working threshold is exploratory and was derived from the same samples, and the non-carriers include relatives of carriers. The HT-12 v3 batch has only five non-carriers.",
+   "data": "GEO GSE59216 (authors' normalized supplementary files for HT-12 v4 and v3; sample labels from the series matrices); HGNC gene set with cytoband locations (release of December 18, 2026)",
+   "method": "Highest-mean probe per gene and quantile normalization; expressed genes have a non-carrier mean above the median of all genes; per-gene z against non-carriers (SD floor 0.1, each non-carrier left out in turn); score = mean z over expressed protein-coding 22q11.21 genes. The exploratory re-scaled score re-standardizes that mean by the non-carriers' scores, and a call is a value below −3 in a sample whose median z over the expressed genes is above −0.5. AUC is the probability that a carrier scores below a non-carrier."
+  },
+  {
+   "heading": "In an independent T-cell cohort the ranking held, but the threshold called only 4 of 13 carriers and failed the cohort's sensitivity criterion.",
+   "body": "GSE184790 holds RNA sequencing of purified peripheral blood T cells from 13 children with 22q11.2 deletion syndrome and 6 controls aged 5 to 8 years [8], from a different clinic and on a different technology from GSE59216. The success criterion was an AUC of at least 0.90, at least 70% of carriers called at the re-scaled threshold, and at most 5% false calls. The AUC was 0.962 and none of 506 other bands reached it (best 0.71), but 4 of 13 carriers were called (1 of 13 after the global check) and 0 of 6 controls, so the criterion was not met on sensitivity. The primary mean-z threshold called 3 of 13. With quantile normalization the AUC rose to 1.0 but no carrier was called, because six controls set the scale. In lymphoblastoid cell lines (GSE76922 [9]; 5 carriers, 9 non-carriers) the AUC was 1.0 and 3 of 5 carriers were called.",
+   "limitations": "Neither cohort is whole blood, and both are small. A threshold needs enough controls from the same cohort to set its scale, so no fixed cut-off can be carried between cohorts. In the lymphoblastoid lines another band also reached an AUC of 1.0.",
+   "data": "GEO GSE184790 (FPKM table, peripheral blood T cells); GSE76922 (per-sample Cufflinks FPKM, lymphoblastoid cell lines; genotypes from the GEO sample records)",
+   "method": "log2(FPKM + 1), one row per gene symbol (highest mean), then the same score without quantile normalization (the primary setting) and with it. Other bands: every cytoband outside 22q with at least 8 expressed genes."
+  },
+  {
+   "heading": "Inflamed blood gives false calls, most of which depend on quantile normalization and track neutrophil-rich, lymphocyte-poor blood.",
+   "body": "Across the 41 blood series of the scan, the score called 34 of 166 children with Kawasaki disease, 22 of 368 people with SLE, 8 of 121 people with bacterial infection, and 6 of 113 with viral infection (Fig. 2A). Without quantile normalization, Kawasaki calls fell from 27 of 89 to 0 in GSE68004 and from 7 of 77 to 0 in GSE73461, and SLE calls fell from 12 of 62 to 3 in GSE49454 and from 10 of 158 to 7 in GSE65391, while carrier calls stayed at 29 of 30 (Fig. 2B). Across six processing variants of GSE68004, between 0 and 51 of 89 Kawasaki samples were called. Within inflamed series the score fell as a lymphocyte-minus-neutrophil gene signature fell (Spearman ρ 0.52 and 0.64 in Kawasaki disease and 0.51 to 0.59 in three of four SLE series, against a median of 0.14 across 38 healthy-control groups; Fig. 2C). Carrier scores followed the signature more weakly (ρ 0.33 on HT-12 v4, not significant in 30 carriers, and higher on HT-12 v3), so blood composition may move the score in carriers too. Of the 21 sarcoidosis and 13 tuberculosis calls, 18 and 8 came from one series (GSE34608), in which every patient and none of 18 controls was called. Five other sarcoidosis series and two other tuberculosis series gave 3 of 199 and 5 of 127 calls.",
+   "limitations": "The signature is a gene-expression proxy because blood counts were not available. No normalization is clearly right either. Without quantile normalization, false calls among healthy controls rose from 4 to 6 of 1,642 (Fig. 2B). The GSE34608 pattern looks like a series-level artifact, but its deposited annotation does not show how patient and control arrays were processed.",
+   "data": "GEO GSE68004 and GSE73461 (Kawasaki disease), GSE49454, GSE65391, GSE22098, and GSE8650 (SLE), GSE34608 and five other sarcoidosis or tuberculosis series, and the other blood series of the scan",
+   "method": "Arrays of the scan use the highest-mean probe per gene, or the probe with the largest interquartile range in the three series deposited centered on each probe's median (GSE21521, GSE42834, and GSE83456). The four Kawasaki disease and SLE series were rebuilt from their GEO series matrices with two log transforms (where values were not on a log scale) and three normalizations (none, quantile, and median-centering of each sample) and scored against their own controls. Signature: mean z of ten lymphocyte genes minus mean z of eight neutrophil genes, over those that pass the expressed-gene filter; in GSE42834 and GSE83456 no neutrophil gene passed it, so these two series give no signature correlation."
+  },
+  {
+   "heading": "At general-population prevalence about nine in ten calls would be false, and even in psychiatric cohorts more than a third would be.",
+   "body": "Among non-inflamed non-carriers in the blood series (1,642 healthy controls and 149, 259, and 161 people with schizophrenia, bipolar disorder, and major depression), the re-scaled score made 5 false calls in 2,211 (0.23%; Wilson 95% interval 0.10% to 0.53%). With the GSE59216 sensitivity of 37 of 46, the share of calls that are carriers is 8.2% at a prevalence of 1 in 4,000 (3.7% to 17% across the false-call interval) and 64% (43% to 81%) at the 0.5% prevalence of undiagnosed carriers among psychiatric patients [2] (Fig. 2D). With that sensitivity, calls become more likely right than wrong above a prevalence of about 0.28%. With the independent-cohort sensitivity, counting only T-cell calls that pass the same global check as the false calls (1 of 13), the values fall to 0.8% and 15%. With the check applied on neither side (4 of 13 carriers against 8 of 2,211 non-carriers), they are 2.1% and 30%. The psychiatric groups of the scan gave 1 call among 569 patients, about what the false-call rate alone would produce.",
+   "limitations": "The calculation assumes that the GSE59216 sensitivity carries over to other cohorts, which the T-cell cohort did not support, and it leaves out uncertainty in sensitivity. The 0.5% figure comes from one DNA screen [2]. The non-carriers include those of GSE59216, in which the re-scaled threshold was set; none of them was called. The full scan also counted 176 lung and muscle control samples; with them the false-call rate is 5 of 2,387 and the values are 8.8% and 66%.",
+   "data": "Aggregate counts from the 41 blood series of the scan (5,319 samples, including both GSE59216 platforms; the full scan had 6,093 samples in 47 series, including 774 lung or muscle samples); GSE59216 and GSE184790 for sensitivity",
+   "method": "Share of calls that are carriers (positive predictive value) = s·p / (s·p + f·(1 − p)) for sensitivity s, false-call rate f, and prevalence p; the interval uses the two ends of the Wilson 95% interval of f."
+  }
+ ],
+
+ "against": [
+  {
+   "heading": "Every carrier tested so far had a clinical diagnosis, while the score is meant to find carriers who were missed.",
+   "body": "Carriers in both cohorts had a diagnosed syndrome, most with the typical 3 Mb deletion [3]. Carriers missed in clinics may have milder disease, including milder immune deficiency, and smaller nested deletions remove fewer of the averaged genes. In the scan, 569 patients with schizophrenia, bipolar disorder, or major depression gave one call, about what the false-call rate alone would produce, and no flag has been confirmed by DNA testing. The screening use therefore assumes that results in known carriers extend to unknown ones, which has not been tested."
+  },
+  {
+   "heading": "The cut-off that called 29 of 30 carriers is exploratory, derived in the same cohort it was tested on, and it did not carry over.",
+   "body": "The primary threshold called no carriers, and the exploratory re-scaled threshold's 29 of 30 was measured on the same cohort used to derive it. In the only independent cohort it called 4 of 13, and with quantile normalization none, because six controls set the scale. Because the score ranks well but has no portable cut-off, nobody could tell how many carriers it was missing in a new psychiatric cohort, where carriers are expected at about 0.5% and none are known."
+  },
+  {
+   "heading": "Fewer lymphocytes in carriers' blood may account for part of the separation, since blood composition moves the score.",
+   "body": "The deletion's immune deficiency often comes with low T-cell counts, and neutrophil-rich, lymphocyte-poor blood lowers the score, as the inflamed series show. Carrier scores tended to track the same gene signature (ρ 0.33 on HT-12 v4), and a whole-blood study of carriers found that cell proportions strongly shape expression [4]. Specificity for the region compared with 383 other bands, and the purified T-cell result, argue that gene dosage drives most of the signal. But composition may widen the gap in diagnosed carriers and narrow it in milder, undiagnosed ones."
+  },
+  {
+   "heading": "Even if the score works, direct DNA tests would make it redundant in many cohorts and hard to confirm in the rest.",
+   "body": "Where a cohort also holds genotype arrays, as some psychiatric expression cohorts do, the deletion can be called from DNA directly, and a blood DNA methylation signature already identifies typical deletions sample by sample [6]. Where no DNA data exist, donors often cannot be recontacted, so flags stay unconfirmed. This does not challenge the separation itself, but it limits the score to a quality-control check in a minority of cohorts."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Apply the frozen score to a new cohort",
+    "plan": "Freeze the gene set, the processing, and the re-scaling rule from GSE59216, then apply them blind to genotype in an existing whole-blood transcriptome cohort of psychiatric patients and controls that also has copy-number calls from genotype arrays, re-scaling against that cohort's own non-carriers. Measure the AUC, the share of carriers called, and the false calls among non-inflamed non-carriers.",
+    "outcomes": "An AUC of at least 0.95, with 70% or more of carriers called and false calls at or below 0.2%, would show that the score carries over to whole blood. Good ranking with low sensitivity, as in the T-cell cohort, would point to a better rule for setting the threshold within each cohort; an AUC below 0.85 would confine the score to the cohort it was built in."
+   },
+   {
+    "title": "Confirm flags by DNA testing",
+    "plan": "In a psychiatric whole-blood expression cohort whose participants consented to DNA testing but were never tested for the deletion, apply the frozen score, then test every flagged participant and a random sample of unflagged ones with a standard copy-number assay, keeping the laboratory blind to the score. Record blood counts or markers of inflammation at sampling for each flag.",
+    "outcomes": "If most flags in non-inflamed samples confirm, near the 64% expected at a prevalence of 0.5%, the score would be usable as a quality-control check. Many false flags in samples rich in neutrophils would call for a score adjusted for blood composition, and no confirmed carriers among the flags would mean the cohort results do not carry over to new cohorts."
+   },
+   {
+    "title": "Check whether carriers change published results",
+    "plan": "Across several psychiatric blood-expression cohorts on arrays and RNA sequencing, apply the score with each cohort's own re-scaling, confirm flags by DNA where consent allows, and rerun each cohort's main case-control analysis with and without confirmed carriers. Measure alongside how quantile normalization and measured neutrophil and lymphocyte counts change the false calls.",
+    "outcomes": "If removing confirmed carriers shifts case-control results, the score would become a standard check for such cohorts. Carriers present but without effect on the results would make it an optional check, and carriers rarer than the 0.5% expected, or flags that mostly track inflammation, would limit its use to carrier-enriched research cohorts."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Can the score be made blind to blood composition?",
+   "a": "An exploratory variant that subtracts each sample's median over all other cytobands kept 37 of 46 carriers and cut Kawasaki calls from 34 to 16 of 166 and SLE calls from 22 to 11 of 368. Adjusting for neutrophil and lymphocyte signatures, or comparing each band gene with genes elsewhere in the genome that usually move with it, are other options. Any such variant must be tested on a cohort it was not tuned on."
+  },
+  {
+   "q": "Which deletions would the score miss?",
+   "a": "The score averages the genes of band 22q11.21, so it is built for the common deletion; in GSE59216, 39 of 46 carriers had the typical 3 Mb deletion [3]. Smaller nested or distal deletions remove fewer of the averaged genes and should score closer to zero, so sensitivity by deletion type needs a cohort with mapped breakpoints."
+  },
+  {
+   "q": "How should a flag be used?",
+   "a": "As a quality-control step inside a research analysis: repeat the analysis without flagged samples and, where participants consented to further DNA analysis or recontact, confirm with a chromosomal microarray or a targeted copy-number test. A flag is a prediction, and most public cohorts cannot recontact donors, so no individual result should be returned or inferred from public data. This page reports aggregate counts only."
+  }
+ ],
+ "prior_art": "Inferring copy-number changes from blood expression is an established approach. Hou and colleagues found a lower average z-score of the deleted genes in each of six patients with smaller pathogenic deletions and reported a 22q11.2 carrier in whom 24 of 34 protein-coding genes in the region had z ≤ −3 [5]. A study of 5,412 people with rare diseases integrated blood expression outliers with structural-variant calls [7]. Lower expression of locus genes in carriers' blood was reported at group level in GSE59216 [3] and in a larger cohort, where 24 locus genes stayed lower after adjustment for cell proportions [4]. A blood microRNA profile, including lower miR-185 from the deleted region, also differs between carriers and controls [10]. A blood DNA methylation episignature already identifies typical 22q11.2 deletions in individual samples [6]. We add a sample-by-sample test of a regional expression score in four carrier cohorts (two technologies, three sample types), its false-call profile across 41 public blood series, how that profile depends on normalization, and the base-rate argument that confines its use to carrier-enriched research cohorts.",
+ "data": [
+  {
+   "name": "22q11.2 deletion carriers in blood (GEO GSE59216)",
+   "detail": "Authors' normalized Illumina HT-12 v4 and v3 files: 30 and 16 carriers, 61 and 5 non-carriers.",
+   "links": [
+    {
+     "label": "GSE59216",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE59216"
+    }
+   ]
+  },
+  {
+   "name": "Independent carrier cohorts (GEO GSE184790, GSE76922)",
+   "detail": "RNA-seq of peripheral blood T cells (13 carriers, 6 controls) and of lymphoblastoid cell lines (5 carriers, 9 non-carriers).",
+   "links": [
+    {
+     "label": "GSE184790",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE184790"
+    },
+    {
+     "label": "GSE76922",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76922"
+    }
+   ]
+  },
+  {
+   "name": "Public blood transcriptome series (GEO)",
+   "detail": "41 blood or blood-cell series (5,319 samples) from studies of autoimmune, inflammatory, infectious, pulmonary, and psychiatric disease with their controls, counting both GSE59216 platforms, including GSE68004, GSE73461, GSE49454, GSE65391, GSE34608, GSE38484, GSE27383, GSE124326, GSE23848, GSE19738, and GSE98793; six lung or muscle tissue series from the full scan are reported separately.",
+   "links": [
+    {
+     "label": "GEO",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/"
+    }
+   ]
+  },
+  {
+   "name": "HGNC complete set",
+   "detail": "Protein-coding genes and their cytoband locations (release of December 18, 2026).",
+   "links": [
+    {
+     "label": "genenames.org",
+     "url": "https://www.genenames.org/"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Swillen and McDonald-McGinn 2015, American Journal of Medical Genetics Part C. “Developmental trajectories in 22q11.2 deletion syndrome.”",
+   "url": "https://doi.org/10.1002/ajmg.c.31435"
+  },
+  {
+   "n": 2,
+   "text": "Gawlik et al. 2026, American Journal of Medical Genetics Part B. “Schizophrenic phenotype and therapeutic course associated with chromosome 22q11.2 deletion in a cohort without prior diagnosis.”",
+   "url": "https://doi.org/10.1002/ajmgb.70008"
+  },
+  {
+   "n": 3,
+   "text": "Jalbrzikowski et al. 2015, PLoS One. “Transcriptome profiling of peripheral blood in 22q11.2 deletion syndrome reveals functional pathways related to psychosis and autism spectrum disorder.”",
+   "url": "https://doi.org/10.1371/journal.pone.0132542"
+  },
+  {
+   "n": 4,
+   "text": "Lin et al. 2021, Brain, Behavior, and Immunity – Health. “Transcriptomic profiling of whole blood in 22q11.2 reciprocal copy number variants reveals that cell proportion highly impacts gene expression.”",
+   "url": "https://doi.org/10.1016/j.bbih.2021.100386"
+  },
+  {
+   "n": 5,
+   "text": "Hou et al. 2025, npj Genomic Medicine. “Assessing the diagnostic impact of blood transcriptome profiling in a pediatric cohort previously assessed by genome sequencing.”",
+   "url": "https://doi.org/10.1038/s41525-025-00505-4"
+  },
+  {
+   "n": 6,
+   "text": "Rooney et al. 2021, International Journal of Molecular Sciences. “Identification of a DNA methylation episignature in the 22q11.2 deletion syndrome.”",
+   "url": "https://doi.org/10.3390/ijms22168611"
+  },
+  {
+   "n": 7,
+   "text": "Lord et al. 2026, medRxiv (preprint). “Blood-based RNA-Seq of 5412 individuals with rare disease identifies new candidate diagnoses in the National Genomic Research Library.”",
+   "url": "https://doi.org/10.64898/2026.03.19.26348811"
+  },
+  {
+   "n": 8,
+   "text": "Raje et al. 2022, Journal of Immunology. “T cell transcriptome in chromosome 22q11.2 deletion syndrome.”",
+   "url": "https://doi.org/10.4049/jimmunol.2100346"
+  },
+  {
+   "n": 9,
+   "text": "Zhang et al. 2018, Nature Communications. “Local and global chromatin interactions are altered by large genomic deletions associated with human brain development.”",
+   "url": "https://doi.org/10.1038/s41467-018-07766-x"
+  },
+  {
+   "n": 10,
+   "text": "de la Morena et al. 2013, Clinical Immunology. “Signature microRNA expression patterns identified in humans with 22q11.2 deletion/DiGeorge syndrome.”",
+   "url": "https://doi.org/10.1016/j.clim.2013.01.011"
+  }
+ ],
+ "sketch": "sketches/22q11-blood-score.svg"
+}

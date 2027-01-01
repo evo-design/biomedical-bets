@@ -1,0 +1,5 @@
+source_id	label	genes	models	reported_auc_GSE44770	note
+PMC10548137	necroptosis	ACAA2,BHLHB4,CACNA2D3,NRN1,TAC1	lr,gb	0.925	five-gene model trained on GSE33000; GSE44770 called an independent validation dataset; the paper's own models included gradient boosting
+PMC10312082	m7G	NCBP2L,EIF4E,EIF4E3,LARP1,NUDT11	lr,rf	0.968	five-gene random-forest model of two m7G-related AD subtypes, trained on 218 of the 310 GSE33000 AD arrays (clusters as the response); GSE44770 called an external AD dataset; its 0.968 is a subtype AUC, so our AD-versus-control refit is not comparable
+PMC11345154	crosstalk	C1QA,MT1M,RAMP1	lr		three diagnostic genes from GSE33000; logistic regression nomogram; GSE44770 a validation group
+PMC11719101	m6A/m5C/m1A	YTHDF1,METTL3,DNMT1,DNMT3A,ALKBH1	lr,svm_rbf		five genes from GSE33000; SVM model ROC in GSE44770

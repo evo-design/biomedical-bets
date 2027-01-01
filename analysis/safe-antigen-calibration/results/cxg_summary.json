@@ -1,0 +1,499 @@
+{
+ "adult_normal_cells": 17828607,
+ "adult_normal_datasets": 226,
+ "dll3_opc_brain": {
+  "above_threshold": true,
+  "frac": 0.2265817460794328,
+  "lb": 0.2244687987956011,
+  "n": 149787,
+  "n_datasets": 112,
+  "nnz": 33939
+ },
+ "max_ctx_per_negative": {
+  "CTAG1B": "L6 corticothalamic-projecting glutamatergic cortical neuron | brain",
+  "CTAG2": "dendritic cell | spleen",
+  "MAGEA4": "stromal cell | eye",
+  "WT1": "podocyte | kidney"
+ },
+ "max_frac_per_negative": {
+  "CTAG1B": 0.0021253985122210413,
+  "CTAG2": 0.16021011162179907,
+  "MAGEA4": 0.021538461538461538,
+  "WT1": 0.7876447876447876
+ },
+ "max_lb_per_negative": {
+  "CTAG1B": 0.000583054559409696,
+  "CTAG2": 0.14264669847959616,
+  "MAGEA4": 0.010471556636356544,
+  "WT1": 0.7617017317490464
+ },
+ "n_contexts_eligible": 1135,
+ "n_datasets_listed": 333,
+ "n_datasets_no_cells": 7,
+ "n_datasets_skipped_normalised": 0,
+ "n_detected_ctx_per_negative": {
+  "CTAG1B": 60,
+  "CTAG2": 338,
+  "MAGEA4": 72,
+  "WT1": 584
+ },
+ "n_eligible_ctx_per_negative": {
+  "CTAG1B": 898,
+  "CTAG2": 1135,
+  "MAGEA4": 1038,
+  "WT1": 1135
+ },
+ "n_neg_ctx": 3071,
+ "primary": {
+  "misses": [
+   "CA9",
+   "MAGEA12",
+   "TNFRSF17",
+   "GPRC5D"
+  ],
+  "n_miss": 4,
+  "n_miss_without_doubtful": 2,
+  "n_sites": 10,
+  "n_sites_without_doubtful": 8,
+  "threshold_ctx": "dendritic cell | spleen",
+  "threshold_frac": 0.16021011162179907,
+  "threshold_gene": "CTAG2",
+  "threshold_lb": 0.14264669847959616,
+  "threshold_n": 1523,
+  "threshold_nnz": 244
+ },
+ "recovered_min_gene": "ERBB2",
+ "recovered_min_lb": 0.6110550476699441,
+ "sensitivity": {
+  "adult_rule_cell": {
+   "misses": [
+    "CA9",
+    "MAGEA12",
+    "TNFRSF17",
+    "GPRC5D"
+   ],
+   "n_miss": 4,
+   "sites": {
+    "CA9": [
+     142,
+     2591
+    ],
+    "CEACAM5": [
+     2465,
+     2832
+    ],
+    "CLDN18": [
+     1968,
+     2114
+    ],
+    "ERBB2": [
+     1442,
+     2002
+    ],
+    "GPRC5D": [
+     8,
+     3667
+    ],
+    "MAGEA12": [
+     63,
+     1061454
+    ],
+    "MLANA": [
+     1636,
+     2020
+    ],
+    "PMEL": [
+     19288,
+     22518
+    ],
+    "PSCA": [
+     4098,
+     4151
+    ],
+    "TNFRSF17": [
+     84,
+     10168
+    ]
+   },
+   "threshold_ctx": "dendritic cell | spleen",
+   "threshold_gene": "CTAG2",
+   "threshold_lb": 0.14264669847959616,
+   "threshold_n": 1523,
+   "threshold_nnz": 244
+  },
+  "adult_rule_first5": {
+   "misses": [
+    "CA9",
+    "MAGEA12",
+    "TNFRSF17",
+    "GPRC5D"
+   ],
+   "n_miss": 4,
+   "sites": {
+    "CA9": [
+     142,
+     2591
+    ],
+    "CEACAM5": [
+     2465,
+     2832
+    ],
+    "CLDN18": [
+     1968,
+     2114
+    ],
+    "ERBB2": [
+     492,
+     762
+    ],
+    "GPRC5D": [
+     8,
+     3667
+    ],
+    "MAGEA12": [
+     63,
+     1061454
+    ],
+    "MLANA": [
+     1636,
+     2020
+    ],
+    "PMEL": [
+     19288,
+     22518
+    ],
+    "PSCA": [
+     4098,
+     4151
+    ],
+    "TNFRSF17": [
+     84,
+     10168
+    ]
+   },
+   "threshold_ctx": "dendritic cell | spleen",
+   "threshold_gene": "CTAG2",
+   "threshold_lb": 0.14264669847959616,
+   "threshold_n": 1523,
+   "threshold_nnz": 244
+  },
+  "nonhematopoietic_threshold": {
+   "misses": [
+    "MAGEA12",
+    "TNFRSF17",
+    "GPRC5D"
+   ],
+   "n_miss": 3,
+   "threshold_ctx": "epithelial cell of stratum germinativum of esophagus | esophagus",
+   "threshold_frac": 0.05305039787798409,
+   "threshold_gene": "CTAG2",
+   "threshold_lb": 0.03919837179554644,
+   "threshold_n": 754,
+   "threshold_nnz": 40
+  },
+  "replicated_threshold": {
+   "misses": [
+    "MAGEA12",
+    "TNFRSF17",
+    "GPRC5D"
+   ],
+   "n_miss": 3,
+   "threshold_ctx": "dendritic cell | lung",
+   "threshold_gene": "CTAG2",
+   "threshold_lb": 0.03245917476012289
+  },
+  "two_donor_threshold": {
+   "donor1": [
+    "b0e547f0-462b-4f81-b31b-5b0a5d96f537",
+    "JP_RIK_H057",
+    17,
+    106
+   ],
+   "donor1_collection": "Asian Immune Diversity Atlas (AIDA)",
+   "donor2": [
+    "b0e547f0-462b-4f81-b31b-5b0a5d96f537",
+    "SG_HEL_H04a",
+    18,
+    137
+   ],
+   "donor2_collection": "Asian Immune Diversity Atlas (AIDA)",
+   "misses": [
+    "CA9",
+    "MAGEA12",
+    "TNFRSF17",
+    "GPRC5D"
+   ],
+   "n_miss": 4,
+   "threshold_ctx": "naive thymus-derived CD8-positive, alpha-beta T cell | blood",
+   "threshold_gene": "CTAG2",
+   "threshold_lb": 0.0847501530775231
+  },
+  "without_threshold_donor": {
+   "ca9_lb": 0.04668223315476123,
+   "misses": [
+    "MAGEA12",
+    "TNFRSF17",
+    "GPRC5D"
+   ],
+   "n_miss": 3,
+   "threshold_ctx": "epithelial cell of stratum germinativum of esophagus | esophagus",
+   "threshold_frac": 0.06465517241379311,
+   "threshold_gene": "CTAG2",
+   "threshold_lb": 0.04566126380572055,
+   "threshold_n": 464,
+   "threshold_nnz": 30
+  },
+  "without_threshold_study": {
+   "ca9_lb": 0.04668223315476123,
+   "misses": [
+    "MAGEA12",
+    "TNFRSF17",
+    "GPRC5D"
+   ],
+   "n_miss": 3,
+   "threshold_ctx": "skin fibroblast | skin of body",
+   "threshold_frac": 0.028450704225352112,
+   "threshold_gene": "CTAG2",
+   "threshold_lb": 0.023470597469980623,
+   "threshold_n": 3550,
+   "threshold_nnz": 101
+  }
+ },
+ "site_coverage": {
+  "CA9": {
+   "n_datasets_best": 2,
+   "n_site_ctx": 2,
+   "site_cells": 3783
+  },
+  "CEACAM5": {
+   "n_datasets_best": 2,
+   "n_site_ctx": 24,
+   "site_cells": 101305
+  },
+  "CLDN18": {
+   "n_datasets_best": 1,
+   "n_site_ctx": 8,
+   "site_cells": 26756
+  },
+  "ERBB2": {
+   "n_datasets_best": 1,
+   "n_site_ctx": 17,
+   "site_cells": 113707
+  },
+  "GPRC5D": {
+   "n_datasets_best": 1,
+   "n_site_ctx": 6,
+   "site_cells": 32378
+  },
+  "MAGEA12": {
+   "n_datasets_best": 6,
+   "n_site_ctx": 16,
+   "site_cells": 4191371
+  },
+  "MLANA": {
+   "n_datasets_best": 4,
+   "n_site_ctx": 3,
+   "site_cells": 24804
+  },
+  "PMEL": {
+   "n_datasets_best": 5,
+   "n_site_ctx": 3,
+   "site_cells": 24804
+  },
+  "PSCA": {
+   "n_datasets_best": 1,
+   "n_site_ctx": 2,
+   "site_cells": 6074
+  },
+  "TNFRSF17": {
+   "n_datasets_best": 9,
+   "n_site_ctx": 16,
+   "site_cells": 4512504
+  }
+ },
+ "site_donors": {
+  "CA9": 14,
+  "CEACAM5": 6,
+  "CLDN18": 8,
+  "ERBB2": 3,
+  "GPRC5D": 3,
+  "MAGEA12": 116,
+  "MLANA": 17,
+  "PMEL": 19,
+  "PSCA": 3,
+  "TNFRSF17": 125
+ },
+ "site_donors_pos": {
+  "CA9": 9,
+  "CEACAM5": 6,
+  "CLDN18": 8,
+  "ERBB2": 3,
+  "GPRC5D": 1,
+  "MAGEA12": 15,
+  "MLANA": 17,
+  "PMEL": 19,
+  "PSCA": 3,
+  "TNFRSF17": 40
+ },
+ "threshold_datasets": [
+  {
+   "collection": "Construction of a human cell landscape at single-cell level",
+   "dataset_id": "2adb1f8a-a6b1-4909-8ee8-484814e2d4bf",
+   "n": 62,
+   "nnz": 0
+  },
+  {
+   "collection": "scRNA-seq assessment of the human lung, spleen, and esophagus tissue stability after cold preservation",
+   "dataset_id": "644a578d-ffdc-446b-9679-e7ab4c919c13",
+   "n": 1461,
+   "nnz": 244
+  }
+ ],
+ "threshold_n_donors": 6,
+ "threshold_n_donors_pos": 1,
+ "threshold_study": {
+  "collection": "scRNA-seq assessment of the human lung, spleen, and esophagus tissue stability after cold preservation",
+  "other_donors_by_tissue": {
+   "epithelium of esophagus": [
+    717,
+    79087,
+    5,
+    2
+   ],
+   "lung parenchyma": [
+    0,
+    43456,
+    4,
+    0
+   ],
+   "spleen": [
+    0,
+    53845,
+    4,
+    0
+   ]
+  },
+  "other_donors_detail": {
+   "epithelium of esophagus|325C": [
+    716,
+    14307
+   ],
+   "epithelium of esophagus|328C": [
+    1,
+    23159
+   ]
+  },
+  "top_donor_by_tissue": {
+   "epithelium of esophagus": [
+    125,
+    8860
+   ],
+   "lung parenchyma": [
+    887,
+    13563
+   ],
+   "spleen": [
+    2970,
+    40411
+   ]
+  },
+  "top_donor_cell_types": {
+   "B cell": [
+    575,
+    7098
+   ],
+   "CD4-positive, alpha-beta T cell": [
+    146,
+    4513
+   ],
+   "CD8-positive, alpha-beta T cell": [
+    25,
+    566
+   ],
+   "IgG plasma cell": [
+    110,
+    1672
+   ],
+   "IgM plasma cell": [
+    129,
+    2347
+   ],
+   "T follicular helper cell": [
+    29,
+    1253
+   ],
+   "activated CD8-positive, alpha-beta T cell": [
+    56,
+    1489
+   ],
+   "dendritic cell": [
+    244,
+    1131
+   ],
+   "follicular B cell": [
+    596,
+    7240
+   ],
+   "lymphocyte": [
+    158,
+    1752
+   ],
+   "macrophage": [
+    61,
+    842
+   ],
+   "monocyte": [
+    110,
+    1256
+   ],
+   "naive thymus-derived CD4-positive, alpha-beta T cell": [
+    44,
+    1359
+   ],
+   "natural killer cell": [
+    374,
+    4857
+   ],
+   "plasmablast": [
+    157,
+    1542
+   ]
+  },
+  "top_donor_cell_types_max_frac": 0.21573828470380194,
+  "top_donor_cell_types_min_frac": 0.02314445331205108,
+  "top_donor_n_cell_types_pos": 15,
+  "top_donor_n_datasets": 3,
+  "top_donor_other_negatives": {
+   "CTAG1B": [
+    0,
+    0
+   ],
+   "MAGEA4": [
+    0,
+    0
+   ]
+  }
+ },
+ "threshold_top_donor_share": 1.0,
+ "tradeoff": {
+  "CA9": 7,
+  "CEACAM5": 0,
+  "CLDN18": 0,
+  "ERBB2": 0,
+  "GPRC5D": 111,
+  "MAGEA12": 342,
+  "MLANA": 0,
+  "PMEL": 0,
+  "PSCA": 0,
+  "TNFRSF17": 41
+ },
+ "wt1": {
+  "ctx": "podocyte | kidney",
+  "frac": 0.7876447876447876,
+  "lb": 0.7617017317490464,
+  "n": 1036,
+  "n_datasets": 6,
+  "nnz": 816
+ },
+ "wt1_above_lowest_recovered": true
+}

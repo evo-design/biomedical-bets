@@ -1,0 +1,31 @@
+number	field	source	note
+75.4	summary; evidence[1].body	[1]	X-Atlas/Orion dataset card: median on-target knockdown efficiency 75.4% in HCT116 cells
+51.5	summary; evidence[1].body	[1]	X-Atlas/Orion dataset card: median on-target knockdown efficiency 51.5% in HEK293T cells
+18,903	evidence[1].limitations	[1]	X-Atlas/Orion dataset card: screens target all human protein-coding genes (n = 18,903 genes)
+293	everywhere	identifier	cell line names HEK293 and HEK293T (parsed from "HEK293")
+30	summary; evidence[0]; captions	parameter	residual_expression 0.30 (30%) and min_cells 30 in PIE's process.yaml / cell-load defaults
+0.30	evidence[0].body; evidence[4]	parameter	residual_expression 0.30 (PIE process.yaml); also the |cosine| cutoff 0.30 for alignment with the shared axis
+0.50	evidence[0].body	parameter	cell_residual_expression 0.50 (PIE process.yaml)
+5	evidence[0].body	parameter	DE gene filter, filter_gene_min_cpm_cell 5.0 (PIE process.yaml)
+133	evidence[0].body	identifier	line number in PIE src/pie/process/knockdown.py
+342	evidence[0].body	identifier	line number in cell-load 0.10.4 src/cell_load/utils/data_utils.py
+0.10	evidence[0].body	identifier	cell-load version 0.10.4
+0.0	evidence[0].body	identifier	literal in the quoted code np.isclose(ctrl_means, 0.0)
+30	evidence[0].body	identifier	date of the commit adding knockdown.py, 30 September 2026
+19	evidence[0].data	identifier	date of PIE commit e6eae9f, 19 November 2026
+22	evidence[0].data	identifier	last modification of the PIE Hugging Face release, 22 October 2026
+0.01	everywhere	parameter	floor on the target's control mean (log1p counts per 10,000) defining barely expressed
+0.001	evidence[2]; captions	parameter	alternative floor in the sensitivity grid
+0.05	everywhere	parameter	FDR cutoff for a DEG; alternative floor 0.05 in the grid
+0.25	evidence[2]; captions	parameter	headline |log2FC| threshold for a DEG
+0.5	summary; evidence[2]; captions	parameter	alternative |log2FC| threshold
+1	everywhere	parameter	alternative |log2FC| threshold; 1 nTPM expression cutoff; DEGs + 1 in Fig. 1C
+50	everywhere	parameter	minimum DEGs for a hit
+20	evidence[2].body	parameter	alternative minimum DEGs
+100	evidence[2].body	parameter	alternative minimum DEGs
+10	evidence[3]; evidence[4].method	parameter	neighbour window of 10 kb; clipping of log2FC at +-10
+10,000	captions	parameter	normalisation of the release's control means (log1p counts per 10,000)
+0.1	captions; figure axis	parameter	pseudocount added to nTPM for the log axis in Fig. 1E
+10.25452	evidence[1].data	identifier	DOI prefix of the figshare+ record
+3	evidence[1].data	identifier	figshare+ record version 3
+23	data	identifier	Human Protein Atlas version 23 (archive host v23.proteinatlas.org)

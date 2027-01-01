@@ -1,0 +1,433 @@
+{
+  "slug": "fmo3-age-rise",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Biomarkers",
+  "topics": [
+    "Multi-organ aging",
+    "TMAO",
+    "Gene expression"
+  ],
+  "title": "RNA for *FMO3*, which makes TMAO, may rise with age in most adult human tissues outside the brain and liver",
+  "short": "FMO3 rises with age",
+  "card": "*FMO3* RNA trended upward with age in all 33 GTEx tissues outside the brain, clearly in 25, and lung FMO3 protein rose too. FMO3 makes TMAO, a metabolite linked to heart disease.",
+  "significance": "Older adults may carry more RNA for *FMO3*, the enzyme that turns a gut-microbe product into the heart-disease-linked metabolite TMAO, in most organs outside the brain. In GTEx donors, its age slope was positive in all 33 tissues outside the brain, and only 10 of 14,889 genes rose more consistently across tissues. FMO3 protein also rose with age in normal lung removed with tumors from 200 patients. Genes that rise with age across the body are rare, and this one encodes an enzyme that also oxidizes drugs and dietary amines. Yet adult liver, the main source of blood TMAO, showed no clear rise, nor did muscle from living donors. Whether the rise changes TMAO or drug handling is untested.",
+  "summary": "We propose that RNA for *FMO3* may rise with age in most adult human tissues outside the brain, though not clearly in liver, which would place it among the most consistent age-rising genes in the body. FMO3 is the main human enzyme that oxidizes trimethylamine to trimethylamine N-oxide (TMAO) [1]. Gut microbes make trimethylamine from dietary choline, and blood TMAO has been linked to cardiovascular risk [2]. A rise of *FMO3* RNA with age has been reported in single human tissues. A study of lung placed it in a lung aging signature and noted that it was reported up-regulated in aged skin and fat, suggesting \u201cbroad roles in the aging process\u201d [3][4]. *FMO3* also rises with age in human subcutaneous fat [5], and a multi-tissue study of rodents found that *Fmo3* expression increased with age [6]. In aged mice, however, *Fmo3* rose in fat depots but not in liver, brain, or heart [5]. A rise across most human tissues had not been reported.\n\nWe analyzed GTEx v8 tissues from 139 to 803 donors each [7], adjusting for sex, circumstances of death, collection center, RNA quality, and ischemic time (the delay before tissue preservation). The age slope of *FMO3* RNA was positive in all 33 tissues outside the brain, with a false discovery rate below 5% in 25 (Fig. 1A). In 13 brain regions, the slopes were smaller (median 0.023 against 0.073 log2 units per decade), and only the hippocampus passed. Among 14,889 protein-coding genes, *FMO3* had the 11th highest mean age statistic across tissues (Fig. 1B). The two genes at the top suggest that the ranking picks up known aging biology. They are *EDA2R*, recently described as a ubiquitous, tissue-independent hallmark of aging [8], and *CDKN2A*, which encodes the senescence marker p16. *FMO2*, from the same gene cluster, rose alongside *FMO3*, with positive slopes in 41 of 46 tissues, and tissues with steeper *FMO3* slopes had steeper *FMO2* slopes (Spearman \u03c1 = 0.46; Fig. 1C). The pancreas rose by 0.110 log2 units per decade (95% interval 0.060 to 0.159; 328 donors; Fig. 1D). Adult liver, where most blood TMAO is made, showed no clear trend (0.041 log2 units per decade, interval \u22120.146 to 0.228). This fits liver studies in which FMO3 protein rises after birth and through childhood [9][10] and, in one study of 445 livers, did not differ between children older than 6 and adults [10].\n\nThe protein also rises in two tissues. In normal lung taken next to tumors from 200 patients aged 35 to 88 in two proteomic cohorts [11][12], FMO3 protein correlated with age (pooled \u03c1 = 0.25, 95% interval 0.11 to 0.37; Fig. 2A, B), ranking 141st of 9,108 proteins (Fig. 2C). Adjusting for sex and smoking left \u03c1 at 0.26. In a published proteome of human tissues across the lifespan, FMO3 rose with age in adrenal gland (\u03c1 = 0.50, 66 donors aged 14 to 68) and was listed as rising in fat, lung, and pancreas as well [13]. Six adrenal donors were under 18, but whatever their values, the published correlation requires \u03c1 of at least 0.33 among the 60 adults. It does not exclude a flat course among donors aged 30 or more (Fig. 2D).\n\nWhich cells carry the rise is unclear. Broad changes in cell makeup do not explain most of the rise. Adding scores for seven broad cell types to the tissue models left a median 80% of the slope across the 26 tissues with a clear rise. A shift between fibroblast states may explain part of the rise in women's breast. In a breast cell atlas of 126 donors [14], pre-matrix fibroblasts made up 7.1% of cells but held 48.4% of *FMO3* counts (Fig. 3A). Their share of fibroblasts rose from a median of 15% before menopause to 60% after it (Fig. 3B), as reported for a related fibroblast signature [15]. Yet *FMO3* per pre-matrix cell tended to fall (Fig. 3C), and men's breast in GTEx rose by 0.160 log2 units per decade, about as steeply as women's. In islets, a 2026 study reported less FMO3 protein and TMAO formation in older donors, with four donors per group [16]. *FMO3* RNA rose with age in islets captured by laser from 33 donors aged 1 to 81 years [17] (\u03c1 = 0.58, P = 4.4 \u00d7 10\u207b\u2074; Fig. 3D). The RNA did not rise within the stellate cells that carry most of it in single-cell data from 48 donors aged 21 to 66, 17 of them with type 2 diabetes and 14 with prediabetes [18] (\u03c1 = 0.03; Fig. 3E, F). Whether the change is per cell or among cell subtypes is therefore open.\n\nTwo signals that mark fibrotic and allergic tissue lower *FMO3*. TGF-\u03b2 lowered *FMO3* in cultured lung fibroblasts in 26 of 26 comparisons from six public datasets (by more than 20% in 23), to a median 31% of untreated, and lowered *FMO2* further (Fig. 4A). A published study had instead reported induction in skin fibroblasts [19]. IL-13 lowered *FMO3* in airway epithelial cultures of 8 and 6 donors from two studies, alongside markers of a shift from club cells to mucus-making goblet cells (Fig. 4B) [20][21]. Nasal *FMO3* was lower in children with a stronger IL-13 response (\u03c1 = \u22120.44, 695 children; Fig. 4C) [22]. Neither is likely to drive the rise. Replication outside GTEx is thin. In muscle biopsies of 52 living donors [23], *FMO3* showed no clear trend (\u03c1 = 0.14, P = 0.34) while *EDA2R* rose. In the dissociated single-cell data of breast and islets, *FMO3* did not rise within cells. In lung, a median 27% of local *FMO3* splicing skips exon 6, which shifts the reading frame, compared with 0.8% in liver of the same donors, as [a separate bet on this site](https://bets.evodesign.org/bets/fmo3-exon6-skip/) proposes. Lung RNA may therefore overstate the coding message, although the skipped share did not change with age. The most direct test would be to measure *FMO3* per nucleus, FMO3 peptides on both sides of exon 6, and enzyme activity in adrenal gland, fat, and breast from young and old adults.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a dot plot of the FMO3 age slope with intervals for 46 tissues, positive in every tissue outside the brain and smaller in brain regions, with pancreas and liver marked; a histogram of the mean age statistic of all protein-coding genes on a log scale, with FMO3 and FMO2 in the right tail; a scatter of FMO2 against FMO3 age slopes across tissues, which rise together; and pancreas FMO3 values by donor age bracket, with medians rising from the 20s to the 50s and 60s.",
+      "caption": "*FMO3* RNA rises with adult age in most GTEx tissues outside the brain and ranks near the top of all genes. (A) Change in *FMO3* per decade of age, in log2(1 + TPM), with 95% intervals (HC3 standard errors), for each of 46 tissues; filled circles mark a Benjamini\u2013Hochberg q below 0.05 with ordinary standard errors. Brain regions are shown in violet, pancreas in magenta, and liver in blue. In small intestine (terminal ileum), one sample is alone in its circumstances-of-death class, so the robust interval is undefined and not drawn. (B) Mean age t statistic across tissues for 14,889 protein-coding genes (logarithmic count axis); *FMO3* ranks 11th, *FMO2* 38th, and *EDA2R* first. (C) Age slope of *FMO2* against that of *FMO3* in each of the 46 tissues, brain regions in violet (Spearman \u03c1 = 0.46, P = 0.0013). (D) Pancreas *FMO3* by donor age bracket (29, 31, 66, 118, 79, and 5 samples); bars mark medians.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: two scatter plots of FMO3 protein against patient age in normal lung next to adenocarcinoma and next to squamous carcinoma, both rising; a histogram of the age correlation of all measured proteins, with FMO3 in the right tail; and the lowest adrenal correlation allowed among adults, falling as the youngest donors are set aside.",
+      "caption": "FMO3 protein rises with age in normal lung next to tumors, and a published adrenal association holds among adults up to a point. (A, B) FMO3 protein (log2 abundance) against age in normal lung next to adenocarcinoma (101 patients; Spearman \u03c1 = 0.29, P = 0.0033) and next to squamous cell carcinoma (99 patients; \u03c1 = 0.20, P = 0.047); lines are least-squares fits. (C) Pooled age correlation of 9,108 proteins measured in at least 80% of samples in both cohorts; FMO3 (\u03c1 = 0.25) ranks 141st, against a proteome median of \u22120.007 and a 99th percentile of 0.27. (D) The published adrenal correlation over all 66 donors aged 14 to 68 (open circle; \u03c1 = 0.50) and the lowest correlation it allows among the donors at or above each age cutoff (filled circles); the bound is 0.33 with the six donors under 18 set aside and falls below zero once donors under 30 are set aside.",
+      "after": 3
+    },
+    {
+      "src": "fig3.png",
+      "alt": "Six-panel figure: bars showing that pre-matrix fibroblasts are a small share of breast cells but carry half of FMO3 counts; per-donor dot plots of the pre-matrix share of fibroblasts, higher after menopause, and of FMO3 within pre-matrix cells, slightly lower after menopause; and three scatter plots of islet FMO3 against donor age, rising in laser-captured islets but flat in stellate cells and in all islet cells.",
+      "caption": "In breast, half of *FMO3* RNA is in a fibroblast state that expands after menopause, while *FMO3* within cells does not rise with age in breast or islets. (A) Share of all cells and of all *FMO3* counts in the main cell states of a breast atlas of 126 donors and 714,331 cells. (B) Pre-matrix share of fibroblasts per donor before menopause (91 donors) and after it (25), bars at medians (15% and 60%; two-sided Mann\u2013Whitney P = 1.2 \u00d7 10\u207b\u2077). (C) *FMO3* counts per million in each donor's pre-matrix cells, in donors with at least 20 such cells (88 and 25 donors; medians 17.7 and 11.7; P = 0.069). (D) *FMO3* in laser-captured islets of 33 donors against age; open circles mark donors under 18 (\u03c1 = 0.58, P = 4.4 \u00d7 10\u207b\u2074; in the 21 donors aged 18 or more, \u03c1 = 0.43, P = 0.052). (E) Pooled *FMO3* counts per million in the stellate cells of each of 48 donors in islet single-cell data, pooled over 17 donors without diabetes, 14 with prediabetes, and 17 with type 2 diabetes (\u03c1 = 0.03, P = 0.86). (F) Pooled *FMO3* counts per million in all islet cells of each donor (\u03c1 = 0.10, P = 0.51).",
+      "after": 4
+    },
+    {
+      "src": "fig4.png",
+      "alt": "Four-panel figure: dot plots of the TGF-beta fold change in lung fibroblasts, below zero for FMO3 and FMO2 and above zero for ACTA2 and SERPINE1; lines for 8 airway culture donors, falling with IL-13; a scatter of nasal FMO3 against an IL-13 response score, falling; and the change in nasal FMO3 on dupilumab or placebo.",
+      "caption": "TGF-\u03b2 and IL-13 lower *FMO3* in human cells, and blocking IL-13 signaling gives no clear rise. (A) Log2 fold change with TGF-\u03b2 against untreated cultured lung fibroblasts in 26 comparisons from six GEO datasets (control and fibrosis lines), for *FMO3*, *FMO2*, and the TGF-\u03b2 response genes *ACTA2* and *SERPINE1*; bars at medians. (B) *FMO3* in differentiated airway epithelial cultures from 8 donor series, untreated and after 2 days or 3 weeks of IL-13 (all 8 lower at 3 weeks; paired t test P = 0.0031). (C) *FMO3* against a three-gene IL-13 response score (*POSTN*, *CLCA1*, and *SERPINB2*) in nasal brushings of 695 children (\u03c1 = \u22120.44, P = 4.3 \u00d7 10\u207b\u00b3\u2074). (D) Change in nasal *FMO3* over 24 weeks of dupilumab (47 people) or placebo (19) in a trial in chronic rhinosinusitis with nasal polyps, bars at means (difference 0.75, P = 0.009; adjusted for baseline, 0.40, P = 0.14).",
+      "after": 5
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "*FMO3* RNA has a positive age slope in all 33 GTEx tissues outside the brain, with a false discovery rate below 5% in 25.",
+      "body": "Across 46 tissues with at least 100 donors (139 to 803 per tissue) [7], the age slope of *FMO3* was positive in all 33 tissues outside the brain, 25 of them below a 5% false discovery rate (26 with heteroskedasticity-robust errors; Fig. 1A), with a median of 0.073 log2 units per decade. The steepest were adrenal gland (0.189), coronary artery (0.175), visceral fat (0.173), sun-exposed skin (0.167), and breast (0.165), with lung at 0.157. Of the tissues where a rise had been reported, lung and skin rank near the top, while subcutaneous fat, the depot of the earlier fat reports, ranks 19th of 46 (0.069). In 13 brain regions, 12 slopes were positive but the median was 0.023, only the hippocampus passed, and the one negative slope was in the nucleus accumbens (\u22120.008). Liver, which carries the most *FMO3* (median 152.5 transcripts per million, TPM), had a slope of 0.041 (P = 0.66), compared with 0.110 in pancreas (P = 1.3 \u00d7 10\u207b\u2075).",
+      "limitations": "GTEx reports age only in 10-year brackets, all donors are deceased, and the tissues come from overlapping donors, so the 46 tests are not independent. Bulk RNA mixes cell types, so a rise can reflect a change in tissue makeup.",
+      "data": "GTEx v8 gene TPM with the public sample and subject annotations",
+      "method": "For each tissue with at least 100 donors that had RNA integrity (RIN) and ischemic time, cultured cells excluded, log2(1 + TPM) was regressed on the midpoint of the age bracket in decades, with sex, Hardy class (circumstances of death), collection center, RIN, and ischemic time as covariates. Intervals and the P values quoted for single tissues use HC3 errors. q values are Benjamini\u2013Hochberg across all 46 tissues, from the ordinary P values (25 tissues outside the brain below 0.05, the count in the heading) and from the HC3 P values (26)."
+    },
+    {
+      "heading": "Among 14,889 protein-coding genes, *FMO3* ranks 11th by its average age statistic, and *FMO2* rises with it.",
+      "body": "Every protein-coding gene with a median above 0.3 TPM in at least 20 tissues (14,889 genes) received an age t statistic in each tissue from the same model, and genes were ranked by their mean t over the tissues where they are expressed (Fig. 1B). *FMO3* ranked 11th (mean t 2.63), and 8th when all 46 tissues were averaged. Only 29 genes had a mean t above 2, and the median across genes was 0.02. The top three were *EDA2R*, *CDKN2A*, and *EYA4*, and *GDF15*, a circulating marker of aging, ranked 13th. Of the other flavin monooxygenase genes, *FMO2* rose in 41 of 46 tissues (16 below a 5% false discovery rate) and ranked 38th, and its slopes tracked those of *FMO3* across tissues (Spearman \u03c1 = 0.46, P = 0.0013; Fig. 1C). *FMO4* rose in 36 tissues (rank 527), while *FMO1* (26) and *FMO5* (24) showed no consistent direction.",
+      "limitations": "Because *FMO3* was singled out for its age pattern, its rank is descriptive and carries no correction for that choice. A mean t grows with sample size, so tissues with many donors weigh more. A shared rise of *FMO2* and *FMO3* could reflect a shared cell state rather than shared regulation.",
+      "data": "GTEx v8 gene TPM; HGNC list of protein-coding genes",
+      "method": "Age t statistics for all genes came from the tissue models above, computed in one pass by projecting out the covariates (Frisch\u2013Waugh) with ordinary standard errors. A gene counted as expressed in a tissue when its median TPM there exceeded 0.3. *FMO1*, *FMO2*, *FMO4*, and *FMO5* were fitted with the same tissue model, and their slopes were compared with those of *FMO3* across the 46 tissues by Spearman correlation."
+    },
+    {
+      "heading": "FMO3 protein rises with age in normal lung from 200 patients, and a published lifespan proteome finds it rising in adrenal gland.",
+      "body": "In normal lung taken next to tumors from patients aged 35 to 88 in two proteomic cohorts, adenocarcinoma (101 patients) [11] and squamous cell carcinoma (99) [12], FMO3 protein correlated with age (Spearman \u03c1 = 0.29, P = 0.0033, and 0.20, P = 0.047; Fig. 2A, B). Pooled, \u03c1 was 0.25 (95% interval 0.11 to 0.37; P = 4.7 \u00d7 10\u207b\u2074), ranking 141st of 9,108 proteins and within their top 2% (Fig. 2C). After adjusting for sex and smoking in 190 patients, \u03c1 was 0.26. In a published proteome of human tissues across the lifespan, FMO3 rose with age in adrenal gland (\u03c1 = 0.50, P = 2.4 \u00d7 10\u207b\u2075, 66 donors aged 14 to 68) and was listed as rising in fat, lung, and pancreas as well [13]. Whatever the six donors under 18 contributed, the published adrenal value requires \u03c1 of at least 0.33 among the 60 adults (Fig. 2D).",
+      "limitations": "Lung next to a tumor is not healthy lung, the patients were mostly middle-aged or older, and a protein rise in bulk tissue can reflect a change in tissue makeup. The adrenal value is a published cross-sectional statistic, and the lowest correlation it allows falls below zero once donors under 30 are set aside, so it cannot show a rise among adults aged 30 or more.",
+      "data": "CPTAC pan-cancer harmonized proteome and clinical tables (Proteomic Data Commons); Ding et al. 2025, supplementary Tables S1 and S2",
+      "method": "One normal-adjacent lung sample per patient with age; Spearman correlation per cohort, pooled by the Fisher z transform weighted by sample size minus 3 (and minus the number of covariates when adjusted). The adjusted version removes sex, smoking history, and case-ID prefix (a proxy for enrolling site) from the ranks of both variables. Every protein measured in at least 80% of samples of both cohorts was ranked by the same pooled correlation. The adult bound is the smallest Spearman correlation among donors at or above an age cutoff that is compatible with the published correlation for all donors and their ages, reached when the younger donors hold the lowest protein ranks."
+    },
+    {
+      "heading": "Broad cell makeup does not explain most of the rise, while in breast half of *FMO3* RNA is in a fibroblast state that expands after menopause.",
+      "body": "Across the 26 tissues with a clear rise, adding scores for seven broad cell types (fibroblast, fat cell, endothelial, smooth muscle, immune, mesothelial, and epithelial) left a median 80% of the *FMO3* slope, and 21 slopes stayed positive at P below 0.05. In a breast cell atlas of 714,331 cells from 126 donors [14], pre-matrix fibroblasts were 7.1% of cells but held 48.4% of *FMO3* counts and 32.5% of *FMO2* counts (Fig. 3A). Their pooled *FMO3* counts per million exceeded those of major fibroblasts in 104 of 111 donors. Their share of fibroblasts was a median 15% before menopause and 60% after (P = 1.2 \u00d7 10\u207b\u2077; Fig. 3B), and 15% and 48% in the atlas's younger and older groups, with the fibroblast share of all cells unchanged (29% and 30%). Within pre-matrix cells, donor medians of *FMO3* went from 17.7 to 11.7 counts per million from before to after menopause (P = 0.069; Fig. 3C) and from 18.5 to 12.7 from the younger to the older group (P = 0.062). In GTEx, men's breast rose by 0.160 log2 units per decade (P = 3.6 \u00d7 10\u207b\u2076; 291 donors).",
+      "limitations": "Marker scores capture broad lineages and cannot see shifts between fibroblast or mural subtypes. In the breast atlas, age group and menopause overlap almost completely, dissociation time changes the pre-matrix share, and *FMO3* counts per cell are sparse.",
+      "data": "GTEx v8 gene TPM; Human Breast Cell Atlas single-cell data (CZ CELLxGENE Discover)",
+      "method": "Each marker score is the mean z score of the four or five markers of a cell type that have a median of at least 0.5 TPM in the tissue, used when at least two qualify; the scores were added to the tissue model for each tissue below a q of 0.05. In the atlas, raw counts and the authors' cell-state labels gave each donor's pre-matrix share of fibroblasts and pooled *FMO3* counts per million in pre-matrix cells (donors with at least 20 such cells); groups were compared by two-sided Mann\u2013Whitney tests. With dissociation time added as a covariate, the older group's pre-matrix share was still 21 percentage points higher (P = 2.7 \u00d7 10\u207b\u2075). Breast was also fitted in men and women separately with HC3 errors."
+    },
+    {
+      "heading": "TGF-\u03b2 and IL-13, signals of fibrotic and allergic tissue, lower *FMO3* in human cells, so neither is likely to drive the rise.",
+      "body": "In cultured lung fibroblasts, TGF-\u03b2 lowered *FMO3* in all 26 comparisons from six public datasets (by more than 20% in 23), control and fibrosis lines alike, to a median 31% of untreated. It lowered *FMO2* further, to 5%, while *ACTA2* and *SERPINE1* rose in every comparison (Fig. 4A). In the largest dataset, every treated library was below every untreated one in each of 6 lines (ratios 0.16 to 0.57). IL-13 lowered *FMO3* in differentiated airway cultures of 8 donors at 2 days and further at 3 weeks (8 of 8; \u22120.70 log2 units, P = 0.0031; Fig. 4B) [20] and in 6 of 6 donors of a second series (\u22121.29) [21], together with *SCGB1A1*, a marker of the club cells that carry *Fmo3* in mouse airway [24], while *SPDEF*, which drives mucus-making goblet cells, rose in all 6. In nasal brushings of 695 children [22], *FMO3* fell as an IL-13 response score rose (\u03c1 = \u22120.44, P = 4.3 \u00d7 10\u207b\u00b3\u2074; Fig. 4C).",
+      "limitations": "These are cultures under strong single stimuli, and the six TGF-\u03b2 datasets are not every public series of treated lung fibroblasts. TGF-\u03b2 raised *FMO3* in skin fibroblasts in a published study [19], so the direction may depend on the tissue. Correlation in nasal brushings does not show cause, and the nasal cohort is of children, not the adults in whom the age rise is proposed.",
+      "data": "GEO series GSE273882, GSE130983, GSE136534, GSE97829, GSE178518, and GSE129164 (TGF-\u03b2); GSE240741 and GSE185200 (IL-13 cultures); GSE152004 (nasal brushings)",
+      "method": "Treated against untreated values within each donor, line, or dataset, from TPM, counts per million, RPKM, or array signal as deposited; a comparison counted as a fall when the treated value was lower. IL-13 changes are paired differences in log2 values. The nasal IL-13 response score is the mean z score of *POSTN*, *CLCA1*, and *SERPINB2*, three genes induced by IL-13 in airway epithelium [25], compared with *FMO3* by Spearman correlation."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Outside GTEx, muscle from living donors and dissociated single-cell data show no clear rise, so replication rests on few datasets",
+      "body": "Thigh muscle biopsies came from 52 living donors not classed as sarcopenic, 19 aged 18 to 27 and 33 aged 64 to 87 (4 of whom the study left unclassified) [23]. In these biopsies, *FMO3* showed no clear age trend (\u03c1 = 0.14, P = 0.34), while *EDA2R*, the top gene of the GTEx ranking, rose (\u03c1 = 0.54, P = 3.3 \u00d7 10\u207b\u2075). In dissociated single-cell data, *FMO3* did not rise within islet stellate cells or within breast pre-matrix fibroblasts, and whole-sample breast *FMO3* did not differ between age groups (P = 0.12). The adrenal protein association allows a flat course from age 30. GTEx donors are deceased, so a rise tied to organ donation cannot yet be excluded, although the models adjust for circumstances of death and ischemic time."
+    },
+    {
+      "heading": "Adult liver, the main source of blood TMAO, shows no rise, and islet FMO3 protein was reported to fall with age",
+      "body": "Most circulating TMAO is made by FMO3 in the liver [1]. Adult hepatic *FMO3* RNA showed no clear age trend (0.041 log2 units per decade; interval \u22120.146 to 0.228), and in 445 livers FMO3 protein did not differ between children older than 6 and adults [10]. Other tissues carry far less *FMO3*, with medians of 0.037 to 29.6 TPM, compared with 152.5 in liver, so a rise there need not change blood TMAO. In islets, Wang and colleagues reported lower FMO3 protein and TMAO formation in older donors, with four donors per group [16]. Whether the rise changes TMAO, or the local oxidation of drugs and other amines, is unknown."
+    },
+    {
+      "heading": "In lung, about a quarter of local *FMO3* splicing skips exon 6, so lung RNA may overstate the working message",
+      "body": "In GTEx junction reads, the junction from exon 5 to exon 7, which skips the 200-nucleotide exon 6 and shifts the reading frame, was a median 27% of local *FMO3* splicing in lung, compared with 0.8% in liver of the same donors (lung higher in 161 of 170 donors; P = 2.2 \u00d7 10\u207b\u2074\u00b9), a contrast examined in more tissues by [a separate bet on this site](https://bets.evodesign.org/bets/fmo3-exon6-skip/). If skipped transcripts make no working enzyme, lung *FMO3* RNA overstates the coding message. The skipped share did not change with age in lung (P = 0.77), so it does not explain the rise, but no protein data yet show what the skipped transcripts make."
+    },
+    {
+      "heading": "TGF-\u03b2 raised *FMO3* in skin fibroblasts in a published study, and a dupilumab trial gives no clear sign that blocking IL-13 restores *FMO3*",
+      "body": "Kim and colleagues reported that TGF-\u03b2 raised *FMO3* in skin fibroblasts and cited single-cell data showing high *FMO3* in fibroblasts of fibrotic lung [19], so the fall in cultured lung fibroblasts may not hold in tissue. In a randomized trial of dupilumab, which blocks IL-4 and IL-13 signaling, in chronic rhinosinusitis with nasal polyps [26], nasal *FMO3* rose relative to placebo over 24 weeks (difference 0.75 log2 units, P = 0.009; Fig. 4D). But the drug arm started lower, and after adjustment for baseline the difference was 0.40 (95% interval \u22120.13 to 0.94; P = 0.14). *FMO2* fell on the drug (P = 0.043), and among treated participants the change in *FMO3* did not track the change in IL-13 response genes."
+    },
+    {
+      "heading": "In aged mice, *Fmo3* rose in fat depots but not in liver, brain, or heart",
+      "body": "Ganapathy and colleagues found that *Fmo3* rose with age in brown, epididymal, and mesenteric fat of mice \u201cbut not in other examined tissues, including the liver, brain, heart\u201d [5]. The broad human rise may then reflect something specific to human organ donors or a real difference between species, although the models adjust for circumstances of death and ischemic time. If the difference is real, mouse models would not reproduce the human pattern."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Re-read public protein and single-nucleus data by donor",
+        "plan": "Re-analyze the deposited lifespan proteomics data (PRIDE PXD058638) donor by donor, restricted to adults and to confidently detected FMO3 peptides, with and without imputation. In public single-nucleus data from adults of different ages, such as the GTEx single-nucleus samples and fat and breast atlases, measure *FMO3* per nucleus within labeled fibroblast and mural subtypes, with *EDA2R* and *CDKN2A* as controls.",
+        "outcomes": "An adrenal correlation clearly above zero among donors aged 30 or more would extend the protein evidence to adults. A per-nucleus rise within matched subtypes would point to regulation within cells, and flat subtypes beside an expanding *FMO3*-rich subtype would point to makeup. Flat values everywhere while the controls rise would weaken the claim outside GTEx."
+      },
+      {
+        "title": "Compare young and old adult tissues directly",
+        "plan": "Collect adrenal gland, visceral fat, and breast from about 12 donors aged 20 to 39 and 12 aged 60 to 79, from surgery or rapid autopsy rather than standard organ donation. In the same samples, measure single-nucleus RNA with stromal enrichment, targeted FMO3 peptides on both sides of exon 6, and exon 6 junction reads, with *EDA2R* and *CDKN2A* as controls.",
+        "outcomes": "*FMO3* flat within every subtype while an *FMO3*-rich subtype expands at least 1.5-fold would show a change in makeup. *FMO3* rising within matched subtypes, with peptides following, would show regulation within cells. No bulk rise while the controls rise would mark the GTEx pattern as specific to that donor population."
+      },
+      {
+        "title": "Test enzyme activity, TMAO, and drug oxidation",
+        "plan": "Measure conversion of labeled trimethylamine to TMAO, and N-oxidation of drugs that FMO3 metabolizes, in tissue slices or homogenates from young and old adult donors, and relate tissue *FMO3* to plasma TMAO in cohorts with both biopsies and blood samples.",
+        "outcomes": "Higher activity in older tissue, tracking FMO3 protein, would give the rise a metabolic consequence, local or systemic. Equal activity would suggest that FMO3 outside the liver matters little for TMAO or drug handling, leaving the rise as a marker of stromal aging."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Is the rise of FMO3 with age harmful or protective?",
+      "a": "Either is plausible. A multi-tissue rodent study listed *Fmo3* among pro-longevity genes and found that its expression increased with age [6], which would fit a protective response. In aged mice, FMO3 in fat cells and the TMAO it makes promoted inflammation and metabolic dysfunction [5]. Human data relating tissue *FMO3* to later disease or survival would help tell the two apart."
+    },
+    {
+      "q": "Which cells carry the rise?",
+      "a": "Probably stromal cells, though which ones is open. In breast, half of *FMO3* RNA is in pre-matrix fibroblasts, which also carry the most *FMO2*. In human islets, most *FMO3* RNA is in fibroblast-like stellate cells (88.4% of counts in the 48-donor data), as [a separate bet on this site](https://bets.evodesign.org/bets/fmo3-islet-stroma/) proposes. In visceral fat, [a separate bet on this site](https://bets.evodesign.org/bets/fmo3-visceral-precursors/) proposes that adipose precursor cells carry more *FMO3* than fat cells. Single-nucleus data from donors of different ages could test whether these stromal cells carry the rise."
+    },
+    {
+      "q": "What would show that the rise is specific to GTEx?",
+      "a": "A cohort outside GTEx, with exact ages and at least 100 donors in each of three or more tissues, in which *EDA2R* and *CDKN2A* rise with age and *FMO3* does not. Muscle biopsies from 52 living donors already fit that pattern for one tissue, though with too few donors to exclude a modest rise."
+    }
+  ],
+  "prior_art": "A rise of *FMO3* RNA with age had been reported in human lung, skin, and fat [3][4][5], across rodent tissues [6], and in fat but not liver, brain, or heart of aged mice [5]. Hepatic FMO3 is known to rise after birth [9][10]. A lifespan proteome study lists FMO3 among proteins rising with age in adrenal gland, fat, lung, and pancreas in its supplementary tables [13]. In breast, a fibroblast signature enriched in the pre-matrix state was reported to be higher in postmenopausal women [15], without mention of *FMO3*. TGF-\u03b2 was reported to raise *FMO3* in skin fibroblasts [19] and to lower *FMO2* in rat heart fibroblasts [27]. In mouse lung, *Fmo3* marks club cells [24] and falls after allergen exposure in an IL-13-dependent way [28]. The human airway culture values appear in a study's supplementary tables [21]. The islet study analyzed here lists *FMO3* in its supplementary table with a nominal age association that did not pass its false discovery threshold [17], and a 2026 study reported less islet FMO3 protein and TMAO formation in older donors [16]. We add the rise across most adult tissues outside the brain and liver, the gene's place near the top of a genome-wide ranking, its shared rise with *FMO2*, the protein rise in adult lung, the adult bound on the adrenal association, the breast fibroblast state that carries half of *FMO3*, and the finding that TGF-\u03b2 and IL-13 lower *FMO3* in human airway and lung cells.",
+  "data": [
+    {
+      "name": "GTEx v8 gene expression and annotations",
+      "detail": "Gene TPM from RNA-SeQC with public sample attributes and subject phenotypes (age in 10-year brackets).",
+      "links": [
+        {
+          "label": "GTEx portal downloads",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    },
+    {
+      "name": "HGNC complete gene set",
+      "detail": "Protein-coding gene list for the genome-wide ranking.",
+      "links": [
+        {
+          "label": "HGNC downloads",
+          "url": "https://www.genenames.org/download/"
+        }
+      ]
+    },
+    {
+      "name": "Laser-captured islets (Seiron et al. 2021)",
+      "detail": "Normalized expression with donor age, supplementary table S1.",
+      "links": [
+        {
+          "label": "Article and supplementary files",
+          "url": "https://doi.org/10.1371/journal.pone.0247888"
+        }
+      ]
+    },
+    {
+      "name": "Islet single-cell data of 48 donors (Bandesh et al. 2026)",
+      "detail": "Raw counts and author labels for islet cells.",
+      "links": [
+        {
+          "label": "CZ CELLxGENE collection",
+          "url": "https://cellxgene.cziscience.com/collections/58e85c2f-d52e-4c19-8393-b854b84d516e"
+        }
+      ]
+    },
+    {
+      "name": "Human Breast Cell Atlas (Kumar et al. 2023)",
+      "detail": "Raw counts, author cell-state labels, age group, menopausal status, and dissociation time for 714,331 cells.",
+      "links": [
+        {
+          "label": "CZ CELLxGENE collection",
+          "url": "https://cellxgene.cziscience.com/collections/4195ab4c-20bd-4cd3-8b3d-65601277e731"
+        }
+      ]
+    },
+    {
+      "name": "CPTAC pan-cancer proteome and clinical data",
+      "detail": "Harmonized protein abundances of normal lung next to adenocarcinoma and squamous cell carcinoma, with age, sex, and smoking history.",
+      "links": [
+        {
+          "label": "Proteomic Data Commons, CPTAC pan-cancer",
+          "url": "https://pdc.cancer.gov/pdc/cptac-pancancer"
+        }
+      ]
+    },
+    {
+      "name": "Lifespan tissue proteome (Ding et al. 2025)",
+      "detail": "Supplementary Tables S1 (samples and donor ages) and S2 (age-associated proteins by tissue).",
+      "links": [
+        {
+          "label": "Article and supplementary files",
+          "url": "https://doi.org/10.1016/j.cell.2025.06.047"
+        }
+      ]
+    },
+    {
+      "name": "Lung fibroblasts treated with TGF-\u03b2 (GEO)",
+      "detail": "Six series with untreated and TGF-\u03b2-treated lung fibroblasts from control donors and fibrosis patients.",
+      "links": [
+        {
+          "label": "GSE273882",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273882"
+        },
+        {
+          "label": "GSE130983",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130983"
+        },
+        {
+          "label": "GSE136534",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136534"
+        },
+        {
+          "label": "GSE97829",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97829"
+        },
+        {
+          "label": "GSE178518",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178518"
+        },
+        {
+          "label": "GSE129164",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129164"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44 annotation",
+      "detail": "Transcript-to-gene map used to sum the transcript estimates of GSE273882 to genes.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        }
+      ]
+    },
+    {
+      "name": "Airway cultures with IL-13 and nasal brushings (GEO)",
+      "detail": "Two donor-paired IL-13 culture series, nasal brushings of the GALA II study, and nasal brushings before and after dupilumab or placebo in the SINUS-52 trial.",
+      "links": [
+        {
+          "label": "GSE240741",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240741"
+        },
+        {
+          "label": "GSE185200",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185200"
+        },
+        {
+          "label": "GSE152004",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152004"
+        },
+        {
+          "label": "GSE267331",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267331"
+        }
+      ]
+    },
+    {
+      "name": "Skeletal muscle of living donors (GEO GSE167186)",
+      "detail": "Bulk RNA counts of thigh muscle biopsies with donor age and group.",
+      "links": [
+        {
+          "label": "GSE167186",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167186"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 splice junctions (recount3 via Snaptron)",
+      "detail": "Junction read counts at *FMO3* exon 6 for every GTEx sample, with the sample table.",
+      "links": [
+        {
+          "label": "Snaptron",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Lang et al. 1998, Biochemical Pharmacology. \u201cIsoform specificity of trimethylamine N-oxygenation by human flavin-containing monooxygenase (FMO) and P450 enzymes: selective catalysis by FMO3.\u201d",
+      "url": "https://doi.org/10.1016/s0006-2952(98)00218-4"
+    },
+    {
+      "n": 2,
+      "text": "Tang et al. 2013, New England Journal of Medicine. \u201cIntestinal microbial metabolism of phosphatidylcholine and cardiovascular risk.\u201d",
+      "url": "https://doi.org/10.1056/NEJMoa1109400"
+    },
+    {
+      "n": 3,
+      "text": "Dugo et al. 2016, PLOS ONE. \u201cHuman lung tissue transcriptome: influence of sex and age.\u201d",
+      "url": "https://doi.org/10.1371/journal.pone.0167460"
+    },
+    {
+      "n": 4,
+      "text": "Glass et al. 2013, Genome Biology. \u201cGene expression changes with age in skin, adipose tissue, blood and brain.\u201d",
+      "url": "https://doi.org/10.1186/gb-2013-14-7-r75"
+    },
+    {
+      "n": 5,
+      "text": "Ganapathy et al. 2025, Nature Communications. \u201cAdipocyte FMO3-derived TMAO induces WAT dysfunction and metabolic disorders by promoting inflammasome activation in ageing.\u201d",
+      "url": "https://doi.org/10.1038/s41467-025-63905-1"
+    },
+    {
+      "n": 6,
+      "text": "Tyshkovskiy et al. 2026, Nature. \u201cUniversal transcriptomic hallmarks of mammalian ageing and mortality.\u201d",
+      "url": "https://doi.org/10.1038/s41586-026-10542-3"
+    },
+    {
+      "n": 7,
+      "text": "The GTEx Consortium 2020, Science. \u201cThe GTEx Consortium atlas of genetic regulatory effects across human tissues.\u201d",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 8,
+      "text": "Barbera et al. 2025, Nature Communications. \u201cIncreased ectodysplasin-A2-receptor EDA2R is a ubiquitous hallmark of aging and mediates parainflammatory responses.\u201d",
+      "url": "https://doi.org/10.1038/s41467-025-56918-3"
+    },
+    {
+      "n": 9,
+      "text": "Koukouritaki et al. 2002, Pediatric Research. \u201cHuman hepatic flavin-containing monooxygenases 1 (FMO1) and 3 (FMO3) developmental expression.\u201d",
+      "url": "https://doi.org/10.1203/00006450-200202000-00018"
+    },
+    {
+      "n": 10,
+      "text": "Xu et al. 2017, Journal of Pharmacology and Experimental Therapeutics. \u201cGenetic and nongenetic factors associated with protein abundance of flavin-containing monooxygenase 3 in human liver.\u201d",
+      "url": "https://doi.org/10.1124/jpet.117.243113"
+    },
+    {
+      "n": 11,
+      "text": "Gillette et al. 2020, Cell. \u201cProteogenomic characterization reveals therapeutic vulnerabilities in lung adenocarcinoma.\u201d",
+      "url": "https://doi.org/10.1016/j.cell.2020.06.013"
+    },
+    {
+      "n": 12,
+      "text": "Satpathy et al. 2021, Cell. \u201cA proteogenomic portrait of lung squamous cell carcinoma.\u201d",
+      "url": "https://doi.org/10.1016/j.cell.2021.07.016"
+    },
+    {
+      "n": 13,
+      "text": "Ding et al. 2025, Cell. \u201cComprehensive human proteome profiles across a 50-year lifespan reveal aging trajectories and signatures.\u201d",
+      "url": "https://doi.org/10.1016/j.cell.2025.06.047"
+    },
+    {
+      "n": 14,
+      "text": "Kumar et al. 2023, Nature. \u201cA spatially resolved single-cell genomic atlas of the adult human breast.\u201d",
+      "url": "https://doi.org/10.1038/s41586-023-06252-9"
+    },
+    {
+      "n": 15,
+      "text": "Carlson et al. 2025, Breast Cancer Research. \u201cCD105+ fibroblasts support an immunosuppressive niche in women at high risk of breast cancer initiation.\u201d",
+      "url": "https://doi.org/10.1186/s13058-025-02040-7"
+    },
+    {
+      "n": 16,
+      "text": "Wang et al. 2026, Nature Communications. \u201c\u03b2-cell FMO3-produced TMAO prevents NF-\u03baB-mediated senescence and inflammation in ageing and diabetic conditions.\u201d",
+      "url": "https://doi.org/10.1038/s41467-026-76075-5"
+    },
+    {
+      "n": 17,
+      "text": "Seiron et al. 2021, PLOS ONE. \u201cTranscriptional analysis of islets of Langerhans from organ donors of different ages.\u201d",
+      "url": "https://doi.org/10.1371/journal.pone.0247888"
+    },
+    {
+      "n": 18,
+      "text": "Bandesh et al. 2026, The EMBO Journal. \u201cDeep single-cell decoding of human pancreatic islets reveals T2D \u03b2-cell gene expression defects.\u201d",
+      "url": "https://doi.org/10.1038/s44318-026-00744-w"
+    },
+    {
+      "n": 19,
+      "text": "Kim et al. 2022, iScience. \u201cGut microbe-derived metabolite trimethylamine N-oxide activates PERK to drive fibrogenic mesenchymal differentiation.\u201d",
+      "url": "https://doi.org/10.1016/j.isci.2022.104669"
+    },
+    {
+      "n": 20,
+      "text": "Li et al. 2024, The Journal of Infectious Diseases. \u201cInterleukin 13-induced inflammation increases DPP4 abundance but does not enhance Middle East respiratory syndrome coronavirus replication in airway epithelia.\u201d",
+      "url": "https://doi.org/10.1093/infdis/jiad383"
+    },
+    {
+      "n": 21,
+      "text": "Koh et al. 2023, Cell Genomics. \u201cGenomic characterization and therapeutic utilization of IL-13-responsive sequences in asthma.\u201d",
+      "url": "https://doi.org/10.1016/j.xgen.2022.100229"
+    },
+    {
+      "n": 22,
+      "text": "Sajuthi et al. 2020, Nature Communications. \u201cType 2 and interferon inflammation regulate SARS-CoV-2 entry factor expression in the airway epithelium.\u201d",
+      "url": "https://doi.org/10.1038/s41467-020-18781-2"
+    },
+    {
+      "n": 23,
+      "text": "Perez et al. 2022, Aging. \u201cSingle nuclei profiling identifies cell specific markers of skeletal muscle aging, frailty, and senescence.\u201d",
+      "url": "https://doi.org/10.18632/aging.204435"
+    },
+    {
+      "n": 24,
+      "text": "Zemke et al. 2009, American Journal of Respiratory Cell and Molecular Biology. \u201cMolecular staging of epithelial maturation using secretory cell-specific genes as markers.\u201d",
+      "url": "https://doi.org/10.1165/rcmb.2007-0380OC"
+    },
+    {
+      "n": 25,
+      "text": "Woodruff et al. 2007, Proceedings of the National Academy of Sciences. \u201cGenome-wide profiling identifies epithelial cell genes associated with asthma and with treatment response to corticosteroids.\u201d",
+      "url": "https://doi.org/10.1073/pnas.0707413104"
+    },
+    {
+      "n": 26,
+      "text": "Gayvert et al. 2024, Journal of Allergy and Clinical Immunology. \u201cNasal brushing molecular endotyping distinguishes patients with chronic rhinosinusitis with nasal polyps with better response to dupilumab.\u201d",
+      "url": "https://doi.org/10.1016/j.jaci.2024.05.030"
+    },
+    {
+      "n": 27,
+      "text": "Ni et al. 2022, Circulation Research. \u201cFMO2 (flavin containing monooxygenase 2) prevents cardiac fibrosis via CYP2J3-SMURF2 axis.\u201d",
+      "url": "https://doi.org/10.1161/CIRCRESAHA.122.320538"
+    },
+    {
+      "n": 28,
+      "text": "Lewis et al. 2009, Journal of Allergy and Clinical Immunology. \u201cUnique and overlapping gene expression patterns driven by IL-4 and IL-13 in the mouse lung.\u201d",
+      "url": "https://doi.org/10.1016/j.jaci.2009.01.003"
+    }
+  ],
+  "sketch": "sketches/fmo3-age-rise.svg"
+}

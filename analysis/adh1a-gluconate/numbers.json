@@ -1,0 +1,223 @@
+{
+ "adh1b_his48_clsa_pct": 3.0,
+ "gene": {
+  "codon": 294,
+  "donor_offset": 6,
+  "ensembl_release": 116,
+  "exon7_len": 136,
+  "hpa_liver_ntpm": 2559.5,
+  "hpa_liver_over_next": 305,
+  "hpa_next_ntpm": 8.4,
+  "hpa_next_tissue": "duodenum",
+  "mouse_perc_id": [
+   82.9,
+   82.9,
+   84.8
+  ],
+  "n_exons": 9,
+  "nad_flanking": [
+   293,
+   295
+  ]
+ },
+ "gly294": {
+  "metsim": {
+   "beta": -1.3,
+   "maf_pct": 0.6,
+   "n": 6114,
+   "next_metabolite": "arachidonate (20:4n6)",
+   "next_p": 0.00032,
+   "p": 2.8e-27,
+   "rank": 1,
+   "se": 0.12
+  },
+  "ot_pip": 1.0,
+  "ot_sets": 1
+ },
+ "metsim": {
+  "adh1b_gluconate_p": 0.59,
+  "bonferroni": 3.6e-05,
+  "n_below_bonferroni_gly294": 1,
+  "n_below_bonferroni_splice": 1,
+  "n_metabolites": 1391
+ },
+ "n_cohorts_splice_gluconate": 6,
+ "ot": {
+  "by_class": {
+   "ADH1A protein": 1,
+   "ADH1A splicing (liver)": 2,
+   "gluconate": 7,
+   "vitamin D": 15
+  },
+  "gluconate_min_p": 1e-189,
+  "gluconate_min_p_exponent": -189,
+  "gluconate_publications": 6,
+  "protein_beta": -0.786,
+  "protein_n": 10708,
+  "protein_p": 2e-51,
+  "protein_p_exponent": -51,
+  "protein_p_mantissa": 2.0,
+  "splice_sets": 25,
+  "sqtl_beta": 2.15,
+  "sqtl_lead": "4_99185386_C_T",
+  "sqtl_lead_clsa_rank": 2,
+  "sqtl_lead_distance_kb": 95,
+  "sqtl_lead_rsid": "rs77326813",
+  "sqtl_n": 269,
+  "sqtl_p": 9.8e-11,
+  "sqtl_p_exponent": -11,
+  "sqtl_p_mantissa": 9.8,
+  "sqtl_splice_pip": [
+   0.5
+  ],
+  "vitd_beta_min": 0.03
+ },
+ "profile": {
+  "a_absent": 60,
+  "a_rows": 93,
+  "adh1b_max_abs_z": 3.32,
+  "adh1b_rows": 69,
+  "alditol_blood_z": {
+   "arabitol/xylitol": 0.18,
+   "erythritol": 0.5,
+   "mannitol/sorbitol": 0.11,
+   "ribitol": 0.14,
+   "threitol": -0.52
+  },
+  "alditol_max_abs_blood_z": 0.52,
+  "alditol_max_abs_bu_z": 0.54,
+  "alditol_route": false,
+  "aldonate_bu_z": {
+   "arabonate/xylonate": -3.28,
+   "erythronate": 0.32,
+   "galactonate": 1.61,
+   "gulonate": -4.89,
+   "lyxonate": 0.15,
+   "mannonate": -3.44,
+   "ribonate": -0.86,
+   "threonate": 0.49
+  },
+  "aldose_bu_z": {
+   "arabinose": 1.54,
+   "glucose": 0.04,
+   "mannose": -0.27,
+   "xylose": 1.35
+  },
+  "aldose_route": true,
+  "clsa_alditol_ci_upper_max": 0.2,
+  "clsa_alditol_ci_upper_min": 0.13,
+  "clsa_gluconate_ci": [
+   -1.0,
+   -1.12,
+   -0.88
+  ],
+  "csf_files_absent": 48,
+  "gluconate_blood_z": -17.7,
+  "gluconate_bu_z": -16.5,
+  "n_aldonates": 8,
+  "n_aldonates_falling": 3,
+  "precursor_ratio": 0.32,
+  "studies": 153,
+  "sugar_max_abs_bu_z": 1.54
+ },
+ "region": {
+  "clsa_adh1b_p": 0.72,
+  "clsa_adh1b_z": -0.36,
+  "clsa_common_z": 7.86,
+  "clsa_lead": "rs28364331",
+  "clsa_n": 3317,
+  "gckd_lead": "rs28364331",
+  "gckd_urine_adh1b_p": 0.95,
+  "gckd_urine_adh1b_z": 0.06,
+  "gckd_urine_n": 1882
+ },
+ "splice": {
+  "clsa": {
+   "beta": -1.0,
+   "beta3": -0.996,
+   "beta_sd": -1.0,
+   "eaf_pct": 1.4,
+   "n": 8106,
+   "obs_over_exp": 1.0,
+   "p": 2.4e-60,
+   "se_sd": 0.061,
+   "z": -16.39,
+   "z_expected": 16.4
+  },
+  "gckd_plasma": {
+   "beta": -0.46,
+   "beta_sd": -0.56,
+   "n": 4949,
+   "obs_over_exp": 0.52,
+   "obs_over_exp_range": [
+    0.46,
+    0.6
+   ],
+   "p": 7.9e-15,
+   "se_sd": 0.072,
+   "z": -7.77,
+   "z_expected": 15.0
+  },
+  "gckd_urine": {
+   "beta": -0.62,
+   "beta_sd": -0.69,
+   "n": 4891,
+   "obs_over_exp": 0.64,
+   "obs_over_exp_range": [
+    0.57,
+    0.74
+   ],
+   "p": 1.3e-21,
+   "se_sd": 0.072,
+   "z": -9.55,
+   "z_expected": 14.9
+  },
+  "metsim": {
+   "beta": -1.3,
+   "maf_pct": 0.31,
+   "n": 6114,
+   "next_p": 0.0013,
+   "p": 5.1e-15,
+   "rank": 1
+  },
+  "tahir_jhs": {
+   "beta": -1.02,
+   "beta_sd": -1.02,
+   "n": 2466,
+   "p": 1.9e-06,
+   "se_sd": 0.213,
+   "z": -4.77
+  },
+  "wang_brain": {
+   "beta": -0.05,
+   "beta_sd": -0.19,
+   "n": 1016,
+   "obs_over_exp": 0.17,
+   "p": 0.37,
+   "se_sd": 0.209,
+   "z": -0.9,
+   "z_expected": 5.2
+  },
+  "yang_eur": {
+   "beta": -0.13,
+   "beta_sd": -0.41,
+   "n": 2392,
+   "obs_over_exp": 0.38,
+   "p": 0.00042,
+   "se_sd": 0.117,
+   "z": -3.53,
+   "z_expected": 9.2
+  }
+ },
+ "studies_by_cohort": {
+  "CLSA": 19,
+  "GCKD": 43,
+  "Reus_CSF": 28,
+  "Rhee_EUR": 6,
+  "Shin2014": 12,
+  "Tahir_JHS": 1,
+  "Wang_CSF": 20,
+  "Wang_brain": 1,
+  "Yang_EUR": 23
+ }
+}

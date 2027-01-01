@@ -1,0 +1,238 @@
+{
+  "slug": "rnf113a-ortholog-pairing",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Orthology",
+    "CRISPR screens",
+    "Retrogenes"
+  ],
+  "title": "*RNF113A* may look human-only essential partly because Ensembl and Alliance pair it with a rodent-only copy",
+  "short": "RNF113A mouse pairing",
+  "card": "*RNF113A*, needed by human cancer cells, may look dispensable in mouse cells partly because two databases pair it with a rodent-only copy. Such pairings guide which drug targets mouse studies can test.",
+  "significance": "Mouse cells may appear not to need *RNF113A*, needed by nearly every human cancer cell line, partly because two widely used databases match it to a rodent-only copy instead of the mouse gene at the same chromosomal position. In Ensembl release 116 and the Alliance of Genome Resources, the human gene's best partner is the rodent-only copy, which 11 of 12 mouse lines do not need, while three lines from one laboratory need the X-linked copy that shares the human gene's neighbors. This matters beyond one gene. Comparisons of human and mouse essential genes, used to judge which drug targets mouse studies can test, keep one mouse gene per human gene, so a mismatch can hide a mouse requirement and make a gene look human-specific.",
+  "summary": "We propose that *RNF113A* may look essential in human but not mouse cells partly because Ensembl and the Alliance of Genome Resources pair it with *Rnf113a2*, a copy found only in rodents, rather than with the X-linked *Rnf113a1*, the mouse gene at its chromosomal position. Knocking out *RNF113A* depletes 1,157 of 1,178 human cancer lines in DepMap (98.2%), at a median 1.00 times the effect of a typical essential gene, and DepMap lists it as a common essential gene [1]. The Sanger Project Score calls it a dependency in 300 of 325 lines (92.3%) [2]. Ensembl release 116 pairs *RNF113A* one-to-one with *Rnf113a2* and pairs *Rnf113a1* with *RNF113B*, a separate human copy that no human line needs. The Alliance gives *Rnf113a2* its best score, and the new Ensembl platform lists it as the reciprocal best hit (Fig. 1B). *Rnf113a2* stays below half the effect of a typical essential gene in 11 of 12 mouse lines screened genome-wide [3][4], so an analysis that keeps one mouse gene per human gene would call *RNF113A* human-specific.\n\nGene order favors *Rnf113a1*. All 5 genes within 100 kb of human *RNF113A* on Xq24 have mouse orthologs within 109 kb of *Rnf113a1*, and both genes sit head to head with *NDUFA1*, 62 and 81 base pairs apart (Fig. 1A). *Rnf113a2* lies inside an intron of *Bbof1* on mouse chromosome 12 [5], among 7 genes whose human orthologs all sit on 14q24.3, and human *BBOF1* contains no RNF113 gene. This fits the family's history, in which an X-linked retrogene is ancestral to mammals, *Rnf113a2* was inserted later in rodents, and *RNF113B* separately in primates [5][6]. Ensembl's own scores do not support its pairing. The *RNF113A*–*Rnf113a2* pair has a gene-order conservation score of 0 and no whole-genome alignment coverage, a combination shared by 48 of 16,335 human-mouse one-to-one pairs (0.3%). Earlier releases listed both mouse copies or none, NCBI lists only *Rnf113a1*, and MGI and HCOP list both.\n\nIn mouse screens, knocking out *Rnf113a1* depleted RenCa, 4T1, and EMT6 cells by 0.88, 0.98, and 0.76 of a typical essential gene, while *Rnf113a2* stayed at or below 0.07 in the same lines [3] (Fig. 1C). These lines come from one laboratory, and neither copy reached 0.5 in 8 of the 12 lines, including all six screened elsewhere. This pattern fits two copies that compensate for each other, but it could also mean that mouse cells need the gene less than human cells do. *Rnf113a2* knockout mice are viable, with severe defects in sperm production and no overt defects elsewhere [7], and *Rnf113a1* is needed for the survival of neural progenitors [8][9]. Human and mouse orthologs of essential genes often differ in phenotype [10]; here, the pairing chosen for *RNF113A* hides the mouse copy that matches it by gene order. Knocking out both mouse copies, and each alone, with guides unique to each copy would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: gene order around human RNF113A on Xq24 and mouse Rnf113a1 on the X chromosome, and around mouse Rnf113a2 on chromosome 12 and the matching human region on 14q24.3; a grid of how nine orthology resources pair RNF113A with the two mouse copies; knockout depletion of each mouse copy in 12 mouse lines; and knockout depletion of RNF113A and RNF113B in human lines.",
+      "caption": "Human *RNF113A* matches *Rnf113a1* by gene order, but Ensembl 116 and the Alliance pair it with *Rnf113a2*. (A) Genes near each copy from MGI coordinates (GRCh38 and GRCm39), drawn to the same scale, with boxes above the line on the plus strand and below on the minus strand. Gray lines join orthologs. Left, human Xq24 and mouse X; right, a window of mouse chromosome 12 around *Rnf113a2*, which lies inside an intron of *Bbof1* [5], and the matching part of human 14q24.3 (*Zfp410*, the seventh mouse gene within 100 kb, and its human ortholog lie beyond the left edge). The dashed line marks the Ensembl 116 and Alliance pairing. (B) Mouse partners of *RNF113A* in each resource: Ensembl BioMart releases 113 to 116, the new Ensembl platform, Alliance combined orthology, HCOP, NCBI Gene, and MGI homology classes. Dark cells, the sole or best partner; light cells, one of several; percentages, protein identity. (C) Knockout depletion of each copy in 12 mouse lines from BioGRID ORCS 2.0.19 (exploratory), scaled so that 0 is the median of nonessential control genes and 1 the median of common essential control genes (mouse one-to-one orthologs of DepMap's controls); the later time point for lines screened twice and the mean of replicate screens otherwise (JM8.F6 *Rnf113a2*, one screen). The line separates the six lines screened in one study from the six screened in six other studies. (D) DepMap 24Q4 gene effect (sign reversed) for *RNF113A* and *RNF113B* in 1,178 human lines; bars, medians; values beyond the axis are drawn at the edge.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Nearly every human cancer line needs *RNF113A*, and none needs the second human copy, *RNF113B*.",
+      "body": "In DepMap, knocking out *RNF113A* depletes 1,157 of 1,178 lines (98.2%) with a median effect of 1.00, the size of a typical essential gene, and DepMap lists it as a common essential gene [1]. The Sanger Project Score calls it a dependency in 300 of 325 lines, with a median scaled Bayes factor of 1.23 [2]. *RNF113B*, a primate copy on chromosome 13, scores −0.09 in DepMap (0 of 1,178 lines dependent) and −0.10 in the Sanger screens (0 of 325), so the human requirement rests on *RNF113A* alone (Fig. 1D).",
+      "limitations": "Both collections are Cas9 knockout screens of cancer lines, so they do not show how much normal human cells need the gene.",
+      "data": "DepMap 24Q4 CRISPR gene effect, dependency probability, and inferred common essential genes; Sanger Project Score essentiality matrices.",
+      "method": "Chronos gene effect with the sign reversed (0 for nonessential genes, 1 for the median common essential gene); a line is dependent at a dependency probability of 0.5 or more. Sanger Bayes factors scaled with DepMap's common essential and nonessential control genes."
+    },
+    {
+      "heading": "Gene order places *Rnf113a1* at the position of *RNF113A*, and *Rnf113a2* in a block where humans carry no copy.",
+      "body": "All 5 genes within 100 kb of *RNF113A* on human Xq24 (*RPL39*, *UPF3B*, *NDUFA1*, *AKAP14*, and *NKAP*) have their mouse orthologs on the X chromosome within 109 kb of *Rnf113a1*, and none near *Rnf113a2*. Both *RNF113A* and *Rnf113a1* sit head to head with *NDUFA1*, 62 and 81 base pairs apart (Fig. 1A). *Rnf113a2* lies inside an intron of *Bbof1* on mouse chromosome 12 [5], and the human orthologs of all 7 genes within 100 kb of it lie on 14q24.3. GENCODE v44 lists no RNF113 gene, pseudogene or otherwise, within human *BBOF1*, and places the two human copies on Xq24 (*RNF113A*) and chromosome 13 (*RNF113B*). This matches the published history of the family, in which *Rnf113a2* arose by a later insertion in rodents and *RNF113B* by a separate one in primates [5][6].",
+      "limitations": "Gene order identifies the positional ortholog but does not show that the two mouse copies have kept different functions; both are broadly expressed in mouse [9].",
+      "data": "MGI mouse-human homology classes with GRCh38 and GRCm39 coordinates (December 21, 2026); GENCODE v44.",
+      "method": "Genes overlapping the 100 kb on either side of each locus; orthologs through shared MGI homology classes; distances from the start of *Rnf113a1* to the farthest end of each ortholog; GENCODE v44 genes of all types overlapping human *BBOF1*."
+    },
+    {
+      "heading": "Orthology resources disagree, and Ensembl's one-to-one pairing of *RNF113A* with *Rnf113a2* has no gene-order or alignment support.",
+      "body": "Ensembl releases 113 and 115 listed both copies as one-to-many orthologs of *RNF113A* (87.8% protein identity for *Rnf113a1* and 88.9% for *Rnf113a2*), and release 114 listed none. Release 116 pairs *RNF113A* one-to-one with *Rnf113a2* (88.6%) with a gene-order conservation score of 0, whole-genome alignment coverage of 0, and no high-confidence flag. It pairs *Rnf113a1* one-to-one with *RNF113B* (64.6%) at high confidence. Among all 16,335 human-mouse one-to-one pairs in release 116, 48 (0.3%) have both scores at 0 and 639 (3.9%) lack the high-confidence flag. The new Ensembl platform lists *Rnf113a2* as the reciprocal best hit (91.0%) and gives no human partner for *Rnf113a1*. The Alliance supports *Rnf113a2* with 9 of 10 methods and its best score, and *Rnf113a1* with 5 of 10. NCBI lists only *Rnf113a1*, MGI puts each copy in its own class with *RNF113A*, and HCOP lists both, with 8 and 7 supporting sources (Fig. 1B).",
+      "limitations": "Protein identity barely separates the copies (87.8% against 88.9% in Ensembl), so methods that rely on sequence similarity can reasonably prefer either. These resources change with each release; the calls are those of the files downloaded in December 2026.",
+      "data": "Ensembl BioMart releases 113 to 116; Ensembl Compara 116 mouse homology file; new Ensembl platform human homology file (release 2026_04); Alliance combined orthology; HCOP; NCBI Gene orthologs; MGI homology classes.",
+      "method": "Rows linking *RNF113A* or *RNF113B* to either mouse copy in each file. Gene-order conservation score, whole-genome alignment coverage, and high-confidence flag as reported by Ensembl Compara; the comparison set is every one-to-one pair between a mouse and a human gene in the release 116 mouse file. The new platform's homology file lists only best hits (reciprocal or one-way) of each gene, and *Rnf113a1* does not appear in it."
+    },
+    {
+      "heading": "Knocking out *Rnf113a1* alone depletes three mouse lines, in which *Rnf113a2* knockout has little effect.",
+      "body": "In genome-wide screens of six mouse cancer lines by one laboratory [3], *Rnf113a1* scored 0.88 in RenCa, 0.98 in 4T1, and 0.76 in EMT6, while *Rnf113a2* scored 0.07, −0.04, and 0.05. In MC38-OVA, *Rnf113a1* scored 0.41 at the later time point and 0.57 at the earlier one, and it passed the 95th percentile of nonessential genes in 4 lines. B16-MO4 depended on *Rnf113a2* (0.70) more than on *Rnf113a1* (0.37), and CT26 on neither (Fig. 1C). Each line recovered 80% to 97% of essential genes at the 95th percentile of nonessentials, averaging replicate screens. Mouse cells can therefore need the X-linked copy at the level of a typical essential gene. An analysis that scores only *Rnf113a2* would miss this requirement.",
+      "limitations": "This comparison is exploratory, and all lines with a clear *Rnf113a1* requirement come from one study with one library and one scoring method (BAGEL Bayes factors).",
+      "data": "BioGRID ORCS 2.0.19: 22 genome-wide knockout screens of 12 mouse lines from 7 studies; MGI mouse-human homology classes.",
+      "method": "Each screen's effect-size column (or −log10 of the MaGeCK score where no effect size is given) scaled with mouse one-to-one orthologs of DepMap's controls; the later time point for each line screened twice and the mean of replicate screens otherwise (one of the two JM8.F6 screens does not score *Rnf113a2*, so its value comes from the other). A line counts as depleted at 0.5 or more. The screens are every pooled genome-wide knockout screen of mouse cell proliferation in culture without added treatment that has full gene scores in ORCS, except one of immortalized chromaffin cells that recovered at most 27% of essential genes."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Neither mouse copy alone is needed in 8 of the 12 lines, including every line screened outside one laboratory",
+      "body": "In CT26, MC38-OVA, Ba/F3, NIH 3T3, JM8.F6, Treg, R1 ESC, and YUMM1.7 cells, both copies scored below 0.5, and in the six lines from other laboratories the highest value of either copy was 0.29. If the two copies compensate for each other, single knockouts miss a shared requirement; if they do not, mouse cells may need the RNF113 family less than human cells do. Either way, correcting the pairing does not by itself make *RNF113A* a shared dependency, and no screen has removed both copies."
+    },
+    {
+      "heading": "The *Rnf113a1* requirement rests on one laboratory, one library, and one scoring method",
+      "body": "RenCa, 4T1, and EMT6 were all screened in one study with the same library and Bayes-factor scoring [3], and MC38-OVA crosses 0.5 only at the earlier time point. CT26, screened in the same study, shows no need for *Rnf113a1* (0.01). The other laboratories report different scores (CRISPR scores, CasTLE effects, log2 fold changes, and MaGeCK statistics), so part of the contrast between laboratories may come from scoring."
+    },
+    {
+      "heading": "Guides designed against one mouse copy may also cut the other",
+      "body": "Of the 142 Cas9 sites with an NGG PAM in the *Rnf113a1* coding sequence, 11 occur exactly in *Rnf113a2* and 32 more with a single mismatch. The library guides were not checked against both copies here. A guide that cuts both turns a single knockout into a double knockout, which could inflate the apparent requirement for *Rnf113a1* in the three lines or for *Rnf113a2* in B16-MO4."
+    },
+    {
+      "heading": "Analyses that use NCBI, MGI, or HCOP, or that keep every mouse copy, would not be misled",
+      "body": "NCBI lists only *Rnf113a1*, and MGI and HCOP list both copies, so the problem arises only where a single one-to-one partner is taken from Ensembl 116, the new Ensembl platform, or the Alliance's best score. We did not measure how many published comparisons of human and mouse essential genes used such a call for *RNF113A*."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Score every mouse copy across public screens",
+        "plan": "For each human common essential gene whose one-to-one mouse partner in Ensembl or the Alliance has no gene-order or alignment support, recompute mouse essentiality using the positional ortholog and every mouse copy in all genome-wide mouse screens.",
+        "outcomes": "If several genes move from human-only to shared, the pairing problem is general and cross-species essential gene lists need revision. If *RNF113A* stays the only clear case, the finding is a single-gene correction. If positional orthologs are no more often essential than the chosen partners, the claim weakens."
+      },
+      {
+        "title": "Single and double knockouts in mouse lines",
+        "plan": "In CT26, Ba/F3, NIH 3T3, and RenCa cells, knock out *Rnf113a1*, *Rnf113a2*, or both with guides that have no exact or one-mismatch site in the other copy, rescue each knockout with a guide-resistant cDNA, and follow growth for three weeks.",
+        "outcomes": "Strong support if the double knockout depletes all four lines while single knockouts deplete only RenCa, meaning mouse cells share the requirement. Partial support if copy-specific *Rnf113a1* guides reproduce the RenCa result but double knockouts spare the other lines. Against the claim if double knockouts leave growth unchanged, which would point to a real difference between species."
+      },
+      {
+        "title": "Cross-species rescue in human cells",
+        "plan": "In two human cancer lines, knock out *RNF113A* and express guide-resistant mouse *Rnf113a1* or *Rnf113a2* cDNA at matched levels, measuring growth over three weeks.",
+        "outcomes": "If both mouse proteins restore growth, the copies are interchangeable and the mouse difference lies in dosage or redundancy. If only *Rnf113a1* restores growth, the positional ortholog is also the functional one. If neither does, the human protein has diverged from both."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How many other human-only essential genes rest on a one-to-one call to a rodent-specific copy?",
+      "a": "Rodents and primates each gained gene copies after they split, and methods based on sequence similarity can prefer a newer copy over the positional one. A screen of human common essential genes whose chosen mouse partner lacks gene-order and alignment support would show whether *RNF113A* is an isolated case."
+    },
+    {
+      "q": "Should comparisons of human and mouse screens require positional support for ortholog pairs?",
+      "a": "Gene order is independent of sequence similarity and is available for most human-mouse pairs. Requiring it, or scoring every mouse copy, would cost little and would flag cases like this one before a gene is called human-specific."
+    }
+  ],
+  "prior_art": "The history of the RNF113 family is published, with an X-linked retrogene ancestral to mammals, *Rnf113a2* inserted into a rodent intron, and *RNF113B* into a primate one [5][6]. *Rnf113a2* knockout mice are viable with defects in sperm production [7], *Rnf113a1* is needed for neural development [8][9], and human and mouse orthologs of essential genes often differ in phenotype [10]. We show that Ensembl 116 and the Alliance pair *RNF113A* with *Rnf113a2* in a call without gene-order or alignment support, which can make *RNF113A* look human-only essential, and that knocking out its positional ortholog *Rnf113a1* depletes three mouse lines.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "CRISPR gene effect and dependency probability (1,178 lines), inferred common essential genes, and common essential and nonessential control genes.",
+      "links": [
+        {
+          "label": "figshare 27993248",
+          "url": "https://doi.org/10.25452/figshare.plus.27993248"
+        }
+      ]
+    },
+    {
+      "name": "Sanger Project Score",
+      "detail": "Binary dependency calls and Bayes factors for 325 lines.",
+      "links": [
+        {
+          "label": "cog.sanger.ac.uk",
+          "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+        }
+      ]
+    },
+    {
+      "name": "BioGRID ORCS 2.0.19",
+      "detail": "22 genome-wide mouse knockout screens of 12 lines from 7 studies.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org",
+          "url": "https://orcs.thebiogrid.org/"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl",
+      "detail": "BioMart human-mouse orthologs for releases 113 to 116, the release 116 Compara mouse homology file with gene-order and alignment scores, and the new Ensembl platform's human homology file.",
+      "links": [
+        {
+          "label": "Compara 116 homologies",
+          "url": "https://ftp.ensembl.org/pub/release-116/tsv/ensembl-compara/homologies/mus_musculus/"
+        },
+        {
+          "label": "Ensembl archives",
+          "url": "https://www.ensembl.org/info/website/archives/index.html"
+        }
+      ]
+    },
+    {
+      "name": "Alliance, HCOP, NCBI Gene, and MGI",
+      "detail": "Alliance of Genome Resources combined orthology, HGNC HCOP human-mouse orthologs, NCBI gene_orthologs, and the MGI mouse-human homology report with genome coordinates.",
+      "links": [
+        {
+          "label": "Alliance downloads",
+          "url": "https://www.alliancegenome.org/downloads"
+        },
+        {
+          "label": "HCOP",
+          "url": "https://www.genenames.org/tools/hcop/"
+        },
+        {
+          "label": "NCBI Gene",
+          "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/"
+        },
+        {
+          "label": "MGI reports",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44 and Ensembl coding sequences",
+      "detail": "Human gene annotation; coding sequences of mouse *Rnf113a1* and *Rnf113a2* from the Ensembl REST service.",
+      "links": [
+        {
+          "label": "GENCODE",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        },
+        {
+          "label": "Ensembl REST",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 2,
+      "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR–Cas9 screens.”",
+      "url": "https://doi.org/10.1038/s41586-019-1103-9"
+    },
+    {
+      "n": 3,
+      "text": "Lawson et al. 2020, Nature. “Functional genomic landscape of cancer-intrinsic evasion of killing by T cells.”",
+      "url": "https://doi.org/10.1038/s41586-020-2746-2"
+    },
+    {
+      "n": 4,
+      "text": "Oughtred et al. 2021, Protein Science. “The BioGRID database: a comprehensive biomedical resource of curated protein, genetic, and chemical interactions.”",
+      "url": "https://doi.org/10.1002/pro.3978"
+    },
+    {
+      "n": 5,
+      "text": "Szcześniak et al. 2011, Molecular Biology and Evolution. “Primate and rodent specific intron gains and the origin of retrogenes with splice variants.”",
+      "url": "https://doi.org/10.1093/molbev/msq260"
+    },
+    {
+      "n": 6,
+      "text": "Carelli et al. 2016, Genome Research. “The life history of retrocopies illuminates the evolution of new mammalian genes.”",
+      "url": "https://doi.org/10.1101/gr.198473.115"
+    },
+    {
+      "n": 7,
+      "text": "Brattig-Correia et al. 2024, eLife. “The conserved genetic program of male germ cells uncovers ancient regulators of human spermatogenesis.”",
+      "url": "https://doi.org/10.7554/eLife.95774"
+    },
+    {
+      "n": 8,
+      "text": "Tsampoula et al. 2022, Stem Cells. “The neurodevelopmental disorders associated gene *Rnf113a* regulates survival and differentiation properties of neural stem cells.”",
+      "url": "https://doi.org/10.1093/stmcls/sxac030"
+    },
+    {
+      "n": 9,
+      "text": "Warwick Vesztrocy et al. 2025, Genome Research. “Unveiling the functional fate of duplicated genes through expression profiling and structural analysis.”",
+      "url": "https://doi.org/10.1101/gr.280166.124"
+    },
+    {
+      "n": 10,
+      "text": "Liao and Zhang 2008, Proceedings of the National Academy of Sciences. “Null mutations in human and mouse orthologs frequently result in different phenotypes.”",
+      "url": "https://doi.org/10.1073/pnas.0800387105"
+    }
+  ],
+  "sketch": "sketches/rnf113a-ortholog-pairing.svg"
+}

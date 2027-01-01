@@ -1,0 +1,174 @@
+{
+  "slug": "cetartiodactyl-hvem-loss",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Drug safety",
+  "topics": ["Immune checkpoints", "Gene loss", "Species differences"],
+
+  "title": "Pigs, cattle, sheep, camels, and whales may lack working HVEM, so they cannot model drugs acting through it",
+  "short": "Cetartiodactyl HVEM loss",
+  "card": "Every pig, cow, sheep, camel, and whale genome examined lacks an intact gene for HVEM, an immune checkpoint. These animals may not model HVEM-pathway drugs, and pig donor organs would carry none.",
+
+  "significance": "Pigs, cattle, sheep, camels, whales, and their relatives may all live without HVEM, a protein used by most mammals, people included, to restrain their immune cells. No genome examined from this group has an intact copy of the gene, and nearly all carry disabling mutations. Pig spleen RNA shows no reads on the gene's remnants. This would matter because pigs serve both as a large-animal model and as gene-edited donors of organs now transplanted into people, and studies in pigs could not reveal what a drug or graft does through HVEM. Antibodies that block or stimulate HVEM's inhibitory partner BTLA, and antibodies against its activating partner LIGHT, have reached clinical trials. A pig kidney or heart in a person would also offer human T cells no HVEM to engage.",
+
+  "summary": "We propose that pigs, ruminants such as cattle and sheep, camelids, and whales and hippos all lack a working *TNFRSF14* gene, which encodes HVEM, so these animals cannot model drugs or transplant immunology that act through HVEM. HVEM is a receptor of the tumor necrosis factor family with two kinds of partners: it binds the inhibitory receptors BTLA and CD160 on lymphocytes and so restrains them, and it binds the activating ligands LIGHT and lymphotoxin-α [1][2][3][4]. Mice lacking HVEM have T cells that respond more strongly to stimulation and fare worse in models of autoimmune disease [5]. Drugs aimed at this axis are in clinical development. Tifcemalimab, an antibody against BTLA, is in a phase 3 trial in limited-stage small-cell lung cancer [6]. LY3361237, described as a BTLA agonist antibody [7], was tested in a phase 2 trial in lupus [8], and a LIGHT-neutralizing antibody was tested in 83 patients with COVID-19 pneumonia and respiratory distress [9].\n\nTOGA projects human genes onto other mammal genomes and calls gene losses. In its public tables for 681 assemblies [10], *TNFRSF14* is called lost in all 139 cetartiodactyl assemblies with a definite call, and none of the 151 cetartiodactyl assemblies is called intact. Among the 530 other mammal assemblies, 318 keep an intact or partially intact gene (Fig. 1B). Ruminants and whales share a one-base deletion at human codon 89, in exon 3. It is present in 95 of the 135 ruminant and whale assemblies with a projection of the gene and in none outside these two groups. Pigs and camelids carry other frameshifts, stop codons, and exon deletions (Fig. 1A, C). By contrast, LIGHT and its other receptor, LTBR, are called intact in 139 and 136 of the 151 assemblies (Fig. 1D). Neither NCBI nor Ensembl lists an HVEM gene for any cetartiodactyl, though both list the neighboring gene *PRXL2B* in many. A 2021 patent noted in passing that no HVEM homolog had been identified in pigs or cows [11].\n\nBecause TOGA's calls depend on alignment chains to the human genome, we examined the locus directly in current RefSeq assemblies of two pigs, cattle, and the bottlenose dolphin. In each, the stretch between *HES5* and *PRXL2B*, the genes that flank *TNFRSF14* in humans, is 21.4 to 29.1 kb long with no assembly gaps (Fig. 2A). With miniprot [12], the human HVEM protein does not align anywhere in these windows or elsewhere in the four genomes. In a horse genome, it aligns along its full length between the same genes, with no frameshift or stop. Exon searches recover only one to three of the eight coding exons in each assembly, all of them partially (Fig. 2B). The dolphin exon-3 remnant carries the codon-89 deletion, and both pigs carry a deletion at codon 79 also reported by TOGA. In a pig spleen RNA-seq run of 44.9 million reads, a whole-genome alignment placed only 4 unspliced reads in the window, none of them on the exon remnants, compared with 359 on exons of the neighboring gene *PANK4* (Fig. 2C).\n\nIf the loss holds, these animals cannot show what blocking the interaction of HVEM with BTLA does, because the interaction does not exist in them. Pig studies of anti-LIGHT antibodies would capture mainly LIGHT's action through LTBR. Pig organs now transplanted into people carry 10 to 69 genetic edits [13][14]. They would present no HVEM to the BTLA and CD160 receptors of human T cells, which could remove one inhibitory signal at the graft. The absence of HVEM in these animals is not evidence that blocking it is safe in people. In human germinal-center lymphomas, loss of HVEM drives B-cell growth [15]. Looking for HVEM protein in pig and cattle lymphocytes, and testing whether human HVEM on pig endothelial cells dampens human T-cell responses, would be the most direct tests.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: the human HVEM coding exons and protein domains with the frameshifts and stop codons that TOGA reports in ruminants and whales, pig, and dromedary; stacked bars of TOGA calls by mammal group showing loss in every cetartiodactyl group and intact genes in most other mammals; bars showing the codon-89 deletion only in ruminants and whales; and a grid of calls for HVEM and its partners BTLA, CD160, LIGHT, and LTBR.",
+      "caption": "Every cetartiodactyl assembly that TOGA could assess has lost *TNFRSF14*, and ruminants and whales share one deletion. (A) Human HVEM coding exons and protein domains (UniProt Q92956; CRD, cysteine-rich domain; TM, transmembrane helix), with the inactivating mutations TOGA reports: the one-base deletion at codon 89 shared by 95 ruminant and whale assemblies, and the unmasked frameshifts and stop codons of the pig (susScr11) and dromedary (HLcamDro3A) assemblies, with the exons TOGA reports deleted in them (dotted). (B) TOGA gene-level calls for *TNFRSF14* across 681 mammal assemblies, by group, colored as in D; numbers at right are assemblies called intact or partially intact. (C) Share of assemblies with a *TNFRSF14* projection that carry the codon-89 deletion, by group. (D) TOGA calls for HVEM and its partners BTLA, CD160, LIGHT (*TNFSF14*), and LTBR, by group. Intact includes partially intact; missing or other includes missing, partially missing, and paralogous projection calls. TOGA's *BTLA* losses in pigs and camelids, and its *CD160* losses in ruminants, conflict with NCBI's protein-coding *BTLA* and *CD160* records for pig and cattle.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: the region between HES5 and PRXL2B drawn to scale in human, horse, two pig, cattle, and dolphin assemblies, with all exons in human, most in horse (which carries two copies of the gene), and a few fragments in the others; a grid of the eight human coding exons found in each assembly, with protein alignment and intact copies at zero for pig, cattle, and dolphin; and pig spleen RNA-seq coverage with reads on the flanking genes and only four in the HVEM region.",
+      "caption": "The gap-free region between the flanking genes holds no HVEM reading frame in pig, cattle, or dolphin, and pig spleen RNA shows only four unspliced reads there, none on the exon remnants. (A) The region from *HES5* to *PRXL2B* in each assembly, drawn to scale with *HES5* on the left; green boxes are *HES5* and *PRXL2B*, the dashed box is the window searched, labeled with its length and number of unknown bases (N), and marks are human exons found by blastn, colored as in B. The horse window also contains a second, *TNFRSF14*-like gene, so horse exon results are not shown in B. (B) Human coding exons found in each window (blue, found; magenta, found with a frameshift; gray, not found), share of the human protein aligned by miniprot in the window, and intact HVEM copies found by miniprot anywhere in the genome (not searched in human). The cattle exon-5 frameshifts are a two-base deletion and a two-base insertion that restore the frame, and TOGA pairs the two-base deletion in pig exon 5 with a nearby one-base deletion that does the same. The dolphin exon-8 match lies on the opposite strand. (C) Pig spleen RNA-seq reads (SRR35488144) per 250-bp bin across the Sscrofa11.1 locus, counting reads whose whole-genome alignment confirms the placement; bars on top mark the flanking genes (green) and the HVEM exon remnants (colored as in B), and the shaded box the window.",
+      "after": 3
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "TOGA calls *TNFRSF14* lost in all 139 cetartiodactyl assemblies it could assess and intact in none of 151, while most other mammals keep it.",
+      "body": "TOGA projects each human gene onto other mammal genomes and classifies it from the mutations it finds [10]. Of the 151 cetartiodactyl assemblies in its human-reference tables, 139 are called lost, 7 uncertain loss, and 5 missing; none is called intact or partially intact (Fig. 1B). The lost calls cover 76 of 80 ruminant assemblies, among them cattle, yak, bison, buffalo, sheep, goats, deer, giraffes, and mouse-deer; all 3 assemblies of pigs and their relatives (pig, babirusa, and peccary); all 11 camelid assemblies; and 49 of 57 whale and hippo assemblies. Among the other 530 mammal assemblies, 260 are called intact, 58 partially intact, and 31 lost.",
+      "limitations": "Several assemblies are fragmented, some come from the same animals, and TOGA calls depend on alignment chains to the human genome, so an exon missing from an assembly can look like a loss. The 7 uncertain calls are not losses either way.",
+      "data": "TOGA gene-loss tables, human hg38 reference (loss_summ_data), 681 assemblies.",
+      "method": "Gene-level classes are read from the GENE rows of each assembly's table for *TNFRSF14* (ENSG00000157873). Groups follow TOGA's order folders (Ruminantia, Suina, Tylopoda, and Whippomorpha), and intact counts include partially intact calls."
+    },
+    {
+      "heading": "Ruminants and whales share the same one-base deletion in exon 3, while pigs and camelids carry different disabling mutations.",
+      "body": "TOGA lists the inactivating mutations of each projection [10]. A one-base deletion at human codon 89, in exon 3, is present in 55 of 79 ruminant assemblies and 40 of 56 whale and hippo assemblies with a projection of the gene, and in none of the 3 assemblies of pigs and their relatives, the 11 camelid assemblies, or the 511 assemblies of other mammals (Fig. 1C). A lesion shared by these two lineages points to a single inactivation in the common ancestor of ruminants and whales. The pig assembly carries frameshifts at codons 62 and 79 and a stop codon at codon 97, with exons 1 and 6 to 8 deleted. The dromedary assembly carries frameshifts at codons 13, 30, 55, and 76, with exons 4 to 8 deleted (Fig. 1A). Pigs and camelids therefore lost the gene through separate mutations, or the gene decayed in its own way in each lineage after an older loss.",
+      "limitations": "Projections differ in completeness, so ruminant and whale projections without the deletion may simply not cover that part of exon 3. Another 12 ruminant and whale assemblies (3 and 9) carry a one-base deletion at codon 90 instead, and no other assembly does. Human codons 89 and 90 meet in a pair of C bases, so this may be the same deletion placed one base later. These assemblies are not counted. Shared mutations in assemblies from the same animal are not independent observations.",
+      "data": "TOGA inactivating-mutation tables (geneInactivatingMutations), human hg38 reference, 681 assemblies.",
+      "method": "An assembly carries the shared deletion when TOGA lists, for any of its projections, a one-base frameshifting deletion at exon 3, codon 89 of transcript ENST00000355716, masked or not. Lesions shown for the pig (susScr11) and dromedary (HLcamDro3A) assemblies are TOGA's unmasked frameshifts and stop codons and its deleted exons."
+    },
+    {
+      "heading": "In current RefSeq assemblies of two pigs, cattle, and the bottlenose dolphin, the gap-free region between the flanking genes holds no HVEM reading frame.",
+      "body": "In humans, *TNFRSF14* lies between *HES5* and *PRXL2B* on chromosome 1. We located these genes in the RefSeq annotation of four assemblies: pig Sscrofa11.1, a 2025 assembly of a second, crossbred pig (Sscrofa_HxYL v2.0), cattle ARS-UCD2.0, and bottlenose dolphin mTurTru1 (Fig. 2A). The windows between them are 21.4 to 29.1 kb long, contain no unknown bases, and carry no annotated *TNFRSF14*. The human HVEM protein did not align with miniprot [12] anywhere in these windows, or anywhere else in the four genomes. In a horse genome, it aligned between the same flanking genes along 100% of its length, with no frameshifts or stops and 54.3% identity. Searching each human coding exon found exons 3 to 5 in both pigs, exon 5 in cattle, and exon 3 and a fragment matching exon 8 in the dolphin, each covering 53% to 85% of the exon (Fig. 2B). Both pig assemblies carry a one-base deletion at codon 79, which TOGA also reports, and the dolphin exon 3 carries the codon-89 deletion shared by ruminants and whales.",
+      "limitations": "Exon-by-exon searches miss exons that have diverged beyond recognition, so the missing exons may be decayed rather than deleted. Near codon 79 the search also places a one-base insertion and a one-base deletion that cancel in horse and dolphin, so the pig deletion there rests partly on TOGA reporting it too. TOGA places the dolphin deletion one codon later, at codon 90, in its own bottlenose dolphin assemblies. The four assemblies come from three species, and three of them from the same animals that TOGA used.",
+      "data": "NCBI RefSeq assemblies and annotation: Sscrofa11.1, Sscrofa_HxYL v2.0, ARS-UCD2.0, mTurTru1.mat.Y, horse TB-T2T, and GRCh38.p14 chromosome 1; UniProt Q92956; Ensembl ENST00000355716.",
+      "method": "The window runs from the end of *HES5* to the start of *PRXL2B* (FAM213B in the Sscrofa11.1 annotation). Human HVEM was aligned with miniprot to each window, at default and relaxed settings, and to each whole genome; an intact copy covers at least 90% of the protein with no frameshift or stop. Each human exon was searched with blastn (word size 7, E ≤ 0.001), and indels and stops were read within the best local alignment; two frameshifts within 30 nt whose lengths sum to a multiple of 3 count as compensated."
+    },
+    {
+      "heading": "Pig spleen RNA shows no reads on the HVEM exon remnants and only four unspliced reads in the region, while the neighboring genes are covered.",
+      "body": "We aligned all 44.9 million reads of a wild-type pig spleen RNA-seq run (SRR35488144) to the Sscrofa11.1 locus from *PANK4* to *MMEL1* and kept reads whose whole-genome alignment confirmed the placement. Of these, 359 fell on exons of *PANK4* and 68 on exons of *PRXL2B*. Only 4 fell in the 21.6-kb window between *HES5* and *PRXL2B*, from 2 read pairs. All of them were unspliced, and none lay on the exon remnants (Fig. 2C). Before the whole-genome check, 6,624 reads had aligned in the window, none of them on the exon remnants. All but those 4 lost a confident placement there when realigned to the whole genome, consistent with reads from repeats found elsewhere.",
+      "limitations": "This is one run from one tissue of one animal, and no cattle, sheep, or whale RNA was checked. Spleen is rich in the lymphocytes on which HVEM acts [1], but another tissue could still use a transcript from this region.",
+      "data": "SRA run SRR35488144 (BioProject PRJNA1330310; wild-type pig spleen, 3 months of age); Sscrofa11.1 genome and RefSeq annotation.",
+      "method": "Reads were streamed from the SRA, aligned with minimap2 (splice:sr) to the locus, and kept with MAPQ ≥ 20, at least 40 aligned bases, and at most 3% mismatches and indels. Each kept read was realigned to the whole Sscrofa11.1 genome and counted only if its primary alignment (MAPQ ≥ 20) fell in the locus; gene counts are reads overlapping RefSeq exons."
+    },
+    {
+      "heading": "Neither NCBI nor Ensembl lists an HVEM ortholog in any cetartiodactyl, although both list the neighboring gene *PRXL2B* in many.",
+      "body": "NCBI Gene has no *TNFRSF14* record for pig, cattle, sheep, goat, bottlenose dolphin, or dromedary, while it has protein-coding *BTLA* and *CD160* records for pig and cattle. Its 317 orthologs of human *TNFRSF14* include 170 mammals and no cetartiodactyl, whereas its 633 orthologs of *PRXL2B* include 58 cetartiodactyl species. Ensembl Compara lists 530 *TNFRSF14* orthologues in 154 species, none of them among the 19 cetartiodactyl genomes in its gene trees, and it lists *PRXL2B* in 17 of these genomes.",
+      "limitations": "Annotation pipelines can drop a real gene that is hard to assemble or model, so missing records are consistent with a loss but do not show it on their own.",
+      "data": "NCBI Datasets gene and ortholog records; Ensembl REST homology and genome lists (read December 27, 2026).",
+      "method": "Orthologs are counted from NCBI Datasets for genes 8764 (*TNFRSF14*) and 127281 (*PRXL2B*), unfiltered and filtered to mammals (taxon 40674) and Cetartiodactyla (taxon 91561), and from Ensembl Compara for ENSG00000157873 and ENSG00000157870. An Ensembl species counts as cetartiodactyl when it is among the Ensembl reference genomes of the taxon Cetartiodactyla that take part in Compara; breed and strain assemblies are left out."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "NCBI annotates *BTLA* and *CD160* in pig and cattle, so another ligand may stand in for HVEM",
+      "body": "NCBI annotates protein-coding *BTLA* and *CD160* genes in pig and cattle, and TOGA calls *BTLA* intact or partially intact in 59 of 80 ruminant assemblies (Fig. 1D). A receptor that is kept after its known ligand is lost presumably still has a function, perhaps through another ligand. Drugs that act on BTLA itself, such as agonist antibodies, could then still have effects in pigs and cattle, and only the part of their action that runs through HVEM would be missing. TOGA's calls of *BTLA* as lost in pigs and camelids, and of *CD160* as lost in 69 of 80 ruminant assemblies, conflict with these NCBI records and are not used here."
+    },
+    {
+      "heading": "Protein was not measured, and the RNA check covers a single pig spleen sample",
+      "body": "Searches with human exons can miss exons that have diverged far, and the direct reading covers four assemblies of three species, three of them from the animals TOGA used. The RNA check is one spleen sample from one pig, and no cattle, sheep, camel, or whale tissue was examined. Staining or mass spectrometry of pig and cattle lymphocytes for HVEM, with human cells as controls, would be the most direct test."
+    },
+    {
+      "heading": "The gene sits in a GC-rich region where gene-loss calls are noisy in other mammals too",
+      "body": "The windows are 59.5% to 63.4% GC in the cetartiodactyl assemblies and 59.9% in human, and TOGA calls *TNFRSF14* lost in 31 and uncertain in 140 of the other 530 mammal assemblies, a sign that this region is hard to align. TOGA's losses of *BTLA* in pigs and *CD160* in ruminants also conflict with NCBI records, so its calls alone are not decisive. The windows contain no gaps, both pig assemblies carry the codon-79 deletion, and the dolphin carries the codon-89 deletion found by TOGA in 95 of 135 ruminant and whale assemblies. These points argue against assembly error, but single frameshifts in such sequence deserve confirmation by resequencing."
+    },
+    {
+      "heading": "A natural knockout in livestock does not show that blocking HVEM signals is safe in people",
+      "body": "HVEM restrains lymphocytes. Mice lacking it have T cells that respond more strongly to stimulation, fare worse in a model of autoimmune hepatitis, and are more susceptible to an experimental autoimmune disease of the brain [5]. In human germinal-center lymphomas, loss of HVEM drives B-cell proliferation [15]. Cetartiodactyls may have compensated for the loss in ways people have not, so their health says little about what removing HVEM signals would do in a human immune system."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Check transcripts across species and tissues",
+        "plan": "Align public RNA-seq of lymph node, spleen, thymus, and blood cells from pigs, cattle, sheep, camels, and dolphins to the region between *HES5* and *PRXL2B*, keep only reads that the whole genome places there, and look for spliced reads that join any exon remnants.",
+        "outcomes": "No reads in any species or tissue would support a loss across the group. Low-level, unspliced reads would suggest a transcribed pseudogene without protein, and a spliced transcript with an open reading frame in any species would narrow the claim to the others."
+      },
+      {
+        "title": "Look for the protein and for BTLA binding",
+        "plan": "Search mass spectrometry data from pig and cattle lymphocytes for peptides of any HVEM-like protein, and stain these cells with a labeled BTLA ectodomain from the same species, with human lymphocytes and human BTLA as controls.",
+        "outcomes": "No peptides and no BTLA binding would confirm that these animals offer BTLA no ligand. BTLA binding without HVEM peptides would point to another ligand, which would itself be worth studying. HVEM peptides would argue against the loss."
+      },
+      {
+        "title": "Test human HVEM on pig cells",
+        "plan": "Express human HVEM in pig aortic endothelial cells and co-culture them with human T cells, measuring proliferation and cytokine release with and without antibodies that block BTLA or LIGHT.",
+        "outcomes": "Weaker human T-cell responses to HVEM-expressing pig cells would make HVEM a candidate addition to donor pig edits. No change would suggest that the missing signal matters little at the graft, and stronger responses would argue against adding it."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Why would ruminants keep *BTLA* if its known ligand is gone?",
+      "a": "TOGA calls *BTLA* intact in most ruminant assemblies, and NCBI annotates it in pig and cattle, so the receptor seems to have stayed under selection after HVEM broke. Either it binds another ligand in these animals, or it signals in ways that do not need HVEM. Testing whether pig and cattle BTLA ectodomains bind the animals' own immune cells would be the first step."
+    },
+    {
+      "q": "Should pigs bred as organ donors carry a human HVEM gene?",
+      "a": "Donor pigs already carry human transgenes that protect the graft; the pig kidney transplanted in a 2025 report carried seven human transgenes among its 69 genomic edits, and its recipient had a T-cell-mediated rejection episode on day 8 [13]. If HVEM on pig cells restrained human T cells through BTLA and CD160, adding it could help. HVEM also engages the activating ligand LIGHT [4], so the net effect would need testing in co-culture first."
+    },
+    {
+      "q": "Did the gene break once or several times?",
+      "a": "Ruminants and whales share the codon-89 deletion, so their common ancestor probably carried the broken gene. Pigs and camelids lack that deletion and carry their own frameshifts, so either they lost the gene separately or it was already failing before these lineages split and each decayed in its own way. Dating the mutations against the cetartiodactyl tree would distinguish these histories."
+    }
+  ],
+
+  "prior_art": "A 2021 US patent on nucleic acid constructs stated that HVEM homologs had not been identified in pigs and might not be present, and that cows were expected not to possess one; it also listed horses, which do carry the gene [11]. Tollis and colleagues listed *TNFRSF14* among genes with dN/dS above 1 in a comparison of orca and bottlenose dolphin genomes, without noting that the gene is broken [16]. The TOGA tables contain the loss calls [10], and NCBI and Ensembl list no cetartiodactyl ortholog. We add the observation that no cetartiodactyl genome examined carries an intact gene, its confirmation in current assemblies and pig spleen RNA, and what it implies for these animals as models for HVEM-pathway drugs and for pig organs as transplant donors.",
+
+  "data": [
+    {
+      "name": "TOGA gene-loss tables (human hg38 reference)",
+      "detail": "Gene-level calls for *TNFRSF14*, *BTLA*, *CD160*, *TNFSF14*, and *LTBR* in 681 mammal assemblies, 151 of them cetartiodactyl, and the inactivating mutations of *TNFRSF14*.",
+      "links": [{"label": "genome.senckenberg.de/download/TOGA", "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"}]
+    },
+    {
+      "name": "NCBI genome assemblies and RefSeq annotation",
+      "detail": "Pig Sscrofa11.1 and Sscrofa_HxYL v2.0, cattle ARS-UCD2.0, bottlenose dolphin mTurTru1.mat.Y, horse TB-T2T, and human GRCh38.p14 chromosome 1, downloaded with NCBI Datasets.",
+      "links": [{"label": "ncbi.nlm.nih.gov/datasets", "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/"}]
+    },
+    {
+      "name": "NCBI Gene and Ensembl Compara",
+      "detail": "Ortholog lists for human *TNFRSF14* and *PRXL2B*, gene records by symbol, and the list of Ensembl cetartiodactyl genomes (read December 27, 2026).",
+      "links": [{"label": "ncbi.nlm.nih.gov/datasets", "url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/api/"}, {"label": "rest.ensembl.org", "url": "https://rest.ensembl.org/"}]
+    },
+    {
+      "name": "Pig spleen RNA-seq (SRA PRJNA1330310)",
+      "detail": "Run SRR35488144, wild-type spleen at 3 months of age, 44.9 million reads, aligned to the Sscrofa11.1 locus.",
+      "links": [{"label": "ncbi.nlm.nih.gov/bioproject/PRJNA1330310", "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1330310"}]
+    },
+    {
+      "name": "UniProt Q92956 and Ensembl ENST00000355716",
+      "detail": "Human HVEM protein, domain annotation, and coding exons.",
+      "links": [{"label": "uniprot.org/uniprotkb/Q92956", "url": "https://www.uniprot.org/uniprotkb/Q92956/entry"}]
+    }
+  ],
+
+  "references": [
+    {"n": 1, "text": "Murphy et al. 2006, Nature Reviews Immunology. “Balancing co-stimulation and inhibition with BTLA and HVEM.”", "url": "https://doi.org/10.1038/nri1917"},
+    {"n": 2, "text": "Sedy et al. 2005, Nature Immunology. “B and T lymphocyte attenuator regulates T cell activation through interaction with herpesvirus entry mediator.”", "url": "https://doi.org/10.1038/ni1144"},
+    {"n": 3, "text": "Cai et al. 2008, Nature Immunology. “CD160 inhibits activation of human CD4+ T cells through interaction with herpesvirus entry mediator.”", "url": "https://doi.org/10.1038/ni1554"},
+    {"n": 4, "text": "Mauri et al. 1998, Immunity. “LIGHT, a new member of the TNF superfamily, and lymphotoxin α are ligands for herpesvirus entry mediator.”", "url": "https://doi.org/10.1016/s1074-7613(00)80455-0"},
+    {"n": 5, "text": "Wang et al. 2005, Journal of Clinical Investigation. “The role of herpesvirus entry mediator as a negative regulator of T cell-mediated responses.”", "url": "https://doi.org/10.1172/JCI22982"},
+    {"n": 6, "text": "ClinicalTrials.gov NCT06095583. Phase 3 study of toripalimab alone or with tifcemalimab as consolidation therapy in limited-stage small cell lung cancer.", "url": "https://clinicaltrials.gov/study/NCT06095583"},
+    {"n": 7, "text": "ClinicalTrials.gov NCT05781451. “Anti-BTLA Agonist Therapy in Subjects With Primary Sjogren's Syndrome” (LY3361237; withdrawn).", "url": "https://clinicaltrials.gov/study/NCT05781451"},
+    {"n": 8, "text": "ClinicalTrials.gov NCT05123586. Phase 2 study of LY3361237 in systemic lupus erythematosus (terminated).", "url": "https://clinicaltrials.gov/study/NCT05123586"},
+    {"n": 9, "text": "Perlin et al. 2022, Journal of Clinical Investigation. “Randomized, double-blind, controlled trial of human anti-LIGHT monoclonal antibody in COVID-19 acute respiratory distress syndrome.”", "url": "https://doi.org/10.1172/JCI153173"},
+    {"n": 10, "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”", "url": "https://doi.org/10.1126/science.abn3107"},
+    {"n": 11, "text": "MBF Therapeutics. US patent US11130787B2, “Alphaherpesvirus glycoprotein D-encoding nucleic acid constructs and methods,” granted September 28, 2021 (detailed description, non-HVEM-expressing target recipients).", "url": "https://patents.google.com/patent/US11130787B2/en"},
+    {"n": 12, "text": "Li 2023, Bioinformatics. “Protein-to-genome alignment with miniprot.”", "url": "https://doi.org/10.1093/bioinformatics/btad014"},
+    {"n": 13, "text": "Kawai et al. 2025, New England Journal of Medicine. “Xenotransplantation of a porcine kidney for end-stage kidney disease.”", "url": "https://doi.org/10.1056/NEJMoa2412747"},
+    {"n": 14, "text": "Griffith et al. 2022, New England Journal of Medicine. “Genetically modified porcine-to-human cardiac xenotransplantation.”", "url": "https://doi.org/10.1056/NEJMoa2201422"},
+    {"n": 15, "text": "Boice et al. 2016, Cell. “Loss of the HVEM tumor suppressor in lymphoma and restoration by modified CAR-T cells.”", "url": "https://doi.org/10.1016/j.cell.2016.08.032"},
+    {"n": 16, "text": "Tollis et al. 2019, Molecular Biology and Evolution. “Return to the sea, get huge, beat cancer: an analysis of cetacean genomes including an assembly for the humpback whale (Megaptera novaeangliae).”", "url": "https://doi.org/10.1093/molbev/msz099"}
+  ],
+
+  "sketch": "sketches/cetartiodactyl-hvem-loss.svg"
+}

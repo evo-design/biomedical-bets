@@ -1,0 +1,233 @@
+{
+  "slug": "plekhh3-pten",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "Gene function",
+    "PI3K signaling",
+    "CRISPR co-essentiality"
+  ],
+  "title": "*PLEKHH3* may act with PTEN and TAPP1, its two strongest co-essential partners in cancer-cell CRISPR screens",
+  "short": "PLEKHH3 with PTEN",
+  "card": "The unstudied gene *PLEKHH3* may work with the tumor suppressor PTEN and with TAPP1 (*PLEKHA1*) to restrain growth. They are its two closest matches in cancer-cell knockout screens.",
+  "significance": "An unstudied gene, *PLEKHH3*, may work alongside the tumor suppressor PTEN and the lipid-binding protein TAPP1 to restrain cell growth. PTEN strips a phosphate from the membrane lipids that drive growth signaling, and TAPP1 binds one of them. In knockout screens of 1,178 cancer cell lines, the three genes are each other's closest matches among 17,205 genes. Where knocking out *PTEN* speeds growth, knocking out *PLEKHH3* tends to as well, and that benefit is gone in lines already lacking PTEN, even within the same tissue types. If *PLEKHH3* loss partly mimics PTEN loss, it would be a new candidate growth brake in one of the most often altered pathways in cancer. Measuring those lipids and their growth signal after knocking it out would be the most direct test.",
+  "summary": "We propose that PLEKHH3, a protein with no known function, may work with PTEN and TAPP1 (encoded by *PLEKHA1*) in the branch of the PI3K growth-signaling pathway that runs through the lipid PI(3,4)P₂. PTEN removes the 3-phosphate from PI(3,4)P₂ as well as from PIP₃ [1], and TAPP1 is one of two pleckstrin homology proteins described as binding PI(3,4)P₂ strongly and specifically [2]. In CRISPR knockout screens of 1,178 cancer cell lines (DepMap 24Q4, scored with Chronos [3]), after removing structure shared across lines by generalized least squares [4], *PLEKHA1* and *PTEN* were the two strongest partners of *PLEKHH3* among 17,204 genes (z 13.2 and 8.0), far ahead of the third (z 4.0) (Fig. 1B). The relation runs both ways. *PLEKHH3* is the first partner of *PLEKHA1* and the second of *PTEN*, so each of the three genes has the other two as its top pair (Fig. 1C). The *PLEKHA1*–*PTEN* link itself, with the idea that TAPP1 senses PI(3,4)P₂ to restrain mTOR, was described in a 2026 preprint whose ranked list of *PLEKHA1* partners (in its Fig. 2) shows *PLEKHH3* second without comment [5]. No one has proposed that *PLEKHH3* is the third member, or what would follow if it is.\n\nThe link survives the obvious checks. It held in a later DepMap release (z 12.5 and 7.6) and in plain correlations (r 0.49 and 0.42, still ranks 1 and 2). No gene within 1 Mb of *PLEKHH3* shared the profile (Fig. 2B), all four of its guides map to one site, and it is expressed in 99.0% of the lines. In separate screens run at the Sanger Institute [6], *PTEN* ranked 4th and *PLEKHA1* 15th among its partners (Fig. 2A). In plain correlations, the most anti-correlated gene of all 17,204 was *PIK3CA*, which encodes the kinase whose lipid products PTEN removes.\n\nThe direction fits a growth brake. In the 20 lines where *PTEN* knockout sped growth most, *PLEKHH3* knockout did too (mean effect 0.247 against 0.032 overall). In 141 lines that had already lost PTEN, it no longer helped (mean −0.038 against +0.041 in intact lines; P = 9.2 × 10⁻¹²) (Fig. 1D–F). The split holds when tissue of origin is taken into account. With one line per patient, the *PLEKHH3* effect was 0.069 lower in 98 lines with no *PTEN* copies or a damaging *PTEN* mutation than in 739 lines with neither, across 24 lineages, after adjusting for lineage and for each line's overall spread of knockout effects (95% confidence interval 0.038 to 0.099) (Fig. 3A). Run on each of 17,088 genes, the same test placed *PLEKHH3* 4th among genes whose knockout effect was lower in PTEN-deficient lines, ranked by the t statistic. Only *PTEN* itself, *MLST8* (a subunit of the mTOR kinase complexes), and *PIK3CB* (the kinase p110β) ranked higher. PTEN-deficient tumors rely on p110β and on the mTORC2 complex [7][8], whose specific subunit gene *RICTOR* ranked 5th. *PLEKHA1* ranked 6th, while *TSC1* and *TSC2*, growth restraints that share part of the *PLEKHH3* profile, shifted the other way (Fig. 3B, C). This genome-wide ranking is exploratory and uses the screens that found the link.\n\nOther kinds of data support the idea only in part. In genome-wide Perturb-seq of K562 cells [9], *PLEKHH3* knockdown changed gene expression more like *PTEN* knockdown than like any of 5,190 other knockdowns. But the next two matches were growth-factor signaling genes, and *PLEKHH3* ranked only 275th among the matches of *PTEN* itself, so the resemblance is to a signaling module that contains PTEN (Fig. 2C, D). Genetic-interaction screens in HAP1 cells [10] showed only a weak link, other PI3K-pathway genes such as *INPPL1* do not share the DepMap profile, and no lipid or AKT measurement after *PLEKHH3* loss exists. The most direct test is to knock out *PLEKHH3* in cells where *PTEN* loss speeds growth and measure PI(3,4)P₂, AKT phosphorylation, and growth. If they rise, *PLEKHH3* would join the short list of genes whose loss mimics loss of PTEN.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Schematic of PTEN and TAPP1 acting on the lipid PI(3,4)P2 with PLEKHH3 linked by dashed lines; a ranked plot in which PLEKHA1 and PTEN stand far above all other genes as PLEKHH3 partners; a three-by-three matrix in which each of the three genes ranks the other two first and second; scatter plots of PLEKHH3 against PTEN and PLEKHA1 knockout effects; and box plots showing smaller knockout effects in PTEN-altered lines.",
+      "caption": "Across 1,178 DepMap cancer cell lines, *PLEKHH3*, *PLEKHA1* (TAPP1), and *PTEN* are each other's strongest CRISPR partners. (A) The hypothesis. PTEN removes the 3-phosphate of PI(3,4)P₂ and TAPP1 binds it; PLEKHH3 shares their knockout profile, and its role is untested. (B) Co-essentiality of *PLEKHH3* with each of 17,204 genes, by rank: z score of the whitened correlation within the *PLEKHH3* row. Magenta, *PLEKHA1* (13.2) and *PTEN* (8.0); gray dots, the next eight genes. (C) z score and rank of each partner (columns) in the row of each gene (rows). (D, E) Chronos knockout effects of *PLEKHH3* against those of *PTEN* (r 0.42) and *PLEKHA1* (r 0.49) in each line; positive values mean faster growth after knockout. Magenta, 141 lines with a damaging *PTEN* mutation or deep deletion. (F) Knockout effects in 1,037 PTEN-intact (gray) and 141 PTEN-altered (magenta) lines; boxes show medians and interquartile ranges.",
+      "after": 1
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Dot plot of PLEKHA1 and PTEN similarity to PLEKHH3 in five datasets, strong in DepMap and Sanger screens and weak in HAP1; a strip plot showing that genes near PLEKHH3 lack its profile; bars of the K562 knockdowns most similar to PLEKHH3, led by PTEN and signaling genes; and the ranked matches of PTEN knockdown, in which PLEKHH3 sits at rank 275.",
+      "caption": "The *PLEKHH3* link recurs in other CRISPR screens and is specific to *PLEKHH3* among its neighbors, but in transcriptional and genetic-interaction data it is partial. (A) z score of *PLEKHA1* (blue) and *PTEN* (magenta) in the *PLEKHH3* row of DepMap 24Q4 and 26Q1 (whitened), Sanger Project Score (325 screens), K562 genome-wide Perturb-seq (expression profiles; *PLEKHA1* knockdown left no detectable profile), and HAP1 genetic-interaction profiles over 222 query genes. (B) Co-essentiality with *PTEN* and *PLEKHA1* for the 59 genes within 1 Mb of *PLEKHH3* (gray) and for *PLEKHH3* (magenta); dashed lines, 99th percentile over all other genes. (C) The eight K562 knockdowns most similar to *PLEKHH3* knockdown; blue, growth-factor signaling genes; gray, RNA polymerase I and ribosome biogenesis genes. (D) Similarity of each knockdown to *PTEN* knockdown, by rank (exploratory); *PLEKHH3* ranks 275th, below the signaling genes *SHC1*, *PTPN11*, *INPPL1*, *SHOC2*, *GAB2*, and *MAPK1* (blue).",
+      "after": 2
+    },
+    {
+      "src": "fig3.png",
+      "alt": "Interval plots showing that the PLEKHH3 knockout effect is lower in PTEN-deficient lines under several definitions; interval plots of the same shift for PTEN, MLST8, PIK3CB, PLEKHH3, RICTOR, and PLEKHA1, all negative, and for TSC1 and TSC2, positive, with their genome-wide ranks; and a histogram of the shift statistic over all genes with PLEKHH3 and PLEKHA1 in the far left tail.",
+      "caption": "In PTEN-deficient lines the *PLEKHH3* knockout loses its small growth benefit after adjustment for lineage, a shift shared with genes that PTEN-deficient cells rely on and opposite to that of *TSC1* and *TSC2*. DepMap 24Q4, one line per patient: 98 lines with no *PTEN* copies or a damaging *PTEN* mutation against 739 with neither, from 24 lineages. Shifts are least-squares differences in Chronos effect, PTEN-deficient minus reference lines (negative, lower in PTEN-deficient lines), adjusted for lineage and for each line's median and standard deviation of all gene effects, with 95% confidence intervals from HC3 standard errors; dashed lines in A and B mark no shift. (A) The *PLEKHH3* shift with PTEN deficiency defined as above (top, magenta) or, in muted magenta, as deletion only (18 lines), as a damaging mutation only (80 lines), or as low *PTEN* RNA (14 lines with log2(TPM+1) below 1 against 793 above 3), and with complete data required before one line per patient was chosen (99 against 744). (B) The shift for selected genes; numbers at right give each gene's rank by t statistic among 17,088 genes (1, the most negative t). Blue, mTOR complex and p110β genes; magenta, *PLEKHH3* and *PLEKHA1*; gray, *PTEN* (dark) and *TSC1* and *TSC2* (light). (C) Histogram of the t statistic over all 17,088 genes, with gene counts on a log scale; magenta lines, *PLEKHH3* and *PLEKHA1*; dark gray lines, *TSC1* and *TSC2*; dashed line, lowest 0.1% (t −3.43). This genome-wide view is exploratory, and the *PLEKHH3* shift (t −4.41) does not pass a Bonferroni correction for 17,088 genes.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In DepMap, *PLEKHA1* and *PTEN* are the two strongest partners of *PLEKHH3*, and each of the three genes ranks the other two first and second.",
+      "body": "Among 17,204 other genes scored in at least 95% of 1,178 lines, *PLEKHA1* had a whitened co-essentiality z of 13.18 with *PLEKHH3* and *PTEN* 8.02, ranks 1 and 2. The third, *CCR10*, reached 4.00. In the rows of the partners, *PLEKHH3* was first for *PLEKHA1* (z 13.20) and second for *PTEN* (z 9.20, after *PLEKHA1* at 13.49) (Fig. 1B, C). Plain Pearson correlations gave the same order, r 0.494 with *PLEKHA1* and 0.420 with *PTEN*, ahead of *TSC2* at 0.258. The 26Q1 release (1,208 lines) gave z 12.54 and 7.58. *PTPN13*, which encodes the phosphatase PTPL1 that binds TAPP1 [2], ranked 7th (z 3.72). At the other end, *PIK3CA* was the most negatively correlated of all 17,204 genes (r −0.258).",
+      "limitations": "Co-essentiality shows that knockouts have similar effects across lines but does not show that the proteins interact. The DepMap values are public, and a preprint figure ranks *PLEKHH3* second among *PLEKHA1* partners [5], as do the plain correlations here (r 0.505 with *PTEN*, 0.494 with *PLEKHH3*). The 26Q1 release shares most of its lines with 24Q4, so it does not count as an independent replication.",
+      "data": "DepMap Public 24Q4 CRISPRGeneEffect (Chronos); DepMap Public 26Q1 Chronos gene effect",
+      "method": "Genes with at most 5% missing values were kept and missing values filled with the gene mean. Profiles were whitened by generalized least squares (the covariance of lines across genes, inverted and factored by Cholesky decomposition, with the whitened intercept removed) [4]. Each correlation was converted to a z score within its row, and partners were ranked by z."
+    },
+    {
+      "heading": "The link is specific to *PLEKHH3*, does not depend on a few extreme lines, and recurs in screens from a second laboratory.",
+      "body": "None of the 59 genes within 1 Mb of *PLEKHH3* shared the profile: the highest co-essentiality with *PTEN* was 2.34 (*MLX*) and with *PLEKHA1* 1.75 (*PSMC3IP*), close to the 99th percentile of all other genes (2.00 and 2.29), compared with 8.02 and 13.18 for *PLEKHH3* (Fig. 2B). All four *PLEKHH3* guides map to a single genomic site, and none is shared with another gene. Dropping the 5% of lines with the strongest *PTEN* effect left r at 0.435 with *PLEKHA1* and 0.361 with *PTEN* in 1,119 lines. *PLEKHH3* is expressed (log2 TPM+1 of at least 1) in 99.0% of 1,103 screened lines with RNA data. In the public Sanger Project Score matrices [6], 325 screens with a different library and analysis, *PTEN* ranked 4th (z 4.23) and *PLEKHA1* 15th (z 3.06) among 17,994 partners (Fig. 2A).",
+      "limitations": "Many Sanger lines were also screened by DepMap, so the two sets of screens are not fully independent, and shared features of CRISPR screening could produce similar artifacts in both.",
+      "data": "DepMap 24Q4 AvanaGuideMap and expression; Sanger Project Score corrected log fold changes (Behan et al. 2019)",
+      "method": "Neighbors were genes whose median guide position lay within 1 Mb of *PLEKHH3*; for each, the z score of *PTEN* or *PLEKHA1* within its own whitened row was compared with the same z for every other gene. In Project Score, genes missing in more than half the screens were dropped and Pearson correlations were computed over shared screens (at least 50)."
+    },
+    {
+      "heading": "*PLEKHH3* knockout speeds growth where *PTEN* knockout does, and the benefit is gone in lines that have already lost PTEN, also after adjustment for lineage.",
+      "body": "In the 20 lines where *PTEN* knockout sped growth most, *PLEKHH3* knockout had a mean effect of 0.247, compared with 0.032 across all lines. In 141 lines with a damaging *PTEN* mutation (120) or deep deletion (21), the mean *PLEKHH3* effect was −0.038, compared with +0.041 in 1,037 intact lines (Mann–Whitney P = 9.2 × 10⁻¹²). *PLEKHA1* showed the same pattern (0.121 against 0.203; P = 2.6 × 10⁻¹⁵), as did *PTEN* itself as a control (0.191 against 0.449; P = 6.3 × 10⁻²²) (Fig. 1F). The split survives a stricter test that keeps one line per patient and adjusts for lineage and for each line's median and spread of knockout effects. Comparing 98 lines with no *PTEN* copies or a damaging mutation with 739 lines with neither, across 24 lineages (mean effects −0.034 and +0.040), the *PLEKHH3* effect was 0.069 lower in the PTEN-deficient lines (95% CI 0.038 to 0.099; P = 1.1 × 10⁻⁵; Holm-adjusted over 36 tests, 0.00035) (Fig. 3A). The shift was similar for damaging mutations alone (0.063 lower, 80 lines) and for deletions alone (0.090 lower, 18 lines; 95% CI 0.025 to 0.155), and *PLEKHA1* moved with it (0.063 lower). This is what a gene acting in the same pathway as PTEN would show, since removing it should matter less once PTEN is gone.",
+      "limitations": "The tests use the same screens that found the link, and the effects are small (*PLEKHH3* knockout raised growth in 57.2% of lines). Deletions alone did not pass the correction for multiple tests (Holm-adjusted P = 0.16), and low *PTEN* RNA alone (14 lines) gave a similar but uncertain shift (0.065 lower, P = 0.087). Within PTEN-altered lines, *PLEKHH3* still correlated with *PTEN* (r 0.292), so residual PTEN function or other alterations may blur the split.",
+      "data": "DepMap 24Q4 CRISPRGeneEffect, OmicsSomaticMutationsMatrixDamaging, OmicsCNGene, OmicsAbsoluteCNGene, expression, and model annotations (patient and lineage)",
+      "method": "Lines were called PTEN-altered when they carried a damaging *PTEN* mutation or a relative copy number below 0.3, and groups were compared with two-sided Mann–Whitney tests. In the adjusted test, PTEN-deficient meant an absolute copy number of zero or a damaging mutation; the first line of each patient was kept, lineages with at least five lines were used, and each gene effect was regressed on PTEN status, lineage, and the line's median and standard deviation of all gene effects, with HC3 standard errors and Holm correction over nine genes in four comparisons."
+    },
+    {
+      "heading": "Among 17,088 genes, the *PLEKHH3* shift toward lower effects in PTEN-deficient lines ranks 4th, beside genes that PTEN-deficient cells rely on, while *TSC1* and *TSC2* shift the other way.",
+      "body": "Running the adjusted regression for every gene observed in all 837 lines ranked *PTEN* itself first (t −6.08), followed by *MLST8* (−4.72), *PIK3CB* (−4.58), and *PLEKHH3* (−4.41), with *RICTOR* 5th and *PLEKHA1* 6th (Fig. 3B, C). Several genes shifted more strongly in the other direction, including the upstream PI3K-pathway genes *IRS2*, *IGF1R*, and *IRS1*, whose knockouts harmed PTEN-deficient lines less. *PIK3CB* encodes p110β, *MLST8* a subunit of both mTOR complexes, and *RICTOR* the subunit specific to mTORC2. Tumors and cells that lack PTEN depend on p110β and mTORC2 [7][8], so these knockouts become more harmful there, and the three genes act as positive controls for the test. *TSC1* and *TSC2*, which restrain mTORC1 growth signaling and lie in the wider *PLEKHH3* neighborhood, moved the opposite way. Their knockouts helped growth more in PTEN-deficient lines (0.068 and 0.112 higher; the *TSC1* interval includes zero), ranking 16,198th and 16,832nd. The PTEN-status pattern thus places *PLEKHH3* beside *PLEKHA1* on the PI3K side rather than with growth restraints in general.",
+      "limitations": "The ranking is exploratory and uses the screens that found the link. The *PLEKHH3* shift (P = 1.1 × 10⁻⁵) does not pass a Bonferroni correction for 17,088 genes (adjusted P = 0.18), and a negative shift can mean a lost growth benefit, as for *PTEN* and *PLEKHH3*, or a new dependency, as for *PIK3CB*.",
+      "data": "DepMap 24Q4 CRISPRGeneEffect, OmicsAbsoluteCNGene, OmicsSomaticMutationsMatrixDamaging, expression, and model annotations",
+      "method": "The adjusted regression of the previous item was fitted to each gene with no missing values in the 837 lines of the main comparison, and genes were ranked by the t statistic of the PTEN-status term (1, the most negative t). The lowest 0.1% of t values over all genes lay below −3.43."
+    },
+    {
+      "heading": "Outside fitness screens the support is partial: K562 knockdown profiles match a signaling module containing PTEN, and HAP1 genetic interactions are weak.",
+      "body": "In K562 genome-wide Perturb-seq [9], 5,191 genes had a knockdown that changed expression at an energy-test P below 0.05, a looser cutoff than the authors used to call a transcriptional phenotype. The *PLEKHH3* profile was most similar to that of *PTEN* (z 4.58, rank 1 of 5,190), followed by *SHC1* (4.16) and *SHOC2* (3.60), with *MAPK1* 6th and *INPPL1* 12th. *PLEKHA1* knockdown left no detectable profile (energy test P = 0.12). In the row of *PTEN*, *PLEKHH3* ranked only 275th (z 1.96), behind *SHC1*, *PTPN11*, *INPPL1*, and *SHOC2* (Fig. 2C, D). In HAP1 genetic-interaction profiles across 222 query genes [10], *PLEKHA1* ranked 1,749th and *PTEN* 2,040th of 17,686 genes (z 1.28 and 1.19; pair score 1.72). Four other PI3K-pathway genes did not share the *PLEKHH3* profile in DepMap (*INPPL1* z −2.83, *PIK3CD* 1.21, *FOXO1* 0.12, *SHC1* −0.14). The wider DepMap neighborhood of *PLEKHH3* includes growth restraints such as *TSC1*, *TSC2*, and *NF2* (plain r 0.257, 0.258, and 0.199).",
+      "limitations": "The K562 match may reflect a general growth-signaling state, which would say little about PI(3,4)P₂. In an exploratory look at the HAP1 data, two PI3K-pathway genes, *PIK3CD* and *FOXO1*, ranked 2nd and 5th among *PLEKHH3* partners.",
+      "data": "Replogle et al. 2022 K562 genome-wide Perturb-seq (normalized pseudobulk); Billmann et al. 2026 HAP1 qGI scores via BioGRID ORCS 2.0.19",
+      "method": "K562 knockdowns with an energy-test P below 0.05 were kept (one per gene), and profiles over 8,175 measured genes were compared by Pearson correlation and z scored within each row. HAP1 qGI profiles were correlated over shared screens (at least 50); the pair score compares the mean z of *PLEKHA1* and *PTEN* with 10,000 random pairs from the same row."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The shared profile may mark a general growth-restraint module rather than the PI(3,4)P₂ branch of PI3K signaling.",
+      "body": "The wider DepMap neighborhood of *PLEKHH3* includes *TSC1*, *TSC2*, and *NF2*, and in K562 cells its knockdown profile matched growth-factor signaling genes such as *SHC1* and *SHOC2* almost as well as *PTEN*, while *PLEKHH3* ranked only 275th in *PTEN*'s own row [9]. Other PI3K-pathway genes, including *INPPL1*, do not share the DepMap profile. If cell lines gain from losing any growth brake, all such brakes would look alike. That could explain the whole link to *PTEN* and leave *PLEKHH3* as a growth restraint of unknown pathway. Against this, *TSC1* and *TSC2* shift the opposite way with PTEN status (Fig. 3B), but that comparison is exploratory and uses the same screens."
+    },
+    {
+      "heading": "Outside fitness screens the support is partial, and no measurement places PLEKHH3 near PTEN, TAPP1, or their lipids.",
+      "body": "No binding or localization data tie PLEKHH3 to PTEN or TAPP1, and no lipid or AKT measurement after its loss has been reported. In HAP1 genetic-interaction profiles, *PLEKHA1* and *PTEN* ranked 1,749th and 2,040th among *PLEKHH3*'s partners [10], and *PLEKHA1* knockdown left no detectable expression profile in K562 cells to compare with [9]. Co-essentiality has predicted functions for many unstudied genes, some confirmed experimentally [4], but it shows only that knockouts behave alike across lines. The paralog PLEKHH2 activates PI3K and AKT signaling [11], the opposite of the direction proposed here."
+    },
+    {
+      "heading": "The PTEN-status test reuses the discovery screens, and the effects are small.",
+      "body": "The split by PTEN status comes from the same DepMap screens that found the link. Adjusting for lineage left it in place (0.069 lower), but the shift would not pass a correction for testing all 17,088 genes. The Sanger screens share many lines with DepMap, and the 26Q1 release shares most lines with 24Q4, so neither is an independent test. The effects are small. In PTEN-intact lines, the mean *PLEKHH3* effect was +0.041, compared with +0.449 for *PTEN*, and its knockout raised growth in only 57.2% of lines. Even if the link is real, *PLEKHH3* loss may therefore mimic only a small part of PTEN loss."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check other screens and tumors",
+        "plan": "Repeat the lineage-adjusted PTEN-status test in the Sanger screens and in lines added to DepMap since the 24Q4 release. In TCGA, ask whether truncating mutations or deletions of *PLEKHH3* tend to occur in tumors without *PTEN* loss, and whether they go with higher AKT phosphorylation where protein-array data exist.",
+        "outcomes": "A shift that holds in both screen sets, with *PLEKHH3* loss avoiding *PTEN* loss in tumors, would strengthen the case for lab work. A shift confined to a few lineages would narrow where to test. A shift absent outside the discovery screens would suggest the DepMap result is specific to them."
+      },
+      {
+        "title": "Measure lipids and AKT after knockout",
+        "plan": "Knock out *PLEKHH3* with two guides in PTEN-intact lines where *PTEN* knockout speeds growth, alongside *PTEN* knockout, *PLEKHA1* knockout, and a non-targeting control. Measure PI(3,4)P₂ and PIP₃, AKT phosphorylation, and growth, and repeat in a PTEN-null line, where *PLEKHH3* loss should add nothing.",
+        "outcomes": "With both guides, a rise in PI(3,4)P₂ or AKT phosphorylation and faster growth in PTEN-intact cells, absent in PTEN-null cells, would show that *PLEKHH3* loss partly mimics PTEN loss. Faster growth without a lipid change would point to a step further downstream, such as TAPP1 and mTOR. No change where *PTEN* knockout moves all three would leave the screen link unexplained."
+      },
+      {
+        "title": "Find the mechanism and test growth in vivo",
+        "plan": "Map PLEKHH3's location and partners in cells by proximity labeling and co-immunoprecipitation with PTEN and TAPP1, and test which phosphoinositides purified PLEKHH3 binds. Rescue knockout cells with wild-type PLEKHH3 and with the truncated form found in the prostate cancer family. Compare xenograft growth of PTEN-intact knockout and control cells in mice.",
+        "outcomes": "Physical association with PTEN or TAPP1, rescue by the wild-type but not the truncated protein, and faster tumor growth would make *PLEKHH3* a candidate growth brake. Rescue without association would suggest an indirect role in the same module. No growth effect in vivo would limit the finding to cultured cells."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could *PLEKHH3* be a tumor suppressor?",
+      "a": "Its knockout raises growth only modestly in most lines, so it would be a weak one at best. The only report linking it to cancer is a family study in which a truncating *PLEKHH3* variant segregated completely with prostate cancer in one family [12]. If the lipid test is positive, tumor sequencing data could be searched for *PLEKHH3* loss in tumors that keep *PTEN* intact."
+    },
+    {
+      "q": "How might a protein like PLEKHH3 act with PTEN and TAPP1?",
+      "a": "Its name refers to its pleckstrin homology domain, the lipid-binding module that TAPP1 uses to recognize PI(3,4)P₂, and to its MyTH4 and FERM domains. The phosphatase PTPL1, which TAPP1 holds in the cytoplasm and brings to the membrane when PI(3,4)P₂ rises [2], is the 7th-ranked partner of *PLEKHH3*. Its paralog PLEKHH2 activates FAK, PI3K, and AKT signaling in lung cancer cells [11], the opposite direction from the one proposed here, so the sign of any PLEKHH3 effect has to be measured."
+    }
+  ],
+  "prior_art": "A 2026 preprint describing a co-essentiality web resource reported that *PLEKHA1* is co-essential with *PTEN* and the TSC complex and proposed that TAPP1 senses PI(3,4)P₂ to restrain mTOR; its ranked list of *PLEKHA1* partners (in Fig. 2 of the preprint) shows *PLEKHH3* second, without discussion [5]. PTEN was shown to act as a PI(3,4)P₂ phosphatase [1], and TAPP1 as a PI(3,4)P₂-binding adaptor that holds PTPL1 [2]. The only published link between *PLEKHH3* and cancer is a truncating variant that segregated with prostate cancer in one family [12]. We add *PLEKHH3* as a third member of the *PTEN*–*PLEKHA1* pair, the reciprocal ranking and its checks, the lineage-adjusted PTEN-status pattern and its genome-wide placement, the partial support from Perturb-seq, and the prediction that *PLEKHH3* loss mimics PTEN loss.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos gene effects for 1,178 lines (17,205 genes kept), damaging mutations, relative and absolute copy number, expression, patient and lineage annotations, and sgRNA coordinates.",
+      "links": [
+        {
+          "label": "figshare 27993248",
+          "url": "https://plus.figshare.com/articles/dataset/DepMap_24Q4_Public/27993248"
+        }
+      ]
+    },
+    {
+      "name": "DepMap Public 26Q1 Chronos gene effect",
+      "detail": "1,208 lines, 31 of them new since 24Q4, used to re-run the co-essentiality analysis.",
+      "links": [
+        {
+          "label": "figshare 31660582",
+          "url": "https://figshare.com/articles/online_resource/Chronos_parameters_Public_26Q1_/31660582"
+        }
+      ]
+    },
+    {
+      "name": "Sanger Project Score (Behan et al. 2019)",
+      "detail": "Corrected log fold changes from 325 CRISPR screens.",
+      "links": [
+        {
+          "label": "cog.sanger.ac.uk",
+          "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+        }
+      ]
+    },
+    {
+      "name": "K562 genome-wide Perturb-seq (Replogle et al. 2022)",
+      "detail": "Normalized pseudobulk expression profiles of 11,258 CRISPRi perturbations over 8,175 measured genes; 5,191 targeted genes had a knockdown with an energy-test P below 0.05.",
+      "links": [
+        {
+          "label": "plus.figshare.com 20029387",
+          "url": "https://plus.figshare.com/articles/dataset/_Mapping_information-rich_genotype-phenotype_landscapes_with_genome-scale_Perturb-seq_Replogle_et_al_2022_processed_Perturb-seq_datasets/20029387"
+        }
+      ]
+    },
+    {
+      "name": "HAP1 genetic-interaction screens (Billmann et al. 2026, via BioGRID ORCS 2.0.19)",
+      "detail": "qGI scores of 17,687 genes in the profiles of 222 query-gene knockouts, one record per query gene.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org",
+          "url": "https://orcs.thebiogrid.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Malek et al. 2017, Molecular Cell. “PTEN regulates PI(3,4)P2 signaling downstream of class I PI3K.”",
+      "url": "https://doi.org/10.1016/j.molcel.2017.09.024"
+    },
+    {
+      "n": 2,
+      "text": "Kimber et al. 2003, Biochemical Journal. “Interaction of the protein tyrosine phosphatase PTPL1 with the PtdIns(3,4)P2-binding adaptor protein TAPP1.”",
+      "url": "https://doi.org/10.1042/bj20031154"
+    },
+    {
+      "n": 3,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 4,
+      "text": "Wainberg et al. 2021, Nature Genetics. “A genome-wide atlas of co-essential modules assigns function to uncharacterized genes.”",
+      "url": "https://doi.org/10.1038/s41588-021-00840-z"
+    },
+    {
+      "n": 5,
+      "text": "Hirschey et al. 2026, bioRxiv (preprint). “datadrivenhypothesis.org: A resource for metabolic gene discovery through integrated pathway co-essentiality mapping.”",
+      "url": "https://doi.org/10.64898/2026.02.11.705287"
+    },
+    {
+      "n": 6,
+      "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR–Cas9 screens.”",
+      "url": "https://doi.org/10.1038/s41586-019-1103-9"
+    },
+    {
+      "n": 7,
+      "text": "Wee et al. 2008, Proceedings of the National Academy of Sciences of the USA. “PTEN-deficient cancers depend on PIK3CB.”",
+      "url": "https://doi.org/10.1073/pnas.0802655105"
+    },
+    {
+      "n": 8,
+      "text": "Guertin et al. 2009, Cancer Cell. “mTOR complex 2 is required for the development of prostate cancer induced by Pten loss in mice.”",
+      "url": "https://doi.org/10.1016/j.ccr.2008.12.017"
+    },
+    {
+      "n": 9,
+      "text": "Replogle et al. 2022, Cell. “Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.”",
+      "url": "https://doi.org/10.1016/j.cell.2022.05.013"
+    },
+    {
+      "n": 10,
+      "text": "Billmann et al. 2026, Cell. “Global genetic interaction network of a human cell maps conserved principles and informs functional interpretation of gene co-essentiality profiles.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.03.044"
+    },
+    {
+      "n": 11,
+      "text": "Wang et al. 2022, Cell Death & Disease. “PLEKHH2 binds β-arrestin1 through its FERM domain, activates FAK/PI3K/AKT phosphorylation, and promotes the malignant phenotype of non-small cell lung cancer.”",
+      "url": "https://doi.org/10.1038/s41419-022-05307-5"
+    },
+    {
+      "n": 12,
+      "text": "Hunter et al. 2016, Urologic Oncology. “Searching for candidate genes in familial BRCAX mutation carriers with prostate cancer.”",
+      "url": "https://doi.org/10.1016/j.urolonc.2015.10.009"
+    }
+  ],
+  "sketch": "sketches/plekhh3-pten.svg"
+}

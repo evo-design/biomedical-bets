@@ -1,0 +1,11 @@
+number	field	source	note
+4263	summary; evidence[0].body; data[0]	[1]	Lehallier et al. 2019: plasma proteomes of 4,263 people
+18	evidence[0].body	[1]	Lehallier et al. 2019: participants aged 18 to 95 years
+95	evidence[0].body; summary; evidence; figures[0].caption	parameter	95% confidence intervals (exact Clopper-Pearson); also the maximum age (95 years) in Lehallier et al. 2019 [1]
+0.05	evidence[0].body; evidence[3].method	parameter	q.Age threshold for an age-changing protein (02_tally.py)
+0.5	evidence[3].method	parameter	q.Age above which a protein counts as having no age association in the base-rate test (02_tally.py)
+0.8	evidence[0].method; evidence[0].body	parameter	minimum colocalization h4 (01_extract_ot.py, 02_tally.py)
+1	evidence[0].method	parameter	cis window, 1 Mb from the transcription start; beta-ratio sign +1 or -1
+26.12	evidence; data	identifier	Open Targets Platform release 26.12
+12	evidence; figures	identifier	FinnGen release R12
+2925	evidence[0].body; data[0]	[1]	Lehallier et al. 2019: 2,925 SomaScan aptamers (also in numbers.json)

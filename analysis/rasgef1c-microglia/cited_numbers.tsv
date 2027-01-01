@@ -1,0 +1,13 @@
+number	field	source	note
+50	evidence; figures	parameter	minimum cells per pseudobulk group (common.MIN_CELLS)
+3000	evidence	parameter	cells kept at most per Census sampling group (common.CAP)
+0.5	evidence	parameter	pseudocount added to both sides of every ratio (common.PSEUDO)
+2000	evidence	parameter	bootstrap resamples (04_census.py NBOOT)
+95	evidence; figures	parameter	95% bootstrap interval
+10	evidence; data; figures	identifier	10x Genomics assays (Census assay names start with "10x"); also the Snaptron filter keeping junctions seen in more than 10 srav3h samples (parameter, 00_fetch_api.py)
+1.0	summary; prior_art	[2]	Haglund et al. 2025: "RASGEF1C (PP.H4 microglia = 1.0)" (Results, Fig. 3c-e)
+5	evidence; figures	identifier	chromosome 5
+26	data; evidence	parameter	26 genes pulled from the Census (common.GENES); also the Human Protein Atlas release number (identifier)
+1	evidence	parameter	threshold of 1 CPM used to count near-zero pseudobulks
+1000	evidence	parameter	housekeeping normalisation per 1,000 junction reads of GAPDH and RPL13A
+13343729	evidence; data	identifier	Zenodo record of the Haglund et al. 2025 microglia eQTL summary statistics

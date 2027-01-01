@@ -1,0 +1,183 @@
+{
+  "slug": "hhla2-tmigd2-coloss",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Drug targets",
+  "topics": [
+    "Immune checkpoints",
+    "Gene loss",
+    "Comparative genomics",
+    "Animal models"
+  ],
+  "title": "Checkpoint ligand *HHLA2* and receptor *TMIGD2* may be lost together repeatedly, yet many rodents keep both",
+  "short": "HHLA2-TMIGD2 co-loss",
+  "card": "The cancer immunotherapy target *HHLA2* and its receptor *TMIGD2* may have been lost together 10 to 12 times in mammals. Yet many rodents keep both, offering models where mice cannot.",
+  "significance": "The immune checkpoint ligand HHLA2 and its receptor TMIGD2 may have been lost together many times in mammal evolution, while many rodent species kept both. A recent review calls the pathway absent in rodents, a view drawn from mice and rats. Gene-loss calls in 341 mammals instead show both genes lost in 10 to 12 separate lineages, including Old World mice and rats, squirrels, cats and their relatives, and most bats. Hamsters, deer mice, gerbils, voles, guinea pigs, and naked mole-rats keep both. If so, the belief that rodents lack this cancer immunotherapy target is wrong, and hamsters, gerbils, or guinea pigs could serve as animal models where mice cannot. The repeated paired losses suggest that each gene is of little use without the other.",
+  "summary": "We propose that the checkpoint ligand *HHLA2* (B7-H7) and its receptor *TMIGD2* (CD28H) have been lost together repeatedly across mammals, yet both are kept in many rodents. HHLA2 is a B7-family protein that costimulates T cells through TMIGD2 [1][2] and inhibits them through a second receptor, KIR3DL3 [3], and it is studied as a target for cancer immunotherapy [4]. Mice and rats lack both genes [1][5], and TMIGD2 was found by searching for genes that share HHLA2's presence in primates and absence in mice and rats [2]. A recent review extends this to all rodents [6]. No study had counted where in mammals the two genes are kept or lost.\n\nWe read the public TOGA gene-loss tables, which project human genes onto mammal genome assemblies [7] (681 assemblies in the current release with a human reference), and kept one assembly for each of 544 species. Among the 341 species with a definite call at both genes, 238 keep both, 82 have lost both, 17 have lost only *TMIGD2*, and 4 only *HHLA2* (Fig. 1A). Of 18,763 genes, *HHLA2* is the one whose losses best follow those of *TMIGD2*. It is lost in 82 of 99 species that lack *TMIGD2* and in 4 of 242 that keep it (Fig. 1C). In the 80 of the 341 species with the most complete assemblies, 57 keep both, 23 have lost both, and none disagree. Most bats have lost both, and 101 of 103 primates keep both (Fig. 1B). On the taxonomy, the double losses fall in 12 separate groups (Fig. 1D). These are two branches of bats and one fruit bat, cats and their relatives, dogs and foxes, Old World mice and rats, a spiny mouse, squirrels, kangaroo rats and pocket mice, rabbits and their relatives, hyraxes, and a cuscus. Each group sits among relatives that keep both genes, so the pair was lost repeatedly, perhaps 10 to 12 times.\n\nRodents with definite calls split almost evenly. Of 56, 29 keep both genes, 24 have lost both, and 3 have lost only *TMIGD2* (Fig. 1E). The other 41 rodents in the release lack a definite call at one gene or both, 31 of them with an uncertain loss (inactivating mutations short of a clear loss). Of all 97 rodents, 29 therefore have both genes called intact. Both genes are kept in 12 of the 16 rodent families with definite calls, among them hamsters, deer mice, and voles (13 of 14 cricetids), gerbils, guinea pigs, the naked mole-rat, chinchilla, beaver, and dormice. Definite double losses are confined to Old World mice and rats and the spiny mouse, squirrels, and kangaroo rats and pocket mice. NCBI's independent annotation agrees. It carries protein models of both genes, near or above human length, in 8 rodents that TOGA calls intact. Of 7 HHLA2 models in species where TOGA calls the gene lost or uncertain, 6 are flagged as low quality, and the mouse has none (Fig. 1F). If the pattern holds, hamsters, gerbils, guinea pigs, and other rodents that keep both genes are candidate animal models for HHLA2 biology. The most direct test would be to measure whether they make the two proteins and whether these bind each other.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a two-by-two table of HHLA2 and TMIGD2 calls in 341 mammals (238 both intact, 17 and 4 discordant, 82 both lost); stacked bars of the three outcomes for primates, rodents, carnivores, bats, other mammals, and high-quality assemblies; a histogram of 18,763 genes by how closely their losses follow TMIGD2, with HHLA2 at the extreme; bars of species with both genes lost in 12 groups of mammals; stacked bars of rodent families; and dots of RefSeq HHLA2 model length relative to human for 16 mammals.",
+      "caption": "*HHLA2* and *TMIGD2* are kept or lost together across mammals, the losses recur in separate groups, and both genes are kept in many rodents. (A) TOGA calls for the two genes in the 341 species with a definite call (intact or lost) at both; one assembly per species, with subspecies counted as one species. (B) The same three outcomes by order, and in the 80 of these species whose assemblies have at least 16,000 intact genes and a contig N50 of at least 1 Mb; n, species. (C) For 18,763 genes with enough calls, the fraction lost among species that lack *TMIGD2* minus the fraction lost among species that keep it; *HHLA2* ranks first. (D) Species with both genes lost, grouped into the largest taxa that hold no species with both genes intact (exploratory). (E) Rodent families; blue, both intact; gray, only *TMIGD2* lost; magenta, both lost. (F) Length of the longest NCBI RefSeq HHLA2 protein model relative to human (414 amino acids); blue, TOGA calls the gene intact; magenta, lost or uncertain loss; open circles, models RefSeq flags as low quality.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In 320 of 341 mammals, the two genes are either both intact or both lost.",
+      "body": "Among the 341 species with a definite TOGA call at both genes, 238 keep both and 82 have lost both. The 21 discordant species split into 17 that lost only *TMIGD2* and 4 that lost only *HHLA2* (Fig. 1A). Taking one species per genus gives 145 with both intact, 54 with both lost, and 20 discordant. In the 80 of the 341 species with the most complete assemblies, 57 keep both, 23 have lost both, and none disagree (Fig. 1B). Mouse and rat are called lost at both genes on every assembly, and guinea pig and naked mole-rat intact at both.",
+      "limitations": "Related species share their gene states by descent, so the 320 concordant species are not 320 independent observations. Assembly gaps can mimic losses. In 21 of 102 species with more than one assembly, the calls for at least one gene differ between assemblies. The 203 species without a definite call at both genes are left out. Counting uncertain losses as losses gives 386 concordant of 467 species (83%), with 65 that lost only *TMIGD2*.",
+      "data": "TOGA gene-loss calls, human hg38 reference (method: Kirilenko et al. 2023): gene-level calls and the assembly overview table for the 681 assemblies on the TOGA server, downloaded December 2026",
+      "method": "One assembly per species, with subspecies merged into their species (most intact genes, then contig N50), among the 660 assemblies in the overview table; calls I (intact) and L (lost) counted as definite, all others left out."
+    },
+    {
+      "heading": "Of 18,763 genes, *HHLA2* is the one whose losses most closely track *TMIGD2*'s.",
+      "body": "For every gene with definite calls in at least 50 species that lack *TMIGD2* and 150 that keep it, we took the fraction lost among the first minus the fraction lost among the second. *HHLA2* ranks first of 18,763, lost in 82 of 99 species without *TMIGD2* and in 4 of 242 with it, a difference of 0.81, compared with 0.70 for the next gene (Fig. 1C). Within the 12 families where either gene varies, shuffling *TMIGD2* states among relatives gave 84.8 concordant species on average, compared with 92 of 104 observed (P = 0.0014; 10,000 permutations). Counting each genus once, 58 of 70 units were concordant, compared with 51.7 expected (P = 0.0063).",
+      "limitations": "Only 3 families vary in both genes, so the within-family test rests on few changes. Within them the calls follow subfamilies (in Muridae, all 4 gerbils keep both genes and the other 14 species have lost both), so related species are not independent, and both P values overstate the evidence from separate losses. The ranking measures shared loss across species, not the number of independent losses.",
+      "data": "TOGA gene-level calls for 19,464 human genes across the 681 assemblies, read in the 544 preferred assemblies",
+      "method": "Comparator ranking over all genes with enough definite calls; one-sided permutation test of *TMIGD2* states within families, seed 320, repeated with the species of a genus that share both calls counted as one unit."
+    },
+    {
+      "heading": "The double losses fall in 12 separate groups of mammals, each among relatives that keep both genes.",
+      "body": "Climbing the NCBI taxonomy from each species that lost both genes to the largest group with no species keeping both gives 12 groups (Fig. 1D). Yangochiroptera bats account for 20 species, cats and their relatives 16, Old World mice and rats 13, horseshoe bats and their relatives 11, squirrels 7, rabbits and their relatives 4, dogs and foxes 3, kangaroo rats and pocket mice 3, and hyraxes 2. A spiny mouse, the Egyptian fruit bat, and a cuscus are single species. Requiring also that a group hold no species with only one gene lost gives the same 12. Most fruit bats with definite calls at both genes, the gerbils, the mountain beaver, and many other carnivores keep both genes and lie between these groups.",
+      "limitations": "The taxonomy is not a phylogeny, and the count assumes no gene was regained. Two single-species groups are uncertain. The cuscus assembly is fragmentary, and the two other spiny mice in the data keep *HHLA2*, so the number of independent double losses may be closer to ten. Species with uncertain calls are left out, among them nearly all whales and dolphins (TOGA calls *TMIGD2* an uncertain loss in 34 of 38), so some losses may be missed.",
+      "data": "TOGA calls and the NCBI taxonomic lineages in the TOGA overview table",
+      "method": "For each double-loss species, the shortest prefix of its lineage that contains no jointly called species with both genes intact; distinct prefixes counted. The grouping is exploratory."
+    },
+    {
+      "heading": "Both genes are intact in 29 of 56 rodents with definite calls, spread over 12 of 16 families, and NCBI's annotation agrees.",
+      "body": "Rodents with definite calls split into 29 species that keep both genes, 24 that lost both, and 3 that lost only *TMIGD2* (Fig. 1E). Both are kept by 13 of 14 cricetids (hamsters, deer mice, voles, and others), 4 gerbils, 2 guinea pigs, the naked mole-rat, chinchilla, beaver, 2 dormice, and single members of 5 other families. NCBI RefSeq holds protein models of both genes in the 8 TOGA-intact rodents we checked, at 382 to 548 amino acids for HHLA2 (human 414) and 247 to 348 for TMIGD2 (human 282). Among 8 species where TOGA calls *HHLA2* lost or uncertain, the mouse has no HHLA2 model. Of the 7 models in the others, at 186 to 363 amino acids, 6 are titled low quality, RefSeq's flag for models patched across frameshifts or stops (Fig. 1F).",
+      "limitations": "Gene models show that coding sequence is present, not that it is expressed or makes a working protein. RefSeq changes between releases, and the Damaraland mole-rat's short HHLA2 model is not flagged. The 41 rodents without a definite call at both genes are left out, and 31 of them carry an uncertain loss.",
+      "data": "TOGA calls; NCBI RefSeq protein records for HHLA2 and TMIGD2 in 16 mammals and human, retrieved December 27, 2026",
+      "method": "E-utilities protein searches restricted to RefSeq; records whose title names the protein kept; longest model and quality flag per species and gene."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Counting species overstates the agreement, because the evidence comes from only 10 to 12 loss events",
+      "body": "The 320 concordant species descend from roughly 10 to 12 double-loss events and the many lineages that kept both genes. Single-gene losses occur in 21 species from 18 families, and 6 of 7 marsupials have lost only *TMIGD2*. At the level of events, the two genes go together often but not always, and the within-family test rests on 3 families in which both genes vary. A phylogenetic reconstruction of each loss would be the most direct test of how tightly they are coupled."
+    },
+    {
+      "heading": "The calls are computational predictions, and assembly quality can create false losses",
+      "body": "TOGA infers loss from frameshifts, stops, and missing exons in genome alignments, which sequencing errors and assembly gaps can mimic. In 21 of 102 species with several assemblies, at least one gene's call differs between them. The patas monkey, for instance, loses *TMIGD2* in one assembly and keeps it in another. Several discordant species may therefore be assembly artifacts, although the same errors would also scatter false single losses. The 80 best assemblies with definite calls show no discordance, but 10 other high-quality assemblies pair an intact call at one gene with an uncertain loss at the other."
+    },
+    {
+      "heading": "Keeping both genes does not make a rodent a model of the human pathway",
+      "body": "Human HHLA2 also binds the inhibitory receptor KIR3DL3 [3], which was not examined and belongs to a gene family that varies widely between species. Intact coding sequence says nothing about where the genes are expressed, whether the proteins bind each other, or whether they bind the human proteins. Non-murid rodents may therefore model only the TMIGD2 arm, or neither, until expression and binding are measured."
+    },
+    {
+      "heading": "The co-absence in mice and rats and the idea of ligand-receptor co-evolution were already published",
+      "body": "Zhu et al. reported TMIGD2 orthologs in guinea pig and their absence in mouse and rat [1], Flajnik et al. found only *HHLA2* pseudogenes in mouse and rat [5], and Janakiram et al. found TMIGD2 by assuming that the receptor shares HHLA2's species pattern [2], then noted that both are absent in mouse and rat [8]. Quiniou et al. traced CD28H back to the common ancestor of jawed vertebrates and found it missing from some species, such as the great white shark [9]. We add the count across mammals, the repeated losses, and retention in many rodents."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Reconstruct the losses on a phylogeny",
+        "plan": "Map TOGA calls and the inactivating mutations of both genes onto a dated mammal tree, test whether lineages share the same frameshifts or stops, and estimate the number and order of losses for each gene.",
+        "outcomes": "About ten events with the ligand and receptor lost close together in time would make the coupling strong. More events, with one gene often lost long before the other, would make it loose, and many shared lesions across groups would cut the count of independent losses."
+      },
+      {
+        "title": "Confirm expression in non-murid rodents",
+        "plan": "Count spliced reads for *Hhla2* and *Tmigd2* across tissues of golden hamster, gerbil, deer mouse, and guinea pig in public RNA sequencing data, and measure the proteins in the tissues with the most transcript.",
+        "outcomes": "Spliced transcripts and protein in immune or epithelial tissues of several species would support these rodents as models. Expression in only some species would narrow the choice, and no expression would suggest that the genes, though intact, have lost their role."
+      },
+      {
+        "title": "Test binding and function in one rodent",
+        "plan": "Express hamster HHLA2 and TMIGD2, measure their binding to each other and to the human proteins, and test whether blocking HHLA2 changes T cell responses in hamster cells or tumor models.",
+        "outcomes": "Conserved binding and a T cell effect would make the hamster a usable model for HHLA2-targeted drugs. Binding without a functional effect would limit it to binding studies, and no binding would show that sequence retention alone does not predict a working pathway."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which rodents could be used to study HHLA2?",
+      "a": "On these calls, the golden and Chinese hamsters, deer mice, voles, gerbils, guinea pigs, the naked mole-rat, chinchilla, and beaver keep both genes. NCBI has protein models of both in the hamsters, deer mouse, gerbil, guinea pig, naked mole-rat, chinchilla, and beaver. Hamsters, gerbils, and guinea pigs are bred in laboratories. Whether their proteins behave like the human ones has not been tested."
+    },
+    {
+      "q": "Why would a ligand and its receptor be lost together?",
+      "a": "If a ligand acts only through one receptor, losing either makes the other useless, and the remaining gene can then decay without cost. The 17 species that lost only *TMIGD2* and the 4 that lost only *HHLA2* may be caught partway, or may use KIR3DL3 or other partners. Which gene goes first in each lineage is not known."
+    },
+    {
+      "q": "Does this change how reviews should describe the pathway?",
+      "a": "Statements that rodents lack the pathway rest on mice and rats. On these calls, both genes are absent from Old World mice and rats, squirrels, and kangaroo rats, but present in most other rodent families. The accurate wording would be that the pathway is absent in mice and rats."
+    }
+  ],
+  "prior_art": "The idea that HHLA2 and its receptor share a species pattern through co-evolution was used to find TMIGD2 (Janakiram et al. 2015 [2]; the same rationale appears in patent US 10,882,893). Zhu et al. reported TMIGD2 orthologs in guinea pig and none in mouse and rat [1], Flajnik et al. found only *HHLA2* pseudogenes in mouse and rat [5], and Janakiram et al. 2017 noted that both genes are absent in mouse and rat [8]. A naked mole-rat *HHLA2* ortholog was listed by Zhao et al. [10] and in a review [4]. Burke et al. state that the pathway is absent in rodents [6]. Quiniou et al. found CD28H in most jawed vertebrates, teleost fish included, but missing from some species, such as the great white shark and the gray bichir [9]. The TOGA and RefSeq values are public. We add the mammal-wide count of joint losses, their recurrence in 10 to 12 separate lineages, and retention of both genes in many rodents.",
+  "data": [
+    {
+      "name": "TOGA gene-loss calls, human hg38 reference",
+      "detail": "Gene-level calls (loss_summ_data.tsv.gz) for 681 mammal assemblies and the assembly overview table, downloaded December 2026.",
+      "links": [
+        {
+          "label": "genome.senckenberg.de/download/TOGA",
+          "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"
+        }
+      ]
+    },
+    {
+      "name": "NCBI RefSeq protein records",
+      "detail": "HHLA2 and TMIGD2 protein models in 16 mammals and human, through E-utilities, retrieved December 27, 2026.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/protein",
+          "url": "https://www.ncbi.nlm.nih.gov/protein"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Zhu et al. 2013, Nature Communications. “B7-H5 costimulates human T cells via CD28H.”",
+      "url": "https://doi.org/10.1038/ncomms3043"
+    },
+    {
+      "n": 2,
+      "text": "Janakiram et al. 2015, Clinical Cancer Research. “Expression, clinical significance, and receptor identification of the newest B7 family member HHLA2 protein.”",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-14-1495"
+    },
+    {
+      "n": 3,
+      "text": "Wei et al. 2021, Science Immunology. “KIR3DL3-HHLA2 is a human immunosuppressive pathway and a therapeutic target.”",
+      "url": "https://doi.org/10.1126/sciimmunol.abf9792"
+    },
+    {
+      "n": 4,
+      "text": "Ying et al. 2022, eBioMedicine. “Human endogenous retrovirus-H long terminal repeat-associating 2: The next immune checkpoint for antitumour therapy.”",
+      "url": "https://doi.org/10.1016/j.ebiom.2022.103987"
+    },
+    {
+      "n": 5,
+      "text": "Flajnik et al. 2012, Immunogenetics. “Evolution of the B7 family: co-evolution of B7H6 and NKp30, identification of a new B7 family member, B7H7, and of B7’s historical relationship with the MHC.”",
+      "url": "https://doi.org/10.1007/s00251-012-0616-2"
+    },
+    {
+      "n": 6,
+      "text": "Burke et al. 2024, Immunity. “The B7:CD28 family and friends: Unraveling coinhibitory interactions.”",
+      "url": "https://doi.org/10.1016/j.immuni.2024.01.013"
+    },
+    {
+      "n": 7,
+      "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+      "url": "https://doi.org/10.1126/science.abn3107"
+    },
+    {
+      "n": 8,
+      "text": "Janakiram et al. 2017, Immunological Reviews. “The third group of the B7-CD28 immune checkpoint family: HHLA2, TMIGD2, B7x, and B7-H3.”",
+      "url": "https://doi.org/10.1111/imr.12521"
+    },
+    {
+      "n": 9,
+      "text": "Quiniou et al. 2024, Frontiers in Immunology. “Extraordinary diversity of the CD28/CTLA4 family across jawed vertebrates.”",
+      "url": "https://doi.org/10.3389/fimmu.2024.1501934"
+    },
+    {
+      "n": 10,
+      "text": "Zhao et al. 2013, Proceedings of the National Academy of Sciences. “HHLA2 is a member of the B7 family and inhibits human CD4 and CD8 T-cell function.”",
+      "url": "https://doi.org/10.1073/pnas.1303524110"
+    }
+  ],
+  "sketch": "sketches/hhla2-tmigd2-coloss.svg"
+}

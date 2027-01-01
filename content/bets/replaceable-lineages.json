@@ -1,0 +1,284 @@
+{
+ "slug": "replaceable-lineages",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Oncology",
+ "modality": "Cell therapy",
+ "topics": [
+  "Target safety",
+  "Cell therapy",
+  "Cancer mortality"
+ ],
+ "title": "Killing an entire lineage, as CD19 CAR T cells do, may lack targets in breast and most other solid cancers",
+ "short": "CD19-like targets in solid tumors",
+ "card": "Destroying a whole replaceable lineage, as CD19 CAR T cells do, may find targets only in cancers causing 10–20% of US cancer deaths. A rough RNA census finds none in breast cancer.",
+ "significance": "Destroying a whole cell lineage that patients can live without, as CD19 CAR T cells do, may run short of targets in solid tumors. These cells kill normal and cancerous B cells alike, a loss managed with replacement antibodies. Other lineages could be lost in the same way, including prostate, breast, ovary, thyroid, pigment cells, and pancreas, some at the cost of lifelong hormone or enzyme replacement. These lineages give rise to a third of US cancer deaths. A rough census of RNA data, not independently calibrated, suggests only cancers causing 10–20% of deaths carry a lineage surface protein that vital tissues lack and most tumors keep. Breast cancer has none, and pancreatic cancer only one shared with the stomach lining, so new targets are most needed there.",
+ "summary": "We propose that the approach behind CD19 CAR T cells, destroying a whole cell lineage that patients can live without and replacing its function, may run short of targets in solid tumors. Cancers of such replaceable lineages cause about a third of US cancer deaths, but those with a usable lineage antigen (a cell-surface protein of the lineage that vital tissues lack and most tumors keep) may account for only about 10–20%, and breast cancer has none. That range is a rough estimate rather than a measurement. The strict census rule recovered only one of five lineage antigens already targeted in patients, so the range comes from adjusted versions of the rule that have no independent calibration. With CD19, CAR T cells kill malignant and normal B cells, and the loss of B cells can be managed with immunoglobulin [1][2].\n\nHinrichs and Restifo noted that reproductive organs and breast tissue “are not necessary for life” and that toxicity there “may be tolerable” [1], Borot et al. proposed targeting “a normal prostate lineage antigen in a patient after radical prostatectomy” [2], and Olsson argued for killing a dispensable organ or cell population as a cancer therapy [3]. A patent granted in 2018 selects CAR antigens by first “determining that the organ is a non-essential organ,” with breast, ovary, and thyroid among its examples [4]. Tran, Robbins, and Rosenberg wrote that “there are few examples of solid cancers arising from non-essential organs that express shared intracellular or cell-surface differentiation proteins that can be targeted” [5]. Pan-cancer screens have scored candidate targets against normal tissues [6][7][8], and one leaves lymphoid and gonadal cells out of its toxicity filter [9]. None has asked what share of cancer deaths such antigens could reach.\n\nIn the American Cancer Society's estimates for 2026 [10], the lineages usually named (B and plasma cells, prostate, breast, ovary, uterus and cervix, other genital sites, testis, thyroid, melanocytes, pancreas, and stomach) account for 225,320 of 626,140 deaths (36.0%). A stricter map that, among other changes, treats the stomach as vital gives 209,294 (33.4%) (Fig. 1A). For each lineage we asked whether any of 2,739 cell-surface genes [11] is expressed in the lineage's normal cells and stays at or below 20 normalized counts per million (nCPM) in every vital cell type of the Human Protein Atlas single-cell map [12]. We then took the share of that cancer's tumors in TCGA [13] expressing the best such gene and weighted each cancer by its deaths. The strict rule, which adds a bulk-tissue check, gave 14.7%. But it recovered only one of five clinical lineage antigens, mainly because that check counted B cells living in the gut as vital tissue, so the rule is uncalibrated (Fig. 2A). A looser variant that recovers four of the five gives 12.6%, or 14.7% to 15.9% if pancreatic cancer is credited with CLDN18.2 at published staining rates [14][15]. Six adjusted versions, each computed with two years of death estimates and three B-cell shares of lymphoma deaths, all fall between 10.3% and 20.0% (Fig. 1D).\n\nIn the calibrated variant, B and plasma cells and prostate supply 80% of the covered deaths (Fig. 1B). Breast cancer, 6.8% of all deaths, has no qualifying antigen positive in more than 0.9% of its tumors. Pancreatic cancer reaches a sizable share only through CLDN18.2, a protein of the stomach lining, so it counts only if the loss of those stomach cells is accepted as well. The best pancreatic gene under the strict rule, *CUZD1*, appears to track normal acinar tissue mixed into the tumor samples rather than the cancer cells. We infer this from its tight correlation with acinar enzyme genes and its lower positive rate in purer tumors (Fig. 2B–D). Lineage genes that tumors do keep tend to fail the vital filter. *TSHR*, for example, is positive in 99.8% of thyroid cancers but exceeds 20 nCPM in seven vital cell types (Fig. 1C). All of these data are bulk RNA from mostly primary tumors, and the adjusted versions have no independent calibration, so the range is a rough estimate. If the estimate holds, lineage-directed therapy in solid tumors is limited more by antigens than by which organs patients could live without. Breast and pancreas, with 95,410 deaths a year, are where a new lineage antigen would count most. A census calibrated on clinical antigens, with protein data for normal tissues and single-cell data from metastases, would estimate the number most directly.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Four-panel figure showing US cancer deaths in 2026, the share in replaceable lineages, and the share covered by lineage antigens absent from vital tissues; deaths and covered deaths for each lineage; the share of TCGA tumors positive for each solid cancer's best qualifying antigen; and the share of all deaths covered under each version of the census.",
+   "caption": "About a third of US cancer deaths arise in replaceable lineages, but cancers with a surface antigen absent from vital tissues and present in most tumors account for about 10–20% in adjusted versions of the census. (A) US cancer deaths in 2026 [10], deaths in the replaceable lineages (bar, 35.1% in the census map with the stomach replaceable; label, 33.4% to 36.0% across lineage maps), and deaths covered in the calibrated variant of the census (12.6%; hatched, up to 15.9% if pancreatic cancer is credited with CLDN18.2 at 40.4% eligibility). (B) Deaths in each lineage (gray) and deaths covered (magenta) in the calibrated variant, which treats the stomach as replaceable; numbers give the covered share of each lineage. Hatched, pancreas with CLDN18.2. B-cell non-Hodgkin lymphoma is counted as 0.85 of non-Hodgkin lymphoma deaths; chronic lymphocytic leukemia, B-cell acute lymphocytic leukemia (0.75 of its deaths), and myeloma take assumed retention of 1.0, 1.0, and 0.95, and Hodgkin lymphoma is counted as uncovered. (C) For each solid cancer except uveal melanoma (all tumors positive), the share of TCGA tumors positive (log2 expression of at least 8) for its best qualifying antigen in the calibrated variant (filled; prostate scaled by 0.83 for neuroendocrine relapse, melanoma from 368 metastases), and for two lineage genes that tumors keep but that fail the vital filter (open; *TSHR* in thyroid, gene-level *CLDN18* in pancreas). Cervical and thyroid cancers have no qualifying antigen. (D) Share of all deaths covered: lineage ceiling (gray; line, the two lineage maps), the strict rule (blue; line, its 24 settings at the chosen ceiling with the best or any gene), and the adjusted versions (magenta; their ranges over 2025 and 2026 deaths and B-cell shares of 0.80 to 0.90 are narrower than the dots). Shaded band, 10–20%.",
+   "after": 3
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Four-panel figure showing control genes' highest expression in vital cell types against their own lineage, CUZD1 against the acinar gene PRSS1 in pancreatic tumors colored by purity, correlations of three candidate genes and an immune-cell gene with acinar genes, and the share of pancreatic tumors positive for CUZD1, CLDN18, and KISS1R in all tumors and in purer tumors.",
+   "caption": "The strict census rule failed its calibration because bulk tissue counts resident immune cells as vital tissue, and the best pancreatic gene appears to track normal acinar tissue. (A) Highest expression of each control gene in any vital cell type of the Human Protein Atlas single-cell map, with the stomach counted as vital, against its highest expression in its own lineage. Magenta, the five clinical lineage antigens (filled, single-cell maximum in nCPM; open, maximum over vital bulk tissues in nTPM, which the strict rule also required to be at or below 20); gray, the seven negative controls, plotted against breast (*ERBB2*, *EPCAM*), ovary (*MSLN*, *FOLR1*), prostate (*FOLH1*), or gastric cells (*CA9*, *GUCY2C*). Shaded, the region where a gene qualifies (vital maximum at or below 20, lineage maximum at least 10 and at least five times the vital maximum). *CD19* and *MS4A1* reach 31.2 and 125.7 nTPM in bulk small intestine, and *GPRC5D* falls below the five-fold line. (B) *CUZD1* against the acinar gene *PRSS1* in 178 TCGA pancreatic adenocarcinomas, colored by tumor purity from lighter (below 0.2) to darker (0.8 or more) in bins with edges at 0.2, 0.35, 0.5, 0.65, and 0.8; open circles, no purity estimate. Dashed line, the positivity threshold. (C) Spearman correlation of three candidate genes, and of the immune-cell gene *PTPRC* for reference, with the acinar genes *PRSS1*, *CPA1*, and *CELA3A*. (D) Share of tumors positive in all 178 tumors and in the 66 with purity of at least 0.5. Panels B to D are exploratory.",
+   "after": 4
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Cancers of ablatable, replaceable lineages cause about a third of US cancer deaths.",
+   "body": "Table 1 of Cancer statistics, 2026 estimates 626,140 US cancer deaths [10]. The usual list of lineages accounts for 225,320 of them (36.0%): B and plasma cells (all non-Hodgkin lymphoma, chronic lymphocytic leukemia, three quarters of acute lymphocytic leukemia, and myeloma), prostate, breast, ovary, uterine corpus and cervix, other genital sites, testis, thyroid, melanoma of the skin, pancreas, and stomach. The map used for the census counts 0.85 of non-Hodgkin lymphoma deaths as B-cell, adds Hodgkin lymphoma and cancers of the eye (mostly uveal melanoma), leaves out the small vulvar, vaginal, and penile rows, and treats the stomach as vital. It gives 209,294 deaths (33.4%), or 35.1% with the stomach treated as replaceable, and 33.7% with the 2025 estimates [16]. The largest contributors are pancreas (52,740 deaths), breast (42,670), prostate (36,320), and B and plasma cells (34,474).",
+   "limitations": "The ACS figures are model projections of deaths in 2026. Which lineages count as replaceable is a judgment, and none is lost without cost. Removing the whole pancreas leaves lifelong diabetes and enzyme replacement, and melanocytes also live in the eye and inner ear. The stomach alone moves the ceiling by about 2 points. The B-cell share of lymphoma deaths is assumed.",
+   "data": "American Cancer Society, Cancer statistics 2026 and 2025, Table 1 (estimated deaths, both sexes; open full text from Europe PMC).",
+   "method": "Table 1 was parsed from the journal's XML, and deaths were summed over the rows of each lineage map and divided by all-site deaths. Varying the B-cell share from 0.80 to 0.90, the stomach between vital and replaceable, and the year between 2025 and 2026 gives 33.3% to 35.6% for the census map."
+  },
+  {
+   "heading": "The strict census rule gives 14.7% of deaths but recovers only one of five clinical lineage antigens, so it is uncalibrated.",
+   "body": "The surface set was the SURFY in silico surfaceome [11] mapped to current gene symbols, plus *KLK2* and *CA9* as controls (2,739 genes, 2,670 of them measured in TCGA). A gene qualified for a lineage if its highest expression across vital cell types in the Human Protein Atlas single-cell map [12] and across vital bulk tissues [17] was at or below a ceiling, and its highest expression in the lineage's own cells was at least 10 and at least five times the vital maximum. Vital meant every cell type outside the candidate lineages and the placenta. The ceiling was the most lenient value in a grid (1, 2, 5, 10, and 20) at which all seven negative controls (*ERBB2*, *MSLN*, *FOLR1*, *FOLH1*, *CA9*, *GUCY2C*, and *EPCAM*) fail, which was 20 in every setting. Calibration required four of the five positive controls (*CD19*, *MS4A1*, *TNFRSF17*, *GPRC5D*, and *KLK2*) to qualify, and only *KLK2* did. The bulk check counted resident B and plasma cells in the gut as vital expression (*CD19* 31.2 and *MS4A1* 125.7 nTPM in small intestine), *TNFRSF17* reached 28.7 nCPM in a gastric cell cluster, and *GPRC5D* missed the five-fold ratio (39.3 in plasma cells against 10.7 nCPM in urothelial cells) (Fig. 2A). The rule covered 91,823 deaths (14.7%), and its 24 combinations of settings, counting tumors positive for the best gene or for any qualifying gene, gave 13.9% to 23.6%.",
+   "limitations": "Because the rule failed its own calibration, its result can neither support nor refute the claim by itself. Single-cell clusters carry ambient RNA from neighboring cells and bulk tissues contain resident immune cells, so both can make a lineage antigen look present in vital tissue. Clinical use shows that the five positive controls are tolerated, not that they are absent from every other cell, so a control can also fail the filter through real expression.",
+   "data": "SURFY in silico surfaceome (2018); HGNC complete set (2026-12-18); Human Protein Atlas v26 single-cell types and tissue consensus; TCGA PanCanAtlas EB++ RNA-seq and clinical data resource.",
+   "method": "Vital maximum: highest nCPM over vital single-cell types and highest nTPM over vital bulk tissues (lymphoid organs and marrow excluded); thyroid and cervix lineages from bulk tissue, since the single-cell map has no such cell types. A tumor is positive at log2(EB++ + 1) of at least 8, and a cancer's coverage is the positive fraction for its best qualifying gene among tumors with an EB++ value for that gene. EB++ has no value for some genes in some sequencing batches, which leaves out 356 of 589 uterine corpus tumors for *CLDN22* and 38 of 415 stomach tumors for *MUCL3*. Chronic lymphocytic leukemia, B-cell acute lymphocytic leukemia, and myeloma, which TCGA lacks, take 1.0, 1.0, and 0.95 when a qualifying gene exists. Settings: two vital sets, stomach vital or not, bulk check on or off, and thresholds of 7, 8, or 9."
+  },
+  {
+   "heading": "In pancreatic cancer, the strict rule's best gene, CUZD1, appears to track normal acinar tissue mixed into the samples.",
+   "body": "Under the strict rule, pancreas was credited through *CUZD1*, positive in 38.8% of 178 TCGA pancreatic adenocarcinomas. In the single-cell map, *CUZD1* is made by acinar cells, the enzyme-secreting cells of the normal pancreas, and hardly at all by duct cells, which pancreatic adenocarcinomas resemble. Across tumors it correlates with three acinar enzyme genes, *PRSS1*, *CPA1*, and *CELA3A* (Spearman ρ 0.881, 0.902, and 0.910), and negatively with tumor purity (ρ −0.19) [18], and its positive share falls to 22.7% in the 66 tumors with purity of at least 0.5 (Fig. 2B–D). We interpret this as signal from normal tissue in the samples, not from the cancer cells. The next pancreatic gene, *KISS1R*, is positive in 1.1% of tumors. Gene-level *CLDN18* is positive in 78.7% and tracks acinar genes only weakly (ρ at most 0.234), but it fails the vital filter because of expression in lung alveolar cells, which make the CLDN18.1 isoform, and in gastric cells. Removing *CUZD1* lowers the census from 14.7% to 11.5%. Scaling prostate coverage by 0.83, because treatment-emergent small-cell neuroendocrine prostate cancer was found in 17% of metastatic biopsies [19], lowers it further to 10.5%.",
+   "limitations": "These checks are exploratory, and the correction rests on correlation. Purity estimates exist for 158 of the 178 tumors. Single-cell data from pancreatic tumors would show directly which cells make *CUZD1*.",
+   "data": "TCGA PanCanAtlas EB++ RNA-seq (pancreatic adenocarcinoma, primary tumors) and ABSOLUTE purity calls.",
+   "method": "Spearman correlations over all 178 primary tumors (with purity, over the 158 that have an estimate); positivity at log2(EB++ + 1) of at least 8; purer tumors have ABSOLUTE purity of at least 0.5."
+  },
+  {
+   "heading": "A looser variant that recovers four of five clinical antigens puts coverage at 12.6%, carried mostly by B and plasma cells and prostate.",
+   "body": "Dropping the bulk check and treating the stomach as replaceable lets *CD19*, *MS4A1*, *TNFRSF17*, and *KLK2* qualify, while *GPRC5D* still misses the five-fold ratio. With the *CUZD1* and prostate corrections, and melanoma coverage taken from 368 metastases, this variant covers 78,861 deaths (12.6%), compared with a lineage ceiling of 35.1%. B and plasma cells (95% of their deaths covered) and prostate (83%, through *KLK2*) supply 80% of the covered deaths. Melanoma is covered at 87% through *TYR* and stomach at 48%. Crediting pancreatic cancer with CLDN18.2 at the share of tumors eligible by immunohistochemistry in two 2026 cohorts, 26.7% of 337 [14] and 40.4% of 99 [15], gives 14.7% and 15.9%. Using the gene-level TCGA value instead, an upper bound applied to stomach cancer as well, gives 19.7%. Across 2025 and 2026 deaths and B-cell shares of 0.80 to 0.90, all 36 rows of the adjusted versions lie between 10.3% and 20.0%.",
+   "limitations": "The variant was loosened until the clinical antigens qualified, so it has no independent calibration. Bulk positivity in mostly primary tumors stands in for the share of cells in metastases that carry the antigen. *KLK2* is positive in all 497 TCGA prostate tumors, but KLK2 is largely absent from neuroendocrine and double-negative castration-resistant prostate cancer [20]. Retention in the blood cancers is assumed from clinical experience.",
+   "data": "As above, with ACS 2025 deaths [16] and published CLDN18.2 eligibility in pancreatic cancer [14][15].",
+   "method": "Vital ceiling of 20 nCPM over single-cell types only, with gastric cell types not counted as vital. Prostate coverage multiplied by 0.83; melanoma coverage from TCGA skin melanoma metastases; pancreatic coverage is the larger of the *KISS1R* fraction and the CLDN18.2 value, and in the gene-level version stomach coverage is likewise the larger of its qualifying gene and *CLDN18*. The 36 rows are six versions, two death sources, and three B-cell shares."
+  },
+  {
+   "heading": "Few breast, ovarian, and uterine tumors carry a qualifying antigen, and lineage genes that tumors keep, such as TSHR, are made in vital cells too.",
+   "body": "Breast cancer causes 6.8% of US cancer deaths. Its qualifying genes, *BTN1A1* and *KLK2*, are positive in 0.3% and 0.9% of 1,095 TCGA breast tumors, and both correlate negatively with purity (ρ −0.42 and −0.36), as expected of signal from normal tissue. The best qualifying genes of ovarian and uterine cancers, *SLC38A8* and *CLDN22*, are positive in 1.3% of 304 ovarian tumors and 9.0% of the 233 uterine tumors with a value for *CLDN22*, and cervical cancer has none. At the other extreme, *TSHR* is positive in 99.8% of 505 thyroid cancers but exceeds 20 nCPM in seven vital cell types, among them adipocytes, salivary acinar cells, and microglia. The negative controls, targets of approved or investigational drugs, fail in the same way (Fig. 2A). *FOLH1* (PSMA) reaches 509.3 nCPM in oligodendrocytes, the myelin-making cells of the brain ([a separate bet on this site](https://bets.evodesign.org/bets/dll3-opcs/) makes a related case for DLL3 in their precursors), and *ERBB2* 143.8 in kidney collecting duct cells and more than 20 in heart muscle cells ([a separate bet on this site](https://bets.evodesign.org/bets/d16her2-heart/) asks whether a HER2 variant called tumor-specific is made there too). In these lineages, genes that pass the vital filter are rarely kept by tumors, and genes that tumors keep fail it.",
+   "limitations": "Gene-level RNA cannot separate isoforms or show surface protein. The vital set is broad, counting adipocytes, skeletal muscle, and salivary glands as vital, which is what removes *TSHR*. A narrower set would change the thyroid term, which is 0.4% of deaths.",
+   "data": "Human Protein Atlas v26 single-cell types; TCGA PanCanAtlas EB++ RNA-seq (breast, ovarian, uterine, cervical, and thyroid cancers) with ABSOLUTE purity.",
+   "method": "Qualifying genes and positive fractions as in the calibrated variant; Spearman correlation with purity over tumors that have an estimate."
+  }
+ ],
+
+ "against": [
+  {
+   "heading": "The 10–20% range comes from adjusted versions of the census, because the strict rule missed most known targets.",
+   "body": "The strict census rule recovered only one of five lineage antigens already used in patients, so every number in the range comes from adjusted versions without independent calibration. The ceiling of 20 nCPM in every vital cell type is itself a choice. Single-cell clusters carry ambient RNA and bulk tissues hold resident immune cells, which can make a good antigen look present in vital tissue. RNA can also misstate surface protein. The range could therefore be off in either direction, and until a census is calibrated on clinical antigens nobody can say by how much."
+  },
+  {
+   "heading": "The census rejects antigens that drugs already target, so it counts only the narrow class clean enough to destroy a whole lineage.",
+   "body": "The negative controls that fail the vital filter, including HER2 (*ERBB2*) and PSMA (*FOLH1*), are targets of approved or investigational drugs, and *TSHR* fails through seven vital cell types although it is positive in 99.8% of thyroid cancers. Antibody–drug conjugates and other agents can tolerate some expression in vital tissue, so a looser, dose-aware standard would cover more deaths. The shortage described here concerns antigens fit for lineage-destroying therapy, and the 10–20% figure is not a limit on targeted therapy in general."
+  },
+  {
+   "heading": "Bulk RNA from mostly primary tumors probably overstates how often metastases, which cause most deaths, keep the antigen.",
+   "body": "A tumor counts as covered if its bulk RNA passes a threshold, but patients die of metastatic disease, which can lose lineage antigens. *KLK2* is positive in all 497 TCGA prostate tumors, yet KLK2 is largely absent from neuroendocrine and double-negative castration-resistant prostate cancer [20]. Only a single 0.83 scaling corrects for this. Retention in the blood cancers is assumed from clinical experience, and B and plasma cells and prostate supply 80% of the covered deaths. If antigen loss in late disease is common, the true share could fall below 10%."
+  },
+  {
+   "heading": "Calling these lineages replaceable is a judgment, and the largest contributor, pancreas, could be destroyed only at a heavy cost.",
+   "body": "Pancreatic cancer, with 52,740 deaths, is the largest term in the ceiling, and losing the whole pancreas means lifelong diabetes and enzyme replacement. Breast adds 42,670 deaths, and melanocytes also live in the eye and inner ear. Whether the stomach counts as vital moves the ceiling by about 2 points, and the B-cell share of lymphoma deaths is assumed. Clinicians may not accept destroying a lineage whose loss causes lifelong disease, so the third of deaths is best treated as an upper bound rather than the reach of practical therapy."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Recompute with a calibrated rule",
+    "plan": "Fix a new rule before computing any coverage and require it to pass all five clinical lineage antigens and all negative controls. Use Human Protein Atlas immunohistochemistry of normal tissues for the vital filter and public single-cell RNA data from metastatic breast, prostate, pancreatic, and melanoma tumors for retention, then weight by deaths as before.",
+    "outcomes": "Coverage between 10% and 20% of US cancer deaths, carried by B and plasma cells and prostate, with breast still lacking an antigen, would confirm the estimate on firmer data. Coverage of 25% or more, for example through a breast or pancreatic antigen, would point straight to that antigen, and a rule that still misses the clinical antigens would leave the number uncalibrated."
+   },
+   {
+    "title": "Stain metastases for the leading antigens",
+    "plan": "On tissue microarrays of metastases from each lineage in the census, with matched primary tumors, stain the best antigen of each lineage and score the share of positive tumor cells, blinded to tumor type. Stain the same antigens on a panel of vital normal tissues, and recompute coverage from the share of metastases in which most cells carry the antigen.",
+    "outcomes": "Most metastases staining for the B-cell, plasma-cell, and prostate antigens, with none qualifying in breast, would ground the range in protein. Lower retention in metastases, as reported for KLK2 in castration-resistant prostate cancer, would put coverage below the range, and a breast or pancreatic antigen kept in most metastases and absent from vital tissue would raise it and mark a new target."
+   },
+   {
+    "title": "Measure eligibility in patients",
+    "plan": "In consecutive patients with metastatic cancer at several centers, stain biopsies prospectively for the calibrated lineage antigens and record who has a replaceable lineage and an antigen on most tumor cells. Weight by deaths to estimate the share of patients a lineage-directed therapy could reach, and compare it with the census.",
+    "outcomes": "A share near 10–20% would show the estimate holds in the clinic and that breast and pancreas are where new lineage antigens would count most. A much lower share would mean variation within metastases limits lineage therapy beyond the shortage of antigens, and a much higher one would point to antigens the RNA census missed."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "How much lower is coverage in metastases?",
+   "a": "TCGA tumors are mostly primaries, and bulk positivity does not show that most cells carry the antigen. In 1,095 samples from three cohorts of metastatic castration-resistant prostate cancer, KLK2 and STEAP1 were largely absent from neuroendocrine and double-negative tumors; among 171 androgen-receptor-positive, neuroendocrine-negative tumors of one cohort, 145 carried both and 10 more carried KLK2 alone at a low staining cutoff [20]. Similar measurements in metastatic melanoma and in lymphoma and myeloma relapsing after lineage-directed therapy would show how far the census overstates coverage."
+  },
+  {
+   "q": "Do other expression-based target screens in pancreatic cancer pick up acinar genes?",
+   "a": "Bulk pancreatic adenocarcinoma samples contain normal pancreas, and *CUZD1* passed every filter here except a check against acinar genes. Any screen that ranks pancreatic targets by bulk tumor expression could be checked the same way, by correlating candidates with *PRSS1*, *CPA1*, and *CELA3A* and by comparing tumors of high and low purity."
+  },
+  {
+   "q": "Where should the search for new lineage antigens start?",
+   "a": "Breast and pancreatic cancer cause 95,410 deaths a year (15.2% of the total) and add almost nothing to the census. A breast lineage antigen absent from vital cells and kept by most metastatic tumors could add up to 6.8 points. For pancreas the question is whether destroying the gastric lineage through CLDN18.2 is tolerable, since gene-level data cannot separate CLDN18.2 from the lung isoform."
+  }
+ ],
+ "prior_art": "Destroying a whole lineage whose function can be replaced is an established idea. CD19-directed CAR T cells cause a loss of B cells that is managed with immunoglobulin [1][2]. Hinrichs and Restifo pointed to dispensable tissues such as reproductive organs and breast [1], Borot et al. proposed lineage targeting after prostatectomy [2], Olsson proposed killing dispensable organs [3], and a 2018 patent selects CAR antigens after judging the tumor's organ non-essential [4]. Tran, Robbins, and Rosenberg noted that few solid cancers of non-essential organs offer such antigens [5]. Pan-cancer screens have scored targets against all normal tissues [6][7][8] (one detected RNA for 71.3% of 87 targets of antibody-based cancer therapies in more than five normal tissues [8]) or, in SCAN-ACT, left lymphoid and gonadal cells out of the toxicity filter [9]. Other target-scoring methods weight normal tissues by how essential they are [21] or score vital and non-vital tissues separately [22]. We add a weighting by deaths, which gives the share of US cancer deaths that lineage antigens absent from vital tissues could reach, and the finding that the shortfall lies mainly in breast and pancreas.",
+ "data": [
+  {
+   "name": "American Cancer Society, Cancer statistics 2026 and 2025",
+   "detail": "Table 1, estimated US deaths by cancer site, both sexes (626,140 in 2026 and 618,120 in 2025), parsed from the open full text.",
+   "links": [
+    {
+     "label": "Cancer statistics, 2026",
+     "url": "https://doi.org/10.3322/caac.70043"
+    },
+    {
+     "label": "Cancer statistics, 2025",
+     "url": "https://doi.org/10.3322/caac.21871"
+    }
+   ]
+  },
+  {
+   "name": "Human Protein Atlas v26",
+   "detail": "Single-cell type expression (nCPM) and tissue consensus expression (nTPM).",
+   "links": [
+    {
+     "label": "proteinatlas.org",
+     "url": "https://www.proteinatlas.org/about/download"
+    }
+   ]
+  },
+  {
+   "name": "SURFY in silico human surfaceome and HGNC",
+   "detail": "Predicted cell-surface proteins (table S3, surface label), mapped to current gene symbols with the HGNC complete set of December 18, 2026.",
+   "links": [
+    {
+     "label": "SURFY",
+     "url": "https://wollscheidlab.org/SURFY/"
+    },
+    {
+     "label": "HGNC",
+     "url": "https://www.genenames.org/download/"
+    }
+   ]
+  },
+  {
+   "name": "TCGA PanCanAtlas",
+   "detail": "EB++ batch-corrected RNA-seq, the clinical data resource for cancer type, and ABSOLUTE purity calls.",
+   "links": [
+    {
+     "label": "gdc.cancer.gov",
+     "url": "https://gdc.cancer.gov/about-data/publications/pancanatlas"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Hinrichs CS, Restifo NP 2013, Nature Biotechnology. “Reassessing target antigens for adoptive T-cell therapy.”",
+   "url": "https://doi.org/10.1038/nbt.2725"
+  },
+  {
+   "n": 2,
+   "text": "Borot F et al. 2019, PNAS. “Gene-edited stem cells enable CD33-directed immune therapy for myeloid malignancies.”",
+   "url": "https://doi.org/10.1073/pnas.1819992116"
+  },
+  {
+   "n": 3,
+   "text": "Olsson H 2014, Journal of Carcinogenesis & Mutagenesis. “Organ specific killing of a dispensable organ or a cell population in an organ: a successful design for cancer therapy. A hypothesis.”",
+   "url": "https://doi.org/10.4172/2157-2518.1000179"
+  },
+  {
+   "n": 4,
+   "text": "US patent 9,932,405 B2 (granted 2018). “Use of chimeric antigen receptor modified cells to treat cancer.” Columns 3 and 4.",
+   "url": "https://patents.google.com/patent/US9932405B2/en"
+  },
+  {
+   "n": 5,
+   "text": "Tran E, Robbins PF, Rosenberg SA 2017, Nature Immunology. “‘Final common pathway’ of human cancer immunotherapy: targeting random somatic mutations.”",
+   "url": "https://doi.org/10.1038/ni.3682"
+  },
+  {
+   "n": 6,
+   "text": "MacKay M et al. 2020, Nature Biotechnology. “The therapeutic landscape for cells engineered with chimeric antigen receptors.”",
+   "url": "https://doi.org/10.1038/s41587-019-0329-2"
+  },
+  {
+   "n": 7,
+   "text": "Dannenfelser R et al. 2020, Cell Systems. “Discriminatory power of combinatorial antigen recognition in cancer T cell therapies.”",
+   "url": "https://doi.org/10.1016/j.cels.2020.08.002"
+  },
+  {
+   "n": 8,
+   "text": "Hu Z et al. 2026, Cancer Discovery. “Systematic characterization of clinically actionable antibody-drug targets across solid tumors to advance precision oncology.”",
+   "url": "https://doi.org/10.1158/2159-8290.CD-26-1021"
+  },
+  {
+   "n": 9,
+   "text": "Testa S et al. 2025, Genome Medicine. “SCAN-ACT: adoptive T cell therapy target discovery through single-cell transcriptomics.”",
+   "url": "https://doi.org/10.1186/s13073-025-01514-9"
+  },
+  {
+   "n": 10,
+   "text": "Siegel RL et al. 2026, CA: A Cancer Journal for Clinicians. “Cancer statistics, 2026.” Table 1.",
+   "url": "https://doi.org/10.3322/caac.70043"
+  },
+  {
+   "n": 11,
+   "text": "Bausch-Fluck D et al. 2018, PNAS. “The in silico human surfaceome.”",
+   "url": "https://doi.org/10.1073/pnas.1808790115"
+  },
+  {
+   "n": 12,
+   "text": "Karlsson M et al. 2021, Science Advances. “A single-cell type transcriptomics map of human tissues.”",
+   "url": "https://doi.org/10.1126/sciadv.abh2169"
+  },
+  {
+   "n": 13,
+   "text": "Hoadley KA et al. 2018, Cell. “Cell-of-origin patterns dominate the molecular classification of 10,000 tumors from 33 types of cancer.”",
+   "url": "https://doi.org/10.1016/j.cell.2018.03.022"
+  },
+  {
+   "n": 14,
+   "text": "Kerper AL et al. 2026, Virchows Archiv. “Real world clinical characteristics of Claudin 18.2 expression in patients with pancreatic adenocarcinoma.”",
+   "url": "https://doi.org/10.1007/s00428-026-04544-9"
+  },
+  {
+   "n": 15,
+   "text": "Akgüner G et al. 2026, Cancers. “Claudin 18.2 positivity thresholds and candidate populations for targeted therapy in pancreatic ductal adenocarcinoma: a real-world retrospective cohort.”",
+   "url": "https://doi.org/10.3390/cancers18172827"
+  },
+  {
+   "n": 16,
+   "text": "Siegel RL et al. 2025, CA: A Cancer Journal for Clinicians. “Cancer statistics, 2025.” Table 1.",
+   "url": "https://doi.org/10.3322/caac.21871"
+  },
+  {
+   "n": 17,
+   "text": "Uhlén M et al. 2015, Science. “Tissue-based map of the human proteome.”",
+   "url": "https://doi.org/10.1126/science.1260419"
+  },
+  {
+   "n": 18,
+   "text": "Carter SL et al. 2012, Nature Biotechnology. “Absolute quantification of somatic DNA alterations in human cancer.”",
+   "url": "https://doi.org/10.1038/nbt.2203"
+  },
+  {
+   "n": 19,
+   "text": "Aggarwal R et al. 2018, Journal of Clinical Oncology. “Clinical and genomic characterization of treatment-emergent small-cell neuroendocrine prostate cancer: a multi-institutional prospective study.”",
+   "url": "https://doi.org/10.1200/JCO.2017.77.6880"
+  },
+  {
+   "n": 20,
+   "text": "Sayar E et al. 2026, Molecular Cancer Research. “Integrative surface antigen profiling of KLK2 and STEAP1 in advanced prostate cancer.”",
+   "url": "https://doi.org/10.1158/1541-7786.MCR-26-0052"
+  },
+  {
+   "n": 21,
+   "text": "Li G et al. 2024, Cell Reports Methods. “Quantifying tumor specificity using Bayesian probabilistic modeling for drug and immunotherapeutic target discovery.”",
+   "url": "https://doi.org/10.1016/j.crmeth.2024.100900"
+  },
+  {
+   "n": 22,
+   "text": "Baker DJ et al. 2026, Cell. “AI-driven discovery of GPNMB CAR T cells as a multi-cancer therapy.”",
+   "url": "https://doi.org/10.1016/j.cell.2026.06.002"
+  }
+ ],
+ "sketch": "sketches/replaceable-lineages.svg"
+}

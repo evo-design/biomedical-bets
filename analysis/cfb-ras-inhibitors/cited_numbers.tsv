@@ -1,0 +1,31 @@
+number	field	source	note
+10000	evidence[0].body; evidence[0].method; evidence[4].body	parameter	expression scaled to counts per 10,000 UMIs; 10,000 bootstrap resamples over lines
+10298696	evidence[4].data; data[4]	identifier	figshare article number of the MIX-Seq data (McFarland et al. 2020)
+0.05	summary; figures[0].caption; evidence[0].method; evidence[4].method	parameter	Tahoe dose of 0.05 µM; pseudocount of 0.05 counts per 10,000 in per-line log2 ratios
+0.5	summary; figures[0].caption; evidence	parameter	Tahoe dose of 0.5 µM; threshold of a 0.5 log2-unit rise or fall in the well scan
+5	figures; evidence; terms.levels[0].plan; terms.levels[0].outcomes	parameter	Tahoe dose of 5 µM; at least 5 CFB UMIs in the MIX-Seq count test; five lines in the proposed experiment
+0.01	evidence[0].body; evidence[4].body	parameter	alternative pseudocount; P < 0.01 in the primary MIX-Seq rule
+0.2	evidence; summary	parameter	threshold for a rise (log2 units above 0.2); alternative pseudocount of 0.2
+0.1	evidence[3].method; figures[1].caption	parameter	pseudocount of 0.1 FPKM or counts per million in the bulk RNA studies
+1	evidence[2]; evidence[3].method; figures[0].caption; terms.levels[0].plan	parameter	threshold of 1 log2 unit in the well scan; pseudocount of 1 in the GSE110397 sensitivity check; 1 day of treatment in the proposed experiment
+25	evidence[0].method; evidence[1].method; evidence[4].method	parameter	minimum cells per line in each arm
+20	figures[0].caption; evidence[2].data	parameter	minimum lines per well in the scan of all drug wells
+60	evidence[4].body	parameter	primary MIX-Seq rule: at least 60% of lines above 0
+95	summary; evidence[0].body	parameter	confidence level of bootstrap intervals
+2	evidence[2].method; terms.levels[0].outcomes	parameter	2 × 2 table of DUSP6 fall and CFB rise; at least 2-fold rise in the proposed experiment
+2	figures[1].caption	[8]	GSE110397: two replicates per arm (GEO series matrix; Ruscetti et al. 2018; also n_rep in results/geo_gse110397_cfb.tsv)
+3	terms.levels[0].outcomes	parameter	at least 3 of 5 lines in the proposed experiment
+7	terms.levels[0].plan	parameter	7 days of treatment in the proposed experiment
+8	summary; figures[1].caption; evidence[3].body; data[1]	[8]	GSE110397: cells treated for 8 days (GEO series matrix treatment protocol; Ruscetti et al. 2018)
+25	figures[1].caption; evidence[3].body; data[1]	[8]	GSE110397: trametinib 25 nM (GEO series matrix treatment protocol)
+500	figures[1].caption; evidence[3].body; data[1]	[8]	GSE110397: palbociclib 500 nM (GEO series matrix treatment protocol)
+100	figures[1].caption; evidence[3].body; data[2]	[9]	GSE201412: MRTX1133 100 nM in vitro (GEO sample characteristics; Hallin et al. 2022)
+24	summary; figures[1].caption; evidence[3].body; data[2]	[9]	GSE201412: 24 h exposure (GEO sample characteristics)
+3	data[2]	[9]	GSE201412: 3 h exposure (GEO sample characteristics)
+2	summary; figures[1].caption; evidence[3].body; data[3]	[5]	GSE303051: cell lines treated for 2 weeks (Bulle et al. 2026, data availability; GEO GSE303051)
+3	followups[2].a	[14]	phase 3 trials of iptacopan (Peffault de Latour et al. 2024)
+8	figures[0].caption; evidence[0]	identifier	Tahoe-100M plate 8
+1	evidence[1].data; evidence[4]	identifier	Tahoe plates 1 to 3; MIX-Seq experiment 1
+13	evidence[1].data	identifier	Tahoe plate 13
+3	figures[1].caption; evidence[4]	identifier	MIX-Seq experiment 3
+10	figures[1].caption; evidence[4].data; data[4]	identifier	MIX-Seq experiment 10

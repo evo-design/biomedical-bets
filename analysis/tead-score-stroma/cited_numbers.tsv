@@ -1,0 +1,27 @@
+number	field	source	note
+283	summary	[1]	Chapeau et al. 2024: cell lines in Fig. 1i; legend 'In vitro pharmacological sensitivity of 283 cancer cell lines to IAG933'; Source Data (supplementary file 2, sheet 'Fig 1i') lists 283 unique line names (checked 25 December 2026)
+263	summary	[1]	Chapeau et al. 2024, main text (Results): 'additional profiling on 263 cancer cell lines revealed higher sensitivity in cells that display high basal TEAD activity, as determined by a four-gene (CCN1, CCN2, ANKRD1 and AMOTL2) transcriptional signature (Fig. 1i)'; the legend and source data give 283
+24	summary; data[0]	[5]	GEO GSE176078 overall design: 'We also performed bulk RNA-Seq on a total of 24 of these matched samples'; the deposited bulk matrix has 24 columns
+26	summary; evidence[0].body; data[0]	[5]	GEO GSE176078: scRNA-Seq on 26 primary tumors; also computed (numbers.json cohort.n_tumours_atlas)
+22	prior_art	[18]	Wang et al. 2018: 22-gene YAP/TAZ signature score
+95	summary; figures; evidence; terms	parameter	confidence level of all intervals and ranges (95%)
+2.5	evidence[1].method	parameter	lower percentile of split-half range
+97.5	evidence[1].method	parameter	upper percentile of split-half range
+97	evidence[1].method	parameter	part of 97.5th percentile as parsed
+30	summary; figures; evidence; data	parameter	minimum cells (or nuclei) per compartment per tumor; minimum tumors with purity per TCGA cancer type
+6000	figures[0].caption; evidence[0].method	parameter	bootstrap resamples of tumors
+1000	figures[0].caption; evidence[1]	parameter	random split-half repeats
+40	terms.experiment	parameter	proposed upper bound of tumors in the decisive experiment
+0.5	terms.win; terms.lose	parameter	proposed threshold for the bulk-to-cancer-cell correlation in the decisive experiment
+-2	evidence[4].method	identifier	GISTIC2 thresholded call for deep (homozygous) deletion
+1	summary; figures	identifier	Figure 1
+2	summary; figures	identifier	Figure 2
+0	evidence[4].method	identifier	FELINE day-0 (baseline) biopsy time point
+04857372	references	identifier	trial registration number
+22	summary; evidence[0].limitations; prior_art	[9]	AACR 2026 abstract 1028: 'We profiled YAP/TAZ activity using a 22-gene signature'
+106	summary	[9]	AACR 2026 abstract 1028: spatial transcriptomics 'n=106 cores from 89 tumors representing >70 histological subtypes'
+89	summary; evidence[0].limitations; prior_art	[9]	AACR 2026 abstract 1028: 106 cores from 89 tumors (MASTER samples)
+70	summary; prior_art	[9]	AACR 2026 abstract 1028: '>70 histological subtypes'
+0.61	summary; evidence[0].limitations; prior_art	[9]	AACR 2026 abstract 1028: 'Tumor-cell YAP/TAZ scores correlated strongly with bulk scores (r=0.61)'; 0.61 is also the ITGA3 positive control in numbers.json
+0.23	summary; evidence[0].limitations; prior_art	[9]	AACR 2026 abstract 1028: 'fibroblast (r=0.23) ... correlations were weak'
+0.35	summary	[9]	AACR 2026 abstract 1028: 'immune-cell (r=0.35) correlations were weak'

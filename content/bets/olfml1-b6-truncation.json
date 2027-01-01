@@ -1,0 +1,205 @@
+{
+  "slug": "olfml1-b6-truncation",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Mouse strains",
+    "Genome annotation",
+    "Animal models"
+  ],
+  "title": "The reference mouse OLFML1 protein may be a truncated C57BL/6 form missing most of its olfactomedin domain",
+  "short": "*Olfml1* truncated in C57BL/6",
+  "card": "The reference mouse OLFML1 protein may be a truncated form carried by C57BL/6 and other lab strains. Species comparisons that use its sequence, and knockouts made in C57BL/6, could be misread.",
+  "significance": "The protein that mouse databases list as OLFML1 may be a truncated form carried by C57BL/6, BALB/c, and other lab strains, not the full-length protein of wild-derived mice, rats, and humans. One extra base in the gene's last exon shifts the reading frame, so these strains encode 233 residues, whereas 129, DBA/2J, and many other strains encode 402 with the whole olfactomedin domain. RefSeq, Ensembl, UniProt, and MGI present the short form without a flag, although curators have marked similar C57BL/6 defects in other genes. This would matter beyond mouse genetics because standard references would present one lab strain's defect as the mouse protein, misleading anyone who uses that sequence to compare species or study the protein. Knockouts made in C57BL/6 may also remove an already truncated gene.",
+  "summary": "We propose that the 233-residue mouse OLFML1 protein given by RefSeq, Ensembl, and UniProt is the product of a C57BL/6 allele whose last coding exon carries a one-base insertion that shifts the reading frame. We also propose that 129, DBA/2J, and wild-derived strains, like rats and humans, make a 402-residue protein with a complete olfactomedin-like domain. OLFML1 belongs to the olfactomedin family, whose members share a C-terminal olfactomedin domain [1]. C57BL/6J is the strain of the mouse reference genome, and curators already flag some of its coding defects, labeling genes such as *Hyi* and *Abhd1* polymorphic pseudogenes or protein-coding loss-of-function genes [2]. Surveys of protein-inactivating variants in inbred strains [3] and in C57BL/6J [4] list such defects genome-wide. A supplementary table of the C57BL/6J survey lists *Olfml1* among transcripts with an early stop codon, at 233 residues compared with a 402-residue consensus of 36 other strains, but does not discuss it [4]. *Olfml1* still carries no flag in RefSeq, Ensembl, UniProt, or MGI.\n\nIn GRCm39, a run of seven T's spans codons 226 to 228 of the last coding exon, where the 129S1/SvImJ assembly has six (Fig. 1A). The 129S1 reading frame continues to a 402-residue protein, 377 of whose residues (93.8%) match rat OLFML1. The C57BL/6J protein matches it for 227 residues, adds 6 frameshifted ones, and stops, losing 170 of the 258 residues of the olfactomedin-like domain (65.9%) (Fig. 1B). Across GRCm39 and 15 other mouse strain assemblies [5], the extra T is present in C57BL/6J, C57BL/6NJ, A/J, AKR/J, BALB/cJ, and FVB/NJ, and absent from the other 10, from three other *Mus* species, and from rat, all of which encode 402 residues (Fig. 1C). The Mouse Genomes Project's GRCm39 release (EVA study PRJEB53906) genotyped 52 strains, extending the 17 genomes of the project's first report [6]. Of these, 23 carry the extra T and 29 do not, and the calls agree with the assemblies in all 16 strains present in both (Fig. 1D). Two C57BL/6J cDNAs carry the extra T. None of the seven mouse OLFML1 entries in UniProt is reviewed or longer than 233 residues.\n\nIf the claim is right, the mouse OLFML1 protein in reference resources describes the allele of 23 of 52 genotyped strains and not the ancestral protein. Mice from crosses of C57BL/6 with 129 or DBA/2J carry both alleles, as do Collaborative Cross and Diversity Outbred mice, 2 of whose 8 founders carry the insertion [7]. Knockouts kept on C57BL/6 backgrounds would compare a null allele with a truncated one, not with a full-length protein. The frameshift lies in the last exon, so C57BL/6 cells may still make a 233-residue protein that keeps the predicted signal peptide and 88 domain residues. No study has compared its activity with that of the 402-residue protein. C57BL/6 also carries a 5-base deletion in *Acbd4*, flagged in the reference resources only by a RefSeq attribute. Its transcripts skip a 121-base exon, which together with the deletion keeps the reading frame (Fig. 1E). The International Mouse Phenotyping Consortium knockout of *Acbd4* deletes that same exon. Measuring the C-terminal half of OLFML1 in C57BL/6 and 129 tissues would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of the three Olfml1 coding exons in 129S1 and C57BL/6J with the extra T in the last exon and the sequence of the T run, bars comparing human, rat, 129S1, and C57BL/6J proteins with the olfactomedin-like domain, a table of 19 mouse genomes and rat with the extra T and protein length, lists of 52 Mouse Genomes Project strains by allele, and a table of four C57BL/6J coding lesions with their annotation.",
+      "caption": "An extra T in the last coding exon of *Olfml1* truncates the protein in C57BL/6J and five other mouse genomes. (A) The three coding exons (exons 1 and 2 not to scale; exon 3 coding part to scale, untranslated part light). In C57BL/6J a run of seven T's (GRCm39 chr7:107,189,612 to 107,189,618, codons 226 to 228) replaces the six of 129S1/SvImJ; the triangle marks the extra base and the asterisks the stop codons. (B) Protein lengths. Gray, signal peptide (residues 1 to 28 in human and rat UniProt); light gray, the rest of the protein; green, olfactomedin-like domain (UniProt, residues 140 to 397 in human and rat); magenta, the 6 residues after the frameshift. The C57BL/6J protein keeps domain residues 140 to 227. (C) The extra T and the encoded protein length in 19 *Mus* genomes and rat; T run, length of the run in each assembly (not read where the flanking sequence differs). (D) Mouse Genomes Project genotypes at the site (52 strains; the C57BL/6J reference is not among them). (E) Four C57BL/6J coding lesions, the number of Mouse Genomes Project strains sharing the C57BL/6J state, and the resources that flag them (RefSeq notes or attributes, MGI polymorphic pseudogene, Ensembl protein-coding loss-of-function biotype). For *Acbd4*, the exon skip and the deletion together keep the reading frame.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "A one-base insertion in a run of T's shifts the reading frame of *Olfml1*'s last coding exon in C57BL/6J.",
+      "body": "The GRCm39 (C57BL/6J) canonical model of *Olfml1* has three coding exons and encodes 233 residues; our rebuild from its exons gives the same protein as Ensembl. In the last exon, GRCm39 has seven T's at chr7:107,189,612 to 107,189,618, spanning codons 226 to 228, and 129S1/SvImJ has six; no other indel separates the two coding sequences. Read through the six-T run, the 129S1 frame encodes 402 residues (1,209 bases with the stop), with 377 of 402 identical to rat OLFML1 (93.8%) and 344 identical to human (85.6%). The rat genome region translated the same way gives exactly the reviewed rat protein. The C57BL/6J protein matches the first 227 residues, then reads 6 frameshifted residues (SQSRNF) and stops, so it lacks the last 175 residues of the long form. Of the 258 residues of the olfactomedin-like domain (residues 140 to 397 in human and rat), it keeps 88 and loses 170 (65.9%). The unreviewed UniProt entry Q8BSH2, identical to the C57BL/6J protein, annotates its domain as residues 140 to 233.",
+      "limitations": "The extra base can sit at any of seven positions in the run; we report the leftmost (coding position 676). The protein lengths come from translation of genomic sequence, not from protein measurements.",
+      "data": "Ensembl release 116 (REST): GRCm39 and 129S1_SvImJ_v3 regions of *Olfml1* (gene ± 3 kb), GRCm39 transcript models, the protein of ENSMUST00000120990; UniProt Q6UWY5 (human), Q66H86 (rat), and Q8BSH2 (mouse).",
+      "method": "Each C57BL/6J coding exon with 40 flanking bases (the last exon with 1,000 bases past its acceptor) was aligned locally to each gene region (Biopython; match 2, mismatch −3, gap opening −5, extension −2). The aligned coding parts of exons 1 and 2 were joined to the last exon read from its aligned acceptor to the first in-frame stop. Proteins were compared by global alignment with BLOSUM62."
+    },
+    {
+      "heading": "Six of 16 mouse strain assemblies carry the extra T, and the rest, three other *Mus* species, and rat encode 402 residues.",
+      "body": "The seven-T run and the 233-residue protein are found in the assemblies of C57BL/6J, C57BL/6NJ, A/J, AKR/J, BALB/cJ, and FVB/NJ. The six-T run and a 402-residue protein are found in 129S1/SvImJ, C3H/HeJ, CBA/J, DBA/2J, LP/J, NOD/ShiLtJ, NZO/HlLtJ, and the wild-derived CAST/EiJ, PWK/PhJ, and WSB/EiJ, and in *M. spretus* and *M. caroli* (Fig. 1C). *M. pahari* and rat lack the extra base and also encode 402 residues. None of the 20 genomes has any other coding indel against C57BL/6J within its reading frame, so the protein lengths fall into two classes, 233 and 402. The long form is therefore shared by the wild-derived strains, the other *Mus* species, rat, and human, and the short form is confined to a group of classical lab strains. Among the eight founders of the Collaborative Cross and Diversity Outbred mice [7], C57BL/6J and A/J carry the extra T and the other six do not.",
+      "limitations": "Each strain is represented by one assembly, and runs of a single base are a common site of sequencing error. The two independent C57BL/6 assemblies, the cDNAs, and short-read genotypes all agree, which makes an error unlikely.",
+      "data": "Ensembl release 116 (REST): *Olfml1* regions in GRCm39, 15 other mouse strain assemblies [5], *M. spretus*, *M. caroli*, *M. pahari*, and rat (GRCr8).",
+      "method": "As in the first item for every genome. The T run was read after the ten bases that precede it in C57BL/6J, and the call was cross-checked against the alignment gap at the site; the two agree in every genome where the run could be read."
+    },
+    {
+      "heading": "Genotypes of 52 strains from the Mouse Genomes Project agree with the assemblies and show the short allele in 23.",
+      "body": "The Mouse Genomes Project's 52-strain GRCm39 release, which extends the 17 genomes of the project's first report [6], records the site as a one-base deletion relative to GRCm39 at chr7:107,189,612. Of the 52 strains, 23 share the C57BL/6J state and 29 carry the six-T allele, all of them as homozygotes (Fig. 1D). The 23 include the C57 family (C57BL/6NJ, C57BL/10J, C57BL/10SnJ, C57BR/cdJ, C57L/J, C58/J, and B10.RIII), A/J, AKR/J, both BALB/c substrains, FVB/NJ, SJL/J, and PL/J. The 29 include all three 129 substrains in the panel, both C3H substrains, DBA/1J and DBA/2J, NOD/ShiLtJ, NZO/HlLtJ, and every wild-derived strain and species genotyped. For the 16 strains present in both sets, the genotype calls and the assembly calls agree in all 16.",
+      "limitations": "The genotypes come from short reads aligned to C57BL/6J, so they are not fully independent of the reference. The panel holds one animal per strain, and substrains outside it (for example 129S6 or 129X1) are not covered.",
+      "data": "EVA REST, study PRJEB53906 (Mouse Genomes Project), records at GRCm39 chr7:107189590-107189630.",
+      "method": "A strain shares the C57BL/6J state when its genotype at the deletion record is 0/0 and carries the six-T allele when the record shows the deletion; all 52 strains have a homozygous call of one or the other. Concordance compares these calls with the assembly calls for the 16 strains that have both."
+    },
+    {
+      "heading": "C57BL/6J transcripts carry the extra T, and every reference resource presents the 233-residue protein without a flag.",
+      "body": "Two C57BL/6J cDNAs from the RIKEN full-length library (AK032948 and AK140277) contain the seven-T run and encode the 233-residue protein, as do the cDNA BC047207, whose tissue description names C57Bl/6, and the RefSeq mRNA NM_172907, labeled C57BL/6 and derived in part from the two RIKEN cDNAs. The RefSeq record carries no note or attribute about the frameshift. MGI classes *Olfml1* as a protein coding gene, and the Ensembl canonical transcript has the biotype protein_coding. None of the 6 GRCm39 models with a translation is longer than 233 residues. UniProt holds seven mouse OLFML1 entries, none reviewed and none longer than 233 residues, while the reviewed rat and human entries have 402. Q8BSH2 carries only an automatic caution that it lacks residues needed to propagate a feature annotation, without naming the strain or the frameshift. MGI lists three *Olfml1* mutant alleles, among them a Lexicon knockout from a screen of secreted and transmembrane proteins [8], and none has phenotype annotations.",
+      "limitations": "The cDNAs show that the C57BL/6J transcript is made and carries the extra base; they say nothing about whether the truncated protein is stable or secreted. We found no long-allele mouse cDNA among the records examined.",
+      "data": "GenBank AK032948, AK140277, and BC047207; RefSeq NM_172907; UniProt mouse OLFML1 entries (search of December 27, 2026); MGI MRK_List2, MGI_PhenotypicAllele, and MGI_PhenoGenoMP reports; Ensembl release 116 GRCm39 *Olfml1* transcript models.",
+      "method": "Each cDNA was searched for the 12 bases on either side of the run joined by seven or by six T's; exactly one of the two occurs in each. RefSeq notes and attributes were read from the records, and MGI marker types, alleles, and phenotype rows were extracted from the reports."
+    },
+    {
+      "heading": "Three other C57BL/6J coding lesions are already curated or offset by splicing.",
+      "body": "A 28-base deletion in *Hyi* (8 of 52 strains share the C57BL/6J state, among them 129P2/OlaHsd and 129S5/SvEvBrd) and a one-base insertion in *Abhd1* (15 of 52, among them DBA/2J and NZO/HlLtJ) are described in curated RefSeq notes (NM_026601 and NM_021304) as frameshifts in C57BL/6J. MGI classes both genes as polymorphic pseudogenes, and Ensembl gives their canonical transcripts the protein-coding loss-of-function biotype [2]. Among the eight Diversity Outbred founders, only C57BL/6J and NZO/HlLtJ carry the *Abhd1* insertion. This pattern fits the C57BL/6 and NZO allele effect of a published plasma lysophosphatidylcholine 14:0 QTL at *Abhd1*, which its authors linked to a 3′ untranslated region variant [9]. A 5-base deletion in *Acbd4*, shared by 11 of the 52 strains, is flagged in the reference resources only by a RefSeq polymorphic pseudogene attribute. *Acbd4* also appears in the supplementary early-stop list of the C57BL/6J survey [4]. Both C57BL/6J *Acbd4* cDNAs skip a 121-base exon, which restores the frame and gives proteins of 287 and 296 residues, compared with 329 in an FVB/N cDNA. The International Mouse Phenotyping Consortium knockout, made in C57BL/6N, deletes 241 bases (chr11:102,994,630 to 102,994,870) that contain that skipped exon and no exon of the C57BL/6J canonical model.",
+      "limitations": "The *Abhd1* link to the lipid QTL is a fit between founder patterns, not a test. The *Acbd4* splice pattern rests on two cDNAs and the Ensembl model; we did not measure *Acbd4* RNA or protein in knockout or control mice.",
+      "data": "EVA PRJEB53906 records at the *Hyi*, *Abhd1*, and *Acbd4* sites; RefSeq NM_026601, NM_021304, and NM_025988; GenBank AK008243, AK079604, and BC048371; Ensembl release 116 gene records; MGI allele page MGI:7730719.",
+      "method": "Genotypes were classified as for *Olfml1*. The skipped *Acbd4* exon was measured as the sequence carried by the FVB/N cDNA between the two canonical exons joined directly by both C57BL/6J cDNAs; it occurs once in the GRCm39 sequence flanking the lesion and matches an exon of 17 non-canonical Ensembl models, 16 of them nonsense-mediated-decay models. Its sequence and the 5 bases were searched in each cDNA, and the knockout interval was compared with the exon coordinates."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The frameshift lies in the last exon, so C57BL/6 cells may still make and secrete a 233-residue protein with part of the domain.",
+      "body": "Premature stops in a last exon usually escape nonsense-mediated decay, and the two C57BL/6J cDNAs show that the transcript is made. The predicted product keeps the signal peptide and 88 of the 258 domain residues, so C57BL/6 mice may carry a truncated protein with partial or altered activity rather than no protein. No protein measurements exist for either allele, and the claim concerns the length of the reference protein, not a loss of function."
+    },
+    {
+      "heading": "Little is known about what OLFML1 does in mice, so the truncation may have no measurable effect.",
+      "body": "MGI lists three *Olfml1* mutant alleles, including a knockout from a large screen of secreted and transmembrane proteins [8], and none has phenotype annotations. One cell study found that knocking down *Olfml1* in mouse osteoblasts moved the coactivator YAP into the nucleus and increased mineralization, while a gain of function kept YAP in the cytoplasm, but its abstract does not say which form or strain was used [10]. Beyond that readout, no trait is known on which C57BL/6 and long-allele mice should differ, and the consequence for knockout studies remains a hypothesis. The truncation may matter only for annotation."
+    },
+    {
+      "heading": "The short allele is common among classical lab strains, so the reference protein describes many mice used in research.",
+      "body": "Of the 52 Mouse Genomes Project strains, 23 carry the extra T, including A/J, AKR/J, BALB/c, FVB/NJ, SJL/J, and the C57 family. For these strains the 233-residue protein is the correct one. For much of the work done in mice, calling it a strain allele rather than the mouse protein would change its label but not its sequence."
+    },
+    {
+      "heading": "A 2018 survey of C57BL/6J already listed the *Olfml1* truncation in a supplementary table, so the basic observation is not new.",
+      "body": "Comparing C57BL/6J with 36 other sequenced strains, Timmermans and colleagues listed *Olfml1* among C57BL/6J transcripts with an early stop codon, at 233 residues compared with a 402-residue consensus, and listed *Acbd4* in the same table [4]. The paper's text does not discuss either gene. The C57BL/6J cDNAs, the RefSeq protein, the strain assemblies [5], and the genotypes [6] have also been public for years. We add the lesion itself, the loss of most of the olfactomedin-like domain, the allele's distribution across 20 genomes and 52 strains, and the unflagged status of the reference protein."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Read the two alleles in public RNA data",
+        "plan": "Count reads with seven and with six T's at the site in public RNA sequencing of C57BL/6J, 129S1, DBA/2J, and wild-derived strains, and compare *Olfml1* expression between alleles in Diversity Outbred and Collaborative Cross tissue data.",
+        "outcomes": "Seven-T reads only in the short-allele strains, at expression similar to the long-allele strains, would confirm a stable truncated transcript. Lower expression with seven T's would point to some decay of the C57BL/6 message. Reads of both lengths in one strain would call for checking the assemblies."
+      },
+      {
+        "title": "Measure the C-terminal half of OLFML1",
+        "plan": "In tissues and conditioned media of C57BL/6J and 129S1 mice, look for OLFML1 peptides from residues 228 to 402 by targeted mass spectrometry and for the full-length and truncated proteins with an antibody against the N-terminal region.",
+        "outcomes": "C-terminal peptides in 129S1 only, with a short protein in C57BL/6J, would confirm the strain difference at the protein level. No OLFML1 in C57BL/6J at all would make the strain a near-null. C-terminal peptides in C57BL/6J would point to frame recovery that the genome does not predict."
+      },
+      {
+        "title": "Compare knockouts against both alleles",
+        "plan": "Restore the six-T run in C57BL/6J by base or prime editing, and compare *Olfml1* knockout, truncated, and restored mice on one background in a broad phenotyping panel.",
+        "outcomes": "Differences between restored and truncated mice would show that the reference allele hides OLFML1 function. Differences only between restored and knockout mice would show that C57BL/6 knockouts understate the gene's role. No differences would place the truncation among neutral strain variants."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How many other reference mouse proteins are C57BL/6 truncations without a flag?",
+      "a": "The comparison used here applies genome-wide: translate each GRCm39 reference protein from the strain assemblies [5], keep frameshifts or stops present in C57BL/6 and absent in wild-derived strains and rat, and remove genes already marked as polymorphic pseudogenes or protein-coding loss-of-function [2]. The early-stop list of the C57BL/6J survey [4], which includes *Olfml1*, is a ready starting set. Last-exon truncations like that in *Olfml1* are the class most likely to have been missed, because the transcript survives and the cDNAs look normal."
+    },
+    {
+      "q": "Could the *Abhd1* frameshift explain a published lipid QTL?",
+      "a": "A Diversity Outbred study mapped plasma lysophosphatidylcholine 14:0 to *Abhd1* with a C57BL/6 and NZO allele effect and linked it to a 3′ untranslated region variant [9]. Among the eight founders only those two carry the *Abhd1* frameshift, and DBA/2J carries it too. Measuring the lipid in strains where the frameshift and the untranslated region variant differ would test which one the QTL follows."
+    }
+  ],
+  "prior_art": "The C57BL/6J *Olfml1* cDNAs and the 233-residue RefSeq, Ensembl, and UniProt proteins are public, as are the strain assemblies [5] and the Mouse Genomes Project genotypes [6], so the values themselves are not new. A supplementary table of a 2018 survey of C57BL/6J lists *Olfml1* (233 residues against a 402-residue consensus) and *Acbd4* among C57BL/6J transcripts with an early stop codon, without discussing either gene [4]. The C57BL/6J frameshifts in *Hyi* and *Abhd1* are described in curated RefSeq notes and marked by MGI and Ensembl [2], and *Acbd4* carries a RefSeq polymorphic pseudogene attribute. Surveys of inactivating variants across inbred strains [3] and in C57BL/6J [4] catalog defects of this kind genome-wide. A Diversity Outbred lipid study mapped a lysophosphatidylcholine QTL to *Abhd1* [9]. We add the one-base insertion behind the *Olfml1* truncation, its distribution across 20 genomes and 52 strains, the loss of most of the olfactomedin-like domain, the unflagged status of the reference protein, and the finding that the *Acbd4* knockout deletes an exon that C57BL/6 already skips.",
+  "data": [
+    {
+      "name": "Ensembl release 116",
+      "detail": "*Olfml1* gene regions in GRCm39, 15 other mouse strain assemblies, three other *Mus* species, and rat; GRCm39 gene records of *Olfml1*, *Acbd4*, *Hyi*, and *Abhd1*; protein sequences.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    },
+    {
+      "name": "Mouse Genomes Project genotypes (EVA PRJEB53906)",
+      "detail": "Genotypes of 52 strains at the four lesion sites.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/eva",
+          "url": "https://www.ebi.ac.uk/eva/?eva-study=PRJEB53906"
+        }
+      ]
+    },
+    {
+      "name": "UniProt, GenBank, and RefSeq",
+      "detail": "Human, rat, and mouse OLFML1 entries; *Olfml1* and *Acbd4* cDNAs; RefSeq mRNAs of the four genes.",
+      "links": [
+        {
+          "label": "uniprot.org/uniprotkb/Q8BSH2",
+          "url": "https://www.uniprot.org/uniprotkb/Q8BSH2/entry"
+        }
+      ]
+    },
+    {
+      "name": "Mouse Genome Informatics",
+      "detail": "Marker types, alleles, phenotype annotations, and the allele page of the IMPC *Acbd4* knockout.",
+      "links": [
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Anholt 2014, Frontiers in Cell and Developmental Biology. “Olfactomedin proteins: central players in development and disease.”",
+      "url": "https://doi.org/10.3389/fcell.2014.00006"
+    },
+    {
+      "n": 2,
+      "text": "Frankish et al. 2023, Nucleic Acids Research. “GENCODE: reference annotation for the human and mouse genomes in 2023.”",
+      "url": "https://doi.org/10.1093/nar/gkac1071"
+    },
+    {
+      "n": 3,
+      "text": "Timmermans et al. 2017, PNAS. “Complete overview of protein-inactivating sequence variations in 36 sequenced mouse inbred strains.”",
+      "url": "https://doi.org/10.1073/pnas.1706168114"
+    },
+    {
+      "n": 4,
+      "text": "Timmermans et al. 2018, JCI Insight. “Overview of inactivating mutations in the protein-coding genome of the mouse reference strain C57BL/6J.”",
+      "url": "https://doi.org/10.1172/jci.insight.121758"
+    },
+    {
+      "n": 5,
+      "text": "Lilue et al. 2018, Nature Genetics. “Sixteen diverse laboratory mouse reference genomes define strain-specific haplotypes and novel functional loci.”",
+      "url": "https://doi.org/10.1038/s41588-018-0223-8"
+    },
+    {
+      "n": 6,
+      "text": "Keane et al. 2011, Nature. “Mouse genomic variation and its effect on phenotypes and gene regulation.”",
+      "url": "https://doi.org/10.1038/nature10413"
+    },
+    {
+      "n": 7,
+      "text": "Churchill et al. 2004, Nature Genetics. “The Collaborative Cross, a community resource for the genetic analysis of complex traits.”",
+      "url": "https://doi.org/10.1038/ng1104-1133"
+    },
+    {
+      "n": 8,
+      "text": "Tang et al. 2010, Nature Biotechnology. “A mouse knockout library for secreted and transmembrane proteins.”",
+      "url": "https://doi.org/10.1038/nbt.1644"
+    },
+    {
+      "n": 9,
+      "text": "Linke et al. 2020, Nature Metabolism. “A large-scale genome–lipid association map guides lipid identification.”",
+      "url": "https://doi.org/10.1038/s42255-020-00278-3"
+    },
+    {
+      "n": 10,
+      "text": "Murakami et al. 2018, Biochemical and Biophysical Research Communications. “Olfactomedin-like protein OLFML1 inhibits Hippo signaling and mineralization in osteoblasts.”",
+      "url": "https://doi.org/10.1016/j.bbrc.2018.09.112"
+    }
+  ],
+  "sketch": "sketches/olfml1-b6-truncation.svg"
+}

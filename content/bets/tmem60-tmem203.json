@@ -1,0 +1,221 @@
+{
+  "slug": "tmem60-tmem203",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "Orphan genes",
+    "Endoplasmic reticulum",
+    "CRISPR co-essentiality"
+  ],
+  "title": "TMEM60 may work with its distant homolog TMEM203 and with JKAMP, its top partners in two labs' CRISPR screens",
+  "short": "TMEM60 with TMEM203",
+  "card": "In two labs' CRISPR screens, the unstudied protein TMEM60 tracks TMEM203 and JKAMP best and may work with them. Those partners act in calcium handling, immune STING signaling, and protein quality control.",
+  "significance": "An unstudied membrane protein, TMEM60, may work with two proteins of the endoplasmic reticulum: its distant relative TMEM203, which regulates calcium and the immune sensor STING, and JKAMP, which helps clear misfolded proteins. In CRISPR screens of more than a thousand cancer cell lines, the three genes are each other's closest matches. Where knocking out one slightly speeds or slows growth, knocking out the others tends to do the same. Screens run separately at the Sanger Institute show the same pattern, including in lines never screened by the Broad Institute. RNAi screens do not, and the effects are small, so the case rests on CRISPR data. A binding and knockout experiment would show whether TMEM60 belongs with these two proteins and would give it a first function.",
+  "summary": "We propose that TMEM60, a membrane protein with no known function, may work with TMEM203 and JKAMP, two proteins of the endoplasmic reticulum (ER). TMEM60 and TMEM203 are distant homologs. Both have four predicted transmembrane helices and the PF10269 domain, with about 21% sequence identity [1]. TMEM203 regulates ER calcium [2] and binds the innate immune sensor STING [3], and JKAMP is an ER-resident membrane protein involved in ER-associated degradation [4]. In CRISPR knockout screens of 1,178 cancer cell lines (DepMap 24Q4, scored with Chronos [5]), *TMEM203* and *JKAMP* were the two genes whose knockout effects correlated best with those of *TMEM60* among 17,204 genes (Spearman ρ 0.45 and 0.33), well ahead of the third, *SMCP* (0.23) (Fig. 1B). The relation is reciprocal, since each of the three genes has the other two as its top two partners (Fig. 1C). The correlations changed little after adjusting for lineage (ρ 0.43 and 0.33). After structure shared across lines was removed by generalized least squares [6], the two genes still ranked first and second (z 12.4 and 10.8, against 3.8 for the third). Earlier releases of these screens were public by 2021, when a map of co-essential gene modules placed the three genes in one unannotated module without comment [6].\n\nIn exploratory checks, the link recurs in screens from a second laboratory. DepMap also scores the Sanger Institute's screens, which use a different guide library, on their own [7]. Across those 315 lines, *JKAMP* and *TMEM203* were the first and second partners of *TMEM60* among 17,348 genes (ρ 0.37 and 0.35). In the 119 of them never screened by the Broad Institute, ρ was 0.51 with *JKAMP* and 0.40 with *TMEM203* (Fig. 1D–F). The Sanger Institute's own processing of the same screens (Project Score [8], 325 screens) gave 0.34 with *TMEM203* and 0.22 with *JKAMP*, and there *TMEM60* was the second partner of *TMEM203*. Because the three genes lie on different chromosomes (7q11, 9q34, and 14q23), a shared genomic neighborhood does not explain the match.\n\nOutside CRISPR knockout screens the support is thin. In RNAi screens [9] the correlations were near zero (0.02 and 0.07), and in CRISPR screens of 162 tumor organoids [10] they were weak (0.16, P = 0.047, and 0.09) (Fig. 1D). Knocking out *TMEM60* barely changes growth: its median effect was +0.04, and only 1 of 1,178 lines fell below −0.5. In the human binary interactome [11], TMEM60 binds TMEM203 in yeast two-hybrid tests, but TMEM60 has 88 partners there, and the rest show no co-dependency with it as a group. The homology is already documented, so it gives context to the screen result without testing it. The most direct test is to tag TMEM60 in human cells and ask whether it co-purifies with TMEM203 and JKAMP, and whether removing one lowers the levels of the others. If so, TMEM60 would gain a first function alongside two ER proteins with roles in calcium handling, STING signaling, and protein quality control.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Schematic of TMEM60, TMEM203, and JKAMP in the ER membrane, with TMEM60 and TMEM203 bracketed as distant homologs and all three linked as each other's top CRISPR partners; a ranked plot in which TMEM203 and JKAMP stand above all other genes as TMEM60 partners; a three-by-three matrix in which each gene ranks the other two first and second; a dot plot of the two correlations across eight datasets, positive in CRISPR screens and near zero in RNAi; and scatter plots of TMEM60 against TMEM203 and JKAMP knockout effects in 119 Sanger-library lines.",
+      "caption": "*TMEM60*, *TMEM203*, and *JKAMP* are each other's top CRISPR partners in Broad and Sanger screens. (A) The hypothesis. TMEM60 and TMEM203 are distant homologs with four predicted transmembrane helices; TMEM203 regulates ER calcium and STING, and JKAMP acts in ER-associated degradation. Placing TMEM60 in the ER with them is part of the hypothesis. (B) Spearman correlation of *TMEM60* knockout effects with those of each of 17,204 genes across 1,178 DepMap lines, by rank; gray dots, ranks 3 to 10. (C) Correlation and rank of each partner (columns) in the row of each gene (rows). (D) Correlation of *TMEM60* with *TMEM203* (blue) and *JKAMP* (violet), with 95% confidence intervals, in DepMap (all 1,178 lines), in screen-level Chronos scores of the Broad (1,043 lines) and Sanger (315) libraries, in the 119 Sanger-library lines without a Broad screen, in Project Score (325 screens; 125 without a Broad screen), in RNAi screens (129 and 343 lines), and in 162 tumor organoids. The library-level and Project Score rows are exploratory checks. (E, F) Chronos effects of *TMEM60* against those of *TMEM203* (ρ 0.40) and *JKAMP* (ρ 0.51) in the 119 Sanger-library lines without a Broad screen; negative values mean slower growth after knockout.",
+      "after": 1
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In DepMap, *TMEM203* and *JKAMP* are the top two partners of *TMEM60*, and each of the three genes ranks the other two first and second.",
+      "body": "Among 17,204 genes scored in at least 90% of 1,178 lines, *TMEM203* (ρ 0.452) and *JKAMP* (0.335) ranked 1st and 2nd as partners of *TMEM60*. The third, *SMCP*, reached 0.230. In the row of *TMEM203*, *TMEM60* was 1st and *JKAMP* 2nd (0.334). In the row of *JKAMP*, *TMEM60* was 1st and *TMEM203* 2nd (Fig. 1B, C). Partial correlations adjusted for lineage were 0.431 and 0.325. After whitening by generalized least squares [6], *TMEM203* and *JKAMP* had z 12.39 and 10.79, 2.8 times the third (*XPR1*, 3.84), and *TMEM203* and *JKAMP* ranked each other 1st and *TMEM60* 2nd.",
+      "limitations": "Co-dependency shows that knockouts have similar effects across lines, but it does not show that the proteins meet. The DepMap values are public, and the three genes appear together, unremarked, in one module of a 2021 map of co-essential modules [6]. *TMEM60* knockout changes growth little (median effect +0.036, with 1 of 1,178 lines below −0.5), so the correlation rests on small shifts. Both partners were picked as the top-ranked genes in these same lines, so these values may overstate each link, the weaker *JKAMP* link most.",
+      "data": "DepMap Public 24Q4 CRISPRGeneEffect (Chronos) and Model",
+      "method": "Genes scored in at least 90% of lines were ranked across lines and correlated with *TMEM60* (Spearman), and each row was sorted by ρ. The lineage-adjusted value is the correlation of rank residuals after regression on lineage indicators. For whitening, genes with at most 5% missing values were kept, missing values were filled with the gene mean, and profiles were transformed by generalized least squares; correlations were converted to z scores within each row."
+    },
+    {
+      "heading": "Sanger screens, scored apart from the Broad screens, give the same partners, including in 119 lines the Broad never screened.",
+      "body": "DepMap scores each guide library on its own as well as jointly. In 1,043 lines screened with the Broad library, ρ was 0.437 with *TMEM203* and 0.314 with *JKAMP*. In 315 lines screened with the Sanger library [7], *JKAMP* ranked 1st (0.367) and *TMEM203* 2nd (0.355) among 17,348 genes. In the 119 of these lines without a Broad screen, ρ was 0.405 with *TMEM203* (rank 5) and 0.506 with *JKAMP* (rank 1) (Fig. 1D–F). The Sanger Institute's own processing of its screens (Project Score [8]) gave 0.336 with *TMEM203* and 0.221 with *JKAMP* over 325 screens, and 0.345 and 0.258 over the 125 lines without a Broad screen. In Project Score, *TMEM60* was the 2nd partner of *TMEM203* among 17,994 genes, while *TMEM203* ranked 24th and *JKAMP* 1,509th among the partners of *TMEM60*.",
+      "limitations": "These library-level checks of the pattern in the integrated data are exploratory. The 119 Sanger-library lines without a Broad screen are also among the 1,178 lines in which the three genes were first ranked, so they are not a held-out set. The two Sanger analyses use the same experiments, and 196 of the 315 Sanger-library lines were also screened with the Broad library. All of these are CRISPR knockout screens, so artifacts shared by the method would recur in each. The *JKAMP* link is the weaker one in Project Score.",
+      "data": "DepMap Public 24Q4 ScreenGeneEffect and CRISPRScreenMap; Sanger Project Score corrected log fold changes (Behan et al. 2019)",
+      "method": "The library of each screen was read from its identifier, and screen-level Chronos effects were averaged per line within each library. Project Score lines were matched to DepMap models by name, with aliases for eight names written differently (two of them drug-resistant derivatives of A2780, counted with their parent line); hTERT-RPE-1, whose sublines the Broad screened, was counted as having a Broad screen. Spearman correlations used all lines with both genes; rows used genes present in at least 90% of lines. Intervals in Fig. 1D are Fisher intervals with the Bonett–Wright variance."
+    },
+    {
+      "heading": "Other kinds of data give little support: RNAi is null, organoids are weak, and the interactome records only the TMEM60–TMEM203 pair.",
+      "body": "In DEMETER2 RNAi screens [9], ρ was 0.024 with *TMEM203* (129 lines) and 0.065 with *JKAMP* (343 lines). In CRISPR screens of 162 tumor organoids [10], ρ was 0.156 (P = 0.047) and 0.091 (P = 0.25), and *TMEM203* ranked 706th of 16,561 genes. In HuRI [11], TMEM60 has 88 yeast two-hybrid partners, among them TMEM203. Of the 85 scored in DepMap, *TMEM203* was the top co-dependency partner and the next ranked 242nd (*STX1A*), and as a group the partners were not shifted toward co-dependency (one-sided Mann–Whitney P = 0.74). HuRI records no interaction of JKAMP with either protein. A Wntless interactome study named C7orf35, the old name of TMEM60, among partners of the Wntless C terminus in its text, but its table lists that partner as C7orf25, a different protein [12]. *WLS* ranked 4,597th among *TMEM60* partners, and the PF10269 relatives *TMEM185A* and *TMEM185B* ranked 14,431st and 5,118th.",
+      "limitations": "RNAi lowers expression only partly, and *TMEM60* knockout itself barely changes growth, so knockdown screens may lack the power to show the link. The HuRI comparison is exploratory, and TMEM60 binds many proteins in that assay.",
+      "data": "DEMETER2 combined RNAi (McFarland et al. 2018); tumor organoid CRISPR screens (Herranz-Ors et al. 2026, Supplementary Table 6); HuRI (Luck et al. 2020)",
+      "method": "Spearman correlations over samples with both genes. Organoid screens were gene-level log fold changes, averaged when a sample had repeated rows. HuRI Ensembl identifiers were mapped to symbols with HGNC, and the DepMap ranks of TMEM60's partners were compared with those of all other genes."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The link appears only in CRISPR knockout screens and rests on very small growth effects.",
+      "body": "*TMEM60* knockout barely changes growth (median effect +0.04, with 1 of 1,178 lines below −0.5), so the correlations rest on small shifts that a method-specific artifact could produce. RNAi screens show no link (0.02 and 0.07) and tumor organoids a weak one (0.16 and 0.09). The Sanger replication uses CRISPR too, its two analyses share the same experiments, and 196 of its 315 lines were also screened by the Broad Institute. Low power in RNAi may explain the null, but an artifact shared by CRISPR screens could explain the whole finding."
+    },
+    {
+      "heading": "The *JKAMP* link is the weakest part and may be overstated.",
+      "body": "Both partners were picked as the top-ranked genes in the same lines, so their correlations may overstate each link, the *JKAMP* link most. In Project Score *JKAMP* ranks only 1,509th among the partners of *TMEM60*, RNAi shows nothing, and the interactome records no contact of JKAMP with either protein. The claim that TMEM60 works with TMEM203 has better support than the claim that all three work together."
+    },
+    {
+      "heading": "The only physical evidence comes from a promiscuous yeast two-hybrid bait.",
+      "body": "TMEM60 binds TMEM203 in the human binary interactome, but it has 88 partners there, and as a group they show no co-dependency with it [11]. The homology between the two proteins, about 21% identity [1], is already documented and provides context but not a test. Without co-purification from human cells, co-dependency shows only that the knockouts have similar effects, not that the proteins meet."
+    },
+    {
+      "heading": "The three genes could act in parallel on a shared process such as phosphate handling rather than together.",
+      "body": "The 2021 module that holds them also contains the phosphate export genes *XPR1* and *KIDINS220*, the phosphate importer gene *SLC20A1*, and *IP6K1* [6][13], and *XPR1* is the third partner of *TMEM60* after correction for shared structure. Genes whose loss perturbs one process in similar ways can co-vary across lines without forming a complex. This alternative would keep the screen result but change its interpretation from a shared complex to a shared pathway."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Test whether the three proteins meet",
+        "plan": "Tag endogenous TMEM60 in a human cell line and test whether TMEM203 and JKAMP co-purify with it, by co-immunoprecipitation and by proximity labeling, against an ER membrane protein of similar size as a control. Tag TMEM203 and JKAMP in turn to test the reverse direction.",
+        "outcomes": "TMEM203 or JKAMP enriched above the control in both assays and in both directions would show that the proteins meet. Enrichment by proximity labeling only would suggest neighbors in one membrane rather than a complex, and no enrichment would suggest that the screen link reflects a shared process without contact."
+      },
+      {
+        "title": "Knock out each gene and measure the others",
+        "plan": "Knock out *TMEM60*, *TMEM203*, and *JKAMP* separately and in pairs, each with two guides and alongside non-targeting controls, in a line where *TMEM60* knockout changes growth more than most. Measure the levels of the other two proteins, ER calcium, and growth.",
+        "outcomes": "Loss of one protein lowering another, with matching ER calcium changes and growth effects that do not add up, would place the three in one unit. Calcium changes without any loss of protein would suggest a shared process, and no change in any readout would leave the CRISPR correlation unexplained."
+      },
+      {
+        "title": "Ask which partner's work TMEM60 shares",
+        "plan": "In the knockout lines, measure STING signaling after a STING agonist and the turnover of ER-associated degradation substrates, the processes tied to TMEM203 and JKAMP. Map which parts of TMEM60 contact its partners and test whether forms lacking the contact rescue the knockout.",
+        "outcomes": "A *TMEM60* knockout that alters STING signaling or ER-associated degradation as the partner knockouts do, rescued only by forms that keep the contact, would give TMEM60 a first function. An effect on one process alone would show which partner it serves, and no effect would leave its role open despite the contact."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could TMEM60 act in phosphate handling?",
+      "a": "Among its next partners are *XPR1* (rank 13) and *KIDINS220* (rank 18), whose proteins form a phosphate export complex [13], and the 2021 module that holds the three genes also contains *XPR1*, *KIDINS220*, the phosphate importer gene *SLC20A1*, and *IP6K1* [6]. That makes phosphate export a measurement worth adding to the knockout experiment. It has not been tested."
+    },
+    {
+      "q": "Why does RNAi not show the link?",
+      "a": "*TMEM60* knockout changes growth very little, and RNAi only lowers expression, so knockdown effects may be too small to correlate across lines. The RNAi data also cover fewer lines for *TMEM203* (129). The null RNAi result weakens the case without refuting it, and it is why the claim is limited to CRISPR knockout screens."
+    },
+    {
+      "q": "What could JKAMP add?",
+      "a": "JKAMP is an ER membrane protein involved in ER-associated degradation, and loss of both copies of *JKAMP* causes a neurodevelopmental syndrome with dysregulation of the receptor GPR37 [4]. If TMEM60 and TMEM203 work with JKAMP, cells lacking either might show the same GPR37 changes, which would give a second readout for the knockout experiment."
+    }
+  ],
+  "prior_art": "TMEM60 and TMEM203 were classified together as distant homologs sharing the PF10269 domain in a survey of four-helix membrane proteins [1]. A 2021 map of co-essential modules built from earlier DepMap screens placed *TMEM60*, *TMEM203*, *JKAMP*, *XPR1*, *KIDINS220*, and four other genes in one module with no functional annotation; its text names none of them, and earlier releases of the screens behind this page were public by then [6]. A Wntless interactome study named TMEM60, under its old name C7orf35, as a partner of the Wntless C terminus, although its table lists that partner as C7orf25 [12]. TMEM203 is known as an ER calcium regulator [2] and a STING partner [3], and JKAMP as an ER-associated degradation protein mutated in a neurodevelopmental syndrome [4]. None of these reports names TMEM60. We add the proposal that TMEM60 may work with TMEM203 and JKAMP, the reciprocal ranking of the three genes, its replication in Sanger screens including lines the Broad never screened, and its limits in RNAi, organoid, and interactome data.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos gene effects for 1,178 lines, screen-level Chronos effects by guide library (1,043 lines with the Broad library and 315 with the Sanger library), and the screen-to-model map.",
+      "links": [
+        {
+          "label": "figshare 27993248",
+          "url": "https://plus.figshare.com/articles/dataset/DepMap_24Q4_Public/27993248"
+        }
+      ]
+    },
+    {
+      "name": "Sanger Project Score (Behan et al. 2019)",
+      "detail": "Corrected log fold changes from 325 CRISPR screens.",
+      "links": [
+        {
+          "label": "cog.sanger.ac.uk",
+          "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+        }
+      ]
+    },
+    {
+      "name": "DEMETER2 RNAi (McFarland et al. 2018)",
+      "detail": "Combined gene dependency scores from Achilles, DRIVE, and Marcotte RNAi screens.",
+      "links": [
+        {
+          "label": "figshare 6025238",
+          "url": "https://figshare.com/articles/dataset/DEMETER2_data/6025238"
+        }
+      ]
+    },
+    {
+      "name": "Tumor organoid CRISPR screens (Herranz-Ors et al. 2026)",
+      "detail": "Gene-level log fold changes for 162 organoid screens (Supplementary Table 6).",
+      "links": [
+        {
+          "label": "Nature article",
+          "url": "https://doi.org/10.1038/s41586-026-10830-y"
+        }
+      ]
+    },
+    {
+      "name": "Human reference interactome HuRI (Luck et al. 2020)",
+      "detail": "Binary yeast two-hybrid interactions between 52,548 protein pairs.",
+      "links": [
+        {
+          "label": "interactome-atlas.org",
+          "url": "http://interactome-atlas.org/download"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Attwood et al. 2016, BMC Genomics. “Topology based identification and comprehensive classification of four-transmembrane helix containing proteins (4TMs) in the human genome.”",
+      "url": "https://doi.org/10.1186/s12864-016-2592-7"
+    },
+    {
+      "n": 2,
+      "text": "Shambharkar et al. 2015, PLOS ONE. “TMEM203 is a novel regulator of intracellular calcium homeostasis and is required for spermatogenesis.”",
+      "url": "https://doi.org/10.1371/journal.pone.0127480"
+    },
+    {
+      "n": 3,
+      "text": "Li et al. 2019, PNAS. “TMEM203 is a binding partner and regulator of STING-mediated inflammatory signaling in macrophages.”",
+      "url": "https://doi.org/10.1073/pnas.1901090116"
+    },
+    {
+      "n": 4,
+      "text": "Chacon-Millan et al. 2026, American Journal of Human Genetics. “Bi-allelic loss-of-function variants in JKAMP cause a neurodevelopmental syndrome associated with dysregulation of GPR37 trafficking.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2026.01.008"
+    },
+    {
+      "n": 5,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 6,
+      "text": "Wainberg et al. 2021, Nature Genetics. “A genome-wide atlas of co-essential modules assigns function to uncharacterized genes.” Module memberships from the authors' module table (clusterOne_clusters.tsv, module 597) in their companion repository, github.com/kundajelab/coessentiality.",
+      "url": "https://doi.org/10.1038/s41588-021-00840-z"
+    },
+    {
+      "n": 7,
+      "text": "Pacini et al. 2021, Nature Communications. “Integrated cross-study datasets of genetic dependencies in cancer.”",
+      "url": "https://doi.org/10.1038/s41467-021-21898-7"
+    },
+    {
+      "n": 8,
+      "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR–Cas9 screens.”",
+      "url": "https://doi.org/10.1038/s41586-019-1103-9"
+    },
+    {
+      "n": 9,
+      "text": "McFarland et al. 2018, Nature Communications. “Improved estimation of cancer dependencies from large-scale RNAi screens using model-based normalization and data integration.”",
+      "url": "https://doi.org/10.1038/s41467-018-06916-5"
+    },
+    {
+      "n": 10,
+      "text": "Herranz-Ors et al. 2026, Nature. “A tumour-derived organoid biobank maps cancer gene dependencies.”",
+      "url": "https://doi.org/10.1038/s41586-026-10830-y"
+    },
+    {
+      "n": 11,
+      "text": "Luck et al. 2020, Nature. “A reference map of the human binary protein interactome.”",
+      "url": "https://doi.org/10.1038/s41586-020-2188-x"
+    },
+    {
+      "n": 12,
+      "text": "Petko et al. 2018, Brain Research Bulletin. “Identifying novel members of the Wntless interactome through genetic and candidate gene approaches.”",
+      "url": "https://doi.org/10.1016/j.brainresbull.2017.07.004"
+    },
+    {
+      "n": 13,
+      "text": "Bondeson et al. 2022, Nature Cancer. “Phosphate dysregulation via the XPR1–KIDINS220 protein complex is a therapeutic vulnerability in ovarian cancer.”",
+      "url": "https://doi.org/10.1038/s43018-022-00360-7"
+    }
+  ],
+  "sketch": "sketches/tmem60-tmem203.svg"
+}

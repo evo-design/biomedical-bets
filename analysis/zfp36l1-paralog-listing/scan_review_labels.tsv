@@ -1,0 +1,18 @@
+# Classification of the ten flagged GenCC rows drawn at random (seed 31) in 04_scan.py, made by a large language model
+# (Claude Opus 5.5, Anthropic) after reading the cited papers (PMC full-text HTML where open; figures and
+# supplementary tables not opened) and the submitter's record.
+# Labels: apparent misattribution (the cited paper and the disease entry name a different gene); gene named in full
+# text (the asserted gene appears in the main text of a cited paper); probably legitimate, not verified (the asserted
+# gene is absent from the main text but the paper is a multi-gene study that likely lists it in a table); symbol or
+# alias variant (the gene is named in a form the scan does not match).
+gene	disease	submitter	label	basis
+ATP5PB	hypermetabolism due to uncoupled mitochondrial oxidative phosphorylation 2	PanelApp Australia	apparent misattribution	PMID 36239646 reports a de novo ATP5F1B variant in identical twins; OMIM 620085 and HPO link the disease to ATP5F1B; the PanelApp Australia ATP5PB review describes those twins as having a variant "in this gene"
+RYR2	familial hypertrophic cardiomyopathy	G2P	gene named in full text	PMID 39971408 (PMC12079304) names RYR2 in the main text
+MYH7	arrhythmogenic right ventricular cardiomyopathy	G2P	gene named in full text	PMID 33831308 (PMC8205996) names MYH7 in the main text
+PDLIM3	familial hypertrophic cardiomyopathy	G2P	gene named in full text	PMID 39971408 (PMC12079304) names PDLIM3 in the main text
+MYH6	hypertrophic cardiomyopathy 14	PanelApp Australia	probably legitimate, not verified	PMID 30681346 is a multi-gene study; MYH6 absent from the main-text HTML
+ZNF541	male infertility with azoospermia or oligozoospermia due to single gene mutation	King Faisal Specialist Hospital and Research Center	probably legitimate, not verified	PMID 32719396 is an exome study of male infertility; ZNF541 absent from the main-text HTML
+BCL9	congenital heart disease	ClinGen	probably legitimate, not verified	PMIDs 32368696 and 33084842 are multi-gene studies; BCL9 absent from the main-text HTML
+MYPN	familial dilated cardiomyopathy	G2P	probably legitimate, not verified	PMID 33947203 is a multi-gene reappraisal; MYPN absent from the main-text HTML
+MAP1LC3B2	hereditary predisposition to infections	PanelApp Australia	symbol or alias variant	PMID 33310865 names the gene as LC3B2
+IL17RC	candidiasis, familial, 9	Labcorp Genetics (formerly Invitae)	symbol or alias variant	PMID 25918342 names the gene as IL-17RC

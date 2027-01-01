@@ -1,0 +1,682 @@
+{
+ "parameters": {
+  "t_cut": 10,
+  "n_clock_cpgs": 2500,
+  "cv_folds": 5,
+  "beta_bin_width": 0.02,
+  "background_abs_t_max": 1,
+  "dermis_top_n": 2000
+ },
+ "reference": {
+  "n_hannum": 656,
+  "hannum_age_min": 19.0,
+  "hannum_age_max": 101.0,
+  "n_shared_cpgs": 441108,
+  "n_cpgs_kept": 441108,
+  "n_hannum_missing_imputed_rows": 0,
+  "n_age_hyper": 509,
+  "n_age_hypo": 2491
+ },
+ "design": {
+  "n_arrays": 96,
+  "n_donors": 3,
+  "donor_ages": [
+   38,
+   53,
+   53
+  ],
+  "days": [
+   10,
+   13,
+   15,
+   17
+  ],
+  "n_by_group": {
+   "FAILED": 21,
+   "NEG": 21,
+   "OFF": 13,
+   "FAILING_INT": 12,
+   "NEG_INT": 12,
+   "ON": 12,
+   "FIB0": 3,
+   "iPSC": 2
+  },
+  "n_off_by_day": {
+   "10": 3,
+   "13": 4,
+   "15": 2,
+   "17": 4
+  },
+  "n_day17_donors": 3
+ },
+ "clocks": {
+  "hyper": {
+   "cv_r": 0.930949,
+   "cv_mae": 3.97663,
+   "alpha": 1.0,
+   "min_abs_t": 7.84947
+  },
+  "hypo": {
+   "cv_r": 0.927744,
+   "cv_mae": 4.11858,
+   "alpha": 1.0,
+   "min_abs_t": 9.98501
+  }
+ },
+ "clock_deltas": {
+  "donor | OFF | day all": {
+   "n": 13,
+   "hyper_mean": -5.61155,
+   "hypo_mean": -0.546233,
+   "hyper_npos": 3,
+   "hypo_npos": 7,
+   "hyper_p": 0.111437,
+   "hypo_p": 0.894699
+  },
+  "donor | OFF | day 10": {
+   "n": 3,
+   "hyper_mean": -8.76926,
+   "hypo_mean": -6.02404,
+   "hyper_npos": 0,
+   "hypo_npos": 1,
+   "hyper_p": 0.285974,
+   "hypo_p": 0.447424
+  },
+  "donor | OFF | day 13": {
+   "n": 4,
+   "hyper_mean": -11.6133,
+   "hypo_mean": -8.77047,
+   "hyper_npos": 0,
+   "hypo_npos": 1,
+   "hyper_p": 0.238184,
+   "hypo_p": 0.453275
+  },
+  "donor | OFF | day 15": {
+   "n": 2,
+   "hyper_mean": 5.94428,
+   "hypo_mean": 1.21691,
+   "hyper_npos": 2,
+   "hypo_npos": 1,
+   "hyper_p": 0.243471,
+   "hypo_p": 0.815559
+  },
+  "donor | OFF | day 17": {
+   "n": 4,
+   "hyper_mean": -3.01944,
+   "hypo_mean": 10.9048,
+   "hyper_npos": 1,
+   "hypo_npos": 4,
+   "hyper_p": 0.525129,
+   "hypo_p": 0.0430183
+  },
+  "donor | FAILED | day all": {
+   "n": 21,
+   "hyper_mean": -0.582647,
+   "hypo_mean": 0.738484,
+   "hyper_npos": 8,
+   "hypo_npos": 12,
+   "hyper_p": 0.571064,
+   "hypo_p": 0.502813
+  },
+  "donor | FAILED | day 10": {
+   "n": 3,
+   "hyper_mean": -0.746973,
+   "hypo_mean": 0.248255,
+   "hyper_npos": 1,
+   "hypo_npos": 2,
+   "hyper_p": 0.382182,
+   "hypo_p": 0.934153
+  },
+  "donor | FAILED | day 13": {
+   "n": 6,
+   "hyper_mean": -1.18675,
+   "hypo_mean": 1.82813,
+   "hyper_npos": 2,
+   "hypo_npos": 4,
+   "hyper_p": 0.572345,
+   "hypo_p": 0.31352
+  },
+  "donor | FAILED | day 15": {
+   "n": 6,
+   "hyper_mean": 2.10851,
+   "hypo_mean": 0.987323,
+   "hyper_npos": 3,
+   "hypo_npos": 3,
+   "hyper_p": 0.429074,
+   "hypo_p": 0.694363
+  },
+  "donor | FAILED | day 17": {
+   "n": 6,
+   "hyper_mean": -2.58753,
+   "hypo_mean": -0.354892,
+   "hyper_npos": 2,
+   "hypo_npos": 3,
+   "hyper_p": 0.129353,
+   "hypo_p": 0.892083
+  },
+  "donor | ON | day all": {
+   "n": 12,
+   "hyper_mean": -15.8329,
+   "hypo_mean": -13.7934,
+   "hyper_npos": 0,
+   "hypo_npos": 0,
+   "hyper_p": 3.37035e-07,
+   "hypo_p": 3.32014e-06
+  },
+  "donor | ON | day 10": {
+   "n": 3,
+   "hyper_mean": -11.4747,
+   "hypo_mean": -7.0017,
+   "hyper_npos": 0,
+   "hypo_npos": 0,
+   "hyper_p": 0.0269547,
+   "hypo_p": 0.0121844
+  },
+  "donor | ON | day 13": {
+   "n": 3,
+   "hyper_mean": -13.5663,
+   "hypo_mean": -13.5523,
+   "hyper_npos": 0,
+   "hypo_npos": 0,
+   "hyper_p": 0.0131387,
+   "hypo_p": 0.000517582
+  },
+  "donor | ON | day 15": {
+   "n": 3,
+   "hyper_mean": -16.5792,
+   "hypo_mean": -16.1039,
+   "hyper_npos": 0,
+   "hypo_npos": 0,
+   "hyper_p": 0.00774986,
+   "hypo_p": 0.00379014
+  },
+  "donor | ON | day 17": {
+   "n": 3,
+   "hyper_mean": -21.7114,
+   "hypo_mean": -18.5158,
+   "hyper_npos": 0,
+   "hypo_npos": 0,
+   "hyper_p": 0.0190316,
+   "hypo_p": 0.0491832
+  },
+  "sameday | OFF | day all": {
+   "n": 13,
+   "hyper_mean": -5.64412,
+   "hypo_mean": -0.435738,
+   "hyper_npos": 5,
+   "hypo_npos": 7,
+   "hyper_p": 0.164921,
+   "hypo_p": 0.91829
+  },
+  "sameday | OFF | day 10": {
+   "n": 3,
+   "hyper_mean": -6.4535,
+   "hypo_mean": -5.47611,
+   "hyper_npos": 1,
+   "hypo_npos": 2,
+   "hyper_p": 0.423269,
+   "hypo_p": 0.516552
+  },
+  "sameday | OFF | day 13": {
+   "n": 4,
+   "hyper_mean": -13.9435,
+   "hypo_mean": -10.3923,
+   "hyper_npos": 0,
+   "hypo_npos": 1,
+   "hyper_p": 0.219417,
+   "hypo_p": 0.344974
+  },
+  "sameday | OFF | day 15": {
+   "n": 2,
+   "hyper_mean": 7.90097,
+   "hypo_mean": 2.75934,
+   "hyper_npos": 2,
+   "hypo_npos": 1,
+   "hyper_p": 0.203841,
+   "hypo_p": 0.649943
+  },
+  "sameday | OFF | day 17": {
+   "n": 4,
+   "hyper_mean": -3.51025,
+   "hypo_mean": 11.7036,
+   "hyper_npos": 2,
+   "hypo_npos": 3,
+   "hyper_p": 0.572724,
+   "hypo_p": 0.0805832
+  },
+  "sameday | FAILED | day all": {
+   "n": 21,
+   "hyper_mean": -0.582647,
+   "hypo_mean": 0.738484,
+   "hyper_npos": 9,
+   "hypo_npos": 12,
+   "hyper_p": 0.59299,
+   "hypo_p": 0.530223
+  },
+  "sameday | FAILED | day 10": {
+   "n": 3,
+   "hyper_mean": 1.56879,
+   "hypo_mean": 0.796183,
+   "hyper_npos": 2,
+   "hypo_npos": 2,
+   "hyper_p": 0.656356,
+   "hypo_p": 0.824126
+  },
+  "sameday | FAILED | day 13": {
+   "n": 6,
+   "hyper_mean": -2.7216,
+   "hypo_mean": 1.63699,
+   "hyper_npos": 2,
+   "hypo_npos": 4,
+   "hyper_p": 0.118433,
+   "hypo_p": 0.324006
+  },
+  "sameday | FAILED | day 15": {
+   "n": 6,
+   "hyper_mean": 2.31815,
+   "hypo_mean": -0.0507157,
+   "hyper_npos": 4,
+   "hypo_npos": 2,
+   "hyper_p": 0.424131,
+   "hypo_p": 0.983727
+  },
+  "sameday | FAILED | day 17": {
+   "n": 6,
+   "hyper_mean": -2.4202,
+   "hypo_mean": 0.600324,
+   "hyper_npos": 1,
+   "hypo_npos": 4,
+   "hyper_p": 0.0910183,
+   "hypo_p": 0.845851
+  },
+  "sameday | ON | day all": {
+   "n": 12,
+   "hyper_mean": -15.8329,
+   "hypo_mean": -13.7934,
+   "hyper_npos": 0,
+   "hypo_npos": 0,
+   "hyper_p": 4.93018e-06,
+   "hypo_p": 1.49961e-05
+  },
+  "sameday | ON | day 10": {
+   "n": 3,
+   "hyper_mean": -9.55003,
+   "hypo_mean": -5.47542,
+   "hyper_npos": 0,
+   "hypo_npos": 0,
+   "hyper_p": 0.0123908,
+   "hypo_p": 0.0238668
+  },
+  "sameday | ON | day 13": {
+   "n": 3,
+   "hyper_mean": -12.9463,
+   "hypo_mean": -13.5205,
+   "hyper_npos": 0,
+   "hypo_npos": 0,
+   "hyper_p": 0.00352328,
+   "hypo_p": 0.0049871
+  },
+  "sameday | ON | day 15": {
+   "n": 3,
+   "hyper_mean": -17.2197,
+   "hypo_mean": -16.5191,
+   "hyper_npos": 0,
+   "hypo_npos": 0,
+   "hyper_p": 0.00781378,
+   "hypo_p": 3.56956e-05
+  },
+  "sameday | ON | day 17": {
+   "n": 3,
+   "hyper_mean": -23.6156,
+   "hypo_mean": -19.6587,
+   "hyper_npos": 0,
+   "hypo_npos": 0,
+   "hyper_p": 0.0372543,
+   "hypo_p": 0.0499367
+  }
+ },
+ "day17_per_sample": {
+  "O1_transiently_reprogrammed_17days_exp1": {
+   "d_hypo": 14.367622,
+   "d_hyper": -14.612515
+  },
+  "O2_transiently_reprogrammed_17days_exp1": {
+   "d_hypo": 11.372391,
+   "d_hyper": -0.445794
+  },
+  "O3_transiently_reprogrammed_17days_exp1": {
+   "d_hypo": 16.178405,
+   "d_hyper": 5.432579
+  },
+  "O3_transiently_reprogrammed_17days_exp2": {
+   "d_hypo": 1.70072,
+   "d_hyper": -2.452016
+  }
+ },
+ "day17_hypo_range": {
+  "min": 1.70072,
+  "max": 16.178405
+ },
+ "day17_hypo_donor_level": {
+  "n_donors": 3,
+  "min": 8.939562500000001,
+  "max": 14.367622,
+  "mean": 11.559858499999999,
+  "t": 7.364154602625767,
+  "p": 0.017944865634788247
+ },
+ "methylation_shift_off_donor": {
+  "n": 13,
+  "n_hyper_loses": 13,
+  "n_hypo_loses": 13,
+  "n_both_lose": 13,
+  "n_global_mean_negative": 13,
+  "n_global_median_positive": 5,
+  "day17_mean_change_all": -0.017517052499999998
+ },
+ "background_sets": {
+  "n_cpgs_common": 438269,
+  "n_background": 51163,
+  "dermis_top2000_min_abs_t": 6.43456,
+  "n_hannum_hyper": 509,
+  "n_hannum_hypo": 2482,
+  "n_dermis_hyper": 1805,
+  "n_dermis_hypo": 195,
+  "n_pairs_transient": 13,
+  "n_pairs_failed": 21,
+  "n_dermis_donors": 20,
+  "dermis_age_min": 20,
+  "dermis_age_max": 90
+ },
+ "background": {
+  "transient | day17": {
+   "n": 4,
+   "background_mean_change": -0.0182069,
+   "background_npos": 0,
+   "hannum_hyper_raw_mean": 0.0193081,
+   "hannum_hyper_raw_npos": 3,
+   "hannum_hyper_raw_p": 0.375,
+   "hannum_hyper_corrected_mean": 0.00994405,
+   "hannum_hyper_corrected_npos": 3,
+   "hannum_hyper_corrected_p": 0.5,
+   "hannum_hypo_raw_mean": -0.0257227,
+   "hannum_hypo_raw_npos": 1,
+   "hannum_hypo_raw_p": 0.25,
+   "hannum_hypo_corrected_mean": -0.00720246,
+   "hannum_hypo_corrected_npos": 1,
+   "hannum_hypo_corrected_p": 0.375,
+   "dermis_hyper_raw_mean": 0.0227486,
+   "dermis_hyper_raw_npos": 4,
+   "dermis_hyper_raw_p": 0.125,
+   "dermis_hyper_corrected_mean": 0.0154494,
+   "dermis_hyper_corrected_npos": 3,
+   "dermis_hyper_corrected_p": 0.25,
+   "dermis_hypo_raw_mean": -0.0153793,
+   "dermis_hypo_raw_npos": 1,
+   "dermis_hypo_raw_p": 0.375,
+   "dermis_hypo_corrected_mean": 0.0105608,
+   "dermis_hypo_corrected_npos": 3,
+   "dermis_hypo_corrected_p": 0.25
+  },
+  "transient | days10_15": {
+   "n": 9,
+   "background_mean_change": -0.00920633,
+   "background_npos": 1,
+   "hannum_hyper_raw_mean": 0.00967629,
+   "hannum_hyper_raw_npos": 6,
+   "hannum_hyper_raw_p": 0.09375,
+   "hannum_hyper_corrected_mean": 0.00680784,
+   "hannum_hyper_corrected_npos": 6,
+   "hannum_hyper_corrected_p": 0.183594,
+   "hannum_hypo_raw_mean": -0.0169252,
+   "hannum_hypo_raw_npos": 0,
+   "hannum_hypo_raw_p": 0.00390625,
+   "hannum_hypo_corrected_mean": -0.0101909,
+   "hannum_hypo_corrected_npos": 2,
+   "hannum_hypo_corrected_p": 0.0390625,
+   "dermis_hyper_raw_mean": 0.0160941,
+   "dermis_hyper_raw_npos": 8,
+   "dermis_hyper_raw_p": 0.0078125,
+   "dermis_hyper_corrected_mean": 0.014454,
+   "dermis_hyper_corrected_npos": 7,
+   "dermis_hyper_corrected_p": 0.0234375,
+   "dermis_hypo_raw_mean": 0.0025142,
+   "dermis_hypo_raw_npos": 6,
+   "dermis_hypo_raw_p": 0.734375,
+   "dermis_hypo_corrected_mean": 0.0119999,
+   "dermis_hypo_corrected_npos": 8,
+   "dermis_hypo_corrected_p": 0.195312
+  },
+  "transient | all": {
+   "n": 13,
+   "background_mean_change": -0.0119757,
+   "background_npos": 1,
+   "hannum_hyper_raw_mean": 0.0126399,
+   "hannum_hyper_raw_npos": 9,
+   "hannum_hyper_raw_p": 0.0253906,
+   "hannum_hyper_corrected_mean": 0.00777283,
+   "hannum_hyper_corrected_npos": 9,
+   "hannum_hyper_corrected_p": 0.0795898,
+   "hannum_hypo_raw_mean": -0.0196321,
+   "hannum_hypo_raw_npos": 1,
+   "hannum_hypo_raw_p": 0.000976562,
+   "hannum_hypo_corrected_mean": -0.00927141,
+   "hannum_hypo_corrected_npos": 3,
+   "hannum_hypo_corrected_p": 0.0112305,
+   "dermis_hyper_raw_mean": 0.0181416,
+   "dermis_hyper_raw_npos": 12,
+   "dermis_hyper_raw_p": 0.000488281,
+   "dermis_hyper_corrected_mean": 0.0147603,
+   "dermis_hyper_corrected_npos": 10,
+   "dermis_hyper_corrected_p": 0.00341797,
+   "dermis_hypo_raw_mean": -0.00299148,
+   "dermis_hypo_raw_npos": 7,
+   "dermis_hypo_raw_p": 0.674805,
+   "dermis_hypo_corrected_mean": 0.0115571,
+   "dermis_hypo_corrected_npos": 11,
+   "dermis_hypo_corrected_p": 0.0893555
+  },
+  "failed | day17": {
+   "n": 6,
+   "background_mean_change": -0.00484609,
+   "background_npos": 1,
+   "hannum_hyper_raw_mean": 0.00296195,
+   "hannum_hyper_raw_npos": 5,
+   "hannum_hyper_raw_p": 0.34375,
+   "hannum_hyper_corrected_mean": 0.00183361,
+   "hannum_hyper_corrected_npos": 4,
+   "hannum_hyper_corrected_p": 0.53125,
+   "hannum_hypo_raw_mean": -0.00490928,
+   "hannum_hypo_raw_npos": 1,
+   "hannum_hypo_raw_p": 0.125,
+   "hannum_hypo_corrected_mean": -0.00122426,
+   "hannum_hypo_corrected_npos": 1,
+   "hannum_hypo_corrected_p": 0.53125,
+   "dermis_hyper_raw_mean": 0.00451977,
+   "dermis_hyper_raw_npos": 5,
+   "dermis_hyper_raw_p": 0.34375,
+   "dermis_hyper_corrected_mean": 0.00417173,
+   "dermis_hyper_corrected_npos": 4,
+   "dermis_hyper_corrected_p": 0.28125,
+   "dermis_hypo_raw_mean": -0.00430192,
+   "dermis_hypo_raw_npos": 2,
+   "dermis_hypo_raw_p": 0.34375,
+   "dermis_hypo_corrected_mean": 0.00165149,
+   "dermis_hypo_corrected_npos": 3,
+   "dermis_hypo_corrected_p": 0.6875
+  },
+  "failed | days10_15": {
+   "n": 15,
+   "background_mean_change": 0.000210293,
+   "background_npos": 5,
+   "hannum_hyper_raw_mean": 0.000455245,
+   "hannum_hyper_raw_npos": 8,
+   "hannum_hyper_raw_p": 0.876221,
+   "hannum_hyper_corrected_mean": 0.000786611,
+   "hannum_hyper_corrected_npos": 10,
+   "hannum_hyper_corrected_p": 0.69519,
+   "hannum_hypo_raw_mean": -0.00126278,
+   "hannum_hypo_raw_npos": 5,
+   "hannum_hypo_raw_p": 0.433777,
+   "hannum_hypo_corrected_mean": -0.00228171,
+   "hannum_hypo_corrected_npos": 3,
+   "hannum_hypo_corrected_p": 0.0186157,
+   "dermis_hyper_raw_mean": 0.00224027,
+   "dermis_hyper_raw_npos": 10,
+   "dermis_hyper_raw_p": 0.404968,
+   "dermis_hyper_corrected_mean": 0.00271,
+   "dermis_hyper_corrected_npos": 11,
+   "dermis_hyper_corrected_p": 0.0957642,
+   "dermis_hypo_raw_mean": 0.00739396,
+   "dermis_hypo_raw_npos": 10,
+   "dermis_hypo_raw_p": 0.0610962,
+   "dermis_hypo_corrected_mean": 0.00550049,
+   "dermis_hypo_corrected_npos": 10,
+   "dermis_hypo_corrected_p": 0.0961304
+  },
+  "failed | all": {
+   "n": 21,
+   "background_mean_change": -0.00123439,
+   "background_npos": 6,
+   "hannum_hyper_raw_mean": 0.00117145,
+   "hannum_hyper_raw_npos": 13,
+   "hannum_hyper_raw_p": 0.610912,
+   "hannum_hyper_corrected_mean": 0.00108575,
+   "hannum_hyper_corrected_npos": 14,
+   "hannum_hyper_corrected_p": 0.495506,
+   "hannum_hypo_raw_mean": -0.00230464,
+   "hannum_hypo_raw_npos": 6,
+   "hannum_hypo_raw_p": 0.0833702,
+   "hannum_hypo_corrected_mean": -0.00197958,
+   "hannum_hypo_corrected_npos": 4,
+   "hannum_hypo_corrected_p": 0.0196371,
+   "dermis_hyper_raw_mean": 0.00289155,
+   "dermis_hyper_raw_npos": 15,
+   "dermis_hyper_raw_p": 0.176257,
+   "dermis_hyper_corrected_mean": 0.00312764,
+   "dermis_hyper_corrected_npos": 15,
+   "dermis_hyper_corrected_p": 0.0378265,
+   "dermis_hypo_raw_mean": 0.00405228,
+   "dermis_hypo_raw_npos": 12,
+   "dermis_hypo_raw_p": 0.198703,
+   "dermis_hypo_corrected_mean": 0.00440078,
+   "dermis_hypo_corrected_npos": 13,
+   "dermis_hypo_corrected_p": 0.0899696
+  }
+ },
+ "background_derived": {
+  "hannum_hypo_fraction_remaining_day17": 0.2800040431214452,
+  "hannum_hypo_n_negative_corrected_day17": 3,
+  "hannum_hypo_n_negative_raw_day17": 3
+ },
+ "background_per_pair_day17": {
+  "O1_transiently_reprogrammed_17days_exp1": {
+   "background": -0.0201098,
+   "hannum_hypo_raw": -0.0316955,
+   "hannum_hypo_corrected": -0.00148254
+  },
+  "O2_transiently_reprogrammed_17days_exp1": {
+   "background": -0.00609001,
+   "hannum_hypo_raw": 0.00780369,
+   "hannum_hypo_corrected": 0.00211048
+  },
+  "O3_transiently_reprogrammed_17days_exp1": {
+   "background": -0.0287114,
+   "hannum_hypo_raw": -0.0428906,
+   "hannum_hypo_corrected": -0.0134267
+  },
+  "O3_transiently_reprogrammed_17days_exp2": {
+   "background": -0.0179166,
+   "hannum_hypo_raw": -0.0361084,
+   "hannum_hypo_corrected": -0.016011
+  }
+ },
+ "background_donor_level": {
+  "transient": {
+   "pairs_per_donor": {
+    "O1": 2,
+    "O2": 4,
+    "O3": 7
+   },
+   "hannum_hyper_corrected": {
+    "donor_means": {
+     "O1": 0.019534315,
+     "O2": 0.01912655,
+     "O3": -0.0020754271428571427
+    },
+    "n_donors_pos": 2,
+    "p": 0.22959505034854977
+   },
+   "hannum_hypo_corrected": {
+    "donor_means": {
+     "O1": -0.01611387,
+     "O2": -0.005325355,
+     "O3": -0.009571306714285714
+    },
+    "n_donors_pos": 0,
+    "p": 0.08109515835951625
+   },
+   "dermis_hyper_corrected": {
+    "donor_means": {
+     "O1": 0.02351595,
+     "O2": 0.02660765,
+     "O3": 0.005488772857142857
+    },
+    "n_donors_pos": 3,
+    "p": 0.10642308748467255
+   },
+   "dermis_hypo_corrected": {
+    "donor_means": {
+     "O1": -0.0201574,
+     "O2": 0.023173350000000002,
+     "O3": 0.013980555714285714
+    },
+    "n_donors_pos": 2,
+    "p": 0.7092103551147657
+   }
+  },
+  "failed": {
+   "pairs_per_donor": {
+    "O1": 7,
+    "O2": 7,
+    "O3": 7
+   },
+   "hannum_hyper_corrected": {
+    "donor_means": {
+     "O1": -0.0004372371428571428,
+     "O2": 0.004221158571428572,
+     "O3": -0.0005266585714285716
+    },
+    "n_donors_pos": 1,
+    "p": 0.5602314074167084
+   },
+   "hannum_hypo_corrected": {
+    "donor_means": {
+     "O1": -0.0011071127142857143,
+     "O2": -0.0026250270985714286,
+     "O3": -0.0022066095714285716
+    },
+    "n_donors_pos": 0,
+    "p": 0.048511594540045874
+   },
+   "dermis_hyper_corrected": {
+    "donor_means": {
+     "O1": 0.0007053642857142856,
+     "O2": 0.006920978714285714,
+     "O3": 0.0017565852857142855
+    },
+    "n_donors_pos": 3,
+    "p": 0.2450024856350208
+   },
+   "dermis_hypo_corrected": {
+    "donor_means": {
+     "O1": 0.010433264285714285,
+     "O2": 0.0059140724142857145,
+     "O3": -0.003144997142857143
+    },
+    "n_donors_pos": 2,
+    "p": 0.38521294934635797
+   }
+  }
+ }
+}

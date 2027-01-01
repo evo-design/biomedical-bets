@@ -1,0 +1,28 @@
+number	field	source	note
+33	summary; prior_art; figures; evidence[0].body; evidence[1].body	identifier	DRB1 amino acid position 33 (mature numbering)
+-24	summary; figures; evidence[0].body; evidence[1].body	identifier	DRB1 amino acid position -24 (leader peptide)
+24	summary; figures; evidence	identifier	DRB1 amino acid position -24 (leader peptide)
+13	figures[1]	identifier	DRB1 amino acid position 13
+30	evidence[1].method	identifier	DRB1*01:01 cysteine at position 30 (numbering check)
+71	evidence[1].method	identifier	DRB1*04:01 lysine at position 71 (numbering check)
+74	evidence[1].method	identifier	DRB1*03:01 arginine at position 74 (numbering check)
+01	evidence; summary	identifier	two-field HLA allele names (DRB1*04:01, DRB1*01:01, DRB1*15:01, DQA1*03:01)
+08	evidence[1].body	identifier	allele name DRB1*04:08
+3.66	evidence[1]; data	identifier	IPD-IMGT/HLA release 3.66.0
+95	figures[0].caption; evidence[0].body	parameter	confidence level of intervals
+15570	evidence[2].data; data[1]	identifier	Fenland SomaScan aptamer SeqId 15570-99
+2022	prior_art	identifier	year of the preprint
+2	figures	identifier	Figure 2
+1	figures	parameter	Figure 1; minimum European frequency of 1% for DRB1 groups shown in Fig. 2A (07_fig2.py MIN_FREQ)
+0.6	evidence[2].body	parameter	r-squared threshold for DR4 tag SNPs (04_xplat.py R2_TAGS)
+0.5	evidence[1].method	parameter	minimum minor allele frequency in 1000 Genomes Europeans (03_dr4_tags.py MAF)
+0.05	evidence[1].limitations; terms.levels[1].outcomes	parameter	P-value cap of the Fenland look-up service (P <= 0.05); significance level of the proposed ELISA test
+300	terms.levels[1].plan	parameter	proposed number of healthy donors with flow cytometry
+200	terms.levels[2].plan	parameter	proposed numbers of patients and controls
+182	followups[1].a	[2]	Masilamani et al. 2004 abstract: median serum sCD21 182 ng/ml in rheumatoid arthritis
+292	followups[1].a	[2]	Masilamani et al. 2004 abstract: median 292 ng/ml in healthy individuals aged 20 to 40
+38	followups[1].a	[2]	derived from the cited medians: 1 - 182/292 = 0.377
+54,306	references	identifier	title of the cited preprint
+20	followups[1].a	[2]	Masilamani et al. 2004 abstract: healthy controls aged 20 to 40 years (lower bound)
+40	followups[1].a	[2]	Masilamani et al. 2004 abstract: healthy controls aged 20 to 40 years (upper bound)
+1,000	terms.levels[1].plan	parameter	proposed number of healthy donors with soluble CD21 ELISA (SE of about 0.06 SD per copy at the 1000 Genomes DR4 frequency, so a null interval can exclude 0.14 SD)

@@ -1,0 +1,188 @@
+{
+  "slug": "lining-score-response",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Biomarkers",
+  "topics": [
+    "Rheumatoid arthritis",
+    "TNF blockers",
+    "Response biomarkers"
+  ],
+  "title": "Joint-lining genes that seem to predict TNF-blocker response may reflect library composition and not replicate",
+  "short": "Lining score and TNF response",
+  "card": "Five joint-lining genes seem to predict TNF-blocker response in one rheumatoid arthritis biopsy series, but housekeeping genes and read composition do about as well. An independent infliximab cohort shows no separation.",
+  "significance": "In one public biopsy study, five genes of the joint lining appear to predict, before treatment, which people with rheumatoid arthritis will respond to a TNF blocker. But the signal may come from the make-up of the samples' RNA libraries rather than from the lining. In samples from patients who later responded well, the most abundant transcripts take a far larger share of the reads. Ordinary housekeeping genes therefore predict response nearly as well, and the lining score loses much of its power once this difference is taken into account. In a small independent group of patients treated with infliximab, the score did no better than chance. Biopsy tests meant to guide the choice of TNF blockers would need to be checked against such sample differences first.",
+  "summary": "We propose that the apparent ability of five synovial lining genes to predict response to TNF blockers in GEO series GSE198520 [1] may reflect a difference in the make-up of good and non-responders' baseline RNA libraries rather than lining biology. If so, the score would not carry over to other cohorts. The series holds synovial biopsies from 46 patients with rheumatoid arthritis taken before and 12 weeks after certolizumab or etanercept, and its authors reported that \"lymphocyte, myeloid, and fibroblast cell populations were elevated in good responders relative to nonresponders\" [1]. Single-cell studies place *PRG4* and *CLIC5* in lining fibroblasts [2], which *CD55* also marks [3]. Higher proportions of lining-type fibroblasts have been tied to response in a small anti-TNF cohort [4]. An exploratory score of *PRG4*, *CLIC5*, *HBEGF*, *CD55*, and *CLU* separated 19 good responders from 14 non-responders at baseline with an area under the curve (AUC) of 0.902 (P = 0.0001) in the deposited count matrix (Fig. 1A).\n\nThe separation is not confined to lining genes. Five housekeeping genes scored the same way reached 0.797, and *ACTB* alone 0.925 (Fig. 1A, B). In good responders' baseline libraries, the 100 most abundant genes, 12 of them mitochondrial, took a median 19.2% of the counts, compared with 7.0% in non-responders. Abundant genes of any kind therefore rank higher in good responders. The 100 most abundant genes have a median AUC of 0.831, while the median over all 18,355 expressed genes is 0.252 (Fig. 1C). In exploratory analyses, library size separated the groups at 0.838. In NCBI's recount of the same biopsies, the share of reads in genes absent from the deposited table, mostly ribosomal RNA, separated them at 0.929 (Fig. 1B, D). Regressing out these two measures left the lining score at 0.677. The same biopsies scored in NCBI's table gave 0.910 or 0.650 depending only on how library sizes were summed (Fig. 1E).\n\nIn an independent cohort of 62 patients biopsied before infliximab (GSE21537), the score gave 0.536 for 18 good against 14 non-responders (P = 0.75; 95% interval 0.332 to 0.739) (Fig. 1F). That cohort's authors concluded that whole-biopsy arrays could not identify non-responders before treatment [5]. A cohort of 11 patients (GSE47726) pointed the other way, at 0.875 with four of the genes (P = 0.085), in line with a published link between lining-type fibroblasts and response in that cohort [4]. If the score mostly reflects library composition, response signatures learned from GSE198520 need to be checked against composition before they are taken further. The most direct way to learn whether any lining signal remains would be an analysis fixed in advance in a larger treated cohort, with housekeeping genes and composition as controls.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: lining and housekeeping scores both higher in good responders; a dot plot in which housekeeping genes, library size, and rRNA-rich read share separate responders about as well as the lining score, which drops after adjustment; a scatter of every gene's AUC against abundance in which the most abundant genes separate responders and most others go the opposite way; lining score rising with rRNA-rich read share; the score's AUC changing with library definition in NCBI's table; and overlapping lining scores in an independent infliximab cohort.",
+      "caption": "The lining score's separation of TNF-blocker responders in GSE198520 is shared by non-lining measures and does not carry to an independent cohort. (A) Lining score (*PRG4*, *CLIC5*, *HBEGF*, *CD55*, *CLU*) and housekeeping score (*PPIA*, *ACTB*, *GAPDH*, *RPLP0*, *HPRT1*) at baseline in 19 good responders and 14 non-responders (deposited matrix); lines, medians. (B) AUC for good against no response of each measure in the same 33 biopsies: the lining score, the lining score after regressing out library size and rRNA-rich read share, the housekeeping score, the single genes *ACTB*, *GAPDH*, and *FN1*, library size, and rRNA-rich read share (the share of NCBI's recount of the same biopsy in genes absent from the deposited table); dashed line, no separation. (C) AUC of each of 18,355 expressed genes against its abundance rank; magenta, lining genes; dark gray, housekeeping genes; dashed line, no separation. (D) Lining score against rRNA-rich read share; colors as in A. (E) Lining score AUC for the same biopsies in the deposited matrix and in NCBI's table, with library sizes summed over the 18,064 genes shared with the deposited matrix or over all genes with a symbol in NCBI's gene list (named genes). (F) Lining score in GSE21537 (infliximab, EULAR response at week 16; 18 good, 14 none) and GSE47726 (anti-TNF, EULAR response at week 20; 8 responders, good and moderate not separated, and 3 non-responders; four genes); lines, medians. Library size, rRNA-rich read share, the adjusted score, and panels C and D are exploratory analyses.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "A five-gene lining score separates good from non-responders at baseline in the deposited matrix of GSE198520.",
+      "body": "At the baseline visit as labeled in the deposited matrix, the score gave an AUC of 0.902 for 19 good against 14 non-responders (Mann-Whitney P = 0.0001). Ranking genes within baseline biopsies only gave 0.908, dropping any one gene left 0.861 to 0.942, and the separation held for certolizumab (0.988; 10 good, 8 non-responders) and etanercept (0.889; 9 and 6). Single genes ranged from 0.673 (*CLIC5*) to 0.944 (*CD55*). Twelve weeks after treatment the score separated the groups less well (0.635).",
+      "limitations": "The gene set is exploratory, and moderate responders are left out, so 0.902 is a within-cohort, best-case estimate.",
+      "data": "GEO GSE198520: deposited raw count matrix and series matrix (EULAR response, drug), downloaded December 25, 2026",
+      "method": "Counts per million with the whole table as library; each gene percentile-ranked across the 90 biopsies of the 45 patients present at both visits in both public tables; the score is the mean over the five genes. AUC is the Mann-Whitney probability that a good responder scores higher than a non-responder, with a two-sided test."
+    },
+    {
+      "heading": "Housekeeping genes and the share of reads taken by abundant transcripts separate the same biopsies about as well.",
+      "body": "Five housekeeping genes scored the same way gave 0.797 (P = 0.0042), the single genes *ACTB*, *GAPDH*, and *RPLP0* gave 0.925, 0.906, and 0.846, and the matrix gene *FN1* gave 0.929. Subtracting the housekeeping score from the lining score left 0.688. The likely cause is a shift in library composition. The 100 most abundant genes took a median 19.2% of the deposited counts in good responders' baseline biopsies, compared with 7.0% in non-responders (AUC 0.880, P = 0.00025). Abundant genes therefore rank higher in good responders regardless of which genes they are (median AUC 0.831 for the 100 most abundant genes), and most other genes rank lower (59% of 18,355 expressed genes have AUCs below 0.3). *PRG4* and *CLU* are the 14th and 55th most abundant genes in the table. Random five-gene panels matched gene by gene to the lining genes on abundance and variability reached the lining score's AUC in 260 of 5,000 draws (5.2%), or 295 (5.9%) among expressed genes.",
+      "limitations": "A real difference in tissue, for example more fibrous tissue rich in matrix and mitochondrial transcripts in good responders, would shift composition in the same way, and the tables cannot tell tissue from RNA quality. The matched-panel rate depends on how genes are binned and how library size is defined.",
+      "data": "GSE198520 deposited matrix (19,187 genes, 90 biopsies)",
+      "method": "AUCs as in the previous item, on counts per million. Matched panels draw, for each lining gene, a gene from the same of 15 x 10 bins of mean and SD of log2 counts per million (lining and housekeeping genes excluded), 5,000 times (seed 20261225), using the 18,064 genes shared with NCBI's table or the 17,314 of these detected in at least 10 biopsies."
+    },
+    {
+      "heading": "NCBI's recount of the same biopsies shows that good responders' libraries carry more reads outside the deposited genes, mostly ribosomal RNA, and the lining score weakens once composition is removed.",
+      "body": "NCBI recounts the reads of human RNA-seq series in GEO [6], and its table includes genes that the deposited matrix lacks. In that table, a median of 59% of each biopsy's reads (range 35% to 87%) fall in genes absent from the deposited matrix, and 77% of those reads are ribosomal RNA. Matched to the deposited baseline biopsies by expression profile (45 of 45 matched their own patient), this share separated good from non-responders at 0.929 (P = 3.6 × 10⁻⁵), and deposited library size did so at 0.838 (P = 0.0011). The lining score correlated with both across the 33 biopsies (Spearman 0.442 and 0.625). Within good responders, however, its correlation with the rRNA-rich share was negative (−0.344), so the overall correlation reflects the gap between groups. Regressing out these measures left AUCs of 0.707 (rRNA-rich share; P = 0.047), 0.737 (library size; P = 0.023), and 0.677 (both; P = 0.090). In NCBI's table, the same 33 biopsies gave 0.910 with library sizes summed over the 18,064 genes shared with the deposited matrix and 0.650 with all genes that have a symbol in NCBI's gene list.",
+      "limitations": "These analyses are exploratory. NCBI's table labels every patient's two visits the opposite way round from the deposited matrix, a conflict examined in [a separate bet on this site](https://bets.evodesign.org/bets/synovium-visit-swap/), so biopsies were matched by profile. Ribosomal RNA content reflects RNA preparation as well as tissue.",
+      "data": "GEO GSE198520: NCBI-computed counts (GRCh38.p13, 39,376 genes); NCBI gene_info (gene types)",
+      "method": "NCBI Gene IDs were mapped to symbols with gene_info. Each deposited baseline biopsy was matched to the NCBI profile with the highest Pearson correlation of gene-centered log2 counts per million (genes with more than 1,000 counts in both tables). Adjusted AUCs use residuals of the lining score after least-squares regression on the covariates (the rRNA-rich share, the natural log of library size, or both) across the 33 biopsies; the regression does not use the response labels, and the AUCs are computed on the same 33 biopsies."
+    },
+    {
+      "heading": "The score does not separate responders in an independent infliximab cohort.",
+      "body": "In GSE21537, 62 synovial biopsies taken before infliximab with EULAR response at week 16 [5], the score gave 0.536 for 18 good against 14 non-responders (P = 0.75; Hanley-McNeil 95% interval 0.332 to 0.739). The four housekeeping genes on the array gave 0.687 (P = 0.077). The smaller GSE47726 has 11 baseline biopsies with EULAR response at week 20 (good and moderate response not separated) and no *HBEGF* probe on the array. It gave 0.875 for 8 responders against 3 non-responders (P = 0.085). A published analysis of this cohort found higher baseline proportions of fibroblasts lacking THY1, estimated from the arrays, in responders, including the CD34-negative type that marks the synovial lining [4].",
+      "limitations": "GSE21537 is small and cannot exclude a moderate AUC near 0.7. It also used arrays, another TNF blocker, and a different response window. GSE47726 points the other way but has only 3 non-responders.",
+      "data": "GEO GSE21537 (GPL7768) and GSE47726 (GPL8234) series matrices and platform annotations",
+      "method": "Probes were mapped to genes by platform symbol and the median taken per gene; each gene was percentile-ranked across all biopsies of the series and the score averaged over the genes present (at least 3). Good responders were compared with non-responders; moderate responders were left out."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The composition shift may itself be biological, so adjusting for it could remove real signal along with artifact.",
+      "body": "The source study found more lymphocyte, myeloid, and fibroblast populations in good responders [1], and tissue richer in matrix and mitochondrial transcripts would shift library composition in the same way that poor RNA would. The deposited tables cannot tell tissue from RNA quality. Where the GEO series reports RNA integrity numbers (24 of the 33 baseline biopsies), they were if anything higher in good responders (median 5.9 against 3.05; P = 0.15) and rose with the share of counts in the 100 most abundant genes (Spearman 0.622). This argues against more degraded RNA in good responders as the cause. If the shift mostly reflects tissue, the adjusted AUC of 0.677 understates what the biopsy shows. The score would then reflect the whole tissue rather than the lining, but it would still carry information."
+    },
+    {
+      "heading": "Some lining-specific signal may survive, since matched random panels rarely reach the score and a second small cohort points the other way.",
+      "body": "Random five-gene panels matched on abundance and variability reached the lining score's AUC in only 5.2% of draws, and regressing out composition left 0.677, above chance though not significantly (P = 0.090). In GSE47726 four of the genes gave 0.875 for 8 responders against 3 non-responders, and lining-type fibroblasts were linked to response in that cohort [4]. The data support a lining effect weaker than 0.902 suggests, but not necessarily no effect."
+    },
+    {
+      "heading": "The failure to replicate rests on one small array cohort with a different drug and response window.",
+      "body": "GSE21537 compared 18 good responders with 14 non-responders, and its interval of 0.332 to 0.739 cannot exclude a moderate AUC near 0.7. It used arrays rather than RNA sequencing, infliximab rather than certolizumab or etanercept, and response at week 16 rather than week 12. A null result there is consistent with no signal, but it is equally consistent with a modest signal that this cohort was too small to detect."
+    },
+    {
+      "heading": "The composition checks are exploratory, and the visit labels of the two count tables conflict.",
+      "body": "Library size, the rRNA-rich read share, and the adjusted AUCs are exploratory, and the matched-panel rate depends on how genes are binned and how library size is defined. NCBI's recount labels each patient's two visits the opposite way round from the deposited matrix, so its biopsies were matched to the deposited ones by expression profile. The matching worked for 45 of 45 biopsies, but which visit was baseline remains uncertain, and this uncertainty could affect any baseline comparison in this series."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Reprocess the raw reads",
+        "plan": "Realign the GSE198520 baseline reads with one pipeline, quantify ribosomal, mitochondrial, and abundant-transcript shares, and normalize with methods that account for library composition. Rescore the lining genes, housekeeping genes, and gene sets matched for abundance, including moderate responders, and repeat in GSE47726 and GSE21537.",
+        "outcomes": "A lining score that falls to the level of abundance-matched gene sets would show that composition accounts for most of the signal. A score that stays above the housekeeping score after adjustment would leave some lining signal for a larger cohort to test. If uniform reprocessing removes the composition gap itself, the original separation would trace to how the tables were built."
+      },
+      {
+        "title": "Test the score in a larger treated cohort",
+        "plan": "Score the five lining genes, five housekeeping genes, library size, and ribosomal RNA share in baseline synovial RNA-seq from a larger cohort treated with a TNF blocker, with the analysis fixed before outcomes are unblinded. Compare the lining and housekeeping scores, and estimate the lining score's AUC after adjustment for library composition.",
+        "outcomes": "A lining score no better than the housekeeping score, with an adjusted 95% interval that includes an AUC of 0.5, would show that it does not carry over to other cohorts. A modest adjusted AUC near 0.7 would suggest a weak lining signal. A score that still clearly beats the housekeeping score after adjustment would count against the claim."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "What does this mean for other response signatures from GSE198520?",
+      "a": "Any comparison of response groups in this series is likely to find abundant genes higher and most other genes lower in good responders, whatever their biology. A reanalysis that compared response groups in this series [7] and the source study's response signatures [1] could be checked against library size and composition. The shift may also be biological, in which case it describes the tissue rather than any one cell type."
+    },
+    {
+      "q": "Does lining biology matter for TNF-blocker response at all?",
+      "a": "The evidence is mixed. Lining-type fibroblasts were linked to response in a small anti-TNF cohort [4], whereas in the largest biopsy-driven trial, sublining CD34+ fibroblasts were more abundant in etanercept non-responders and no lining association was reported [3]. Fibroblast-rich synovium, including lining fibroblasts, responded worst to rituximab and tocilizumab [2]. Lining hyperplasia was associated with inadequate response to adalimumab only in unadjusted analysis, and synovial plasma cells were the independent predictor [8]. A review found that none of the genes reported in one TNF-blocker prediction study had been replicated in another [9]."
+    }
+  ],
+  "prior_art": "The source study reported gene signatures that predicted good responders and elevated fibroblast populations in them [1], and the authors of the infliximab cohort concluded that whole-biopsy arrays could not identify non-responders [5]. In the small GSE47726 cohort, lining-type fibroblasts were linked to response [4]. Random gene sets are known to rival published signatures [10], and a review notes that TNF-blocker prediction genes have not replicated [9]. A literature search found no report that tests this lining score or describes the composition difference between response groups in GSE198520. We add that instance and its external test.",
+  "data": [
+    {
+      "name": "GEO GSE198520",
+      "detail": "Deposited raw count matrix (92 biopsies), NCBI-computed counts (91 biopsies), and the series matrix with EULAR response and drug.",
+      "links": [
+        {
+          "label": "GSE198520",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198520"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE21537 and GSE47726",
+      "detail": "Baseline synovial arrays from patients treated with infliximab (62 biopsies, platform GPL7768) or anti-TNF drugs (11 biopsies, GPL8234), with platform annotations.",
+      "links": [
+        {
+          "label": "GSE21537",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE21537"
+        },
+        {
+          "label": "GSE47726",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE47726"
+        }
+      ]
+    },
+    {
+      "name": "NCBI Gene",
+      "detail": "gene_info for mapping NCBI Gene IDs to symbols and gene types.",
+      "links": [
+        {
+          "label": "NCBI Gene",
+          "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Wang et al. 2022, Arthritis & Rheumatology. “Synovial inflammatory pathways characterize anti-TNF-responsive rheumatoid arthritis patients.”",
+      "url": "https://doi.org/10.1002/art.42295"
+    },
+    {
+      "n": 2,
+      "text": "Zhang et al. 2023, Nature. “Deconstruction of rheumatoid arthritis synovium defines inflammatory subtypes.”",
+      "url": "https://doi.org/10.1038/s41586-023-06708-y"
+    },
+    {
+      "n": 3,
+      "text": "Lewis et al. 2025, Nature Communications. “Deep molecular profiling of synovial biopsies in the STRAP trial identifies signatures predictive of treatment response to biologic therapies in rheumatoid arthritis.”",
+      "url": "https://doi.org/10.1038/s41467-025-60987-9"
+    },
+    {
+      "n": 4,
+      "text": "Julià et al. 2020, Arthritis Research & Therapy. “Lower peripheral helper T cell levels in the synovium are associated with a better response to anti-TNF therapy in rheumatoid arthritis.”",
+      "url": "https://doi.org/10.1186/s13075-020-02287-9"
+    },
+    {
+      "n": 5,
+      "text": "Lindberg et al. 2010, PLoS One. “The gene expression profile in the synovium as a predictor of the clinical response to infliximab treatment in rheumatoid arthritis.”",
+      "url": "https://doi.org/10.1371/journal.pone.0011310"
+    },
+    {
+      "n": 6,
+      "text": "Clough et al. 2024, Nucleic Acids Research. “NCBI GEO: archive for gene expression and epigenomics data sets: 23-year update.”",
+      "url": "https://doi.org/10.1093/nar/gkad965"
+    },
+    {
+      "n": 7,
+      "text": "Zack et al. 2024, Angiogenesis. “Notch ligands are biomarkers of anti-TNF response in RA patients.”",
+      "url": "https://doi.org/10.1007/s10456-023-09897-2"
+    },
+    {
+      "n": 8,
+      "text": "Li et al. 2024, Arthritis Research & Therapy. “Infiltrations of plasma cells in synovium predict inadequate response to adalimumab in rheumatoid arthritis patients.”",
+      "url": "https://doi.org/10.1186/s13075-024-03426-2"
+    },
+    {
+      "n": 9,
+      "text": "Liu and Jakobsson 2026, Frontiers in Pharmacology. “Predictive biomarkers for precision treatment in rheumatoid arthritis: are we there yet?”",
+      "url": "https://doi.org/10.3389/fphar.2026.1970975"
+    },
+    {
+      "n": 10,
+      "text": "Venet et al. 2011, PLoS Computational Biology. “Most random gene expression signatures are significantly associated with breast cancer outcome.”",
+      "url": "https://doi.org/10.1371/journal.pcbi.1002240"
+    }
+  ],
+  "sketch": "sketches/lining-score-response.svg"
+}

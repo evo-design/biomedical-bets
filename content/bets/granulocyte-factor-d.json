@@ -1,0 +1,283 @@
+{
+  "slug": "granulocyte-factor-d",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Drug action",
+  "topics": [
+    "Species differences",
+    "Complement",
+    "Granulocytes"
+  ],
+  "title": "Human neutrophils, eosinophils, and basophils may make complement factor D, unlike mouse granulocytes",
+  "short": "Factor D in granulocytes",
+  "card": "Human neutrophils, eosinophils, and basophils carry abundant factor D RNA and protein, while mouse granulocytes carry almost none. Mouse tests of factor D inhibitors for complement-driven diseases may miss this granulocyte source.",
+  "significance": "In people, the granulocytes that gather at sites of infection and allergy (neutrophils, eosinophils, and basophils) may produce factor D, the enzyme that limits the speed of the alternative complement pathway, whereas the same cells in mice produce little or none. Factor D inhibitors are approved or in development for complement-driven diseases. Because they do not act on rodent factor D, their animal tests use mice carrying the human protein. If the human gene in those mice follows mouse regulation, the mice would lack the granulocyte source that patients have. This matters beyond complement biology. A humanized mouse could carry the right protein yet lack the cells that make it in people, and standard drug tests in mice could not reveal that gap.",
+  "summary": "We propose that human neutrophils, eosinophils, and basophils, not only monocytes, make complement factor D (encoded by *CFD*), the protease that limits the rate of the alternative complement pathway, whereas mouse granulocytes and monocytes make little or none. A 1992 study reported that human monocytes and macrophages express factor D, unlike those of rodents [1], and human monocytes were shown to synthesize it in culture in 1980 [2]. In mice, nearly all serum factor D comes from fat, whereas people without fat keep about half [3] to three quarters [4] of theirs. Humans therefore have a large non-adipose source that has not been identified. Factor D inhibitors such as danicopan do not act on mouse or rat factor D [5][6], so in vivo tests of this drug class have used mice carrying human factor D [6][7].\n\nAmong 16,108 one-to-one human-mouse orthologs, *CFD* ranked between the 89th and 99th percentile of genes in human neutrophils in four sorted-cell RNA datasets [8][9][10][11], and above the 96th in eosinophils and basophils (Fig. 1C). In ten mouse neutrophil and monocyte populations from two datasets, it ranked between the 7th and 36th percentile, at 0 counts per million (CPM) in all five ImmGen populations [12] and at most 0.25 transcripts per million (TPM) in Haemopedia [10]. A third mouse dataset [13] agreed, while adipose tissue in the same data ranked *Cfd* near the top (Fig. 1C). At the protein level, human neutrophils, eosinophils, and basophils carried factor D in every replicate of a proteome of 28 blood cell types [14]. A second proteome found it in all four donors' neutrophils but in none of 12 mouse neutrophil samples [15] (Fig. 1D). No one has verified whether the human gene in the knock-in mice follows mouse regulation, or tested whether granulocyte factor D changes inhibitor coverage. Measuring human factor D in the leukocytes of those mice, and factor D secreted by sorted human and mouse granulocytes, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: CFD percentile ranks in six matched human and mouse cell types, high in human neutrophils, eosinophils, and monocytes and low in all mouse ones; CFD levels per donor in six human blood cell types; CFD ranks in neutrophils, eosinophils, basophils, and monocytes across human and mouse datasets, with mouse adipose controls; and CFD protein ranks in human and mouse immune cell proteomes.",
+      "caption": "Human granulocytes carry *CFD* RNA and protein near the top of their genes, whereas mouse granulocytes and monocytes carry background levels. (A) Haemopedia RNA-seq, processed with one pipeline in both species: percentile rank of *CFD* among one-to-one orthologs within each of six matched cell types (mouse neutrophils and monocytes from blood). (B) *CFD* nTPM in each donor sample of the Human Protein Atlas blood atlas (dots; log scale; bars mark the mean), for granulocytes and classical monocytes (blue) and two lymphocyte types (gray). (C) *CFD* rank in each sorted population of four human datasets (blue: HPA, Monaco et al., Haemopedia, and Linsley et al.) and three mouse datasets (magenta: ImmGen, Haemopedia, and the GNF atlas), grouped by cell type; open circles mark ImmGen adipose tissue macrophages and GNF white adipose tissue, where mice make factor D. The horizontal line marks the median gene. (D) Factor D protein percentile rank. Top, the human proteome of Rieckmann et al.: rank among the proteins detected in each population (in at least half of the replicates), with the other steady-state populations in which factor D was detected as open circles. Bottom, the human and mouse neutrophil proteomes of Sollberger et al.: rank among the protein groups quantified in each sample group. Numbers at right give the replicates with factor D.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Human neutrophils, eosinophils, and basophils rank *CFD* near the top of their genes in every sorted-cell dataset, at ranks similar to or above those of monocytes.",
+      "body": "*CFD* reached 498.0 nTPM in neutrophils of the Human Protein Atlas blood atlas [8] (percentile rank 0.986), 113.6 nTPM in neutrophils from Monaco et al. [9] (0.894), 170.3 RPKM in Haemopedia [10] (0.939), and 324.8 normalized counts in 20 neutrophil samples from Linsley et al. [11] (0.939). Eosinophils carried 675.0 nTPM (0.991) and 365.7 RPKM (0.969), and basophils 1712.8 nTPM (0.997) and 980.8 nTPM (0.994). Monocytes, the known source (classical monocytes in three datasets, all monocytes in Linsley et al.), ranked 0.918 to 0.970. Lineage markers confirmed each population: *CSF3R* ranked at least 0.997 in neutrophils, *CCR3* at least 0.962 in eosinophils, *CPA3* at least 0.995 in basophils, and *CSF1R* at least 0.902 in monocytes. T and B cells from Linsley et al. ranked *CFD* at 0.37 to 0.39.",
+      "limitations": "Neutrophil *CFD* varied widely between donors in the blood atlas, from 34.9 to 1603.3 nTPM across six samples (Fig. 1B). These are RNA measurements, and neutrophil preparations can carry a few eosinophils, which have higher levels. Monaco et al. sorted neutrophils and basophils from the low-density mononuclear fraction of blood [9], so theirs are not typical blood granulocytes.",
+      "data": "HPA v26 blood atlas, its per-sample file, and Monaco et al. (via HPA v26); Haemopedia human RNA-seq (GEO GSE115736); Linsley et al. 2014 (GSE60424).",
+      "method": "Within each population, genes were ranked among the one-to-one orthologs measured in that dataset (16,108 genes on which Ensembl and MGI agree, slightly fewer per dataset), with ties (including zeros) given their mean rank; replicates were averaged first. Linsley values are means over all donors (healthy donors alone gave 0.944 in neutrophils)."
+    },
+    {
+      "heading": "Mouse neutrophils, eosinophils, basophils, and monocytes carry little or no *Cfd* RNA in three datasets, although the same data detect it in adipose tissue.",
+      "body": "In ImmGen low-input RNA-seq [12], marrow, spleen, and peritoneal neutrophils and both blood monocyte populations had 0 CPM of *Cfd* (ranks 0.071 to 0.116). In Haemopedia [10], marrow and blood neutrophils and monocytes and inflammatory monocytes carried at most 0.25 TPM (ranks up to 0.357). In the GNF mouse atlas [13], marrow granulocytes ranked 0.047, and macrophages from marrow and peritoneum, with or without LPS, at most 0.099. Mouse eosinophils and basophils ranked 0.066 to 0.419 across seven populations, including peritoneal eosinophils and lung basophils. *Csf3r*, *Ccr3*, *Cpa3*, and *Csf1r* ranked at least 0.931 in their lineages, confirming the cell labels. The same data detect factor D where mice do make it. ImmGen adipose tissue macrophages carried 20.6 CPM (rank 0.612), and GNF white adipose tissue ranked 0.9997. In Haemopedia, where one pipeline processed both species, human neutrophils, eosinophils, and monocytes ranked *CFD* 0.55 to 0.80 higher in percentile rank than their mouse counterparts (Fig. 1A).",
+      "limitations": "The mouse cells were resting, elicited, or briefly stimulated, and two of the three datasets measured mouse cells only. Ranks near zero partly reflect ties among genes with no reads.",
+      "data": "ImmGen ULI RNA-seq (GEO GSE109125); Haemopedia mouse RNA-seq (GSE116177); GNF mouse atlas (GSE10246, GPL1261).",
+      "method": "RNA-seq counts were scaled to CPM per sample and averaged over replicates; for the GNF microarrays each gene took its highest probe mean. Ranks as above, among one-to-one orthologs measured in each dataset."
+    },
+    {
+      "heading": "Factor D protein is present in every replicate of human granulocytes and in none of 12 mouse neutrophil samples.",
+      "body": "In the proteome of Rieckmann et al. [14], factor D was detected in all four replicates of neutrophils (rank 0.878 among detected proteins), eosinophils (0.912), and basophils (0.932). These ranks were above those of every other steady-state population, the highest of which ranked 0.666. Classical monocytes carried it in three of four replicates (0.637), and CD56dim NK cells in none. In neutrophil proteomes from one laboratory and pipeline [15], human blood neutrophils carried factor D in all four donors (rank 0.834 among 5,147 protein groups). Factor D was detected in none of the mouse blood, marrow, or peritoneal neutrophil samples, although each mouse proteome quantified at least 5,718 protein groups and ranked neutrophil elastase at 0.99 or higher.",
+      "limitations": "Both human neutrophil proteomes contained Charcot-Leyden crystal protein, a marker of eosinophils and basophils, at a rank of 0.94, and the first also ranked eosinophil peroxidase at 0.987, so a minor contribution from these cells cannot be excluded. In that proteome, eosinophils carried 4.1 times the neutrophil level of factor D. Protein in a cell does not show that the cell secretes it.",
+      "data": "PRIDE PXD004352 (Rieckmann et al. 2017, MaxQuant protein groups); PXD044569 and PXD044568 (Sollberger et al. 2024, Spectronaut reports).",
+      "method": "Rieckmann et al.: reverse, contaminant, and site-only groups removed; a protein is detected in a population if its iBAQ is non-zero in at least half of the replicates, and ranked by mean non-zero iBAQ among detected proteins. Sollberger et al.: mean protein-group quantity over the replicates in which it was quantified, ranked among the groups quantified in each sample group."
+    },
+    {
+      "heading": "Factor D inhibitors are tested in mice carrying human factor D, which may lack the human leukocyte pool.",
+      "body": "Danicopan, an oral factor D inhibitor, is not pharmacologically active in mouse or rat serum [5]. For a related inhibitor, the smaller binding pocket of rodent factor D hindered binding, so knock-in mice for human factor D were used for in vivo pharmacology [6]. Inhibitors of this class also blocked alternative pathway activation in mice humanized for factor D [7]. In mice, factor D in serum comes almost entirely from fat [3]. In humans, congenital generalized lipodystrophy halves it [3], and acquired generalized lipodystrophy lowers it to a median of 0.905 µg/mL, compared with 1.185 µg/mL in controls [4]. Much of human factor D therefore comes from elsewhere. Granulocytes, which outnumber monocytes in blood and accumulate in inflamed tissue, are one candidate for that source, and mice would lack it.",
+      "limitations": "How the knock-in mice were built, and whether their leukocytes express human factor D, was not verified. The non-adipose human source could equally be liver or other tissues, and no study links leukocyte factor D to inhibitor coverage.",
+      "data": "Published studies [3][4][6][7] and the European Medicines Agency assessment report for danicopan [5].",
+      "method": "Statements and values are taken from the cited reports, read December 27, 2026."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Granulocyte factor D may not change how well inhibitors work, because small-molecule inhibitors reach the whole body",
+      "body": "Oral factor D inhibitors distribute systemically, so a local leukocyte source matters only if it raises factor D at a site beyond the drug's coverage, and nothing shows that it does. Newly made factor D is released mainly as an inactive precursor that needs the protease MASP-3 for activation [16], which could limit what granulocytes add. The intravitreal factor D antibody lampalizumab, which failed in geographic atrophy, lowered the Bb to factor B ratio in aqueous humor by 41 to 43% without changing downstream C3 processing [17]. Its failure can therefore be explained without local factor D."
+    },
+    {
+      "heading": "Human neutrophil factor D varies widely between donors and may partly come from contaminating eosinophils",
+      "body": "In the blood atlas, neutrophil *CFD* ranged from 34.9 to 1603.3 nTPM across six donor samples, a 46-fold spread, so the average hides donors with modest levels. Eosinophils carry more factor D RNA and protein than neutrophils, and eosinophil proteins appeared in both human neutrophil proteomes (Charcot-Leyden crystal protein at a rank of 0.94), so a small eosinophil contamination could inflate neutrophil values. The eosinophil and basophil results do not depend on this. The neutrophil result, which concerns the most numerous granulocyte, would weaken if purer preparations showed lower levels."
+    },
+    {
+      "heading": "The human factor D that persists without fat may come from liver or other tissues rather than leukocytes",
+      "body": "Lipodystrophy shows that people have a large non-adipose source of factor D [3][4] but does not show where it is. A human liver cell line makes factor D [18], and monocytes and macrophages in tissues are a known source [1][2]. If most non-adipose factor D comes from the liver, the granulocyte pool would be a small addition to plasma levels, and its relevance would rest on local effects in inflamed tissue."
+    },
+    {
+      "heading": "Activated mouse immune cells may make some factor D, so the gap could narrow during inflammation",
+      "body": "Cognate contact between mouse T cells and antigen-presenting cells is accompanied by rapid production of alternative pathway components, and the stronger T cell activation seen when the complement regulator DAF is missing depends on factor D [19]. Stimulated mouse leukocytes may therefore not be wholly without it. In the data analyzed here, LPS-stimulated mouse macrophages and thioglycollate-elicited peritoneal neutrophils still carried only background *Cfd*. No dataset covered neutrophils or monocytes from infected tissue, where the gap might be smaller."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check other species and inflamed tissue in public data",
+        "plan": "Score *CFD* in granulocytes from single-cell atlases of macaque, rat, and other mammals, and in mouse and human neutrophils from infected or inflamed tissue, with *CSF3R* and adipose cells as controls.",
+        "outcomes": "Primate granulocytes with high *CFD* and rodent ones without would date the change and confirm it in more data. High levels in inflamed mouse neutrophils would narrow the gap to resting cells, and low levels in human tissue neutrophils would weaken its relevance at disease sites."
+      },
+      {
+        "title": "Measure secreted factor D from sorted cells",
+        "plan": "Sort neutrophils, eosinophils, basophils, and monocytes from human and mouse blood at high purity, culture them with and without activation, and measure secreted precursor and mature factor D by immunoassay and activity, with adipocytes as a positive control. Also test whether the leukocytes of human factor D knock-in mice express the human protein.",
+        "outcomes": "Secretion by human but not mouse granulocytes, and no human factor D in knock-in leukocytes, would establish the gap in the model used for drug tests. Secretion only after activation would make it conditional, and none from purified neutrophils would confine it to eosinophils and basophils."
+      },
+      {
+        "title": "Relate leukocyte factor D to drug coverage in patients",
+        "plan": "In patients on a factor D inhibitor, measure factor D and alternative pathway activity in plasma and in granulocyte-rich fluids such as synovial fluid or bronchoalveolar lavage, alongside drug levels.",
+        "outcomes": "Higher factor D or residual pathway activity at granulocyte-rich sites than in plasma would show a local pool that mouse tests miss. Similar levels would mean the gap has no consequence at current doses."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Where does the factor D in people without fat come from?",
+      "a": "It is not known. People with congenital or acquired generalized lipodystrophy keep about half to three quarters of normal plasma factor D [3][4], while lipodystrophic mice have almost none [3]. Liver cells [18], tissue macrophages [1], and granulocytes are candidates. Comparing plasma factor D in people with severe neutropenia with matched controls would show how much the granulocytes contribute."
+    },
+    {
+      "q": "Does this affect tests of factor D antibodies as well as small molecules?",
+      "a": "Possibly more. Antibodies distribute less freely into tissue than small molecules, so factor D made locally by granulocytes at an inflamed site could escape them more easily. Lampalizumab, a factor D antibody injected into the eye, failed in geographic atrophy. In the trials it lowered the aqueous humor Bb to factor B ratio by 41 to 43% without changing C3 processing [17]. Whether factor D made in the eye contributed was not examined."
+    }
+  ],
+  "prior_art": "White et al. reported that human monocytes and macrophages express factor D, unlike those of rodents [1], and Whaley showed monocyte synthesis of alternative pathway components [2]. Wu et al. showed that mouse serum factor D is almost entirely adipose-derived, while people with lipodystrophy keep about half, and noted that this may call for nearly complete inhibition [3]. The danicopan assessment report describes its inactivity in rodent serum [5], and Schubart et al. describe the weak binding of a related inhibitor to rodent factor D and the use of human factor D knock-in mice [6]. The granulocyte values are public in the Human Protein Atlas, Haemopedia, ImmGen, and two proteomes [8][10][12][14][15]. We add the granulocyte species contrast at RNA and protein level and its consequence for mice used to test factor D inhibitors.",
+  "data": [
+    {
+      "name": "Human Protein Atlas v26",
+      "detail": "Blood atlas of 18 immune cell types with per-donor samples, and the Monaco et al. sorted-cell dataset (nTPM), whose neutrophils and basophils are low-density cells from the mononuclear fraction.",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/about/download"
+        }
+      ]
+    },
+    {
+      "name": "Haemopedia RNA-seq (GEO GSE116177, GSE115736)",
+      "detail": "Mouse (57 cell types, TPM) and human (12 cell types, RPKM) blood and marrow cell types.",
+      "links": [
+        {
+          "label": "GSE116177",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116177"
+        },
+        {
+          "label": "GSE115736",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115736"
+        }
+      ]
+    },
+    {
+      "name": "Linsley et al. 2014 (GEO GSE60424)",
+      "detail": "RNA-seq of sorted neutrophils, monocytes, B cells, CD4 and CD8 T cells, NK cells, and whole blood from 20 donors.",
+      "links": [
+        {
+          "label": "GSE60424",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60424"
+        }
+      ]
+    },
+    {
+      "name": "ImmGen ULI RNA-seq (GEO GSE109125) and GNF mouse atlas (GSE10246)",
+      "detail": "Low-input RNA-seq of 127 mouse immune and stromal populations, and Affymetrix arrays of 91 mouse tissues and cell types.",
+      "links": [
+        {
+          "label": "GSE109125",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109125"
+        },
+        {
+          "label": "GSE10246",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10246"
+        }
+      ]
+    },
+    {
+      "name": "PRIDE proteomes (PXD004352, PXD044569, PXD044568)",
+      "detail": "Human immune cell proteome of Rieckmann et al., and human and mouse neutrophil proteomes of Sollberger et al.",
+      "links": [
+        {
+          "label": "PXD004352",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD004352"
+        },
+        {
+          "label": "PXD044569",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD044569"
+        },
+        {
+          "label": "PXD044568",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD044568"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl BioMart and MGI homology",
+      "detail": "Human-mouse one-to-one orthologs (Ensembl release 116, confirmed by MGI homology classes).",
+      "links": [
+        {
+          "label": "ensembl.org",
+          "url": "https://www.ensembl.org/biomart"
+        },
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "White et al. 1992, Journal of Biological Chemistry. “Human adipsin is identical to complement factor D and is expressed at high levels in adipose tissue.”",
+      "url": "https://doi.org/10.1016/s0021-9258(19)50409-4"
+    },
+    {
+      "n": 2,
+      "text": "Whaley 1980, Journal of Experimental Medicine. “Biosynthesis of the complement components and the regulatory proteins of the alternative complement pathway by human peripheral blood monocytes.”",
+      "url": "https://doi.org/10.1084/jem.151.3.501"
+    },
+    {
+      "n": 3,
+      "text": "Wu et al. 2018, Journal of Immunology. “Contribution of adipose-derived factor D/adipsin to complement alternative pathway activation: lessons from lipodystrophy.”",
+      "url": "https://doi.org/10.4049/jimmunol.1701668"
+    },
+    {
+      "n": 4,
+      "text": "Corvillo et al. 2021, International Journal of Molecular Sciences. “Complement factor D (adipsin) levels are elevated in acquired partial lipodystrophy (Barraquer-Simons syndrome).”",
+      "url": "https://doi.org/10.3390/ijms22126608"
+    },
+    {
+      "n": 5,
+      "text": "European Medicines Agency 2024. “Voydeya (danicopan): EPAR public assessment report”, EMA/107893/2024, read December 27, 2026.",
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/voydeya-epar-public-assessment-report_en.pdf"
+    },
+    {
+      "n": 6,
+      "text": "Schubart et al. 2023, Immunological Reviews. “Low-molecular weight inhibitors of the alternative complement pathway.”",
+      "url": "https://doi.org/10.1111/imr.13143"
+    },
+    {
+      "n": 7,
+      "text": "Maibaum et al. 2016, Nature Chemical Biology. “Small-molecule factor D inhibitors targeting the alternative complement pathway.”",
+      "url": "https://doi.org/10.1038/nchembio.2208"
+    },
+    {
+      "n": 8,
+      "text": "Uhlen et al. 2019, Science. “A genome-wide transcriptomic analysis of protein-coding genes in human blood cells.”",
+      "url": "https://doi.org/10.1126/science.aax9198"
+    },
+    {
+      "n": 9,
+      "text": "Monaco et al. 2019, Cell Reports. “RNA-Seq signatures normalized by mRNA abundance allow absolute deconvolution of human immune cell types.”",
+      "url": "https://doi.org/10.1016/j.celrep.2019.01.041"
+    },
+    {
+      "n": 10,
+      "text": "Choi et al. 2019, Nucleic Acids Research. “Haemopedia RNA-seq: a database of gene expression during haematopoiesis in mice and humans.”",
+      "url": "https://doi.org/10.1093/nar/gky1020"
+    },
+    {
+      "n": 11,
+      "text": "Linsley et al. 2014, PLoS ONE. “Copy number loss of the interferon gene cluster in melanomas is linked to reduced T cell infiltrate and poor patient prognosis.”",
+      "url": "https://doi.org/10.1371/journal.pone.0109760"
+    },
+    {
+      "n": 12,
+      "text": "Yoshida et al. 2019, Cell. “The cis-regulatory atlas of the mouse immune system.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.036"
+    },
+    {
+      "n": 13,
+      "text": "Lattin et al. 2008, Immunome Research. “Expression analysis of G protein-coupled receptors in mouse macrophages.”",
+      "url": "https://doi.org/10.1186/1745-7580-4-5"
+    },
+    {
+      "n": 14,
+      "text": "Rieckmann et al. 2017, Nature Immunology. “Social network architecture of human immune cells unveiled by quantitative proteomics.”",
+      "url": "https://doi.org/10.1038/ni.3693"
+    },
+    {
+      "n": 15,
+      "text": "Sollberger et al. 2024, Scientific Reports. “Quantitative proteomics reveals tissue-specific, infection-induced and species-specific neutrophil protein signatures.”",
+      "url": "https://doi.org/10.1038/s41598-024-56163-6"
+    },
+    {
+      "n": 16,
+      "text": "Kim et al. 2026, Blood Advances. “Treatment of atypical hemolytic uremic syndrome and C3 glomerulopathy in mice by hepatic expression of factor D.”",
+      "url": "https://doi.org/10.1182/bloodadvances.2025017828"
+    },
+    {
+      "n": 17,
+      "text": "Edmonds et al. 2023, Ophthalmology Science. “Alternative complement pathway inhibition by lampalizumab: analysis of data from Chroma and Spectri phase III clinical trials.”",
+      "url": "https://doi.org/10.1016/j.xops.2023.100286"
+    },
+    {
+      "n": 18,
+      "text": "Barnum and Volanakis 1985, European Journal of Immunology. “Biosynthesis of complement protein D by HepG2 cells: a comparison of D produced by HepG2 cells, U937 cells and blood monocytes.”",
+      "url": "https://doi.org/10.1002/eji.1830151115"
+    },
+    {
+      "n": 19,
+      "text": "Heeger et al. 2005, Journal of Experimental Medicine. “Decay-accelerating factor modulates induction of T cell immunity.”",
+      "url": "https://doi.org/10.1084/jem.20041967"
+    }
+  ],
+  "sketch": "sketches/granulocyte-factor-d.svg"
+}

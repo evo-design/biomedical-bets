@@ -1,0 +1,227 @@
+{
+  "slug": "lost-genes-lifespan",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Drug targets",
+  "topics": [
+    "Comparative genomics",
+    "Gene loss",
+    "Lifespan"
+  ],
+  "title": "Repeated loss of genes humans keep may not track mammals' long life for body size, at least for large effects",
+  "short": "Lost genes and lifespan",
+  "card": "Across 358 mammals and 9,363 genes, no loss went with longer life, though some went with shorter life. Genes lost in long-lived species would then be weak leads for aging drugs.",
+  "significance": "Mammals that live unusually long for their size may not lose any gene that humans keep more often than shorter-lived relatives do, at least where the loss would have a large effect. The opposite would help drug discovery, since a gene that long-lived species repeatedly do without could be a target to block in people. Across 358 mammals and 9,363 genes, however, no such loss went with longer life, although the same scan found losses that went with shorter lives and recovered a known loss tied to life in the sea. The result is interesting because it tests an appealing intuition, that what long-lived animals lack shows what people should switch off. Across mammals, it finds no gene for which the intuition holds with a large effect.",
+  "summary": "We propose that no protein-coding gene that humans retain has repeated losses across mammals that track longer lifespan for body size, at least for effects of about twofold or larger. The idea that long life can come from losing genes kept by short-lived relatives was set out for rodents and primates by Rubanov and colleagues, who listed mouse genes absent from long-lived species, many of them active in reproductive organs [1]. TOGA now classifies, for each human gene, whether its counterpart is intact or clearly lost in hundreds of mammal genomes [2]. A genome-wide study of 94 mammals found no gene whose copy number was associated with longevity, counting absences as zero copies where most species had the gene [3]. The evolutionary rates of retained genes have been linked to lifespan [4]. No one had directly tested whether repeated loss of any single gene tracks lifespan across mammals.\n\nWe matched TOGA loss calls to maximum lifespan and adult mass from AnAge [5] for 358 species. For each of 9,363 genes lost in at least three species and two orders, we fitted a phylogenetic regression of lifespan on body mass, assembly contiguity, each species' genome-wide share of lost genes, and loss of the gene, on a dated mammal tree [6]. Judged against 1,000 traits simulated on the same tree, no gene's loss went with longer lifespan at a false discovery rate of 25%. The best were *DHRS1*, *ETF1*, and *POLR3D* (q 0.402) (Fig. 1A,B). The opposite direction, loss in shorter-lived lineages, gave 18, 37, and 76 genes at q ≤ 0.05, 0.10, and 0.25. The same machinery ranked *PON1*, a gene lost in marine mammals [7], 9th of 11,653 genes for loss in species that live in the sea (Fig. 1E). The scan can exclude only large effects. A planted twofold effect was detected 75% of the time and a 1.5-fold effect 36% of the time (Fig. 1C,D).\n\nThe genes nearest the threshold rest partly on loss calls that protein annotations contradict. NCBI's RefSeq database annotates a full-length eRF1, the 437-residue protein made from *ETF1*, in all three species that TOGA calls lost. Counting TOGA's uncertain losses as losses yields five genes at q ≤ 0.10, each with species called lost that carry a full-length RefSeq protein (Fig. 1F). None remain once the genome-wide share of lost genes also counts uncertain losses. If the null holds, a gene's loss in several long-lived species is, on its own, weak evidence that blocking it would extend life. Comparative searches for aging targets might do better among genes that long-lived lineages keep but evolve or regulate differently [4]. The most direct way to extend the scan would be to repeat it with a non-human reference genome, which could test genes lost in the primate lineage.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six panels: a quantile plot of gene-loss P values in each direction against simulated traits, bar charts of genes passing a 25% false discovery rate under four models, detection rates for planted effects, the distribution of detectable effect sizes, the marine-trait control with PON1 marked, and RefSeq evidence for the loss calls of eight leading genes.",
+      "caption": "No gene's loss tracks longer lifespan for body size, although the scan detects the opposite direction and a known trait-linked loss. (A) Observed P values of 9,363 genes from the phylogenetic regression of maximum lifespan on loss, split by the sign of the loss effect, against P values of 1,000 traits simulated on the same tree at matched quantiles. The horizontal line is the P value a single true gene would need to reach q ≤ 0.25 (5.4 × 10⁻⁵). (B) Genes at empirical q ≤ 0.25 in each direction: primary model (mass, contig N50, and genome-wide share of lost genes), the 8,379 genes present in the placental ancestor and not on chromosome Y (ancestral genes), without the genome-wide loss term (no loss-burden term), and with mass only. (C) Share of planted effects detected at that threshold, using the loss patterns of 300 random genes and 20 simulated traits each. (D) Effect each gene could detect with 80% power (median 1.86-fold). (E) Positive control: a scan of the same loss calls for loss in marine species (497 species, 54 marine) ranks *PON1* 9th of 11,653 genes. (F) Exploratory check of loss calls: species called lost for the three best genes in the longer-lifespan direction and the five genes at q ≤ 0.10 when uncertain losses are counted as losses (with the genome-wide share counting clear losses only), by whether NCBI RefSeq annotates a full-length protein (at least 90% of the human length, not flagged low quality) in that species.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "No gene whose loss tracks longer lifespan for body size reaches a false discovery rate of 25% among 9,363 genes.",
+      "body": "Across 358 species with TOGA calls, AnAge lifespan and mass, and a tip on the dated tree [2][5][6], maximum lifespan rose with adult mass (slope 0.147 on the log scale), with strong phylogenetic signal (Pagel's lambda 0.977). Each species' genome-wide share of lost genes was itself lower in long-lived species (Spearman rho −0.35 with the mass-adjusted lifespan residual; t −2.02, P 0.044 in a phylogenetic regression, which allows for shared ancestry), so it entered the model as a covariate. For simulated traits, 5.03% of gene tests reached P < 0.05, so the test is calibrated. The real trait gave 7.9%, split about evenly between the longer-lifespan (4.0%) and shorter-lifespan (3.9%) directions.\n\nIn the longer-lifespan direction, no gene reached q ≤ 0.05, 0.10, or 0.25. The three best, *DHRS1*, *ETF1*, and *POLR3D* (P 1.1 to 2.8 × 10⁻⁴), had q 0.402, and a single true gene would have needed P ≤ 5.4 × 10⁻⁵ to reach q ≤ 0.25. The result held among the 8,379 genes present in the placental ancestor and not on chromosome Y (none; best q 0.368), without the genome-wide loss term (none), and with mass as the only covariate (none; Fig. 1B, at q ≤ 0.25). The two simpler models gave 65 and 73 genes at q ≤ 0.10 in the shorter-lifespan direction.",
+      "limitations": "With human as the reference, genes lost in the human or primate lineage cannot be tested, and losses of regulatory DNA are not assessed. A loss confined to one lineage counts as one event, however many species carry it, so a loss in a single exceptional lineage cannot reach significance.",
+      "data": "TOGA human (hg38) reference, gene-level loss classes for 681 assemblies (downloaded December 26, 2026); AnAge build 15; Upham et al. 2019 node-dated DNA-only maximum clade credibility tree; HGNC symbols.",
+      "method": "For each gene, log10 maximum lifespan ~ log10 adult mass + log10 contig N50 + genome-wide share of lost genes + loss (intact or partly intact = 0, clearly lost = 1), by generalized least squares with Pagel's lambda fixed at the base-model estimate. Genes were tested if at least 50 species were called, with at least 3 losses and 3 intact species and losses in at least 2 orders; species with several assemblies, including assemblies listed by TOGA under subspecies names, took the most intact call. Empirical q per direction = mean number of simulated tests in that direction at P ≤ p divided by the number of real genes in that direction at P ≤ p, made monotone; the 1,000 null traits were simulated from the base model with the fitted lambda."
+    },
+    {
+      "heading": "The same scan finds genes whose loss tracks shorter lifespan and recovers known losses tied to other traits.",
+      "body": "The direction opposite to the hypothesis gave 18, 37, and 76 genes at q ≤ 0.05, 0.10, and 0.25 (Fig. 1A,B), so the design can detect losses that track lifespan. These genes were not checked in RefSeq. Three of the five best (*ZNF157*, *ZNF584*, and *ZNF732*) belong to the KRAB zinc-finger family, which has many lineage-specific copies, and counting uncertain losses leaves 3 to 9 at q ≤ 0.25 (see below). They therefore show that the scan responds to such patterns without establishing any of them as a lifespan gene. The loss calls themselves recover published losses: 9 of 11 genes reported lost in cetaceans [8] were called lost in at least 80% of cetaceans; *TAS1R2*, the sweet-taste receptor gene inactivated in cats [9], was called lost in 13 of 13 cat species; and *UCP1*, inactivated in several mammal clades [10], was lost or uncertain in 38 of 38 cetaceans. Run with a binary trait in place of lifespan, the regression ranked *PON1*, which lost function in every marine mammal lineage [7], 9th of 11,653 genes for loss in marine species (t 6.48, P 2.3 × 10⁻¹⁰; lost in 44 species in 6 orders; Fig. 1E).",
+      "limitations": "Losses that track shorter lifespan may reflect faster gene decay in short-lived lineages with short generations rather than any need for the gene in long-lived ones. Living in the sea is a sharper trait than lifespan, so the marine control shows that the machinery works but does not measure its power for lifespan.",
+      "data": "TOGA human (hg38) reference; AnAge build 15; Upham et al. 2019 tree; marine species defined from TOGA lineages and tree families (cetaceans, sirenians, seals, sea lions, walrus, sea otter).",
+      "method": "Control genes were read from the merged TOGA calls of all species in each clade (called = intact, partly intact, or lost). The marine scan used 497 species with a tree tip, an intercept-only model with the marine indicator as the response and lambda refitted (1.0), and the same eligibility rules; genes were ranked by t."
+    },
+    {
+      "heading": "The scan is powered to detect roughly twofold effects on lifespan, and not modest ones.",
+      "body": "We planted effects into simulated traits using the actual loss patterns of 300 randomly chosen tested genes and 20 simulated traits each, and counted detections at the threshold a single true gene needs (P ≤ 5.4 × 10⁻⁵). A loss that lengthened mass-adjusted lifespan 1.25-fold was detected in 9% of trials, 1.5-fold in 36%, 1.75-fold in 60%, 2-fold in 75%, 2.5-fold in 89%, and 3-fold in 95% (Fig. 1C). From each gene's standard error, the effect detectable with 80% power had a median of 1.86-fold (interquartile range 1.56 to 2.21), and was at most twofold for 61% of genes, at most 1.5-fold for 20%, and at most 1.25-fold for 2.3% (Fig. 1D).",
+      "limitations": "Power depends on how many independent losses a gene has, so genes lost in many species are covered better than rarely lost ones. The planted effect is the same in every species that lost the gene, which a real effect need not be.",
+      "data": "Simulated traits and loss patterns from the scan above.",
+      "method": "Detection threshold = the largest P at which one added true gene in the longer-lifespan direction would reach q ≤ 0.25 against the simulated tests. Planted effect = log10(fold) added to lost species' simulated lifespans; detected if t > 0 and P at or below the threshold. Detectable effect = (z for the threshold, two-sided, plus z for 80% power) × the gene's standard error, converted to fold."
+    },
+    {
+      "heading": "The genes closest to the threshold rest partly on loss calls that RefSeq annotations contradict.",
+      "body": "For the ten best genes in the longer-lifespan direction, we looked up NCBI RefSeq protein models in each species called lost. In 6 of the 10, at least one such species has a full-length protein that RefSeq does not flag as low quality. *ETF1*, which encodes the release factor eRF1, is called lost in platypus, echidna, and naked mole-rat, and RefSeq annotates a 437-residue eRF1, the human length, in all three; *POLR3D* has a 399-residue model (human 398) in the cactus mouse. *DHRS1*, the best gene, had no such contradiction among its 6 lost species.\n\nWe then counted TOGA's uncertain losses as losses, which raised the number of tested genes to 18,619, while the genome-wide share of lost genes still counted clear losses only. This gave 107 genes at q ≤ 0.25 in the longer-lifespan direction and 5 at q ≤ 0.10 (*SERTM1*, *RBM7*, *IDH3A*, *SLC30A1*, and *IL2RG*), compared with 3 at q ≤ 0.25 in the other direction. With that share recomputed to count uncertain losses as well, matching the loss definition, 4 genes reached q ≤ 0.25 in the longer-lifespan direction (*RBM7*, *SERTM1*, *SLC30A1*, and *WIPF1*; q 0.216), none reached q ≤ 0.10, and 9 reached q ≤ 0.25 in the other direction. Each of the five has species called lost that carry a full-length RefSeq protein. *IL2RG*, the common gamma chain of cytokine receptors, has 345 to 385 residues (human 369) in 10 of its 20 species, mostly bats and marsupials (Fig. 1F).",
+      "limitations": "A RefSeq model can itself be wrong, may come from a different assembly than TOGA used, and does not prove that the protein works; many species have no RefSeq annotation at all. Only 15 genes were checked, so the remaining genes that cross q ≤ 0.25 with uncertain losses, including *WIPF1*, are unexamined. Fragmented assemblies contribute many of the checked calls. The impala genome (contig N50 82 kb, 13.5% of genes called lost against a median of 4.1% across species) is among the species called lost for 11 of the 15 genes, and has a RefSeq model for none of them.",
+      "data": "NCBI Datasets v2 ortholog lists and product reports, and RefSeq protein FASTA headers (E-utilities), retrieved December 27 and 28, 2026.",
+      "method": "For each human gene, NCBI orthologs were matched to the species called lost by binomial name. A species contradicts its loss call when it has a RefSeq protein at least 90% as long as the human MANE Select protein whose header lacks the RefSeq flag \"LOW QUALITY PROTEIN\" (a model built by correcting a frameshift or stop in the genome). The check is exploratory. The uncertain-loss scan with the clear-loss covariate reused the primary simulated traits; the version with the matched covariate refitted the base model and simulated 1,000 new traits from it."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Counting uncertain loss calls produces a few candidate genes, so the null depends partly on using clear losses only.",
+      "body": "With TOGA's uncertain losses counted as losses, 4 genes reached q ≤ 0.25 in the longer-lifespan direction (q 0.216) when the genome-wide share of lost genes counted them too, and 107 when that share counted clear losses only. The five strongest of the 107 each have species called lost that carry a full-length RefSeq protein, which points to false loss calls, but the other 102 were not checked. Some of them could be real losses that TOGA classified cautiously, and a careful curation of uncertain calls in long-lived species could change the conclusion."
+    },
+    {
+      "heading": "The copy-number version of this null is already published, and it partly covers losses too.",
+      "body": "Matthews and colleagues regressed the copy number of all protein-coding genes on longevity, body size, and cancer prevalence across 94 mammals and found no individual gene whose copy number was associated with longevity [3]. They counted absences as zero copies in gene families present in most species, so part of the loss question was already inside their test. The hypothesis that long life follows gene loss is also published [1]. This analysis adds a direct test of losses, with TOGA's loss calls, across 358 species, together with its power bound."
+    },
+    {
+      "heading": "Using the human genome as the reference hides the genes the hypothesis is most about.",
+      "body": "Humans are long-lived for their size, so genes that humans or other primates have lost, the class Rubanov and colleagues had in mind [1], cannot be tested when human genes define what is lost. A loss confined to one long-lived lineage, such as the naked mole-rat or the bowhead whale, counts as one event and cannot reach significance. Lineage-specific changes linked to long life and cancer resistance, such as extra copies of anticancer genes in elephants and whales [11], are also outside the scan's reach. The null therefore concerns repeated losses of genes humans keep."
+    },
+    {
+      "heading": "Modest effects are untested, so a loss that adds a quarter to lifespan could have been missed.",
+      "body": "A planted 1.25-fold effect was detected in 9% of trials and a 1.5-fold effect in 36%, and only 2.3% of genes had 80% power for a 1.25-fold effect. Many genetic influences on lifespan within species are far smaller than twofold. The result excludes losses with large, consistent effects across lineages, which are the ones that would most clearly nominate a target, and says little about smaller ones."
+    },
+    {
+      "heading": "Studies of gene duplication report associations between gene content and lifespan.",
+      "body": "Huang and colleagues reported 43 human longevity-associated genes whose duplication levels correlated with longevity quotients across 37 placental mammals [12], Kilili and colleagues reported gene family expansions associated with maximum lifespan in 46 mammals [13], and Tollis and colleagues found that cancer gene copy number rose with longevity [14]. These studies concern gained rather than lost copies and use candidate genes or fewer species, so they do not contradict a null for losses. They do leave open a link between gene content and lifespan."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Swap the reference genome",
+        "plan": "Run the same calibrated scan on TOGA projections made with a non-primate reference, such as mouse, so that genes lost in the primate lineage become testable, and repeat the human-reference scan with zoo life expectancy in place of record maximum lifespan.",
+        "outcomes": "No gene crossing the threshold in either run would extend the null to genes humans lack and to a second lifespan measure. A few genes with consistent losses would be candidates worth verifying, and many would suggest that the human reference hid the relevant class."
+      },
+      {
+        "title": "Curate the uncertain calls",
+        "plan": "Check every gene that reaches q ≤ 0.25 when uncertain losses are counted against RefSeq, long-read assemblies, and raw reads in the species called lost, and rerun the scan with corrected calls.",
+        "outcomes": "If corrected calls remove the signal, the null would extend to all loss classes. Genes that keep their association after curation, especially with losses in several independently long-lived orders, would be credible natural knockouts linked to long life."
+      },
+      {
+        "title": "Extend to regulatory loss",
+        "plan": "Apply the same design to the loss of conserved noncoding elements across the Zoonomia alignment, with assembly quality and genome-wide loss burden as covariates and a simulated-trait null.",
+        "outcomes": "A null for enhancers as well would weaken the general case that long life comes from discarding genetic material. Lifespan-linked enhancer losses near specific genes would redirect target discovery to gene dosage rather than gene presence."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "What do the genes whose loss tracks shorter lifespan mean?",
+      "a": "They are genes kept across long-lived lineages and repeatedly lost in short-lived ones. Some may simply decay faster in lineages with short generations and fast molecular evolution. Others may be needed for a long life, which would make them candidates for protecting rather than blocking. Each needs its own checks of the loss calls and of generation time."
+    },
+    {
+      "q": "Does this rule out longevity genes lost in a single lineage?",
+      "a": "No. A loss unique to the naked mole-rat or a long-lived bat is one evolutionary event and cannot be tested statistically across species. It needs experiments in that species or in cells. The scan only says that no gene loss recurs across lineages in step with long life, at least with a large effect. Genes lost in mammals also tend to be less pleiotropic, affecting fewer traits when knocked out in mice, and are rarely essential [15]. That may make them poor levers on aging in general."
+    }
+  ],
+  "prior_art": "Rubanov and colleagues proposed that a long lifespan for body weight can come from losing genes kept by short-lived relatives and screened for mouse genes absent from long-lived rodents and primates with a set contrast based on longevity quotients [1]. Matthews and colleagues tested the copy number of all protein-coding genes against longevity across 94 mammals with phylogenetic regression and found no associated gene [3]. That study anticipated the duplication side of this question and part of the loss side. Candidate-gene and gene-family studies report positive copy-number associations [12][13][14]. We add a loss-specific, calibrated scan of TOGA calls across 358 species, its power bound, and the check of the leading genes' loss calls.",
+  "data": [
+    {
+      "name": "TOGA, human (hg38) reference",
+      "detail": "Gene-level loss classes for 19,464 human genes in the 681 mammal assemblies of the public release (downloaded December 26, 2026); method from Kirilenko et al. 2023.",
+      "links": [
+        {
+          "label": "genome.senckenberg.de/download/TOGA",
+          "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"
+        }
+      ]
+    },
+    {
+      "name": "AnAge build 15",
+      "detail": "Maximum longevity and adult body mass of mammals (Human Ageing Genomic Resources).",
+      "links": [
+        {
+          "label": "genomics.senescence.info",
+          "url": "https://genomics.senescence.info/species/"
+        }
+      ]
+    },
+    {
+      "name": "Mammal time tree (Upham et al. 2019)",
+      "detail": "Node-dated DNA-only maximum clade credibility tree of 4,098 species.",
+      "links": [
+        {
+          "label": "github.com/n8upham/MamPhy_v1",
+          "url": "https://github.com/n8upham/MamPhy_v1"
+        }
+      ]
+    },
+    {
+      "name": "NCBI RefSeq (Datasets v2 and E-utilities)",
+      "detail": "Ortholog lists, protein models, and their quality flags for 15 genes in the species called lost.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/datasets",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Rubanov et al. 2019, BioData Mining. “Screening for mouse genes lost in mammals with long lifespans.”",
+      "url": "https://doi.org/10.1186/s13040-019-0208-x"
+    },
+    {
+      "n": 2,
+      "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+      "url": "https://doi.org/10.1126/science.abn3107"
+    },
+    {
+      "n": 3,
+      "text": "Matthews et al. 2025, Molecular Biology and Evolution. “Variable gene copy number in cancer-related pathways is associated with cancer prevalence across mammals.”",
+      "url": "https://doi.org/10.1093/molbev/msaf056"
+    },
+    {
+      "n": 4,
+      "text": "Kowalczyk et al. 2020, eLife. “Pan-mammalian analysis of molecular constraints underlying extended lifespan.”",
+      "url": "https://doi.org/10.7554/eLife.51089"
+    },
+    {
+      "n": 5,
+      "text": "Tacutu et al. 2018, Nucleic Acids Research. “Human Ageing Genomic Resources: new and updated databases.”",
+      "url": "https://doi.org/10.1093/nar/gkx1042"
+    },
+    {
+      "n": 6,
+      "text": "Upham et al. 2019, PLOS Biology. “Inferring the mammal tree: species-level sets of phylogenies for questions in ecology, evolution, and conservation.”",
+      "url": "https://doi.org/10.1371/journal.pbio.3000494"
+    },
+    {
+      "n": 7,
+      "text": "Meyer et al. 2018, Science. “Ancient convergent losses of Paraoxonase 1 yield potential risks for modern marine mammals.”",
+      "url": "https://doi.org/10.1126/science.aap7714"
+    },
+    {
+      "n": 8,
+      "text": "Huelsmann et al. 2019, Science Advances. “Genes lost during the transition from land to water in cetaceans highlight genomic changes associated with aquatic adaptations.”",
+      "url": "https://doi.org/10.1126/sciadv.aaw6671"
+    },
+    {
+      "n": 9,
+      "text": "Li et al. 2005, PLoS Genetics. “Pseudogenization of a sweet-receptor gene accounts for cats' indifference toward sugar.”",
+      "url": "https://doi.org/10.1371/journal.pgen.0010003"
+    },
+    {
+      "n": 10,
+      "text": "Gaudry et al. 2017, Science Advances. “Inactivation of thermogenic UCP1 as a historical contingency in multiple placental mammal clades.”",
+      "url": "https://doi.org/10.1126/sciadv.1602878"
+    },
+    {
+      "n": 11,
+      "text": "Hilgers and Hiller 2025, Current Opinion in Genetics & Development. “Linking phenotype to genotype using comprehensive genomic comparisons.”",
+      "url": "https://doi.org/10.1016/j.gde.2025.102384"
+    },
+    {
+      "n": 12,
+      "text": "Huang et al. 2023, Genome Biology and Evolution. “Duplications of human longevity-associated genes across placental mammals.”",
+      "url": "https://doi.org/10.1093/gbe/evad186"
+    },
+    {
+      "n": 13,
+      "text": "Kilili et al. 2025, Scientific Reports. “Maximum lifespan and brain size in mammals are associated with gene family size expansion related to immune system functions.”",
+      "url": "https://doi.org/10.1038/s41598-025-98786-3"
+    },
+    {
+      "n": 14,
+      "text": "Tollis et al. 2020, Molecular Biology and Evolution. “The evolution of human cancer gene duplications across mammals.”",
+      "url": "https://doi.org/10.1093/molbev/msaa125"
+    },
+    {
+      "n": 15,
+      "text": "Sharma and Hiller 2020, NAR Genomics and Bioinformatics. “Losses of human disease-associated genes in placental mammals.”",
+      "url": "https://doi.org/10.1093/nargab/lqz012"
+    }
+  ],
+  "sketch": "sketches/lost-genes-lifespan.svg"
+}

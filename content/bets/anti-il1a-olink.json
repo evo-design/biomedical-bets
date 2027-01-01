@@ -1,0 +1,288 @@
+{
+  "slug": "anti-il1a-olink",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Immunology",
+  "modality": "Data quality",
+  "topics": [
+    "Autoantibodies",
+    "Plasma proteomics",
+    "HLA genetics"
+  ],
+  "title": "An HLA haplotype raises anti-IL-1α antibodies, which may explain why only Olink reads IL-1α low in carriers",
+  "short": "Anti-IL-1α and Olink",
+  "card": "One HLA haplotype raises natural antibodies against the inflammatory cytokine IL-1α, which may hide it from Olink. Carriers read low only on Olink, so studies could mistake a measurement effect for biology.",
+  "significance": "About 7% of Europeans inherit an immune-gene variant that may make one widely used blood test report less of the inflammatory messenger IL-1α than other tests do. The variant, a version of the HLA genes that shape antibody responses, raises natural antibodies against IL-1α. Carriers read low for IL-1α on Olink, which detects proteins with pairs of antibodies, yet read normally on two methods that use other binders. If the natural antibodies block Olink's reagents, large genetic and biomarker studies that use Olink IL-1α would mistake a measurement effect for biology in carriers, and programs that track IL-1α in patients would need to know who carries the variant. A simple experiment on carrier blood, with and without its antibodies, can settle the question.",
+  "summary": "We propose that the HLA-DRB1*13:02–DQB1*06:04 haplotype, carried by about 7% of Europeans, raises natural IgG antibodies against the cytokine interleukin-1α (IL-1α), and that these antibodies may be why carriers show lower plasma IL-1α on the Olink proteomic platform while other platforms show no change. Many healthy people carry high-affinity IgG against IL-1α, and in sera that contain it most added IL-1α is bound by antibody [1][2]. Such antibodies reduce the recovery of IL-1α in immunoassays [3]. In a cohort of 1,000 healthy donors, higher titers went with lower measured IL-1α after whole-blood stimulation [4], and a patent proposes very low free serum IL-1α as a screen for donors with neutralizing antibodies [5]. A genome-wide study of anti-cytokine autoantibodies in Danish blood donors placed the strongest anti-IL-1α signals near *HLA-DQA1* and *HLA-DRB1* without naming an allele [6], and an HLA analysis of UK Biobank Olink data lists DRB1*13:02 as the HLA allele most strongly associated with lower IL-1α [7][8]. The two findings had not been linked.\n\nIn the Danish summary statistics, a single-nucleotide polymorphism (SNP) that tags DRB1*13:02 perfectly in European reference genomes raised anti-IL-1α IgG with an association z score of 15.07 (p = 2.6 × 10⁻⁵¹; 7,763 donors at this SNP), while it barely changed antibodies against six other cytokines (z −1.09 to 2.69; Fig. 1B). The SCALLOP consortium measured Olink IL-1α in 11,788 participants, none of them from UK Biobank [9]. Across the major histocompatibility complex (MHC), the effects of SNPs on the antibody and on SCALLOP IL-1α were near mirror images (r = −0.92 over 3,750 SNPs with a strong signal in either). The mirror held among SNPs unlinked to the haplotype (r = −0.91; Fig. 1C). This comparison is exploratory. In the primary test, across 11 DRB1 alleles, those that raised the antibody lowered Olink IL-1α in UK Biobank [10] (Spearman ρ = −0.88; −0.84 without DRB1*13:02; Fig. 1D). DQB1*06:04 fits the antibody profile as well as DRB1*13:02 does, and the two are tightly linked (r = 0.91 in fully typed reference genomes), so the claim names the haplotype.\n\nThe lower reading appears on Olink only. Averaged over the tag SNPs, carriers had lower IL-1α in UK Biobank (z = −14.37, close to the −14.79 expected from the per-allele effect implied by the published variance explained) and in SCALLOP (z = −9.56). Olink detects a protein when two antibodies bind it at once [11]. Five cohorts measured with SomaScan, which uses modified DNA aptamers [12], showed no decrease (z −0.90 to 1.57), and the four European ones combined gave 0.96 where −7.44 was expected if carriers truly had less IL-1α. A bead immunoassay in a pregnancy cohort gave 0.37, compared with an expected −3.21, and 14 other IL-1-family proteins on Olink stayed within 2.47 of zero (Fig. 1E, F). Two explanations fit: the autoantibody covers an epitope that Olink's antibody pair needs, or carriers truly have less IL-1α and the other assays miss it. None of the IL-1α assays examined here shows a genome-wide significant association at its own gene, which would confirm that it measures IL-1α. Without such confirmation, the data cannot yet separate the two explanations. If masking holds, studies that use Olink IL-1α as an outcome, or HLA variants as genetic instruments for IL-1α, would need to account for the haplotype. Measuring carrier plasma on Olink and on an antibody-insensitive assay, before and after removing IgG, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of an HLA haplotype raising anti-IL-1α antibodies that block one of Olink's antibodies and spare an aptamer; bars showing that the haplotype raises only anti-IL-1α among seven autoantibodies; a scatter of MHC SNPs in which antibody and Olink IL-1α effects mirror each other; a scatter of 11 DRB1 alleles with the same inverse pattern; a dot plot with Olink cohorts below zero and SomaScan and bead-assay cohorts near zero; and bars in which only IL-1α moves among 15 IL-1-family proteins.",
+      "caption": "The DRB1*13:02–DQB1*06:04 haplotype raises anti-IL-1α IgG and lowers IL-1α measured by Olink, with no decrease on other platforms. (A) The hypothesis: carriers make natural IgG against IL-1α, which may block one of Olink's two detection antibodies while leaving an aptamer's binding site free. (B) Aligned z of the DRB1*13:02 tag SNP (r² 1.00) in seven anti-cytokine autoantibody genome-wide association studies of the Danish Blood Donor Study (DBDS); positive means higher antibody in carriers. (C) z of each MHC SNP for anti-IL-1α IgG against z for Olink IL-1α in SCALLOP (30,179 SNPs); tags (r² ≥ 0.8) in purple. This comparison is exploratory. (D) Aligned z of the best tag of 11 DRB1 alleles for the antibody and for UK Biobank Olink IL-1α (Spearman ρ = −0.88), the primary test. (E) Mean aligned z over DRB1*13:02 tags in nine IL-1α datasets (filled) and the value expected if carriers had 0.26 standard deviations less IL-1α per allele (open); Uganda uses tags from African reference genomes, and the pregnancy cohort is shown in early pregnancy. (F) The same statistic for 15 IL-1-family proteins measured with Olink in UK Biobank.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The haplotype raises IgG against IL-1α and leaves six other anti-cytokine antibodies unchanged.",
+      "body": "In the Danish Blood Donor Study summary statistics [6], the SNP rs7451882 (also listed as rs114845666), whose G allele marks DRB1*13:02 with r² = 1.00 in 503 European reference genomes [13][14], raised anti-IL-1α IgG with z = 15.07 (p = 2.6 × 10⁻⁵¹; 7,763 donors at this SNP, of the 7,769 in the study [6]). Over all 111 tag SNPs present in the file, the mean was 14.89. The same SNP gave z between −1.09 and 2.69 for IgG against IL-10, IL-6, GM-CSF, IFN-α, IFN-β, and IFN-γ (Fig. 1B). The strongest anti-IL-1α association in the MHC (p = 9.8 × 10⁻⁶⁷) correlates with DRB1*13:02 at r = 0.54, so other alleles contribute to the antibody as well: DRB1*16:01, DRB1*08:01, and DRB1*10:01 also raised it, and DRB1*03:01 and DRB1*13:01 lowered it (Fig. 1D).",
+      "limitations": "The study measured IgG binding to IL-1α on beads and did not test neutralization. Allele effects are inferred from SNPs that tag each allele in a reference panel, which assumes similar linkage in Danish donors.",
+      "data": "Danish Blood Donor Study anti-cytokine autoantibody GWAS (Zenodo 10.5281/zenodo.19483219, GRCh38); 1000 Genomes phase 3 with HLA types (503 European samples)",
+      "method": "SNPs with an imputation info score of at least 0.8 were matched to 1000 Genomes by GRCh38 position and alleles, and palindromic SNPs were dropped. Aligned z is the z of the allele that marks DRB1*13:02, so positive values mean more antibody in carriers. Tag SNPs have r² of at least 0.8 with DRB1*13:02 in the 503 European samples."
+    },
+    {
+      "heading": "Carriers measure lower IL-1α on Olink in UK Biobank and SCALLOP, and antibody and protein effects mirror each other across the MHC.",
+      "body": "In the HLA analysis of UK Biobank Olink data [7], DRB1*13:02 was the lead variant for IL-1α in the discovery set (standardized effect −0.0745, −log₁₀p 41.1, 33,001 people) and in the combined analysis (−0.0696, −log₁₀p 47.0, 43,364 people), and it led again in the European replication set (−0.0607, 10,363 people) and among 869 people of Central or South Asian ancestry (−0.103, p = 0.0024). These effects are on a correlation scale, since each squared effect equals the variance explained. The combined effect corresponds to 0.26 standard deviations per allele. In SNP-level UK Biobank results [10], the mean aligned z over 123 tags was −14.37 (expected −14.79), and in SCALLOP [9] it was −9.56 over 93 tags (expected −7.19). In 525 Ugandans measured with Olink [15], the mean over 125 tags defined in African reference genomes (r² ≥ 0.5; DRB1*13:02 frequency 7.8%) was −1.10, compared with −1.92 expected, in the same direction but underpowered. SNP effects on anti-IL-1α IgG and on SCALLOP IL-1α correlated at r = −0.92 (3,750 SNPs with |z| ≥ 4 in either) and at −0.91 among 2,018 such SNPs unlinked to DRB1*13:02 and DQB1*06:04 (|r| ≤ 0.1). The correlation with UK Biobank IL-1α was −0.84 (5,857 SNPs; −0.71 among the 2,692 unlinked ones). The same correlation with the six other autoantibodies ranged from 0.06 to 0.47 in absolute value.",
+      "limitations": "The profile correlations are exploratory, and because neighboring SNPs are correlated they carry no valid p-value. The allele comparison was chosen without using the UK Biobank effect estimates (its tags were drawn from SNPs present in both files) but not blind to the main association. The two UK Biobank analyses come from the same participants.",
+      "data": "Krishna et al. Supplementary Data 1, 2, 6, 8, and 11; UK Biobank Olink IL-1α (GWAS Catalog GCST90469569); SCALLOP Olink IL-1α (GCST90274805); continental African Olink IL-1α (GCST90648194)",
+      "method": "Mean aligned z averages the z of the DRB1*13:02-marking allele over tag SNPs. Profile correlations use SNPs matched in both studies with |z| ≥ 4 in at least one. African tags have r² of at least 0.5 with DRB1*13:02 in 504 continental African reference genomes."
+    },
+    {
+      "heading": "SomaScan and a bead immunoassay show no decrease where true depletion predicts one.",
+      "body": "For each cohort we computed the z expected if carriers had 0.26 standard deviations less IL-1α per allele, as in UK Biobank. The SomaScan cohorts gave mean aligned z of 0.37 in AGES (5,330 people; expected −5.02) [16], 1.57 in INTERVAL (3,301; expected −3.89) [17], −0.27 in Knight ADRC (2,181; expected −3.20) [18], 0.00 in KORA (993; expected −2.16) [19], and −0.90 in the Qatar Genome Programme (2,935; expected −3.71) [20]. Weighted by the square root of sample size, the four European cohorts combined to 0.96 (expected −7.44), and all five to 0.46 (expected −8.31). A bead immunoassay in 2,227 pregnant women [21] gave 0.37 in early pregnancy (expected −3.21) and 1.09 in mid-pregnancy (expected −3.11). Olink gave −14.37 and −9.56 in UK Biobank and SCALLOP (Fig. 1E).",
+      "limitations": "None of the IL-1α assays examined here has an association at its own gene reaching p < 5 × 10⁻⁸ (minimum p from 3.2 × 10⁻⁴ to 0.013 for SomaScan and from 8.2 × 10⁻⁸ to 5.4 × 10⁻⁵ for Olink), so the nulls on other platforms may reflect assays that capture little IL-1α. The pregnancy cohort is of mixed ancestry, which makes its expected value optimistic. The Qatar cohort was scored with European tags and the European allele frequency, so its expected value is approximate, and the combined estimate for the four European cohorts excludes it.",
+      "data": "GWAS Catalog GCST90088784 (AGES), GCST90241573 (INTERVAL), GCST90621891 (Knight ADRC), GCST90101160 (KORA), GCST90162159 (Qatar), GCST90809104 and GCST90809151 (pregnancy cohort)",
+      "method": "Expected z = −β √(2pqN) × mean |r|, with β the per-allele effect in standard deviations implied by the variance DRB1*13:02 explains in the combined UK Biobank analysis, p its frequency, N the sample size (the mean per-SNP sample size over the tags where the file reports one, and otherwise the study size in the GWAS Catalog), and r each tag's correlation with DRB1*13:02. Cohorts were combined by Stouffer's method with √N weights. GRCh37 files were matched on GRCh37 positions."
+    },
+    {
+      "heading": "Among IL-1-family proteins only IL-1α changes, and the antibody and protein signals point to the same haplotype.",
+      "body": "Across 15 IL-1-family proteins measured with Olink in UK Biobank, IL-1α had a mean aligned z of −14.37 at the tags, while the other 14 ranged from −1.63 to 2.47 (Fig. 1F); in SCALLOP, IL-18, IL-18R1, and IL-33 ranged from −0.17 to 1.71. Of the six IL-1-family proteins with an HLA lead in the combined UK Biobank table, only IL-1α is led by DRB1*13:02 [7]. In 387 fully typed European reference genomes, where DRB1*13:02 and DQB1*06:04 correlate at r = 0.91, DQB1*06:04 explained 36% of the antibody's MHC z-profile and DRB1*13:02 34%, while for SCALLOP IL-1α the order reversed (24% and 22%). UK Biobank IL-1α also carries a second, conditionally independent signal for alanine or aspartate at DQB1 position 71 (standardized effect −0.0389) [7]. In European reference genomes these residues mark the DQB1*05 and DQB1*04 alleles. Their dosage explained 31% of the UK Biobank profile but 2% of the antibody's, so that second signal does not appear to act through the antibody.",
+      "limitations": "The two alleles cannot be separated with these data, and DQA1 is not typed in the reference panel. Single-marker fits on correlated SNPs are descriptive.",
+      "data": "UK Biobank Olink IL-1-family proteins (GWAS Catalog GCST90469564 to GCST90469595); SCALLOP (GCST90274803, GCST90274804, GCST90274812); Krishna et al. Supplementary Data 2 and 11; IPD-IMGT/HLA release 3.66.0 DQB1 protein alignment",
+      "method": "For each HLA marker, its correlation with every SNP (r) was regressed through the origin onto the SNP z-scores, and the variance explained ranks the markers. The position 71 marker counts DQB1 alleles with alanine or aspartate at that residue in the IPD-IMGT/HLA alignment. Protein z-scores were averaged over the same DRB1*13:02 tags as above."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "No assay has been shown to measure circulating IL-1α, so the low reading in carriers may reflect truly lower IL-1α rather than masking.",
+      "body": "None of the IL-1α assays examined here, on Olink or elsewhere, has an association at its own gene reaching genome-wide significance. The SomaScan and bead nulls could therefore come from assays that capture little IL-1α, not from normal levels in carriers. If so, carriers may have genuinely less free IL-1α, perhaps because their antibodies bind and clear it, and Olink would be the one platform reporting it correctly. This explanation would account for the whole platform contrast, and the current data cannot exclude it."
+    },
+    {
+      "heading": "HLA also lowers Olink IL-1α through a second signal that does not involve the antibody.",
+      "body": "UK Biobank IL-1α carries a second, conditionally independent HLA signal for alanine or aspartate at DQB1 position 71 (standardized effect −0.0389) [7]. The DQB1 alleles with either residue, the DQB1*05 and DQB1*04 groups, explain 31% of the UK Biobank IL-1α profile across the MHC but 2% of the antibody's. So HLA class II variation can lower Olink IL-1α without raising anti-IL-1α IgG, and some of the DRB1*13:02–DQB1*06:04 effect could also act through another route. The close mirror between antibody and protein effects argues against this, but it does not rule out a partial contribution."
+    },
+    {
+      "heading": "The comparisons that tie the antibody to the Olink signal are not blind to the main association.",
+      "body": "The mirror correlation across the MHC is exploratory and, because neighboring SNPs are correlated, carries no valid p-value. The allele comparison was chosen without using the UK Biobank effect estimates (its tags were drawn from SNPs present in both files) but not blind to the main association. It rests on 11 alleles inferred from reference-panel tags, which assume that Danish donors share European linkage. The two UK Biobank analyses use the same participants. None of this weakens the antibody association itself, but the link to Olink is less independent than the numbers suggest."
+    },
+    {
+      "heading": "No experiment shows that the antibody blocks Olink's reagents, and the haplotype explains little of the Olink variance.",
+      "body": "The Danish study measured IgG binding to IL-1α on beads and did not test neutralization or map epitopes [6], so whether the natural antibody covers a site that Olink's antibody pair needs is untested. Even if masking holds, the haplotype explains about 0.5% of the variance in UK Biobank Olink IL-1α. The practical consequence would fall mainly on genetic studies that use HLA variants as instruments, and much less on biomarker studies of IL-1α in general."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Spike IL-1α into plasma with antibodies",
+        "plan": "Spike recombinant IL-1α into IgG-depleted plasma with increasing amounts of purified IgG from donors with high and with low anti-IL-1α titers, and measure recovery on Olink, on SomaScan, and with an immunoassay validated against recombinant IL-1α. Include IgG with no anti-IL-1α activity as a control.",
+        "outcomes": "High-titer IgG that lowers Olink recovery in proportion to dose while the other assays recover the spike would show masking can happen and justify testing carriers. Equal loss on every assay would mean the antibodies hide IL-1α from detection in general, and no loss on Olink would make masking an unlikely explanation for the carrier deficit."
+      },
+      {
+        "title": "Deplete IgG from carrier plasma",
+        "plan": "Collect plasma from DRB1*13:02 carriers and matched non-carriers, measure anti-IL-1α IgG, and measure IL-1α on Olink, on SomaScan, and with an immunoassay validated against recombinant IL-1α, before and after depleting IgG with protein G. Keep staff blind to genotype and depletion status.",
+        "outcomes": "Masking would be shown by higher titers in carriers and by Olink IL-1α rising toward non-carrier levels after depletion, closing a gap of about 0.26 standard deviations per allele, while other assays change little. A deficit that persists after depletion or appears on a validated non-Olink assay would point to truly lower IL-1α, and equal titers by genotype would undercut the link."
+      },
+      {
+        "title": "Measure titers at biobank scale",
+        "plan": "Measure anti-IL-1α IgG in stored plasma from several thousand genotyped biobank participants with Olink IL-1α already measured, such as a subset of UK Biobank. Test how much of the haplotype's effect on Olink IL-1α the titer explains, how much Olink IL-1α variance titers explain overall, and whether a titer-adjusted IL-1α measure is worth releasing alongside the raw values.",
+        "outcomes": "Titers that account for most of the haplotype effect and a sizeable share of Olink IL-1α variance would make titer a needed covariate for any study of Olink IL-1α. Titers that explain the haplotype effect but little else would confine the correction to carriers, and titers that explain neither would point back to a true difference in IL-1α."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does this matter for Mendelian randomization of IL-1α?",
+      "a": "It would if masking holds. HLA class II variants are among the strongest genetic predictors of Olink IL-1α [7], which makes them tempting instruments, but the effect of the DRB1*13:02 haplotype on the measurement may act through antibody carriage. A study using it as an instrument would capture the effects of the antibody along with everything else the MHC does. Variants outside the MHC, or variants at *IL1A* once an assay is shown to detect them, avoid the problem."
+    },
+    {
+      "q": "Why would only Olink be affected?",
+      "a": "Olink needs two antibodies to bind the same protein molecule before the DNA tags they carry can be joined and counted [11], so an autoantibody that covers either epitope can silence the signal. SomaScan aptamers [12] and other immunoassays may bind elsewhere on IL-1α or capture the complex. Data from people measured on both platforms, such as a large Icelandic cohort [22], would show whether carriers diverge between platforms within one cohort."
+    },
+    {
+      "q": "Could genotype help find donors of natural anti-IL-1α antibodies?",
+      "a": "Possibly. Donor screening has relied on titers or on low free IL-1α [5], and a genotype test would be a cheaper first filter. The Danish study measured binding to IL-1α and did not test neutralization [6], and an earlier study linked anti-IL-1α antibodies inversely to HLA-DR4 in arthritis [23], so carriers would still need titer and neutralization tests."
+    }
+  ],
+  "prior_art": "That natural anti-IL-1α IgG binds circulating IL-1α and lowers its measured level is long established [1][2][3][4], and a patent uses low free IL-1α to find donors carrying neutralizing antibodies [5]. The Danish antibody study placed its anti-IL-1α signals near *HLA-DQA1* and *HLA-DRB1* without naming an allele [6], an earlier study linked anti-IL-1α antibodies inversely with HLA-DR4 in arthritis [23], and the UK Biobank and SCALLOP values are public in supplementary tables and summary statistics [7][9], but this pattern has not been reported. We name the DRB1*13:02–DQB1*06:04 haplotype as the allele shared by the antibody and protein signals, present evidence that the protein decrease is confined to Olink, and point out the consequence for studies that use Olink IL-1α or use HLA variants as instruments for it.",
+  "data": [
+    {
+      "name": "Danish Blood Donor Study anti-cytokine autoantibody GWAS",
+      "detail": "Whole-cohort summary statistics for IgG against IL-1α, IL-10, IL-6, GM-CSF, IFN-α, IFN-β, and IFN-γ (5,505 to 8,037 donors), rows on chromosome 6 between 28.0 and 34.5 Mb (GRCh38).",
+      "links": [
+        {
+          "label": "zenodo.org/records/19483219",
+          "url": "https://zenodo.org/records/19483219"
+        }
+      ]
+    },
+    {
+      "name": "1000 Genomes phase 3 and HLA types",
+      "detail": "MHC genotypes (GRCh37) and two-field HLA types of 503 European and 504 continental African samples, 387 of the Europeans fully typed at DRB1 and DQB1.",
+      "links": [
+        {
+          "label": "ftp.1000genomes.ebi.ac.uk",
+          "url": "http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HLA_types/"
+        }
+      ]
+    },
+    {
+      "name": "IPD-IMGT/HLA DQB1 protein alignment",
+      "detail": "Release 3.66.0 alignment of HLA-DQB1 protein sequences, used to find the DQB1 alleles that carry alanine or aspartate at position 71.",
+      "links": [
+        {
+          "label": "github.com/ANHIG/IMGTHLA",
+          "url": "https://github.com/ANHIG/IMGTHLA"
+        }
+      ]
+    },
+    {
+      "name": "Krishna et al. 2024, Supplementary Data",
+      "detail": "HLA association results for UK Biobank Olink proteins: discovery, combined, replication, and conditional tables.",
+      "links": [
+        {
+          "label": "doi.org/10.1038/s41467-024-50583-8",
+          "url": "https://doi.org/10.1038/s41467-024-50583-8"
+        }
+      ]
+    },
+    {
+      "name": "GWAS Catalog summary statistics",
+      "detail": "IL-1α and IL-1-family protein GWAS: UK Biobank Olink (15 proteins), SCALLOP Olink (4 proteins), continental African Olink, Qatar SomaScan, and a pregnancy bead immunoassay read by remote tabix over the MHC and *IL1A* windows; Knight ADRC, KORA, AGES, and INTERVAL SomaScan files downloaded and filtered to the same windows.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/gwas",
+          "url": "https://www.ebi.ac.uk/gwas/"
+        }
+      ]
+    },
+    {
+      "name": "UCSC liftOver chain",
+      "detail": "hg19 to hg38 chain used to place 1000 Genomes SNPs on GRCh38.",
+      "links": [
+        {
+          "label": "hgdownload.soe.ucsc.edu",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Svenson et al. 1990, Scandinavian Journal of Immunology. “Distribution and characterization of autoantibodies to interleukin 1α in normal human sera.”",
+      "url": "https://doi.org/10.1111/j.1365-3083.1990.tb03212.x"
+    },
+    {
+      "n": 2,
+      "text": "Hansen et al. 1994, European Journal of Clinical Investigation. “Sex- and age-dependency of IgG auto-antibodies against IL-1α in healthy humans.”",
+      "url": "https://doi.org/10.1111/j.1365-2362.1994.tb00991.x"
+    },
+    {
+      "n": 3,
+      "text": "Hansen et al. 1991, Immunology Letters. “Human anti-interleukin 1α antibodies.”",
+      "url": "https://doi.org/10.1016/0165-2478(91)90102-g"
+    },
+    {
+      "n": 4,
+      "text": "von Stemann et al. 2025, European Journal of Immunology. “Cytokine autoantibodies alter gene expression profiles of healthy donors.”",
+      "url": "https://doi.org/10.1002/eji.202451211"
+    },
+    {
+      "n": 5,
+      "text": "XBiotech Inc. 2010. European patent application EP2216653A1, “Diagnosis, treatment and prevention of vascular disorders using IL-1alpha autoantibodies,” paragraph [0012].",
+      "url": "https://patents.google.com/patent/EP2216653A1/en"
+    },
+    {
+      "n": 6,
+      "text": "von Stemann et al. 2026, Nature Communications. “Genetic architecture of cytokine autoantibodies and associated risk of common diseases.”",
+      "url": "https://doi.org/10.1038/s41467-026-76394-7"
+    },
+    {
+      "n": 7,
+      "text": "Krishna et al. 2024, Nature Communications. “The influence of HLA genetic variation on plasma protein expression.”",
+      "url": "https://doi.org/10.1038/s41467-024-50583-8"
+    },
+    {
+      "n": 8,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 9,
+      "text": "Zhao et al. 2023, Nature Immunology. “Genetics of circulating inflammatory proteins identifies drivers of immune-mediated disease risk and therapeutic targets.”",
+      "url": "https://doi.org/10.1038/s41590-023-01588-w"
+    },
+    {
+      "n": 10,
+      "text": "Loya et al. 2025, Nature Genetics. “A scalable variational inference approach for increased mixed-model association power.”",
+      "url": "https://doi.org/10.1038/s41588-024-02044-7"
+    },
+    {
+      "n": 11,
+      "text": "Assarsson et al. 2014, PLoS ONE. “Homogenous 96-plex PEA immunoassay exhibiting high sensitivity, specificity, and excellent scalability.”",
+      "url": "https://doi.org/10.1371/journal.pone.0095192"
+    },
+    {
+      "n": 12,
+      "text": "Gold et al. 2010, PLoS ONE. “Aptamer-based multiplexed proteomic technology for biomarker discovery.”",
+      "url": "https://doi.org/10.1371/journal.pone.0015004"
+    },
+    {
+      "n": 13,
+      "text": "1000 Genomes Project Consortium 2015, Nature. “A global reference for human genetic variation.”",
+      "url": "https://doi.org/10.1038/nature15393"
+    },
+    {
+      "n": 14,
+      "text": "Abi-Rached et al. 2018, PLOS ONE. “Immune diversity sheds light on missing variation in worldwide genetic diversity panels.”",
+      "url": "https://doi.org/10.1371/journal.pone.0206512"
+    },
+    {
+      "n": 15,
+      "text": "Soremekun et al. 2026, Nature Genetics. “Linking the plasma proteome to genetics in individuals from continental Africa provides insights into type 2 diabetes pathogenesis.”",
+      "url": "https://doi.org/10.1038/s41588-025-02421-w"
+    },
+    {
+      "n": 16,
+      "text": "Gudjonsson et al. 2022, Nature Communications. “A genome-wide association study of serum proteins reveals shared loci with common diseases.”",
+      "url": "https://doi.org/10.1038/s41467-021-27850-z"
+    },
+    {
+      "n": 17,
+      "text": "Sun et al. 2018, Nature. “Genomic atlas of the human plasma proteome.”",
+      "url": "https://doi.org/10.1038/s41586-018-0175-2"
+    },
+    {
+      "n": 18,
+      "text": "Yang et al. 2025, Nature Communications. “European and African ancestry-specific plasma protein-QTL and metabolite-QTL analyses identify ancestry-specific T2D effector proteins and metabolites.”",
+      "url": "https://doi.org/10.1038/s41467-025-62463-w"
+    },
+    {
+      "n": 19,
+      "text": "Suhre et al. 2017, Nature Communications. “Connecting genetic risk to disease end points through the human blood plasma proteome.”",
+      "url": "https://doi.org/10.1038/ncomms14357"
+    },
+    {
+      "n": 20,
+      "text": "Thareja et al. 2023, Human Molecular Genetics. “Differences and commonalities in the genetic architecture of protein quantitative trait loci in European and Arab populations.”",
+      "url": "https://doi.org/10.1093/hmg/ddac243"
+    },
+    {
+      "n": 21,
+      "text": "Cakir et al. 2026, PLOS Genetics. “Genetic survey of biomarkers at early and mid-pregnancy identifies pregnancy-specialized immune regulation.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1012204"
+    },
+    {
+      "n": 22,
+      "text": "Eldjarn et al. 2023, Nature. “Large-scale plasma proteomics comparisons through genetics and disease associations.”",
+      "url": "https://doi.org/10.1038/s41586-023-06563-x"
+    },
+    {
+      "n": 23,
+      "text": "Jouvenne et al. 1996, Journal of Clinical Immunology. “Increased incidence of neutralizing autoantibodies against interleukin-1α (IL-1α) in nondestructive chronic polyarthritis.”",
+      "url": "https://doi.org/10.1007/BF01541394"
+    }
+  ],
+  "sketch": "sketches/anti-il1a-olink.svg"
+}

@@ -1,0 +1,25 @@
+number	field	source	note
+116724165	figure.caption; evidence[0].method	identifier	J1 donor-side intron start, GRCh38 Snaptron intron coordinate chr7:116724165-116724771
+116724772	evidence[4].body	identifier	start of L1-MET exon 2 (chr7:116724772-116724847), also in mapping_checks.json patent_seq1_hits
+12,454,692	figure.caption; evidence[4].body; evidence[4].data; data	identifier	US patent number (US 12,454,692 B2)
+1	figures[0].caption; evidence[4].body; summary	identifier	SEQ ID NO:1 of US 12,454,692 B2; Fig. 1; MET exon 1
+76	evidence[4].method	[6]	"SEQ ID NO:1 is 76 bases (patent column 3; column 2: ""covers 76 bp in MET intron 2"")"
+2	figure.caption; evidence[0].method; evidence[4].body; data	parameter	positive = at least 2 junction reads; also patent columns 2, 3 and 16 and exon numbers (identifiers)
+3	evidence[0].method; evidence[4].body; data	parameter	sensitivity read threshold 3; patent column 3 (identifier)
+16	evidence[4].body; data; followups[2].a; prior_art	[17]	patent column 16 (identifier); Lynch-Sutherland et al. 2023 [17]: 16 placenta-enriched TE-oncogene events
+129	followups[2].a	[17]	Lynch-Sutherland et al. 2023 [17]: 129 tumour-enriched TE-oncogene interactions from Jang et al. 2019
+5	evidence[0].method; evidence[4].body	parameter / identifier	sensitivity read threshold 5; SEQ ID NO:5 of US 12,454,692 B2
+20	evidence[0].method; evidence[3].method; terms.levels[1].plan	parameter	at least 20 exon 2 to 3 reads for the tumour share; at least 20 deep GTEx samples per tissue; at least 20 placentas in the proposed experiment
+0.8	evidence[0].method	parameter	sensitivity power setting
+0.9	evidence[0].method	parameter	power for well covered (primary setting)
+0.95	evidence[0].method	parameter	sensitivity power setting
+90	figures[0].caption; evidence[0].body; evidence[4].method	parameter	detection power 0.9; species rule: net gap covers at least 90% of the L1PA2
+95	figure.caption; evidence[1].body; evidence[1].method	parameter	Wilson 95% intervals
+0.25	evidence[2].method	parameter	matched junctions: about 0.25 to 4 times J1's TCGA sample count (primary null; Snaptron inclusive bounds 472 to 7,565 in numbers.json derived)
+4	evidence[2].method; evidence[4].body; evidence[4].method	parameter / identifier	matched junctions up to 4 times J1's TCGA sample count; SEQ ID NO:4 of US 12,454,692 B2
+25	evidence[2].body; evidence[2].limitations	parameter	25-nt acceptor-side and donor-side flanks tested for uniqueness
+50	evidence[2].body	parameter	50-nt junction sequence (25 nt either side)
+10	evidence[4].method; terms.levels[1].outcomes	parameter	species rule: matching gap shorter than 10% of the element; win and lose threshold: 10% of the tumour-line level
+14	evidence[4].method; data	identifier	SEQ ID NO:14 of US 12,454,692 B2 (gapmer sequences SEQ ID NO:4 to 14, patent column 3)
+500	figures[1].caption; evidence[4].body	parameter	GTEx tissues with at least 500 exon 2 to 3 reads are shown and summarized (15_target_exon.py)
+5.5	evidence[1].method; evidence[2].method	identifier	language model version (Claude Opus 5.5, Anthropic) that wrote the study labels, same-placenta calls, and library types

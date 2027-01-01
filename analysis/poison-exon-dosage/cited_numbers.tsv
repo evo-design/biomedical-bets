@@ -1,0 +1,29 @@
+number	field	source	note
+21	title; card; significance; summary; figures; evidence; followups; prior_art; data	identifier	chromosome 21, trisomy 21 and chromosome arm 21q
+5	summary; evidence[2].limitations; evidence[0].method	identifier	chromosome 5 (engineered trisomy 5 and 12 in RPE1, tetrasomy 5 in HCT116, SRP115894); minimum junction reads summed over both arms for NMD calls (parameter, 01_nmd_calls.py)
+8	summary; evidence[2].limitations	identifier	chromosome 8 (engineered trisomy 8 in HCT116, SRP115894)
+12	summary; evidence[2].limitations	identifier	chromosome 12 (engineered trisomy 5 and 12 in RPE1, SRP115894)
+1	figures; evidence; terms	identifier	Figure 1; log2 fold change threshold of 1 for NMD-sensitive junctions (01_nmd_calls.py); reference slope of 1 in Fig. 1E; the 1 of 1/(1 - share) and of log2(reads / size factor + 1)
+2	figures; summary	identifier	Figure 2; two gene copies as the reference group
+3	summary; evidence; figures	parameter	t > 3 tail used to compare observed and null fits (03b_calibrate.py); three copies; three random-gene draws per junction (03_ccle_glm.py); 3 Mb neighbour distance (03c_neighbour.py)
+15	summary; evidence[1].body; figures[1].caption	parameter	neighbour about 15 Mb away (03c_neighbour.py)
+5%	summary; evidence[0].body	parameter	empirical false discovery rate of 5% for the responsive set (03b_calibrate.py)
+20	evidence[0].method; evidence[4].method; figures[0].caption	parameter	minimum reads at the junction's donor or acceptor per line (03_ccle_glm.py); minimum GTEx samples per tissue (07_gtex.py)
+50	evidence[2].method	parameter	minimum reads per karyotype arm for comparison junctions (04_t21.py)
+200	evidence[4].method	parameter	minimum pooled denominator reads per GTEx tissue (07_gtex.py)
+300	evidence[1].method	parameter	random genes drawn for the tumour null (06_tcga.py)
+1,000	evidence[3].method	parameter	seeded null draws in the blastocyst test (05_blastocyst.py)
+95	summary; evidence; figures	parameter	confidence level of intervals
+99	evidence[1].body	parameter	percentile of the random-gene null t distribution used as the tumour threshold (06_tcga.py)
+0.05	evidence[0].method; evidence[1].method	parameter	Benjamini-Hochberg q threshold and minimum share with NMD blocked (01_nmd_calls.py, 03c_neighbour.py)
+1.5	summary; evidence[2].body; terms.levels[].outcomes	parameter	relative dose of three copies against two; threshold for productive SON mRNA in the proposed experiment
+0.585	evidence[2].body	parameter	log2(1.5), the expected log2 dose of three copies against two
+0.3	terms.levels[].outcomes	parameter	minimum rise in share (logit) counted as a dose response in the proposed experiment
+0.1	terms.levels[].outcomes	parameter	maximum difference in share (logit) counted as no change in the proposed experiment
+10	summary; evidence[2].body; data	identifier	number of SRA studies in the trisomy 21 set (04_t21.py); equals the number of donor groups
+1.41	evidence[0].method; evidence[0].limitations	parameter	minimum fold change in share (|log2 fold change| >= 0.5) for a junction to enter the Benjamini-Hochberg family (01_nmd_calls.py)
+71	summary; evidence[3].body	[13]	blastocysts whose screening karyotype the study confirmed by variant calling in the RNA data (Licciardi et al. 2018)
+0.02	evidence[0].method	parameter	lower bound of the control share for NMD-insensitive control junctions (01_nmd_calls.py)
+0.6	evidence[0].method	parameter	upper bound of the control share for NMD-insensitive control junctions (01_nmd_calls.py)
+0.25	evidence[0].method	parameter	lower clip of the DepMap copy ratio (common.py ccle_design)
+4	evidence[0].method	parameter	upper clip of the DepMap copy ratio (common.py ccle_design)

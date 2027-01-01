@@ -1,0 +1,26 @@
+number	field	source	note
+21	title; significance; summary; evidence[0].body; evidence[1].body; against[3].body; terms.levels[0].outcomes; terms.levels[1].plan; terms.levels[2].plan; followups[1].a; prior_art	identifier	FGF21 gene/hormone name
+2	summary; figures[0].alt; figures[0].caption; evidence[0].body; evidence[1].body; evidence[2].body; evidence[3].body; against[2].body; terms.levels[0].plan; terms.levels[1].plan; followups[0].a; prior_art	identifier	log2, SREBP2, ACSS2, ME2, GAN-2, F2-4
+2	summary; followups[0].a	[3]	2% cholesterol in the GAN and AMLN diets
+1	summary; evidence[0].body; evidence[1].body; evidence[2].body; evidence[3].body; figures[0].caption; against[2].body; terms.levels[1].plan	identifier	SREBP1c, GAN-1, Figure 1, 1:1 orthologs, F0-1, ME1
+4	summary; evidence[0].body; evidence[2].body; evidence[3].body; data[1]	identifier	four GAN-diet datasets (GAN x4), F2-4 fibrosis stage, CCl4
+1.96	figures[0].caption; evidence[0].body; evidence[1].body	parameter	two-sided nominal significance threshold (|Z| > 1.96)
+2.0	figures[0].caption; evidence[2].body; evidence[2].method	parameter	ortholog inversion-box human Z cutoff (Human Z >= 2.0)
+-4.0	figures[0].caption; evidence[2].body; evidence[2].method	parameter	ortholog inversion-box mouse Z cutoff (Mouse Z <= -4.0)
+4.0	evidence[2].body	parameter	reverse ortholog box cutoff (Mouse Z >= 4.0)
+-2.0	evidence[2].body	parameter	reverse ortholog box cutoff (Human Z <= -2.0)
+0.5	evidence[0].method; evidence[1].method	parameter	minimum group mean log2 expression filter (>= 0.5)
+20	evidence[0].method; evidence[1].method	parameter	Welch Z-score cap (|Z| <= 20)
+5	evidence[2].method; evidence[3].body; data[1]	parameter	ortholog inclusion minimum (>=5 human cohorts); 5 vs 5 sample size in GSE110710
+6	evidence[2].method; evidence[3].method	parameter	ortholog inclusion minimum (>=6 mouse models); 6 SREBP2 target genes in score
+23	evidence[0].body; evidence[0].data; data[1]	identifier	23-week diet duration in GSE316023
+28	prior_art	[8]	n = 28 liver biopsies in Aaldijk et al. 2025
+0.1	terms.levels[1].plan	parameter	0.1% cholesterol comparator arm in proposed diet experiment
+0.2	terms.levels[1].plan	parameter	0.2% cholesterol comparator arm in proposed diet experiment
+0.05	terms.levels[1].plan	parameter	cholesterol-free control arm (0% to 0.05%)
+0	terms.levels[1].plan	parameter	0% cholesterol control arm in proposed diet experiment
+1.5	terms.levels[1].outcomes	parameter	1.5-fold target change benchmark in proposed diet experiment
+3	terms.levels[0].plan	parameter	minimum cohort/model count in proposed proteomic/diet meta-check
+12	evidence[0].data; terms.levels[1].plan	identifier	12-week timepoint in GSE301751 and GSE99010
+24	evidence[0].data; terms.levels[1].plan	identifier	24-week timepoint in GSE301751 and GSE99010
+38	prior_art	[4]	minimum weeks on GAN diet in Hansen et al. 2020 (38 or more weeks)

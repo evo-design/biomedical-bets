@@ -1,0 +1,252 @@
+{
+  "slug": "readthrough-undercount",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Neurology",
+  "modality": "Data quality",
+  "topics": [
+    "Single-nucleus RNA",
+    "Genome annotation",
+    "Parkinson's disease"
+  ],
+  "title": "Four public human striatal single-nucleus datasets may each undercount over 250 genes, including *ADORA2A*",
+  "short": "Genes lost to readthroughs",
+  "card": "Four public single-nucleus datasets from human striatum may each undercount over 250 genes, including the Parkinson's drug target *ADORA2A*. In two, raw reads carry them, and counting without readthrough genes restores them.",
+  "significance": "Four public maps of gene activity in single brain cells from the human striatum, where several Parkinson's drugs act, may each be missing more than 250 genes that the tissue expresses. Each lost gene lies inside a longer readthrough gene model that joins it to a neighboring gene on the same DNA strand, and the counting software discards any read that falls in two genes on the same strand. One of them is *ADORA2A*, the receptor blocked by the Parkinson's drug istradefylline, which appears in only 0.3% to 1.0% of the neurons that should carry it. Anyone reusing these datasets to rank drug targets, define cell types, or compare disease with health would find these genes absent. Re-counting the public raw reads without the readthrough models restores them.",
+  "summary": "We propose that four public single-nucleus RNA-sequencing datasets of the human striatum (GEO series GSE161045 [1], GSE293075 [2], and GSE152058 [3], as well as the nucleus accumbens data of Tran et al. [4]) may each undercount more than 250 genes, among them the Parkinson's drug target *ADORA2A*, because those genes lie inside readthrough annotations on the same strand. A readthrough gene is a separate annotated gene whose transcripts span two or more neighboring genes [5]. Single-nucleus data are often counted over whole gene spans, with pre-mRNA references, so that intronic reads are kept [8]. The standard pipeline discards a read that falls on two genes of the same strand [6]. Every read inside a nested gene then also falls inside the readthrough gene and is thrown away. Pool et al. described this mechanism, with mouse examples, and called for published datasets to be reanalyzed [7][8]. We found no report that checked whether the human striatal datasets still in use are affected.\n\nThe adenosine A2A receptor gene *ADORA2A* marks the indirect-pathway (D2) spiny neurons of the striatum and is the target of istradefylline, approved for Parkinson's disease [10]. In a striatal dataset counted on a reference without readthrough genes [9], 84.5% of D2-only spiny nuclei carried *ADORA2A* RNA, and 35% to 71% did in three other such datasets. In the four datasets above, 0.3% to 1.0% did, while the enkephalin gene *PENK* was found in most of the same nuclei (Fig. 1B). *ADORA2A* lies within *SPECC1L-ADORA2A* (Fig. 1A). Genome-wide, 310 of 345 genes whose span lies at least 99% within a same-strand feature of the GSE161045 reference were at least tenfold low in both GSE161045 and GSE293075, compared with 0 of 152 genes nested only on the opposite strand and 183 of 17,763 other genes. The share of low genes rose with the fraction of the gene covered, from 0.4% with no overlap to 89.9% at full nesting (Fig. 1D). GSE152058 and the Tran et al. data, built on an older 10x reference, showed the same pattern (Fig. 1C). Three recent datasets built on readthrough-free references had 0 to 2 low genes of 345. One dataset expected to be affected, GSE180928, was largely spared.\n\nThe raw reads, re-aligned from the sequence archive, carry the missing genes (Fig. 2). In four runs from GSE161045 and GSE293075, 99% to 100% of the nested genes that are low in the matrices were at least tenfold more abundant in raw reads, compared with 0.7% to 5.4% of the opposite-strand controls (Fig. 2A, B). Counting one run against GENCODE v27 with its readthrough genes reproduced the deposited matrix (Spearman ρ 0.979). Removing them restored 290 of 296 nested genes, and *ADORA2A* rose from 0 to 249 molecules (Fig. 2D). The 10x references 1.2.0 and 3.0.0 contain *SPECC1L-ADORA2A* and most of the covering genes, and the 2020-A reference contains none (Fig. 2C). These references were widely used, and the counting rule is the pipeline's default, so the loss appears to be a side effect of standard choices rather than an error in any one study. If the claim holds, any reanalysis of these four datasets that treats a zero as absence will drop several hundred genes, including receptors. Re-counting the public reads with a readthrough-free reference would recover them.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a schematic of the SPECC1L-ADORA2A readthrough gene covering ADORA2A on the same strand; bars showing ADORA2A RNA in 0.3% to 1.0% of D2-only spiny nuclei in four datasets and in 35% to 84.5% in four others; grouped bars showing that same-strand nested genes, but not opposite-strand nested or other genes, are tenfold low in four of eight datasets; and a line rising from near zero to 90% as more of a gene's span is covered on the same strand.",
+      "caption": "Genes nested in same-strand readthrough annotations are nearly absent from four public striatal datasets. (A) *ADORA2A* lies inside the readthrough gene *SPECC1L-ADORA2A* on the same strand; with whole-span counting, a read in *ADORA2A* overlaps both genes and is not counted. Not to scale. (B) Fraction of D2-only spiny nuclei (at least 300 genes, a spiny and a GABAergic marker, *DRD2* but no *DRD1*) with at least one *ADORA2A* count (bars) or *PENK* count (circles). Magenta, datasets whose references contain readthrough genes; blue, readthrough-free references. (C) Fraction of genes at least tenfold lower than in GSE225158 (pseudobulk CPM), by class: same-strand nested (at least 99% of the span inside a same-strand feature absent from GSE225158), opposite-strand nested, and not nested. Datasets left of the dashed line were expected to be affected from their stated reference. (D) Fraction of genes low in both GSE161045 and GSE293075 by the share of the gene span covered by such a feature on the same strand (genes nested only on the opposite strand excluded).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Six-panel figure: strip plots in which nested genes are about a hundredfold more abundant in raw reads than in the deposited matrix in four runs while opposite-strand controls sit near one; bars of ADORA2A molecules in raw reads and in the matrix for the four runs; bars showing that two old 10x references contain most covering genes and the 2020-A reference none; two scatter plots in which nested genes rise far above the diagonal when readthrough transcripts are removed from the annotation; and bars comparing recovery under whole-span and exon-only counting.",
+      "caption": "Raw reads recover the missing genes, and removing readthrough transcripts from the annotation restores them. (A) Ratio of raw to deposited molecules per gene (log10; both normalized to the opposite-strand class) in four runs (first 30 million read pairs each), for nested genes low in both matrices (magenta) and opposite-strand controls (blue), among genes with at least 5 raw molecules; bars, medians; dashed line, tenfold. (B) *ADORA2A* molecules (unique molecular identifiers, UMIs) in raw reads and in the deposited matrix of the same sample: C, GSE161045 control; P, GSE161045 Parkinson's; Pu, GSE293075 putamen; Ca, GSE293075 caudate. (C) Share of the 275 covering genes, matched by GENCODE v32 gene identifier, present in the feature lists of 10x reference builds and of GENCODE v27 (the GSE161045 feature list) and v32; squares mark builds that contain *SPECC1L-ADORA2A*. (D, E) Molecules per gene (log10 of count plus one) counted with featureCounts over whole transcript spans, with every GENCODE transcript (x) or without readthrough transcripts (y), for one run of each dataset; magenta, nested genes low in both matrices; blue, opposite-strand controls; gray, other genes. (F) Share of nested low genes restored at least tenfold by removing readthrough transcripts, with whole-span (span) or exon-only (exon) counting; the exon-only comparison is descriptive.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "*ADORA2A* is nearly absent from D2 spiny nuclei in four public striatal datasets and present in most of them in four others.",
+      "body": "In D2-only spiny nuclei, *ADORA2A* was detected in 1.0% of 3,918 nuclei in GSE161045 [1], 0.26% of 13,722 in GSE293075 [2], 0.88% of 10,210 in GSE152058 [3], and 0.61% of 5,224 in the Tran et al. nucleus accumbens data [4]. *PENK*, which marks the same neurons, was detected in 70.6% to 85.4% of them. In GSE225158 [9], counted on a 2020-A reference, 84.5% of 6,382 such nuclei carried *ADORA2A*, and in three recent datasets built on readthrough-free references, 35% to 71% did (Fig. 1B). The authors' own labels give the same result. In GSE225158, 4,586 of 5,177 D2-matrix nuclei carry *ADORA2A*, compared with 101 of 10,662 nuclei labeled D2 spiny neurons in GSE152058 and 33 of 4,919 indirect-pathway spiny neurons in the Tran et al. data. *ADORA2A* lies entirely inside the readthrough gene *SPECC1L-ADORA2A*, which is a feature in the references of the four affected datasets and absent from the others.",
+      "limitations": "The comparison datasets come from other donors and laboratories. Detection of a single molecule depends on sequencing depth, which differs between datasets, but depth cannot explain a hundredfold gap with *PENK* detected in the same nuclei.",
+      "data": "GEO GSE161045, GSE293075, GSE152058, GSE225158, GSE307587, GSE327450, GSE344678; CZ CELLxGENE Discover (Tran et al. 2021 nucleus accumbens)",
+      "method": "D2-only spiny nuclei had at least 300 detected genes, at least one count of *PPP1R1B*, *PDE10A*, or *RGS9* and of *GAD1*, *GAD2*, or *SLC32A1*, at least one *DRD2* count, and no *DRD1* count. Detection is at least one count. Author labels are those deposited with each dataset."
+    },
+    {
+      "heading": "Genes nested in same-strand readthrough features are tenfold low genome-wide, and genes nested on the opposite strand are not.",
+      "body": "We took every GENCODE v32 gene measured in GSE161045, GSE293075, and GSE225158 with at least 1 CPM in GSE225158, and classified it by its overlap with features that are in the GSE161045 reference but not in GSE225158. Of 345 genes with at least 99% of their span inside such a feature on the same strand, 313 were at least tenfold low in GSE161045, 337 in GSE293075, and 310 in both. Of 152 genes nested only on the opposite strand, none was low in both, and of 17,763 other genes, 183 were (Fig. 1C). The share of low genes was 0.4% for genes with no same-strand overlap and 0.2% for those less than a quarter covered, then rose with the covered fraction to 89.9% of fully nested genes (Fig. 1D). Among the lost genes are *MTAP*, with 175 and 0 molecules in the two datasets against 103,863 in GSE225158, and *SSTR2*, with 0 and 0 against 14,600.",
+      "limitations": "GSE225158 serves only as a comparison and differs from the other datasets in donors, depth, and processing. Nesting is neither necessary nor sufficient: 35 nested genes are not low, and most of the 183 other low genes are partly covered by readthrough genes.",
+      "data": "GEO GSE161045 (GENCODE v27 features), GSE293075, GSE225158; UCSC wgEncodeGencodeCompV32 gene spans",
+      "method": "Pseudobulk CPM over all nuclei, normalized over the genes measured in all three matrices. A gene is low when (CPM + 0.01) / (CPM in GSE225158 + 0.01) is below 0.1. Covering features are annotation features present in the GSE161045 feature list and absent by name from GSE225158; overlap is the fraction of the gene span covered on each strand. *ADORA2A*, *SPECC1L*, and *ADORA2A-AS1* were left out of the genome-wide classes."
+    },
+    {
+      "heading": "Raw reads from four runs carry the genes that the deposited matrices lack.",
+      "body": "We re-aligned the first 30 million read pairs of two runs from each dataset (GSE161045 control 1 and Parkinson's 1; GSE293075 putamen and caudate replicate 1) and counted unique molecules per gene among each sample's deposited barcodes. The GSE293075 runs matched their deposited samples by barcode overlap (1.000 against 0.024 for the next sample). Of the evaluable nested genes low in both matrices, 303 of 306, 294 of 297, 304 of 304, and 304 of 304 were at least tenfold more abundant in raw reads than in the matrix, with median ratios of 97 to 703. Of the opposite-strand controls, 8 of 147, 6 of 124, 1 of 148, and 1 of 141 were, with medians of 0.93 to 0.97 (Fig. 2A). *ADORA2A* had 249, 170, 561, and 484 molecules in raw reads, compared with 3, 6, 0, and 10 in the matrix (Fig. 2B). Most of the 183 non-nested low genes were also recovered (at least nine in ten of those evaluable in each run), so they too appear to be counting losses.",
+      "limitations": "Each run was read only to its first 30 million pairs, a fraction of its full length. GSE293075 also has fewer *GAPDH* and *ACTB* molecules in the matrix than in raw reads under any annotation, consistent with the ambient-RNA removal stated in its records; this second loss is independent of nesting and leaves the controls unchanged.",
+      "data": "SRA SRR13005783, SRR13005791 (GSE161045), SRR32883897, SRR32883911 (GSE293075); UCSC hg38 primary assembly; GENCODE v32",
+      "method": "Reads were aligned with minimap2 [11] in short-read mode; primary alignments with mapping quality at least 30 were kept. A molecule is a unique pair of cell barcode and UMI on the sense strand overlapping the gene span. The ratio divides raw by deposited molecules, each plus 1 and normalized to its total over the opposite-strand class; genes with at least 5 raw molecules were evaluable."
+    },
+    {
+      "heading": "Counting the same reads with readthrough genes reproduces the loss, and counting without them removes it.",
+      "body": "We counted the GSE161045 control run with featureCounts [12] over whole transcript spans, under its default rule that a read on two genes is not counted. With GENCODE v27, the annotation of the deposited feature list, the counts matched the deposited matrix (Spearman ρ 0.979 over 23,907 genes with at least 10 molecules), and the nested genes stayed at the matrix level. Without transcripts tagged as readthrough, 290 of 296 evaluable nested genes rose at least tenfold (median 143-fold), opposite-strand controls did not change (median ratio 1.00), and *ADORA2A* went from 0 to 249 molecules (Fig. 2D). The GSE293075 putamen run against GENCODE v32 gave ρ 0.976, 294 of 299 genes restored, and *ADORA2A* from 0 to 561 (Fig. 2E). With exon-only counting, *ADORA2A* was still lost (1 against 213 molecules), because it shares exons with the readthrough gene, but only 57 of 280 nested genes were restored (Fig. 2F). The full loss therefore requires both readthrough genes in the reference and whole-span counting.",
+      "limitations": "Two runs were re-counted. featureCounts stands in for the original pipelines, whose exact settings are not all public, although its counts with the readthrough annotation reproduce the deposited matrices.",
+      "data": "GENCODE v27 and v32 gene annotations (all transcripts); the same alignments as above",
+      "method": "Annotation A kept every transcript; annotation B dropped transcripts tagged readthrough_transcript and genes left without transcripts. Span mode used one interval per transcript; exon mode used exons. featureCounts 2.0.3 was run strand-specific; molecules were counted per gene among deposited barcodes. A nested gene was evaluable with at least 5 molecules under annotation B, and fold changes are (B + 1)/(A + 1)."
+    },
+    {
+      "heading": "The reference build predicts which public striatal datasets lose the genes.",
+      "body": "The feature lists of the 10x GRCh38 references 1.2.0 and 3.0.0 contain *SPECC1L-ADORA2A* and 208 and 228 of the 275 covering genes, and two datasets processed with the 2020-A reference contain none (Fig. 2C). GSE152058 [3] was counted with Cell Ranger and a 3.0.0 pre-mRNA reference, and 275 of 338 nested genes were low, compared with 5 of 146 opposite-strand controls. The Tran et al. data [4], counted on a reconfigured 3.0.0 annotation that includes intronic reads, gave 257 of 308, compared with 2 of 102. Three datasets built on readthrough-free references (GSE307587, GSE327450, GSE344678) had 2, 0, and 0 of 345 nested genes low. One dataset did not fit the prediction. GSE180928 [13], aligned to the 1.2.0 reference and counted with DropEst, had only 31 of 225 nested genes low (7 of 89 controls), and its gene-filtered matrix lacks *ADORA2A*.",
+      "limitations": "The GSE152058 and Tran et al. results rest on the deposited matrices alone, without raw reads. The GSE180928 miss may reflect exon-based counting, which spares most nested genes (Fig. 2F), but this explanation is exploratory and was not tested.",
+      "data": "10x Genomics example datasets pbmc4k (1.2.0), pbmc_1k_v3 (3.0.0), and two 2020-A examples; GEO GSE152058, GSE180928, GSE307587 (2 libraries), GSE327450 (3), GSE344678 (3); CZ CELLxGENE Discover",
+      "method": "Covering genes are the features that cover the same-strand nested genes, mapped to GENCODE v32 gene identifiers. A dataset shows the loss when at least half of the nested genes present in it are tenfold low against GSE225158 and at most a tenth of the opposite-strand controls are, with each dataset and GSE225158 normalized over the same genes. GSE180928 contributed only its caudate and accumbens nuclei, and raw 10x libraries kept barcodes with at least 1,000 molecules."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The mechanism is already known, and no published conclusion is known to rest on the missing genes.",
+      "body": "Pool et al. described this loss, proposed removing readthrough transcripts from references, and called for published datasets to be reanalyzed [7][8], and the 10x 2020-A references already omit readthrough genes. The main texts of the papers behind GSE161045 and GSE293075 name none of the 310 lost genes or *ADORA2A* and do not mention readthrough annotations. The harm would therefore come from reuse of these matrices, which is plausible but unmeasured. Users who check feature lists or combine the matrices with newer references could notice the loss. This point limits how much the finding matters but does not affect its accuracy."
+    },
+    {
+      "heading": "The reference build did not predict every dataset, and one expected to be affected was largely spared.",
+      "body": "GSE180928, processed with the 1.2.0 reference, had only 31 of 225 nested genes low. Exon-based counting may explain this, since it spares most nested genes, but that explanation is exploratory and was not tested. For GSE152058 and the Tran et al. data, the diagnosis rests on deposited matrices alone, without raw reads or re-counting. The loss in those two datasets is likely, given the matching pattern and opposite-strand controls, but less certain than in the two datasets whose reads were re-aligned."
+    },
+    {
+      "heading": "Raw-read recovery was shown in four partial runs and re-counted with a stand-in for the original pipelines.",
+      "body": "Each of the four runs was read only to its first 30 million pairs. Two were re-counted with and without readthrough genes using featureCounts, whose rule matches the default but whose other settings may differ from the original pipelines. The re-counts reproduced the deposited matrices closely (ρ 0.979 and 0.976), which suggests that the stand-in is faithful. Other runs could still differ, and GSE293075 also loses molecules through ambient-RNA removal, a second loss that is independent of nesting."
+    },
+    {
+      "heading": "The count of more than 250 genes per dataset depends on one comparison dataset and a tenfold threshold.",
+      "body": "GSE225158 differs from the affected datasets in donors, depth, and processing, so a gene called low against it may partly reflect biology or depth. Thirty-five nested genes are not low, and 183 non-nested genes are, mostly ones partly covered by readthrough genes, so nesting neither guarantees nor fully explains a loss. Removing readthrough models would also credit nested genes with any reads from genuine readthrough transcripts. The exact number of lost genes is an estimate, while the *ADORA2A* loss, with *PENK* present in the same nuclei, is the clearest case."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Re-count every run without readthrough genes",
+        "plan": "Re-count every run of GSE161045 and GSE293075, and the raw reads behind GSE152058 and the Tran et al. data, with a readthrough-free annotation (GENCODE with readthrough transcripts removed, or the 10x 2020-A build), keeping each study's deposited barcodes, and compare the new matrices with the deposited ones gene by gene.",
+        "outcomes": "At least 80% of nested genes rising tenfold or more in every sample, controls on the opposite strand changing less than 1.5-fold, and *ADORA2A* in at least half of D2-only spiny nuclei would confirm that the annotation causes the loss. Fewer than half rising, or *ADORA2A* below 5% of those nuclei, would point to a loss the annotation does not explain."
+      },
+      {
+        "title": "Screen and re-count public brain datasets",
+        "plan": "Screen public human brain single-nucleus datasets for the same signature (low counts of same-strand nested genes with opposite-strand controls intact), and record each dataset's reference build and counting rule. Re-count the affected datasets with readthrough-free references, deposit corrected matrices with the original barcodes, and list the receptor and drug-target genes each recovers.",
+        "outcomes": "Loss that follows reference build across many datasets would show a field-wide artifact, and corrected matrices and a flag in the archives would be the remedy. Loss confined to the four datasets studied here would make it a local problem, and loss in datasets built on readthrough-free references would point to a second cause worth tracing."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which genes are affected, and do any matter for drugs?",
+      "a": "Besides *ADORA2A*, which was analyzed on its own, the 310 genes lost from both GSE161045 and GSE293075 include *MTAP* and *SSTR2*, the somatostatin receptor targeted by approved somatostatin analogs. The list is in the analysis folder. Gene-level screens of these datasets, such as searches for receptors enriched in one spiny-neuron type, would rank these genes at the bottom or not at all."
+    },
+    {
+      "q": "Have published conclusions relied on the missing genes?",
+      "a": "The main texts of the papers behind GSE161045 and GSE293075 name none of the 310 lost genes or *ADORA2A* and do not mention readthrough annotations, and we know of no published conclusion that rests on them. The risk lies in reuse. The matrices are convenient inputs for marker discovery, disease comparisons, and cross-study integration, and a zero in these datasets looks like absence. Integrating them with datasets counted on newer references would also make these genes appear to differ between studies."
+    },
+    {
+      "q": "Are other human brain datasets affected?",
+      "a": "Any single-nucleus dataset counted over whole gene spans with a 10x reference older than 2020-A, or with an unfiltered GENCODE annotation, may carry the same loss; Pool et al. made this point for references in general [7][8]. Whether a matrix is affected can be checked from its feature list alone, by looking for readthrough genes such as *SPECC1L-ADORA2A*, and confirmed with the opposite-strand control used here."
+    }
+  ],
+  "prior_art": "The mechanism is known. Pool et al. showed in a preprint, using mouse examples and human blood-cell data, that a readthrough transcript incorporating the exons of a downstream gene effectively eliminates that gene's reads and that, with pre-mRNA references, a single large gene can eliminate the reads of dozens of same-strand genes nested inside it. They proposed removing readthrough transcripts from references and called for published datasets to be reanalyzed [7][8]. Read loss for nested genes was described earlier for bulk RNA sequencing [14], the rule by which the standard single-cell pipeline discards reads on overlapping same-strand genes has been described [6], and the 10x 2020-A references omit readthrough transcripts. We add the diagnosis of four public human striatal datasets, the list of more than 250 affected genes in each, the loss of the drug target *ADORA2A*, and a direct demonstration from raw reads and re-counting that readthrough annotations cause it.",
+  "data": [
+    {
+      "name": "GEO single-nucleus matrices of human striatum",
+      "detail": "GSE161045 (12 putamen samples), GSE293075 (human caudate and putamen), GSE225158 (22 caudate and putamen samples from 12 donors), GSE152058, GSE180928, GSE307587 (2 libraries), GSE327450 (3 libraries), and GSE344678 (3 libraries); files as deposited, accessed December 25, 2026.",
+      "links": [
+        {
+          "label": "GSE161045",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161045"
+        },
+        {
+          "label": "GSE293075",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE293075"
+        },
+        {
+          "label": "GSE225158",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225158"
+        },
+        {
+          "label": "GSE152058",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152058"
+        }
+      ]
+    },
+    {
+      "name": "Tran et al. 2021 nucleus accumbens (CZ CELLxGENE Discover)",
+      "detail": "Raw counts and author cell types of 20,571 nuclei.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "Sequence Read Archive",
+      "detail": "First 30 million read pairs of SRR13005783 and SRR13005791 (GSE161045) and SRR32883897 and SRR32883911 (GSE293075).",
+      "links": [
+        {
+          "label": "SRA",
+          "url": "https://www.ncbi.nlm.nih.gov/sra"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v27 and v32; UCSC hg38",
+      "detail": "Gene annotations with all transcripts, for counting and gene spans; primary hg38 chromosomes for alignment.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/"
+        }
+      ]
+    },
+    {
+      "name": "10x Genomics example datasets",
+      "detail": "Feature lists of the GRCh38 reference builds 1.2.0 (pbmc4k), 3.0.0 (pbmc_1k_v3), and 2020-A (two examples).",
+      "links": [
+        {
+          "label": "10xgenomics.com/datasets",
+          "url": "https://www.10xgenomics.com/datasets"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Xu et al. 2023, Nature Aging. “Human striatal glia differentially contribute to AD- and PD-specific neurodegeneration.”",
+      "url": "https://doi.org/10.1038/s43587-023-00363-8"
+    },
+    {
+      "n": 2,
+      "text": "Buyukkahraman et al. 2026, Nature Communications. “Comparative analysis of the cellular landscape in mammalian striatum.”",
+      "url": "https://doi.org/10.1038/s41467-026-73305-8"
+    },
+    {
+      "n": 3,
+      "text": "Lee et al. 2020, Neuron. “Cell type-specific transcriptomics reveals that mutant huntingtin leads to mitochondrial RNA release and neuronal innate immune activation.”",
+      "url": "https://doi.org/10.1016/j.neuron.2020.06.021"
+    },
+    {
+      "n": 4,
+      "text": "Tran et al. 2021, Neuron. “Single-nucleus transcriptome analysis reveals cell-type-specific molecular signatures across reward circuitry in the human brain.”",
+      "url": "https://doi.org/10.1016/j.neuron.2021.09.001"
+    },
+    {
+      "n": 5,
+      "text": "GENCODE. “GENCODE tags”: definitions of the readthrough_transcript and readthrough_gene tags. Accessed December 28, 2026.",
+      "url": "https://www.gencodegenes.org/pages/tags.html"
+    },
+    {
+      "n": 6,
+      "text": "Rahman et al. 2025, Scientific Reports. “Singletrome enhances detection of long noncoding RNAs in single cell transcriptomes.”",
+      "url": "https://doi.org/10.1038/s41598-025-13528-9"
+    },
+    {
+      "n": 7,
+      "text": "Pool et al. 2022, bioRxiv. “Enhanced recovery of single-cell RNA-sequencing reads for missing gene expression data.”",
+      "url": "https://doi.org/10.1101/2022.04.26.489449"
+    },
+    {
+      "n": 8,
+      "text": "Pool et al. 2023, Nature Methods. “Recovery of missing single-cell RNA-sequencing data with optimized transcriptomic references.”",
+      "url": "https://doi.org/10.1038/s41592-023-02003-w"
+    },
+    {
+      "n": 9,
+      "text": "Phan et al. 2024, Nature Communications. “Single nuclei transcriptomics in human and non-human primate striatum in opioid use disorder.”",
+      "url": "https://doi.org/10.1038/s41467-024-45165-7"
+    },
+    {
+      "n": 10,
+      "text": "Chen and Cunha 2020, Purinergic Signalling. “The belated US FDA approval of the adenosine A2A receptor antagonist istradefylline for treatment of Parkinson’s disease.”",
+      "url": "https://doi.org/10.1007/s11302-020-09694-2"
+    },
+    {
+      "n": 11,
+      "text": "Li 2018, Bioinformatics. “Minimap2: pairwise alignment for nucleotide sequences.”",
+      "url": "https://doi.org/10.1093/bioinformatics/bty191"
+    },
+    {
+      "n": 12,
+      "text": "Liao et al. 2014, Bioinformatics. “featureCounts: an efficient general purpose program for assigning sequence reads to genomic features.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btt656"
+    },
+    {
+      "n": 13,
+      "text": "Lim et al. 2022, Nature Communications. “Huntington disease oligodendrocyte maturation deficits revealed by single-nucleus RNAseq are rescued by thiamine-biotin supplementation.”",
+      "url": "https://doi.org/10.1038/s41467-022-35388-x"
+    },
+    {
+      "n": 14,
+      "text": "Deschamps-Francoeur et al. 2019, Bioinformatics. “CoCo: RNA-seq read assignment correction for nested genes and multimapped reads.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btz433"
+    }
+  ],
+  "sketch": "sketches/readthrough-undercount.svg"
+}

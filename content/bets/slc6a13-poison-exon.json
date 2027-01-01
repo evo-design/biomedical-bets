@@ -1,0 +1,142 @@
+{
+  "slug": "slc6a13-poison-exon",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Metabolism",
+  "modality": "Gene function",
+  "topics": ["Poison exons", "Transporters", "Human genetics"],
+
+  "title": "A frameshifting *SLC6A13* poison exon, favored by the haplotype raising butyrobetaine, may cut productive GAT2",
+  "short": "SLC6A13 poison exon",
+  "card": "Across GTEx tissues, including kidney, and two brain cohorts, the allele raising blood butyrobetaine favors an *SLC6A13* exon that triggers message decay. Less GAT2 may slow kidney clearance of this carnitine precursor.",
+
+  "significance": "A common variant that raises blood butyrobetaine, the last precursor of carnitine, may act by making the transporter gene *SLC6A13* splice in a small exon that carries an early stop signal, so that cells destroy the message before it can make the GAT2 protein. GAT2 carries butyrobetaine and, in mice, is located on the blood side of kidney tubule and liver cells. The same haplotype was already known to lower *SLC6A13* RNA in human kidney, with no mechanism proposed. The finding would explain, down to a single exon, how a common variant controls the amount of a transporter that takes up a carnitine precursor from blood. That exon could also be blocked with splice-switching oligonucleotides to test the link directly in kidney cells.",
+
+  "summary": "We propose that the common *SLC6A13* haplotype tagged by rs10774021-T, which raises plasma gamma-butyrobetaine (GBB), 1-methylimidazoleacetate (MIAA), and 3-aminoisobutyrate (BAIBA), favors inclusion of a 173-nucleotide poison exon that brings an early stop codon into *SLC6A13* and shifts its reading frame, so that fewer transcripts make the transporter GAT2. Much of the surrounding biology is published. Variants in *SLC6A13* were associated with serum deoxycarnitine, another name for GBB, in a genome-wide study of African Americans [1]. Rat Gat2 transports GBB [2], a patent proposes SLC6A13 as a GBB importer of liver, kidney, and brain [3], two studies suggested BAIBA as a substrate [4][5], and rare damaging *SLC6A13* variants are associated with MIAA [6]. In mice, GAT2 is found in the basolateral membrane of proximal tubules and in periportal hepatocytes [7]. A kidney study found that the allele marking this haplotype lowers *SLC6A13* RNA in the tubulo-interstitium [8]. No study had shown how the haplotype reduces working transporter.\n\nIn chronic kidney disease patients (GCKD) [9], rs10774021-T raised plasma GBB (z = 13.86) and lowered urine GBB (z = −6.15), the pattern expected if less GBB is taken up from blood into tubule cells for secretion. It raised plasma MIAA (z = 14.79), and in the Canadian Longitudinal Study on Aging (CLSA) [10] it raised plasma GBB, MIAA, and BAIBA (z = 24.75, 23.78, and 14.40) (Fig. 1B). The exon, at chr12:238,171–238,343, lies in the intron between exons 4 and 5 of the MANE Select transcript, the reference transcript that encodes GAT2, and is annotated only in a nonsense-mediated decay transcript. Its inclusion adds a stop codon within the exon, after 188 codons and 1,292 nucleotides before the last exon junction, which marks the message for decay [11] (Fig. 1A). Because its length is not a multiple of three, it also shifts the reading frame of the exons downstream.\n\nPublic colocalization results [12] test whether two genetic signals share a causal variant, here a metabolite signal and a genetic effect on tissue RNA (a quantitative trait locus, or QTL) [13]. In an exploratory analysis of these results, the allele that raises the metabolites raises the read count of this exon in 176 of 182 signed GTEx colocalizations, 15 of 16 in kidney cortex, and all 19 in two brain cohorts outside GTEx (ROSMAP and BrainSeq). Because read counts also rise with expression of the whole gene, splice junctions measure inclusion more directly. The allele raises use of the junctions that join the exon to its neighbors in 175 of 187 signed colocalizations and lowers use of the junction that skips it in 39 of 41, although none of these come from kidney or liver. It also raises the decay transcript (20 of 21 in GTEx) and lowers the MANE transcript (26 of 27), although GTEx gene-level counts rise (22 of 23) (Fig. 1C). The poison exon is therefore a candidate cause of the published fall in kidney *SLC6A13* RNA. It has not been shown to be the cause. The exon's share of kidney transcripts, GAT2 protein, and the exon's contribution to the metabolite effect are unmeasured. The exon read-count QTLs measure a 139-nucleotide part of the exon that a retained-intron transcript also covers. The haplotype also carries strong blood expression QTLs (eQTLs) for *CCDC77* and *KDM5A* (Fig. 1D). Long-read RNA from genotyped kidneys, together with minigenes carrying each haplotype, would be the most direct test.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a diagram of SLC6A13 exons 4 and 5 with a 173-nucleotide exon between them whose inclusion truncates the protein from 602 to 188 amino acids; bars of rs10774021-T effects on butyrobetaine, methylimidazoleacetate, and BAIBA in plasma and urine; stacked bars showing that colocalizations of metabolite signals with the exon, decay transcript, and inclusion junctions are almost all in the same direction while the MANE transcript and skipping junction are opposite; and blood eQTL effects of rs10774021-T on CCDC77, KDM5A, and other genes.",
+      "caption": "The butyrobetaine-raising *SLC6A13* haplotype favors a frameshifting exon over the productive transcript. (A) The 173-nucleotide exon between MANE Select exons 4 and 5; productive splicing joins exons 4 and 5 and makes the 602-amino-acid GAT2, whereas inclusion adds a stop codon within the exon, after 188 codons, and shifts the frame of the exons downstream, marking the message for decay. (B) Effects of rs10774021-T on gamma-butyrobetaine (GBB), 1-methylimidazoleacetate (MIAA), and 3-aminoisobutyrate (BAIBA) in plasma and urine of GCKD and plasma of CLSA (z, beta over SE); dark bars, plasma; light bars, urine. (C) Exploratory analysis of colocalizations (posterior probability of a shared signal at least 0.8) between these metabolite signals and *SLC6A13* QTLs for the exon's read count (measured on its 139-nucleotide bin chr12:238,171–238,309), the nonsense-mediated decay (NMD) transcript, the MANE transcript, the whole gene, and the splice junctions that include or skip the exon, by QTL source; magenta, the metabolite-raising allele also raises the feature; blue, it lowers it; gray, no sign reported; n, colocalizations. (D) Blood cis-eQTLs of rs10774021-T in eQTLGen [15] at FDR < 0.05; gray-blue, *SLC6A12*, which encodes the betaine and GABA transporter BGT1; green, other genes; *SLC6A13* itself has none.",
+      "after": 2
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "The haplotype raises plasma butyrobetaine, methylimidazoleacetate, and BAIBA in two cohorts and lowers urine butyrobetaine.",
+      "body": "In GCKD [9], rs10774021-T (frequency 0.64) raised plasma GBB with z = 13.86 (P = 1.2 × 10⁻⁴³) and plasma MIAA with z = 14.79 (P = 1.7 × 10⁻⁴⁹), lowered urine GBB with z = −6.15 (P = 7.9 × 10⁻¹⁰), and left urine MIAA nearly unchanged (z = 1.78, P = 0.075). In CLSA [10], the same allele raised plasma GBB (z = 24.75, P = 3.3 × 10⁻¹³⁵), MIAA (z = 23.78), and BAIBA (z = 14.40). A rise in plasma with a fall in urine is the pattern expected when a basolateral uptake transporter that feeds tubular secretion loses activity. In mice, GAT2 is found in the basolateral membrane of proximal tubules [7].",
+      "limitations": "These associations were published, and GBB, BAIBA, and MIAA were all proposed as GAT2-related metabolites before [1][4][5][6]. They establish the haplotype's metabolic effect but say nothing about its mechanism.",
+      "data": "GWAS Catalog harmonized summary statistics: GCKD plasma and urine (GCST90265007, GCST90265008, GCST90264223, GCST90264224) and CLSA plasma (GCST90199813, GCST90199717, GCST90200310)",
+      "method": "The row for chr12:240,132 (GRCh38) was read from each harmonized file by remote tabix; effects were aligned to the T allele, and z is beta over SE."
+    },
+    {
+      "heading": "The 173-nucleotide exon brings an early stop codon into *SLC6A13* and shifts its reading frame, which marks the message for decay.",
+      "body": "The exon spans chr12:238,171–238,343 in the intron between MANE Select exons 4 and 5 (of 15) and is flanked by canonical AG and GT splice sites. Inserted into the 1,806-nucleotide coding sequence, it leaves the first 159 amino acids unchanged, adds 29 codons, and then reaches a stop codon within the exon. The message would therefore encode 188 amino acids in place of the 602-amino-acid GAT2. Its length is not a multiple of three, so it would also shift the reading frame of every exon downstream. The stop lies 1,292 nucleotides upstream of the last exon junction, far beyond the roughly 50 to 55 nucleotides that mark a message for nonsense-mediated decay [11]. Among Ensembl transcripts, the exon is annotated only in ENST00000542272, a decay transcript. The first exon of the retained-intron transcript ENST00000534887 starts inside it and covers its last 139 nucleotides.",
+      "limitations": "This is a sequence argument. Whether the included transcript is degraded in kidney, and what fraction of *SLC6A13* messages carry the exon, have not been measured.",
+      "data": "Ensembl REST (release 116): GRCh38 sequence of chr12:220,000–265,000 and the SLC6A13 transcript set; MANE Select v1.5 features of ENST00000343164",
+      "method": "The exon boundaries are those of ENST00000542272, and its splice-site dinucleotides were read from the genome sequence. The exon was inserted between MANE exons 242,614–242,754 and 237,926–238,010 on the minus strand, the coding sequence was translated, and the first stop was located relative to the last exon-exon junction of the exon-included transcript."
+    },
+    {
+      "heading": "Exon read-count QTLs colocalize with the metabolite signals in the same direction across GTEx, kidney cortex, and two independent brain cohorts, and splice-junction QTLs point to more inclusion.",
+      "body": "Open Targets Platform 26.12 [12] tests colocalization between GWAS signals and molecular QTLs from many studies [13]. In it, 19 GWAS trait labels for GBB, MIAA, or BAIBA in plasma, urine, or spinal fluid (one of them BAIBA summed with 3-hydroxybutyrate), from 28 studies, colocalized with QTLs for the read count of this exon. In GTEx, the metabolite-raising allele also raised the exon's read count in 176 of 182 colocalizations with a reported sign, including 15 of 16 in kidney cortex, where GBB colocalized with a posterior probability of 0.9993. In ROSMAP and BrainSeq, two brain studies outside GTEx, the direction agreed in all 19 signed colocalizations. Of the 6 discordant GTEx rows, 2 involve urine GBB, which the allele lowers, so a reversed sign is expected; the other 4 come from a single deoxycarnitine study. Urine BAIBA, unlike urine GBB, carries the plasma sign in all 15 of its GTEx rows. These QTLs measure the exon's last 139 nucleotides (chr12:238,171–238,309), one bin of a flattened exon model. The remaining 34 nucleotides form a separate bin, which colocalized in 10 GTEx rows, all from hypothalamus and all in the same direction. Read counts of an exon also rise when the whole gene is more expressed, as GTEx gene-level colocalizations show, so splicing QTLs measure inclusion more directly. The two junctions that join the exon to exons 4 and 5 colocalized in 196 rows from GTEx, ROSMAP, and BrainSeq, and the allele raised their use in 175 of the 187 with a sign. The junction that joins exons 4 and 5 directly, skipping the exon, colocalized in 47 rows, and the allele lowered its use in 39 of the 41 with a sign. As with the read counts, the exceptions involve urine GBB or the same deoxycarnitine study. These junction rows come from 13 tissues, none of them kidney or liver.",
+      "limitations": "This analysis and the transcript analysis below are exploratory. The measured bin is also covered by the first exon of the retained-intron transcript, which uses none of the junctions above, so part of the read-count signal could reflect that transcript. The intronic bin covered only by it colocalized in 10 GTEx rows (amygdala), also in the same direction. Many colocalizations share the same GWAS signal and the same tissue samples, so the counts overstate independent evidence. Within GTEx, 117 of the 182 signed rows come from 9 brain regions and none from liver, and the replication outside GTEx is also in brain, whereas GAT2 is thought to act mainly in kidney and liver [7].",
+      "data": "Open Targets Platform 26.12 colocalization, credible-set, and study tables (QTLs from GTEx v10, ROSMAP, and BrainSeq)",
+      "method": "Colocalizations with posterior probability of a shared variant (h4) of at least 0.8 were kept where one side was a GWAS of deoxycarnitine or butyrobetaine, methylimidazoleacetate, or 3-aminoisobutyrate (ratios excluded) and the other a *SLC6A13* QTL. The direction is the sign of Open Targets' average beta ratio between the two signals. Exon QTLs are expression QTLs for the reads in an exon bin. Junction QTLs are LeafCutter and MAJIQ splicing QTLs, whose phenotype is a junction's share of the reads among the junctions it competes with."
+    },
+    {
+      "heading": "The productive transcript falls while the decay transcript and gene-level counts rise.",
+      "body": "For the MANE Select transcript, the metabolite-raising allele lowered expression in 26 of 27 signed GTEx colocalizations, and the one exception is urine GBB. For the decay transcript that carries the exon, it raised expression in 20 of 21 GTEx and all 10 ROSMAP colocalizations. GTEx gene-level QTLs pointed the other way from the MANE transcript, with the allele raising total *SLC6A13* in 22 of 23 signed colocalizations. The one exception for the decay transcript and the one for the gene come from the same deoxycarnitine study as 4 of the discordant exon rows. Reads from the decay and retained-intron transcripts would explain a gene-level rise while productive messages fall.",
+      "limitations": "The MANE transcript colocalizations come from testis and dorsolateral prefrontal cortex only, with none from kidney or liver, where GAT2 acts. In kidney, the published gene-level eQTL points down [8], so the GTEx gene-level rise does not hold in every tissue.",
+      "data": "Open Targets Platform 26.12 (transcript and gene QTLs from GTEx v10 and ROSMAP)",
+      "method": "As above, for QTLs of ENST00000343164 (MANE Select), ENST00000542272 (decay transcript), and the *SLC6A13* gene."
+    },
+    {
+      "heading": "In kidney, the same haplotype is published to lower *SLC6A13* RNA, which a poison exon could explain.",
+      "body": "A fine-mapping study of kidney function reported a tubulo-interstitial *SLC6A13* eQTL at rs11062102, with beta −0.29 for the C allele (P = 3.4 × 10⁻⁷) [8]. rs11062102 is in near-complete linkage with rs10774021 (r² = 0.98, D′ = 1.0 in Europeans [14]), and blood eQTLs place its C allele on the rs10774021-T haplotype, since both raise *CCDC77* (z = 25.67 and 24.96). The metabolite-raising haplotype therefore lowers *SLC6A13* RNA in kidney tubules, consistent with more messages entering decay.",
+      "limitations": "The fall in kidney RNA was published before the exon was proposed, and lower transcription would explain it equally well. The kidney estimate comes from a single dataset.",
+      "data": "Stanzick et al. 2021, Table 3; Ensembl REST linkage (1000 Genomes phase 3 EUR); eQTLGen 2019 cis-eQTLs",
+      "method": "Linkage was read from Ensembl for the pair; allele phase was inferred from matching blood eQTL directions of the two variants in eQTLGen."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The fall in kidney *SLC6A13* RNA was already known, and the exon's contribution to it is unmeasured",
+      "body": "The tubulo-interstitial eQTL [8] already links the haplotype to less *SLC6A13* RNA in kidney, so lower GAT2 does not require a poison exon to explain it. The new claim rests on exon read-count and splice-junction QTLs, mostly from tissues other than kidney, and on 15 of 16 colocalizations in kidney cortex from small GTEx samples. No study has measured the fraction of kidney *SLC6A13* messages that include the exon, by genotype, or GAT2 protein, so the exon could be a minor contributor alongside an effect on transcription."
+    },
+    {
+      "heading": "The haplotype also carries strong blood eQTLs for other genes, including a second transporter",
+      "body": "In eQTLGen [15], rs10774021-T raises *CCDC77* (z = 24.96) and *KDM5A* (z = 20.02) in blood, with no *SLC6A13* eQTL there, and raises *SLC6A12* (z = 4.86), which encodes the betaine and GABA transporter BGT1. More BGT1 would be expected to lower any of these metabolites that it carries rather than raise them. Rare *SLC6A13* variants are also associated with MIAA independently of common variants [6], so *SLC6A13* remains the likely gene. Still, the metabolite effect could involve more than one gene on the haplotype."
+    },
+    {
+      "heading": "Most direct transcript evidence comes from testis and brain rather than kidney or liver",
+      "body": "The fall in the MANE transcript is seen only in testis and dorsolateral prefrontal cortex, and the independent replication of exon inclusion comes from two brain cohorts. GAT2 acts mainly in liver and kidney [7], where no transcript-level QTL for the MANE transcript colocalized. If splicing regulation differs between tissues, the switch may matter less where the metabolites are handled."
+    },
+    {
+      "heading": "The metabolites and the transporter link were anticipated, and MIAA transport by GAT2 is untested",
+      "body": "GBB transport by Gat2 [2][3], BAIBA as a possible substrate [4][5], and the SLC6A13 association with MIAA [6] were reported before. Only the splicing mechanism is new here, and whether human GAT2 carries MIAA has not been tested in cells."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Count exon inclusion by genotype in kidney",
+        "plan": "Use long-read or deep short-read RNA from genotyped kidney cortex samples, public or from nephrectomy biobanks, to measure the fraction of *SLC6A13* messages that include the exon and the fraction that is productive, by rs10774021 genotype, with and without blocking decay in cultured tubule cells.",
+        "outcomes": "Higher inclusion and lower productive share in T carriers, enough to account for the published fall in RNA, would support the claim. A small inclusion difference would make the exon a minor contributor. No difference in kidney would point to transcription instead."
+      },
+      {
+        "title": "Test each haplotype in a minigene",
+        "plan": "Clone the region from exon 4 to exon 5 from T and C haplotypes into splicing reporters, express them in kidney proximal tubule cells, and measure exon inclusion. Then swap single variants to find the one that drives inclusion.",
+        "outcomes": "A clear inclusion difference that maps to one variant would identify the causal splicing change. A difference spread across several variants would suggest combined effects. No difference would argue that inclusion is driven by something outside the cloned region."
+      },
+      {
+        "title": "Block the exon and measure transport",
+        "plan": "In proximal tubule cells or kidney organoids, block the exon with splice-switching antisense oligonucleotides, then measure GAT2 protein and uptake of labeled GBB, BAIBA, and MIAA, along with uptake in cells overexpressing GAT2.",
+        "outcomes": "More GAT2 protein and faster uptake after blocking would show the exon limits transporter output. A protein rise without faster uptake would point to other transporters. No rise would suggest the exon is too rare in these cells to matter."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Would lifelong lower GAT2 matter for health?",
+      "a": "Mice lacking GAT2 grow, breed, and live normally under ordinary conditions, with 50% less taurine in liver and 20% more in brain [7]. The common haplotype is therefore unlikely to cause disease on its own. It does raise plasma GBB, the substrate of the last step in carnitine synthesis, and it lies at a locus associated with kidney function [8], so it could serve as a natural experiment on GAT2 dosage."
+    },
+    {
+      "q": "Why do gene-level and transcript-level QTLs disagree here?",
+      "a": "In GTEx, gene-level QTLs suggest the metabolite-raising allele increases total *SLC6A13* RNA (22 of 23 signed colocalizations), while the productive transcript falls in 26 of 27. Gene-level counts include reads from decay and retained-intron transcripts, so for genes with poison exons, the gene-level direction can mislead about how much working protein is made. In kidney tubules, the published gene-level eQTL points to a fall [8], matching the productive transcript."
+    }
+  ],
+
+  "prior_art": "The metabolite associations and the transporter link are published. *SLC6A13* variants were tied to serum deoxycarnitine [1], rat Gat2 transports GBB [2], a patent proposes SLC6A13 as a GBB importer [3], BAIBA was proposed as a substrate [4][5], and rare *SLC6A13* variant sets are associated with MIAA in a main table of a 2026 study [6]. A kidney fine-mapping study reported that the allele on this haplotype lowers tubulo-interstitial *SLC6A13* RNA [8]. We add the mechanism, a frameshifting 173-nucleotide exon whose inclusion rises with the metabolite-raising allele across tissues and cohorts while the productive transcript falls.",
+
+  "data": [
+    {"name": "GWAS Catalog harmonized summary statistics", "detail": "GCKD plasma and urine metabolites (Schlosser et al. 2023) and CLSA plasma metabolites (Chen et al. 2023), the row for rs10774021.", "links": [{"label": "ebi.ac.uk/gwas", "url": "https://www.ebi.ac.uk/gwas/"}]},
+    {"name": "Open Targets Platform 26.12", "detail": "Colocalization, credible-set, and study tables; 63,663 colocalizations involving credible sets that overlap chr12:100,000–400,000.", "links": [{"label": "platform.opentargets.org", "url": "https://platform.opentargets.org/"}]},
+    {"name": "Ensembl REST", "detail": "Release 116: GRCh38 sequence of chr12:220,000–265,000, the SLC6A13 transcript set, and linkage in 1000 Genomes phase 3 Europeans; MANE Select v1.5 features from NCBI.", "links": [{"label": "rest.ensembl.org", "url": "https://rest.ensembl.org/"}]},
+    {"name": "eQTLGen 2019 cis-eQTLs", "detail": "Whole-blood cis-eQTLs at FDR < 0.05 for rs10774021 and rs11062102.", "links": [{"label": "eqtlgen.org", "url": "https://www.eqtlgen.org/"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Yu et al. 2014, PLoS Genetics. “Genetic determinants influencing human serum metabolome among African Americans.”", "url": "https://doi.org/10.1371/journal.pgen.1004212"},
+    {"n": 2, "text": "Nakanishi et al. 2011, Drug Metabolism and Pharmacokinetics. “Carnitine precursor γ-butyrobetaine is a novel substrate of the Na+- and Cl−-dependent GABA transporter Gat2.”", "url": "https://doi.org/10.2133/dmpk.dmpk-11-nt-053"},
+    {"n": 3, "text": "Beaudet AL, Vaz FM. US Patent Application 2013/0005806 A1, “Analysis of TMLHE and carnitine biosynthesis for autism diagnosis,” published January 3, 2013.", "url": "https://patents.google.com/patent/US20130005806A1/en"},
+    {"n": 4, "text": "Raffler et al. 2015, PLOS Genetics. “Genome-wide association study with targeted and non-targeted NMR metabolomics identifies 15 novel loci of urinary human metabolic individuality.”", "url": "https://doi.org/10.1371/journal.pgen.1005487"},
+    {"n": 5, "text": "Valo et al. 2025, Nature Communications. “Genome-wide characterization of 54 urinary metabolites reveals molecular impact of kidney function.”", "url": "https://doi.org/10.1038/s41467-024-55182-1"},
+    {"n": 6, "text": "Chen et al. 2026, Human Molecular Genetics. “Explaining the unexplained admixture mapping signals via rare variants: the HCHS/SOL.”", "url": "https://doi.org/10.1093/hmg/ddag098"},
+    {"n": 7, "text": "Zhou et al. 2012, Journal of Biological Chemistry. “Deletion of the γ-aminobutyric acid transporter 2 (GAT2 and SLC6A13) gene in mice leads to changes in liver and brain taurine contents.”", "url": "https://doi.org/10.1074/jbc.M112.368175"},
+    {"n": 8, "text": "Stanzick et al. 2021, Nature Communications. “Discovery and prioritization of variants and genes for kidney function in >1.2 million individuals.”", "url": "https://doi.org/10.1038/s41467-021-24491-0"},
+    {"n": 9, "text": "Schlosser et al. 2023, Nature Genetics. “Genetic studies of paired metabolomes reveal enzymatic and transport processes at the interface of plasma and urine.”", "url": "https://doi.org/10.1038/s41588-023-01409-8"},
+    {"n": 10, "text": "Chen et al. 2023, Nature Genetics. “Genomic atlas of the plasma metabolome prioritizes metabolites implicated in human diseases.”", "url": "https://doi.org/10.1038/s41588-022-01270-1"},
+    {"n": 11, "text": "Nagy and Maquat 1998, Trends in Biochemical Sciences. “A rule for termination-codon position within intron-containing genes: when nonsense affects RNA abundance.”", "url": "https://doi.org/10.1016/S0968-0004(98)01208-0"},
+    {"n": 12, "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”", "url": "https://doi.org/10.1093/nar/gkae1128"},
+    {"n": 13, "text": "Kerimov et al. 2021, Nature Genetics. “A compendium of uniformly processed human gene expression and splicing quantitative trait loci.”", "url": "https://doi.org/10.1038/s41588-021-00924-w"},
+    {"n": 14, "text": "The 1000 Genomes Project Consortium 2015, Nature. “A global reference for human genetic variation.”", "url": "https://doi.org/10.1038/nature15393"},
+    {"n": 15, "text": "Võsa et al. 2021, Nature Genetics. “Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression.”", "url": "https://doi.org/10.1038/s41588-021-00913-z"}
+  ],
+
+  "sketch": "sketches/slc6a13-poison-exon.svg"
+}

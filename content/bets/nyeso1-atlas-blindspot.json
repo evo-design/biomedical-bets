@@ -1,0 +1,214 @@
+{
+  "slug": "nyeso1-atlas-blindspot",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Data quality",
+  "topics": [
+    "Single-cell RNA",
+    "Target safety",
+    "Cancer-testis antigens"
+  ],
+  "title": "NY-ESO-1 may be invisible to single-cell maps that count only unique reads, even in testis",
+  "short": "NY-ESO-1 blind spot",
+  "card": "The Human Protein Atlas shows NY-ESO-1, a leading T-cell therapy target, near zero even in testis, likely because reads from its two identical gene copies are discarded. Safety screens could misread it.",
+  "significance": "Public single-cell maps of healthy tissue that keep only reads matching a single gene may be blind to NY-ESO-1, a leading target of engineered T-cell therapies, because its two gene copies are identical and a read from either fits both. In the Human Protein Atlas the antigen is essentially absent even from the testis germ cells that make it, while its close relative *CTAG2* is plainly detected. A blank result for NY-ESO-1 in such a map is therefore no evidence about where else the antigen is made. A safety screen that uses NY-ESO-1 as a tolerated reference would also record it as zero. Other cancer-testis genes with identical copies, such as *SSX2* and *XAGE1*, share the blind spot, so such a map could wrongly reassure developers about them.",
+  "summary": "We propose that single-cell expression resources that count only reads assigned to one gene, such as the Human Protein Atlas (HPA) single-cell data, may report NY-ESO-1 as absent even from the testis germ cells that express it. A normal-tissue safety screen built on these resources would then be unable to assess this target. NY-ESO-1 is a cancer-testis antigen whose restricted expression made it an early target for vaccines and engineered T cells [1]. It is encoded by *CTAG1A* and *CTAG1B*, whose canonical transcripts (769 and 759 nt) show no mismatches over their shared length. A read from either copy aligns equally well to both, and pipelines that keep only uniquely assigned reads drop it (Fig. 1A). Lai et al. noted this in the methods of a glioma single-cell study and avoided it with a reference lacking *CTAG1A* [2]. Loriot et al. reported that members of multi-copy cancer-germline gene families are missing from bulk GTEx testis data and recovered them by counting multi-mapped reads in bulk RNA of normal tissues [3]. *CTAG1A* and *CTAG1B* are among the genes in their supplementary figure. In HPA release 26 [4], NY-ESO-1 reaches at most 0.2 normalized counts per million (nCPM) in any of 18 testis germ-cell clusters (0.0 at the cell-type level), compared with 91.0 for *CTAG2* and 229.0 for *MAGEA4*, although HPA's own bulk testis RNA detects both copies at 8.5 and 1.4 transcripts per million (TPM) (Fig. 1B, C).\n\nThe loss can be traced to individual molecules. HPA re-aligned the reads of the Guo et al. testis series, whose adult part is six runs, with STARsolo [5][6]. The options listed on its methods page do not include the one that counts reads compatible with several genes [5]. Without that option, STARsolo's standard count matrix keeps only reads assigned to a single gene, as Cell Ranger does. This common setting avoids crediting reads to the wrong gene but misses genes whose copies cannot be told apart [7]. HPA's counts give the 18 germ-cell clusters 1 read each for *CTAG1A* and *CTAG1B*, compared with 1,966 for *CTAG2*. The same runs are archived as the authors' own alignments. In them, reads that fall only on NY-ESO-1 exons carry 2,537 molecules (unique molecular identifiers), about as many as *CTAG2* (2,682), but only 36 (1.4%) have a unique alignment, whereas every *CTAG2* molecule does (Fig. 1D). The authors' published count matrix lists 19 NY-ESO-1 molecules, compared with 1,866 for *CTAG2*. Within spermatogonia identified by marker genes, 69.9% of cells carry a NY-ESO-1 molecule and 75.8% a *CTAG2* molecule, yet only 2.4% carry a NY-ESO-1 molecule that a unique-read pipeline would count (Fig. 1E). Genes whose reads can be assigned to one gene, such as *CTAG2* and *MAGEA4*, lose almost nothing (Fig. 2A), so HPA's values for them hold.\n\nThe blind spot tracks sequence identity (Fig. 2). In the same alignments, three other cancer-testis genes with identical copies (*MAGEA2*/*MAGEA2B*, *SSX2*/*SSX2B*, and *XAGE1A*/*XAGE1B*) keep at most 3.5% of their molecules, whereas *MAGEA3* and *MAGEA6*, which differ at 17 of their last 1,000 bases, keep at least 99.75% of the molecules on reads that fall only on their own exons. Across ten cancer-testis paralog pairs in HPA, every gene in the six pairs with at most one mismatch peaks at 3.2 nCPM or less in germ cells, while each of the four more divergent pairs has a member at 13.7 nCPM or more. This split by identity is exploratory. The broader primary test fell short (45% of 31 duplicated cancer-testis genes below 1 nCPM, against the 50% required), so the claim is limited to identical copies. If the claim is right, a zero in such a map for NY-ESO-1, or for another antigen with an identical gene copy, says nothing about its normal-tissue expression. Target screens built on these maps would then need multi-mapping-aware counts for these genes. One such screen looks for candidates whose normal-tissue expression resembles that of cancer-germline antigens such as *CTAG1B* [8]. Re-counting HPA's testis and somatic data with multi-gene reads included would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of the two identical NY-ESO-1 genes next to CTAG2; HPA single-cell germ-cell values near zero for CTAG1A and CTAG1B but high for CTAG2 and MAGEA4; bulk testis RNA detecting NY-ESO-1 except where only unique reads are counted; molecules in the authors' testis alignments, almost all multi-mapped for NY-ESO-1 and all unique for CTAG2; and the share of cells with each molecule by cell class.",
+      "caption": "NY-ESO-1 is expressed in testis germ cells, but almost none of its molecules survive unique-read counting. Magenta, NY-ESO-1 genes; blue, *CTAG2*; violet, *MAGEA4*. (A) *CTAG1A* and *CTAG1B* are identical and lie in opposite orientations next to *CTAG2* on the X chromosome; a read from either copy has two equal best alignments and is not counted, while a *CTAG2* read aligns once. (B) Highest nCPM over the 18 testis germ-cell clusters of HPA release 26 single-cell data. (C) Bulk testis RNA: HPA's own samples (circles), the GTEx v8 median gene TPM, which counts uniquely mapped reads (open squares; 0.044 and 0.083 for *CTAG1A* and *CTAG1B*), and the sum of the GTEx median transcript TPMs, which shares multi-mapping reads between transcripts (triangles; 9.7 and 8.85). (D) Molecules from reads that fall only on NY-ESO-1 exons, only on *CTAG2* exons, or on the segment the three genes share, in the authors' Cell Ranger alignments of the six adult testis runs of Guo et al. 2018 (SRR6860519 to SRR6860524); the dark part has a uniquely aligned read; gray, the shared segment (a molecule can have reads in more than one class). (E) Share of the 6,490 cells in the authors' count matrix with at least one molecule of NY-ESO-1 (all reads, pale; uniquely aligned reads, dark) or *CTAG2*, by cell class called from marker genes.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: share of molecules with a unique alignment, near zero for four identical-copy features and near 100% for four distinguishable genes; molecules in the authors' count matrix against all molecules in the alignments; HPA germ-cell maxima of ten paralog pairs by number of mismatches; and HPA bulk testis values of the same genes.",
+      "caption": "Genes with identical copies lose almost all their molecules, while distinguishable paralogs keep theirs. (A) Share of molecules with a uniquely aligned read in the six runs, counting reads that fall only on each feature's exons, for four features that merge identical copies (magenta) and four genes without an identical copy (blue). (B) For the 6,490 cells of the authors' count matrix, molecules counted in the matrix against molecules present in the alignments when every read is kept; the dashed line marks equality. The matrix has no *MAGEA2* row, so *MAGEA2*/*MAGEA2B* is plotted with *MAGEA2B* alone. (C) HPA germ-cell maximum (nCPM, cluster level) of both members of ten cancer-testis paralog pairs against the number of mismatches in the 3′-most 1,000 nt of their canonical cDNAs (magenta, at most one; blue, two or more), and of eight single-copy cancer-testis or germ-cell genes (violet); zero is drawn at the bottom. The split at one mismatch is exploratory. (D) HPA bulk testis TPM of the same genes, grouped by mismatches, and of the single-copy genes.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "HPA's single-cell data show NY-ESO-1 at or near zero in every testis germ-cell cluster, while HPA's bulk RNA detects it.",
+      "body": "In HPA release 26 [4], the highest NY-ESO-1 value in any of the 18 testis germ-cell clusters is 0.2 nCPM for each copy, in early primary spermatocytes, and both copies are 0.0 nCPM in every cell type of the integrated single-cell data. The underlying read counts are 1 for *CTAG1A* and 1 for *CTAG1B* across all germ-cell clusters, compared with 1,966 for *CTAG2* and 4,700 for *MAGEA4*, which peak at 91.0 and 229.0 nCPM in differentiating spermatogonia. HPA's bulk testis RNA gives 8.5 TPM for *CTAG1A* and 1.4 TPM for *CTAG1B*, compared with 5.5 TPM for *CTAG2*, and HPA's re-processing of GTEx testis gives 10.6 and 10.5 TPM. On the GTEx portal, which counts uniquely mapped reads at the gene level, the testis medians are 0.044 and 0.083 TPM, whereas the sums of the median transcript TPMs of the same samples are 9.7 and 8.85, about 220- and 110-fold higher [9]. For *CTAG2* the two measures agree (13.78 and 13.32 TPM). The bulk loss was reported by Loriot et al. [3]. It is shown here to establish that NY-ESO-1 is expressed in adult testis, which makes the single-cell zero a false absence.",
+      "limitations": "Single-cell nCPM and bulk TPM are different units, so the comparison concerns detection alone. The GTEx transcript sum adds per-transcript medians; a median of per-sample sums could differ slightly.",
+      "data": "HPA release 26 single-cell cluster, single-cell type, bulk tissue, and GTEx tissue tables; GTEx v8 portal API (testis medians)",
+      "method": "Germ-cell clusters are the HPA testis clusters labeled as spermatogonia, spermatocytes, or spermatids; values are maxima over them. Read counts are the HPA cluster read counts summed over these clusters. GTEx values are the portal's median gene TPM and the sum of its median transcript TPMs for testis."
+    },
+    {
+      "heading": "In the authors' alignments of the six adult runs behind HPA's testis data, NY-ESO-1 is about as abundant as CTAG2, but only 1.4% of its molecules align uniquely.",
+      "body": "HPA's methods page states that testis FASTQ files were taken from GEO and aligned with STARsolo 2.7.11a, and lists the options used, which do not include the multi-gene counting option (--soloMultiMappers) [5]. The STARsolo manual says that this option enables detection of genes supported only by multi-gene reads, \"such as overlapping genes and highly similar paralog families\" [7]. The HPA testis dataset is GEO series GSE120508, which holds the six adult testis runs of Guo et al. (three donors, two replicates each) as well as four runs from two infants [6]. HPA's selection criteria name healthy adult tissue [5]. These runs are archived as the authors' Cell Ranger alignments to GRCh38, which keep every alignment of a read. Reads touching only NY-ESO-1 exons number 14,000 and carry 2,537 molecules in 1,356 cell barcodes; reads touching only *CTAG2* exons number 14,683 and carry 2,682 molecules in 1,542 barcodes (ratio 0.95; 0.7 to 1.06 per run). Only 36 NY-ESO-1 molecules (1.4%; 0.5% to 1.9% per run) have a uniquely aligned read, compared with all 2,682 *CTAG2* molecules. Reads on a segment shared by all three genes carry 3,574 molecules, which can overlap with those counted above, and 1 of them has a unique alignment. In the 6,490 cells of the authors' published matrix, the alignments contain 1,905 NY-ESO-1 molecules when every read is kept and 27 when only unique reads are kept. The matrix itself lists 19 (8 for *CTAG1A* and 11 for *CTAG1B*), compared with 1,866 for *CTAG2*.",
+      "limitations": "HPA re-aligned the raw reads itself, whereas this test uses the authors' Cell Ranger alignments. Under the options HPA lists, both keep only reads assigned to one gene [7], but the exact numbers can differ. HPA may also have included the infant runs of the series. The test covers one dataset of three adult donors.",
+      "data": "SRA runs SRR6860519 to SRR6860524 (GEO GSE112013, part of GSE120508), alignments in five windows of the X chromosome; GSE112013 combined count matrix; GENCODE v44 exons; HPA single-cell methods page (accessed December 25, 2026)",
+      "method": "Each read was assigned to a feature when all genes whose exons its alignments overlap belong to that feature, with identical copies merged; a molecule is a run, cell barcode, and molecular identifier. Exons were indexed for the studied genes; among other annotated genes, only the antisense *MAGEA4-AS1* has exons overlapping theirs. A molecule counts as unique when one of its reads has a primary alignment of mapping quality 255, the value Cell Ranger gives to confidently and uniquely mapped reads."
+    },
+    {
+      "heading": "The uncounted NY-ESO-1 molecules are in the same germ cells as CTAG2.",
+      "body": "When cell barcodes are matched to the authors' count matrix and cell classes are called from marker genes, 381 of 545 spermatogonia (69.9%) carry at least one NY-ESO-1 molecule and 413 (75.8%) a *CTAG2* molecule, but only 13 (2.4%) carry a NY-ESO-1 molecule with a unique alignment. In spermatocytes the shares are 41.7% for NY-ESO-1 and 38.3% for *CTAG2*, with 1.5% countable for NY-ESO-1. Both genes are almost absent from somatic cells (0.2% and 0.4% of 1,634 cells). The two antigens therefore have nearly the same distribution in this testis dataset, as their bulk levels suggest, and the difference in HPA appears to arise in counting.",
+      "limitations": "Cell classes come from a simple marker score (highest scaled mean of five marker sets) and are approximate. HPA's own cluster labels cannot be linked to barcodes because HPA anonymizes cells.",
+      "data": "GEO GSE112013 combined count matrix (6,490 cells); the alignments above",
+      "method": "Each cell's marker score is the mean of log-normalized counts over the markers of a class (spermatogonia, spermatocytes, round spermatids, elongating spermatids, somatic cells), divided by its standard deviation across cells; the class is the highest score. Shares are cells with at least one molecule."
+    },
+    {
+      "heading": "Other cancer-testis genes with identical copies lose as many molecules, while distinguishable paralogs keep nearly all molecules on their own exons.",
+      "body": "In the same alignments, *MAGEA2*/*MAGEA2B* keep 1.2% of 1,951 molecules as uniquely aligned, *SSX2*/*SSX2B* 3.5% of 7,761, and *XAGE1A*/*XAGE1B* 1.0% of 32,371. *MAGEA4* keeps 99.96%, and *MAGEA3* and *MAGEA6*, which differ at 17 positions in their last 1,000 nt, keep 99.96% and 99.75% (Fig. 2A). Reads on segments that *MAGEA3* and *MAGEA6* share carry another 4,896 molecules, which can overlap with those, and 1 of them has a unique alignment. In the authors' matrix, *XAGE1A* and *XAGE1B* together have 146 molecules, compared with 19,680 in the alignments of the same cells (Fig. 2B). In HPA, the six of ten paralog pairs with at most one mismatch in the 3′-most 1,000 nt (*CTAG1A*/*B*, *MAGEA2*/*2B*, *SSX2*/*2B*, *GAGE12F*/*G*, *XAGE1A*/*B*, and *CT47A1*/*2*) all peak at 3.2 nCPM or less in germ cells, while each pair with two or more mismatches has a member at 13.7 nCPM or more (Fig. 2C). HPA's bulk testis RNA, by contrast, gives most identical pairs values in the same range as the other genes (Fig. 2D). The exception is *CT47A1*/*CT47A2* (1.1 and 0.2 TPM), whose single-cell zeros may partly reflect low expression. The primary test, on a broader list of duplicated cancer-testis genes, found a much lower median than for eight single-copy genes (1.1 against 176.25 nCPM). But only 45% of the 31 duplicated genes present in HPA fell below 1 nCPM, short of the 50% the test required, so the claim is limited to identical copies.",
+      "limitations": "The identity split is exploratory and rests on ten pairs; multi-member families such as GAGE are not captured by pairwise comparison. Nine GAGE genes are absent from HPA's single-cell tables.",
+      "data": "SRA alignments and GEO matrix as above; HPA release 26; GENCODE v44 canonical transcripts on hg38",
+      "method": "Canonical cDNAs were spliced from hg38 and their 3′-most 1,000 nt aligned globally (match +1, mismatch −1, gap −2, with no penalty for gaps at either end); mismatches exclude gap columns, which in the six pairs with at most one mismatch all lie at the ends, where the annotated transcripts differ in length. HPA values are maxima over testis germ-cell clusters."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The loss of NY-ESO-1 in HPA's own processing is inferred from another alignment of the same runs, not measured directly.",
+      "body": "The molecule-by-molecule test used the authors' Cell Ranger alignments of the six adult runs, whereas HPA re-aligned the raw reads with STARsolo and may also have included the two infants' runs. HPA's read counts, 1 each for *CTAG1A* and *CTAG1B* against 1,966 for *CTAG2*, fit unique-gene counting well, but no one has yet re-counted HPA's input with multi-gene reads included. Other steps in HPA's processing could account for part of the gap, though not for the bulk RNA signal. The test also rests on one dataset of three adult donors."
+    },
+    {
+      "heading": "For NY-ESO-1 itself the blind spot may change little, because its normal-tissue profile rests on staining and clinical use.",
+      "body": "The restricted expression of NY-ESO-1 was established with immunohistochemistry, PCR, and years of clinical experience [1], not with single-cell maps. The paralog problem for this gene is also documented, in a glioma study's methods [2], in bulk normal-tissue data [3], and in the STARsolo manual [7], so careful users can mask one copy or count multi-gene reads. No one has measured how many screens actually take these zeros at face value, and the one cited uses NY-ESO-1 as a reference rather than as a candidate [8]."
+    },
+    {
+      "heading": "The wider claim about other targets rests on an exploratory split by sequence identity, and a broader test fell short.",
+      "body": "The primary test across 31 duplicated cancer-testis genes found 45% below 1 nCPM in HPA, short of the 50% it required, so many duplicated genes are detected in these maps. The split at one mismatch was then drawn on ten paralog pairs, and families with many members, such as GAGE, are not captured by pairwise comparison. The NY-ESO-1 result does not depend on this split, but the list of other targets that share the blind spot is small and exploratory."
+    },
+    {
+      "heading": "Counting reads that fit several genes cannot say which copy is expressed and could add false signal in other tissues.",
+      "body": "Multi-gene counting divides a read between *CTAG1A* and *CTAG1B*. The segment shared with *CTAG2* also carries 3,574 molecules, of which only 1 aligns uniquely, so a corrected count must decide how much of that signal belongs to LAGE-1. In somatic tissues with little true expression, misassigned reads could appear as low NY-ESO-1 signal. A corrected map could therefore replace a false absence with an uncertain presence that needs in situ hybridization to check."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Re-count HPA testis runs",
+        "plan": "Re-count HPA's testis runs with STARsolo using HPA's options plus multi-gene counting (for example --soloMultiMappers EM with gene features), or against a reference in which *CTAG1A* is masked, and compare NY-ESO-1 with *CTAG2* in HPA's germ-cell clusters. Do the same for *MAGEA2*, *SSX2*, and *XAGE1*, with *MAGEA3* and *MAGEA6* as distinguishable controls.",
+        "outcomes": "NY-ESO-1 reaching at least a quarter of the *CTAG2* value in spermatogonia or early spermatocytes, while staying below 1 nCPM under the current options, would confirm the blind spot in HPA itself. A smaller recovery would point to further losses in HPA's processing, and NY-ESO-1 below 1% of *CTAG2* molecules after re-counting would mean the zero reflects biology."
+      },
+      {
+        "title": "Build a usable normal-tissue profile",
+        "plan": "Re-count HPA's somatic tissues the same way to give NY-ESO-1 and the other identical-copy genes a normal-tissue profile. Check it against RNA in situ hybridization with probes that detect both *CTAG1A* and *CTAG1B*, and against immunohistochemistry, on testis and on any somatic tissue where re-counting finds signal, with *CTAG2* and *MAGEA4* run alongside.",
+        "outcomes": "Signal confined to germ cells in both re-counted data and tissue staining would give NY-ESO-1 a normal-tissue profile that safety screens can use. Signal in a somatic cell type confirmed by in situ hybridization would be a new safety question for NY-ESO-1 therapies, while re-counted signal without staining would point to residual misassignment of reads."
+      },
+      {
+        "title": "Correct atlases and rerun target screens",
+        "plan": "With the maintainers of HPA and other public single-cell atlases, add multi-gene counts for genes with identical or near-identical copies, and flag those genes in released tables. Rerun a normal-tissue target-safety screen built on these maps, such as the one that uses *CTAG1B* as a cancer-germline reference, with corrected counts, and compare its ranked targets before and after.",
+        "outcomes": "Large shifts in which candidates resemble the cancer-germline references, or in where identical-copy antigens rank, would show that the blind spot changes target choices and that corrected counts are needed. Small shifts would confine the problem to a few genes that a flag in the released tables could cover."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which other targets share the blind spot?",
+      "a": "Any target whose gene has an identical or near-identical copy elsewhere in the genome. Among cancer-testis genes we found *MAGEA2*/*MAGEA2B*, *SSX2*/*SSX2B*, *XAGE1A*/*XAGE1B*, and *GAGE12F*/*GAGE12G* (no mismatch in the 3′-most 1,000 nt), as well as *CT47A1*/*CT47A2* (one mismatch, and also low in bulk testis RNA). *SSX2*/*SSX2B* appears among the sarcoma targets of one screen built on such data [8]. A genome-wide list of protein-coding genes with identical 3′ ends, checked against targets in development, would show where normal-tissue maps cannot be taken at face value."
+    },
+    {
+      "q": "Does the same problem affect tumor single-cell data?",
+      "a": "It should, because tumor single-cell studies use the same pipelines. Lai et al. recovered NY-ESO-1 in glioma cells only after masking *CTAG1A* [2], and a targeted single-cell panel detected *CTAG1B* in 1% to 66% of the cancer cells of three of seven melanoma cultures [10]. Estimates of how many tumor cells express NY-ESO-1, drawn from unique-read counts, may therefore be too low."
+    },
+    {
+      "q": "Does this change the safety record of NY-ESO-1 therapies?",
+      "a": "Probably not. The normal-tissue profile of NY-ESO-1 rests mainly on protein staining, PCR, and clinical experience [1], so for this antigen single-cell maps have been blind rather than misleading. The risk lies in computational screens that treat such values as complete, both for new targets with identical gene copies and for benchmarks that use NY-ESO-1 as a tolerated reference. The single-cell calibration in [a separate bet on this site](https://bets.evodesign.org/bets/safe-antigen-calibration/) uses NY-ESO-1 alongside LAGE-1 and MAGE-A4 as tolerated antigens, and its threshold is set by LAGE-1 (*CTAG2*), which this blind spot does not affect."
+    }
+  ],
+  "prior_art": "Lai et al. 2024 stated, in the methods of a glioma study, that mapping to the full genome made Cell Ranger discard all NY-ESO-1 reads, and used a reference without *CTAG1A* [2]. Loriot et al. 2025 reported, in the results of a survey of cancer-germline genes, that members of multi-copy families (MAGE, SSX, CT45A, and GAGE) are undetectable in bulk GTEx testis data because multi-mapped reads are discarded, and recovered them by counting such reads in bulk RNA of normal tissues [3]. *CTAG1A* and *CTAG1B* are among the genes in their supplementary S1 Fig. Wadsworth et al. 2026 report both copies as almost entirely \"dark\" to short-read genome alignment [11], and the STARsolo manual notes that counting multi-gene reads enables detection of highly similar paralog families [7]. The false absence of NY-ESO-1 from a public normal-tissue single-cell resource had not been reported. We trace it molecule by molecule in the adult runs that resource draws on and describe its consequence for target-safety screens built on such resources.",
+  "data": [
+    {
+      "name": "Human Protein Atlas, release 26",
+      "detail": "Single-cell cluster and cell-type tables, bulk tissue tables (HPA samples and HPA's GTEx re-processing), the list of single-cell datasets, and the single-cell methods page.",
+      "links": [
+        {
+          "label": "proteinatlas.org/about/download",
+          "url": "https://www.proteinatlas.org/about/download"
+        }
+      ]
+    },
+    {
+      "name": "Guo et al. 2018 adult testis single-cell data (GEO GSE112013 and SRA)",
+      "detail": "The authors' Cell Ranger alignments of six runs (SRR6860519 to SRR6860524), streamed for five X-chromosome windows, and the combined count matrix of 6,490 cells.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/geo GSE112013",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE112013"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 (portal API)",
+      "detail": "Testis median gene TPM and median transcript TPM for CTAG1A, CTAG1B, CTAG2, and MAGEA4.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44 and hg38",
+      "detail": "Exon coordinates for read assignment and canonical transcripts for the sequence comparison.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Thomas et al. 2018, Frontiers in Immunology. “NY-ESO-1 based immunotherapy of cancer: current perspectives.”",
+      "url": "https://doi.org/10.3389/fimmu.2018.00947"
+    },
+    {
+      "n": 2,
+      "text": "Lai et al. 2024, Cancer Research Communications. “Epigenetic induction of cancer-testis antigens and endogenous retroviruses at single-cell level enhances immune recognition and response in glioma.”",
+      "url": "https://doi.org/10.1158/2767-9764.CRC-23-0566"
+    },
+    {
+      "n": 3,
+      "text": "Loriot et al. 2025, PLOS Genetics. “A survey of human cancer-germline genes: linking X chromosome localization, DNA methylation and sex-biased expression in early embryos.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1011734"
+    },
+    {
+      "n": 4,
+      "text": "Karlsson et al. 2021, Science Advances. “A single-cell type transcriptomics map of human tissues.”",
+      "url": "https://doi.org/10.1126/sciadv.abh2169"
+    },
+    {
+      "n": 5,
+      "text": "Human Protein Atlas. Single cell type resource, methods (transcriptomics), accessed 25 December 2026.",
+      "url": "https://www.proteinatlas.org/humanproteome/single+cell/single+cell+type/method/transcriptomics"
+    },
+    {
+      "n": 6,
+      "text": "Guo et al. 2018, Cell Research. “The adult human testis transcriptional cell atlas.”",
+      "url": "https://doi.org/10.1038/s41422-018-0099-2"
+    },
+    {
+      "n": 7,
+      "text": "STARsolo manual, STAR version 2.7.11a, section “Multi-gene reads.”",
+      "url": "https://github.com/alexdobin/STAR/blob/2.7.11a/docs/STARsolo.md"
+    },
+    {
+      "n": 8,
+      "text": "Testa et al. 2025, Genome Medicine. “SCAN-ACT: adoptive T cell therapy target discovery through single-cell transcriptomics.”",
+      "url": "https://doi.org/10.1186/s13073-025-01514-9"
+    },
+    {
+      "n": 9,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 10,
+      "text": "Traynor et al. 2024, Journal for ImmunoTherapy of Cancer. “Single-cell sequencing unveils extensive intratumoral heterogeneity of cancer/testis antigen expression in melanoma and lung cancer.”",
+      "url": "https://doi.org/10.1136/jitc-2023-008759"
+    },
+    {
+      "n": 11,
+      "text": "Wadsworth et al. 2026, Scientific Reports. “Dark and camouflaged genomic regions remain challenging in CHM13.”",
+      "url": "https://doi.org/10.1038/s41598-025-28283-0"
+    }
+  ],
+  "sketch": "sketches/nyeso1-atlas-blindspot.svg"
+}

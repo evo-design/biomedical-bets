@@ -1,0 +1,17 @@
+number	field	source	note
+0.75	against[1].body	[10]	R for the mouse oligodendrocyte clock predicting human donor age (Buckley et al. 2023)
+20	summary	parameter	minimum donor age in years
+0.1	evidence[0].body	parameter	mouse FDR threshold
+0.05	evidence[0].body	parameter	human FDR and per-cohort P threshold
+1	evidence[0].method	parameter	CPM threshold
+2	evidence[0].method	parameter	log2(CPM + 1)
+1.96	evidence[1].body	parameter	two-sided 5% threshold for |z|
+0.5	evidence[1].body	parameter	mouse P threshold for no support
+10000	evidence[1].body	parameter	number of matched draws
+95	evidence[1].body	parameter	interval coverage (%)
+4	figures[0].caption	parameter	color clip for t or z
+116	evidence[0].data	identifier	Ensembl release
+116	data[4]	identifier	Ensembl release
+20241130	evidence[2].data	identifier	Allen Brain Cell Atlas release
+20241130	data[2]	identifier	Allen Brain Cell Atlas release
+65	evidence[0].limitations	parameter	age cut for the SEA-AD refit on older donors (02_stats.py)

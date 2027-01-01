@@ -1,0 +1,151 @@
+{
+ "slug": "fly-atlas-age-runs",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Aging",
+ "modality": "Data quality",
+ "topics": [
+  "Single-nucleus RNA",
+  "Batch effects",
+  "Drosophila"
+ ],
+ "title": "Aging Fly Cell Atlas age effects may be inseparable from sequencing run, as each age per sex had its own run",
+ "short": "Fly aging atlas runs",
+ "card": "Age effects in the Aging Fly Cell Atlas, used for aging clocks and sex comparisons, may be inseparable from sequencing run. Each age of each sex had its own run.",
+ "significance": "Age effects in the Aging Fly Cell Atlas, a reference for how fruit fly cells age, may be impossible to tell apart from differences between sequencing runs, because within each sex the 30-, 50-, and 70-day samples each had their own run. No statistical correction can split factors that always change together, so separating age from run requires assuming that males and females age alike. This matters because the atlas is used to train aging clocks and to compare aging across species and between the sexes. Every age effect it reports assumes that runs did not differ, and without that assumption its data cannot show whether the sexes age differently. A small replication with ages and sexes mixed across runs would be the most direct test.",
+ "summary": "We propose that the effects of age measured in the Aging Fly Cell Atlas (AFCA) cannot be separated from sequencing run within either sex, because the deposited records place each age of each sex in its own run. AFCA profiles single nuclei from the heads and bodies of male and female flies at 5, 30, 50, and 70 days, with the 5-day samples taken from the earlier Fly Cell Atlas [1][2]. It has become a reference for how fly cell types age, including aging clocks and comparisons of aging between the sexes [3]. Its GEO record (GSE218661) gives each of its 72 libraries a batch label, from AFCA_RUN1 to AFCA_RUN4. Read together with tissue, sex, and age, the labels show that each of the 12 tissue, sex, and age groups (6 libraries each) lies in exactly one run. Within each sex and tissue, the 30-, 50-, and 70-day groups each lie in a different run (Fig. 1A). In male heads, 30, 50, and 70 days are runs 1, 2, and 3; in female heads they are runs 1, 3, and 4. All 100,311 head and 96,594 body nuclei from 5-day flies carry the Fly Cell Atlas label, and no older nucleus does.\n\nWithin a tissue, runs are shared only between the sexes, and only twice. In heads, male and female 30-day flies share run 1, and male 70-day and female 50-day flies share run 3 (Fig. 1B). A model that includes run can therefore estimate an age effect only from how the male-minus-female difference changes between these two runs. In heads, this estimate equals [(M70 − F50) − (M30 − F30)] / 20 days exactly, which measures aging only if both sexes age alike. A model without run compares runs whenever it compares ages within a sex. The two choices give different answers. Per-gene age statistics from the two models correlated at 0.61 in head neurons of the central nervous system, 0.33 in head glia, and 0.41 in ensheathing glia. *roX1*, a largely male-specific RNA of the X-chromosome dosage-compensation machinery, became a strong age gene once run was in the model (|t| up to 35; Fig. 1C, D). Such disagreement follows from the design even if runs do not differ at all, so it shows only that the data cannot choose between the two assumptions.\n\nWe do not know whether the runs differ, and the strongest age effects in AFCA agree with an independent study of the aging fly brain [1][4]. The design rules out a run-free estimate of any sex difference in aging. A study that built an aging clock on AFCA heads reported that clocks trained on one sex perform poorly on the other and named *roX1* and *roX2* as top clock genes [3]. At 50 and 70 days, those cross-sex comparisons also cross runs. If the claim is right, sex-by-age results from this resource are provisional until confirmed in data with ages and sexes mixed across runs. Replicating a few ages in such a design would be the most direct test of how much of the atlas's age signal is biological.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-panel figure: a grid of the tissue, sex, and age groups colored by sequencing run, with 5-day groups from the Fly Cell Atlas; a diagram of the six head groups linked where the sexes share a run; a scatter of per-gene age statistics in head glia from models without and with run; roX1 age statistics in 19 cell types under both models; and male-versus-female differences at each age in head and body cell types.",
+   "caption": "Within each sex, every age of AFCA was sequenced in its own run, so age and run cannot be separated without assumptions. (A) Sequencing run of each tissue, sex, and age group in the GEO batch field of GSE218661 (6 libraries per group, 18 per run); all 5-day nuclei come from the Fly Cell Atlas (FCA). (B) Head groups linked where the sexes share a run. With run in the model, the age effect is an exact function of the four linked group means, the change in the male-minus-female difference between run 1 and run 3, divided by 20 days; without run, every within-sex age contrast compares different runs. (C) Per-gene age t statistics in head glia (9,352 genes, 36 libraries) from log2 pseudobulk expression modeled on age and sex, and on age, sex, and run; Spearman ρ = 0.33. Dashed line, equality. (D) Age t of the largely male-specific *roX1* RNA in each of the 19 cell types modeled, without run (blue) and with run (magenta). (E) Exploratory check: median |t| of the male-versus-female contrast at each age, per broad cell type, in heads (6 types) and bodies (11 types); the shaded age is the one at which both sexes share a run. If runs added technical differences, the shaded age would show the smallest sex difference; it did in 4 of 6 head and 2 of 11 body cell types."
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "The deposited batch labels place every age of each sex in a separate sequencing run, and every 5-day nucleus in a separate study.",
+   "body": "The GEO series matrix of GSE218661 lists 72 libraries with tissue, sex, age, and a batch field taking four values, AFCA_RUN1 to AFCA_RUN4. Each run holds 18 libraries from 3 groups of 6, and each tissue, sex, and age group lies wholly in one run. Within a sex and tissue, the three ages never share a run: male heads use runs 1, 2, and 3, female heads 1, 3, and 4, male bodies 1, 2, and 4, and female bodies 2, 3, and 4 (Fig. 1A). In the deposited single-nucleus files, all 100,311 head and 96,594 body nuclei from 5-day flies carry the dataset label of the Fly Cell Atlas [2], as the AFCA paper states [1]. All 189,670 head and 179,679 body nuclei from 30 to 70 days carry the AFCA label. The series has not been updated since June 28, 2023, and a copy downloaded on December 27, 2026 was identical to the one analyzed.",
+   "limitations": "The batch field may denote only the sequencing pool. The AFCA preprint reports pooling 18 libraries for each sequencing run [5], the number of libraries in each batch here. If the libraries were made together and only sequenced in separate pools, run differences could be small. The AFCA paper states that males and females were sequenced separately [1], and neither its main text and methods nor either version of the preprint reports that each age had its own run.",
+   "data": "GEO GSE218661 series matrix and the deposited head and body h5ad files (v1.0)",
+   "method": "Tissue, sex, age, and replicate were parsed from the sample titles and checked against the characteristics fields; the run is the number in the batch field. Nucleus names in the h5ad files carry the dataset, sex, tissue, age, and replicate, and were checked against the cell metadata before nuclei were assigned to libraries."
+  },
+  {
+   "heading": "With run in the model, the age effect is computed only from changes in the sex difference between two runs, which turns a largely male-specific RNA into a strong age gene.",
+   "body": "We built pseudobulk counts for each library and cell type and modeled log2 counts per million on age and sex (model without run) or on age, sex, and run. With six sex and age groups and six parameters, the run model fits every group mean exactly. Its age coefficient therefore equals [(M70 − F50) − (M30 − F30)] / 20 days in heads and [(M50 − F30) − (M70 − F70)] / 20 days in bodies, where M and F are male and female group means. This identity held to rounding error for every gene in all 19 cell types modeled. Any gene whose sex difference varies between runs or ages becomes an age gene in this model. *roX1*, made almost entirely by males, had age t of −0.2 in head glia and 0.6 in head neurons without run, compared with −8.1 and −11.4 with run. Its largest |t| with run was 34.9, in body fat cells (Fig. 1D). Without run, *roX2* was itself an age gene in head glia (t = 3.33, false discovery rate 0.011), which could reflect biology or run differences.",
+   "limitations": "These results show what each model assumes but do not measure run effects. *roX1* and *roX2* have age-related biology, including a role in aging female gut stem cells that affects lifespan [6], so neither is a clean negative control.",
+   "data": "GEO GSE218661 h5ad files (log-normalized expression and per-nucleus total counts)",
+   "method": "Counts were reconstructed as expm1 of the deposited log-normalized values, rescaled to each nucleus's total counts, and summed per library and cell type. Cell types (the broad annotations, plus ensheathing glia within head glia) needed at least 200 nuclei aged 30 to 70 days, libraries at least 20 nuclei of the type, and every sex and age group at least 2 such libraries; genes needed at least 1 count per million in half of the libraries. Age was a linear term in days, and t statistics come from ordinary least squares with Benjamini–Hochberg false discovery rates."
+  },
+  {
+   "heading": "The two possible assumptions give age effects that agree only weakly to moderately in every cell type, and the data cannot say which is right.",
+   "body": "Across 7 head and 12 body cell types, Spearman correlations between per-gene age t statistics from the two models ranged from 0.04 to 0.61 (median 0.32). In head neurons of the central nervous system, the correlation was 0.61 over 9,318 genes, in head glia 0.33 over 9,352 genes (Fig. 1C), and in ensheathing glia 0.41 over 5,335 genes. The models also differ in how many genes they call: in head glia, 2,973 genes passed a false discovery rate of 0.05 without run and 2,359 with run, and in ensheathing glia 976 compared with 443. Neither model isolates age. One assumes that runs do not differ, and the other that the sexes age alike. The design offers no contrast that tests either assumption.",
+   "limitations": "Low agreement between the models is expected from the design even if runs do not differ, because the run model uses only two between-sex contrasts. The size of any run effect is therefore not established by this comparison.",
+   "data": "GEO GSE218661 h5ad files",
+   "method": "Pseudobulk and models as in the previous item; 36 libraries in each focal head cell type, with 33 residual degrees of freedom without run and 30 with run."
+  }
+ ],
+ "against": [
+  {
+   "heading": "The strongest age effects in AFCA agree with an independent fly brain study, so much of the signal is likely biological.",
+   "body": "The AFCA authors compared their age-related genes with those of an earlier single-cell study of the aging fly brain and reported that they are well correlated [1][4]. In an aging clock study, female-trained clocks largely classified 50-day male nuclei correctly, and male-trained clocks 70-day female nuclei, although each pair lies in different runs [3]. In the same study, most cross-sex clocks struggled with 30- and 50-day nuclei, even though both sexes share a head run at 30 days, so their errors do not obviously follow runs. Large, consistent changes with age are unlikely to be run artifacts, so the concern applies mainly to subtle and genome-wide effects and to comparisons between the sexes."
+  },
+  {
+   "heading": "No direct sign of run effects was found, and the runs may be only sequencing pools.",
+   "body": "In an exploratory check, we asked whether the male-versus-female difference was smallest at the age where both sexes share a run (head 30 days, body 70 days), as run effects would predict. That age had the smallest difference in 4 of 6 head cell types but in only 2 of 11 body cell types, where 50 days was smallest in 8 (Fig. 1E). The check is crude, because each age has its own gene filter, slightly different numbers of libraries, and numbers of nuclei that differ up to several-fold, which also shift |t|. Library quality did not follow runs either. Within run 3, the median library had a median of 915 counts per nucleus for female 50-day heads and 1,305 for male 70-day heads. The AFCA preprint reports pooling 18 libraries per sequencing run [5], so the batch field may record only sequencing pools. If the libraries were made together, run effects may be small."
+  },
+  {
+   "heading": "The 5-day confound was already known, and batch correction was applied in published analyses.",
+   "body": "The AFCA paper states that its 5-day samples come from the Fly Cell Atlas [1], and a 2026 cross-species analysis excluded the 5-day cells because study and age were inseparable [7]. AFCA integrated nuclei across sexes and ages [1], and the clock study built a batch-corrected version of the data to check that its clocks learned biology [3]. Correction cannot separate factors that always change together, but these steps show that batch was considered, and they may have reduced some run differences along with some age signal."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Reread published results with the run map",
+    "plan": "Annotate published AFCA analyses with the run of every group compared. For cross-sex aging clocks, check where misclassified nuclei go. A clock that had learned run would call male 70-day heads 50 days when trained on females, because female 50-day heads share their run.",
+    "outcomes": "Errors that track shared runs would point to run effects in the clock features. Errors that follow age order would argue that the clocks learned biology, and a mixed pattern would suggest run effects in some cell types only."
+   },
+   {
+    "title": "Resequence stored libraries in mixed pools",
+    "plan": "If the original libraries are stored, pool libraries from different ages and sexes and resequence them together, then compare each library's profile with its original run.",
+    "outcomes": "Profiles that change when a library moves to a mixed pool would measure the sequencing part of run effects directly. Unchanged profiles would limit run effects to earlier steps such as dissection and library preparation, which this test cannot reach."
+   },
+   {
+    "title": "Replicate a few ages in a balanced design",
+    "plan": "Profile heads of both sexes at 30 and 70 days with ages and sexes mixed within each run, or labeled and multiplexed in the same lanes, and compare per-gene age effects and cross-sex clock transfer with the AFCA estimates.",
+    "outcomes": "Close agreement with the unadjusted AFCA effects would show that runs mattered little. Agreement only for the strongest genes would confine the concern to subtle effects, and poor agreement on sex differences in aging would call for revising those results."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Do comparisons with the 5-day flies carry the same problem?",
+   "a": "Yes, in a stronger form. AFCA's differential expression compared each later age with the 5-day population [1], which comes from a different study, so those contrasts mix age, study, and run. Comparisons among 30, 50, and 70 days avoid the study difference but not the run structure described here."
+  },
+  {
+   "q": "Could integration or batch-correction methods fix the design after the fact?",
+   "a": "Not by themselves. When batch and a biological factor change together, a correction method has no way to tell which part of a difference comes from each. This problem has been described for genomic and single-cell studies generally [8][9]. Methods that remove batch differences can remove age signal with them, and methods that keep age signal keep any run signal too."
+  }
+ ],
+ "prior_art": "The AFCA paper states that its 5-day samples come from the Fly Cell Atlas and that males and females were sequenced separately [1], its preprint reports pooling 18 libraries per sequencing run [5], and a 2026 cross-species preprint excluded the 5-day cells because study and age were inseparable [7]. The batch labels have been public in GEO since 2022. Confounding of batch with biological groups is a well-known hazard in genomics and single-cell studies [8][9]. We add the finding that within each sex the 30-, 50-, and 70-day groups each occupy their own run, so AFCA's age effects rest on an untestable assumption about how the sexes age. We also show that published comparisons of aging between the sexes in AFCA cross runs.",
+ "data": [
+  {
+   "name": "Aging Fly Cell Atlas (GEO GSE218661)",
+   "detail": "Series matrix with the batch field of all 72 libraries, and the head and body h5ad files (v1.0) with 289,981 and 276,273 nuclei, including the 5-day nuclei from the Fly Cell Atlas.",
+   "links": [
+    {
+     "label": "GSE218661",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218661"
+    }
+   ]
+  }
+ ],
+ "sketch": "sketches/fly-atlas-age-runs.svg",
+ "references": [
+  {
+   "n": 1,
+   "text": "Lu et al. 2023, Science. “Aging Fly Cell Atlas identifies exhaustive aging features at cellular resolution.”",
+   "url": "https://doi.org/10.1126/science.adg0934"
+  },
+  {
+   "n": 2,
+   "text": "Li et al. 2022, Science. “Fly Cell Atlas: a single-nucleus transcriptomic atlas of the adult fruit fly.”",
+   "url": "https://doi.org/10.1126/science.abk2432"
+  },
+  {
+   "n": 3,
+   "text": "Tennant et al. 2026, Scientific Reports. “An snRNA-seq aging clock for the fruit fly head sheds light on sex-biased aging.”",
+   "url": "https://doi.org/10.1038/s41598-026-48613-0"
+  },
+  {
+   "n": 4,
+   "text": "Davie et al. 2018, Cell. “A single-cell transcriptome atlas of the aging Drosophila brain.”",
+   "url": "https://doi.org/10.1016/j.cell.2018.05.057"
+  },
+  {
+   "n": 5,
+   "text": "Lu et al. 2022, bioRxiv. “Aging Fly Cell Atlas identifies exhaustive aging features at cellular resolution.”",
+   "url": "https://doi.org/10.1101/2022.12.06.519355"
+  },
+  {
+   "n": 6,
+   "text": "Li et al. 2026, EMBO Reports. “roX1 and roX2 lncRNAs promote heterochromatinization in intestinal stem cells and impair longevity.”",
+   "url": "https://doi.org/10.1038/s44319-026-00791-8"
+  },
+  {
+   "n": 7,
+   "text": "Alipour 2026, arXiv 2612.19563. “Disjointed aging-associated transcriptomic changes and local cell-type fraction shifts across mammals and invertebrates.”",
+   "url": "https://arxiv.org/abs/2612.19563"
+  },
+  {
+   "n": 8,
+   "text": "Leek et al. 2010, Nature Reviews Genetics. “Tackling the widespread and critical impact of batch effects in high-throughput data.”",
+   "url": "https://doi.org/10.1038/nrg2825"
+  },
+  {
+   "n": 9,
+   "text": "Hicks et al. 2018, Biostatistics. “Missing data and technical variability in single-cell RNA-sequencing experiments.”",
+   "url": "https://doi.org/10.1093/biostatistics/kxx053"
+  }
+ ]
+}

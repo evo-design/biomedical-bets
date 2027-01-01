@@ -1,0 +1,20 @@
+number	field	source	note
+50	summary; evidence	parameter	guide pairs with at least 50 cells (HCT116 ranking among well-measured pairs)
+0.0001	figures[1].caption	parameter	floor for plotting target expression on a log axis
+0.1	several	parameter	barely expressed target: under 0.1 transcripts (UMI) per control cell
+2,000	evidence	parameter	2,000 most variable genes used for profile correlations
+0.05	evidence	parameter	Benjamini-Hochberg q threshold for a phenotype
+1	several	parameter	bottom 1% threshold; 1 to 3 kb distal control window
+3	several	parameter	1 to 3 kb distal control window; 3 kb scan window
+100	several	parameter	proximal window starts 100 bp upstream of the start site
+300	several	parameter	proximal window ends 300 bp downstream of the start site
+600	evidence[1].method	parameter	600 bp either side of the start site searched for guide matches
+0.5	several	parameter	module threshold r of 0.5; pre-set HCT116 thresholds of -0.5; DepMap gene effect below -0.5
+0.2	evidence[2].method	parameter	pre-set HCT116 threshold for the seed-free pair (above -0.2)
+5	evidence[1].method; evidence[3].method	parameter	log2 fold changes clipped at +-5 (evidence[1]); genes whose start site lies within 5 kb of the target's own start site are excluded from the seed scan (06_scope_scan.py, evidence[3])
+40	terms.levels[0].outcomes	parameter	proposed qPCR outcome: a fall of at least 40% in MRPS33 mRNA under guide A alone
+20	several	parameter	20 nearest neighbours; 20-nt protospacer
+20029387	data	identifier	figshare article of the Replogle et al. 2022 processed Perturb-seq data
+109	data	identifier	number of HCT116 parquet files in the X-Atlas/Orion release
+28	several	identifier	28S (small) mitochondrial ribosomal subunit
+26	evidence[0].data	identifier	DepMap release 26Q1

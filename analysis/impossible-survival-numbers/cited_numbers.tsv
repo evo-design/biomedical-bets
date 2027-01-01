@@ -1,0 +1,28 @@
+number	field	source	note
+486,000	prior_art	[16]	Georgescu and Wren 2018 abstract: "Over 486 000 published values were found and analyzed" (ratios, their 95% intervals, P-values, and percent-ratio pairs from MEDLINE abstracts)
+204	prior_art	[17]	ctgcheck README (read December 28, 2026): 204 of 9,283 trials post a p-value more than one z-unit from the value implied by the estimate and interval
+9,283	prior_art	[17]	ctgcheck README: trials with at least one checkable analysis
+319	prior_art	[20]	Vervölgyi et al. 2011 abstract: 319 eligible articles with a Kaplan-Meier plot
+47	prior_art	[20]	Vervölgyi et al. 2011 abstract: 47 of 319 articles not consistent between Kaplan-Meier plot and text
+20261229	evidence[2].method	parameter	seed of the open-reading draw of unflagged records (07_packets.py)
+20261230	evidence[2].method	parameter	seed of the draw of flagged records mixed into the open reading (07_packets.py)
+2,000	evidence[2].method	parameter	bootstrap resamples of records for the kappa interval (08_adjudication.py)
+20261228	evidence[1].method; evidence[0].data	parameter	seed of the development draw and of the simulation (also registry.seed in numbers.json)
+15%	summary; evidence[1].method	parameter	random share of the cancer frame in the development split (also registry.development_fraction)
+95%	summary; figures[0].caption; figures[1].caption; evidence[1].body; evidence[2].body; evidence[0].limitations	parameter	level of every interval; also the labeled level in the planted 90%-as-95% error
+90%	evidence[0].limitations	parameter	true level of the planted 90%-as-95% interval error
+25	evidence[0].body; evidence[0].limitations	parameter	largest N for the exact-grid rule; upper bound of the 11-25 patient arm bucket
+2	figures[0].caption; evidence[0].body; evidence[0].method; summary	parameter	smallest group in Fig. 1A and in the simulation; the 2 in the Cox bound 2/sqrt(N)
+12	figures[0].caption	parameter	largest group drawn in Fig. 1A
+10	evidence[0].body; figures[0].caption	parameter	upper bound of the 2-10 patient arm bucket; the 10 in N/10, the largest planted printed-N shortfall
+26	evidence[0].body	parameter	lower bound of the 26-100 patient arm bucket
+100	evidence[0].body; figures[0].caption	parameter	upper bound of the 26-100 patient arm bucket; percent scale in 100/N and 100(N-1)/N
+500	evidence[0].method	parameter	largest simulated arm
+40	evidence[0].body	parameter	printings of each simulated trial (5 interval types x 4 roundings x 2 layouts; 06_simulate.py)
+0.9	evidence[0].method	parameter	factor of the Greenwood rule (rules.py)
+1	summary; evidence[0].body; evidence[0].method; figures[0].caption; followups[1].a	parameter	the 1 in 1/N, (N-1)/N, S(1-S), and 1/S - 1; the 1 in "1 to N/10" (planted shortfall); "1-year" rate
+0	figures[0].caption	parameter	Kaplan-Meier estimates of 0 and 100% lie outside the gray zones
+4	evidence[0].method	parameter	the 4 in the Cox bound: each information term p(1-p) is at most 1/4
+6	figures[0].caption	identifier	month 6 (time point of NCT01721772 outcome measures 3 and 9)
+18	figures[0].caption	identifier	month 18 (time point of NCT01721772 outcome measure 9)
+28	summary; data[0]; terms.levels[0].plan	identifier	December 28, 2026, the API data timestamp (registry.data_timestamp in numbers.json)

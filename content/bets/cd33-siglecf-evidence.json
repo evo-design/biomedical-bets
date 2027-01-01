@@ -1,0 +1,182 @@
+{
+  "slug": "cd33-siglecf-evidence",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Open Targets",
+    "Mouse knockouts",
+    "Orthology"
+  ],
+  "title": "Most mouse-knockout evidence for *CD33* in Open Targets may come from *Siglecf*, a gene outside its MGI class",
+  "short": "*CD33* evidence from *Siglecf*",
+  "card": "Knockouts of *Siglecf*, an eosinophil gene, supplied 64.5% to 75.3% of *CD33*'s knockout evidence rows in three releases. This widely used drug-target resource would thus credit *CD33* with another gene's phenotypes.",
+  "significance": "Most of the mouse-knockout evidence used by the Open Targets Platform to link *CD33* to diseases may come from mice lacking a different gene, *Siglecf*, which encodes an eosinophil receptor and belongs to another curated homology class. The platform maps each knockout to human genes through a route that accepts every co-ortholog, and the same route credits knockouts of *Fcgr3*, an activating receptor gene, to *FCGR2B*, an inhibitory one. Evidence from mouse genes outside a target's class is rare, under 1% of rows in each release, but makes up most of the animal-model evidence of several dozen targets. This would be interesting because Open Targets is widely used to choose drug targets, and a mapping choice of this kind can credit one gene with another gene's knockout phenotypes.",
+  "summary": "We propose that most of the International Mouse Phenotyping Consortium (IMPC) knockout evidence attached to *CD33* by the Open Targets Platform comes from knockouts of *Siglecf*. This gene encodes an eosinophil Siglec, and the Mouse Genome Informatics (MGI) homology classes group it with *SIGLEC5* and *SIGLEC14* rather than with *CD33*. Open Targets combines evidence linking targets to diseases, including animal-model evidence in which the phenotypes of IMPC knockouts are matched to disease phenotypes by PhenoDigm [1][2]. PhenoDigm's standard pipeline maps mouse to human genes with Ensembl orthology calls, and its developers applied a stricter one-to-one mapping in a 2024 analysis [3]. An issue raised in the Open Targets tracker in 2017 had already proposed restricting the feed to orthologs only. Siglec-F is the CD33-related Siglec of mouse eosinophils, and mice lacking it have more eosinophils in the lung after allergen challenge [4].\n\nIn releases 25.12, 26.09, and 26.12, *Siglecf* knockouts supply 71 of 110 (64.5%), 125 of 166 (75.3%), and 18 of 26 (69.2%) of *CD33*'s IMPC evidence rows. The rest come from *Cd33* and *Siglech*, the two mouse genes in *CD33*'s MGI classes (Fig. 1A, B). In 26.12, 13 of the 21 diseases linked to *CD33* through IMPC rest only on *Siglecf* rows. The same mapping gives *FCGR2B*, the gene of the inhibitory Fcγ receptor, 39.7% to 79.2% of its rows from *Fcgr3*, the gene of an activating receptor [5]. In 25.12 it gave *DNMT3B* 91.0% of its rows from *Dnmt3c*, a rodent duplicate of *Dnmt3b* that methylates retrotransposons in the male germ line [6], although 26.12 has no *Dnmt3c* rows. Across the platform, rows from mouse genes outside the target's class are rare, making up 0.82%, 0.22%, and 0.17% of assessable rows in the three releases (Fig. 1C). In 26.12, though, they are the only support for 1,169 target-disease associations whose sole data type is animal model, 12 of them for *CD33* and 34 for *FCGR2B* (Fig. 1D).\n\nIf the claim is right, much of *CD33*'s animal-model evidence in Open Targets reflects the phenotypes of another gene's knockouts. Associations built only on those rows would then describe *Siglecf* rather than *CD33*. Ensembl Compara calls *Siglecf* a many-to-many co-ortholog of *CD33*, as it does *Cd33* itself, so the mapping follows one public resource and conflicts with another. The rows shift between releases and are a small share of the platform, and no one has measured whether any decision about a target relied on them. Recomputing the animal-model scores of *CD33* and *FCGR2B* with rows restricted to mouse genes in each target's MGI class would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: stacked bars of the IMPC evidence rows of CD33, FCGR2B, and DNMT3B by contributing mouse gene in three Open Targets releases, a diagram linking human CD33, SIGLEC6, SIGLEC14, and SIGLEC5 to mouse Cd33, Siglech, and Siglecf by MGI homology class with the Siglecf-to-CD33 mapping dashed, bars of the platform-wide share of rows outside the target's class by release, and bars of the release 26.12 associations that rest only on such rows for the top targets, CEACAM5, and CD33.",
+      "caption": "Knockouts of *Siglecf* supply most of *CD33*'s IMPC evidence in Open Targets. (A) IMPC evidence rows of three targets by contributing mouse gene in releases 25.12, 26.09, and 26.12 (blue, mouse genes in the target's MGI homology class; magenta, a mouse gene outside it; percentages, share of rows from that gene; right, total rows). *DNMT3B* has no *Dnmt3c* rows in 26.12. (B) MGI homology classes around *CD33*. *CD33* shares classes with *Cd33* (together with *SIGLEC6*) and with *Siglech*, whereas *Siglecf* shares a class with *SIGLEC5* and *SIGLEC14*; the dashed line marks the mapping that assigns *Siglecf* knockouts to *CD33*. (C) Share of all assessable IMPC rows that come from mouse genes outside the target's class (rows whose human gene has no MGI class are excluded). (D) Release 26.12 target-disease associations whose only data type is animal model and whose IMPC rows all come from mouse genes outside the target's class: the ten targets with the most, then *CEACAM5* and *CD33*. Magenta, *FCGR2B* and *CD33*.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Knockouts of *Siglecf* supply most of *CD33*'s IMPC evidence rows in three Open Targets releases.",
+      "body": "Each IMPC evidence row in Open Targets links a human target and a disease to the mouse gene whose knockout was phenotyped. For *CD33*, *Siglecf* knockouts account for 71 of 110 rows in release 25.12 (64.5%), 125 of 166 in 26.09 (75.3%), and 18 of 26 in 26.12 (69.2%). The remaining rows come from *Cd33* (21, 11, and 3 rows) and *Siglech* (18, 30, and 5 rows). Of the diseases linked through IMPC, 59 of 96 rest only on *Siglecf* rows in 25.12, 99 of 136 in 26.09, and 13 of 21 in 26.12. In 26.12, *CD33* has 535 direct associations, 21 of them with animal-model evidence, and 20 of those rest on animal-model evidence alone. For 12 of the 20, every IMPC row comes from a mouse gene outside *CD33*'s class.",
+      "limitations": "The counts are evidence rows and associations. We did not recompute association scores, which weigh rows by phenotype similarity and combine data types. Total IMPC rows went from 1,563,525 in 25.12 to 6,911,070 in 26.09 and 893,414 in 26.12. Rows from inside the class fell with the rest (*Dnmt3b* rows for *DNMT3B* from 747 to 8 and *Fcgr2b* rows for *FCGR2B* from 488 to 11 between 26.09 and 26.12), so the 26.12 counts are small and the shares move between releases.",
+      "data": "Open Targets Platform release files evidence_impc (25.12, 26.09, 26.12) and association_by_datatype_direct (26.12); MGI HOM_MouseHumanSequence report (December 21, 2026); HGNC complete set (December 18, 2026).",
+      "method": "A row is inside the target's class when its mouse gene (MGI id) shares an MGI homology class with the human target (HGNC id, from the Ensembl gene id), and outside when it does not or when the mouse gene is absent from the classes. A disease rests only on outside rows when all of its rows for the target are outside."
+    },
+    {
+      "heading": "MGI groups *Siglecf* with *SIGLEC5* and *SIGLEC14*, while *CD33*'s own classes contain only *Cd33* and *Siglech*.",
+      "body": "In the MGI homology report, *CD33* belongs to two classes, one with mouse *Cd33* (and human *SIGLEC6*) and one with *Siglech*. *Siglecf* belongs to a third class, with human *SIGLEC5* and *SIGLEC14* (Fig. 1B). Siglec-F is the CD33-related Siglec expressed on mouse eosinophils, and its knockout mice develop more eosinophilic lung inflammation after allergen challenge. The same study names human Siglec-8 as its functional counterpart [4], so the knockout phenotypes describe an eosinophil receptor. Open Targets assigns the rows to *CD33* through PhenoDigm [2], whose standard pipeline joins mouse and human genes by Ensembl orthology calls rather than a one-to-one mapping [3]. Ensembl Compara lists *Siglecf*, *Cd33*, and *Siglech* each as many-to-many orthologs of *CD33*. Of *CD33*'s residues, 49.2% are identical in *Siglecf*, compared with 42.6% in *Cd33*, although only 31.5% of the longer Siglec-F protein is identical in CD33, compared with 46.4% of Cd33.",
+      "limitations": "MGI's classes are one curated view of orthology. Compara reaches a different answer for the same genes, and sequence identity alone does not separate *Siglecf* from *CD33*.",
+      "data": "MGI HOM_MouseHumanSequence report; Ensembl REST homology endpoint (release 116) for *CD33*, *FCGR2B*, and *DNMT3B*.",
+      "method": "Classes were read from the MGI report by gene symbol. Compara orthology types and percent identities were read for each human target and each mouse gene that contributes rows."
+    },
+    {
+      "heading": "The same mapping sends knockouts of the activating receptor gene *Fcgr3* to *FCGR2B* and once sent *Dnmt3c* knockouts to *DNMT3B*.",
+      "body": "*FCGR2B* encodes the inhibitory Fcγ receptor in both species, whereas mouse FcγRIII, encoded by *Fcgr3*, is an activating receptor [5]. *Fcgr3* knockouts supply 489 of 1,030 *FCGR2B* rows in 25.12 (47.5%), 321 of 809 in 26.09 (39.7%), and 42 of 53 in 26.12 (79.2%), and MGI places *Fcgr3* in a class with *FCGR2A*, not *FCGR2B*. In 26.12, 34 of the 45 diseases linked to *FCGR2B* through IMPC rest only on *Fcgr3* rows. *Dnmt3c*, a rodent duplicate of *Dnmt3b* needed for male fertility [6], is absent from the MGI classes. It supplied 424 of 466 *DNMT3B* rows in 25.12 (91.0%) and 278 of 1,025 in 26.09 (27.1%), and none of the 8 *DNMT3B* rows in 26.12.",
+      "limitations": "Knockouts of an activating receptor and of its inhibitory counterpart can give opposite phenotypes, but we did not classify the direction of each phenotype. The *DNMT3B* case shows that the pattern can disappear between releases.",
+      "data": "As in the first item.",
+      "method": "As in the first item, for *FCGR2B* and *DNMT3B*."
+    },
+    {
+      "heading": "Rows from outside the target's class are rare platform-wide but are the only support for 1,169 associations in release 26.12.",
+      "body": "Across all targets, rows from mouse genes outside the target's MGI class make up 12,792 of 1,552,584 assessable IMPC rows in 25.12 (0.82%), 15,096 of 6,887,022 in 26.09 (0.22%), and 1,479 of 891,860 in 26.12 (0.17%) (Fig. 1C). They affect 138, 85, and 52 targets. In 26.12, 1,169 direct associations across 52 targets have animal model as their only data type and rest entirely on such rows. The targets with the most include *IFT70B* (146), *CYP4F11* and *CYP4F12* (70 each), *CST3* (69), and *FCGR2B* and *FCGR2C* (34 each), and *CEACAM5* has 23 (Fig. 1D).",
+      "limitations": "Rows whose human gene has no MGI class are left out of the rates, and we did not examine why each of the other targets draws rows from outside its class.",
+      "data": "As in the first item.",
+      "method": "Associations were taken from the 26.12 direct associations by data type; an association is counted when its only data type is animal_model and all its assessable IMPC rows are outside the target's class."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Ensembl Compara calls every one of these mouse genes an ortholog of the human target, so the mapping follows a public resource.",
+      "body": "Compara lists *Siglecf*, *Fcgr3*, and *Dnmt3c* as many-to-many or one-to-many orthologs of *CD33*, *FCGR2B*, and *DNMT3B*, and it treats *Cd33* no differently from *Siglecf*. CD33-related Siglecs and Fc receptors expanded separately in rodents and primates, so a one-to-one partner may not exist, and choosing MGI's classes over Compara is a judgment. On this view the rows are co-ortholog evidence rather than errors, and the question is how they should be labeled or weighted."
+    },
+    {
+      "heading": "Rows from outside the target's class are rare, and the pattern changes between releases.",
+      "body": "Such rows are under 1% of assessable IMPC rows in every release examined, and the share fell from 0.82% to 0.17% between 25.12 and 26.12. The number of such rows rose from 12,792 to 15,096 in 26.09, when the release grew more than fourfold, before falling to 1,479. *DNMT3B* went from 91.0% of rows from *Dnmt3c* to none, and the *FCGR2B* share moved between 39.7% and 79.2%. For most targets the issue does not arise, and the cases named here may change again with the next IMPC data release."
+    },
+    {
+      "heading": "No one has shown that these rows changed a decision about *CD33* or any other target.",
+      "body": "Animal-model evidence is one of several data types, and *CD33* has 535 direct associations in 26.12, of which only 20 rest on animal-model evidence alone. Users may weigh genetic, clinical, and literature evidence far more. Whether the *Siglecf* rows moved *CD33* up any ranking, or shaped a safety or efficacy judgment, has not been measured."
+    },
+    {
+      "heading": "*Siglecf* knockouts might still be informative about *CD33*, since both encode inhibitory CD33-related Siglecs.",
+      "body": "Siglec-F belongs to the same CD33-related Siglec family as CD33 [4], and both are thought to signal through inhibitory motifs, so some phenotypes of *Siglecf* knockouts could reflect functions that *CD33* also has. Rows from a family member are then weaker evidence rather than wrong evidence. This objection applies less to *Fcgr3*, which encodes an activating receptor mapped to an inhibitory one."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Rescore with a class filter",
+        "plan": "Recompute the animal-model scores and association scores of *CD33*, *FCGR2B*, and the other affected targets in releases 25.12, 26.09, and 26.12 with IMPC rows restricted to mouse genes in each target's MGI class, and compare their ranks among targets for the same diseases.",
+        "outcomes": "Large drops for *CD33* and *FCGR2B* would show that the out-of-class rows drive their animal-model evidence. Small drops would mean the rows add noise without moving ranks. No change would make the issue a labeling matter."
+      },
+      {
+        "title": "Test the rows against other orthology resources",
+        "plan": "Classify every contributing mouse gene with Ensembl one-to-one calls, HGNC Comparison of Orthology Predictions, and MGI, and count the rows that every resource places outside the target.",
+        "outcomes": "Rows that all resources reject would be clear mapping errors. Rows accepted by only some resources would call for a co-ortholog label. Rows that all resources accept would leave MGI as the outlier."
+      },
+      {
+        "title": "Trace the rows into target views",
+        "plan": "Check whether the *Siglecf* and *Fcgr3* phenotypes appear in the mouse phenotype and safety summaries shown for *CD33* and *FCGR2B*, and compare with how the platform's documentation describes the source of animal-model evidence.",
+        "outcomes": "If out-of-class phenotypes appear as the target's own, users would see them without a label. Phenotypes present but marked would limit the issue to scoring, and absence from the summaries would confine it to the evidence tables."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which other targets draw their animal-model evidence from outside their class?",
+      "a": "In release 26.12, 52 targets have associations that rest only on out-of-class IMPC rows, led by *IFT70B*, *CYP4F11*, *CYP4F12*, and *CST3*. Several of the leading targets come from gene families with duplications specific to primates or rodents, such as the cytochrome P450 4F, semenogelin, and carcinoembryonic antigen families, where one mouse knockout can map to several human genes."
+    },
+    {
+      "q": "Would a simple label fix the problem?",
+      "a": "Each row already records the mouse gene, so a flag for rows whose mouse gene lies outside the target's MGI class, or that Compara calls many-to-many, could be added without discarding data. An issue raised in the Open Targets tracker in 2017 proposed restricting the feed to orthologs. A flag would let users choose."
+    }
+  ],
+  "prior_art": "The evidence rows are public in the Open Targets release files, and the mechanism is partly documented. PhenoDigm's gene mapping relies on Ensembl orthology [3], and Open Targets maps IMPC mouse genes to human targets through PhenoDigm's gene table without a filter on orthology type. An issue raised in the Open Targets tracker in 2017 noted that \"we should restrict to orthologs only, not all promiscuous genes.\" The biology of the genes involved is established: Siglec-F is an eosinophil Siglec [4], FcγRIII is an activating and FcγRIIB an inhibitory receptor [5], and *Dnmt3c* is a rodent duplicate of *Dnmt3b* [6]. We add the named cases, their shares across three releases, the platform-wide rates, and the count of associations that rest only on rows from mouse genes outside the target's homology class.",
+  "data": [
+    {
+      "name": "Open Targets Platform release files",
+      "detail": "evidence_impc for releases 25.12, 26.09, and 26.12, and association_by_datatype_direct for 26.12.",
+      "links": [
+        {
+          "label": "ftp.ebi.ac.uk/pub/databases/opentargets",
+          "url": "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/"
+        }
+      ]
+    },
+    {
+      "name": "MGI homology classes",
+      "detail": "HOM_MouseHumanSequence report of mouse-human homology classes.",
+      "links": [
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    },
+    {
+      "name": "HGNC and Ensembl",
+      "detail": "HGNC complete set for gene identifiers; Ensembl REST homology (Compara, release 116).",
+      "links": [
+        {
+          "label": "genenames.org",
+          "url": "https://www.genenames.org/download/"
+        },
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    },
+    {
+      "name": "Open Targets issue tracker",
+      "detail": "Issue 64 (2017) on restricting the PhenoDigm feed to orthologs.",
+      "links": [
+        {
+          "label": "github.com/opentargets/issues/issues/64",
+          "url": "https://github.com/opentargets/issues/issues/64"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Ochoa et al. 2023, Nucleic Acids Research. “The next-generation Open Targets Platform: reimagined, redesigned, rebuilt.”",
+      "url": "https://doi.org/10.1093/nar/gkac1046"
+    },
+    {
+      "n": 2,
+      "text": "Smedley et al. 2013, Database. “PhenoDigm: analyzing curated annotations to associate animal models with human diseases.”",
+      "url": "https://doi.org/10.1093/database/bat025"
+    },
+    {
+      "n": 3,
+      "text": "Cacheiro et al. 2024, Disease Models & Mechanisms. “Computational identification of disease models through cross-species phenotype comparison.”",
+      "url": "https://doi.org/10.1242/dmm.050604"
+    },
+    {
+      "n": 4,
+      "text": "Zhang et al. 2007, Blood. “Defining the in vivo function of Siglec-F, a CD33-related Siglec expressed on mouse eosinophils.”",
+      "url": "https://doi.org/10.1182/blood-2006-08-039255"
+    },
+    {
+      "n": 5,
+      "text": "Junker et al. 2020, Frontiers in Immunology. “Fc gamma receptors and their role in antigen uptake, presentation, and T cell activation.”",
+      "url": "https://doi.org/10.3389/fimmu.2020.01393"
+    },
+    {
+      "n": 6,
+      "text": "Barau et al. 2016, Science. “The DNA methyltransferase DNMT3C protects male germ cells from transposon activity.”",
+      "url": "https://doi.org/10.1126/science.aah5143"
+    }
+  ],
+  "sketch": "sketches/cd33-siglecf-evidence.svg"
+}

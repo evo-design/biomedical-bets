@@ -1,0 +1,227 @@
+{
+ "slug": "gck-arg63-gkrp",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Metabolism",
+ "modality": "Gene function",
+ "topics": [
+  "Variant interpretation",
+  "Glucokinase",
+  "Protein interactions"
+ ],
+ "title": "The uncertain *GCK* allele Arg63Cys may selectively lose GKRP binding, as nearly all Arg63 changes do in yeast",
+ "short": "GCK Arg63Cys and GKRP",
+ "card": "Yeast maps suggest the uncertain allele Arg63Cys of glucokinase, the body's blood-sugar sensor, loses binding to its liver regulator GKRP while staying active and stable. Standard variant tests would miss this.",
+ "significance": "A rare change in glucokinase, the enzyme that lets the pancreas and liver sense blood sugar, may release the liver’s brake on it while leaving the enzyme active and stable. The change, Arg63Cys, is listed as of uncertain significance. In yeast, like nearly every other change at that position, it makes normal amounts of active enzyme but fails to bind GKRP, the liver protein that holds glucokinase in the nucleus between meals. The tests usually used to classify glucokinase variants measure activity and stability. By those tests it looks normal or slightly overactive, so they would miss this defect. If the binding loss holds in liver cells, judging Arg63Cys will need liver assays and data on carriers’ glucose and blood fats as well as enzyme kinetics.",
+ "summary": "We propose that Arg63Cys, a rare variant of the glucokinase gene *GCK* listed in ClinVar as of uncertain significance, loses binding to the glucokinase regulatory protein (GKRP) while keeping the enzyme’s activity and abundance, as nearly every substitution at arginine 63 does in published yeast maps. Glucokinase phosphorylates glucose in pancreatic beta cells and in the liver, and variants that lower or raise its activity cause the mild high blood sugar of GCK-MODY or low blood sugar from excess insulin [1]. In the liver, GKRP binds glucokinase when glucose is low and holds it in the nucleus [2]. Yeast assays have scored nearly every possible single amino acid change in human glucokinase for activity [1], abundance [3], and, in a 2026 preprint, binding to GKRP by a reverse two-hybrid screen, in which yeast grow better when the two proteins fail to bind [4]. All three score sets are public in MaveDB [5]. The preprint noted that binding fell further than abundance around residues 60 to 70 and confirmed one Arg63 substitution, Arg63Asn, as a specific binding defect [4]. Structural studies place Arg63 against GKRP [6][7][8]. The preprint did not report whether Arg63 stands out across the whole protein or whether any variant found in people shares its profile.\n\nWe combined the three score sets, in which synonymous variants score about 1 and nonsense variants about 0, and called a substitution retained when its activity exceeded 0.65 and its abundance 0.75. Of 16 substitutions measured at Arg63, 12 were retained, and 11 of these scored below 0.25 for GKRP binding, compared with 1 of 61 retained substitutions at the five residues on either side (Fig. 1A). Among 219 residues with at least four retained substitutions, Arg63 had the lowest median binding score, −0.028, followed by Tyr215 at 0.26 (Fig. 1B). Arg63 stayed first under three pairs of thresholds, when only precisely measured variants were used, when substitutions listed in ClinVar were removed (Fig. 1D), and in a threshold-free ranking of 426 residues. Most retained Arg63 substitutions made the enzyme more active, as kinetic studies found for Arg63Ser, Arg63Asp, Arg63Glu, and Arg63Gly [9][8]. Overactivity alone rarely lowered binding elsewhere in the protein. The share of retained variants scoring below 0.25 rose with activity but reached only 1.5% above an activity of 2. Arg63Phe, by contrast, lost binding at an activity of 0.94 (Fig. 1C, E).\n\nArg63Cys scored 1.24 for activity, 1.10 for abundance, and −0.02 for binding, while the synonymous change at the same codon scored 0.90, 0.98, and 0.96 (Fig. 2B). Of 620 ClinVar *GCK* missense variants with a germline classification, stated review criteria, and all three scores, it was the only one that still cleared every threshold after each score was moved 1.96 standard errors in the unfavorable direction (Fig. 2A). Each of the 11 low-binding Arg63 substitutions, Arg63Cys included, scored below all 20 of its closest matches in activity and abundance elsewhere in the protein (Fig. 2C). The preprint listed rare variants that might affect only GKRP binding, using an upper bound of 1.18 for wild-type-like activity [4]. Arg63Cys is above that bound and not on the list. In the crystal structure of human glucokinase with rat GKRP, the Arg63 side chain lies 3.5 Å from GKRP Phe465 [6]. Residues touching GKRP had lower binding scores than the rest of the protein, as expected if the scores measure binding (Fig. 2D, E). If Arg63Cys frees glucokinase from GKRP in liver cells, carriers may resemble people whose GKRP restrains glucokinase less, who have lower fasting glucose and higher triglycerides [10][11]. Interpreting the variant would then require liver assays and carrier data as well as enzyme kinetics. Measuring nuclear retention of Arg63Cys in hepatocytes at low glucose would be the most direct test.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-part figure showing GKRP interaction scores of substitutions at glucokinase residues 58 to 68, the ranking of 219 residues by median interaction with Arg63 first, activity against interaction for retained variants with Arg63 substitutions marked, Arg63 against the next-ranked residue under nine threshold and filter choices, and the share of low-interaction variants by activity elsewhere in the protein.",
+   "caption": "Substitutions at glucokinase Arg63 lose GKRP binding while keeping activity and abundance, more selectively than at any other residue. Scores come from three yeast assays (activity, abundance, and GKRP binding by reverse two-hybrid), each scaled so that synonymous variants score about 1 and nonsense variants about 0; retained means activity above 0.65 and abundance above 0.75. (A) GKRP interaction scores of all measured substitutions at residues 58 to 68; filled points are retained, Arg63 in magenta. The dashed line marks 0.25 and the dotted line 1. Of 12 retained Arg63 substitutions, 11 score below 0.25, against 1 of 61 at the flanking residues (Ser64Pro). (B) Median interaction score of retained substitutions at each of 219 residues with at least four, ranked; the dashed line marks 0.25. (C) Activity and interaction of 2,146 retained missense variants; letters mark the Arg63 substitutions, and open triangles at the panel edges mark variants beyond the axes. (D) Median interaction of Arg63 (magenta) and of the next-ranked residue (gray) under three pairs of activity and abundance thresholds, in all variants, in variants with standard errors below 0.2 in all three assays, and after removing substitutions listed in ClinVar; Arg63 ranks first in all nine (71 to 284 residues ranked). (E) Share of retained variants scoring below 0.25 for interaction in four activity bins (0.65 to 1.18, 1.18 to 1.5, 1.5 to 2, and above 2), outside residues 58 to 68 and 215 (1,147, 418, 305, and 196 variants).",
+   "after": 2
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Five-part figure showing activity against interaction for ClinVar glucokinase variants with Arg63Cys in the low-interaction region, the three scores of Arg63Cys and the synonymous Arg63 change with intervals, Arg63 substitutions against matched controls, the glucokinase and GKRP structure with Arg63 at the contact, and residues near GKRP ranking low for interaction.",
+   "caption": "Arg63Cys, a ClinVar variant of uncertain significance, matches the Arg63 profile, and Arg63 touches GKRP in the crystal structure. (A) Activity and interaction scores of 620 ClinVar *GCK* missense variants with a germline classification, stated review criteria, and all three scores; filled points have abundance above 0.75 and are colored by ClinVar class (VUS, uncertain significance; pathogenic and benign include likely pathogenic and likely benign; other means conflicting or uncertain risk allele). The shaded region passes the activity and interaction thresholds. Arg63Cys is shown with 95% intervals (1.96 standard errors); Ser336Thr and Val305Met also pass the thresholds but not after their scores are moved 1.96 standard errors in the unfavorable direction. (B) Scores of Arg63Cys and of the synonymous change at codon 63 (Arg63=) with 95% intervals; dashed lines mark the thresholds (0.65, 0.75, and 0.25). (C) Interaction scores of the 11 low-binding Arg63 substitutions (magenta) and, for each, of the 20 retained substitutions outside residues 58 to 68 closest in activity and abundance (gray); the dashed line marks 0.25. (D) C-alpha trace of human glucokinase (blue) and rat GKRP (violet) in PDB 4LC9, projected onto a plane through both centers; the Arg63 side chain (magenta) reaches within 3.5 Å of GKRP Phe465 (dark violet). (E) Residues ranked by median interaction of retained substitutions as in Fig. 1B, limited to the 204 resolved in the structure (dashed line, 0.25); the 9 within 4 Å of GKRP (blue, Arg63 in magenta) have a median of 0.62 against 0.94 for the other 195 (one-sided Mann–Whitney P = 0.0046).",
+   "after": 3
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Eleven of twelve Arg63 substitutions that keep activity and abundance lose GKRP binding, compared with one of 61 at the flanking residues.",
+   "body": "Of 16 Arg63 substitutions measured in all three assays [1][3][4], 12 kept activity above 0.65 and abundance above 0.75, and 11 of those scored below 0.25 for GKRP binding, with a median of −0.028. The exception was Arg63Lys, which keeps the positive charge and scored 0.67. At the five residues on either side, 61 substitutions were retained, with a median of 0.93, and only Ser64Pro scored below 0.25. The synonymous change at Arg63 scored 0.96. The preprint that produced the binding scores tested Arg63Asn individually and found lower binding with protein levels like the wild type [4], so one Arg63 substitution has been checked outside the pooled screen.",
+   "limitations": "All three scores come from pooled yeast screens, and some Arg63 substitutions have wide standard errors for abundance. The thresholds are conventional cut points rather than values calibrated against known binding defects.",
+   "data": "MaveDB urn:mavedb:00000096-a-1 (activity), 00000096-b-1 (abundance), and 00001247-a-1 (GKRP interaction)",
+   "method": "Score sets were joined on the protein change, keeping variants measured in all three assays (7,891 variants, 7,176 of them missense). A substitution was retained with activity above 0.65 and abundance above 0.75, and counted as low-binding with an interaction score below 0.25. Flanking residues were positions 58 to 62 and 64 to 68."
+  },
+  {
+   "heading": "Arg63 has the lowest median binding score of 219 residues and stays first under every threshold and filter tried.",
+   "body": "Ranking residues with at least four retained substitutions by their median interaction score put Arg63 first at −0.028, well below Tyr215 (0.26) and Val305 (0.31). Arg63 was also the only residue at which at least half of the retained substitutions scored below 0.25 (Fig. 1B). It ranked first with activity and abundance thresholds of 0.50 and 0.58, 0.65 and 0.75, or 0.80 and 0.80. Under each pair it also ranked first in variants with standard errors below 0.2 in every assay (where every retained Arg63 substitution was low, 6 of 6 at the main thresholds) and after removing every substitution listed in ClinVar (10 of 11 low at the main thresholds), with 71 to 284 residues ranked (Fig. 1D). A threshold-free ranking of 426 residues with at least 10 measured substitutions by median interaction minus abundance, the measure the preprint used [4], also put Arg63 first (−0.86, against −0.53 for the next residue).",
+   "limitations": "Every ranking reuses the same experiments, so the alternatives test sensitivity to analysis choices rather than replicate the result. Residues with few measured substitutions could not be ranked, and no correction was made for picking out the top residue.",
+   "data": "MaveDB GCK activity, abundance, and GKRP interaction score sets; ClinVar variant summary (December 22, 2026)",
+   "method": "Residues needed at least four retained missense substitutions to be ranked by the median interaction score of those substitutions. The ClinVar filter removed every *GCK* protein change from single-nucleotide records in the ClinVar summary on transcript NM_000162.5. The threshold-free measure is the difference between interaction and abundance scores over all measured missense substitutions."
+  },
+  {
+   "heading": "Most Arg63 substitutions raise activity, but overactivity rarely lowers GKRP binding elsewhere in glucokinase.",
+   "body": "Nine of the 12 retained Arg63 substitutions scored above 1.18 for activity, and their median activity was 1.54, compared with 1.13 for all 2,146 retained missense variants. Kinetic studies agree. Arg63Ser [9] and Arg63Asp, Arg63Glu, and Arg63Gly [8] activate the enzyme, while Arg63Trp behaves like the wild type [8]. GKRP binds glucokinase in its inactive, open form [4], so an overactive enzyme might bind less well. Outside residues 58 to 68 and the next-ranked residue, 215, however, the share of retained variants scoring below 0.25 for binding was 0.2% at activities up to 1.18 (2 of 1,147), 0.5% from 1.18 to 1.5, 0.7% from 1.5 to 2, and 1.5% above 2 (3 of 196) (Fig. 1E). At Arg63, substitutions with ordinary or low activity lost binding too: Arg63Phe (activity 0.94), Arg63Leu (0.63), and Arg63Ile (0.24) scored 0.05, 0.07, and 0.09.",
+   "limitations": "Activity in yeast is growth on glucose rather than enzyme kinetics, and a change in shape peculiar to Arg63 could still lower binding indirectly. Arg63Leu and Arg63Ile fall below the activity threshold and are not counted in the main comparison. The low-binding share rises steadily across the four activity bins, so overactivity may weaken binding slightly, although each bin holds only 2 or 3 low-binding variants.",
+   "data": "MaveDB GCK activity, abundance, and GKRP interaction score sets",
+   "method": "Retained missense variants outside positions 58 to 68 and 215 were binned by activity at 1.18, 1.5, and 2, and the share with an interaction score below 0.25 was counted in each bin. The value 1.18 is the preprint’s upper bound for wild-type-like activity [4]."
+  },
+  {
+   "heading": "Arg63Cys is the only ClinVar *GCK* variant that clears every threshold even after allowing for measurement error.",
+   "body": "Arg63Cys (ClinVar 447391, rs754479025, c.187C>T) scored 1.244 for activity (standard error 0.046), 1.097 for abundance (0.060), and −0.021 for binding (0.060). Moving each score 1.96 standard errors in the unfavorable direction left 1.15, 0.98, and 0.10, still past all three thresholds (Fig. 2B). Among 620 *GCK* missense variants in ClinVar with a germline classification, stated review criteria, and all three scores, three cleared the plain thresholds (Arg63Cys, Ser336Thr, and Val305Met) and only Arg63Cys survived the shift (Fig. 2A). Its 20 closest matches in activity and abundance outside residues 58 to 68 had a median binding score of 1.02, and none scored lower than Arg63Cys. The same held for each of the 11 low-binding Arg63 substitutions (Fig. 2C). ClinVar lists Arg63Cys as of uncertain significance or an uncertain risk allele from 3 submitters, and gnomAD v4.1 counts it on 17 of about 1.6 million alleles.",
+   "limitations": "The matched-control comparison is exploratory. ClinVar classifications of *GCK* variants mostly concern GCK-MODY and say little about liver regulation, so they cannot calibrate the binding score.",
+   "data": "ClinVar variant summary (December 22, 2026); gnomAD v4.1 exomes and genomes; MaveDB GCK score sets",
+   "method": "Eligible ClinVar records were GRCh38 single-nucleotide variants on NM_000162.5 with germline origin and a review status of criteria provided or higher, one per protein change. Matched controls were the 20 retained substitutions outside positions 58 to 68 with the smallest summed absolute difference in activity and abundance."
+  },
+  {
+   "heading": "Arg63 touches GKRP in the crystal structure, and the binding scores are lowest at the interface.",
+   "body": "In PDB 4LC9, human glucokinase bound to rat GKRP [6], the Arg63 side-chain nitrogen NE lies 3.54 Å from the ring of GKRP Phe465 (Fig. 2D). A structure of the frog proteins places the equivalent residue, Arg56, in the interface [7], and a 2025 study concluded that GKRP occludes Arg63 [8]. As a check that the interaction scores measure binding, the 9 rankable residues within 4 Å of GKRP had a median binding score of 0.62, compared with 0.94 for the other 195 resolved residues (one-sided Mann–Whitney P = 0.0046). Arg63 was the lowest of them, followed by Lys143 at 0.45 (Fig. 2E).",
+   "limitations": "The structure pairs the pancreatic form of human glucokinase with rat GKRP, and a single contact does not show how much Arg63 contributes to binding. Several residues near GKRP, such as Glu67 and Leu47, kept median scores near 1.",
+   "data": "RCSB PDB 4LC9; MaveDB GCK score sets",
+   "method": "Distances are between heavy atoms of chain B (glucokinase) and chain A (GKRP). Interface residues had any heavy atom within 4 Å of GKRP, and the test compared residue medians from the ranking in Fig. 1B."
+  }
+ ],
+ "against": [
+  {
+   "heading": "All binding evidence comes from one yeast two-hybrid assay, and Arg63Cys has not been tested in liver cells, purified protein, or carriers",
+   "body": "The binding scores come from a reverse two-hybrid screen in yeast that pairs the pancreatic form of human glucokinase with human GKRP [4]. The liver and pancreatic forms differ only in their first 15 residues, far from GKRP [4], but fusion tags and folding in yeast could still shape the readout. Arg63Asn is the only Arg63 substitution tested individually, and it was tested in the same yeast system [4]. No hepatocyte, kinetic, or carrier measurement of Arg63Cys exists, so its effect in people is unknown."
+  },
+  {
+   "heading": "Arg63 lies in the activator site, and Arg63Cys may make the enzyme more active as well as freeing it from GKRP",
+   "body": "Most retained Arg63 substitutions scored as overactive, and Arg63Cys scored 1.24, above the 1.18 bound used for wild-type-like activity [4]. Purified Arg63Asp, Arg63Glu, and Arg63Gly respond to lower glucose concentrations than the wild type [8], and Arg63Ser activates the enzyme [9]. Arg63 is also the main contact of the activator drug dorzagliatin, and Arg63Asp lost almost all response to it [8]. Overactive glucokinase causes low blood sugar from excess insulin [1], so Arg63Cys still needs testing by enzyme kinetics. Part of its binding loss could also reflect a shift toward the active form that GKRP binds poorly."
+  },
+  {
+   "heading": "The thresholds and the focus on Arg63 are exploratory, and the map misses some known GKRP-binding defects",
+   "body": "The thresholds are conventional cut points, and no correction was made for picking the top residue among 219. Some variants known to lose GKRP binding in other assays fall outside the thresholds here. Thr60Ala, which GKRP fails to hold in the nucleus of liver-derived cells [2], scored 0.43 for binding, above the 0.25 threshold, and 0.42 for abundance. Val62Met, which shows no GKRP interaction in hepatocytes [12], scored 0.13 for binding but 0.50 for abundance, below the 0.75 threshold. Ala201Val, which shows the same nuclear defect as Thr60Ala [2], did pass (activity 0.72, abundance 0.91, binding 0.20). The map is therefore better at flagging selective defects than at ruling them out."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Test Arg63Cys in liver cells",
+    "plan": "Express the liver form of glucokinase, wild type, Arg63Cys, and Arg63Asn as a positive control, with GKRP in primary hepatocytes or HepG2 cells. Measure the nuclear share of glucokinase at low and high glucose and the amount of GKRP pulled down with it, and measure purified enzyme kinetics and GKRP inhibition side by side.",
+    "outcomes": "Lost nuclear retention at low glucose with near-normal kinetics would support a selective binding defect. Partial retention would make it a weaker defect, normal retention would point to a yeast-specific readout, and marked activation would make low blood sugar the main concern."
+   },
+   {
+    "title": "Look for carriers in biobanks",
+    "plan": "Find Arg63Cys carriers in exome-sequenced biobanks and compare their fasting glucose, HbA1c, triglycerides, and liver fat with matched non-carriers, using carriers of the common GKRP variant Pro446Leu in *GCKR* as a reference for the expected direction.",
+    "outcomes": "Lower glucose together with higher triglycerides would match a loss of GKRP restraint. Lower glucose alone would point to activation, and no difference in adequately powered data would argue that the yeast defect has little effect in people."
+   },
+   {
+    "title": "Score the other Arg63 variants",
+    "plan": "Measure Arg63His and Arg63Leu, also listed in ClinVar as of uncertain significance, in the same liver-cell and kinetic assays, together with their response to glucokinase activators that bind near Arg63.",
+    "outcomes": "Binding loss across all three would make Arg63 a residue where liver assays are routinely needed. Loss in Arg63Cys alone would narrow the claim to that allele, and differing activator responses would matter for treating carriers."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Would Arg63Cys change how carriers respond to glucokinase activators?",
+   "a": "Arg63 is the main contact of dorzagliatin, a glucokinase activator approved for type 2 diabetes in China in 2022, and the substitution Arg63Asp raised the drug concentration needed for half-maximal effect about 50-fold [8]. GKRP also covers Arg63 in the liver, which may help explain why dorzagliatin acts more on pancreatic than liver glucokinase [8]. How a cysteine at this position changes drug binding is unknown and could be measured with purified enzyme."
+  },
+  {
+   "q": "What would carriers’ metabolism look like if the binding loss is real?",
+   "a": "The common *GCKR* variant Pro446Leu weakens GKRP’s restraint on glucokinase and is linked to lower fasting glucose and higher triglycerides [10]. Genetic proxies for impaired glucokinase–GKRP interaction also predict higher triglycerides, LDL cholesterol, and risk of fatty liver disease and coronary artery disease [11]. Arg63Cys carriers may show a similar pattern, which carrier studies could test directly."
+  }
+ ],
+ "prior_art": "The binding scores come from a 2026 preprint that mapped GKRP interaction for 7,534 glucokinase substitutions. It reported binding falling further than abundance around residues 60 to 70, confirmed Arg63Asn as a specific binding defect, and listed rare variants that might affect only GKRP binding, a list that did not include Arg63Cys [4]. The authors’ public analysis notebook also has a section on residue 63. Structures place Arg63 (Arg56 in the frog enzyme) at the GKRP interface, where GKRP occludes it, and Arg63 substitutions activate the enzyme [6][7][8][9]. It is established that GKRP binding must be measured to interpret some glucokinase variants, from Val62Met and Gly72Arg [12] and earlier kinetic work [13] to a 2025 framework that counts GKRP assays as functional evidence [14]. We add Arg63 as the most selective residue in the protein and Arg63Cys as a clinical allele whose interaction-only profile survives measurement error.",
+ "data": [
+  {
+   "name": "MaveDB GCK score sets",
+   "detail": "Activity (urn:mavedb:00000096-a-1), abundance (urn:mavedb:00000096-b-1), and GKRP interaction (urn:mavedb:00001247-a-1) scores, with 7,891 variants measured in all three.",
+   "links": [
+    {
+     "label": "mavedb.org",
+     "url": "https://www.mavedb.org/score-sets/urn:mavedb:00001247-a-1"
+    }
+   ]
+  },
+  {
+   "name": "ClinVar variant summary",
+   "detail": "Release downloaded December 22, 2026; 620 germline *GCK* missense variants with stated review criteria and all three scores.",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/clinvar",
+     "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/447391/"
+    }
+   ]
+  },
+  {
+   "name": "gnomAD v4.1",
+   "detail": "Exome and genome allele counts for Arg63Cys (7-44153322-G-A, GRCh38).",
+   "links": [
+    {
+     "label": "gnomad.broadinstitute.org",
+     "url": "https://gnomad.broadinstitute.org/variant/7-44153322-G-A?dataset=gnomad_r4"
+    }
+   ]
+  },
+  {
+   "name": "RCSB PDB 4LC9",
+   "detail": "Crystal structure of human glucokinase bound to rat GKRP, used for contact distances.",
+   "links": [
+    {
+     "label": "rcsb.org/structure/4LC9",
+     "url": "https://www.rcsb.org/structure/4LC9"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Gersing et al. 2023, Genome Biology. “A comprehensive map of human glucokinase variant activity.”",
+   "url": "https://doi.org/10.1186/s13059-023-02935-8"
+  },
+  {
+   "n": 2,
+   "text": "Vincent et al. 2020, Scientific Reports. “A novel reverse two-hybrid method for the identification of missense mutations that disrupt protein–protein binding.”",
+   "url": "https://doi.org/10.1038/s41598-020-77992-1"
+  },
+  {
+   "n": 3,
+   "text": "Gersing et al. 2024, Genome Biology. “Characterizing glucokinase variant mechanisms using a multiplexed abundance assay.”",
+   "url": "https://doi.org/10.1186/s13059-024-03238-2"
+  },
+  {
+   "n": 4,
+   "text": "Gersing et al. 2026, bioRxiv (preprint). “Mapping the GCK–GKRP interaction landscape using deep mutational scanning by reverse two-hybrid screening.”",
+   "url": "https://doi.org/10.64898/2026.01.15.699699"
+  },
+  {
+   "n": 5,
+   "text": "Rubin et al. 2025, Genome Biology. “MaveDB 2024: a curated community database with over seven million variant effects from multiplexed functional assays.”",
+   "url": "https://doi.org/10.1186/s13059-025-03476-y"
+  },
+  {
+   "n": 6,
+   "text": "Beck and Miller 2013, Biochemistry. “Structural basis for regulation of human glucokinase by glucokinase regulatory protein.”",
+   "url": "https://doi.org/10.1021/bi400838t"
+  },
+  {
+   "n": 7,
+   "text": "Choi et al. 2013, Proceedings of the National Academy of Sciences. “Molecular basis for the role of glucokinase regulatory protein as the allosteric switch for glucokinase.”",
+   "url": "https://doi.org/10.1073/pnas.1300457110"
+  },
+  {
+   "n": 8,
+   "text": "Roman et al. 2025, Diabetes. “Functional and mechanistic explanation for the unique clinical success of the glucokinase activator dorzagliatin in the treatment of type 2 diabetes.”",
+   "url": "https://doi.org/10.2337/db25-0066"
+  },
+  {
+   "n": 9,
+   "text": "Šimčíková et al. 2017, Scientific Reports. “Evidence-based tailoring of bioinformatics approaches to optimize methods that predict the effects of nonsynonymous amino acid substitutions in glucokinase.”",
+   "url": "https://doi.org/10.1038/s41598-017-09810-0"
+  },
+  {
+   "n": 10,
+   "text": "Beer et al. 2009, Human Molecular Genetics. “The P446L variant in GCKR associated with fasting plasma glucose and triglyceride levels exerts its effect through increased glucokinase activity in liver.”",
+   "url": "https://doi.org/10.1093/hmg/ddp357"
+  },
+  {
+   "n": 11,
+   "text": "Wang et al. 2024, Cardiovascular Diabetology. “Impaired GK-GKRP interaction rather than direct GK activation worsens lipid profiles and contributes to long-term complications: a Mendelian randomization study.”",
+   "url": "https://doi.org/10.1186/s12933-024-02321-z"
+  },
+  {
+   "n": 12,
+   "text": "Arden et al. 2007, Diabetes. “Cell biology assessment of glucokinase mutations V62M and G72R in pancreatic β-cells: evidence for cellular instability of catalytic activity.”",
+   "url": "https://doi.org/10.2337/db06-1151"
+  },
+  {
+   "n": 13,
+   "text": "Pino et al. 2007, Journal of Biological Chemistry. “Glucokinase thermolability and hepatic regulatory protein binding are essential factors for predicting the blood glucose phenotype of missense mutations.”",
+   "url": "https://doi.org/10.1074/jbc.M610094200"
+  },
+  {
+   "n": 14,
+   "text": "Rajesh et al. 2025, International Journal of Molecular Sciences. “Functional characterization of glucokinase variants to aid clinical interpretation of monogenic diabetes.”",
+   "url": "https://doi.org/10.3390/ijms27010156"
+  }
+ ],
+ "sketch": "sketches/gck-arg63-gkrp.svg"
+}

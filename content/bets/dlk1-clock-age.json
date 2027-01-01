@@ -1,0 +1,252 @@
+{
+ "slug": "dlk1-clock-age",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Aging",
+ "modality": "Biomarkers",
+ "topics": [
+  "Proteomic aging clocks",
+  "Osteoarthritis",
+  "Plasma proteomics"
+ ],
+ "title": "An osteoarthritis-protective *DLK1* allele may make proteomic aging clocks read its carriers as older",
+ "short": "DLK1 and clock age",
+ "card": "An allele that raises blood DLK1 and protects against osteoarthritis may make proteomic aging clocks read its carriers as older. Clocks proposed to judge anti-aging treatments could thus misread protective proteins.",
+ "significance": "A common allele that raises blood DLK1 and protects against osteoarthritis may make proteomic aging clocks read its carriers as older, by about 0.29 years per copy in one clock by calculation and 0.10 years in a second clock measured in 38,865 people. This would matter outside the aging field. Such clocks are proposed as readouts for anti-aging treatments, and they count a protein that rises with age as a sign of aging even when genetic evidence marks a higher level as protective. A treatment that raised such a protein could then look harmful on the clock while helping joints. The case argues for separating each protein's inherited level and causal direction from its age trend before a clock score is interpreted as biological age.",
+ "summary": "We propose that a *DLK1* allele that lowers osteoarthritis risk may raise proteomic clock age, suggesting that aging clocks can score people as older because they carry protective variants near the genes of clock proteins. Plasma DLK1 rises with age (q = 2.3 × 10⁻⁴¹), and the 373-protein clock of Lehallier and colleagues gives it a positive weight of 0.53 years per SD [1]. At the strongest cis signal for DLK1 (a variant near the gene that changes its protein level) in the INTERVAL SomaScan study [2], the DLK1-raising allele adds 0.54 SD of DLK1 and therefore about 0.29 years of clock age per copy. That signal colocalizes with osteoarthritis in FinnGen [3][4] in the protective direction (posterior probability of a shared variant 0.97 on both the SomaScan and the UK Biobank Olink platforms). The same allele goes with less knee osteoarthritis in FinnGen (odds ratio 0.968 per copy; P = 1.5 × 10⁻⁶) and less osteoarthritis in the UK Biobank (Fig. 1A). A differently built clock points the same way. A genome-wide study of ProtAgeGap, the age gap of an Olink clock that includes DLK1 [5], lists the *DLK1* variant rs12882815 as a suggestive locus, with 0.10 years more per G allele (P = 5.0 × 10⁻⁷) [6]. In the SomaScan data that G allele raises DLK1 by 0.54 SD, is in near-complete linkage with the lead (r² = 0.95), and goes with less knee osteoarthritis (P = 8.6 × 10⁻⁶). The study that reported the locus did not note its osteoarthritis direction.\n\nThe protective direction of DLK1 for osteoarthritis was reported by proteome-wide Mendelian randomization [7]. Proteomic age gaps are known to pick up variants that set the levels of their own clock proteins [8][6], and one of these studies lists a genome-wide significant signal at the *DLK1* locus in a supplementary table without discussing it [8]. We add the finding that a clock scores a disease-protective allele as older. Across the whole clock the comparison is uninformative. Of 166 clock aptamers with a cis instrument, 26 had evidence on genetic direction, and 14 were protective but scored older, compared with 12 concordant (P = 0.85), mostly on the basis of weak lifespan associations (Fig. 1C). Genome-wide, alleles that raise ProtAgeGap tend to shorten life [6], so the claim applies to cis alleles of single clock proteins. The other DLK1 signals are mixed: two strong but weakly linked signals show no association with osteoarthritis (Fig. 1B), and the allele has no detectable effect on parental lifespan. If the pattern holds, clock age gaps partly reflect inherited protein levels, and a treatment that raised a protective protein could be scored as accelerating aging. Removing the inherited part of each protein level, as has been proposed for protein biomarkers of disease [9], or weighting proteins by causal direction may be needed before clocks serve as trial endpoints.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Three-panel figure: bars showing clock age added per DLK1-raising allele in two clocks next to odds ratios below 1 for osteoarthritis in FinnGen and the UK Biobank; a scatter of nine DLK1 cis signals with their effects on plasma DLK1 against osteoarthritis; and a scatter of clock weight against parental-lifespan effect for 156 clock aptamers with few points beyond the noise band.",
+   "caption": "The DLK1-raising allele reads older on two proteomic clocks yet goes with less osteoarthritis, while the clock-wide comparison is weak. (A) Left, clock age per DLK1-raising allele: the Lehallier clock shift (clock weight × the INTERVAL SomaScan lead effect, C allele of rs12881545) and the published ProtAgeGap effect of the G allele of rs12882815 (r² = 0.95 with the lead) with its 95% interval [6]. Right, osteoarthritis odds ratios per C allele of rs12881545 in FinnGen R12 (dark violet) and the Pan-UK Biobank, European ancestry (light violet), with 95% CIs. (B) The 9 UK Biobank Pharma Proteomics Project cis credible sets for DLK1, numbered by log Bayes factor and oriented to the DLK1-raising allele: effect on plasma DLK1 against effect on FinnGen osteoarthritis at any site, with 95% CIs; dashed line, inverse-variance-weighted slope; signals 1 and 4 in violet. (C) The 156 clock aptamers with a SomaScan cis instrument and a parental-lifespan estimate: clock weight (symmetric log scale) against the lifespan Wald ratio z-score; gray band, |z| < 1.96. Magenta, protective but older; blue, concordant; diamonds, calls resting only on colocalization with an age-related FinnGen disease (their height shows the lifespan estimate).",
+   "after": 1
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "The DLK1-raising allele adds about 0.29 years per copy to the Lehallier proteomic clock.",
+   "body": "In 4,263 people aged 18 to 95, the DLK1 aptamer rose with age (q = 2.3 × 10⁻⁴¹) and carries a weight of 0.534 years per SD in the 373-protein clock [1]. The clock's inputs are z-scaled log-transformed protein levels, so a weight multiplies an allele's effect in SD units. The top cis credible set for the same aptamer in INTERVAL [2], as fine-mapped by Open Targets [3], has its lead at rs12881545, whose C allele raises DLK1 by 0.542 SD. The clock shift is 0.534 × 0.542 = 0.289 years per C allele.",
+   "limitations": "The shift is a calculation, and clock age by genotype was not measured in these data. INTERVAL samples contributed to the clock's training data, and the clock's weights are conditional on the other proteins in the model, so the real change in clock age per allele could be smaller or larger.",
+   "data": "Lehallier et al. 2019 Supplementary Tables 1, 4, and 7; Open Targets Platform 26.12 (INTERVAL SomaScan credible sets and their variants)",
+   "method": "Clock aptamers have a nonzero weight in the full 373-protein model. The instrument is the cis credible set (lead within 1 Mb of the transcription start) with the largest log Bayes factor for the same SomaScan aptamer, matched by SeqId. Shift = clock weight × lead beta."
+  },
+  {
+   "heading": "The same allele lowers osteoarthritis risk, with colocalization on two protein platforms.",
+   "body": "The top DLK1 credible sets from SomaScan and from the UK Biobank Pharma Proteomics Project (Olink) [10] both colocalize with FinnGen R12 osteoarthritis (136,897 cases) [4][11], with posterior probabilities of a shared variant of 0.969 and 0.966. In both, the DLK1-raising allele is protective. At the SomaScan lead the C allele gave odds ratios per copy of 0.974 for osteoarthritis at any site (P = 9.0 × 10⁻⁸), 0.968 for knee osteoarthritis (61,356 cases; P = 1.5 × 10⁻⁶), and 0.973 for osteoarthrosis in the Pan-UK Biobank (phecode 740; P = 0.0018) [12]. Hip osteoarthritis gave a weaker estimate (0.988; P = 0.19).",
+   "limitations": "Colocalization supports a shared causal variant but cannot show that DLK1 itself acts on joints. The same allele colocalizes with lower height, lean mass, and body weight, and also with blood cell counts, serum sodium, cystatin C, glucose, and the plasma levels of other proteins such as SDC4 and CD244. Hip osteoarthritis does not clearly follow.",
+   "data": "Open Targets Platform 26.12 colocalizations; FinnGen R12 M13_ARTHROSIS_INCLAVO, M13_ARTHROSIS_KNEE, and M13_ARTHTROSIS_COX; Pan-UK Biobank phecode 740 and ICD-10 M17 (European-ancestry columns)",
+   "method": "Open Targets COLOC between protein and disease credible sets (h4 ≥ 0.8; beta-ratio sign −1 means the protein-raising allele lowers risk). FinnGen is matched on GRCh38 position and alleles; the Pan-UK Biobank on the GRCh37 position from the UCSC liftOver chain."
+  },
+  {
+   "heading": "A second clock, measured directly in 38,865 people, also scores the DLK1-raising allele as older.",
+   "body": "ProtAge, an Olink clock trained on UK Biobank proteomes, includes DLK1 among its 204 proteins [5]. A genome-wide study of its age gap lists rs12882815, a cis protein QTL for DLK1, as a suggestive locus with 0.10 years (SE 0.02; P = 5.0 × 10⁻⁷) more per G allele [6]. In the INTERVAL SomaScan data, rs12882815 is one of 4 variants in the top DLK1 credible set, its G allele raises DLK1 by 0.539 SD, and it is in near-complete linkage with the SomaScan lead (r² = 0.95, 1000 Genomes European samples). In FinnGen its G allele went with less knee osteoarthritis (odds ratio 0.970; P = 8.6 × 10⁻⁶). The ProtAgeGap study did not report this osteoarthritis direction.",
+   "limitations": "This is one suggestive locus from a preprint table, without public summary statistics for the clock age gap. The ProtAgeGap value includes DLK1 and any other clock protein that the allele affects.",
+   "data": "Argentieri et al. 2025, Table 2; Open Targets Platform 26.12 credible-set variants; FinnGen R12 M13_ARTHROSIS_KNEE; Ensembl REST linkage disequilibrium",
+   "method": "The allele phase comes from the SomaScan credible-set beta for rs12882815 (GRCh38 14:100716805 C>G) and its linkage with the lead; the FinnGen lookup uses the same GRCh38 variant."
+  },
+  {
+   "heading": "Beyond the lead, a second, partly independent DLK1 signal also points to less osteoarthritis.",
+   "body": "The UK Biobank Pharma Proteomics Project resolves 9 cis credible sets for DLK1. Signal 4 (r² = 0.19 with signal 1; 0.40 SD per allele) gave an odds ratio of 0.96 per SD of DLK1 for FinnGen osteoarthritis (P = 0.0059) and 0.95 in the Pan-UK Biobank (P = 0.037). Across all 9 signals, inverse-variance weighting gave 0.96 per SD (95% CI 0.95 to 0.97; P = 4.2 × 10⁻⁹) for osteoarthritis at any site and 0.95 for knee osteoarthritis (P = 2.6 × 10⁻⁷), with no signal raising risk at P < 0.05 in FinnGen and little heterogeneity (Cochran's Q P = 0.20) (Fig. 1B).",
+   "limitations": "Signal 1 carries the largest share of the weight in the combined estimate, and two other strong signals do not agree with it (see the second complication below). The signals are partly linked (r² with signal 1 up to 0.19 where reported) and their effects are marginal rather than conditional, so the combined P value is optimistic and Cochran's Q only approximate. Linkage among signals 2 to 9 was not retrieved. The Pan-UK Biobank lookups share participants with the Olink protein study, unlike FinnGen.",
+   "data": "Open Targets Platform 26.12 (UK Biobank Pharma Proteomics Project DLK1 credible sets); FinnGen R12; Pan-UK Biobank phecode 740; Ensembl REST",
+   "method": "Wald ratio = outcome log odds / exposure beta at each signal's lead, SE = outcome SE / |exposure beta|; fixed-effect inverse-variance weighting with Cochran's Q, treating the 9 signals as independent; r² from 1000 Genomes phase 3 European samples."
+  }
+ ],
+ "against": [
+  {
+   "heading": "Across the whole clock, weight signs and genetic directions show no pattern beyond what weak evidence would give.",
+   "body": "Of the 373 clock proteins, 166 aptamers (163 genes) have a SomaScan cis instrument for the same aptamer. Only 26 had evidence on genetic direction: 14 were protective but scored older and 12 concordant (P = 0.85, counting aptamers, two pairs of which share an instrument). Of the 26 calls, 18 rest only on a parental-lifespan association at P < 0.05 [13], a level that 20 of the 156 tested aptamers reached. The 8 calls backed by disease colocalization split 3 to 5. DLK1 is a single well-supported case. How often clocks score protective alleles as older remains an open question."
+  },
+  {
+   "heading": "Other strong DLK1 signals do not track osteoarthritis, so DLK1 itself may not be the protective agent.",
+   "body": "Signals 2 and 7 change DLK1 by 0.39 and 0.41 SD per allele and are only weakly linked to signal 1 (r² 0.07 and 0.05), yet they gave odds ratios of 0.99 and 1.00 per SD for FinnGen osteoarthritis (P = 0.72 and 0.96), compared with 0.95 for signal 1. The interval for signal 7 still includes the lead's effect, but the interval for signal 2 does not. Signal 9 pointed the other way in the Pan-UK Biobank (P = 0.029). The lead allele also colocalizes with lower height (h4 1.00), lean mass, and body weight, so its protection of joints may act through body size. However, the DLK1-raising alleles at signals 3 and 4, which also go with less osteoarthritis, colocalize with greater body mass and greater height."
+  },
+  {
+   "heading": "Genome-wide, genetics that raises the proteomic age gap is harmful, so the pattern can apply only to single proteins.",
+   "body": "In the ProtAgeGap study the genetic correlation between the clock age gap and longevity was −0.83, and its polygenic score was associated with osteoarthritis among other diseases [6]. In a study of proteomic age in 44,435 people, most of the top clock proteins with a cancer association changed in the same direction with age as before a cancer diagnosis, with three exceptions [8]. The claim is therefore limited to cis alleles of individual clock proteins that run against the genome-wide trend. It does not say that clock age gaps are mostly protective."
+  },
+  {
+   "heading": "Higher DLK1 is not protective everywhere, and the allele does not lengthen life.",
+   "body": "In mice with shortened telomeres, senescent microglia secrete soluble DLK1, which also rises in the cerebrospinal fluid of naturally aged mice and causes loss of myelin when raised experimentally [14]. A positive clock weight may therefore be right for some tissues. The DLK1-raising allele had no detectable effect on parental lifespan (P = 0.48 at the SomaScan lead and 0.78 at rs12882815) [13]. On the outcome closest to what clocks aim to capture, the allele is neutral rather than protective."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Measure clock age by DLK1 genotype",
+    "plan": "In cohorts with SomaScan or Olink proteomes and genotypes (for example INTERVAL, Fenland, and the UK Biobank), compute Lehallier-type and ProtAge clock ages and regress them on rs12881545 and rs12882815, with and without DLK1 in the clock.",
+    "outcomes": "An increase of about 0.2 to 0.3 years per allele that disappears when DLK1 is removed would support the mechanism. A smaller increase would show that other clock proteins offset DLK1, and no increase would mean the calculated shift does not carry over to measured clock age."
+   },
+   {
+    "title": "Compare clock weights with genetic directions using strong evidence",
+    "plan": "Repeat the clock-wide comparison for several proteomic clocks with multi-signal cis instruments, colocalization with many diseases, and larger lifespan and healthspan studies.",
+    "outcomes": "Many proteins with protective alleles scored older would make genotype adjustment of clocks a general need. A handful would keep DLK1 as an instructive exception, and none beyond DLK1 would confine the point to this protein."
+   },
+   {
+    "title": "Test DLK1 in joint tissue",
+    "plan": "Measure DLK1 in cartilage and synovium by genotype at the lead, and test DLK1 overexpression or recombinant protein in mouse models of cartilage injury and osteoarthritis.",
+    "outcomes": "Cartilage protection by DLK1 would make it a candidate osteoarthritis target that clocks would misread. No effect would point to another gene at the locus or to body size, but would leave the clock finding intact."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Why would a clock count a protective protein as aging?",
+   "a": "Clocks are trained to predict calendar age, so any protein that changes with age earns weight whatever its effect on health. DLK1 rises with age, possibly as a response to tissue wear, and a clock cannot tell a response from a cause. Clocks built to separate damaging from adaptive changes exist for DNA methylation [15], and a review of proteomic clocks notes that they likely mix harmful and adaptive changes [16]."
+  },
+  {
+   "q": "What would genotype adjustment of a clock look like?",
+   "a": "Each protein level would be corrected for the part predicted by genotype, for example by regressing out a protein polygenic score, before entering the clock, as has been done to sharpen protein biomarkers of disease [9]. A clock age would then reflect acquired changes more than inherited set points. The DLK1 case suggests that the correction matters most for clock proteins with strong cis protein QTLs and protective genetic directions."
+  }
+ ],
+ "prior_art": "Proteomic age gaps are known to pick up cis protein QTLs of their own proteins: a genome-wide study of proteomic age found signals wholly driven by single protein QTLs and lists a genome-wide significant signal at the *DLK1* locus in a supplementary table without discussing it [8]. The ProtAgeGap study lists the *DLK1* cis variant rs12882815 among its loci without noting its osteoarthritis direction [6]. Proteome-wide Mendelian randomization reported that higher DLK1 protects against osteoarthritis [7]. Genetic adjustment of protein levels has been proposed for disease biomarkers [9], clocks that separate damaging from adaptive DNA methylation changes exist [15], and a review notes that proteomic clocks likely mix harmful with adaptive changes [16]. We add the DLK1 case, an osteoarthritis-protective allele scored older by two proteomic clocks, and a clock-wide comparison of weight signs with genetic directions.",
+ "data": [
+  {
+   "name": "Lehallier et al. 2019, Supplementary Tables",
+   "detail": "Aptamer names (table S1), age associations (table S4), and weights of the 373-protein plasma proteomic clock (table S7).",
+   "links": [
+    {
+     "label": "doi.org/10.1038/s41591-019-0673-2",
+     "url": "https://doi.org/10.1038/s41591-019-0673-2"
+    }
+   ]
+  },
+  {
+   "name": "Open Targets Platform 26.12",
+   "detail": "INTERVAL SomaScan and UK Biobank Pharma Proteomics Project cis credible sets, their variants, and their colocalizations with FinnGen and GWAS Catalog studies.",
+   "links": [
+    {
+     "label": "platform.opentargets.org",
+     "url": "https://platform.opentargets.org/downloads"
+    }
+   ]
+  },
+  {
+   "name": "FinnGen R12 summary statistics",
+   "detail": "Osteoarthritis at any site (including primary care), knee, and hip, read over chr14:99.7 to 101.8 Mb.",
+   "links": [
+    {
+     "label": "finngen.fi",
+     "url": "https://www.finngen.fi/en/access_results"
+    }
+   ]
+  },
+  {
+   "name": "Pan-UK Biobank summary statistics",
+   "detail": "Osteoarthrosis (phecode 740) and knee arthrosis (ICD-10 M17), European-ancestry columns.",
+   "links": [
+    {
+     "label": "pan.ukbb.broadinstitute.org",
+     "url": "https://pan.ukbb.broadinstitute.org/"
+    }
+   ]
+  },
+  {
+   "name": "Timmers et al. 2019 parental lifespan summary statistics",
+   "detail": "Genome-wide summary statistics for parental survival, used for the lifespan direction of each clock protein.",
+   "links": [
+    {
+     "label": "datashare.ed.ac.uk/handle/10283/3209",
+     "url": "https://datashare.ed.ac.uk/handle/10283/3209"
+    }
+   ]
+  },
+  {
+   "name": "Ensembl REST and UCSC liftOver chain",
+   "detail": "Pairwise linkage disequilibrium in 1000 Genomes phase 3 European samples, and the GRCh38 to GRCh37 chain for lookups in GRCh37 data.",
+   "links": [
+    {
+     "label": "rest.ensembl.org",
+     "url": "https://rest.ensembl.org/"
+    },
+    {
+     "label": "hgdownload.soe.ucsc.edu",
+     "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Lehallier et al. 2019, Nature Medicine. “Undulating changes in human plasma proteome profiles across the lifespan.”",
+   "url": "https://doi.org/10.1038/s41591-019-0673-2"
+  },
+  {
+   "n": 2,
+   "text": "Sun et al. 2018, Nature. “Genomic atlas of the human plasma proteome.”",
+   "url": "https://doi.org/10.1038/s41586-018-0175-2"
+  },
+  {
+   "n": 3,
+   "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+   "url": "https://doi.org/10.1093/nar/gkae1128"
+  },
+  {
+   "n": 4,
+   "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+   "url": "https://doi.org/10.1038/s41586-022-05473-8"
+  },
+  {
+   "n": 5,
+   "text": "Argentieri et al. 2024, Nature Medicine. “Proteomic aging clock predicts mortality and risk of common age-related diseases in diverse populations.”",
+   "url": "https://doi.org/10.1038/s41591-024-03164-7"
+  },
+  {
+   "n": 6,
+   "text": "Argentieri et al. 2025, medRxiv. “Genome-wide association study of proteomic aging reveals shared genetic architectures with longevity, early life development, and age-related diseases.”",
+   "url": "https://doi.org/10.64898/2025.12.03.25341518"
+  },
+  {
+   "n": 7,
+   "text": "Liu et al. 2026, Osteoarthritis and Cartilage Open. “Genetically informed search for potential osteoarthritis drug targets across the proteome.”",
+   "url": "https://doi.org/10.1016/j.ocarto.2026.100890"
+  },
+  {
+   "n": 8,
+   "text": "Mörseburg et al. 2025, npj Aging. “Genetic determinants of proteomic aging.”",
+   "url": "https://doi.org/10.1038/s41514-025-00205-4"
+  },
+  {
+   "n": 9,
+   "text": "Fusco et al. 2026, Nature Genetics. “Removing genetic effects on plasma proteins enhances their utility as predictive disease biomarkers.”",
+   "url": "https://doi.org/10.1038/s41588-026-02822-5"
+  },
+  {
+   "n": 10,
+   "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+   "url": "https://doi.org/10.1038/s41586-023-06592-6"
+  },
+  {
+   "n": 11,
+   "text": "Giambartolomei et al. 2014, PLoS Genetics. “Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.”",
+   "url": "https://doi.org/10.1371/journal.pgen.1004383"
+  },
+  {
+   "n": 12,
+   "text": "Karczewski et al. 2024, medRxiv. “Pan-UK Biobank GWAS improves discovery, analysis of genetic architecture, and resolution into ancestry-enriched effects.”",
+   "url": "https://doi.org/10.1101/2024.03.13.24303864"
+  },
+  {
+   "n": 13,
+   "text": "Timmers et al. 2019, eLife. “Genomics of 1 million parent lifespans implicates novel pathways and common diseases and distinguishes survival chances.”",
+   "url": "https://doi.org/10.7554/eLife.39856"
+  },
+  {
+   "n": 14,
+   "text": "Liu et al. 2026, Neuron. “Senescent microglia with shortened telomeres secrete soluble DLK1 to induce aging-associated hypomyelination and neuronal dysfunction.”",
+   "url": "https://doi.org/10.1016/j.neuron.2026.07.021"
+  },
+  {
+   "n": 15,
+   "text": "Ying et al. 2024, Nature Aging. “Causality-enriched epigenetic age uncouples damage and adaptation.”",
+   "url": "https://doi.org/10.1038/s43587-023-00557-0"
+  },
+  {
+   "n": 16,
+   "text": "Reisman et al. 2026, Genome Biology. “Proteomic ageing clocks: methods, mechanisms and the muscle connection.”",
+   "url": "https://doi.org/10.1186/s13059-026-04220-w"
+  }
+ ],
+ "sketch": "sketches/dlk1-clock-age.svg"
+}

@@ -1,0 +1,35 @@
+number	field	source	note
+100	summary; evidence; figures	parameter	minimum incoming reads for a run to count
+0.10	summary; evidence; figures	parameter	tail fraction threshold (tail reads per incoming read)
+30	figures[0].caption; evidence[2].method	parameter	minimum nt of the last coding exon covered by a long read
+50	evidence[2]	parameter	read-through: at least 50 nt aligned past the donor without a gap
+3	evidence[2].method	parameter	junction tolerance of 3 nt at the donor and acceptor
+19	figures[1].caption; evidence[3].method	parameter	Kyte-Doolittle window (residues)
+1.6	figures[1].caption	parameter	hydropathy threshold for a membrane helix (Kyte and Doolittle 1982)
+60	figures[1].caption; evidence[3]	parameter	last 60 residues of human DMBT1 examined for peptides
+2413	figures[1].caption	identifier	residue number of the human DMBT1 C-terminus (UniProt Q9UGM3 length; numbers.json peptides.human_length)
+95	figures[0].caption	parameter	upper 95% bound (exact binomial)
+29	evidence[3]	[13]	29 C-terminal residues (Sasaki et al. 2002); our average mass for them is in numbers.json
+3,335	evidence[3]	[13]	3,335 Da peptide reported by Sasaki et al. 2002
+26	followups[2]	[14]	Klemola et al. 1995: median Ki67+ crypt cells 26% in IgA deficiency
+13	followups[2]	[14]	Klemola et al. 1995: 13% in controls
+1.64	followups[2]	[15]	Ludvigsson et al. 2015: HR for any gastrointestinal cancer
+0.5	terms.levels[1].outcomes	parameter	lower outcome threshold, percent of transcripts with the tail join
+200	terms.levels[1].plan	parameter	minimum transcripts covering the exon per sample
+5	terms.levels[1].outcomes	parameter	upper outcome threshold, percent of transcripts with an in-frame tail join
+122643121	evidence[0].method	identifier	GRCh38 coordinate, last intron base before the last coding exon
+122643395	evidence[0].method; evidence[1].method	identifier	GRCh38 coordinate of the donor (first intron base)
+122645052	evidence[0].method	identifier	GRCh38 coordinate of the tail-exon acceptor (first exon base)
+131119679	evidence[0].method	identifier	mm10 coordinate of the mouse donor
+131121069	evidence[0].method	identifier	mm10 coordinate of the mouse tail-exon acceptor (first exon base)
+122540000	evidence[2].method	identifier	GRCh38 region kept from long-read alignments
+122700000	evidence[2].method	identifier	GRCh38 region kept from long-read alignments
+130600000	evidence[2].method	identifier	GRCm39 region used for the mouse alignment
+130760000	evidence[2].method	identifier	GRCm39 region used for the mouse alignment
+28289091	evidence[2].data; data	identifier	SRA run SRR28289091
+1086456	evidence[2].data; data	identifier	BioProject PRJNA1086456
+2870208	evidence[0]	identifier	SRA run ERR2870208
+9	data	identifier	Q9UGM3 accession fragment
+3	data	identifier	Q9UGM3 accession fragment
+60997	data	identifier	UniProt Q60997
+25	evidence[2].body	identifier	ENCODE portal listing date, December 25, 2026 (encode/lr_experiments.json)

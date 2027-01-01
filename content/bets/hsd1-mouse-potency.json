@@ -1,0 +1,179 @@
+{
+ "slug": "hsd1-mouse-potency",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Metabolism",
+ "modality": "Small molecules",
+ "topics": [
+  "11β-HSD1",
+  "Species differences",
+  "Lead selection"
+ ],
+ "title": "Mouse 11β-HSD1 IC50 may track human values more loosely than other targets, so narrow series can be misranked",
+ "short": "11β-HSD1 mouse potency",
+ "card": "Mouse potency for 11β-HSD1, a cortisol-making enzyme pursued as a drug target, may track human potency more loosely than for other targets. Narrow compound series may then be misranked on mouse data.",
+ "significance": "Potency against the mouse form of 11β-HSD1, an enzyme that makes active cortisol inside cells and has been pursued as a drug target, may predict potency against the human enzyme less reliably than mouse data do for most targets. In published series that measured both, mouse values scattered about fourfold around human values, compared with 2.4-fold for other targets, and more widely than two human assays disagree with each other. Once a series has been optimized into a narrow potency window, mouse data may no longer rank its compounds correctly, so the compound picked on mouse data need not be the best human compound. More broadly, drug programs routinely treat animal potency as a stand-in for human potency, and public data can show, target by target, when that stand-in fails.",
+ "summary": "We propose that, within a medicinal chemistry series, inhibitor potency on mouse 11β-HSD1 tracks potency on the human enzyme more loosely than mouse potency does for other targets, so that a series optimized into a narrow potency range can lose its rank order between the species. Species differences in the potency of 11β-HSD1 inhibitors are well documented [1][2], and a compound designed against the rodent enzyme will probably not be the best inhibitor of the human one [3], because the substrate pocket varies between species [4]. As far as we know, no one had measured how far mouse and human values disagree within a series, compared with other targets. In a public BindingDB snapshot [5], 26 papers reported IC50 values on both mouse and human 11β-HSD1 for at least 12 compounds. We measured scatter as the standard deviation of log10(mouse IC50 / human IC50) within a series, which shows how far mouse values scatter around human ones once the series' average species offset is set aside. Its median was 0.598, compared with 0.375 in 33 mouse IC50 series for other targets (Mann-Whitney p = 0.0007) (Fig. 1B). Rank agreement was still fair in most series (median Spearman ρ 0.69). But in one series of 13 compounds [6], the two compounds tied as most potent on mouse (1 nM) measured 14 and 50 nM on human, while the two best on human (4 nM) measured 6 and 8 nM on mouse (Fig. 1A).\n\nA re-analysis of ChEMBL 37 [7] gave the same result (median 0.575 against 0.463, p = 0.019). Among 8 targets that had at least 4 series, 11β-HSD1 ranked second, so the enzyme is among the less concordant targets but is not unique (Fig. 1C). Scatter between two human assays in the same paper was smaller (median 0.332 in 20 series), so the excess reflects the species difference more than assay noise (Fig. 1D). Larger scatter matters most when a series spans a narrow potency range. Of the 5 mouse-human 11β-HSD1 series whose human IC50 values spanned less than 50-fold, 3 had essentially no rank agreement (ρ below 0.10). This compares with 5 of 49 narrow series in the rest of the database (Fisher p = 0.019) and none of the 21 wider 11β-HSD1 series (Fig. 1E). Compared with narrow mouse IC50 series of other targets alone (3 of 12), however, the excess is not significant (p = 0.28). Across all 26 series, 3 were discordant, not significantly more often than series for other targets (8 of 168, p = 0.17). The hypothesis therefore concerns scatter rather than frequent failure, and these comparisons are exploratory. If it holds, a program that moves from a mouse tool compound to a human lead should rank late-stage compounds on human potency alone. Comparing mouse-human scatter in new 11β-HSD1 series with that of other targets measured the same way would be the most direct test.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-panel figure: mouse against human IC50 for a 13-compound 11beta-HSD1 series, per-series scatter of mouse around human values for 11beta-HSD1 and other targets, median scatter by target in ChEMBL, mouse-human against human-human scatter for 11beta-HSD1, and rank agreement against the human potency range of each series.",
+   "caption": "Mouse 11β-HSD1 IC50 values scatter more widely around human values than mouse values of other targets, and series with a narrow potency range lose rank order. (A) Mouse against human IC50 for the 13 compounds of one series [6] (Spearman ρ −0.09); magenta, the two compounds tied as most potent on mouse (1 nM; 14 and 50 nM on human); blue, the two most potent on human (4 nM; 6 and 8 nM on mouse). (B) Scatter SD = standard deviation of log10(mouse / human IC50) within each BindingDB series of at least 12 compounds: 26 11β-HSD1 mouse IC50 series (median 0.598), 33 mouse IC50 series for 22 other targets (median 0.375), and all 168 series for other targets, of any rodent species and endpoint (median 0.377); bars are medians. (C) Median scatter SD by target in ChEMBL 37 human-mouse IC50 series, for the 8 targets with at least 4 series (numbers above bars); dashed line, median over the 152 series for targets other than 11β-HSD1 (0.463). (D) In ChEMBL 37, scatter SD of 31 mouse-human 11β-HSD1 series (median 0.575) and of 20 comparisons of the two largest human 11β-HSD1 assays within one paper (median 0.332). (E) Spearman ρ between mouse and human values against the range of human IC50 within each BindingDB series (log scale), for 11β-HSD1 mouse IC50 series (magenta) and all other series, of any rodent species and endpoint (gray); dashed line, 50-fold range; dotted line, ρ = 0.10.",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Mouse 11β-HSD1 IC50 values scatter more widely around human values than mouse values of other targets do.",
+   "body": "We read the BindingDB snapshot deposited on Zenodo [5] and built within-paper series of compounds measured on the same target in human and in mouse or rat, keeping series with at least 12 compounds and at least 4 distinct values per species (201 series). The 26 series of mouse and human 11β-HSD1 IC50 values had a median scatter SD of 0.598. This means that, once the series' average species offset is set aside, a typical compound's mouse value lay within about 4.0-fold of the value its human IC50 predicts. For 33 mouse IC50 series of 22 other targets, the median was 0.375 (2.4-fold), a ratio of 1.6 (Mann-Whitney p = 0.0007) (Fig. 1B). Across all 168 series of other targets, of any species and endpoint, the median was 0.377 (p = 8 × 10⁻⁵). Counting each other target once, at its median series, gave the same result (median 0.384 over 22 targets, p = 0.003; 0.377 over 56 targets of any species and endpoint, p = 0.0009).",
+   "limitations": "The 11β-HSD1 series come from a modest number of companies and chemical classes, and the comparison with other targets is exploratory. Mouse IC50 series of other targets are few, and several come from one target each.",
+   "data": "BindingDB_All snapshot (Zenodo record 14224599).",
+   "method": "Journal-article rows only, exact values only; an accession must map to one species and the curated target name must equal the UniProt recommended name, and a compound measured more than once on a target in a paper is dropped. Scatter SD = sample standard deviation of log10(mouse IC50 / human IC50) over the compounds of a series, so a constant offset between the species does not contribute. Mann-Whitney tests are two-sided. Series-level Mann-Whitney and Fisher tests treat series as independent, although several targets contribute more than one series; the target-level comparison uses one median per target."
+  },
+  {
+   "heading": "The excess holds in a ChEMBL re-analysis and exceeds the disagreement between two human assays.",
+   "body": "In ChEMBL 37 [7], 183 human-mouse IC50 series for 87 targets met the same size rules. The 31 series for 11β-HSD1 had a median scatter SD of 0.575, compared with 0.463 for the 152 series of other targets, a ratio of 1.24 (p = 0.019). Among the 8 targets with at least 4 series, 11β-HSD1 ranked second, after lysosomal Pro-X carboxypeptidase (*PRCP*) and close to soluble epoxide hydrolase (*EPHX2*) (Fig. 1C). Within papers, the two largest human 11β-HSD1 assays agreed better with each other than mouse did with human (median scatter SD 0.332 and median Spearman ρ 0.79 in 20 comparisons; p = 2.6 × 10⁻⁶ against the mouse-human series) (Fig. 1D). Assay-to-assay noise alone therefore does not explain the mouse-human scatter.",
+   "limitations": "ChEMBL and BindingDB share most papers, with 24 of the 31 ChEMBL 11β-HSD1 series coming from papers among the 26 BindingDB series. The 7 others had a median of 0.514 (p = 0.27 against other targets), too few to judge either way. Two other targets show similar or larger scatter, so 11β-HSD1 is not unique.",
+   "data": "ChEMBL 37 SQLite: Ki and IC50 values for human, rat, and mouse single-protein targets; all human and mouse 11β-HSD1 activities.",
+   "method": "Exact IC50 values in nM without a validity comment or duplicate flag, taken as the median per parent compound, document, gene symbol, and species. Series were defined per document and gene symbol with at least 12 compounds and 4 distinct values per species. The within-human comparison used, in each document, the two human 11β-HSD1 assays with the most compounds; 5 papers contribute to both sets, and without them p = 6.6 × 10⁻⁶."
+  },
+  {
+   "heading": "Series with a narrow potency range lose rank agreement, as expected when the scatter is large relative to the range.",
+   "body": "Across all 201 BindingDB series, rank agreement rose with the ratio of the human potency range to the scatter (Spearman ρ 0.80). Among 11β-HSD1 series whose human IC50 values spanned less than 50-fold, 3 of 5 had ρ below 0.10, compared with none of the 21 wider series. Among narrow series in the rest of the database (other targets and rat 11β-HSD1), 5 of 49 did (Fisher p = 0.019) (Fig. 1E). The matched comparisons are weaker. Of 12 narrow mouse IC50 series of other targets, 3 did (p = 0.28), and in ChEMBL 37, 3 of 8 narrow 11β-HSD1 series did, compared with 5 of 44 for other targets (p = 0.094). The three discordant series had 13, 41, and 17 compounds with human ranges of 12.5-, 12.0-, and 36.3-fold. In the first [6], choosing the best mouse compounds would have missed the best human potency by 3.5-fold even with favorable tie-breaking, compared with a median of 1.75-fold across the 26 series.",
+   "limitations": "The counts are small, and the 50-fold boundary is an exploratory setting. The authors of one discordant series set out to co-optimize human and murine potency and analyzed the species difference themselves [8]. In another, human values came from liver microsomes and mouse values from transfected cells [9]. Differences among compounds of 1 to 50 nM are near the reproducibility of IC50 assays.",
+   "data": "BindingDB_All snapshot (Zenodo record 14224599); ChEMBL 37 assay descriptions for the three discordant series.",
+   "method": "Human range = maximum over minimum human IC50 in a series. Best-case penalty = the best human IC50 among the compounds tied for the best mouse IC50, over the best human IC50 in the series. Fisher's exact test is two-sided."
+  }
+ ],
+ "against": [
+  {
+   "heading": "Discordant series are about as common as for other targets, so mouse data still rank most 11β-HSD1 series well",
+   "body": "Three of the 26 series (11.5%) had ρ below 0.10, compared with 8 of 168 for other targets (4.8%; Fisher p = 0.17), and the median ρ was 0.69, compared with 0.79. In most series, mouse ranks follow human ranks well enough for ordinary use. The hypothesis is about how much mouse values scatter, which matters once a series has been compressed into a narrow range, not about routine failure."
+  },
+  {
+   "heading": "There is no independent second data source, because ChEMBL repeats most of the same papers",
+   "body": "Of the 31 ChEMBL 11β-HSD1 series, 24 come from papers that are among the 26 BindingDB series. The 7 that do not had a median scatter of 0.514, above other targets but not significantly (p = 0.27). The comparison with other targets is exploratory, and two other targets in ChEMBL scatter as much or more. A prospective comparison in matched assays would be needed to show that 11β-HSD1 is unusual."
+  },
+  {
+   "heading": "Each discordant series carries its own complication, from mismatched assays to ties among potent compounds",
+   "body": "In one series, human potency was measured in liver microsomes and mouse potency in transfected HEK293 cells [9], so assay format and species are confounded. Another came from a program that explicitly set out to co-optimize human and murine potency and studied the difference [8]. In the example series [6], the misranking involves compounds between 1 and 50 nM, where routine assay variation can reorder close values."
+  },
+  {
+   "heading": "The practical consequence was already stated, so the contribution here is a measurement against other targets",
+   "body": "Thomas and Potter concluded from crystal structures that designing a compound to inhibit the rodent enzyme \"will probably not produce an optimal inhibitor of the human enzyme\" [3], and Arampatzis et al. reported \"significant species-specific variability in the potency of various 11beta-HSD1 inhibitors\" [1]. A Bristol-Myers Squibb patent states that this species specificity \"significantly hampers the use of these animal models to judge the in vivo potency and efficacy of lead molecules\" and describes gene-targeted mice whose 11β-HSD1 carries substitutions that make it respond to inhibitors of the human enzyme [10]. The data here add a quantitative comparison with other targets and with assay noise, and the link to series range."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Repeat on newer and broader data",
+    "plan": "Recompute within-series scatter in current ChEMBL and BindingDB releases, adding patent series and rat data, and restrict to series in which both species were measured in the same assay format, comparing 11β-HSD1 with every target that has enough series.",
+    "outcomes": "A larger 11β-HSD1 scatter in format-matched and patent series would strengthen the hypothesis. Scatter that falls to the level of other targets once formats are matched would point to assay differences, and a ranking that changes from release to release would suggest the excess is fragile."
+   },
+   {
+    "title": "Measure a narrow series in matched assays",
+    "plan": "Resynthesize or obtain a published narrow-range 11β-HSD1 series and measure every compound on mouse and human enzymes in one laboratory with the same format, substrate, and replicates, estimating species scatter separately from replicate noise.",
+    "outcomes": "Species scatter well above replicate noise with lost rank order would confirm the mechanism in a controlled setting. Scatter near replicate noise would mean the published discordance came from assay differences, and partial agreement would set a practical range below which human data are needed."
+   },
+   {
+    "title": "Trace the residues responsible",
+    "plan": "Swap binding-pocket residues between the mouse and human enzymes, singly and in groups, starting from the substitutions in an existing humanized mouse enzyme [10], and remeasure a panel of inhibitors from different chemical classes to find which positions carry the species scatter.",
+    "outcomes": "A few residues that account for most of the scatter would support screening on a partly humanized mouse enzyme. Scatter spread over many positions would argue for screening on the human enzyme from the start, and residues that matter for one class only would point to chemistry-specific rules."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Why would 11β-HSD1 differ more between species than other targets?",
+   "a": "Its hydrophobic substrate pocket has lower sequence conservation than the rest of the enzyme and varies between species, which has been proposed to account for the species specificity of its inhibitors [4]. Comparative enzyme studies found inhibitors that bind the human enzyme tightly, the mouse enzyme less tightly, and the rat and guinea pig enzymes weakly or not at all [2]."
+  },
+  {
+   "q": "What should a program do with this?",
+   "a": "Mouse potency can still pick a tool compound for mouse pharmacology, but once a series spans only a few dozen-fold in potency, choosing among compounds for human use should rest on human data. Some programs have deliberately co-optimized the two potencies [8], and this analysis suggests that doing so is a reasonable default for 11β-HSD1."
+  },
+  {
+   "q": "Does this apply to other targets?",
+   "a": "In ChEMBL, one other target with enough series scattered more than 11β-HSD1, and another scattered about as much. The same check could be run for any target before relying on rodent potency to rank compounds. Targets with large scatter and compressed late-stage series would be the ones where animal-guided ranking is least informative."
+  }
+ ],
+ "prior_art": "Arampatzis et al. reported species-specific variability in the potency of 11β-HSD1 inhibitors across six species [1], Hult et al. found inhibitors that bind human, mouse, and rat enzymes with very different affinities [2], and Chapman et al. attributed the species specificity of inhibitors to a less conserved substrate pocket [4]. Thomas and Potter concluded that a compound designed against the rodent enzyme will probably not be optimal against the human enzyme [3], and Goldberg et al. described co-optimizing human and murine potency within one series [8]. A Bristol-Myers Squibb patent describes mice whose 11β-HSD1 was modified to respond to inhibitors of the human enzyme, because species specificity makes lead molecules hard to judge in animal models [10]. We add a cross-series measurement of how far mouse values scatter around human values within series, compared with other targets in two databases and with the disagreement between human assays. We also observe that series with a narrow potency range lose rank order.",
+ "data": [
+  {
+   "name": "BindingDB (Zenodo snapshot)",
+   "detail": "BindingDB_All, Zenodo record 14224599 (member file dated December 19, 2023); 201 within-paper human-rodent series, 26 of them mouse and human 11β-HSD1 IC50.",
+   "links": [
+    {
+     "label": "zenodo.org/records/14224599",
+     "url": "https://zenodo.org/records/14224599"
+    },
+    {
+     "label": "bindingdb.org",
+     "url": "https://www.bindingdb.org/"
+    }
+   ]
+  },
+  {
+   "name": "ChEMBL 37",
+   "detail": "Ki and IC50 values for human, rat, and mouse single-protein targets (183 human-mouse IC50 series) and all human and mouse 11β-HSD1 activities with assay descriptions.",
+   "links": [
+    {
+     "label": "ebi.ac.uk/chembl",
+     "url": "https://www.ebi.ac.uk/chembl/"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Arampatzis et al. 2005, Journal of Molecular Endocrinology. “Comparative enzymology of 11β-hydroxysteroid dehydrogenase type 1 from six species.”",
+   "url": "https://doi.org/10.1677/jme.1.01736"
+  },
+  {
+   "n": 2,
+   "text": "Hult et al. 2006, Molecular and Cellular Endocrinology. “Active site variability of type 1 11β-hydroxysteroid dehydrogenase revealed by selective inhibitors and cross-species comparisons.”",
+   "url": "https://doi.org/10.1016/j.mce.2005.11.043"
+  },
+  {
+   "n": 3,
+   "text": "Thomas and Potter 2011, Future Medicinal Chemistry. “Crystal structures of 11β-hydroxysteroid dehydrogenase type 1 and their use in drug discovery.”",
+   "url": "https://doi.org/10.4155/fmc.10.282"
+  },
+  {
+   "n": 4,
+   "text": "Chapman, Holmes, and Seckl 2013, Physiological Reviews. “11β-Hydroxysteroid dehydrogenases: intracellular gate-keepers of tissue glucocorticoid action.”",
+   "url": "https://doi.org/10.1152/physrev.00020.2012"
+  },
+  {
+   "n": 5,
+   "text": "Gilson et al. 2016, Nucleic Acids Research. “BindingDB in 2015: a public database for medicinal chemistry, computational chemistry and systems pharmacology.”",
+   "url": "https://doi.org/10.1093/nar/gkv1072"
+  },
+  {
+   "n": 6,
+   "text": "Venier et al. 2013, Bioorganic & Medicinal Chemistry Letters. “Discovery of SAR184841, a potent and long-lasting inhibitor of 11β-hydroxysteroid dehydrogenase type 1, active in a physiopathological animal model of T2D.”",
+   "url": "https://doi.org/10.1016/j.bmcl.2013.02.018"
+  },
+  {
+   "n": 7,
+   "text": "Zdrazil et al. 2024, Nucleic Acids Research. “The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods.”",
+   "url": "https://doi.org/10.1093/nar/gkad1004"
+  },
+  {
+   "n": 8,
+   "text": "Goldberg et al. 2012, Journal of Medicinal Chemistry. “Free-Wilson and structural approaches to co-optimizing human and rodent isoform potency for 11β-hydroxysteroid dehydrogenase type 1 (11β-HSD1) inhibitors.”",
+   "url": "https://doi.org/10.1021/jm3013163"
+  },
+  {
+   "n": 9,
+   "text": "Udagawa et al. 2013, Bioorganic & Medicinal Chemistry Letters. “Discovery of novel 7-membered cyclic amide derivatives that inhibit 11beta-hydroxysteroid dehydrogenase type 1.”",
+   "url": "https://doi.org/10.1016/j.bmcl.2013.01.090"
+  },
+  {
+   "n": 10,
+   "text": "Gordon et al. (Bristol-Myers Squibb) 2013. US patent US8420365B2, “11β hydroxysteroid dehydrogenase type 1,” granted April 16, 2013.",
+   "url": "https://patents.google.com/patent/US8420365B2/en"
+  }
+ ],
+ "sketch": "sketches/hsd1-mouse-potency.svg"
+}

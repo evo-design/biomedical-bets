@@ -1,0 +1,628 @@
+{
+ "read_set": {
+  "n": 287,
+  "gpi": 75,
+  "background": 200
+ },
+ "panel": {
+  "proteins": 2923,
+  "gpi_lipidation": 70,
+  "gpi_any": 75
+ },
+ "n": 47745,
+ "allele_freq_A": 0.557859,
+ "proteins": {
+  "CD58": {
+   "z": -26.609599227650016,
+   "beta": -0.147072,
+   "se": 0.005527028,
+   "p": 9.43e-192,
+   "gpi_any": false
+  },
+  "ACHE": {
+   "z": -9.91513793607376,
+   "beta": -0.0527852,
+   "se": 0.005323698,
+   "p": 4.31e-28,
+   "gpi_any": true
+  },
+  "EFNA1": {
+   "z": -8.88576421223031,
+   "beta": -0.0514287,
+   "se": 0.0057877633,
+   "p": 9.15e-22,
+   "gpi_any": true
+  },
+  "BST2": {
+   "z": -8.238277802225522,
+   "beta": -0.0472364,
+   "se": 0.0057337712,
+   "p": 6.56e-19,
+   "gpi_any": true
+  },
+  "CNTN3": {
+   "z": 10.39936953667099,
+   "beta": 0.054483,
+   "se": 0.0052390676,
+   "p": 1.8200000000000002e-29,
+   "gpi_any": true
+  },
+  "NCAM1": {
+   "z": 9.722847612803578,
+   "beta": 0.0506827,
+   "se": 0.0052127424,
+   "p": 4.740000000000001e-27,
+   "gpi_any": true
+  },
+  "CD14": {
+   "z": 14.456945056347678,
+   "beta": 0.0825473,
+   "se": 0.0057098716,
+   "p": 7.39e-54,
+   "gpi_any": true
+  },
+  "RGMA": {
+   "z": 6.289426337209063,
+   "beta": 0.0329743,
+   "se": 0.0052428152,
+   "p": 2.05e-12,
+   "gpi_any": true
+  },
+  "RTN4R": {
+   "z": -8.38518263199623,
+   "beta": -0.046514,
+   "se": 0.005547166,
+   "p": 1.66e-19,
+   "gpi_any": true
+  },
+  "CTSE": {
+   "z": -9.582402144975868,
+   "beta": -0.0572431,
+   "se": 0.0059737735,
+   "p": 4.57e-24,
+   "gpi_any": false
+  },
+  "KEL": {
+   "z": -7.16379759959412,
+   "beta": -0.0363167,
+   "se": 0.005069476,
+   "p": 3.59e-14,
+   "gpi_any": false
+  },
+  "PSCA": {
+   "z": -3.999460743171537,
+   "beta": -0.0097306,
+   "se": 0.002432978,
+   "p": 3.82e-09,
+   "gpi_any": true
+  },
+  "XPNPEP2": {
+   "z": 5.828614433120413,
+   "beta": 0.0342725,
+   "se": 0.0058800424,
+   "p": 6.58e-10,
+   "gpi_any": true
+  },
+  "LYPD8": {
+   "z": 4.007490973666723,
+   "beta": 0.0245432,
+   "se": 0.0061243307,
+   "p": 2.37e-05,
+   "gpi_any": true
+  }
+ },
+ "named_gpi_direction": {
+  "n": 8,
+  "raised": 4,
+  "lowered": 4
+ },
+ "targets": [
+  "ACHE",
+  "BST2",
+  "CD14",
+  "CD58",
+  "CNTN3",
+  "EFNA1",
+  "NCAM1"
+ ],
+ "targets_ot": {
+  "CD58": {
+   "pip": 0.05786434,
+   "top_log10p": 127.58599999502084,
+   "lead": "1_172443855_T_C"
+  },
+  "ACHE": {
+   "pip": 0.22790453,
+   "top_log10p": 22.50230001487373,
+   "lead": "1_172446311_C_T"
+  },
+  "EFNA1": {
+   "pip": 0.04403155,
+   "top_log10p": 16.7888000125794,
+   "lead": "1_172422763_AG_A"
+  },
+  "BST2": {
+   "pip": 0.18540719,
+   "top_log10p": 11.70049999421603,
+   "lead": "1_172441827_G_A"
+  },
+  "NCAM1": {
+   "pip": 0.18663378,
+   "top_log10p": 17.499099991977086,
+   "lead": "1_172449128_C_T"
+  },
+  "CNTN3": {
+   "pip": 0.23438278,
+   "top_log10p": 14.516400008635758,
+   "lead": "1_172443855_T_C"
+  },
+  "CD14": {
+   "pip": 0.3087746,
+   "top_log10p": 37.99339998958324,
+   "lead": "1_172443855_T_C"
+  }
+ },
+ "targets_raised": [
+  "CD14",
+  "CNTN3",
+  "NCAM1"
+ ],
+ "targets_lowered": [
+  "ACHE",
+  "BST2",
+  "CD58",
+  "EFNA1"
+ ],
+ "tests": {
+  "target_gpi_any": {
+   "n1": 7,
+   "n2": 6,
+   "median1": 75.0,
+   "median2": 2923.0,
+   "p": 1.602374544455524e-09
+  },
+  "target_gpi": {
+   "n1": 7,
+   "n2": 6,
+   "median1": 70.0,
+   "median2": 2923.0,
+   "p": 1.0449565632405463e-09
+  },
+  "direction": {
+   "n1": 7,
+   "n2": 3,
+   "median1": null,
+   "median2": null,
+   "p": null
+  },
+  "heldout": {
+   "n1": 67,
+   "n2": 199,
+   "median1": 1.1487227287459532,
+   "median2": 0.6129210369497564,
+   "p": 5.23457073657304e-05
+  },
+  "heldout_p05": {
+   "n1": 14,
+   "n2": 12,
+   "median1": null,
+   "median2": null,
+   "p": null
+  },
+  "heldout_bonf": {
+   "n1": 1,
+   "n2": 0,
+   "median1": null,
+   "median2": null,
+   "p": null
+  },
+  "heldout_p05_file": {
+   "n1": 16,
+   "n2": 18,
+   "median1": null,
+   "median2": null,
+   "p": null
+  },
+  "heldout_bonf_file": {
+   "n1": 2,
+   "n2": 0,
+   "median1": null,
+   "median2": null,
+   "p": null
+  },
+  "pigc_eqtl": {
+   "n1": 45,
+   "n2": 45,
+   "median1": -0.869086,
+   "median2": -0.157311,
+   "p": null
+  },
+  "pigc_eqtl_ge": {
+   "n1": 9,
+   "n2": 9,
+   "median1": -0.429944,
+   "median2": -0.157311,
+   "p": null
+  }
+ },
+ "heldout_p05_sign": {
+  "n": 14,
+  "raised": 7,
+  "lowered": 7
+ },
+ "heldout_bonf_proteins": [
+  "XPNPEP2"
+ ],
+ "heldout_bonf_file_proteins": [
+  "PSCA",
+  "XPNPEP2"
+ ],
+ "clpp": {
+  "ACHE": {
+   "PIGC": 0.2152710705995559,
+   "C1orf105": 0.0843118801712989,
+   "SUCO": 0.0156452395021915
+  },
+  "BST2": {
+   "PIGC": 0.173316553235054,
+   "C1orf105": 0.0769950300455093,
+   "SUCO": 0.0126291373744606
+  },
+  "CD14": {
+   "PIGC": 0.2922613322734833,
+   "C1orf105": 0.0902381837368011,
+   "SUCO": 0.0154118984937667
+  },
+  "CD58": {
+   "PIGC": 0.3879937529563904,
+   "C1orf105": 0.0964274778962135,
+   "SUCO": 0.0178135521709918
+  },
+  "CNTN3": {
+   "PIGC": 0.2398147732019424,
+   "C1orf105": 0.0884206444025039,
+   "SUCO": 0.0154167804867029
+  },
+  "EFNA1": {
+   "PIGC": 0.1839980036020279,
+   "C1orf105": 0.0611275844275951,
+   "SUCO": 0.0035571972839534
+  },
+  "NCAM1": {
+   "PIGC": 0.2074964195489883,
+   "C1orf105": 0.085172489285469,
+   "SUCO": 0.0165873672813177
+  }
+ },
+ "clpp_pigc_highest": 7,
+ "clpp_pigc_range": [
+  0.173316553235054,
+  0.3879937529563904
+ ],
+ "clpp_c1orf105_range": [
+  0.0611275844275951,
+  0.0964274778962135
+ ],
+ "clpp_sets_shared": {
+  "PIGC": [
+   75,
+   85
+  ],
+  "C1orf105": [
+   4,
+   4
+  ],
+  "SUCO": [
+   1,
+   1
+  ]
+ },
+ "clpp_best_set": {
+  "ACHE C1orf105": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000180999",
+  "ACHE PIGC": "qts000019_qtd001237_lepik_2017_majiq_blood_ensg00000135845_s_172399819-172399916_172386957-172399819",
+  "ACHE SUCO": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000094975",
+  "BST2 C1orf105": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000180999",
+  "BST2 PIGC": "qts000062_qtd001273_gains_tx_leukocyte_enst00000484368",
+  "BST2 SUCO": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000094975",
+  "CD14 C1orf105": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000180999",
+  "CD14 PIGC": "qts000054_qtd001003_interval_rna_wgs_ge_blood_ensg00000135845",
+  "CD14 SUCO": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000094975",
+  "CD58 C1orf105": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000180999",
+  "CD58 PIGC": "qts000054_qtd001003_interval_rna_wgs_ge_blood_ensg00000135845",
+  "CD58 SUCO": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000094975",
+  "CNTN3 C1orf105": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000180999",
+  "CNTN3 PIGC": "qts000054_qtd001003_interval_rna_wgs_ge_blood_ensg00000135845",
+  "CNTN3 SUCO": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000094975",
+  "EFNA1 C1orf105": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000180999",
+  "EFNA1 PIGC": "qts000054_qtd001005_interval_rna_wgs_majiq_blood_ensg00000135845_t_172393134-172394410_172394410-172397164",
+  "EFNA1 SUCO": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000094975",
+  "NCAM1 C1orf105": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000180999",
+  "NCAM1 PIGC": "qts000019_qtd001237_lepik_2017_majiq_blood_ensg00000135845_s_172399819-172399916_172386957-172399819",
+  "NCAM1 SUCO": "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000094975"
+ },
+ "pigc_eqtl": {
+  "sets": 45,
+  "lowered": 45,
+  "projects": 10,
+  "beta_min": -0.869086,
+  "beta_max": -0.157311,
+  "pip_max": 0.77551425
+ },
+ "pigc_eqtl_level": {
+  "exon": {
+   "sets": 18,
+   "lowered": 18,
+   "projects": 7,
+   "beta_min": -0.800531,
+   "beta_max": -0.194875
+  },
+  "ge": {
+   "sets": 9,
+   "lowered": 9,
+   "projects": 3,
+   "beta_min": -0.429944,
+   "beta_max": -0.157311
+  },
+  "tx": {
+   "sets": 18,
+   "lowered": 18,
+   "projects": 7,
+   "beta_min": -0.869086,
+   "beta_max": -0.337644
+  }
+ },
+ "pigc_eqtl_tx_transcripts": [
+  "ENST00000484368"
+ ],
+ "pigc_tuqtl": {
+  "downstream ENST00000344529": {
+   "sets": 6,
+   "raised": 6,
+   "lowered": 0
+  },
+  "downstream ENST00000484368": {
+   "sets": 7,
+   "raised": 0,
+   "lowered": 7
+  },
+  "upstream ENST00000484368": {
+   "sets": 1,
+   "raised": 1,
+   "lowered": 0
+  },
+  "upstream ENST00000489002": {
+   "sets": 1,
+   "raised": 0,
+   "lowered": 1
+  }
+ },
+ "c1orf105_eqtl_sets": [
+  "qts000015_qtd000336_gtex_v10_ge_testis_ensg00000180999"
+ ],
+ "qtl_counts": {
+  "C1orf105 eqtl": 1,
+  "C1orf105 sqtl": 2,
+  "PIGC eqtl": 45,
+  "PIGC sqtl": 8,
+  "PIGC tuqtl": 15,
+  "SUCO eqtl": 1
+ },
+ "eqtlgen": {
+  "C1orf105": {
+   "z_A": -21.4862,
+   "p": 2.0958e-102,
+   "n": 30838
+  },
+  "PIGC": {
+   "z_A": -14.7401,
+   "p": 3.5678e-49,
+   "n": 26395
+  }
+ },
+ "a2d": {
+  "GCST90453244": {
+   "protein": "CACNA2D1",
+   "study": "Niu et al. 2025, HOLBAEK",
+   "n": 1909,
+   "beta": 0.5294229,
+   "se": 0.03035442,
+   "z": 17.441377565441872,
+   "p": 2.551878e-63,
+   "af_A": 0.58,
+   "ci": [
+    0.46992932955912003,
+    0.58891647044088
+   ]
+  },
+  "GCST90453655": {
+   "protein": "CACNA2D1",
+   "study": "Niu et al. 2025, HOLBAEK",
+   "n": 990,
+   "beta": 0.373292,
+   "se": 0.04469022,
+   "z": 8.352878996791691,
+   "p": 2.240589e-16,
+   "af_A": 0.573,
+   "ci": [
+    0.28570077764792,
+    0.46088322235208
+   ]
+  },
+  "GCST90454030": {
+   "protein": "CACNA2D1",
+   "study": "Niu et al. 2025, GALAXY",
+   "n": 554,
+   "beta": 0.2574712,
+   "se": 0.06311416,
+   "z": 4.079452218012566,
+   "p": 5.179682e-05,
+   "af_A": 0.56,
+   "ci": [
+    0.13376971850976,
+    0.38117268149024003
+   ]
+  },
+  "GCST90090359": {
+   "protein": "CACNA2D3",
+   "study": "Gudjonsson et al. 2022, AGES-Reykjavik",
+   "n": 5360,
+   "beta": -0.127082,
+   "se": 0.0188986,
+   "z": -6.724413448615241,
+   "p": 1.9467043530014298e-11,
+   "af_A": 0.5392,
+   "ci": [
+    -0.1641225756504,
+    -0.0900414243496
+   ]
+  }
+ },
+ "ages_rs2269615": {
+  "allele": "T",
+  "beta": -0.125976,
+  "af": 0.5389999999999999
+ },
+ "catalog_a2d": [
+  {
+   "protein": "CACNA2D1",
+   "FIRST AUTHOR": "Niu L",
+   "PUBMEDID": 39972214,
+   "STUDY ACCESSION": "GCST90453244",
+   "INITIAL SAMPLE SIZE": "1,909 European ancestry individuals",
+   "lead_rsid": "chr1:172418268",
+   "distance_bp": -23559,
+   "P-VALUE": 4.999999999999999e-69,
+   "OR or BETA": 0.533707,
+   "95% CI (TEXT)": "[0.47-0.59] unit increase",
+   "r2_rs1063412_GBR": null
+  },
+  {
+   "protein": "CACNA2D3",
+   "FIRST AUTHOR": "Pietzner M",
+   "PUBMEDID": 34648354,
+   "STUDY ACCESSION": "GCST90250154",
+   "INITIAL SAMPLE SIZE": "10,708 European ancestry individuals",
+   "lead_rsid": "rs1063412",
+   "distance_bp": 0,
+   "P-VALUE": 9e-53,
+   "OR or BETA": 0.2,
+   "95% CI (TEXT)": "[0.17-0.23] unit decrease",
+   "r2_rs1063412_GBR": 1.0
+  },
+  {
+   "protein": "CACNA2D1",
+   "FIRST AUTHOR": "Niu L",
+   "PUBMEDID": 39972214,
+   "STUDY ACCESSION": "GCST90453655",
+   "INITIAL SAMPLE SIZE": "990 European ancestry individuals",
+   "lead_rsid": "chr1:172418268",
+   "distance_bp": -23559,
+   "P-VALUE": 1e-16,
+   "OR or BETA": 0.376,
+   "95% CI (TEXT)": "[0.29-0.46] unit increase",
+   "r2_rs1063412_GBR": null
+  },
+  {
+   "protein": "CACNA2D3",
+   "FIRST AUTHOR": "Sun BB",
+   "PUBMEDID": 29875488,
+   "STUDY ACCESSION": "GCST90243348",
+   "INITIAL SAMPLE SIZE": "3,301 European ancestry individuals",
+   "lead_rsid": "rs2269615",
+   "distance_bp": 4484,
+   "P-VALUE": 3e-15,
+   "OR or BETA": 0.19,
+   "95% CI (TEXT)": "[-0.15--0.23] unit decrease",
+   "r2_rs1063412_GBR": 1.0
+  },
+  {
+   "protein": "CACNA2D3",
+   "FIRST AUTHOR": "Yang C",
+   "PUBMEDID": 40789849,
+   "STUDY ACCESSION": "GCST90623278",
+   "INITIAL SAMPLE SIZE": "2,338 European ancestry individuals",
+   "lead_rsid": "chr1:172457858",
+   "distance_bp": 16031,
+   "P-VALUE": 3e-11,
+   "OR or BETA": 0.0303289,
+   "95% CI (TEXT)": "[0.021-0.039] unit decrease",
+   "r2_rs1063412_GBR": null
+  }
+ ],
+ "yang_distance_kb": 16.0,
+ "genes": {
+  "PIGC": {
+   "start": 172370189,
+   "end": 172444148,
+   "strand": -1
+  },
+  "C1orf105": {
+   "start": 172420675,
+   "end": 172469120,
+   "strand": 1
+  },
+  "SUCO": {
+   "start": 172532349,
+   "end": 172613183,
+   "strand": 1
+  }
+ },
+ "catalog_cd14": [
+  {
+   "FIRST AUTHOR": "Pietzner M",
+   "STUDY ACCESSION": "GCST90246929",
+   "INITIAL SAMPLE SIZE": "10,708 European ancestry individuals",
+   "lead_rsid": "rs12076560",
+   "P-VALUE": 1e-15,
+   "OR or BETA": 0.106,
+   "r2_rs1063412_GBR": 0.934796
+  },
+  {
+   "FIRST AUTHOR": "Pietzner M",
+   "STUDY ACCESSION": "GCST90249440",
+   "INITIAL SAMPLE SIZE": "10,708 European ancestry individuals",
+   "lead_rsid": "rs35527973",
+   "P-VALUE": 6e-14,
+   "OR or BETA": 0.093,
+   "r2_rs1063412_GBR": 0.934796
+  }
+ ],
+ "ld_gbr": {
+  "rs10752957": {
+   "r2": 0.934796,
+   "d_prime": 0.999999
+  },
+  "rs12076560": {
+   "r2": 0.934796,
+   "d_prime": 0.999999
+  },
+  "rs2269615": {
+   "r2": 1.0,
+   "d_prime": 1.0
+  },
+  "rs2285170": {
+   "r2": 0.6566,
+   "d_prime": 0.999997
+  },
+  "rs2301455": {
+   "r2": 0.977701,
+   "d_prime": 1.0
+  },
+  "rs3213563": {
+   "r2": 1.0,
+   "d_prime": 1.0
+  },
+  "rs35527973": {
+   "r2": 0.934796,
+   "d_prime": 0.999999
+  }
+ },
+ "vep": {
+  "amino_acids": "P/S",
+  "protein_start": 266,
+  "sift": "tolerated",
+  "sift_score": 0.06,
+  "polyphen": "probably_damaging",
+  "polyphen_score": 1.0
+ }
+}

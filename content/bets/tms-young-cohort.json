@@ -1,0 +1,212 @@
+{
+  "slug": "tms-young-cohort",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Data quality",
+  "topics": [
+    "Aging atlases",
+    "Gene length",
+    "Batch effects"
+  ],
+  "title": "Long-gene decline in Tabula Muris Senis single-cell data may be an artifact of its separate 3-month cohort",
+  "short": "Long genes in an aging atlas",
+  "card": "In Tabula Muris Senis, long-gene decline, a proposed hallmark of aging, may be an artifact of the separately collected 3-month mice. From 18 to 24 months, within one collection, it nearly vanishes.",
+  "significance": "A common single-cell reference for mouse aging may show long genes losing expression with age mainly because its 3-month reference mice were collected separately, for an earlier study. In Tabula Muris Senis, long genes look depleted in old cells only when old mice are compared with those 3-month mice, and the effect nearly disappears between 18 and 24 months within the later collection. A bulk RNA study of 17 organs from the same consortium, in which mice of all ages were processed together, shows a consistent decline only in brain. This matters because loss of long-gene expression has been proposed as a general hallmark of aging. Any analysis that uses the atlas's 3-month mice as the young baseline could mistake a difference between collections for aging.",
+  "summary": "We propose that the decline of long-gene expression with age seen in the Tabula Muris Senis single-cell atlas [1] comes largely from a difference between its 3-month-old mice, collected for an earlier study, and the older mice collected later, rather than from aging between 3 and 24 months. The atlas added mice aged 1 to 30 months to the 3-month Tabula Muris published in 2018 [2], whose cells make up about 20% of the whole [1]. A relative loss of transcripts from long genes in old tissue has been reported across mouse organs and human tissues and proposed as a feature of aging, termed gene-length-dependent transcription decline [3][4][5]. One proposed mechanism is stalling of RNA polymerase at DNA lesions, which are more likely to lie in long genes [6]. Single-cell analyses of the atlas found the decline by comparing 24-month or 18-month cells with the 3-month cells [3][4]. An aging analysis of the atlas did not correct for batch effects because none had been reported as substantial [7].\n\nIn each organ of the atlas's Smart-seq2 data, we correlated genomic gene length with the change in expression between two age groups (Fig. 1A, B). Compared with the 3-month mice, the median correlation across organs was −0.27 at 24 months (20 of 21 organs negative) and −0.24 at 18 months. Between 18 and 24 months, both in the later collection, it was −0.02 (12 of 21 negative), higher than the 24-versus-3-month value in all 21 organs (Wilcoxon P = 9.5 × 10⁻⁷). Statistics with mice as replicates gave the same pattern (−0.23 and −0.02). In the 10x data, which also include 1-month mice from the later collection, an exploratory comparison singled out the 3-month mice again: 3 versus 1 month gave +0.10, while 18-, 21-, 24-, and 30-month mice against 1-month mice gave −0.04 to −0.005 (Fig. 1C). In the Smart-seq2 data, more genes were also detected per 3-month cell than per 18- or 24-month cell (median 2,660, compared with 2,115 and 1,702), despite fewer reads (Fig. 1D).\n\nA bulk RNA study of 17 organs from the same consortium, in which mice aged 1 to 27 months were dissected in random order and processed together [8], showed no consistent decline outside brain: the median correlation was −0.01 for 24 versus 3 months (7 of 17 organs positive) and +0.07 for a linear trend from 3 to 27 months. Brain gave −0.15 (Fig. 1E). The claim is limited to the atlas. Long-gene decline outside brain has been reported in another mouse series, in this bulk series with a fold-change statistic, in nascent RNA from old liver, and in other mouse data [3][6][9]. That work does not depend on the 3-month cohort. In human tissues the decline is known to be strongest in brain and uneven elsewhere [3][10][11], as GTEx [12] shows here (Fig. 1F). Profiling young and old mice collected and processed together, with the same protocol, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six panels showing that long genes fall with age in Tabula Muris Senis single-cell data only in contrasts with the separately collected 3-month mice, not within the later collection, not in a single-series bulk study outside brain, and mainly in brain across human GTEx tissues.",
+      "caption": "Long-gene decline in Tabula Muris Senis cells appears only in contrasts with the separately collected 3-month mice. Each point is the Spearman correlation (ρ) between log₁₀ genomic gene span and a gene's change in expression between two age groups in one organ or tissue; negative values mean long genes fall relative to short genes in the older group. Black bars are medians. (A) The atlas's 3-month mice come from the first collection, published in 2018; mice aged 1, 18, 21, 24, and 30 months come from the later collection, published in 2020. (B) Smart-seq2 data: log₂ ratio of pooled counts per million (CPM) between age groups, genes with a pooled mean of at least 10 CPM, organs with at least 50 cells in each group. Magenta, contrasts across collections; blue, within the later collection; gray lines join each organ's 24-versus-3-month and 24-versus-18-month values. (C) The same statistic in 10x data (genes with at least 1 CPM), including exploratory contrasts with the 1-month mice (green, 3 versus 1 month). (D) Median genes detected per Smart-seq2 cell, colored by collection; labels give median reads per cell. (E) Bulk RNA of 17 organs from the same consortium (933 samples, ages 1–27 months): per-gene t statistic of the age contrast or, for the trend, of age in months; diamonds, brain. (F) GTEx v8, 34 non-brain tissues and 13 brain regions: per-gene age t statistics with age only or adjusted for sex, RNA integrity number, ischemic time, and Hardy scale.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In the Smart-seq2 data, long genes fall relative to the 3-month mice but not between 18 and 24 months within the later collection.",
+      "body": "Across organs, the median length-age correlation was −0.27 for 24 versus 3 months (20 of 21 organs negative) and −0.24 for 18 versus 3 months (21 of 22), so the 18-month contrast already reached 0.89 of the 24-month one. Between 18 and 24 months, both from the later collection, the median was −0.02 (12 of 21 negative), and every one of 21 organs had a higher value than in its 24-versus-3-month contrast (Wilcoxon P = 9.5 × 10⁻⁷; Fig. 1B). Brain followed the same pattern (−0.38 for 18 versus 3, −0.29 for 24 versus 3, and 0.00 for 24 versus 18 months). Within cell types the medians were −0.17 for 24 versus 3 and −0.02 for 24 versus 18 months, and with mice as replicates −0.23 and −0.02.",
+      "limitations": "The 18-month and 24-month groups have 4 mice each, and six months may be too short to show a slow decline. Four organs (bladder, bone marrow, lung, and thymus) stayed below −0.2 within the later collection. The organs come from the same few mice, and the 24-month cells enter both contrasts, so the 21 organs are not independent and the Wilcoxon P overstates the evidence. Sex was not adjusted for: the 24-month mice are all male, while the 3- and 18-month groups are half female. The 18-versus-3-month contrast, between groups with the same sex mix, still gave −0.24.",
+      "data": "Tabula Muris Senis Smart-seq2 data of all tissues, raw counts (110,824 cells), from CZ CELLxGENE; GENCODE vM23 gene coordinates.",
+      "method": "For each organ and pair of age groups with at least 50 cells each, mean counts per million were pooled per group, and the log₂ ratio (with 0.1 added to each pooled mean) for genes with a pooled mean of at least 10 counts per million was correlated with log₁₀ gene span (Spearman). Cell-type values used the same statistic for cell types with at least 30 cells per group. The mouse-level statistic was a per-gene Welch t with a variance offset (the standard error plus 0.1 times its median across genes) on per-mouse pseudobulk log₂(CPM + 1), in organs with at least 2 mice per group; the few 3-month samples pooled from two mice were left out."
+    },
+    {
+      "heading": "In the 10x data, the 3-month mice are the outlier, and old mice look like 1-month mice from the later collection.",
+      "body": "In the 10x part of the atlas, contrasts against the 3-month mice were negative (median −0.13 for 24 versus 3 months, 7 of 9 organs negative; −0.11 for 21 versus 3), while 24 versus 18 months gave +0.03 and 30 versus 18 months −0.05 (5 of 9 organs negative). The 1-month mice, added with the older mice, give a young reference inside the later collection. In exploratory contrasts against them, 18-, 21-, 24-, and 30-month mice gave medians of −0.04 to −0.005, whereas the 3-month mice gave +0.10 (7 of 9 organs positive; Fig. 1C). Long-gene expression is thus higher in the 3-month mice than in both younger and older mice, which fits a difference between collections better than a decline with age.",
+      "limitations": "Only 2 mice are aged 1 month, and they are still growing. The within-collection 24-versus-18-month value exceeded the 24-versus-3-month value in only 6 of 9 organs (Wilcoxon P = 0.07). With mice as replicates, the 10x contrasts were noisier: 24 versus 3 months gave −0.15, but 3 versus 1 month gave +0.01. The collection of the 1-month mice is inferred from the published description of the atlas. Sex was not adjusted for. The 1-, 24-, and 30-month mice are all male, the two 21-month mice are female, and 2 of the 7 three-month mice are female.",
+      "data": "Tabula Muris Senis 10x data of all tissues, raw counts (245,389 cells), from CZ CELLxGENE.",
+      "method": "As for the Smart-seq2 data, with genes of at least 1 count per million pooled, organs with at least 50 cells per group, and the gene types of the 10x mouse reference."
+    },
+    {
+      "heading": "A bulk RNA study of 17 organs from the same consortium, with all ages processed together, shows a consistent decline only in brain.",
+      "body": "In 933 bulk samples from mice aged 1 to 27 months [8], the median length-age correlation was −0.01 for 24 versus 3 months (7 of 17 organs positive), +0.04 for 18 versus 3 months (13 of 17 positive), and +0.07 for a linear trend from 3 to 27 months (13 of 17 positive). Brain was the most negative organ for the trend (−0.15) and was also negative for 24 versus 3 months (−0.15), where brown fat was lower still (Fig. 1E). A decline that held across organs between 3 and 24 months should appear here, because mice of all ages were dissected in random order and their samples were randomized across plates [8].",
+      "limitations": "Bulk organs mix cell types, so a decline in a few cell types could be diluted. The result depends on the statistic: using fold changes from the original differential expression analysis, Stoeger and colleagues reported a significant imbalance against long transcripts in 10 of 17 organs of this series [3].",
+      "data": "GEO GSE132040 counts and sample metadata (17 organs with at least 10 samples and a recorded age).",
+      "method": "Per organ, log₂(CPM + 1) for protein-coding genes with a mean above 1, a per-gene t statistic of the age-group indicator for the pairwise contrasts or of age in months for the trend (the trend model adds sex as a covariate when both sexes were present), and its Spearman correlation with log₁₀ gene span."
+    },
+    {
+      "heading": "Across human GTEx tissues, long genes fall with age in every brain region but not in most other tissues.",
+      "body": "With age as the only predictor, 21 of 34 non-brain tissues had positive length-age correlations (median +0.03), and all 13 brain regions had negative ones (median −0.22). After adjusting for sex, RNA integrity number, ischemic time, and Hardy scale, 24 of 34 non-brain tissues were positive (median +0.09), and all 13 brain regions stayed negative (median −0.20; Fig. 1F). The human data match the mouse bulk pattern, with a decline concentrated in brain, rather than the pan-tissue decline seen in the atlas's cross-collection contrasts.",
+      "limitations": "Ten non-brain tissues, including pituitary, ovary, and aorta, remained negative after adjustment. GTEx samples are post-mortem, and ages are released in decades. A decline strongest in brain has been reported before in GTEx [3], as have a shift toward shorter genes in the aging brain in cross-species aging signatures [10] and an uneven decline across GTEx tissues [11].",
+      "data": "GTEx v8 gene TPM, sample attributes, and subject phenotypes (open access); GENCODE v44 gene coordinates.",
+      "method": "Per tissue with at least 40 samples, least-squares regression of log₂(TPM + 0.1) for protein-coding genes on the decade midpoint, with or without the covariates; Spearman correlation of the age t statistics with log₁₀ gene span."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Long-gene decline outside brain has been reported in designs that do not use the atlas's 3-month mice",
+      "body": "Stoeger and colleagues found a length-associated imbalance in 14 of 17 tissues of 24-month mice in their own experimental series, with no change in RNA integrity with age, and in 10 of 17 organs of the bulk series used here when they used fold changes [3]. In 2-year-old liver, 40% of elongating RNA polymerases were stalled, skewing output by gene length [6], and kidney and liver showed a weaker version of the brain's shift toward short genes in another mouse study [9]. None of these results uses the atlas's 3-month mice, so the decline may be real in many tissues even if the atlas overstates it."
+    },
+    {
+      "heading": "A decline that happens between 3 and 18 months and then stops would also fit the single-cell data",
+      "body": "Contrasts against the 3-month mice cannot by themselves separate a difference between collections from an early decline that plateaus by 18 months. The flat old-versus-1-month contrasts in the 10x data and the flat 18-versus-3-month bulk contrast (+0.04) argue against an early decline. However, 1-month mice are juvenile, and in the 10x data the 18-versus-3-month contrast (−0.07) was weaker than the 24-versus-3-month one (−0.13), which leaves room for some change with age."
+    },
+    {
+      "heading": "Few mice per age group limit every single-cell contrast in the atlas",
+      "body": "The Smart-seq2 data have 4 mice at each of 18 and 24 months, and the 10x data have 2 mice at 1 month and 2 at 21 months. With mice as replicates, several 10x contrasts were near zero or noisy, and in the Smart-seq2 data four organs stayed below −0.2 between 18 and 24 months. One unusual mouse can therefore shift an organ's value, and the organ medians are the steadier summary."
+    },
+    {
+      "heading": "It is already known that the decline is strongest in brain and uneven across human tissues",
+      "body": "Lopes and colleagues reported that the brain favors shorter genes with age while the overall aging signature does not [10], Stoeger and colleagues found the imbalance significantly stronger in brain [3], and Wang and colleagues noted, in the author response published with their article, that the length correlation is not universal across GTEx tissues and can be positive in adipose and artery [11]. The GTEx and bulk analyses here are context for the atlas result rather than new findings."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Profile young and old mice together",
+        "plan": "Collect organs from 3-month and 24-month mice at the same time, process them in mixed batches with one Smart-seq2 or 10x protocol, and compute the length-age correlation per organ with mice as replicates.",
+        "outcomes": "Values near zero outside brain would support the collection explanation. Values near the atlas's −0.27 would show a real decline that happens to coincide with the collections, and intermediate values would divide the effect between them."
+      },
+      {
+        "title": "Check other single-series aging atlases",
+        "plan": "In single-cell aging datasets in which every age group was collected and processed in one series, compute the same per-organ statistic and compare its size with the atlas's cross-collection and within-collection values.",
+        "outcomes": "Peripheral organs near zero and brain negative would match the bulk and human pattern. Consistently negative peripheral values would suggest a slow decline that the atlas's six-month within-collection window was too short to detect."
+      },
+      {
+        "title": "Measure new transcription per cell type",
+        "plan": "In young and old mice processed together, measure intronic reads or metabolically labeled new RNA per cell type, to separate polymerase stalling on long genes from differences in how samples were handled.",
+        "outcomes": "Length-dependent loss of new RNA across peripheral cell types would support a broad decline. Loss confined to neurons and a few other cell types would match the narrower pattern seen in the bulk and human data."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which analyses of the atlas use the 3-month mice as the young reference?",
+      "a": "Any contrast of old mice with 3-month mice crosses the two collections, including the published single-cell analyses of long-gene decline in the atlas [3][4]. Each such contrast can be checked within the later collection, for example 24 versus 18 months, or old versus 1-month mice in the 10x data."
+    },
+    {
+      "q": "Why might a separately collected cohort show more long-gene transcripts?",
+      "a": "Differences between the collections in tissue dissociation time, RNA handling, library preparation, or sequencing could change how completely long transcripts are captured, and none of these implies an error by either study. The data here show that the 3-month cells differ but do not identify the cause."
+    }
+  ],
+  "prior_art": "The Tabula Muris Senis paper describes its 3-month time point as the previously published Tabula Muris, about 20% of the atlas's cells [1]. Stoeger et al. reported a length-associated transcriptome imbalance in their own mouse series, in the atlas using 3 versus 24 months, in the bulk series of Schaum et al. [8], and in human tissues, strongest in brain [3]. Ibañez-Solé et al. reported pervasive length-dependent underexpression with age, using atlas contrasts against 3-month mice [4], and Soheili-Nezhad et al. termed the phenomenon gene-length-dependent transcription decline [5]. Gyenis et al. tied it to RNA polymerase stalling in old liver [6]. Lopes et al. found that the brain favors shorter genes with age [10], and Wang et al. noted, in the author response published with their article, that the length correlation varies across GTEx tissues [11]. None of these attributes the atlas signal to the separate collection of its 3-month mice.",
+  "data": [
+    {
+      "name": "Tabula Muris Senis single-cell data (CZ CELLxGENE)",
+      "detail": "Smart-seq2 (110,824 cells; 3, 18, 21, and 24 months) and 10x (245,389 cells; 1, 3, 18, 21, 24, and 30 months) files of all tissues with raw counts, from the CELLxGENE Census release of 2023-12-15.",
+      "links": [
+        {
+          "label": "Smart-seq2 h5ad",
+          "url": "https://cellxgene-census-public-us-west-2.s3.us-west-2.amazonaws.com/cell-census/2023-12-15/h5ads/98e5ea9f-16d6-47ec-a529-686e76515e39.h5ad"
+        },
+        {
+          "label": "10x h5ad",
+          "url": "https://cellxgene-census-public-us-west-2.s3.us-west-2.amazonaws.com/cell-census/2023-12-15/h5ads/48b37086-25f7-4ecd-be66-f5bb378e3aea.h5ad"
+        }
+      ]
+    },
+    {
+      "name": "Bulk RNA of 17 mouse organs (GEO GSE132040)",
+      "detail": "Gene counts and sample metadata for mice aged 1 to 27 months; 933 samples from 17 organs used.",
+      "links": [
+        {
+          "label": "GSE132040",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 (open access)",
+      "detail": "Gene TPM, sample attributes (tissue, RNA integrity number, ischemic time), and subject phenotypes (decade of age, sex, Hardy scale); 47 tissues with at least 40 samples.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE gene annotation",
+      "detail": "Mouse release M23 and human release 44, for genomic gene spans.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "The Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”",
+      "url": "https://doi.org/10.1038/s41586-020-2496-1"
+    },
+    {
+      "n": 2,
+      "text": "The Tabula Muris Consortium 2018, Nature. “Single-cell transcriptomics of 20 mouse organs creates a Tabula Muris.”",
+      "url": "https://doi.org/10.1038/s41586-018-0590-4"
+    },
+    {
+      "n": 3,
+      "text": "Stoeger et al. 2022, Nature Aging. “Aging is associated with a systemic length-associated transcriptome imbalance.”",
+      "url": "https://doi.org/10.1038/s43587-022-00317-6"
+    },
+    {
+      "n": 4,
+      "text": "Ibañez-Solé et al. 2023, iScience. “Age or lifestyle-induced accumulation of genotoxicity is associated with a length-dependent decrease in gene expression.”",
+      "url": "https://doi.org/10.1016/j.isci.2023.106368"
+    },
+    {
+      "n": 5,
+      "text": "Soheili-Nezhad et al. 2024, Trends in Genetics. “Time is ticking faster for long genes in aging.”",
+      "url": "https://doi.org/10.1016/j.tig.2024.01.009"
+    },
+    {
+      "n": 6,
+      "text": "Gyenis et al. 2023, Nature Genetics. “Genome-wide RNA polymerase stalling shapes the transcriptome during aging.”",
+      "url": "https://doi.org/10.1038/s41588-022-01279-6"
+    },
+    {
+      "n": 7,
+      "text": "Zhang et al. 2021, eLife. “Mouse aging cell atlas analysis reveals global and cell type-specific aging signatures.”",
+      "url": "https://doi.org/10.7554/eLife.62293"
+    },
+    {
+      "n": 8,
+      "text": "Schaum et al. 2020, Nature. “Ageing hallmarks exhibit organ-specific temporal signatures.”",
+      "url": "https://doi.org/10.1038/s41586-020-2499-y"
+    },
+    {
+      "n": 9,
+      "text": "Parast et al. 2026, PNAS. “Diminished transcriptional activity and splicing changes drive gene length-biased rewiring in the aging transcriptome.”",
+      "url": "https://doi.org/10.1073/pnas.2607264123"
+    },
+    {
+      "n": 10,
+      "text": "Lopes et al. 2021, Frontiers in Genetics. “Gene size matters: an analysis of gene length in the human genome.”",
+      "url": "https://doi.org/10.3389/fgene.2021.559998"
+    },
+    {
+      "n": 11,
+      "text": "Wang et al. 2025, eLife. “Pan-tissue transcriptome analysis reveals sex-dimorphic human aging.”",
+      "url": "https://doi.org/10.7554/elife.102449"
+    },
+    {
+      "n": 12,
+      "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    }
+  ],
+  "sketch": "sketches/tms-young-cohort.svg"
+}

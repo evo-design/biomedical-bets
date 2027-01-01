@@ -1,0 +1,171 @@
+{
+  "slug": "knockout-metabolic-direction",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Metabolism",
+  "modality": "Drug targets",
+  "topics": [
+    "Mouse models",
+    "Obesity",
+    "Human genetics"
+  ],
+  "title": "Mouse knockout metabolic phenotypes may predict human loss-of-function direction barely better than chance",
+  "short": "Knockout metabolic direction",
+  "card": "Obesity, glucose, and fatty-liver phenotypes of knockout mice matched the direction of effects in people carrying broken copies of the same gene in 51% of comparisons. Lipid and blood-count phenotypes matched 63%.",
+  "significance": "Whether a knockout mouse gets fatter or leaner, handles sugar better or worse, or develops a fatty liver may say little about which way losing the same gene moves weight, blood sugar, or liver enzymes in people. In 144 comparisons, these mouse phenotypes pointed the same way as effects in human carriers of broken gene copies about half the time, as a coin toss would. Mouse lipid and blood-count phenotypes matched 63% of the time, and 79% for the strongest human signals. This would be interesting because knockout mice are a common first test of obesity, diabetes, and fatty-liver drug targets. Their metabolic phenotype would then be a weak guide to whether blocking the human protein helps or harms. Human genetic evidence on direction should come first.",
+  "summary": "We propose that the metabolic phenotypes of knockout mice, including resistance or susceptibility to diet-induced obesity, glucose tolerance, insulin sensitivity, and hepatic steatosis, predict the direction in which loss of the same gene moves human metabolic traits barely better than chance. We took every homozygous or hemizygous null genotype in Mouse Genome Informatics [1] annotated with one of these phenotypes and called each gene protected or harmed. We compared that call with the sign of the gene-burden effect of predicted loss-of-function (pLoF) variants with frequency below 1% in the human one-to-one ortholog, measured in UK Biobank exomes [2] in three domains: adiposity (body mass index, body fat, or weight), glycemia (blood glucose or glycated hemoglobin, HbA1c), and liver (the liver enzyme alanine aminotransferase). Among the 144 gene–domain pairs with a human effect at P < 0.05, 74 pointed the same way (51.4%, binomial P = 0.80; Fig. 1A), and a within-domain permutation of the mouse calls gave 49.5%. By the same method, mouse lipid and blood-count phenotypes matched human pLoF effects in 270 of 428 pairs (63.1%; one-sided Fisher P = 0.0089 for the difference). The gap widened for strong human signals, 11 of 21 against 85 of 107 at P < 0.001 (Fig. 1B, D, E). Restricting the human burden to pLoF variants below 0.1% gave the same result (70 of 138 against 265 of 424; P = 0.0097). Counting each gene once, by its strongest trait, the difference at P < 0.05 was smaller (52.6% against 60.6%; P = 0.069), but it held for strong signals (11 of 20 against 56 of 70; P = 0.027).\n\nA large comparison of International Mouse Phenotyping Consortium knockouts on a standard diet with UK Biobank pLoF carriers found that lipids, blood counts, and height carried over to humans, but fat mass and body mass index showed little evidence of doing so. The authors suggested that challenging the mice might help [3]. The literature-curated challenge phenotypes used here do no better. Measured metabolic phenotypes such as body weight, body fat, and circulating glucose are equally close to chance (169 of 336 pairs at P < 0.05, 50.3%), so challenge testing does not appear to restore agreement. Plausible reasons include the broad weight loss that follows many knockouts [4], differences in diet, genetic background, and housing temperature, and mechanisms of energy expenditure that differ between the species [3]. Two cautions apply. The near-chance result holds for burden masks of pLoF variants only. Adding missense variants predicted deleterious by all five algorithms used in [2] raises agreement to between 53.2% and 59.9%, highest for variants below 1%. For masks that include variants up to 0.01% frequency or more, the contrast with lipids and blood counts is no longer significant (Fig. 1C). For strong human signals (P < 0.001), the pLoF plus missense mask below 1% agreed in 19 of 26 metabolic pairs (73.1%), as often as lipid and blood pairs (72.9%), so mouse metabolic phenotypes may carry some directional information missed by pLoF burden. All human effects also come from one cohort, UK Biobank. Testing the same mouse calls against pLoF and missense burden in an independent exome cohort would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: interval plots showing mouse metabolic phenotypes agreeing with human loss-of-function direction about half the time, for every metabolic domain and for measured traits, while lipid and blood-count phenotypes agree more often; a line plot in which lipid and blood agreement rises to about 80% for strong human signals and metabolic agreement stays near 50%; lines across allele-frequency masks showing metabolic agreement rising only when missense variants are added; and two strip plots of human effect z-scores split by mouse call, magenta for metabolic and violet for lipid and blood pairs, symmetric for metabolic phenotypes and skewed in the expected direction for lipid and blood traits.",
+      "caption": "Mouse metabolic phenotypes match the direction of human pLoF effects at about chance, while lipid and blood-count phenotypes match more often. Agreement means the sign of the human gene-burden effect (UK Biobank exomes, pLoF variants below 1% frequency) equals the direction of the mouse null phenotype, counted among pairs with human P < 0.05. Magenta, metabolic challenge phenotypes; mauve, measured metabolic phenotypes; violet, lipid and blood-count phenotypes. (A) Agreement with 95% Wilson intervals: metabolic challenge phenotypes, all 74 of 144 pairs and by domain (adiposity 19 of 36, glycemia 45 of 84, liver 10 of 24); measured metabolic phenotypes, 169 of 336; lipids, 77 of 115; blood counts, 193 of 313. Dotted line, 50%. (B) Agreement by human P threshold for metabolic challenge pairs (144, 21, and 11 pairs) and lipid and blood-count pairs (428, 107, and 83 pairs). (C) Agreement across the burden masks of [2] by allele-frequency limit, from singletons (“Single”) to 1%, for pLoF variants (filled, solid) and pLoF plus missense variants predicted deleterious by all five algorithms (open, dashed), each evaluated on the pairs with a test in the main mask. (D) Human effect z-scores of the 144 metabolic pairs by mouse call (protected, 35 of 65 agree; harmed, 39 of 79 agree); filled points agree, open points disagree. (E) The same for the 428 lipid and blood-count pairs (mouse trait decreased, 147 of 230 agree; increased, 123 of 198 agree). Values beyond ±9.5 are drawn at the edge."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Mouse metabolic challenge phenotypes matched human pLoF direction for 74 of 144 gene–domain pairs, the rate expected by chance.",
+      "body": "We started from 28,823 homozygous or hemizygous null genotypes in 13,878 mouse genes [1]. Genes annotated only with protective terms (decreased susceptibility to diet-induced obesity or weight gain, increased energy expenditure, improved glucose tolerance, increased insulin sensitivity, decreased susceptibility to hepatic steatosis, or decreased liver triglyceride) or only with harmful counterparts (including obese, insulin resistance, and hepatic steatosis) were joined to 17,076 one-to-one human orthologs (pairs in which each gene has exactly one ortholog in the other species). For each gene and domain, the human trait with the smallest burden P value was used [2]. Among 144 pairs with human P < 0.05 (137 genes; 65 protected and 79 harmed in mice), 74 agreed (51.4%, P = 0.80). By domain, adiposity agreed in 19 of 36, glycemia in 45 of 84, and liver in 10 of 24 (Fig. 1A). Permuting mouse calls within domain 2000 times gave a mean of 49.5% (P = 0.38 for the observed rate or higher), and resampling genes gave a 95% interval of 43% to 60%. With pLoF variants below 0.1% only, 70 of 138 pairs agreed (50.7%).",
+      "limitations": "If no gene had a true effect, about 58 of the 144 pairs at P < 0.05 among 1151 tests would be expected by chance, and up to about 112 if the two or three traits of a domain behaved independently, because the smallest of their P values was used. False positives pull agreement toward 50%. Mouse calls depend on diet, sex, and genetic background, and the liver domain has only 24 pairs.",
+      "data": "MGI reports MGI_GenePheno, MGI_PhenotypicAllele, MPheno_OBO (release 2026-12-17), and HOM_MouseHumanSequence; HGNC complete set; Backman et al. 2021 gene-burden summary statistics for 22 UK Biobank traits (GWAS Catalog)",
+      "method": "Genotypes count as null when every allele carries the MGI attribute Null/knockout and the genotype is homozygous or hemizygous for one gene; genes with both protective and harmful annotations in a domain were dropped. Human effects are the pLoF mask with alternative allele frequency below 1% (European-ancestry exomes, rank-normalized traits), with the mask below 0.1% as a stricter-frequency check. Agreement is tested against 50% with a two-sided binomial test."
+    },
+    {
+      "heading": "Lipid and blood-count phenotypes from the same mouse genotypes matched human direction in 63% of pairs, rising to 79% for strong human signals.",
+      "body": "For the 15 lipid and blood-count traits with both increased and decreased terms, annotations of the same null genotypes matched human direction in 270 of 428 gene–trait pairs with human P < 0.05 (63.1%, P = 6.8 × 10⁻⁸), with lipids at 77 of 115 (67.0%) and blood counts at 193 of 313 (61.7%). The difference from the metabolic pairs gave a one-sided Fisher P of 0.0089 (odds ratio 0.62), and 0.0097 with pLoF variants below 0.1%. Agreement for lipids and blood counts rose with the strength of the human signal, to 85 of 107 (79.4%) at P < 0.001 and 64 of 83 (77.1%) at P < 0.0001, whereas metabolic pairs stayed at 11 of 21 and 5 of 11 (Fisher P = 0.012 at P < 0.001) (Fig. 1B). Correcting for the expected share of false positives gave 0.52 for metabolic pairs (0.56 with the larger expected share, an estimate too imprecise to be informative) and 0.77 for lipid and blood pairs.",
+      "limitations": "Platelet count was also read from the human data but has no exact increased or decreased term in this mapping, so it is absent from the comparator. The Fisher P value lies just under 0.01 and depends on the threshold chosen. Each metabolic pair takes the smallest P of up to three traits, which admits more false positives than the single-trait lipid and blood pairs. Adjusting that P for the number of traits (Šidák) leaves 49 of 96 metabolic pairs in agreement (51.0%; Fisher P = 0.020). The test also counts each gene–trait pair, although several lipid and blood traits are correlated. Counting each gene once by its strongest trait gives 195 of 322 lipid and blood genes in agreement (60.6%) and a one-sided Fisher P of 0.069 at P < 0.05, against 0.027 at P < 0.001 (56 of 70).",
+      "data": "Same mouse and human inputs as above",
+      "method": "Each lipid or blood trait was matched to the MP terms \"increased\" and \"decreased\" plus the trait name; genes annotated in both directions were dropped. Noise correction takes the expected number of null pairs as 0.05 times the number of tested pairs and solves for the agreement of the rest."
+    },
+    {
+      "heading": "The near-chance result holds across domains, term definitions, data sources, and pLoF masks, and for measured metabolic phenotypes at P < 0.05.",
+      "body": "Restricting to the strictest challenge terms (susceptibility to diet-induced obesity or weight gain, glucose tolerance, and susceptibility to steatosis) gave 62 of 120 (51.7%); adding all descendant terms gave 78 of 150 (52.0%); dropping HbA1c gave 46 of 98 (46.9%). Genes whose annotations in a domain all came from publications agreed in 55 of 103 pairs, genes whose annotations had no publication reference (largely high-throughput screens) in 18 of 38, and genes with at least two annotated genotypes in 9 of 15. Across the five pLoF masks, from singletons to variants below 1% frequency, agreement ranged from 48.2% to 55.3% (Fig. 1C). Measured metabolic phenotypes (body weight, total body fat, body mass index, white fat amount, circulating glucose, hypoglycemia or hyperglycemia, and alanine aminotransferase) agreed in 169 of 336 pairs (50.3%), no more often than the challenge phenotypes.",
+      "limitations": "These checks reuse one cohort and one annotation source, so they test stability without replicating the result. Measured glycemia agreed somewhat more often (38 of 62). For strong human signals (P < 0.001), measured phenotypes agreed in 28 of 42 pairs (66.7%, binomial P = 0.044), compared with 85 of 107 lipid and blood pairs (one-sided Fisher P = 0.079).",
+      "data": "Same mouse and human inputs as above",
+      "method": "Descendant terms were taken from the MP ontology's is_a hierarchy. Measured terms were matched by name, with the same rules for dropping genes annotated in both directions."
+    },
+    {
+      "heading": "*MC4R* and *POMC* agree, while a gene with a large human glycemia effect points the opposite way.",
+      "body": "*MC4R* knockout mice are annotated as obese, and human pLoF carriers weigh more (0.47 SD, P = 2.2 × 10⁻¹⁶). *POMC* agrees as well (body mass index 0.16 SD, P = 0.0087). *SLC30A8* knockout mice are annotated with impaired glucose tolerance, yet human pLoF carriers have lower HbA1c (−0.28 SD, P = 2.5 × 10⁻⁸). *GIPR* agrees in sign without a significant human effect (P = 0.37). Among metabolic pairs with the strongest human signals (P < 0.0001), 5 of 11 agreed, so large human effects do not rescue the mouse calls in general.",
+      "limitations": "Among genes with a well-established human effect, only *MC4R* and *POMC* give callable concordant controls at P < 0.05, so the analysis cannot be calibrated against a broader panel of known agreeing genes.",
+      "data": "Same mouse and human inputs as above",
+      "method": "Named genes were read from the same paired tables used for the counts above."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Adding missense variants to the human burden raises agreement to as much as 60% and, for the wider masks, removes the contrast with lipids and blood counts",
+      "body": "Backman et al. also released masks that combine pLoF variants with missense variants predicted deleterious by all five algorithms they used [2]. With these masks, metabolic agreement rose to 95 of 163 (58.3%, P = 0.041) below 0.1% frequency and 109 of 182 (59.9%, P = 0.0093) below 1%, the same frequency limit as the main pLoF mask. The contrast with lipid and blood pairs lost significance (Fisher P = 0.15 and 0.29). For the two narrowest masks, singletons and variants below 0.001%, agreement was 53.2% and 53.3%, and the contrast remained (Fisher P = 0.022 and 0.016). At the strict human threshold (P < 0.001), the mask below 1% gave 19 of 26 metabolic pairs in agreement (73.1%, P = 0.029), as often as lipid and blood pairs (102 of 140, 72.9%), and the mask below 0.01% gave 13 of 16. The claim therefore applies to pLoF burden, and mouse metabolic phenotypes may carry real directional information that missense effects reveal."
+    },
+    {
+      "heading": "Glucose-tolerance knockouts showed some transport to human diabetes in the largest comparison",
+      "body": "Howe et al. found some evidence that the glucose-tolerance gene set from International Mouse Phenotyping Consortium knockouts transports to diabetes in humans (P = 0.042) [3], which runs against the glycemia part of this claim. Their analysis used a different human outcome, a different human release, and a weighted gene-set method, so the difference between the two results may partly reflect what each tested."
+    },
+    {
+      "heading": "The comparison rests on one cohort, and the human signals are weak enough that noise alone pulls agreement toward chance",
+      "body": "All human effects come from UK Biobank exomes, and no second cohort has replicated the contrast. As many as about 58 to 112 of the 144 metabolic pairs at P < 0.05 could be false positives. The noise-corrected agreement of 0.52 suggests the remainder is also near chance. But this estimate rests on the same small set, and with the larger expected share of false positives (0.56), it is too imprecise to be informative. Mouse calls from MGI combine studies with different diets, backgrounds, and sexes. A cleaner set of uniformly phenotyped lines could agree better."
+    },
+    {
+      "heading": "Measured mouse traits agree no worse than challenge phenotypes, so challenge protocols add no directional value of their own",
+      "body": "Measured mouse metabolic phenotypes matched human direction no more often than challenge phenotypes at P < 0.05 (169 of 336 against 74 of 144), and more often for strong human signals (28 of 42 against 11 of 21 at P < 0.001). This means that challenge testing adds no directional value of its own. The claim therefore concerns mouse metabolic phenotypes in general. Howe et al. found this for standard-diet adiposity [3], and this analysis extends it to steatosis and glycemia."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Replicate in an independent exome cohort",
+        "plan": "Join the same MGI calls to gene-burden results from an exome or genome biobank independent of UK Biobank, such as Geisinger or All of Us, using pLoF masks and pLoF plus missense masks separately, with the one-sided comparison against lipid and blood pairs written down before the results are opened.",
+        "outcomes": "Metabolic agreement near 50% with lipid and blood agreement above 60% would confirm the pattern for pLoF. Agreement near 60% with missense included and near 50% without would point to pLoF burden as the weak link, and agreement above 60% for metabolic pairs under every mask would argue that the UK Biobank result reflects noise."
+      },
+      {
+        "title": "Calibrate with genes of known human direction",
+        "plan": "Assemble metabolic genes whose human loss-of-function direction is established by rare-variant or Mendelian evidence, call their mouse knockout direction blind to the human result, and measure how often mouse calls agree for this reference set compared with randomly drawn knockout genes.",
+        "outcomes": "High agreement for the reference set and near-chance agreement for the rest would show that mouse metabolic phenotypes work only for well-studied pathways. Low agreement in both would strengthen the claim, and high agreement in both would point to weak human signals as the reason for the chance-level result."
+      },
+      {
+        "title": "Test conditions that may restore agreement",
+        "plan": "Rerun the comparison for lines phenotyped at thermoneutral housing or on matched diets, and for genes acting in the brain on appetite compared with genes acting in peripheral tissues on energy expenditure, using high-throughput lines phenotyped under one protocol.",
+        "outcomes": "Higher agreement at thermoneutrality or for appetite genes would identify conditions in which mouse metabolic phenotypes are informative. No difference across conditions would suggest that metabolic direction does not carry over from mice under any current protocol."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would lipids and blood counts carry over from mice to people but body weight and glucose not?",
+      "a": "Howe et al. noted that, because mice and humans have different thermoneutral points, peripheral mechanisms regulating energy expenditure are less likely to replicate between the species [3]. Many knockouts also weigh less whatever the gene [4], and mouse body weight and glucose depend on diet and housing. Lipid and blood-count phenotypes may be less exposed to these influences, although this analysis does not test why."
+    },
+    {
+      "q": "Does this mean mouse obesity models are useless?",
+      "a": "No. Genes of the leptin-melanocortin pathway such as *MC4R* and *POMC* agree in direction, and mouse models remain the main way to study mechanism. The claim concerns the use of a knockout's metabolic phenotype, across many genes, as the deciding evidence for which direction a drug should push its target."
+    },
+    {
+      "q": "What should a drug program do differently?",
+      "a": "Before choosing to block or activate a metabolic target, check the direction of effect in human pLoF and missense carriers, as large exome cohorts now allow [2]. Screens that pick knockout lines by body fat as a guide to human obesity genes [5] would benefit from the same check."
+    }
+  ],
+  "prior_art": "Howe et al. compared International Mouse Phenotyping Consortium knockouts on a standard diet with UK Biobank whole-genome pLoF carriers and found transportability for lipids, blood counts, and height but limited evidence for fat mass and body mass index. They suggested that challenges and perturbations of the knockouts might help and noted that literature knockouts such as *Mc4r* were missing from their data [3]. Reed et al. reported that 31% of viable knockout strains weighed less than controls [4], and Rozman et al. linked metabolic genes from high-throughput mouse phenotyping to human association signals without testing direction [6]. Powell et al. started from the contrary premise, writing that obesity of a mouse knockout line predicts an association of the orthologous human gene with obesity [5]. We add a direction test on literature-curated MGI challenge phenotypes, including glycemia and steatosis, compared with the same mouse genotypes' lipid and blood phenotypes. Challenge phenotypes do no better than measured ones, so challenge testing does not restore agreement.",
+  "data": [
+    {
+      "name": "Mouse Genome Informatics reports",
+      "detail": "Genotype-phenotype annotations, allele attributes, the Mammalian Phenotype ontology (release 2026-12-17), and mouse-human homology classes, downloaded December 21 to 24, 2026.",
+      "links": [
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    },
+    {
+      "name": "UK Biobank exome gene-burden results (Backman et al. 2021)",
+      "detail": "Summary statistics for 22 traits (adiposity, glycemia, alanine aminotransferase, lipids, and blood counts), GWAS Catalog, pLoF and pLoF plus deleterious missense masks at allele-frequency limits from singletons to 1%.",
+      "links": [
+        {
+          "label": "GWAS Catalog",
+          "url": "https://www.ebi.ac.uk/gwas/publications/34662886"
+        }
+      ]
+    },
+    {
+      "name": "HGNC complete set",
+      "detail": "Ensembl gene identifiers for human orthologs.",
+      "links": [
+        {
+          "label": "genenames.org",
+          "url": "https://www.genenames.org/download/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Mouse Genome Informatics, The Jackson Laboratory. Public reports MGI_GenePheno, MGI_PhenotypicAllele, MPheno_OBO (Mammalian Phenotype ontology), and HOM_MouseHumanSequence, releases of December 21 to 24, 2026.",
+      "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+    },
+    {
+      "n": 2,
+      "text": "Backman et al. 2021, Nature. “Exome sequencing and analysis of 454,787 UK Biobank participants.”",
+      "url": "https://doi.org/10.1038/s41586-021-04103-z"
+    },
+    {
+      "n": 3,
+      "text": "Howe et al. 2026, bioRxiv. “Transportability of mouse gene knockout models to human complex phenotypes.”",
+      "url": "https://doi.org/10.64898/2026.11.04.764243"
+    },
+    {
+      "n": 4,
+      "text": "Reed, Lawler, and Tordoff 2008, BMC Genetics. “Reduced body weight is a common effect of gene knockout in mice.”",
+      "url": "https://doi.org/10.1186/1471-2156-9-4"
+    },
+    {
+      "n": 5,
+      "text": "Powell et al. 2021, Diabetes, Metabolic Syndrome and Obesity. “High-throughput screening of mouse gene knockouts identifies established and novel high body fat phenotypes.”",
+      "url": "https://doi.org/10.2147/dmso.s322083"
+    },
+    {
+      "n": 6,
+      "text": "Rozman et al. 2018, Nature Communications. “Identification of genetic elements in metabolism by high-throughput mouse phenotyping.”",
+      "url": "https://doi.org/10.1038/s41467-017-01995-2"
+    }
+  ],
+  "sketch": "sketches/knockout-metabolic-direction.svg"
+}

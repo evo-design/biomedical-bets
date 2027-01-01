@@ -1,0 +1,233 @@
+{
+  "slug": "atp9a-itfg1",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "Lipid flippases",
+    "Protein abundance",
+    "Proteogenomics"
+  ],
+  "title": "ITFG1 protein levels in cancer cells may depend on the flippase ATP9A much more than on its paralog ATP9B",
+  "short": "ITFG1 follows ATP9A",
+  "card": "In tumors and cancer cell lines, *ATP9A* RNA predicts ITFG1 protein better than any other transcript, and *ATP9B* much less. ITFG1 aids cell adhesion, so the flippase may affect how tumors cohere.",
+  "significance": "In tumors and cancer cell lines, the level of ITFG1, a cell-surface protein needed for cell adhesion, may be set by the lipid flippase ATP9A far more than by its paralog ATP9B. In the median over ten tumor types and in each of two cancer cell-line collections, *ATP9A* RNA predicts ITFG1 protein better than any of about 13,000 other transcripts once ITFG1's own RNA is accounted for. This would be interesting because ATP9A moves lipids within membranes, yet one protein's level would follow it more closely than any other, including proteins whose recycling to the cell surface needs ATP9A. The hypothesis predicts that cells lacking ATP9A will carry less ITFG1 and cells lacking ATP9B will not. In normal tissues the link is weak, though those data have little power.",
+  "summary": "We propose that the amount of ITFG1 protein in tumors and cancer cell lines may depend on the lipid flippase ATP9A and much less on its paralog ATP9B. ITFG1, also called LINKIN, is a conserved transmembrane protein needed for cell adhesion during collective cell migration in the worm *Caenorhabditis elegans* [1]. In a pull-down from human breast cancer cells, tagged ITFG1 recovered ATP9A among many candidate partners, and loss of the worm ortholog of ATP9A, *tat-5*, caused a detachment of migrating cells similar to that caused by loss of the worm ITFG1 [2]. ATP9A is found in early and recycling endosomes, and its depletion delays the return of transferrin to the cell surface and makes the glucose transporter GLUT1 accumulate in endosomes [3]. ATP9A and ATP9B form complexes with each other and share a role in transport from the Golgi to the plasma membrane [4]. No study has reported whether either flippase controls how much ITFG1 a cell has.\n\nIn 946 tumors of ten types from the pan-cancer proteogenomic data of the Clinical Proteomic Tumor Analysis Consortium (CPTAC) [5], *ATP9A* RNA ranked first of 12,875 transcripts for predicting ITFG1 protein after adjusting for *ITFG1* RNA and six components of shared variation (median partial rank correlation 0.419; next *CEP170B*, 0.245), while *ATP9B* ranked 4,192nd (0.028) (Fig. 1B). The correlation was positive in all ten tumor types, from 0.087 in colon cancer to 0.715 in lung squamous cell carcinoma (Fig. 1C). The link held in the proteomes of 363 lines of the Cancer Cell Line Encyclopedia (CCLE) [6] (0.572, first of 13,259 transcripts) and of 214 ProCan lines from other patients [7] (0.518, first of 13,466), and adjusting for *ATP9B* RNA left it nearly unchanged (0.574 and 0.499) (Fig. 1D). Conversely, among 7,925 tumor proteins, ITFG1 was the one most tied to *ATP9A* RNA, whereas two cargoes whose recycling depends on ATP9A, transferrin receptor and GLUT1, ranked 2,434th and 4,549th (Fig. 1E).\n\nTwo results limit the claim. In normal colon, liver, lung, and thyroid from the GTEx and eGTEx projects [8][9], *ATP9A* RNA predicted ITFG1 protein at a pooled 0.058 (standard error 0.056 on the Fisher z scale), 3,992nd of 18,807 transcripts (Fig. 2B). Those data have little power for such tests, though, because the typical protein there correlates only 0.10 to 0.16 with its own RNA (Fig. 2C). The copy-number evidence is also weak. *ATP9A* copy number predicts ITFG1 protein at only 0.128 in CCLE and 0.101 in ProCan, falling to 0.043 and 0.016 once *ATP9A* RNA is adjusted (Fig. 1F). *ATP9A* copy number also moves with that of its neighbors on chromosome 20q, so a neighboring gene could contribute. No experiment has measured ITFG1 protein after removing ATP9A. Knocking down ATP9A and ATP9B separately and measuring ITFG1 protein, RNA, and turnover would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic in which ATP9A, and weakly ATP9B, sets ITFG1 protein; a histogram of all transcripts with ATP9A far to the right; per-tumor-type dots with ATP9A above ATP9B in nine of ten types; bars for two cell-line collections; a histogram of all proteins with ITFG1 far to the right of known ATP9A cargo; and bars showing ATP9A copy number predicting ITFG1 protein weakly, and less after ATP9A RNA is adjusted.",
+      "caption": "*ATP9A* RNA predicts ITFG1 protein in tumors and cancer cell lines. (A) The proposal. ATP9A may set the level of ITFG1 protein, and its paralog ATP9B has at most a weak effect. (B) Median across ten CPTAC tumor types of each transcript's partial rank correlation with ITFG1 protein after adjusting for *ITFG1* RNA and six components (12,875 transcripts, log scale); *ATP9A* ranks first (0.419) and *ATP9B* 4,192nd (0.028). (C) The same correlation for *ATP9A* (magenta) and *ATP9B* (lilac) in each tumor type (56 to 119 tumors). (D) Cell lines. *ATP9A* RNA with ITFG1 protein given *ITFG1* RNA, with its rank among all transcripts above the bar (13,259 transcripts in CCLE, 13,466 in ProCan); *ATP9B* RNA with ITFG1 protein given *ITFG1* and *ATP9A* RNA; and *ITFG1* RNA with ATP9A protein given *ATP9A* RNA (77 ProCan lines). (E) Median across tumor types of each protein's partial correlation with *ATP9A* RNA after adjusting for that protein's own RNA (7,925 proteins measured in at least 7 types); ITFG1 ranks first, while transferrin receptor (TFRC) and GLUT1 (SLC2A1), whose recycling depends on ATP9A, and the recycled adhesion receptor integrin β1 (ITGB1) lie near zero (the TFRC and ITGB1 lines nearly overlap). (F) *ATP9A* copy number with ITFG1 protein given *ITFG1* copy number and RNA, before and after adjusting for *ATP9A* RNA.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: dot plot of ATP9A and ATP9B protein correlations with ITFG1 in tumors and adjacent normal tissues, with ATP9A higher in most; per-tissue eGTEx correlations of ATP9A RNA with ITFG1 protein of 0.2 or less, well below the tumor median; and bars showing that proteins in eGTEx follow their own RNA only weakly.",
+      "caption": "Outside tumors the link is weaker or untested by sensitive data. (A) Protein partial correlation of ITFG1 with ATP9A (magenta) and ATP9B (lilac) in CPTAC tumors (filled) and adjacent normal tissue (open), adjusted for three protein components; sets with at least 25 samples. (B) Partial correlation of *ATP9A* RNA with ITFG1 protein given *ITFG1* RNA and the supplied covariates in four eGTEx tissues (samples in parentheses), and the Fisher-pooled value with its 95% interval (0.058; standard error 0.056 on the Fisher z scale); the dashed line marks the CPTAC tumor median (0.419). (C) Spearman correlation of protein with its own RNA in the same tissues, median over all well-measured proteins and for ITFG1."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "*ATP9A* RNA is the strongest of 12,875 transcripts at predicting ITFG1 protein across ten tumor types.",
+      "body": "In each of ten CPTAC tumor cohorts [5], we correlated every expressed transcript with ITFG1 protein after adjusting for *ITFG1* RNA and six components. *ATP9A* had the highest median (0.419), well ahead of *CEP170B* (0.245), and its correlation was positive in all ten types. It ranked first among all transcripts in kidney, glioblastoma, lung squamous, and endometrial tumors, and within the top 50 in eight types, but only 1,882nd in breast and 3,191st in colon tumors (0.135 and 0.087). The reverse model was weak, with *ITFG1* RNA ranking 1,001st for ATP9A protein (0.089) (Fig. 1B, C).",
+      "limitations": "Shared regulation of *ATP9A* transcription and ITFG1 stability by a third factor would produce the same pattern, and six components cannot capture every source of shared variation. Breast and colon tumors show little of the effect.",
+      "data": "CPTAC pan-cancer proteome (BCM harmonized) and RNA (Broad), Proteomic Data Commons; ten tumor cohorts.",
+      "method": "Partial Spearman correlations by rank residualization within each cohort, adjusted for three RNA and three protein components (leading eigenvectors of percentile-ranked, column-normalized matrices of genes with TPM above 0.1 in at least 60% of tumors or proteins quantified in at least 70%) and the target's own RNA. Medians over the ten cohorts for transcripts tested in all ten."
+    },
+    {
+      "heading": "The paralog *ATP9B* adds little, and the *ATP9A* link holds in two cell-line proteomes.",
+      "body": "In 363 CCLE lines [6], with RNA from the Cancer Dependency Map (DepMap) [10], *ATP9A* RNA correlated 0.572 with ITFG1 protein given *ITFG1* RNA, first of 13,259 transcripts (next *SALL4*, 0.290). In 214 ProCan lines from patients not in CCLE [7], it correlated 0.518, first of 13,466 (next *PLK2*, 0.302). Adjusting for *ATP9B* RNA left 0.574 and 0.499, whereas *ATP9B* RNA, adjusted for *ATP9A* RNA, gave 0.079 and 0.135 (Fig. 1D; ranks 2,116 and 78 before that adjustment). In tumors, *ATP9B* had a median of 0.028 (Fig. 1B, C), or 0.079 after adjusting for *ATP9A*.",
+      "limitations": "ProCan quantified ITFG1 in 214 of its 406 lines. ATP9A and ATP9B can form complexes [4], so a shared role in some cells is not excluded.",
+      "data": "CCLE TMT proteome (Nusinow et al. 2020); ProCan DIA proteome (Gonçalves et al. 2022); DepMap 24Q4 RNA and copy number (Tsherniak et al. 2017).",
+      "method": "Cell-line covariates were lineage, CCLE ten-plex, and ten protein components; RNA was DepMap 24Q4 log2(TPM + 1) for genes above log2(1.1) in at least 60% of lines, and one line was kept per patient. Partial Spearman correlations as in tumors."
+    },
+    {
+      "heading": "Among all proteins, ITFG1 is the one most tied to *ATP9A* RNA, and known ATP9A-dependent cargo ranks near the middle.",
+      "body": "When *ATP9A* RNA was correlated with every protein, each adjusted for its own RNA, ITFG1 ranked first of 7,925 proteins in tumors (median 0.419; next TGFB1I1, 0.200) and first of 7,482 in CCLE (0.572; next ATP9B protein, 0.314). Transferrin receptor and GLUT1, whose recycling to the cell surface depends on ATP9A [3], ranked 2,434th and 4,549th in tumors and 5,184th and 5,548th in CCLE, and integrin β1 ranked 2,742nd and 4,173rd (Fig. 1E). In ProCan, where ITFG1 is quantified in too few lines for this scan, transferrin receptor ranked 460th of 4,058.",
+      "limitations": "A scan over proteins with good coverage cannot test sparsely measured cargo. The second place of ATP9B protein in CCLE may reflect ATP9A–ATP9B complexes [4].",
+      "data": "CPTAC pan-cancer data; CCLE and ProCan proteomes with DepMap 24Q4 RNA.",
+      "method": "For one RNA, a partial Spearman correlation with every protein measured in at least 70% of samples (at least 30 complete cases), adjusting for that protein's own RNA and the covariates; tumor values are medians over cohorts in which the protein passes, among proteins passing in at least 7 cohorts."
+    },
+    {
+      "heading": "ATP9A and ITFG1 proteins track each other in tumors and in some adjacent normal tissues.",
+      "body": "Adjusted for three protein components, ATP9A and ITFG1 proteins correlated at a median of 0.676 across tumor types, compared with 0.211 for ATP9B and ITFG1; after adjusting for both RNAs and six components the median was 0.51, positive in all ten types. In adjacent normal tissue the correlation was 0.605 in kidney (80 samples) and 0.566 in pancreas (44), but 0.328 and 0.234 in lung, 0.264 in head and neck, and 0.076 in colon (Fig. 2A). In ProteomeHD, 294 perturbation experiments in human cells [11], ATP9A and ITFG1 correlated at 0.514 over the 24 experiments that quantified both, rank 270 of 4,925 proteins (top 5.5%).",
+      "limitations": "Protein coupling cannot give direction. The ProteomeHD value rests on 24 shared experiments and falls just outside the top 5% of partners, so it adds little.",
+      "data": "CPTAC pan-cancer proteome, tumor and adjacent normal sets; ProteomeHD v1.1 (Kustatscher et al. 2019).",
+      "method": "Protein partial Spearman correlations on all cases with protein data, adjusted for three protein components (eigenvectors of percentile ranks of proteins measured in at least 70% of samples, missing values centered to zero), sets with at least 25 samples. ProteomeHD, Spearman correlation across experiments quantifying both proteins (at least 15)."
+    }
+  ],
+  "against": [
+    {
+      "heading": "No experiment has removed ATP9A and measured ITFG1, so the dependence rests on one observational design repeated in three collections",
+      "body": "CPTAC tumors, CCLE, and ProCan differ in samples, laboratories, and platforms, but all three rely on the same kind of inference, from natural variation in RNA to variation in protein. A cell state that raises *ATP9A* transcription and independently stabilizes ITFG1 would give the same result. No knockout or knockdown proteome of *ATP9A* with an ITFG1 readout is public, so the prediction that ATP9A loss lowers ITFG1 more than ATP9B loss is untested."
+    },
+    {
+      "heading": "In normal tissues from eGTEx, *ATP9A* RNA barely predicts ITFG1 protein",
+      "body": "Across colon, liver, lung, and thyroid (370 samples), the pooled correlation of *ATP9A* RNA with ITFG1 protein was 0.058 (standard error 0.056 on the Fisher z scale), ranking 3,992nd of 18,807 transcripts; by tissue it was 0.2 in colon, 0.1 in thyroid, −0.05 in liver, and −0.04 in lung (Fig. 2B). These data are insensitive, since proteins correlate only 0.10 to 0.16 with their own RNA, and ITFG1 only −0.02 in colon and 0.01 in liver (Fig. 2C). Still, the result limits the claim to tumors and cancer cell lines."
+    },
+    {
+      "heading": "The copy-number test is weak, and the gene's copy number moves with that of its neighbors on chromosome 20q",
+      "body": "*ATP9A* copy number predicted ITFG1 protein at 0.128 in CCLE and 0.101 in ProCan, beyond *ITFG1* copy number and RNA, and the value fell to 0.043 and 0.016 after adjusting for *ATP9A* RNA (Fig. 1F), as expected if the effect runs through *ATP9A* RNA. But the instrument is weak. *ATP9A* copy number tracks that of the other 657 genes on 20q (median Spearman correlation 0.82 in CCLE and 0.85 in ProCan lines, against 0.03 or less for genes on other chromosome arms). Six of the ten top transcripts for ITFG1 protein in CCLE lie on 20q, among them *ATP9A* and *SALL4* (0.290), so a neighboring gene could contribute."
+    },
+    {
+      "heading": "The link is weak in breast and colon tumors, and ATP9A and ATP9B can work together",
+      "body": "*ATP9A* ranked 1,882nd for ITFG1 protein in breast tumors and 3,191st in colon tumors, and in colon tumors *ATP9B* scored higher (0.151 against 0.087). ATP9A and ATP9B form homomeric and heteromeric complexes and share a role in Golgi-to-surface transport [4], so the paralog specificity may hold only in some cell types. In ProCan, *ATP9B* ranked 78th of 13,466 transcripts before adjustment."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Knock down ATP9A and ATP9B separately",
+        "plan": "In a kidney or lung cancer line with high *ATP9A*, deplete ATP9A and ATP9B separately and together. Measure ITFG1 protein by immunoblot or targeted mass spectrometry, *ITFG1* RNA, surface ITFG1 by biotinylation, and ITFG1 half-life by cycloheximide chase, with rescue by wild-type and flippase-dead ATP9A.",
+        "outcomes": "A fall in ITFG1 protein of at least 30% with ATP9A loss and of less than 10% with ATP9B loss, with stable RNA, a shorter half-life, and rescue by active ATP9A only, would support the claim. Similar falls with either paralog would point to a shared complex, and no change would argue against it."
+      },
+      {
+        "title": "Replicate in held-out proteomes",
+        "plan": "Repeat the transcript scan for ITFG1 protein in proteogenomic cohorts outside these collections, including tumor types not studied here and normal tissues with deeper protein coverage.",
+        "outcomes": "*ATP9A* in the top 1% with a correlation above 0.2 would extend the pattern. A rank near the middle in large cohorts would narrow it to the tumor types where it is seen."
+      },
+      {
+        "title": "Follow ITFG1 when ATP9A is lost",
+        "plan": "Image ITFG1 relative to endosome and lysosome markers after ATP9A loss, test whether lysosomal or proteasome inhibitors restore ITFG1 protein, and measure adhesion and collective migration.",
+        "outcomes": "ITFG1 stuck in endosomes or degraded in lysosomes, with rescue by lysosomal inhibition, would identify a recycling route. Lower ITFG1 together with weaker adhesion would connect the dependence to cell behavior, and normal ITFG1 handling would favor indirect control."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How could a flippase set the level of a surface protein?",
+      "a": "ATP9A works in the endosomes that return membrane proteins to the cell surface [3]. A surface protein that is not recycled may be sent to lysosomes and degraded, so lower ATP9A could mean less ITFG1 at steady state. The worm genetics, in which losing either protein causes the same detachment of migrating cells [2], fits a shared pathway. This route is a hypothesis that the knockdown and imaging tests would address."
+    },
+    {
+      "q": "Could this matter for cancer?",
+      "a": "In the worm, ITFG1 is needed for adhesion between cells that migrate together [1], and loss of the worm ortholog of ATP9A disrupts the same process [2]. If ATP9A sets ITFG1 levels in tumors, those with low *ATP9A* expression would carry less ITFG1 and might hold together less well. Whether that changes how tumors invade or spread has not been tested."
+    }
+  ],
+  "prior_art": "Tan et al. recovered ATP9A among candidate ITFG1 partners in a pull-down from breast cancer cells and found that loss of the worm ortholog of ATP9A gave a migratory detachment similar to that caused by loss of the worm ITFG1 [2]; they did not examine ITFG1 abundance or ATP9B. Yagi et al. showed that ATP9A and ATP9B form complexes and share a role in exocytic transport [4]. Our approach, which uses partner coupling to find proteins whose abundance is set by another protein, follows Sousa et al. [12]. The paralog-specific dependence of ITFG1 protein on *ATP9A* RNA across tumors and two cell-line collections, beyond ITFG1's own RNA, had not been reported.",
+  "data": [
+    {
+      "name": "CPTAC pan-cancer proteogenomics (Proteomic Data Commons)",
+      "detail": "BCM harmonized proteome and Broad RNA (TPM) for 946 tumors of ten types with matched data, and adjacent normal proteomes.",
+      "links": [
+        {
+          "label": "pdc.cancer.gov",
+          "url": "https://pdc.cancer.gov/pdc/cptac-pancancer"
+        }
+      ]
+    },
+    {
+      "name": "CCLE proteome (Nusinow et al. 2020)",
+      "detail": "TMT protein quantification; 363 lines after keeping one per patient.",
+      "links": [
+        {
+          "label": "gygi.hms.harvard.edu",
+          "url": "https://gygi.hms.harvard.edu/publications/ccle.html"
+        }
+      ]
+    },
+    {
+      "name": "ProCan pan-cancer proteome (Gonçalves et al. 2022)",
+      "detail": "DIA protein matrix of cancer cell lines, excluding patients already in CCLE.",
+      "links": [
+        {
+          "label": "figshare 19345397",
+          "url": "https://doi.org/10.6084/m9.figshare.19345397"
+        }
+      ]
+    },
+    {
+      "name": "DepMap 24Q4",
+      "detail": "Cell line annotations, RNA (log2 TPM + 1), and relative gene copy number.",
+      "links": [
+        {
+          "label": "depmap.org",
+          "url": "https://depmap.org/portal/"
+        }
+      ]
+    },
+    {
+      "name": "eGTEx proteomes (Fang et al. 2025) and GTEx v8 RNA",
+      "detail": "Normalized protein tables and supplied covariates for colon, liver, lung, and thyroid from the public eGTEx bucket, with GTEx v8 gene TPM by tissue.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/"
+        }
+      ]
+    },
+    {
+      "name": "ProteomeHD v1.1 (Kustatscher et al. 2019)",
+      "detail": "10,323 proteins across 294 SILAC ratio experiments, from the authors' repository.",
+      "links": [
+        {
+          "label": "github.com/Rappsilber-Laboratory/ProteomeHD",
+          "url": "https://github.com/Rappsilber-Laboratory/ProteomeHD"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Kato et al. 2014, eLife. “LINKIN, a new transmembrane protein necessary for cell adhesion.”",
+      "url": "https://doi.org/10.7554/eLife.04449"
+    },
+    {
+      "n": 2,
+      "text": "Tan et al. 2023, bioRxiv. “LINKIN-associated proteins necessary for tissue integrity during collective cell migration.”",
+      "url": "https://doi.org/10.1101/2023.02.08.527750"
+    },
+    {
+      "n": 3,
+      "text": "Tanaka et al. 2016, Molecular Biology of the Cell. “The phospholipid flippase ATP9A is required for the recycling pathway from the endosomes to the plasma membrane.”",
+      "url": "https://doi.org/10.1091/mbc.E16-08-0586"
+    },
+    {
+      "n": 4,
+      "text": "Yagi et al. 2025, Life Science Alliance. “Lipid flippases ATP9A and ATP9B form a complex and contribute to the exocytic pathway from the Golgi.”",
+      "url": "https://doi.org/10.26508/lsa.202403163"
+    },
+    {
+      "n": 5,
+      "text": "Li et al. 2023, Cancer Cell. “Proteogenomic data and resources for pan-cancer analysis.”",
+      "url": "https://doi.org/10.1016/j.ccell.2023.06.009"
+    },
+    {
+      "n": 6,
+      "text": "Nusinow et al. 2020, Cell. “Quantitative proteomics of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.12.023"
+    },
+    {
+      "n": 7,
+      "text": "Gonçalves et al. 2022, Cancer Cell. “Pan-cancer proteomic map of 949 human cell lines.”",
+      "url": "https://doi.org/10.1016/j.ccell.2022.06.010"
+    },
+    {
+      "n": 8,
+      "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 9,
+      "text": "eGTEx Project 2017, Nature Genetics. “Enhancing GTEx by bridging the gaps between genotype, gene expression, and disease.”",
+      "url": "https://doi.org/10.1038/ng.3969"
+    },
+    {
+      "n": 10,
+      "text": "Tsherniak et al. 2017, Cell. “Defining a cancer dependency map.”",
+      "url": "https://doi.org/10.1016/j.cell.2017.06.010"
+    },
+    {
+      "n": 11,
+      "text": "Kustatscher et al. 2019, Nature Biotechnology. “Co-regulation map of the human proteome enables identification of protein functions.”",
+      "url": "https://doi.org/10.1038/s41587-019-0298-5"
+    },
+    {
+      "n": 12,
+      "text": "Sousa et al. 2019, Molecular & Cellular Proteomics. “Multi-omics characterization of interaction-mediated control of human protein abundance levels.”",
+      "url": "https://doi.org/10.1074/mcp.RA118.001280"
+    }
+  ],
+  "sketch": "sketches/atp9a-itfg1.svg"
+}

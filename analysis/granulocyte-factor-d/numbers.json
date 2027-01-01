@@ -1,0 +1,509 @@
+{
+ "dataset_sizes": {
+  "GNF mouse atlas microarray": 91,
+  "HPA blood atlas": 18,
+  "Haemopedia human RNA-seq": 12,
+  "Haemopedia mouse RNA-seq": 57,
+  "ImmGen ULI RNA-seq": 127,
+  "Linsley 2014 RNA-seq": 7,
+  "Monaco sorted RNA-seq": 29
+ },
+ "haemopedia_myeloid_gap_max": 0.8,
+ "haemopedia_myeloid_gap_min": 0.55,
+ "haemopedia_pairs": {
+  "CD4T": {
+   "human_rank": 0.353,
+   "human_rpkm": 0.4,
+   "mouse_population": "CD4T",
+   "mouse_rank": 0.109,
+   "mouse_tpm": 0.0
+  },
+  "CD8T": {
+   "human_rank": 0.361,
+   "human_rpkm": 0.6,
+   "mouse_population": "CD8T",
+   "mouse_rank": 0.304,
+   "mouse_tpm": 0.07
+  },
+  "Eo": {
+   "human_rank": 0.969,
+   "human_rpkm": 365.7,
+   "mouse_population": "Eo",
+   "mouse_rank": 0.419,
+   "mouse_tpm": 1.56
+  },
+  "Mono": {
+   "human_rank": 0.918,
+   "human_rpkm": 140.1,
+   "mouse_population": "MonoPB",
+   "mouse_rank": 0.118,
+   "mouse_tpm": 0.0
+  },
+  "NK": {
+   "human_rank": 0.597,
+   "human_rpkm": 12.3,
+   "mouse_population": "NK",
+   "mouse_rank": 0.116,
+   "mouse_tpm": 0.0
+  },
+  "Neut": {
+   "human_rank": 0.939,
+   "human_rpkm": 170.3,
+   "mouse_population": "NeutPB",
+   "mouse_rank": 0.341,
+   "mouse_tpm": 0.07
+  }
+ },
+ "hpa_donors": {
+  "NK-cell": {
+   "max": 4.2,
+   "mean": 2.2,
+   "min": 0.1,
+   "n": 6
+  },
+  "basophil": {
+   "max": 2026.5,
+   "mean": 1712.9,
+   "min": 1349.5,
+   "n": 4
+  },
+  "classical monocyte": {
+   "max": 332.1,
+   "mean": 208.0,
+   "min": 113.9,
+   "n": 6
+  },
+  "eosinophil": {
+   "max": 1134.5,
+   "mean": 675.1,
+   "min": 272.2,
+   "n": 6
+  },
+  "naive CD4 T-cell": {
+   "max": 25.6,
+   "mean": 12.8,
+   "min": 5.9,
+   "n": 6
+  },
+  "neutrophil": {
+   "max": 1603.3,
+   "mean": 498.1,
+   "min": 34.9,
+   "n": 6
+  },
+  "neutrophil_max_over_min": 46.0
+ },
+ "human": {
+  "HPA blood atlas": {
+   "basophil": {
+    "class": "basophil",
+    "control_gene": "CPA3",
+    "control_rank": 0.995,
+    "n_universe": 15897,
+    "rank": 0.997,
+    "value": 1712.8
+   },
+   "classical monocyte": {
+    "class": "monocyte",
+    "control_gene": "CSF1R",
+    "control_rank": 0.957,
+    "n_universe": 15897,
+    "rank": 0.97,
+    "value": 207.9
+   },
+   "eosinophil": {
+    "class": "eosinophil",
+    "control_gene": "CCR3",
+    "control_rank": 0.998,
+    "n_universe": 15897,
+    "rank": 0.991,
+    "value": 675.0
+   },
+   "neutrophil": {
+    "class": "neutrophil",
+    "control_gene": "CSF3R",
+    "control_rank": 0.997,
+    "n_universe": 15897,
+    "rank": 0.986,
+    "value": 498.0
+   }
+  },
+  "Haemopedia human RNA-seq": {
+   "Eo": {
+    "class": "eosinophil",
+    "control_gene": "CCR3",
+    "control_rank": 0.962,
+    "n_universe": 15951,
+    "rank": 0.969,
+    "value": 365.7
+   },
+   "Mono": {
+    "class": "monocyte",
+    "control_gene": "CSF1R",
+    "control_rank": 0.902,
+    "n_universe": 15951,
+    "rank": 0.918,
+    "value": 140.1
+   },
+   "Neut": {
+    "class": "neutrophil",
+    "control_gene": "CSF3R",
+    "control_rank": 1.0,
+    "n_universe": 15951,
+    "rank": 0.939,
+    "value": 170.3
+   }
+  },
+  "Linsley 2014 RNA-seq": {
+   "Monocytes": {
+    "class": "monocyte",
+    "control_gene": "CSF1R",
+    "control_rank": 0.988,
+    "n_universe": 15765,
+    "rank": 0.953,
+    "value": 245.9
+   },
+   "Neutrophils": {
+    "class": "neutrophil",
+    "control_gene": "CSF3R",
+    "control_rank": 1.0,
+    "n_universe": 15765,
+    "rank": 0.939,
+    "value": 324.8
+   }
+  },
+  "Monaco sorted RNA-seq": {
+   "basophil": {
+    "class": "basophil",
+    "control_gene": "CPA3",
+    "control_rank": 0.998,
+    "n_universe": 15897,
+    "rank": 0.994,
+    "value": 980.8
+   },
+   "classical monocyte": {
+    "class": "monocyte",
+    "control_gene": "CSF1R",
+    "control_rank": 0.99,
+    "n_universe": 15897,
+    "rank": 0.928,
+    "value": 143.6
+   },
+   "neutrophil": {
+    "class": "neutrophil",
+    "control_gene": "CSF3R",
+    "control_rank": 0.999,
+    "n_universe": 15897,
+    "rank": 0.894,
+    "value": 113.6
+   }
+  },
+  "hpa_nk": {
+   "n_universe": 15897,
+   "rank": 0.574,
+   "value": 2.1
+  },
+  "hpa_nonclassical_monocyte": {
+   "n_universe": 15897,
+   "rank": 0.977,
+   "value": 304.7
+  },
+  "linsley_healthy": {
+   "Monocytes": {
+    "n_universe": 15765,
+    "rank": 0.96,
+    "value": 275.0
+   },
+   "Neutrophils": {
+    "n_universe": 15765,
+    "rank": 0.944,
+    "value": 358.5
+   }
+  },
+  "linsley_lymphocyte_rank_max": 0.39,
+  "linsley_lymphocyte_rank_min": 0.37,
+  "linsley_n_per_celltype": 20
+ },
+ "human_summary": {
+  "basophil_rank_max": 0.997,
+  "basophil_rank_min": 0.994,
+  "control_rank_min": 0.902,
+  "eosinophil_rank_max": 0.991,
+  "eosinophil_rank_min": 0.969,
+  "granulocyte_rank_min": 0.894,
+  "monocyte_rank_max": 0.97,
+  "monocyte_rank_min": 0.918,
+  "n_neutrophil_datasets": 4,
+  "neutrophil_rank_max": 0.986,
+  "neutrophil_rank_min": 0.894
+ },
+ "mouse": {
+  "GNF mouse atlas microarray": {
+   "granulocytes_mac1+gr1+": {
+    "class": "neutrophil",
+    "control_gene": "Csf3r",
+    "control_rank": 0.931,
+    "n_universe": 14021,
+    "rank": 0.047,
+    "value": 4.73
+   }
+  },
+  "Haemopedia mouse RNA-seq": {
+   "BasoBM": {
+    "class": "basophil",
+    "control_gene": "Cpa3",
+    "control_rank": 1.0,
+    "n_universe": 15979,
+    "rank": 0.305,
+    "value": 0.09
+   },
+   "BasoSpl": {
+    "class": "basophil",
+    "control_gene": "Cpa3",
+    "control_rank": 0.998,
+    "n_universe": 15979,
+    "rank": 0.118,
+    "value": 0.0
+   },
+   "Eo": {
+    "class": "eosinophil",
+    "control_gene": "Ccr3",
+    "control_rank": 0.989,
+    "n_universe": 15979,
+    "rank": 0.419,
+    "value": 1.56
+   },
+   "InfMono": {
+    "class": "monocyte",
+    "control_gene": "Csf1r",
+    "control_rank": 0.991,
+    "n_universe": 15979,
+    "rank": 0.357,
+    "value": 0.25
+   },
+   "MonoBM": {
+    "class": "monocyte",
+    "control_gene": "Csf1r",
+    "control_rank": 0.992,
+    "n_universe": 15979,
+    "rank": 0.348,
+    "value": 0.22
+   },
+   "MonoPB": {
+    "class": "monocyte",
+    "control_gene": "Csf1r",
+    "control_rank": 0.998,
+    "n_universe": 15979,
+    "rank": 0.118,
+    "value": 0.0
+   },
+   "NeutBM": {
+    "class": "neutrophil",
+    "control_gene": "Csf3r",
+    "control_rank": 0.998,
+    "n_universe": 15979,
+    "rank": 0.13,
+    "value": 0.0
+   },
+   "NeutPB": {
+    "class": "neutrophil",
+    "control_gene": "Csf3r",
+    "control_rank": 1.0,
+    "n_universe": 15979,
+    "rank": 0.341,
+    "value": 0.07
+   }
+  },
+  "ImmGen ULI RNA-seq": {
+   "Ba.Sp": {
+    "class": "basophil",
+    "control_gene": "Cpa3",
+    "control_rank": 0.982,
+    "n_universe": 15588,
+    "rank": 0.119,
+    "value": 0.08
+   },
+   "Baso.Nb.B7hi.Lung": {
+    "class": "basophil",
+    "control_gene": "Cpa3",
+    "control_rank": 0.978,
+    "n_universe": 15588,
+    "rank": 0.097,
+    "value": 0.0
+   },
+   "Eo.PC": {
+    "class": "eosinophil",
+    "control_gene": "Ccr3",
+    "control_rank": 0.999,
+    "n_universe": 15588,
+    "rank": 0.067,
+    "value": 0.0
+   },
+   "Eo.Sp": {
+    "class": "eosinophil",
+    "control_gene": "Ccr3",
+    "control_rank": 0.998,
+    "n_universe": 15588,
+    "rank": 0.066,
+    "value": 0.0
+   },
+   "GN.BM": {
+    "class": "neutrophil",
+    "control_gene": "Csf3r",
+    "control_rank": 0.998,
+    "n_universe": 15588,
+    "rank": 0.116,
+    "value": 0.0
+   },
+   "GN.Sp": {
+    "class": "neutrophil",
+    "control_gene": "Csf3r",
+    "control_rank": 1.0,
+    "n_universe": 15588,
+    "rank": 0.102,
+    "value": 0.0
+   },
+   "GN.Thio.PC": {
+    "class": "neutrophil",
+    "control_gene": "Csf3r",
+    "control_rank": 0.999,
+    "n_universe": 15588,
+    "rank": 0.078,
+    "value": 0.0
+   },
+   "Mo.6C+II-.Bl": {
+    "class": "monocyte",
+    "control_gene": "Csf1r",
+    "control_rank": 0.999,
+    "n_universe": 15588,
+    "rank": 0.078,
+    "value": 0.0
+   },
+   "Mo.6C-II-.Bl": {
+    "class": "monocyte",
+    "control_gene": "Csf1r",
+    "control_rank": 1.0,
+    "n_universe": 15588,
+    "rank": 0.071,
+    "value": 0.0
+   }
+  }
+ },
+ "mouse_controls": {
+  "gnf_brown_adipose": {
+   "n_universe": 14021,
+   "rank": 0.9996,
+   "value": 54645.0
+  },
+  "gnf_macrophage_rank_max": 0.099,
+  "gnf_white_adipose": {
+   "n_universe": 14021,
+   "rank": 0.9997,
+   "value": 53598.0
+  },
+  "immgen_adipose_macrophage": {
+   "n_universe": 15588,
+   "rank": 0.612,
+   "value": 20.6
+  },
+  "immgen_n_other_macrophage": 8,
+  "immgen_other_macrophage_cpm_max": 0.57,
+  "immgen_second_population_cpm": 9.53,
+  "immgen_top_population": "MF.AT"
+ },
+ "mouse_summary": {
+  "all_rank_max": 0.419,
+  "control_rank_min": 0.931,
+  "eo_baso_rank_max": 0.419,
+  "eo_baso_rank_min": 0.066,
+  "gnf_granulocyte_rank": 0.047,
+  "haemopedia_neut_mono_tpm_max": 0.25,
+  "immgen_neut_mono_cpm_max": 0.0,
+  "n_eo_baso": 7,
+  "n_neut_mono_rnaseq": 10,
+  "neut_mono_rank_max": 0.357,
+  "neut_mono_rank_min": 0.071
+ },
+ "rieckmann": {
+  "Basophil": {
+   "n_detected_proteins": 9836,
+   "n_quantified": 4,
+   "n_rep": 4,
+   "rank": 0.932
+  },
+  "Eosinophil": {
+   "n_detected_proteins": 8414,
+   "n_quantified": 4,
+   "n_rep": 4,
+   "rank": 0.912
+  },
+  "MO.classical": {
+   "n_detected_proteins": 9404,
+   "n_quantified": 3,
+   "n_rep": 4,
+   "rank": 0.637
+  },
+  "MO.intermediate": {
+   "n_detected_proteins": 9952,
+   "n_quantified": 4,
+   "n_rep": 4,
+   "rank": 0.618
+  },
+  "MO.nonclassical": {
+   "n_detected_proteins": 9934,
+   "n_quantified": 4,
+   "n_rep": 4,
+   "rank": 0.661
+  },
+  "NK.bright": {
+   "n_detected_proteins": 9940,
+   "n_quantified": 0,
+   "n_rep": 4,
+   "rank": null
+  },
+  "NK.dim": {
+   "n_detected_proteins": 9350,
+   "n_quantified": 0,
+   "n_rep": 4,
+   "rank": null
+  },
+  "Neutrophil": {
+   "n_detected_proteins": 7727,
+   "n_quantified": 4,
+   "n_rep": 4,
+   "rank": 0.878
+  },
+  "eosinophil_over_neutrophil_ibaq": 4.1,
+  "n_other_detected": 13,
+  "n_populations": 28,
+  "neutrophil_controls": {
+   "CLC": 0.944,
+   "ELANE": 0.994,
+   "EPX": 0.987,
+   "MPO": 0.999,
+   "PRG2": 0.538
+  },
+  "other_rank_max": 0.666,
+  "other_rank_max_population": "T4.EMRA"
+ },
+ "sollberger": {
+  "human_n_protein_groups": 5147,
+  "human_n_quantified": 4,
+  "human_n_rep": 4,
+  "human_neutrophil_controls": {
+   "CLC": 0.941,
+   "ELANE": 0.998,
+   "EPX": 0.575,
+   "MPO": 1.0,
+   "PRG2": 0.525
+  },
+  "human_rank": 0.834,
+  "mouse_elane_rank_min": 0.99,
+  "mouse_in_report": false,
+  "mouse_n_protein_groups_max": 5800,
+  "mouse_n_protein_groups_min": 5718,
+  "mouse_n_quantified": 0,
+  "mouse_n_rep": 12
+ },
+ "universe_genes": 16108
+}

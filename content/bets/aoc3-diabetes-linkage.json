@@ -1,0 +1,205 @@
+{
+  "slug": "aoc3-diabetes-linkage",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Metabolism",
+  "modality": "Drug safety",
+  "topics": [
+    "Human genetics",
+    "Target safety",
+    "Plasma proteomics"
+  ],
+  "title": "Genetic support for diabetes risk with VAP-1 inhibitors may be an artifact of linkage to a nearby *MLX* signal",
+  "short": "VAP-1 diabetes signal",
+  "card": "A variant that lowers VAP-1 lies in neighboring *MLX* and stops predicting higher diabetes risk after adjustment for a known *MLX*-region signal. This genetic warning for VAP-1 inhibitors may be an artifact.",
+  "significance": "The genetic hint that blocking VAP-1 could raise the risk of type 2 diabetes may come from a separate diabetes signal in a neighboring gene. VAP-1 inhibitors have been tested in fatty liver disease and diabetic eye disease, so a diabetes liability would matter, and public colocalization tables pair a VAP-1 protein signal with diabetes. That signal lies inside the gene *MLX*, far from *AOC3*, which encodes VAP-1, and beside a known diabetes signal. Once the two are separated, the variant no longer predicts higher diabetes risk in two large biobanks, and the strongest genetic influence on VAP-1, a coding change in *AOC3* itself, shows no matching diabetes effect. Genetics would then give no diabetes warning for these drugs.",
+  "summary": "We propose that the genetic link between lower VAP-1 and type 2 diabetes (T2D) reported in public colocalization tables may be an artifact of linkage with a separate diabetes signal around the neighboring gene *MLX*. If so, human genetics gives no diabetes warning for VAP-1 inhibitors. VAP-1 (vascular adhesion protein 1, encoded by *AOC3*) is an amine oxidase on blood vessels and fat cells. Inhibitors of it have reached phase II trials in non-alcoholic steatohepatitis and diabetic retinopathy [1][2], and the enzyme has insulin-like effects on glucose uptake [3], so a diabetes liability would matter. Drug-target genetics infers such liabilities from variants that change the level of the target [4]. In the UK Biobank Pharma Proteomics Project [5], as fine-mapped by Open Targets (release 26.12) [6], one of 26 credible sets for plasma VAP-1 near *AOC3* is led by rs650558, whose T allele lowers VAP-1 by 0.351 standard deviations (SD; P < 10⁻³⁰⁰). In FinnGen [7], the same allele raises T2D risk (odds ratio 1.036 per allele; 82,878 cases; P = 8.6 × 10⁻⁷). Open Targets reports that the two signals colocalize, with a posterior probability of a shared causal variant (h4) of 0.93 in FinnGen and 0.89 to 0.99 in 15 other analyses of diabetes, HbA1c, glucose, or diabetes medication (Fig. 1B). Taken at face value, the pairing implies that each SD lower VAP-1 would raise the odds of T2D 1.10-fold (95% confidence interval, CI, 1.06 to 1.15).\n\nThe variant is in another gene. rs650558 lies in an intron of *MLX*, 282 kb from *AOC3* and 987 bp from rs665268, a missense variant of *MLX* that leads the FinnGen T2D signal in the region (P = 5.7 × 10⁻¹¹) (Fig. 1A). The two variants are in strong linkage (r² 0.84 to 0.88 in 1000 Genomes Europeans and 0.86 in a Finnish reference panel). Mahajan and colleagues reported this T2D signal in 2018 and found that coding variation accounted for less than 20% of its fine-mapping probability, so the signal may act through regulatory variants and its effector gene is unknown [8]. When rs650558 and rs665268 are conditioned on each other in an exploratory analysis, the T2D association stays with rs665268 (z = 5.11 in FinnGen and 2.04 in the Pan-UK Biobank [9]), while rs650558 falls to −2.73 and −0.46 (Fig. 1C). Before conditioning, rs650558 is weaker than its linkage with rs665268 alone predicts (z = 4.92 against 6.01). The VAP-1 credible set holds rs650558 and one neighbor but not rs665268, and the FinnGen T2D credible set gives rs650558 a posterior probability of 0.011. An approximate colocalization that uses the VAP-1 credible set over 5,503 variants favors distinct causal variants (posterior probability 0.987). This need not reflect an error in how the tables were computed. Colocalization from credible sets can pair a narrow protein set with a broad diabetes set it overlaps, and signals in such strong linkage are hard to separate without conditioning.\n\nThe genetics of VAP-1 itself shows no matching diabetes effect. The strongest VAP-1 signal near the gene, rs33986943, changes arginine 426 to histidine in VAP-1 (P < 10⁻³⁰⁰). Its T2D association (z = 2.09) is weaker than its modest linkage with rs665268 (r² 0.195) alone predicts. Taken at face value it gives an odds ratio of 1.028 per SD lower VAP-1 (95% CI 1.002 to 1.055), and 0.987 (0.959 to 1.016) once conditioned on rs665268 (exploratory). Both exclude the 1.10 implied by rs650558 (Fig. 1D). Across the 22 other strong cis signals with a FinnGen match, with the linkage among them taken into account, the estimate is 1.017 (0.987 to 1.047). VAP-1 knockout mice keep normal blood glucose and glucose tolerance [10], and in a 12-week phase IIa trial of the VAP-1 inhibitor BI 1467335, fasting glucose and insulin showed no relevant trends [1]. If the linkage explanation holds, genetics gives no diabetes warning for VAP-1 inhibitors. The case also shows how a protein can inherit a disease association from a neighboring gene in colocalization tables. A joint analysis with in-sample linkage in a large biobank, and non-coding *AOC3* instruments for T2D, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Regional plots of VAP-1 protein signals and type 2 diabetes associations on chromosome 17 with the MLX and AOC3 genes, a dot plot of Open Targets colocalization probabilities with glycemic traits, bars of marginal and conditional z statistics for two variants in two cohorts, and a forest plot of diabetes odds ratios per SD lower VAP-1.",
+      "caption": "The VAP-1 signal that colocalizes with type 2 diabetes lies in *MLX*, and its diabetes association follows a neighboring variant. (A) Top, lead variant of each UK Biobank Pharma Proteomics Project credible set for plasma VAP-1 (Olink) in chr17 42.40 to 42.90 Mb (10 of 26 cis sets; −log10 P, log scale), from Open Targets 26.12; rs650558 (magenta) leads the set that colocalizes with diabetes, and rs33986943 and rs2229595 (blue) are missense variants in *AOC3*. Middle, FinnGen R12 type 2 diabetes (82,878 cases), variants with minor allele frequency of at least 1%, shaded by r² with rs665268 (black diamond) in the Finnish SISu v4.2 panel. Bottom, genes (GRCh38). (B) Open Targets h4 for the rs650558 VAP-1 set against 16 analyses of diabetes, HbA1c, glucose, or diabetes medication; diamond, FinnGen. (C) z for type 2 diabetes of rs650558 T and rs665268 G, marginal and conditioned on each other (exploratory), in FinnGen (linkage from 1000 Genomes Finns) and the Pan-UK Biobank (European ancestry, phecode 250.2; linkage from 1000 Genomes British); dashed lines, ±1.96. (D) Type 2 diabetes odds ratio in FinnGen per SD lower VAP-1 with 95% CIs: Wald ratios for rs650558 and for rs33986943, marginal and conditioned on rs665268 (square; exploratory), and inverse-variance weighted estimates, accounting for linkage among the signals, over the 22 other cis signals and, conditioned on rs665268 (exploratory), the 14 of them covered by the SISu panel.",
+      "after": 1
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Open Targets pairs a VAP-1 protein signal with type 2 diabetes, and taken at face value the pairing implies that lower VAP-1 raises diabetes risk.",
+      "body": "The UK Biobank Pharma Proteomics Project measured plasma VAP-1 with an Olink assay, and Open Targets fine-maps 26 credible sets within 5 Mb of *AOC3* [5][6]. One of them is led by rs650558 (posterior inclusion probability 0.84; a neighbor, rs12945575, holds 0.16), and its T allele lowers VAP-1 by 0.351 SD (0.361 after fine-mapping). The same allele raises T2D in FinnGen (odds ratio 1.036; 95% CI 1.021 to 1.050; P = 8.6 × 10⁻⁷) and in the Pan-UK Biobank (1.051; P = 3.0 × 10⁻⁵). Open Targets lists colocalization of this VAP-1 set with FinnGen T2D at h4 = 0.93, with opposite signs for the two traits, and with 15 other analyses of diabetes, HbA1c, glucose, or diabetes medication at h4 = 0.89 to 0.99 (Fig. 1B). The Wald ratio corresponds to an odds ratio of 1.10 (1.06 to 1.15) per SD lower VAP-1.",
+      "limitations": "Open Targets computes h4 from the credible sets of each trait, so a broad diabetes credible set can colocalize with a narrow protein set it only overlaps. The shared-variant probability (CLPP) for FinnGen is 0.012. In one HbA1c analysis, rs650558 is itself the lead variant.",
+      "data": "UK Biobank Pharma Proteomics Project and GWAS credible sets and colocalizations in Open Targets Platform 26.12; FinnGen R12 T2D; Pan-UK Biobank phecode 250.2 (European ancestry)",
+      "method": "Credible sets and colocalization rows were read from the release parquet files; glycemic analyses were selected by trait name. The Wald ratio divides the FinnGen log odds ratio by the marginal pQTL effect (−0.351 SD) and is inverted to give odds per SD lower VAP-1."
+    },
+    {
+      "heading": "The VAP-1 lead lies inside *MLX*, in strong linkage with the lead of a published diabetes signal.",
+      "body": "rs650558 lies in an intron of *MLX* (chr17:42,567,067 to 42,573,239), 282 kb from the start of *AOC3*. Within 500 kb, the strongest FinnGen T2D association is rs665268, a missense variant of *MLX* 987 bp away (odds ratio 1.045 per G allele; P = 5.7 × 10⁻¹¹), replicated in the Pan-UK Biobank (P = 3.9 × 10⁻⁶). The two are in strong linkage: r² is 0.84 in 1000 Genomes Finns, 0.85 in CEU, 0.88 in British, and 0.86 in the Finnish SISu panel, with the T and G alleles on the same haplotype. Mahajan and colleagues reported the *MLX* signal in 2018 among signals where coding variation accounted for less than 20% of the fine-mapping probability, which are likely driven by non-coding variation [8]. The FinnGen T2D credible set is broad: rs665268 has posterior probability 0.090 and rs650558 0.011.",
+      "limitations": "The causal variant and effector gene of the *MLX*-region signal are unknown. rs665268 is used here as its lead, and the argument does not depend on the missense change being causal.",
+      "data": "Ensembl REST (gene coordinates, VEP, pairwise LD in 1000 Genomes phase 3); FinnGen LD server (SISu v4.2); FinnGen R12 T2D; Open Targets 26.12",
+      "method": "The region top is the variant with the largest −log10 P within 500 kb of rs650558. Linkage signs were checked with genotype dosages of 1000 Genomes Finns (r = 0.907) and Europeans (r = 0.916)."
+    },
+    {
+      "heading": "Conditioned on the *MLX*-region lead, rs650558 no longer predicts higher diabetes risk in two cohorts (exploratory).",
+      "body": "With summary statistics and reference linkage, rs650558 conditioned on rs665268 gives z = −2.73 in FinnGen (−3.08 with the SISu panel) and −0.46 in the Pan-UK Biobank (−0.22 with CEU linkage), while rs665268 conditioned on rs650558 keeps z = 5.11 (5.31) and 2.04 (1.99) (Fig. 1C). Unconditioned, rs650558 reaches z = 4.92, below the 5.95 to 6.14 expected from its linkage with rs665268 alone, while rs665268 reaches 6.55, above the 4.47 to 4.62 expected from rs650558 alone. A colocalization that weights FinnGen Bayes factors for 5,503 variants by the VAP-1 credible set gives posterior probability 0.987 for distinct causal variants and 0.013 for a shared one.",
+      "limitations": "Two-variant conditioning with reference-panel linkage is approximate, and the negative conditional z in FinnGen (P = 0.0063, or 0.0021 with the SISu panel) suggests some overcorrection or further signals. Linkage this strong cannot exclude two causal variants. This colocalization approximation is not calibrated against known shared signals, and the conditional analysis is exploratory.",
+      "data": "FinnGen R12 T2D (82,878 cases, 403,489 controls); Pan-UK Biobank phecode 250.2; 1000 Genomes phase 3 and SISu v4.2 linkage; Open Targets 26.12 credible sets",
+      "method": "Conditional z = (z₁ − r z₂) / √(1 − r²), with r the positive square root of r². Expected |z| = r |z| of the other variant. Colocalization: Wakefield approximate Bayes factors (prior SD 0.2) within 500 kb of rs650558; H4 proportional to 1 × 10⁻⁵ times the credible-set-weighted Bayes factor sum and H3 to 1 × 10⁻⁸ times the remainder (0.993 with 5 × 10⁻⁶)."
+    },
+    {
+      "heading": "VAP-1’s own pQTL signals, including the strongest one, a coding variant in *AOC3*, show no matching diabetes effect.",
+      "body": "rs33986943, 1,490 bp into *AOC3*, changes arginine 426 to histidine and leads the strongest VAP-1 credible set in the region (P < 10⁻³⁰⁰; −0.867 SD per allele). Its marginal T2D association (z = 2.09; odds ratio 1.028 per SD lower VAP-1, 95% CI 1.002 to 1.055) is smaller than its linkage with rs665268 (r² 0.195) predicts, and conditioned on rs665268 (exploratory) it gives z = −0.89 and an odds ratio of 0.987 (0.959 to 1.016) per SD lower VAP-1. Both exclude the 1.10 implied by rs650558 (Fig. 1D). Conditioned on rs665268, rs2229595 (arginine 329 to glutamine) gives 1.007 (0.948 to 1.069). Across the 22 other cis signals with P below 10⁻⁸ and a FinnGen match, the inverse-variance weighted estimate is 1.017 (0.987 to 1.047; P = 0.27), and leaving out any one signal keeps it between 1.013 and 1.021.",
+      "limitations": "rs33986943 and rs2229595 change amino acids in VAP-1, so part of their pQTL effects could reflect antibody binding. Conditioned on rs665268, the 14 signals the SISu panel covers give 0.984 (0.962 to 1.007; P = 0.18). Before conditioning, signals in partial linkage with rs665268, such as rs68058972 (r = 0.74), carry part of the *MLX*-region association; conditioning removes it but would also remove any VAP-1 effect carried through that linkage. Conditioned estimates divide by the unconditioned pQTL effect, which distorts them for signals in linkage with rs665268. The signals are heterogeneous, and a small true effect cannot be excluded.",
+      "data": "UK Biobank Pharma Proteomics Project VAP-1 credible sets (Open Targets 26.12); FinnGen R12 T2D; FinnGen SISu v4.2 linkage; 1000 Genomes European genotypes for linkage signs and linkage among the signals",
+      "method": "Cis signals: credible-set leads within 5 Mb of *AOC3* (26), of which 22 have pQTL P below 10⁻⁸ and a FinnGen row, excluding rs650558. Wald ratios divide the FinnGen log odds ratio by the marginal pQTL effect of the same variant. Conditioning uses signed SISu r, the sign taken from 1000 Genomes European dosages (503 people); the conditioned log odds ratio has standard error se/√(1 − r²) and is divided by the unconditioned pQTL effect. Inverse-variance weighting accounts for linkage among the signals (1000 Genomes European dosages, |r| up to 0.67; partial correlations given rs665268 for conditioned effects) and uses multiplicative random effects. Heterogeneity across the 22: Q = 45.8 on 21 degrees of freedom."
+    },
+    {
+      "heading": "Mouse and trial data show no glycemic liability of VAP-1 loss.",
+      "body": "VAP-1 knockout mice are mildly obese but keep normal blood glucose and glucose tolerance [10]. In a randomized 12-week phase IIa trial of the oral VAP-1 inhibitor BI 1467335 in non-alcoholic steatohepatitis, fasting plasma glucose and insulin “did not show relevant trends over time or differences for any BI 1467335 dose” [1]. The inhibitor has also been tested in diabetic retinopathy [2].",
+      "limitations": "The trials were short and not designed to detect a change in diabetes risk, and VAP-1’s insulin-like effects on glucose uptake [3] leave a mechanism by which long-term inhibition could matter.",
+      "data": "Published reports [1][2][10]",
+      "method": "Read from the cited papers."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Linkage this strong cannot rule out a second causal variant, and the conditioning that separates the signals is approximate.",
+      "body": "rs650558 and rs665268 have r² of 0.84 to 0.88, and the conditional analysis uses reference-panel linkage rather than linkage in the study samples. In FinnGen, rs650558 falls to z = −2.73 after conditioning, which suggests overcorrection or further signals rather than a clean null. The approximate colocalization that favors distinct variants is also not calibrated against known shared signals. The analysis is exploratory. Part of the diabetes association could therefore still run through the VAP-1 variant, although the data favor the linkage explanation."
+    },
+    {
+      "heading": "The strongest evidence against a diabetes effect comes from coding variants whose pQTL signals may partly reflect antibody binding.",
+      "body": "rs33986943 and rs2229595 change amino acids in VAP-1, so the Olink assay may read them partly as changes in binding rather than in level, which would make them poor stand-ins for inhibition. Across other cis signals the estimate is 1.017 (0.987 to 1.047), and conditioned on rs665268 the 14 signals the Finnish panel covers give 0.984 (0.962 to 1.007). The signals are heterogeneous, several are in partial linkage with the *MLX* region, and a small true effect in either direction cannot be excluded."
+    },
+    {
+      "heading": "Plasma VAP-1 may not reflect enzyme activity in fat and vessel walls, where inhibitors act.",
+      "body": "The instruments measure the circulating protein, whereas the drugs block amine oxidase activity in tissue as well. Variants that change *AOC3* expression in tissue without moving plasma levels would be missed, and the effector gene of the *MLX*-region diabetes signal, which may act through regulatory variants, is unknown [8]. If that signal worked through *AOC3* in fat, a diabetes link could be real despite the plasma data. Nothing here points to this, but the genetics cannot exclude it."
+    },
+    {
+      "heading": "Removing a false genetic warning does not show glycemic safety, and VAP-1 knockout mice are mildly obese.",
+      "body": "The 12-week trial of BI 1467335 in steatohepatitis was not designed to detect a change in diabetes risk, and VAP-1's insulin-like effects on glucose uptake [3] give a route by which long-term inhibition could matter. VAP-1 knockout mice keep normal glucose but are mildly obese [10], and obesity raises diabetes risk in people. If the claim holds, genetics gives no warning either way, and long-term glycemic effects remain unknown."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Fit the two signals jointly",
+        "plan": "In a biobank with individual-level genotypes and many T2D cases, fit rs650558 jointly with rs665268 and the other *MLX*-region variants using in-sample linkage. Estimate the T2D effect of VAP-1 from non-coding *AOC3* pQTL instruments, excluding missense variants, in the largest available T2D meta-analysis.",
+        "outcomes": "No independent T2D association for rs650558 (P > 0.05), with non-coding instruments whose 95% CI excludes 1.10 per SD lower VAP-1, would confirm the artifact. An intermediate result would point to the ancestry test. An independent association (P < 0.001), or instruments reproducing an odds ratio near 1.10, would restore the diabetes warning."
+      },
+      {
+        "title": "Test where the variants separate",
+        "plan": "Measure linkage between rs650558 and rs665268 across ancestry groups in All of Us and other cohorts with T2D records. Where linkage is weaker, estimate each variant's effect on T2D, HbA1c and, where measured, plasma VAP-1, and repeat the colocalization with in-sample linkage and full summary statistics rather than credible sets.",
+        "outcomes": "If the diabetes effect follows rs665268 and the VAP-1 effect follows rs650558 where the two separate, the artifact is confirmed across populations. Linkage that stays strong everywhere would leave the conditional result as the main evidence. A diabetes effect that tracks rs650558 independently would reopen the question."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does this mean VAP-1 inhibitors are safe for blood glucose?",
+      "a": "Only that genetics does not flag them. A null from instruments is limited by their strength, and the trials so far were short [1][2]. The point is narrower: the one genetic signal that appeared to show a diabetes liability belongs to a neighboring locus, and the gene’s own strongest variant does not reproduce it."
+    },
+    {
+      "q": "What drives the *MLX*-region diabetes signal?",
+      "a": "That is unknown. The 2018 fine-mapping assigned most of the signal to non-coding variation [8], and the FinnGen credible set spreads its probability over many variants. Whatever the effector, the argument here needs only that the diabetes signal and the VAP-1 credible set point to different variants."
+    },
+    {
+      "q": "How could the same artifact arise elsewhere?",
+      "a": "Whenever a pQTL credible set far from its gene overlaps a broad disease credible set, colocalization can pass the disease signal to the protein. Checking the distance of the lead from the gene, conditioning on the disease lead, and asking whether the protein’s other instruments agree would catch it, as they do here."
+    }
+  ],
+  "prior_art": "The *MLX*-region T2D signal was published in 2018 with its missense lead and the observation that coding variation explains little of it [8]. VAP-1’s insulin-like effects and the glucose findings in knockout mice are reviewed [3][10]. The steatohepatitis trial of BI 1467335 found no glycemic signal [1], and its retinopathy trial did not report glycemic outcomes [2]. To our knowledge no publication links *AOC3* variants to T2D; the link exists as rows in Open Targets colocalization tables [6]. We add the finding that this colocalization reflects linkage of a distant VAP-1 credible set with the *MLX*-region diabetes signal, and that VAP-1’s own instruments show no matching effect.",
+  "data": [
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "UK Biobank Pharma Proteomics Project VAP-1 (AOC3, OID20389) credible sets; FinnGen R12 T2D credible sets on chromosome 17; colocalization rows of the VAP-1 sets with GWAS.",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/downloads"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen R12 public summary statistics and LD server",
+      "detail": "T2D (82,878 cases, 403,489 controls) in chr17 40.70 to 43.95 Mb (GRCh38); SISu v4.2 linkage with rs665268 within 1.5 Mb.",
+      "links": [
+        {
+          "label": "finngen.fi",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Pan-UK Biobank",
+      "detail": "Phecode 250.2 (type 2 diabetes), European ancestry, chr17 40.62 to 40.82 Mb (GRCh37).",
+      "links": [
+        {
+          "label": "pan.ukbb.broadinstitute.org",
+          "url": "https://pan.ukbb.broadinstitute.org/"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl REST",
+      "detail": "Gene coordinates of *AOC3* and *MLX*, variant consequences, pairwise LD in 1000 Genomes Finns, CEU, and British, and 1000 Genomes phase 3 genotypes for signed linkage and linkage among the VAP-1 signals.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Newsome et al. 2023, Nature Communications. “A randomised Phase IIa trial of amine oxidase copper-containing 3 (AOC3) inhibitor BI 1467335 in adults with non-alcoholic steatohepatitis.”",
+      "url": "https://doi.org/10.1038/s41467-023-42398-w"
+    },
+    {
+      "n": 2,
+      "text": "Nguyen et al. 2024, Eye. “ROBIN: a randomised, double-masked, placebo-controlled Phase IIa study of the AOC3 inhibitor BI 1467335 in diabetic retinopathy.”",
+      "url": "https://doi.org/10.1038/s41433-024-03017-0"
+    },
+    {
+      "n": 3,
+      "text": "Yen and Li 2024, Journal of Diabetes Investigation. “The role of vascular adhesion protein-1 in diabetes and diabetic complications.”",
+      "url": "https://doi.org/10.1111/jdi.14209"
+    },
+    {
+      "n": 4,
+      "text": "Schmidt et al. 2020, Nature Communications. “Genetic drug target validation using Mendelian randomisation.”",
+      "url": "https://doi.org/10.1038/s41467-020-16969-0"
+    },
+    {
+      "n": 5,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 6,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 7,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 8,
+      "text": "Mahajan et al. 2018, Nature Genetics. “Refining the accuracy of validated target identification through coding variant fine-mapping in type 2 diabetes.”",
+      "url": "https://doi.org/10.1038/s41588-018-0084-1"
+    },
+    {
+      "n": 9,
+      "text": "Karczewski et al. 2025, Nature Genetics. “Pan-UK Biobank genome-wide association analyses enhance discovery and resolution of ancestry-enriched effects.”",
+      "url": "https://doi.org/10.1038/s41588-025-02335-7"
+    },
+    {
+      "n": 10,
+      "text": "Chen et al. 2025, Frontiers in Cardiovascular Medicine. “The role of VAP-1 in cardiovascular disease: a review.”",
+      "url": "https://doi.org/10.3389/fcvm.2025.1549157"
+    }
+  ],
+  "sketch": "sketches/aoc3-diabetes-linkage.svg"
+}

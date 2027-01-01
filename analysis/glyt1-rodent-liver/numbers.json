@@ -1,0 +1,372 @@
+{
+ "cm": {
+  "n_norm_genes": {
+   "Liver": 6534,
+   "Brain": 7149
+  },
+  "n_adult_liver": {
+   "human": 7,
+   "macaque": 12,
+   "rabbit": 8,
+   "opossum": 7,
+   "mouse": 4,
+   "rat": 8
+  },
+  "Liver_raw": {
+   "human": 0.238009,
+   "macaque": 0.469743,
+   "rabbit": 0.270326,
+   "opossum": 2.34296,
+   "mouse": 15.0656,
+   "rat": 49.2179
+  },
+  "Liver_norm": {
+   "human": 0.382354,
+   "macaque": 0.406143,
+   "rabbit": 0.192104,
+   "opossum": 2.25434,
+   "mouse": 17.0141,
+   "rat": 34.1344
+  },
+  "Brain_raw": {
+   "human": 2.58928,
+   "macaque": 16.0879,
+   "rabbit": 52.8188,
+   "opossum": 14.2425,
+   "mouse": 15.7767,
+   "rat": 28.7477
+  },
+  "Brain_norm": {
+   "human": 4.08522,
+   "macaque": 13.1903,
+   "rabbit": 40.0329,
+   "opossum": 13.7019,
+   "mouse": 18.2386,
+   "rat": 21.6173
+  },
+  "fold_raw": {
+   "mouse_human": 63.298447,
+   "mouse_macaque": 32.072005,
+   "mouse_rabbit": 55.731228,
+   "rat_human": 206.790079,
+   "rat_macaque": 104.776229,
+   "rat_rabbit": 182.068687
+  },
+  "human_liver_sample_range": [
+   0.109,
+   1.072
+  ],
+  "ALAS2_liver_raw": {
+   "human": 0.349637,
+   "macaque": 1.00876,
+   "mouse": 139.175,
+   "rat": 14.0995
+  },
+  "SLC4A1_liver_raw": {
+   "human": 0.091133,
+   "macaque": 0.066968,
+   "mouse": 0.357978,
+   "rat": 7.27846
+  },
+  "liver_stages": {
+   "human": {
+    "max": 43.8124,
+    "max_stage": "13wpc"
+   },
+   "macaque": {
+    "max": 21.9963,
+    "max_stage": "e93"
+   },
+   "mouse": {
+    "max": 45.3437,
+    "max_stage": "e13.5",
+    "P14": 2.36424,
+    "P63": 15.0656
+   },
+   "opossum": {
+    "max": 90.522,
+    "max_stage": "16"
+   },
+   "rabbit": {
+    "max": 103.362,
+    "max_stage": "e27"
+   },
+   "rat": {
+    "max": 85.6784,
+    "max_stage": "e18",
+    "P14": 5.28075,
+    "P42": 32.1542,
+    "P112": 65.3297
+   }
+  }
+ },
+ "ratbodymap": {
+  "liver": 996.573,
+  "brain": 1639.24,
+  "liver_rank": 2,
+  "n_organs": 11,
+  "n_liver": 24,
+  "spleen": 351.727,
+  "liver_by_age": {
+   "2": 354.967,
+   "6": 843.553,
+   "21": 996.573,
+   "104": 1292.79
+  },
+  "liver_alas2_by_age": {
+   "2": 92.792,
+   "6": 63.9818,
+   "21": 36.9779,
+   "104": 68.7802
+  },
+  "n_per_age": 8
+ },
+ "gtex": {
+  "Liver": {
+   "SLC6A9": 0.59865,
+   "n": 226
+  },
+  "Brain - Cortex": {
+   "SLC6A9": 6.39,
+   "n": 255
+  },
+  "Whole Blood": {
+   "SLC6A9": 1.297,
+   "n": 755
+  },
+  "Spleen": {
+   "SLC6A9": 2.107,
+   "n": 241
+  }
+ },
+ "bulk": {
+  "n_gtex": 226,
+  "n_tms": 48,
+  "n_rat": 24,
+  "n_universe": 11131,
+  "gtex_raw": 0.59865,
+  "tms_tpm": 15.5439,
+  "tms_cpm": 26.7179,
+  "gtex_renorm": 2.06948,
+  "tms_renorm": 26.888,
+  "rat_renorm": 36.3191,
+  "fold_tms_raw": 25.964921,
+  "fold_tms_renorm": 12.992636,
+  "fold_rat_renorm": 17.549868
+ },
+ "blood": {
+  "rat_obs_over_pred": 96.8355,
+  "rat_predicted": 10.2914,
+  "tms_spleen_obs_over_pred": 243.963,
+  "tms_marrow_obs_over_pred": 554.041,
+  "tms_spleen_predicted": 0.109516,
+  "tms_marrow_predicted": 0.048224,
+  "tms_hba_spleen_obs_over_pred": 263.402,
+  "tms_hba_marrow_obs_over_pred": 475.443,
+  "tms_regression_marker": "Hbb-bs",
+  "tms_intercept": 30.5392,
+  "tms_intercept_se": 2.1799,
+  "tms_median_cpm": 26.7179,
+  "tms_n": 48,
+  "tms_median_hbb_bs_cpm": 10.2047,
+  "tms_intercept_share": 1.143024,
+  "tms_cpm_by_sex": {
+   "female": 17.06835,
+   "male": 30.19935
+  },
+  "tms_n_by_sex": {
+   "female": 14,
+   "male": 34
+  },
+  "tms_alas2_by_sex": {
+   "female_median": 16.92425,
+   "male_median": 157.2175,
+   "female_max": 25.7676,
+   "male_min": 23.0031,
+   "male_over_female": 9.289481
+  },
+  "tms_hbb_bs_by_sex": {
+   "female_median": 12.06765,
+   "male_median": 9.92558
+  },
+  "tms_sexadj": {
+   "intercept": 22.9562,
+   "intercept_se": 3.34252,
+   "slope": -0.178543,
+   "slope_se": 0.091298,
+   "slope_p": 0.056738,
+   "male": 9.13814,
+   "male_se": 3.20185,
+   "male_p": 0.006504,
+   "male_intercept": 32.0943,
+   "male_intercept_se": 2.1
+  },
+  "tms_slope": -0.24557,
+  "tms_slope_se": 0.094831,
+  "tms_slope_p": 0.012826
+ },
+ "merkin": {
+  "liver": {
+   "Macaca_mulatta": {
+    "median": 0.321976,
+    "min": 0.213192,
+    "max": 0.706518,
+    "n": 3
+   },
+   "Mus_musculus": {
+    "median": 17.0883,
+    "min": 7.59664,
+    "max": 18.1581,
+    "n": 3
+   },
+   "Rattus_norvegicus": {
+    "median": 31.3276,
+    "min": 17.5901,
+    "max": 43.3284,
+    "n": 3
+   }
+  },
+  "brain": {
+   "Macaca_mulatta": {
+    "median": 13.8803,
+    "min": 13.6935,
+    "max": 22.1694,
+    "n": 3
+   },
+   "Mus_musculus": {
+    "median": 46.5552,
+    "min": 27.7971,
+    "max": 72.1971,
+    "n": 3
+   },
+   "Rattus_norvegicus": {
+    "median": 118.794,
+    "min": 114.123,
+    "max": 130.339,
+    "n": 3
+   }
+  },
+  "fold_mouse_macaque": 53.07321,
+  "fold_rat_macaque": 97.297935
+ },
+ "folds": {
+  "cm_mouse_human": 63.298447,
+  "cm_rat_human": 206.790079,
+  "cm_mouse_macaque": 32.072005,
+  "cm_rat_macaque": 104.776229,
+  "tms_gtex_raw": 25.964921,
+  "tms_gtex_renorm": 12.992636,
+  "rat_gtex_renorm": 17.549868,
+  "merkin_mouse_macaque": 53.07321,
+  "merkin_rat_macaque": 97.297935
+ },
+ "fold_range": [
+  12.992636,
+  206.790079
+ ],
+ "n_fold_comparisons": 9,
+ "sc": {
+  "smartseq2": {
+   "hep_n": 1162,
+   "hep_frac": 0.252151,
+   "hbneg_n": 1006,
+   "hbneg_frac": 0.239563,
+   "other_max_frac": 0.030534,
+   "other_max_type": "Kupffer cell",
+   "other_median_frac": 0.010444,
+   "hep_median_total": 853012.0,
+   "hbneg_alas2_frac": {
+    "male": 0.53125,
+    "female": 0.281609
+   },
+   "hbneg_n_by_sex": {
+    "male": 832,
+    "female": 174
+   },
+   "donor_frac_range": [
+    0.00885,
+    0.518987
+   ],
+   "n_donors": 9
+  },
+  "10x": {
+   "hep_n": 1614,
+   "hep_frac": 0.123916,
+   "hbneg_n": 1598,
+   "hbneg_frac": 0.124531,
+   "other_max_frac": 0.021505,
+   "other_max_type": "B cell",
+   "other_median_frac": 0.005694,
+   "hep_median_total": 4729.0,
+   "hbneg_alas2_frac": {
+    "male": 0.45438,
+    "female": 0.050476
+   },
+   "hbneg_n_by_sex": {
+    "male": 548,
+    "female": 1050
+   },
+   "donor_frac_range": [
+    0.034483,
+    0.156069
+   ],
+   "n_donors": 7
+  },
+  "hep_over_other_median": {
+   "smartseq2": 24.143826,
+   "10x": 21.764162
+  },
+  "other_max_frac": 0.030534,
+  "donor_frac_range": [
+   0.00885,
+   0.518987
+  ],
+  "10x_by_age": {
+   "young_n_mice": 2,
+   "young_hep_n": 1315,
+   "young_hep_frac": 0.479087,
+   "adult_n_mice": 9,
+   "adult_hep_n": 1614,
+   "adult_hep_frac": 0.123916
+  },
+  "human_hepatocytes": {
+   "tabula_sapiens_cell": {
+    "n": 1558,
+    "donors": 2,
+    "frac": 0.003209,
+    "cp10k": 0.001957,
+    "median_total": 6495.5
+   },
+   "guilliams_nucleus": {
+    "n": 10991,
+    "donors": 5,
+    "frac": 0.005914,
+    "cp10k": 0.009391,
+    "median_total": 7536.0
+   },
+   "andrews_cell": {
+    "n": 19811,
+    "donors": 4,
+    "frac": 0.001161,
+    "cp10k": 0.003496,
+    "median_total": 1068.0
+   },
+   "andrews_nucleus": {
+    "n": 30576,
+    "donors": 4,
+    "frac": 0.006868,
+    "cp10k": 0.010483,
+    "median_total": 6757.5
+   }
+  },
+  "human_frac_range": [
+   0.001161,
+   0.006868
+  ],
+  "human_n_total": 62936,
+  "human_median_total_range": [
+   1068.0,
+   7536.0
+  ]
+ }
+}

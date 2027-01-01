@@ -1,0 +1,231 @@
+{
+  "slug": "golt1b-retrograde",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "Orphan genes",
+    "Membrane trafficking",
+    "Co-essentiality"
+  ],
+  "title": "GOLT1B may work with the BNIP1-USE1-STX18 SNARE and NRZ tether that receive Golgi-to-ER retrograde carriers",
+  "short": "GOLT1B and Golgi-to-ER return",
+  "card": "GOLT1B may help the ER receive vesicles returning from the Golgi. Its four closest partners in corrected knockout screens all belong to the receiving machinery, including two genes behind infantile liver failure.",
+  "significance": "GOLT1B, a little-studied membrane protein, may help the endoplasmic reticulum (ER) take back vesicles returning from the Golgi, working with the tether and SNARE proteins that capture and fuse them. In corrected screens of 1,178 cancer cell lines, the four genes whose knockout most resembles the loss of GOLT1B all belong to this receiving machinery. Genetic interactions in a human cell line link it to the SNARE proteins, and GOLT1B co-purifies with the machinery's proteins. The route recycles transport proteins and escaped ER proteins. Inherited defects in two tether subunits, NBAS and RINT1, cause recurrent acute liver failure beginning in infancy. If GOLT1B works with them, it becomes a candidate modifier or disease gene for that syndrome and a new way to study how the ER receives returning carriers.",
+  "summary": "We propose that GOLT1B, a small membrane protein with four transmembrane segments, may work with the machinery that receives vesicles returning from the Golgi apparatus to the endoplasmic reticulum (ER). That machinery has two parts: the NRZ tether (NBAS, RINT1, and ZW10), which captures incoming carriers, and the syntaxin-18 SNARE complex (STX18, USE1, and BNIP1), which fuses them with the ER membrane [1] (Fig. 1A). GOLT1B's yeast relative Got1p has been proposed to aid fusion events that depend on the Golgi syntaxin Sed5p [2] and cycles between the ER and the Golgi [3]. A preprint places human GOLT1B (also called GOT1B) with YIPF5 in early export from the ER [4]. In a small live-cell screen of overexpressed candidate trafficking proteins, extra GOLT1B slowed the return of a Golgi enzyme to the ER after treatment with brefeldin A (a drug that drives Golgi contents back into the ER) more than any other candidate. The authors interpreted the effect as consistent with roles in forward traffic [5]. None of this work linked GOLT1B to the STX18 SNARE complex or the NRZ tether.\n\nWe compared genes by the similarity of their knockout profiles. We used 1,178 cancer cell lines in the DepMap 24Q4 release [6], removed screen artifacts, down-weighted related lines as in a published study of co-essential modules [7], and removed the profile shared by all genes. Of 17,204 genes, the four whose fitness profiles most resembled *GOLT1B*'s were *BNIP1* (z 7.45), *NBAS*, *USE1*, and *RINT1* (Fig. 1B). That study's module catalog had already placed *GOLT1B* with these genes in a module annotated for Golgi-to-ER retrograde transport. A figure in a later screen of STING trafficking shows *GOLT1B* in the same cluster [8]. Neither study discussed it. *C19orf25*, placed with this machinery by an earlier fitness study [9], came seventh. In genetic-interaction profiles from 222 knockout screens in the human HAP1 cell line, a different data type [10], *GOLT1B* ranked 29th of 17,718 genes for similarity to the three SNARE subunits (set score Zc 3.16), higher than the subunits themselves scored against each other (Fig. 1D). Physical data agree. In OpenCell's affinity purifications [11], GOLT1B co-purified with BNIP1, with all three NRZ subunits, and with the SNARE regulators SCFD1, NAPA, and NSF (Fig. 1F).\n\nThe support has limits. *STX18* and *ZW10* rank lower among *GOLT1B*'s DepMap partners (139th and 356th), and the NRZ tether scores weakly in HAP1 (Zc 1.78; Fig. 1C). A K562 Perturb-seq screen, which reads out the transcriptome after knocking down each gene [12], also puts *BNIP1* first among *GOLT1B*'s partners, but it cannot separate the SNARE link from a broad response shared with translation genes (Fig. 1E). No one has yet tested whether losing GOLT1B slows Golgi-to-ER return, the most direct test of the hypothesis. The question also matters for disease. Biallelic variants in *NBAS* and *RINT1* cause recurrent acute liver failure beginning in infancy [13][14]. If GOLT1B works with their products, it becomes a candidate modifier or candidate gene in similar cases.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of the NRZ tether and the STX18, USE1, and BNIP1 SNARE proteins on the ER membrane receiving a retrograde carrier from the Golgi, with GOLT1B in the ER membrane marked with a question mark; GOLT1B's twelve closest DepMap partners, with BNIP1, NBAS, USE1, and RINT1 at the top; GOLT1B's similarity to each SNARE and tether subunit in DepMap, HAP1, and K562 data, all positive; a histogram of the HAP1 SNARE set score across all genes with GOLT1B in the upper tail above the SNARE subunits; bar charts comparing GOLT1B's similarity to the SNARE subunits and to three control gene groups, which score as high as the SNARE in K562 only; and a radial network of GOLT1B's sixteen OpenCell interactors, five of them machinery proteins.",
+      "caption": "*GOLT1B*'s knockout profiles track the machinery that receives Golgi-to-ER retrograde carriers. (A) The hypothesis. Vesicles returning from the Golgi are captured at the ER by the NRZ tether (NBAS, RINT1, and ZW10) and fuse through the STX18 SNARE complex (STX18, USE1, and BNIP1); GOLT1B is a four-pass membrane protein. (B) *GOLT1B*'s twelve closest partners among 17,204 genes in decorrelated DepMap data (row z); tether and SNARE subunits in violet, *C19orf25* in light violet. (C) *GOLT1B*'s similarity (row z) to each SNARE and NRZ subunit in DepMap, HAP1 genetic-interaction profiles, and K562 Perturb-seq. (D) SNARE set score (Zc, the mean similarity of a gene's profile to the three subunits, as a robust z across genes) for 17,718 genes in HAP1 genetic-interaction profiles, log scale. *GOLT1B* (magenta, Zc 3.16) ranks 29th, above the three subunits, each scored against the other two (violet). (E) *GOLT1B*'s mean similarity to the SNARE subunits and to three control groups (the translation initiation factors *EIF2B1* to *EIF2B5*, the phenylalanyl-tRNA synthetase subunits *FARSA* and *FARSB*, and *SRP68*), colors as in C. In K562 the controls score as high as the SNARE subunits. (F) GOLT1B's 16 interactors in OpenCell; BNIP1, the NRZ subunits, and SCFD1 in violet.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Across 1,178 cancer cell lines, *BNIP1*, *NBAS*, *USE1*, and *RINT1* are *GOLT1B*'s four closest knockout partners among 17,204 genes.",
+      "body": "We processed DepMap 24Q4 Chronos scores [6] as in the co-essential module study of Wainberg et al. [7], projecting out principal components of olfactory-receptor genes and whitening cell lines by generalized least squares, and then removed the shared mean profile. *GOLT1B*'s top partners were *BNIP1* (z 7.45), *NBAS* (4.74), *USE1* (4.67), and *RINT1* (4.61), with *C19orf25* seventh (4.05) (Fig. 1B). As sets, the SNARE subunits gave a set score of Zc 8.92 (5th of 17,205 genes) and the NRZ tether 6.72 (9th). *STX18* (z 2.51, 139th) and *ZW10* (2.07, 356th) were weaker. The data recover both complexes. Each subunit scored Zc 6.25 to 12.26 (SNARE) and 12.59 to 15.80 (NRZ) against its partners. *BNIP1* was also the top partner by plain correlation of the Chronos scores (r 0.40), and without removing the shared mean profile, *NBAS*, *USE1*, and *RINT1* stayed among the top eight.",
+      "limitations": "By plain correlation *NBAS*, *RINT1*, and *USE1* fall to 33rd, 29th, and 110th, so their top ranks depend on the decorrelation and the removal of the shared profile. Shared fitness effects across cancer lines can also come from pathways that act in parallel.",
+      "data": "DepMap Public 24Q4, CRISPRGeneEffect (Chronos), 1,178 cell lines",
+      "method": "Genes with at most 5% missing values were kept (17,205) and gaps filled with the gene's mean; 4 principal components of 315 olfactory-receptor genes (at most 20% missing values) were projected out. z is a gene's Pearson correlation with a partner, standardized within the gene's row; the set score is the mean z over a set's subunits, expressed as a robust z (median and 1.4826 × MAD) across all genes."
+    },
+    {
+      "heading": "In HAP1 genetic-interaction profiles, an independent data type, *GOLT1B* tracks the three SNARE subunits but only weakly the NRZ tether.",
+      "body": "Billmann et al. knocked out 222 query genes in HAP1 cells and screened each knockout line genome-wide, scoring how every second knockout changed growth [10]. When genes' interaction profiles were correlated across these screens, all three SNARE subunits were positive partners of *GOLT1B*: *USE1* (z 2.58, 82nd of 17,717), *STX18* (2.17, 246th), and *BNIP1* (2.14, 266th). Together they scored Zp 3.98 against 10,000 random partner sets of the same size, and the set score ranked *GOLT1B* 29th of 17,718 genes (Zc 3.16), above each subunit scored against the other two (Zc 2.18 to 2.46; Fig. 1D). The NRZ tether gave only Zc 1.78 (*NBAS* 1.10, *RINT1* 0.89, *ZW10* 1.74), although its subunits recover one another in these data (3.19 to 4.25).",
+      "limitations": "The HAP1 data come from one cell line, the SNARE subunits are only modestly similar to each other there, and *GOLT1B*'s own strongest HAP1 partners are not trafficking genes, so this is supporting rather than direct evidence.",
+      "data": "BioGRID ORCS release 2.0.19, the 222 HAP1 qGI screens of Billmann et al. 2026",
+      "method": "Interaction profiles were correlated over the queries measured for both genes (at least 50), and the same row z and set score were computed as for DepMap. The pair test compares the mean z of the named subunits with that of 10,000 random sets of the same size drawn from all genes in *GOLT1B*'s row."
+    },
+    {
+      "heading": "GOLT1B co-purifies with BNIP1, all three NRZ subunits, and SNARE regulators in OpenCell.",
+      "body": "OpenCell's affinity-purification data list 16 interactors of GOLT1B [11]. They include BNIP1, NBAS, RINT1, and ZW10; SCFD1, the SM protein that works with syntaxin-18; and NAPA and NSF, which take SNARE complexes apart after fusion (Fig. 1F). Most of the rest are ER membrane proteins, such as the ER-shaping proteins RTN3 and ATL3. BioPlex 3.0 lists 9 distinct partners of GOLT1B across 293T and HCT116 cells, none of them tether or SNARE subunits [15].",
+      "limitations": "Co-purification of membrane proteins can reflect a shared membrane domain without direct binding, and the BioPlex maps do not confirm the contacts.",
+      "data": "OpenCell protein interactions (Cho et al. 2022); BioPlex 3.0, 293T and HCT116 networks",
+      "method": "Edges involving GOLT1B were taken from both columns of each table."
+    },
+    {
+      "heading": "In K562 Perturb-seq, *BNIP1* is again *GOLT1B*'s closest partner, but the signal is not specific to the SNARE complex.",
+      "body": "In a genome-wide K562 Perturb-seq screen [12], knocking down *GOLT1B* lowered its RNA by 65% and changed the transcriptome (energy test P ≤ 0.0001, the smallest value that permutation test reports). Among 5,190 other perturbations with a phenotype, *BNIP1* was its closest partner (z 3.85) and *RINT1* third (3.54), and the three SNARE subunits together scored Zp 5.71 in the pair test. Set scores are compressed in these data (the subunits scored Zc 1.46 to 1.83 against each other), and *GOLT1B* scored 1.46 for the SNARE (30th of 5,191) and 1.23 for the NRZ tether (72nd). Its profile, however, resembled knockdowns of *EIF2B1* to *EIF2B5* (mean z 3.26), *FARSA* and *FARSB* (3.07), and *SRP68* (3.59) as closely as the SNARE subunits (3.29) (Fig. 1E). In decorrelated DepMap and HAP1, the same control groups scored below 1 (by plain DepMap correlation, *FARSA* and *FARSB* reached 1.75). YIPF5, GOLT1B's partner in ER export in a preprint [4], did not co-vary with it in any dataset (z −0.03 in decorrelated DepMap, 0.65 in HAP1, and 0.07 in K562; 1.47 by plain DepMap correlation, 1,329th of 17,204).",
+      "limitations": "Knockdowns of many essential genes converge on shared stress and translation responses in Perturb-seq, so these data neither support nor refute the hypothesis.",
+      "data": "Replogle et al. 2022, K562 genome-wide Perturb-seq pseudobulk",
+      "method": "Perturbations with energy test P < 0.05 were kept, one per gene (5,191). Profiles were compared by Pearson correlation with the same row z, set score, and pair test as above."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The direct experimental work on GOLT1B and its yeast relative points to export from the ER, not to receiving returning carriers.",
+      "body": "Got1p has been linked to transport from the ER [3], a preprint places GOLT1B with YIPF5 in early ER export [4], and the authors of the brefeldin A screen interpreted their result as a forward-traffic role [5]. Forward and return traffic between the ER and the Golgi depend on each other, so losing a gene at either step could give fitness profiles like those of the receiving machinery. This alternative could explain the whole link to the receiving machinery, though GOLT1B would still act in the ER-Golgi cycle. YIPF5's failure to co-vary with GOLT1B in any dataset argues against this alternative."
+    },
+    {
+      "heading": "Outside one processed DepMap analysis, the screen data link GOLT1B only weakly to the NRZ tether.",
+      "body": "By plain correlation of the DepMap scores *NBAS*, *RINT1*, and *USE1* fall to 33rd, 29th, and 110th, so their top-four ranks depend on the decorrelation and the removal of the shared profile. *STX18* and *ZW10* rank only 139th and 356th. In HAP1 the tether scores Zc 1.78, compared with Zc 3.16 for the SNARE subunits. In K562, neither link can be distinguished from a shared translation response. The SNARE link is therefore better supported than the tether link, and the claim that GOLT1B works with both rests mainly on DepMap and co-purification."
+    },
+    {
+      "heading": "Co-purification with ER machinery may reflect a shared membrane rather than a working partnership.",
+      "body": "Most of GOLT1B's 16 OpenCell interactors are ER membrane proteins, among them the ER-shaping proteins RTN3 and ATL3 [11], so an ER-resident membrane protein could pull down abundant ER complexes without acting with them. BioPlex lists 9 partners of GOLT1B and none from the tether or the SNARE complex [15]. The co-purification adds support but cannot on its own show that GOLT1B takes part in tethering or fusion."
+    },
+    {
+      "heading": "The liver-failure consequence is a further step that no data here address.",
+      "body": "Biallelic variants in *NBAS* and *RINT1* cause recurrent acute liver failure [13][14], but nothing on this page tests whether GOLT1B loss harms the liver, slows Golgi-to-ER return, or changes the course of that disease. The evidence comes from cancer cell lines and one haploid line, where shared fitness effects can arise from pathways acting in parallel. Even if GOLT1B works with the machinery, its role as a modifier or disease gene stays speculative until patient or model data exist."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check other screens and interaction data",
+        "plan": "Test whether *GOLT1B* tracks *BNIP1*, *USE1*, *NBAS*, and *RINT1* in the Sanger Project Score screens and within single DepMap lineages, using both plain and decorrelated profiles. In other public interaction data, look for GOLT1B with the SNARE and NRZ proteins, and ask whether its co-purification partners in OpenCell are enriched for the receiving machinery over other ER and Golgi proteins.",
+        "outcomes": "Partnerships that recur in Sanger screens and within lineages, with contacts in a second interaction dataset, would support transport assays. Links that hold only after decorrelation would leave the case resting on one method. No recurrence would suggest a feature of the DepMap screens."
+      },
+      {
+        "title": "Measure Golgi-to-ER return without GOLT1B",
+        "plan": "In two human cell lines, knock out *GOLT1B* and measure Golgi-to-ER retrograde transport with established reporters, such as return of a KDEL-tagged cargo to the ER and brefeldin A redistribution of a Golgi enzyme. Compare the results with knockdown of *USE1* or *BNIP1* alone and combined with *GOLT1B* loss. Test by co-immunoprecipitation whether tagged GOLT1B binds the STX18 complex or the NRZ tether.",
+        "outcomes": "Slower return in both lines, combined loss no worse than either alone, and co-immunoprecipitation with the SNARE complex or tether would place GOLT1B in the receiving machinery. Slower return with additive defects would suggest a parallel route, such as forward traffic. Unchanged return where *USE1* or *NBAS* loss slows it would leave the screen link unexplained."
+      },
+      {
+        "title": "Place the step and test patient cells",
+        "plan": "In cells lacking GOLT1B, image single retrograde carriers to tell whether they stall at capture by the tether or at fusion, and map which parts of GOLT1B contact BNIP1 or the NRZ subunits. In liver cells or fibroblasts from people with *NBAS* or *RINT1* variants, raise and lower GOLT1B and measure retrograde transport, ER stress, and cell survival.",
+        "outcomes": "A defect at one step with a mapped contact, and a GOLT1B dose that worsens or eases defects in patient cells, would give GOLT1B a defined role and make it a candidate modifier of the liver failure syndrome. A defined role without any effect in patient cells would separate it from the syndrome. No defect in carrier handling would point back to a role for GOLT1B in export from the ER."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could *GOLT1B* modify NBAS- or RINT1-related liver failure?",
+      "a": "Biallelic variants in *NBAS* and *RINT1* cause recurrent acute liver failure beginning in infancy [13][14]. If GOLT1B works with their products at the ER, variation in *GOLT1B* could change how well a partly working tether functions, and biallelic loss of *GOLT1B* could cause a related disorder. Neither idea has been tested, and the genetic profiles alone cannot say whether GOLT1B loss would worsen or ease a tether defect."
+    },
+    {
+      "q": "How does this fit with published work placing GOLT1B in export from the ER?",
+      "a": "Yeast Got1p has been proposed to aid Sed5p-dependent fusion [2] and cycles between the ER and the Golgi [3]. A preprint places human GOLT1B with YIPF5 in early ER export [4], and the overexpression phenotype was interpreted as consistent with roles in forward traffic [5]. A protein that cycles between the two compartments could also act where returning carriers arrive. *GOLT1B* tracks the retrograde receiving machinery in two screen types but does not co-vary with *YIPF5*. Assays that measure forward and return traffic separately in the same knockout cells can tell the two roles apart."
+    }
+  ],
+  "prior_art": "GOLT1B's grouping with this machinery is visible in public resources but has not been proposed or discussed. The co-essential module catalog of Wainberg et al. lists *GOLT1B* in a module annotated for Golgi-to-ER retrograde transport, together with *BNIP1*, *USE1*, *STX18*, *NBAS*, *RINT1*, *ZW10*, and *SCFD1* [7]. A figure in Gentili et al.'s screen of STING trafficking shows a *GOLT1B* row in a co-essential cluster with the same annotation, without highlighting or discussing it [8]. OpenCell's public tables record the co-purifications [11]. Pan et al. used the same reasoning to place *C19orf25* with the NRZ tether and STX18 [9]. Lisauskas et al. found that extra GOLT1B slowed the return of a Golgi enzyme to the ER under brefeldin A, more than any other candidate they tested, and interpreted this as consistent with roles in forward traffic [5]. The yeast and preprint work places GOLT1B in traffic between the ER and the Golgi in general [2][3][4]. We add the explicit hypothesis that GOLT1B works with the STX18 SNARE complex and the NRZ tether, supported by rankings against every gene in two screen types and by the co-purification data.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "CRISPRGeneEffect (Chronos) for 1,178 cancer cell lines; 17,205 genes with at most 5% missing values.",
+      "links": [
+        {
+          "label": "depmap.org",
+          "url": "https://depmap.org/portal/"
+        },
+        {
+          "label": "figshare 27993248",
+          "url": "https://figshare.com/articles/dataset/_/27993248"
+        }
+      ]
+    },
+    {
+      "name": "HAP1 genetic-interaction screens (Billmann et al. 2026)",
+      "detail": "qGI scores of 222 query-knockout screens, from BioGRID ORCS release 2.0.19.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org",
+          "url": "https://orcs.thebiogrid.org/"
+        }
+      ]
+    },
+    {
+      "name": "K562 genome-wide Perturb-seq (Replogle et al. 2022)",
+      "detail": "Pseudobulk z-normalized expression profiles of genome-wide CRISPR interference knockdowns.",
+      "links": [
+        {
+          "label": "figshare 20029387",
+          "url": "https://plus.figshare.com/articles/dataset/_/20029387"
+        }
+      ]
+    },
+    {
+      "name": "OpenCell and BioPlex 3.0",
+      "detail": "Protein interaction tables (OpenCell interactions; BioPlex 293T and HCT116 networks).",
+      "links": [
+        {
+          "label": "opencell.czbiohub.org",
+          "url": "https://opencell.czbiohub.org/"
+        },
+        {
+          "label": "bioplex.hms.harvard.edu",
+          "url": "https://bioplex.hms.harvard.edu/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Aoki et al. 2009, Molecular Biology of the Cell. “Identification of the neuroblastoma-amplified gene product as a component of the syntaxin 18 complex implicated in Golgi-to-endoplasmic reticulum retrograde transport.”",
+      "url": "https://doi.org/10.1091/mbc.e08-11-1104"
+    },
+    {
+      "n": 2,
+      "text": "Conchon et al. 1999, EMBO Journal. “Got1p and Sft2p: membrane proteins involved in traffic to the Golgi complex.”",
+      "url": "https://doi.org/10.1093/emboj/18.14.3934"
+    },
+    {
+      "n": 3,
+      "text": "Lorente-Rodríguez et al. 2009, Journal of Cell Science. “Multicopy suppressor analysis of thermosensitive YIP1 alleles implicates GOT1 in transport from the ER.”",
+      "url": "https://doi.org/10.1242/jcs.042457"
+    },
+    {
+      "n": 4,
+      "text": "Cramer et al. 2023, bioRxiv (preprint). “A YIPF5-GOT1A/B complex directs a transcription-independent function of ATF6 in ER export.”",
+      "url": "https://doi.org/10.1101/2023.12.12.569033"
+    },
+    {
+      "n": 5,
+      "text": "Lisauskas et al. 2012, Traffic. “Live-cell assays to identify regulators of ER-to-Golgi trafficking.”",
+      "url": "https://doi.org/10.1111/j.1600-0854.2011.01318.x"
+    },
+    {
+      "n": 6,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 7,
+      "text": "Wainberg et al. 2021, Nature Genetics. “A genome-wide atlas of co-essential modules assigns function to uncharacterized genes.”",
+      "url": "https://doi.org/10.1038/s41588-021-00840-z"
+    },
+    {
+      "n": 8,
+      "text": "Gentili et al. 2024, Cell Systems. “Classification and functional characterization of regulators of intracellular STING trafficking identified by genome-wide optical pooled screening.”",
+      "url": "https://doi.org/10.1016/j.cels.2024.11.004"
+    },
+    {
+      "n": 9,
+      "text": "Pan et al. 2018, Cell Systems. “Interrogation of mammalian protein complex structure, function, and membership using genome-scale fitness screens.”",
+      "url": "https://doi.org/10.1016/j.cels.2018.04.011"
+    },
+    {
+      "n": 10,
+      "text": "Billmann et al. 2026, Cell. “Global genetic interaction network of a human cell maps conserved principles and informs functional interpretation of gene co-essentiality profiles.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.03.044"
+    },
+    {
+      "n": 11,
+      "text": "Cho et al. 2022, Science. “OpenCell: Endogenous tagging for the cartography of human cellular organization.”",
+      "url": "https://doi.org/10.1126/science.abi6983"
+    },
+    {
+      "n": 12,
+      "text": "Replogle et al. 2022, Cell. “Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.”",
+      "url": "https://doi.org/10.1016/j.cell.2022.05.013"
+    },
+    {
+      "n": 13,
+      "text": "Haack et al. 2015, American Journal of Human Genetics. “Biallelic mutations in NBAS cause recurrent acute liver failure with onset in infancy.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2015.05.009"
+    },
+    {
+      "n": 14,
+      "text": "Cousin et al. 2019, American Journal of Human Genetics. “RINT1 bi-allelic variations cause infantile-onset recurrent acute liver failure and skeletal abnormalities.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2019.05.011"
+    },
+    {
+      "n": 15,
+      "text": "Huttlin et al. 2021, Cell. “Dual proteome-scale networks reveal cell-specific remodeling of the human interactome.”",
+      "url": "https://doi.org/10.1016/j.cell.2021.04.011"
+    }
+  ],
+  "sketch": "sketches/golt1b-retrograde.svg"
+}

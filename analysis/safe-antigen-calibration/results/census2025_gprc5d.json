@@ -1,0 +1,479 @@
+{
+ "adult_normal_cells": 575848,
+ "adult_normal_datasets": 12,
+ "adult_normal_datasets_new": 6,
+ "best_site_dataset_background": {
+  "assays": [
+   "10x 3' v1",
+   "10x 3' v3"
+  ],
+  "cells": 82259,
+  "collection": "Multi-scale spatial mapping of cell populations across anatomical sites in healthy human skin and basal cell carcinoma",
+  "dataset_id": "e7c5ba7e-4be0-4696-af50-a07d0dc7aac5",
+  "in_main_pool": false,
+  "n_donors": 20,
+  "neg_measured": {
+   "CTAG1B": false,
+   "CTAG2": true,
+   "MAGEA4": true
+  },
+  "neg_nnz": {
+   "CTAG1B": 0,
+   "CTAG2": 18,
+   "MAGEA4": 118
+  },
+  "nonsite_cells": 79596,
+  "nonsite_frac": 0.07368460726669682,
+  "nonsite_nnz": 5865
+ },
+ "census_version": "2025-11-08",
+ "main_release_site": {
+  "ctx": "keratinocyte | tongue",
+  "lb": 0.00110588,
+  "n": 3667,
+  "nnz": 8
+ },
+ "n_cells_primary_tissue": 1019448,
+ "n_neg_ctx": 3071,
+ "neg_max_in_these_tissues": {
+  "CTAG1B": {
+   "ctx": "monocyte-derived dendritic cell | skin of body",
+   "lb": 1.4133410667341463e-05,
+   "n": 12490,
+   "n_eligible": 80,
+   "nnz": 1
+  },
+  "CTAG2": {
+   "ctx": "hair follicular keratinocyte | skin of body",
+   "lb": 0.020645069009833858,
+   "n": 3294,
+   "n_eligible": 92,
+   "nnz": 84
+  },
+  "MAGEA4": {
+   "ctx": "melanocyte of skin | skin of body",
+   "lb": 0.0025240467788432133,
+   "n": 847,
+   "n_eligible": 84,
+   "nnz": 5
+  }
+ },
+ "site_best": {
+  "above_all": true,
+  "below": {
+   "adult_rule_cell": false,
+   "nonhematopoietic_threshold": false,
+   "primary": false,
+   "replicated_threshold": false,
+   "two_donor_threshold": false,
+   "without_threshold_donor": false,
+   "without_threshold_study": false
+  },
+  "below_all": false,
+  "cell_type_ontology_term_id": "CL:4033013",
+  "ctx": "suprabasal keratinocyte | skin of body",
+  "datasets": [
+   {
+    "assay": "10x 3' v1",
+    "collection": "Multi-scale spatial mapping of cell populations across anatomical sites in healthy human skin and basal cell carcinoma",
+    "dataset_id": "e7c5ba7e-4be0-4696-af50-a07d0dc7aac5",
+    "in_main_pool": false,
+    "n": 1629,
+    "n_donors": 20,
+    "nnz": 602
+   }
+  ],
+  "frac": 0.36955187231430325,
+  "lb": 0.34644475863660046,
+  "n": 1629,
+  "n_datasets": 1,
+  "n_donors": 20,
+  "n_donors_pos": 19,
+  "n_neg_ctx_flagged": 0,
+  "nnz": 602,
+  "ratio_min_threshold_to_lb": 0.06774701271956565
+ },
+ "site_contexts": [
+  {
+   "below": {
+    "adult_rule_cell": false,
+    "nonhematopoietic_threshold": false,
+    "primary": false,
+    "replicated_threshold": false,
+    "two_donor_threshold": false,
+    "without_threshold_donor": false,
+    "without_threshold_study": false
+   },
+   "cell_type_ontology_term_id": "CL:4033013",
+   "ctx": "suprabasal keratinocyte | skin of body",
+   "datasets": [
+    {
+     "assay": "10x 3' v1",
+     "collection": "Multi-scale spatial mapping of cell populations across anatomical sites in healthy human skin and basal cell carcinoma",
+     "dataset_id": "e7c5ba7e-4be0-4696-af50-a07d0dc7aac5",
+     "in_main_pool": false,
+     "n": 1629,
+     "n_donors": 20,
+     "nnz": 602
+    }
+   ],
+   "frac": 0.36955187231430325,
+   "lb": 0.34644475863660046,
+   "n": 1629,
+   "n_datasets": 1,
+   "n_donors": 20,
+   "n_donors_pos": 19,
+   "n_neg_ctx_flagged": 0,
+   "nnz": 602
+  },
+  {
+   "below": {
+    "adult_rule_cell": true,
+    "nonhematopoietic_threshold": false,
+    "primary": true,
+    "replicated_threshold": false,
+    "two_donor_threshold": false,
+    "without_threshold_donor": false,
+    "without_threshold_study": false
+   },
+   "cell_type_ontology_term_id": "CL:0000646",
+   "ctx": "basal cell | skin of body",
+   "datasets": [
+    {
+     "assay": "10x 3' v1",
+     "collection": "Multi-scale spatial mapping of cell populations across anatomical sites in healthy human skin and basal cell carcinoma",
+     "dataset_id": "e7c5ba7e-4be0-4696-af50-a07d0dc7aac5",
+     "in_main_pool": false,
+     "n": 513,
+     "n_donors": 15,
+     "nnz": 71
+    }
+   ],
+   "frac": 0.13840155945419103,
+   "lb": 0.11119716943509401,
+   "n": 513,
+   "n_datasets": 1,
+   "n_donors": 15,
+   "n_donors_pos": 10,
+   "n_neg_ctx_flagged": 1,
+   "nnz": 71
+  },
+  {
+   "below": {
+    "adult_rule_cell": true,
+    "nonhematopoietic_threshold": false,
+    "primary": true,
+    "replicated_threshold": false,
+    "two_donor_threshold": true,
+    "without_threshold_donor": true,
+    "without_threshold_study": false
+   },
+   "cell_type_ontology_term_id": "CL:0002187",
+   "ctx": "basal cell of epidermis | skin of body",
+   "datasets": [
+    {
+     "assay": "10x 3' v2",
+     "collection": "Single-nucleus cross-tissue molecular reference maps to decipher disease gene function",
+     "dataset_id": "4ed927e9-c099-49af-b8ce-a2652d069333",
+     "in_main_pool": true,
+     "n": 1815,
+     "n_donors": 3,
+     "nnz": 1
+    },
+    {
+     "assay": "10x 3' v1",
+     "collection": "Multi-scale spatial mapping of cell populations across anatomical sites in healthy human skin and basal cell carcinoma",
+     "dataset_id": "e7c5ba7e-4be0-4696-af50-a07d0dc7aac5",
+     "in_main_pool": false,
+     "n": 521,
+     "n_donors": 20,
+     "nnz": 109
+    }
+   ],
+   "frac": 0.04708904109589041,
+   "lb": 0.0392174272079589,
+   "n": 2336,
+   "n_datasets": 2,
+   "n_donors": 23,
+   "n_donors_pos": 17,
+   "n_neg_ctx_flagged": 9,
+   "nnz": 110
+  },
+  {
+   "below": {
+    "adult_rule_cell": true,
+    "nonhematopoietic_threshold": true,
+    "primary": true,
+    "replicated_threshold": true,
+    "two_donor_threshold": true,
+    "without_threshold_donor": true,
+    "without_threshold_study": true
+   },
+   "cell_type_ontology_term_id": "CL:0000646",
+   "ctx": "basal cell | tongue",
+   "datasets": [
+    {
+     "assay": "10x 3' v3",
+     "collection": "Tabula Sapiens",
+     "dataset_id": "53d208b0-2cfd-4366-9866-c3c6114081bc",
+     "in_main_pool": true,
+     "n": 16263,
+     "n_donors": 5,
+     "nnz": 298
+    }
+   ],
+   "frac": 0.018323802496464366,
+   "lb": 0.01637336568849425,
+   "n": 16263,
+   "n_datasets": 1,
+   "n_donors": 5,
+   "n_donors_pos": 5,
+   "n_neg_ctx_flagged": 20,
+   "nnz": 298
+  },
+  {
+   "below": {
+    "adult_rule_cell": true,
+    "nonhematopoietic_threshold": true,
+    "primary": true,
+    "replicated_threshold": true,
+    "two_donor_threshold": true,
+    "without_threshold_donor": true,
+    "without_threshold_study": true
+   },
+   "cell_type_ontology_term_id": "CL:0000646",
+   "ctx": "basal cell | mucosa",
+   "datasets": [
+    {
+     "assay": "10x 3' v2",
+     "collection": "Single-nucleus cross-tissue molecular reference maps to decipher disease gene function",
+     "dataset_id": "4ed927e9-c099-49af-b8ce-a2652d069333",
+     "in_main_pool": true,
+     "n": 2399,
+     "n_donors": 3,
+     "nnz": 5
+    }
+   ],
+   "frac": 0.0020842017507294707,
+   "lb": 0.0008905647855303135,
+   "n": 2399,
+   "n_datasets": 1,
+   "n_donors": 3,
+   "n_donors_pos": 2,
+   "n_neg_ctx_flagged": 125,
+   "nnz": 5
+  },
+  {
+   "below": {
+    "adult_rule_cell": true,
+    "nonhematopoietic_threshold": true,
+    "primary": true,
+    "replicated_threshold": true,
+    "two_donor_threshold": true,
+    "without_threshold_donor": true,
+    "without_threshold_study": true
+   },
+   "cell_type_ontology_term_id": "CL:0000312",
+   "ctx": "keratinocyte | skin of body",
+   "datasets": [
+    {
+     "assay": "10x 3' v2",
+     "collection": "Single-cell transcriptomes of the human skin reveal age-related loss of fibroblast priming",
+     "dataset_id": "124744b8-4681-474a-9894-683896122708",
+     "in_main_pool": true,
+     "n": 1399,
+     "n_donors": 5,
+     "nnz": 0
+    },
+    {
+     "assay": "10x 3' v2",
+     "collection": "Single-nucleus cross-tissue molecular reference maps to decipher disease gene function",
+     "dataset_id": "4ed927e9-c099-49af-b8ce-a2652d069333",
+     "in_main_pool": true,
+     "n": 261,
+     "n_donors": 1,
+     "nnz": 0
+    },
+    {
+     "assay": "10x 3' v2",
+     "collection": "Differential cell composition and split epidermal differentiation in human palm, sole, and hip skin",
+     "dataset_id": "de94c504-4b58-4f42-b68d-74a8e4892f0e",
+     "in_main_pool": true,
+     "n": 10126,
+     "n_donors": 4,
+     "nnz": 1
+    },
+    {
+     "assay": "10x 3' v2",
+     "collection": "Developmental cell programs are co-opted in inflammatory skin disease",
+     "dataset_id": "f0f0d7c4-3bec-428e-9539-c99d36548d96",
+     "in_main_pool": false,
+     "n": 53844,
+     "n_donors": 5,
+     "nnz": 11
+    }
+   ],
+   "frac": 0.00018284321194575652,
+   "lb": 0.00010460087203985708,
+   "n": 65630,
+   "n_datasets": 4,
+   "n_donors": 10,
+   "n_donors_pos": 4,
+   "n_neg_ctx_flagged": 288,
+   "nnz": 12
+  },
+  {
+   "below": {
+    "adult_rule_cell": true,
+    "nonhematopoietic_threshold": true,
+    "primary": true,
+    "replicated_threshold": true,
+    "two_donor_threshold": true,
+    "without_threshold_donor": true,
+    "without_threshold_study": true
+   },
+   "cell_type_ontology_term_id": "CL:0000312",
+   "ctx": "keratinocyte | mucosa",
+   "datasets": [
+    {
+     "assay": "10x 3' v2",
+     "collection": "An Integrated Single Cell Atlas of Human Periodontitis",
+     "dataset_id": "9fcb0b73-c734-40a5-be9c-ace7eea401c9",
+     "in_main_pool": true,
+     "n": 6430,
+     "n_donors": 19,
+     "nnz": 0
+    }
+   ],
+   "frac": 0.0,
+   "lb": 0.0,
+   "n": 6430,
+   "n_datasets": 1,
+   "n_donors": 19,
+   "n_donors_pos": 0,
+   "n_neg_ctx_flagged": 3071,
+   "nnz": 0
+  }
+ ],
+ "threshold_max": 0.14264669847959616,
+ "threshold_min": 0.023470597469980623,
+ "threshold_min_key": "without_threshold_study",
+ "thresholds": {
+  "adult_rule_cell": 0.14264669847959616,
+  "nonhematopoietic_threshold": 0.03919837179554644,
+  "primary": 0.14264669847959616,
+  "replicated_threshold": 0.03245917476012289,
+  "two_donor_threshold": 0.0847501530775231,
+  "without_threshold_donor": 0.04566126380572055,
+  "without_threshold_study": 0.023470597469980623
+ },
+ "tongue_collections": [
+  "Tabula Sapiens"
+ ],
+ "tongue_datasets": [
+  "53d208b0-2cfd-4366-9866-c3c6114081bc"
+ ],
+ "tongue_donors": 5,
+ "tongue_epithelial_best": {
+  "above_all": false,
+  "below": {
+   "adult_rule_cell": true,
+   "nonhematopoietic_threshold": true,
+   "primary": true,
+   "replicated_threshold": true,
+   "two_donor_threshold": true,
+   "without_threshold_donor": true,
+   "without_threshold_study": true
+  },
+  "below_all": true,
+  "cell_type_ontology_term_id": "CL:0000240",
+  "ctx": "stratified squamous epithelial cell | tongue",
+  "datasets": [
+   {
+    "assay": "10x 3' v3",
+    "collection": "Tabula Sapiens",
+    "dataset_id": "53d208b0-2cfd-4366-9866-c3c6114081bc",
+    "in_main_pool": true,
+    "n": 12323,
+    "n_donors": 5,
+    "nnz": 264
+   }
+  ],
+  "frac": 0.021423354702588656,
+  "lb": 0.019012133176907246,
+  "n": 12323,
+  "n_datasets": 1,
+  "n_donors": 5,
+  "n_donors_pos": 4,
+  "n_neg_ctx_flagged": 18,
+  "nnz": 264,
+  "ratio_min_threshold_to_lb": 1.2345062624792031
+ },
+ "tongue_epithelial_contexts": [
+  {
+   "below": {
+    "adult_rule_cell": true,
+    "nonhematopoietic_threshold": true,
+    "primary": true,
+    "replicated_threshold": true,
+    "two_donor_threshold": true,
+    "without_threshold_donor": true,
+    "without_threshold_study": true
+   },
+   "cell_type_ontology_term_id": "CL:0000240",
+   "ctx": "stratified squamous epithelial cell | tongue",
+   "datasets": [
+    {
+     "assay": "10x 3' v3",
+     "collection": "Tabula Sapiens",
+     "dataset_id": "53d208b0-2cfd-4366-9866-c3c6114081bc",
+     "in_main_pool": true,
+     "n": 12323,
+     "n_donors": 5,
+     "nnz": 264
+    }
+   ],
+   "frac": 0.021423354702588656,
+   "lb": 0.019012133176907246,
+   "n": 12323,
+   "n_datasets": 1,
+   "n_donors": 5,
+   "n_donors_pos": 4,
+   "n_neg_ctx_flagged": 18,
+   "nnz": 264
+  },
+  {
+   "below": {
+    "adult_rule_cell": true,
+    "nonhematopoietic_threshold": true,
+    "primary": true,
+    "replicated_threshold": true,
+    "two_donor_threshold": true,
+    "without_threshold_donor": true,
+    "without_threshold_study": true
+   },
+   "cell_type_ontology_term_id": "CL:0000185",
+   "ctx": "myoepithelial cell | tongue",
+   "datasets": [
+    {
+     "assay": "10x 3' v3",
+     "collection": "Tabula Sapiens",
+     "dataset_id": "53d208b0-2cfd-4366-9866-c3c6114081bc",
+     "in_main_pool": true,
+     "n": 270,
+     "n_donors": 3,
+     "nnz": 3
+    }
+   ],
+   "frac": 0.011111111111111112,
+   "lb": 0.003785840063429387,
+   "n": 270,
+   "n_datasets": 1,
+   "n_donors": 3,
+   "n_donors_pos": 1,
+   "n_neg_ctx_flagged": 61,
+   "nnz": 3
+  }
+ ],
+ "tongue_keratinocyte_label_present": false
+}

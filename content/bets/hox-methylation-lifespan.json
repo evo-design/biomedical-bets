@@ -1,0 +1,181 @@
+{
+ "slug": "hox-methylation-lifespan",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Aging",
+ "modality": "Data quality",
+ "topics": [
+  "DNA methylation",
+  "Comparative biology",
+  "Lifespan"
+ ],
+ "title": "HOXL methylation's link to mammalian lifespan may not survive phylogenetic models with body mass or tissue mix",
+ "short": "HOX methylation and lifespan",
+ "card": "Methylation near HOX-like genes, a leading clue that developmental genes help set mammalian lifespan, may lose its lifespan link under phylogenetic models with body mass. Unequal tissue sampling may also inflate it.",
+ "significance": "The link between methylation near HOX-like developmental genes and mammalian lifespan may disappear once body size and shared ancestry are modeled together, or once each species' sampled tissues are modeled. Across 322 mammals, these genes were enriched among lifespan-associated sites under ordinary regression (odds ratio 3.47) but not under phylogenetic regression with body mass (0.95) or tissue-mix covariates (1.23), and long-lived species were sampled more often from blood (ρ = 0.59). This matters because the HOX link is a leading clue that developmental genes help set lifespan. Comparative aging studies also often average whatever tissues each species offers, so the same problem could create other cross-species signals. Phylogenetic regression without body mass kept the enrichment (3.00). A tissue-matched species panel would be the most direct test.",
+ "summary": "Across mammals, CpG sites (cytosines followed by guanines, where most DNA methylation occurs) whose methylation rises with maximum lifespan are enriched near HOX-like (HOXL) homeobox genes. We propose that this enrichment may not survive phylogenetic regression that adjusts for body mass, or covariates for the mix of tissues sampled from each species. In public species means pooled across tissues, the enrichment is strong in ordinary regression but largely disappears under either model. The Mammalian Methylation Consortium profiled conserved CpGs in hundreds of mammals on one array [1]. It reported that CpGs more highly methylated in long-lived species lie near HOXL genes more often than expected, and that those less methylated lie near Polycomb binding sites [2]. These findings tie developmental gene regulation to lifespan. From the public data (GEO GSE223748), we formed species means from 14,437 arrays of 322 eutherian species, counting each sampled tissue once. We regressed each of 37,554 CpGs on log maximum lifespan and log adult weight and counted CpGs near the 52 genes of the HGNC HOXL group [3] among the 500 whose methylation rose most with lifespan. Ordinary least squares placed 24 HOXL CpGs in that top set, where 7.4 are expected (odds ratio 3.47, P = 5.9 × 10⁻⁷; Fig. 1A), in line with the published enrichment.\n\nClosely related species share both lifespans and methylation, so ordinary regression treats relatives as if they were independent replicates [4]. Phylogenetic generalized least squares models the expected similarity of relatives on a dated mammal tree [5], here with Pagel's λ, a measure of how strongly relatives resemble each other, fitted for each CpG [6][7]. It left 7 HOXL CpGs in the top 500 (odds ratio 0.95), and two variants with a fixed λ gave 0.81 and 1.23. With 100 traits simulated on the same tree in place of lifespan, ordinary regression called 38% of CpGs associated at P < 0.05, compared with 5.6% for phylogenetic regression (Fig. 1C, D). The tissue mix is a second confounder. Just over half of the species (168 of 322) are represented by a single tissue. Species sampled only from blood had a median maximum lifespan of 25.9 years, compared with 6.3 years for species sampled from one other tissue, and the share of blood among a species' tissues correlated with log lifespan at ρ = 0.59 (Fig. 1B). Adding the shares of the 8 most sampled tissues to ordinary regression reduced the enrichment to 1.23.\n\nThe enrichment does not disappear in every analysis. Phylogenetic regression on lifespan alone, without body mass, kept 21 HOXL CpGs in the top 500 (odds ratio 3.00, P = 2.2 × 10⁻⁵). The ordinary-regression enrichment was higher than that of 98 of 100 simulated traits. In the arrays used by the consortium to build its co-methylation network, phylogenetic regression with body mass and tissue shares gave 3.79 (Fig. 1E). Skin showed a weaker enrichment that vanished when bats, or shrews and moles, were left out and grew when primates or rodents were left out. Blood and liver showed none in either main model with body mass. The data therefore cannot separate HOXL methylation tied to lifespan beyond body size from methylation tied to the lineages and sizes of long-lived species. They also show that species means averaged over unequal tissue mixes can create lifespan associations. The original study reported that phylogenetic models gave qualitatively similar conclusions [2]. Rerunning its gene-level enrichment with phylogenetic regression, body mass, and tissue covariates in a tissue-matched species panel would be the most direct test.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-panel figure: HOXL odds ratios under six pan-tissue regression models with and without body mass; maximum lifespan of species grouped by the share of blood among their sampled tissues; histograms of HOXL odds ratios from traits simulated on the mammal tree under ordinary and phylogenetic regression; the fraction of CpGs called associated with simulated traits in four data sets; and HOXL odds ratios in single tissues and subsets.",
+   "caption": "The HOXL enrichment among lifespan-associated CpGs depends on phylogeny, body mass, and tissue mix. (A) Odds ratio of HOXL CpGs among the 500 CpGs whose methylation rises most with log maximum lifespan, in tissue-balanced species means of 322 eutherian species, for each model with log adult weight (filled) and without it (open); Brownian, λ = 1; trait λ, one λ fitted to log lifespan with the model's other predictors as covariates and used for all CpGs; blue, the value tested against simulated traits in C. Dashed line, no enrichment. (B) Maximum lifespan of species with no blood, some blood, or only blood among their sampled tissues; bars, medians; ρ, Spearman correlation of blood share with log lifespan across all species. (C) HOXL odds ratios from 100 traits simulated on the mammal tree in place of log lifespan, under ordinary (top) and phylogenetic (bottom) regression with log weight; vertical lines, observed values; titles, fraction of simulated traits at or above the observed value. (D) Mean fraction of CpGs at P < 0.05 for the simulated traits; dashed line, the nominal 5%. (E) HOXL odds ratios with log weight in single tissues and subsets, with species counts; skin sets leave out, in turn, each order with at least 5 species and were fitted with phylogenetic regression only. The network training subset is the set of arrays the consortium used to build its co-methylation network."
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "With body mass in the model, phylogenetic regression removes the HOXL enrichment that ordinary regression finds across 322 species.",
+   "body": "In tissue-balanced species means from 322 eutherian species, ordinary least squares on log maximum lifespan and log adult weight placed 24 of the 555 HOXL CpGs among the 500 CpGs whose methylation rose most with lifespan (7.4 expected; odds ratio 3.47, P = 5.9 × 10⁻⁷) and called 4,601 CpGs significant after Bonferroni correction. Phylogenetic generalized least squares with Pagel's λ fitted per CpG kept 7 (odds ratio 0.95, P = 1.0), Brownian-motion regression 9 (1.23, P = 0.46), and a single λ, fitted to log lifespan with log weight as a covariate, 6 (0.81). Fitted λ was high for most CpGs (median 0.70 for HOXL CpGs and 0.85 for the rest), so relatives were far from independent (Fig. 1A).",
+   "limitations": "The top-500 odds ratio rests on a few dozen CpGs and shifts several-fold between specifications, and it is analogous to, but not the same as, the published gene-level enrichment tests. Adjusting lifespan for body mass is a modeling choice, and without it the phylogenetic enrichment returns. Fisher's test treats CpGs as independent, but HOXL CpGs cluster near 52 genes and neighboring CpGs co-vary, so its P values overstate significance. The traits simulated on the tree give the better-calibrated comparison.",
+   "data": "GEO GSE223748 normalized beta values and sample metadata (maximum lifespan, adult weight, and tissue); maximum clade credibility tree of Upham et al. 2019; array annotation to the nearest human gene; HGNC gene groups",
+   "method": "Arrays without an experimental intervention, from species with lifespan, weight, and a tree tip, were averaged within each tissue and then across tissues. Each CpG was regressed on log lifespan and log weight; generalized least squares used the covariance of the sampled species on the tree, rooted at their most recent common ancestor, with λ chosen by maximum likelihood on a grid. Enrichment is Fisher's exact test of HOXL CpGs, those whose nearest gene is in the HGNC HOXL subclass group, among the 500 CpGs with the largest positive lifespan t statistics."
+  },
+  {
+   "heading": "Long-lived species were sampled mostly from blood, and tissue-share covariates remove the enrichment even in ordinary regression.",
+   "body": "Species had a median of 1 sampled tissue (maximum 35), and 168 of 322 had only one. The 51 species sampled only from blood had a median maximum lifespan of 25.9 years, compared with 6.3 years for the 117 species sampled from one other tissue. Across all species, the share of blood among a species' tissues correlated with log lifespan at ρ = 0.59 (112 species with blood), the share of skin at 0.30, and the shares of liver and lung at −0.35 and −0.32 (Fig. 1B). With the shares of the 8 most sampled tissues as covariates, ordinary regression kept 9 HOXL CpGs in the top 500 (odds ratio 1.23, P = 0.46), and Bonferroni-significant CpGs fell from 4,601 to 2,016. Weighting every array of a species equally, instead of every tissue, gave 2.39 (P = 0.002), and 1.09 with tissue shares.",
+   "limitations": "Tissue shares are coarse and overlap with taxonomy, because whole orders were sampled from the same tissues, so the covariates may also absorb real lifespan signal. How much of each HOXL CpG's species difference comes from tissue composition was not estimated separately.",
+   "data": "GEO GSE223748 sample metadata (tissue of origin) and normalized beta values",
+   "method": "For each species, the share of each tissue among the tissues sampled; Spearman correlation of each share with log lifespan, as a description only, since related species are not independent; the shares of the 8 tissues sampled in the most species added as covariates to the regression on log lifespan and log weight."
+  },
+  {
+   "heading": "Traits simulated on the mammal tree show that ordinary regression flags many CpGs from ancestry alone.",
+   "body": "With log lifespan replaced by 100 traits simulated on the tree (λ = 0.95, the value fitted to log lifespan) and log weight kept, ordinary regression called on average 38% of CpGs associated at P < 0.05, compared with 5.6% for phylogenetic regression. Single tissues gave 26% to 32%, compared with 5.3% to 6.1% (Fig. 1D). Under ordinary regression, the HOXL odds ratios of the simulated traits had a median of 0.53 and a 95th percentile of 2.70. Under phylogenetic regression, 49 of 100 simulated traits matched or exceeded the observed odds ratio of 0.95 (Fig. 1C).",
+   "limitations": "The observed ordinary-regression odds ratio of 3.47 was higher than in 98 of 100 simulated traits, so ancestry noise alone does not explain it. The simulation shows that ordinary regression is poorly calibrated in these data and leaves open whether its HOXL signal reflects lifespan or the lineages of long-lived species. The 100 simulations give only coarse tail estimates.",
+   "data": "GEO GSE223748 species means and the Upham et al. 2019 tree",
+   "method": "Traits were drawn from a multivariate normal distribution with the tree's covariance transformed by the λ fitted to log lifespan. Each replaced log lifespan in both models, with log weight kept, and the fraction of CpGs at P < 0.05 and the top-500 HOXL odds ratio were recomputed."
+  },
+  {
+   "heading": "Within single tissues, the enrichment is absent in blood and liver and depends on a few orders in skin.",
+   "body": "In blood (112 species), ordinary and phylogenetic regression with body mass gave HOXL odds ratios of 0.40 and 0.81, and in liver (151 species) 0.81 and 0.53. Skin (125 species) gave 2.24 (P = 0.0041) and 1.80 (13 CpGs, P = 0.057), a value reached by 16 of 100 simulated traits. The phylogenetic value fell to 0.81 when bats (98 species remaining) were left out, to 0.95 without shrews, moles, and their relatives (120), and to 0.53 in adult samples (84 species; Fig. 1E). Leaving out carnivores or even-toed ungulates and whales gave 1.51 each, and leaving out primates or rodents raised it to 4.11 and 4.44.",
+   "limitations": "Single tissues cover fewer species and narrower lifespan ranges. Blood under Brownian-motion regression gave 2.39 (P = 0.002), one of several specifications with some enrichment.",
+   "data": "GEO GSE223748 arrays from blood, skin, and liver",
+   "method": "Species means within one tissue, with the same regressions and enrichment test. For skin, each order with at least 5 species was left out in turn. Adult samples are those at or above the age at sexual maturity given in the metadata."
+  }
+ ],
+ "against": [
+  {
+   "heading": "Phylogenetic regression on lifespan alone keeps a strong HOXL enrichment, so the loss depends on adjusting for body mass",
+   "body": "Without log weight, phylogenetic regression with fitted λ placed 21 HOXL CpGs in the top 500 (odds ratio 3.00, P = 2.2 × 10⁻⁵), species means weighting every array equally gave 2.84, and skin gave 5.12 (34 CpGs, P = 2.3 × 10⁻¹³). Lifespan and body size are tightly linked across mammals, and part of what makes a species long-lived may act through size. Adjusting for mass asks about lifespan beyond what size predicts, a narrower question than the published analyses, which reported enrichment for lifespan both with and without weight adjustment [2]."
+  },
+  {
+   "heading": "In the arrays used to build the consortium's co-methylation network, phylogenetic regression with tissue shares shows a strong enrichment",
+   "body": "Restricted to the 10,386 arrays from 160 species that the consortium marked as the training set of its co-methylation network, phylogenetic regression with body mass and tissue shares placed 26 HOXL CpGs in the top 500 (odds ratio 3.79, P = 4.2 × 10⁻⁸), and the single-λ model with tissue shares gave 3.15. In the same subset, ordinary regression with body mass gave 0.13, and phylogenetic regression without tissue shares 1.23 (Fig. 1E). Reasonable subsets thus give opposite answers, and the full-data result is one specification among several."
+  },
+  {
+   "heading": "The ordinary-regression enrichment exceeds nearly all traits simulated on the tree, so it is more than ancestry noise",
+   "body": "The observed odds ratio of 3.47 was higher than in 98 of 100 traits simulated on the tree, whose 95th percentile was 2.70 (Fig. 1C). Something about HOXL CpGs tracks lifespan across mammals in a way that random tree-structured traits do not. Phylogenetic regression with body mass may remove that signal because lifespan, body size, and lineage are intertwined in ways these data cannot resolve. Its loss under one model is therefore weaker evidence than a clear absence would be."
+  },
+  {
+   "heading": "The original study reported that phylogenetic models gave qualitatively similar conclusions and handled tissue with a stratified meta-analysis",
+   "body": "Haghani et al. wrote that phylogenetic regression models led to qualitatively similar conclusions (their tables S13 and S14), reported that CpGs near HOXA4 remained significant after phylogenetic adjustment (P = 4.8 × 10⁻³), and combined results across strata of order and tissue to find CpGs unconfounded by tissue type or order [2]. Their HOXL result came from a gene-set enrichment test of the genes near the 500 CpGs most positively related to lifespan, so the nearest-gene odds ratio used here is analogous to that test but does not reproduce it. Their phylogenetic tables were not compared with these results."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Rerun the published gene-level tests with phylogeny, mass, and tissue",
+    "plan": "Apply phylogenetic regression, with and without body mass and with tissue-share covariates, inside the published enrichment pipeline at its original thresholds, and report the HOXL and Polycomb results for each specification.",
+    "outcomes": "Enrichment that persists in every specification would show that the top-500 test here is too coarse. Enrichment that persists only without body mass would tie HOXL methylation to the size-related part of lifespan, and loss across specifications would mark the published result as fragile."
+   },
+   {
+    "title": "Profile one tissue across a balanced species panel",
+    "plan": "Profile one tissue, such as skin or blood, in species chosen so that lifespan varies within orders and apart from body size, including long-lived small mammals such as bats and mole-rats, and analyze with phylogenetic regression with and without body mass.",
+    "outcomes": "HOXL enrichment among lifespan-associated CpGs in such a panel would support a lifespan link independent of tissue mix. Enrichment that follows body size and fades within orders would tie it to size and lineage, and no enrichment would suggest that tissue mix created much of the pan-tissue signal."
+   },
+   {
+    "title": "Test within lineages where lifespan and size come apart",
+    "plan": "Within bats, primates, and rodents, which vary widely in lifespan at similar body sizes, regress the methylation of HOXL CpGs on lifespan in matched tissues.",
+    "outcomes": "Consistent associations within lineages would argue for a lifespan link that phylogeny does not explain. Associations in one lineage only would point to clade-specific biology, and none would leave the between-lineage pattern as the only support."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Why adjust lifespan for body mass at all?",
+   "a": "Across mammals, larger species tend to live longer, so raw lifespan partly measures size. Adjusting for mass asks which species live longer than their size predicts, a common target in comparative studies of aging. The published study reported results with and without that adjustment [2]. Both questions are reasonable, and here the HOXL enrichment survives phylogenetic regression only for the unadjusted one."
+  },
+  {
+   "q": "Do the same concerns apply to methylation-based predictors of species lifespan?",
+   "a": "Partly. Li et al. built predictors of maximum lifespan from the same array data and found that blood samples consistently give higher predictions, and they described a strategy for building predictors that limits confounding by tissue type [8]. The tissue-share confounding shown here is the species-level counterpart of that effect. When long-lived species are sampled mostly from blood, any blood-specific methylation pattern can look like a lifespan signal."
+  }
+ ],
+ "prior_art": "Haghani et al. reported the HOXL enrichment among CpGs whose methylation rises with lifespan, stated that phylogenetic regression gave qualitatively similar conclusions, reported that CpGs near HOXA4 remained significant after phylogenetic adjustment, and used a meta-analysis across order and tissue strata to limit confounding [2]. Li et al. reported that blood samples consistently give higher methylation-based predictions of species lifespan and described a strategy for building predictors that limits confounding by tissue type [8]. Phylogenetic regression and tissue covariates are standard tools [4][7]. We show that in the public species means the HOXL enrichment disappears under phylogenetic regression with body mass or with tissue-share covariates, that long-lived species are disproportionately represented by blood, and that the enrichment returns in the network training subset when tissue shares are added to phylogenetic regression.",
+ "data": [
+  {
+   "name": "Mammalian Methylation Consortium data (GEO GSE223748)",
+   "detail": "Sample metadata of 15,043 arrays, including tissue, maximum lifespan, adult weight, intervention, and the network training flag, and their normalized beta values.",
+   "links": [
+    {
+     "label": "GSE223748",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223748"
+    }
+   ]
+  },
+  {
+   "name": "Mammal phylogeny of Upham et al. 2019",
+   "detail": "Maximum clade credibility tree of 5,911 species (node-dated, exponential prior) and its taxonomy table.",
+   "links": [
+    {
+     "label": "MamPhy_v1",
+     "url": "https://github.com/n8upham/MamPhy_v1"
+    }
+   ]
+  },
+  {
+   "name": "Array annotation and HGNC gene groups",
+   "detail": "Nearest human gene (hg38) of each CpG on the mammalian methylation array, from the consortium's repository, and the HGNC complete set for the HOXL subclass homeobox group.",
+   "links": [
+    {
+     "label": "Array annotation",
+     "url": "https://github.com/shorvath/MammalianMethylationConsortium"
+    },
+    {
+     "label": "HGNC",
+     "url": "https://www.genenames.org/download/"
+    }
+   ]
+  }
+ ],
+ "sketch": "sketches/hox-methylation-lifespan.svg",
+ "references": [
+  {
+   "n": 1,
+   "text": "Arneson et al. 2022, Nature Communications. “A mammalian methylation array for profiling methylation levels at conserved sequences.”",
+   "url": "https://doi.org/10.1038/s41467-022-28355-z"
+  },
+  {
+   "n": 2,
+   "text": "Haghani et al. 2023, Science. “DNA methylation networks underlying mammalian traits.”",
+   "url": "https://doi.org/10.1126/science.abq5693"
+  },
+  {
+   "n": 3,
+   "text": "Seal et al. 2023, Nucleic Acids Research. “Genenames.org: the HGNC resources in 2023.”",
+   "url": "https://doi.org/10.1093/nar/gkac888"
+  },
+  {
+   "n": 4,
+   "text": "Felsenstein 1985, The American Naturalist. “Phylogenies and the comparative method.”",
+   "url": "https://doi.org/10.1086/284325"
+  },
+  {
+   "n": 5,
+   "text": "Upham et al. 2019, PLOS Biology. “Inferring the mammal tree: species-level sets of phylogenies for questions in ecology, evolution, and conservation.”",
+   "url": "https://doi.org/10.1371/journal.pbio.3000494"
+  },
+  {
+   "n": 6,
+   "text": "Pagel 1999, Nature. “Inferring the historical patterns of biological evolution.”",
+   "url": "https://doi.org/10.1038/44766"
+  },
+  {
+   "n": 7,
+   "text": "Freckleton et al. 2002, The American Naturalist. “Phylogenetic analysis and comparative data: a test and review of evidence.”",
+   "url": "https://doi.org/10.1086/343873"
+  },
+  {
+   "n": 8,
+   "text": "Li et al. 2024, Science Advances. “Epigenetic predictors of species maximum life span and other life-history traits in mammals.”",
+   "url": "https://doi.org/10.1126/sciadv.adm7273"
+  }
+ ]
+}

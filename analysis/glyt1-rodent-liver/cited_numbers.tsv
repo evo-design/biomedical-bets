@@ -1,0 +1,21 @@
+number	field	source	note
+6813	evidence[0].data	identifier	ArrayExpress E-MTAB-6813
+6782	evidence[0].data	identifier	ArrayExpress E-MTAB-6782
+6798	evidence[0].data	identifier	ArrayExpress E-MTAB-6798
+6811	evidence[0].data	identifier	ArrayExpress E-MTAB-6811
+6833	evidence[0].data	identifier	ArrayExpress E-MTAB-6833
+75	evidence[0].data; data	identifier	Ensembl release 75
+116	evidence[2].data; data	identifier	Ensembl release 116
+42	evidence[0].method	parameter	adult rat stage P42
+112	evidence[0].method	parameter	adult rat stage P112
+104	evidence[1].body; evidence[1].method; data	parameter	rat BodyMap oldest age group (104 weeks)
+0.026	against[3].body	[19] Huang et al. 2025 (PaxDb database paper, v6.0); value read from PaxDb release v6.1, file 9606-LIVER-integrated.txt (pax-db.org/downloads/latest, December 2026)	SLC6A9 (9606.ENSP00000353791) abundance in the integrated human liver set, parts per million
+6.1	against[3].body	identifier	PaxDb release from which the 0.026 ppm value was read
+1	evidence[0].method; evidence[2].method; evidence[3].method	parameter	1 RPKM expression floor for the rescaling genes (01_bulk.py); minimum of 1 million gene counts per Tabula Muris Senis library (common.py TMS_MIN_COUNTS); at least one count per cell
+3	figures[0].caption; evidence[3].body; evidence[3].method	parameter	minimum Tabula Muris Senis age, 3 months (common.py read_tms_tpm min_age_months; 02_singlecell.py MIN_AGE_MONTHS)
+6	figures[0].caption; evidence[1]	parameter	minimum rat BodyMap age, 6 weeks (common.py read_ratbodymap min_age_weeks); also a rat BodyMap age group
+30	figures[0].caption; evidence[3].limitations	parameter	minimum cells per cell type for comparison (03_numbers.py, 04_fig1.py)
+20	evidence[3].limitations	parameter	minimum hepatocytes per mouse for the per-mouse share (03_numbers.py)
+0.05	figures[0].caption	parameter	floor at which values are drawn on the log axis of Fig. 1A (04_fig1.py)
+10	figures[0].caption	parameter	tenfold reference line in Fig. 1B (04_fig1.py)
+16.0	evidence[2].data; data	identifier	Bgee release 16.0

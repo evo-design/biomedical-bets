@@ -1,0 +1,226 @@
+{
+  "slug": "csf-coupling-genetics",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Neurology",
+  "modality": "Drug delivery",
+  "topics": [
+    "Blood-brain barrier",
+    "Protein quantitative trait loci",
+    "Cerebrospinal fluid proteomics"
+  ],
+  "title": "Blood-CSF protein correlation on SomaScan may track shared genetic variants and say little about brain entry",
+  "short": "Genetics of blood-CSF coupling",
+  "card": "How closely a protein's blood and spinal-fluid levels correlate on SomaScan may reflect shared genetic variants more than brain entry. Such correlations may mislead the search for drug carriers into the brain.",
+  "significance": "How closely a protein's level in blood tracks its level in the fluid around the brain may reflect its genetics more than its passage into the brain. The largest study of paired samples read tight correlations as a possible sign of transport and used them to propose drug carriers. Yet across 500 measurements on one widely used assay, the more strongly an inherited variant moves a protein's reading in both fluids, the higher the correlation. The two best-correlated proteins traced in mice stay outside the brain, and their variants appear to change how the assay recognizes them while the amount barely changes. Until its genetic part is removed and the rest checked against measured entry, correlation should not guide the choice of drug carriers or brain-entry markers.",
+  "summary": "We propose that the correlation between a protein's level in blood plasma and in cerebrospinal fluid (CSF), read as a possible sign of transport into the brain, may mark brain entry poorly. We also propose that, on the SomaScan platform, much of the correlation comes from genetic variants that shift the protein's measured level in both fluids. Farinas and colleagues measured 2,304 proteins with the SomaScan aptamer platform in paired plasma and CSF from 2,171 people in three cohorts [1]. They suggested that strong correlations could arise because CSF levels of blood-derived proteins “result from their active transport across brain barriers at levels proportional to the plasma concentration,” and proposed protein domains enriched among correlated proteins as candidates for new brain shuttles [1]. A mouse study that labeled the plasma proteome and traced it into the brain found that the barrier samples 191 plasma proteins and lets 92 into brain tissue [2]. These classes allow a direct comparison with human correlations. Western and colleagues reported that proteins with a protein quantitative trait locus (pQTL) in both fluids have higher plasma-CSF correlations on average [3].\n\nWe joined the correlations of Farinas and colleagues with the lead cis-pQTL of each assay in CSF and in plasma from a CSF pQTL study [4]. For 500 assays with the same variant measured in both fluids, the strength of the shared variant tracked the plasma-CSF correlation continuously, with Spearman ρ of 0.61, 0.58, and 0.57 in the three cohorts (Fig. 1B, C). A variant that explains part of the signal in each fluid creates a correlation between the fluids even with no exchange between them. This correlation equals the product of the variant's correlations with each fluid (Fig. 1A). In an exploratory decomposition, that product accounted for 38 to 40% of the summed correlation over the 500 assays. Its share grew with the strength of coupling (Fig. 1D), to a median of 64 to 67% in the 31 or 32 assays with r above 0.7. These strongly coupled assays still kept a median implied correlation of 0.67 to 0.69 within a genotype, so genetics inflates the strongest couplings but does not fully explain them.\n\nOf the 340 proteins that could be matched between the mouse classes and the human data, the two with the highest plasma-CSF correlation in every cohort were vitronectin (VTN) and collagen VI α1 (COL6A1), with r of 0.884 to 0.933. Both are among the 99 that the mouse study found held at the barrier without entering the brain [2] (Fig. 2A). In an exploratory comparison across these 340 proteins, correlation separated 41 brain-permeable from 36 barrier-retained proteins only weakly (AUC 0.61, 95% CI 0.48 to 0.73). It did no better after removing the genetic term, and it did worse than the mouse plasma level of each protein (Fig. 2B). For VTN and COL6A1, one shared missense variant accounts for 70 to 88% of the correlation. SomaScan finds effects of more than one standard deviation per allele for these variants, but plasma mass spectrometry, which counts the protein's own peptides, finds no protein-level effect of either and only a small opposite effect on vitronectin peptides [5] (Fig. 2C, D). If this is right, plasma-CSF correlation alone may not suffice to nominate brain shuttles or markers of brain entry. The most direct test is to compare correlation within genotype, on a second platform, with tracer-defined entry.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-part figure showing a schematic of how one variant shifting both fluids creates correlation, a scatter of shared cis-pQTL strength against plasma-CSF correlation for 500 SomaScan assays, median correlation rising with pQTL strength in three cohorts, and the genetic part of the correlation growing with its strength.",
+      "caption": "The stronger a shared cis-pQTL acts on an assay in both fluids, the higher its plasma-CSF correlation. (A) If a variant shifts the signal in both fluids, groups defined by the number of copies of the allele line up along the diagonal, so the pooled correlation (dashed trend line) is high even when signals within each group barely correlate. (B) Shared cis-pQTL strength, the absolute product of the lead variant's partial correlation with the CSF signal and with the plasma signal, against the plasma-CSF Pearson r in the GNPC cohort for 500 SomaScan assays (Spearman ρ 0.57). The apo-transcobalamin assay (TCN2, blue) is labeled, as are VTN and COL6A1 (magenta), the two most correlated proteins in the mouse comparison of Fig. 2. (C) Median plasma-CSF r in five bins of pQTL strength (fewer than 0.05, 297 assays; 0.05 to 0.1, 70; 0.1 to 0.25, 76; 0.25 to 0.5, 37; 0.5 or more, 20), plotted at the median strength of each bin, in the three cohorts of Farinas and colleagues. (D) Mean Stanford r of assays grouped by that r (number of assays in parentheses), split into the part one shared variant would produce (r_CSF × r_plasma, magenta) and the remainder (gray); this decomposition is exploratory.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-part figure showing human plasma-CSF correlation for mouse brain-permeable, barrier-retained, and undetected plasma proteins, the AUCs with which correlation and mouse plasma level separate permeable from retained proteins, the share of the VTN and COL6A1 correlations produced by one shared variant in three cohorts, and SomaScan against mass spectrometry allele effects for 283 cis-pQTLs.",
+      "caption": "Plasma-CSF correlation barely separates mouse brain-permeable from barrier-retained proteins, and the two most correlated of these proteins are mostly a genotype-dependent SomaScan reading. (A) Mean human plasma-CSF r over three cohorts for proteins classed in mice as entering the brain, held at the barrier, or not detected in brain [2], with one-to-one orthologs; bars mark medians. COL6A1 and VTN overlap at the top of the retained class. (B) AUC with bootstrap 95% CI for separating 41 permeable from 36 retained proteins by plasma-CSF r, by r after removing the shared cis-pQTL term (the implied within-genotype correlation ρ_e for assays with a matched cis-pQTL), by r with VTN and COL6A1 left out (34 retained proteins), and by mouse plasma level. Panels A and B are exploratory. (C) Share of each cohort's VTN and COL6A1 correlation produced by the lead shared variant (rs704, rs1053312), with plasma effects from the CSF study's own plasma cohort (bars) or from deCODE (circles); S, Stanford; K, Knight-ADRC; G, GNPC; dashed line, one half. (D) Effect per copy of the deCODE minor allele on SomaScan (x) and on plasma mass spectrometry at the protein level (y) for 283 of the strongest deCODE cis-pQTLs [5][7]; dotted line, equal effects (the median ratio of SomaScan to mass-spectrometry effect is 2.34). VTN and COL6A1 (magenta) move SomaScan by more than one standard deviation and mass spectrometry not at all, unlike TCN2 (blue).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Across 500 SomaScan assays, the strength of a shared cis-pQTL tracks plasma-CSF correlation in each of three cohorts.",
+      "body": "For each assay we took the lead cis variant of its CSF pQTL and the same variant's effect in plasma from the same study [4], converted each to a partial correlation, and multiplied the two. This shared-pQTL strength was correlated with the published plasma-CSF r [1] with Spearman ρ 0.61 (bootstrap 95% CI 0.54 to 0.67) in Stanford, 0.58 (0.51 to 0.64) in Knight-ADRC, and 0.57 (0.50 to 0.63) in GNPC. Assays with strength of 0.25 or more (57) had a median r of 0.61 to 0.64, compared with 0.10 to 0.12 for the 297 with strength below 0.05. The median rose steadily between these extremes (Fig. 1C). A linear fit of r on the genetic term had slopes of 1.03 to 1.09.\n\nThe relation held (ρ 0.56 to 0.59) in the 233 assays whose test statistics and effect sizes carry the same sign in both fluids. Western and colleagues showed the categorical version in 743 paired samples, with a mean r of 0.18 for proteins with pQTLs in both fluids, compared with 0.033 for proteins with no pQTL [3]. A similar genetic inflation of protein stability over time has been reported in serum [6].",
+      "limitations": "The pQTL effects come from cohorts that overlap only partly with those in which the correlations were measured, and the CSF discovery estimates carry winner's curse. The pQTL study adjusted for proteomic principal components and disease status [4], so its partial correlations can exceed a variant's correlation with the unadjusted signal and inflate the genetic term. All three cohorts use the same SomaScan reagents. Without individual-level data, the correlation could not be recomputed within genotype. Variants that change the protein sequence could not be set aside, because the pQTL table carries no variant annotation.",
+      "data": "Farinas et al. 2025 Supplementary Tables 2 and 3; Puerta et al. 2026 Supplementary Table 29",
+      "method": "Partial correlation r = sign(β)·|t|/√(t² + n) for the lead variant in each fluid, signed by β because the t statistic and β disagree in sign in about half of the table's rows; assays were kept when the variant, alleles, and UniProt identifier matched in both fluids and in the Farinas annotation (500 of 624 with a cis row). Strength is |r_CSF × r_plasma|. Spearman confidence intervals come from 2,000 bootstrap resamples of assays (the 500 assays measure 485 proteins)."
+    },
+    {
+      "heading": "One shared variant accounts for about two-fifths of all plasma-CSF correlation and most of it among the strongest couplings, but a correlation within genotype remains.",
+      "body": "If a variant G acts on both fluids and is independent of everything else, corr(CSF, plasma) = r_CSF·r_plasma + ρ_e·√((1 − r_CSF²)(1 − r_plasma²)), where ρ_e is the correlation that remains within a genotype. The genetic term r_CSF·r_plasma summed to 40% of the summed Stanford r over the 500 assays, 38% in Knight-ADRC, and 38% in GNPC. In Stanford, its share grew with the strength of coupling, from 31% of the summed r in assays with r below 0.3 to 58% in assays with r of 0.7 or more (Fig. 1D). Among assays with strength of 0.25 or more, the median share was 73 to 82%. In 119 assays whose genetic term was below 0.01 in absolute value, the median share was 0.013 to 0.022, as it must be when the genetic term is this small.\n\nThe strongest couplings keep a non-genetic part. In the 31 or 32 assays with r above 0.7, the median implied within-genotype correlation was 0.67 to 0.69. Of the 40 assays that Farinas and colleagues annotated as peripherally made and that have a Stanford r above 0.7, 22 had a matched cis-pQTL, and 12 owed at least half of their correlation to it: ABO, CD33, CLEC12A, COL6A1, FCGR2B, FCGR3A, ICAM1, PNLIPRP2, SIGLEC9, TCN2, TDGF1, and VTN.",
+      "limitations": "The decomposition is exploratory, and it uses only the lead variant, so further independent variants could add to the genetic term. The pQTL and correlation estimates come from different samples, and in 2 of the 31 or 32 strongly coupled assays the implied within-genotype correlation exceeds 1. The remainder still tracks pQTL strength (ρ 0.26 to 0.33), which suggests a further link between measurement reliability and both quantities.",
+      "data": "Farinas et al. 2025 Supplementary Tables 2 and 3; Puerta et al. 2026 Supplementary Table 29",
+      "method": "Genetic share = r_CSF·r_plasma / r for each cohort; implied within-genotype correlation ρ_e = (r − r_CSF·r_plasma)/√((1 − r_CSF²)(1 − r_plasma²)). Peripheral assays are those annotated as peripheral in Supplementary Table 2 of Farinas et al."
+    },
+    {
+      "heading": "Plasma-CSF correlation separates mouse brain-permeable from barrier-retained plasma proteins only weakly.",
+      "body": "Zhou and colleagues tagged the mouse plasma proteome, injected it into mice, and classed 92 proteins as entering brain tissue, 99 as held at the barrier, and 670 as not detected in brain [2]. With one-to-one orthologs, 340 of these proteins had a human SomaScan assay and a mouse plasma signal: 41 permeable, 36 retained, and 263 not detected. Their median plasma-CSF r, averaged over the three cohorts, was 0.18, 0.11, and 0.14. Correlation separated permeable from retained proteins with AUC 0.608 (bootstrap 95% CI 0.48 to 0.73), and the cohorts gave 0.542, 0.523, and 0.629. The mouse plasma level of each protein separated the classes better (AUC 0.668), and in a logistic model with both, correlation added nothing (P = 0.87). Correlation did not separate barrier-interacting proteins from those not detected (AUC 0.502).\n\nFor the 88 of the 340 genes with a matched cis-pQTL, we removed the genetic term by replacing their r with the implied within-genotype correlation ρ_e, and the other genes kept their r. This left the AUC at 0.613 (0.48 to 0.74), and leaving out VTN and COL6A1 raised it to 0.644 (0.50 to 0.77). APOA1, which the mouse study showed crossing the barrier into astrocytes [2], has a plasma-CSF r of only 0.12 to 0.14.",
+      "limitations": "The labels come from mice and mark entry into brain tissue, while CSF also exchanges with blood at the choroid plexus, so the two measures of passage differ in species and anatomy. The confidence interval includes 0.5, so the separation is weak and imprecise, and the comparison is exploratory. No open paired plasma-CSF table from another platform and no second open set of experimentally defined brain-entry labels were found, so the comparison could not be repeated off SomaScan or against independent labels. Very abundant proteins may fall outside the SomaScan range.",
+      "data": "Zhou et al. 2026 Table S3; MGI mouse-human homology report; Farinas et al. 2025 Supplementary Tables 2 and 3",
+      "method": "Mouse genes were mapped to human genes with one-to-one MGI orthologs, dropping genes in more than one class. Each gene's r is the median over its assays in each cohort, then the mean over cohorts. AUC is the Mann-Whitney statistic divided by the product of class sizes, with 2,000 bootstrap resamples within class (seed fixed). For the genetics-adjusted AUC, each assay with a matched cis-pQTL has its r replaced by the implied within-genotype correlation ρ_e defined above before the gene medians are taken."
+    },
+    {
+      "heading": "For VTN and COL6A1, one missense variant accounts for most of the plasma-CSF correlation, and a second plasma cohort agrees.",
+      "body": "The missense variant rs704 has a partial correlation with the vitronectin signal of 0.871 in CSF and 0.898 in plasma [4], so on its own it produces a cross-fluid correlation of 0.782, which is 86 to 88% of the observed r in the three cohorts. For collagen VI α1, rs1053312 gives −0.813 and −0.799, a genetic term of 0.649, and 70 to 73% of the observed r. With plasma effects taken instead from the deCODE study of Icelanders [7], as listed by Suhre and colleagues [5], the shares were 80 to 83% for VTN and 72 to 76% for COL6A1. Ranked by genetic term, VTN is 6th and COL6A1 11th of the 500 assays, and the other assays with r above 0.7 have a median share of 61 to 63%.\n\nAfter removing the genetic term, VTN fell from 2nd to 18th of the 340 proteins in the mouse comparison and COL6A1 from 1st to 4th. Both keep an implied within-genotype correlation (VTN 0.48 to 0.60, COL6A1 0.67 to 0.81).",
+      "limitations": "Only the lead variant was used, so further independent cis variants could change the genetic term. The share does not say whether the variant changes the amount of protein or only its measurement.",
+      "data": "Puerta et al. 2026 Supplementary Table 29; Suhre et al. 2025 Supplementary Table 9 (deCODE SomaScan cis-pQTLs)",
+      "method": "Same decomposition as above; the deCODE plasma partial correlation is the square root of the variance explained, signed by the deCODE effect aligned to the allele used in the CSF study."
+    },
+    {
+      "heading": "Plasma mass spectrometry finds no protein-level effect of either variant, although SomaScan finds large ones.",
+      "body": "Suhre and colleagues looked up the strongest deCODE SomaScan cis-pQTLs in plasma mass spectrometry of 1,255 to 1,257 people [5][7]. Each copy of the rs704 G allele lowers the vitronectin SomaScan signal by 1.28 standard deviations, while mass spectrometry gives +0.035 at the protein level (SE 0.040, P = 0.38) and a small effect in the opposite direction across vitronectin peptides (meta-analysis +0.14, P = 2 × 10⁻²¹; 24 of 47 peptides significant). Each copy of the rs1053312 A allele lowers the collagen VI α1 signal by 1.23, while mass spectrometry gives +0.013 (SE 0.043, P = 0.76). Among the 283 cis-pQTLs with both measurements, SomaScan effects are generally larger than mass-spectrometry effects (median ratio 2.34), and the ratios of 36.8 and 96.3 for these variants fall at percentiles 94.7 and 99.3. Of the 8 deCODE cis-pQTLs that explain at least half of their protein's variance, 6 could be compared at the same variant with matching alleles (not those of INHBC and GMPR). Among these, mass spectrometry confirmed two (TCN2 and ICAM1), gave an effect of the opposite sign for ACP1 (P = 1.2 × 10⁻⁷), and found none for COL6A1, FCGR2A, and VTN. All six variants are missense (Fig. 2D).\n\nThe simplest explanation is that the amino-acid change alters how the SomaScan reagent binds, so the variant couples the two fluids' readings whether or not any protein moves between them. A change in protein form is the alternative, since rs704 changes how vitronectin is processed [8].",
+      "limitations": "Mass spectrometry measures peptides that may miss a changed protein form, and the comparison uses different people from the CSF data. Some CSF vitronectin and collagen VI may be made in the brain, by pericytes [9] and neurons [10], and a genotype-dependent reading would couple local and blood-derived protein alike.",
+      "data": "Suhre et al. 2025 Supplementary Table 9 (Tarkin mass spectrometry; deCODE SomaScan from Ferkingstad et al. 2021)",
+      "method": "Effects were aligned to the deCODE minor allele and compared only where mass spectrometry tested the same variant. Mass spectrometry confirms a pQTL when its protein-level effect has the same sign at P < 0.05; the peptide meta-analysis is the one reported in the same table. The calibration distribution is the ratio of absolute SomaScan to absolute mass-spectrometry effect over all 283 such cis-pQTLs."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Assay reliability could produce part of the link between pQTL strength and plasma-CSF correlation without any role for the variant.",
+      "body": "An assay that reads its protein with little noise will show both stronger pQTL effects and higher correlation between fluids, so the two can track each other even if no variant couples them. The correlation left after removing the genetic term still tracks pQTL strength (ρ 0.26 to 0.33), which points to such a link. The CSF pQTL estimates also carry winner's curse, which inflates the genetic term, while using only the lead variant deflates it, so the 38 to 40% share is approximate in both directions."
+    },
+    {
+      "heading": "Genetics explains only part of the coupling and does not explain why correlation marks brain entry poorly.",
+      "body": "The most strongly coupled assays keep a median within-genotype correlation of 0.67 to 0.69, and removing the genetic term left the separation of mouse classes unchanged (AUC 0.613). Shared variants are therefore not the main reason correlation is a weak guide to entry. The non-genetic remainder could still reflect real exchange between blood and CSF for some proteins. The two parts of the claim, genetic inflation and poor marking of entry, can each be right or wrong on its own."
+    },
+    {
+      "heading": "The test against brain entry is imprecise and exploratory, and it compares human CSF with mouse brain tissue.",
+      "body": "The comparison rests on 41 brain-permeable and 36 barrier-retained proteins, and its interval (AUC 0.48 to 0.73) includes chance, so it shows neither that correlation fails nor that it works. The mouse labels mark entry into brain tissue, while CSF also exchanges with blood at the choroid plexus, so a protein held at the barrier in mice could still reach human CSF by another route. No second platform or independent set of entry labels was available to repeat it."
+    },
+    {
+      "heading": "Whether the vitronectin and collagen VI variants change the reading or the protein itself is unresolved, and both proteins may be made in the brain.",
+      "body": "Mass spectrometry counts peptides and may miss a changed protein form, and rs704 is known to change how vitronectin is processed [8]. All six large cis-pQTLs, including the two that mass spectrometry confirmed, are missense, so a missense variant alone does not mark an artifact. Pericytes [9] and neurons [10] may supply some CSF vitronectin and collagen VI. Neither point restores transport as the explanation, but the epitope account of the two main examples is inferred and has not been shown."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Annotate variants and check another platform",
+        "plan": "Annotate each lead cis variant from the CSF pQTL study with a standard tool such as Ensembl VEP, and repeat the decomposition after setting aside protein-altering variants and adding further independent cis variants. Look up the VTN and COL6A1 variants in any plasma pQTL study that measured these proteins with antibodies or mass spectrometry.",
+        "outcomes": "A relation between pQTL strength and coupling that holds for variants that leave the protein sequence unchanged would mean genetics couples the fluids by changing amounts. A relation confined to protein-altering variants would make much of the strongest coupling a measurement effect. VTN and COL6A1 variants with no effect on other platforms would support the reagent-binding explanation."
+      },
+      {
+        "title": "Recompute correlation within genotype",
+        "plan": "In a cohort with paired plasma and CSF and genotypes, recompute each protein's plasma-CSF correlation within genotype of its lead cis variant, on SomaScan and on an antibody or mass-spectrometry platform. Compare both with tracer-defined brain entry for the same proteins, including VTN, COL6A1, and the other top-correlated proteins.",
+        "outcomes": "Raw and within-genotype correlations that separate brain-permeable from barrier-retained proteins with an AUC of 0.70 or less, with VTN and COL6A1 correlations on non-aptamer platforms well below their SomaScan values, would show that correlation marks entry poorly. An AUC of 0.75 or more on an independent platform, with a lower bound above 0.55, or VTN and COL6A1 still above r 0.8, would restore it as a marker."
+      },
+      {
+        "title": "Define entry in primates and retest carriers",
+        "plan": "Trace labeled plasma proteins from blood into CSF and brain tissue in nonhuman primates to give entry labels for several hundred proteins, measured separately at the choroid plexus and the brain barrier. Test the protein domains proposed as shuttles from correlation, and the best-ranked proteins by within-genotype correlation, against these labels and as fusion carriers for a reporter cargo.",
+        "outcomes": "If within-genotype correlation still predicts primate entry weakly and correlation-nominated domains carry no more cargo than controls, correlation should be dropped as a screen for carriers. If corrected correlation predicts entry well, it could serve as a cheap first filter. Entry through the choroid plexus but not brain tissue would show which barrier the correlation reflects."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which proposed brain shuttles or markers of brain entry rest on correlations that are mostly genetic?",
+      "a": "Farinas and colleagues proposed domains enriched among correlated proteins, such as Kunitz inhibitor and collagen-like domains, as candidates for brain shuttles [1]. We did not test these domain nominations, which rest on many proteins each. Twelve of their most correlated peripheral proteins owe at least half of the correlation to one shared variant, so each protein behind a nomination should be checked for its genetic share, and its correlation recomputed within genotype, before the domain is pursued."
+    },
+    {
+      "q": "Does rs704 change how vitronectin is measured, or what form of vitronectin circulates?",
+      "a": "Mass spectrometry sees at most a small change in the amount of vitronectin with rs704, in the opposite direction, while SomaScan sees a change of more than one standard deviation per allele. The variant is also known to change vitronectin processing [8]. Measuring vitronectin in paired plasma and CSF by antibody, by mass spectrometry of several peptides, and by SomaScan in people of each rs704 genotype would separate a reagent effect from a change in protein form."
+    },
+    {
+      "q": "How much CSF vitronectin and collagen VI comes from the brain itself?",
+      "a": "Pericytes secrete vitronectin at the blood-brain barrier [9], and neurons can express collagen VI [10]. If some CSF protein is local, high plasma-CSF correlation for these proteins would need neither transport nor leakage, only a genotype that acts on both pools or on their measurement."
+    }
+  ],
+  "prior_art": "Western and colleagues showed in 743 paired samples that proteins with pQTLs in both fluids have higher plasma-CSF correlations on average and presented this as useful for biomarker development [3]. We extend the categorical finding to a continuous relation across 500 assays in three cohorts and estimate the genetic share. Ingvarsdottir and colleagues showed that strong genetic effects can make serum proteins appear stable over time, the same logic applied to repeated measurements [6]. Suhre and colleagues showed that many pQTLs found with affinity reagents are not confirmed by mass spectrometry and may reflect variants that alter reagent binding. The VTN and COL6A1 lookups appear without discussion among the 319 rows of their supplementary table [5]. Farinas and colleagues suggested that plasma-CSF correlation could reflect transport [1], and Zhou and colleagues defined the mouse classes without a human comparison [2]. We know of no earlier test of the correlation against experimentally defined brain entry.",
+  "data": [
+    {
+      "name": "Paired plasma-CSF SomaScan correlations (Farinas et al. 2025)",
+      "detail": "Pearson r for 2,304 SomaScan assays in the Stanford, Knight-ADRC, and GNPC cohorts, with each assay's target annotation and source (peripheral or brain), from Supplementary Tables 2 and 3.",
+      "links": [
+        {
+          "label": "doi.org/10.1038/s41591-025-03831-3",
+          "url": "https://doi.org/10.1038/s41591-025-03831-3"
+        }
+      ]
+    },
+    {
+      "name": "CSF and plasma cis-pQTLs (Puerta et al. 2026, medRxiv)",
+      "detail": "Supplementary Table 29: lead cis variants of 954 CSF SomaScan pQTLs with the same variant's effect in the study's plasma cohort.",
+      "links": [
+        {
+          "label": "doi.org/10.64898/2026.02.12.26345733",
+          "url": "https://doi.org/10.64898/2026.02.12.26345733"
+        }
+      ]
+    },
+    {
+      "name": "Mouse plasma protein brain-entry classes (Zhou et al. 2026)",
+      "detail": "Table S3: brain-permeable, barrier-retained, and undetected plasma proteins after tagging and injection of the mouse plasma proteome, with each protein's plasma signal.",
+      "links": [
+        {
+          "label": "doi.org/10.1016/j.cell.2026.10.039",
+          "url": "https://doi.org/10.1016/j.cell.2026.10.039"
+        }
+      ]
+    },
+    {
+      "name": "MGI mouse-human homology report",
+      "detail": "HOM_MouseHumanSequence.rpt, used for one-to-one orthologs.",
+      "links": [
+        {
+          "label": "informatics.jax.org",
+          "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+        }
+      ]
+    },
+    {
+      "name": "Mass spectrometry lookup of deCODE SomaScan cis-pQTLs (Suhre et al. 2025)",
+      "detail": "Supplementary Table 9: 319 deCODE cis-pQTLs with effects on plasma mass spectrometry in the Tarkin cohort.",
+      "links": [
+        {
+          "label": "doi.org/10.1038/s41588-025-02413-w",
+          "url": "https://doi.org/10.1038/s41588-025-02413-w"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Farinas et al. 2025, Nature Medicine. “Disruption of the cerebrospinal fluid–plasma protein balance in cognitive impairment and aging.”",
+      "url": "https://doi.org/10.1038/s41591-025-03831-3"
+    },
+    {
+      "n": 2,
+      "text": "Zhou et al. 2026, Cell. “The blood-brain barrier imports diverse neuroprotective proteins through pathways impaired early in Alzheimer’s disease models.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.10.039"
+    },
+    {
+      "n": 3,
+      "text": "Western et al. 2026, Science Translational Medicine. “Low overlap of plasma and CSF protein quantitative trait loci affects protein discovery for neurological disease.”",
+      "url": "https://doi.org/10.1126/scitranslmed.adz2016"
+    },
+    {
+      "n": 4,
+      "text": "Puerta et al. 2026, medRxiv (preprint). “Human CSF proteogenomics links genetic variation to neurodegenerative disease proteins.”",
+      "url": "https://doi.org/10.64898/2026.02.12.26345733"
+    },
+    {
+      "n": 5,
+      "text": "Suhre et al. 2025, Nature Genetics. “A genome-wide association study of mass spectrometry proteomics using a nanoparticle enrichment platform.”",
+      "url": "https://doi.org/10.1038/s41588-025-02413-w"
+    },
+    {
+      "n": 6,
+      "text": "Ingvarsdottir et al. 2026, Nature Communications. “Long-term temporal stability of circulating proteins in older adults.”",
+      "url": "https://doi.org/10.1038/s41467-026-72957-w"
+    },
+    {
+      "n": 7,
+      "text": "Ferkingstad et al. 2021, Nature Genetics. “Large-scale integration of the plasma proteome with genetics and disease.”",
+      "url": "https://doi.org/10.1038/s41588-021-00978-w"
+    },
+    {
+      "n": 8,
+      "text": "Biasella et al. 2020, Investigative Ophthalmology & Visual Science. “Altered protein function caused by AMD-associated variant rs704 links vitronectin to disease pathology.”",
+      "url": "https://doi.org/10.1167/iovs.61.14.2"
+    },
+    {
+      "n": 9,
+      "text": "Ayloo et al. 2022, Neuron. “Pericyte-to-endothelial cell signaling via vitronectin-integrin regulates blood-CNS barrier.”",
+      "url": "https://doi.org/10.1016/j.neuron.2022.02.017"
+    },
+    {
+      "n": 10,
+      "text": "Cheng et al. 2009, Nature Neuroscience. “Collagen VI protects neurons against Aβ toxicity.”",
+      "url": "https://doi.org/10.1038/nn.2240"
+    }
+  ],
+  "sketch": "sketches/csf-coupling-genetics.svg"
+}

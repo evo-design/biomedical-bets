@@ -1,0 +1,185 @@
+{
+ "slug": "rodent-lifespan-genes",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Aging",
+ "modality": "Data quality",
+ "topics": [
+  "Comparative transcriptomics",
+  "Lifespan",
+  "Phylogenetics"
+ ],
+ "title": "Most lifespan-correlated genes in a 26-species atlas may be chance hits from treating samples as independent",
+ "short": "Rodent lifespan gene counts",
+ "card": "Most lifespan-correlated genes in a 26-species atlas, a source of anti-aging targets, may be chance hits from counting samples as independent. Simulated random traits give 51% to 73% as many.",
+ "significance": "Most genes linked to maximum lifespan in each tissue by a 26-species atlas of mostly rodents may be chance findings from treating each sample as independent. The atlas reported 1,756 to 2,706 such genes per tissue; random traits simulated on the species tree gave medians of 1,188 to 1,794 under the same rule. The published P values imply 58 to 107 observations per tissue, matching the samples rather than the 17 to 26 species. Species-level analyses found far fewer lifespan genes. This matters because published gene lists offered as a source of anti-aging targets would be mostly chance hits. The same error could affect any study that samples several animals per species. Testing the genes in other species would be the most direct check.",
+ "summary": "We propose that most of the genes reported as correlated with maximum lifespan in each tissue of a 26-species comparative atlas may be chance findings, because the correlations were computed across samples. Several samples of one species therefore counted as independent observations of the same lifespan. Under the same rule, random traits simulated on the species tree give lists more than half as long. Lu et al. sequenced brain, heart, kidney, liver, lung, and skin from 26 mammals, mostly rodents, whose maximum lifespans differ more than tenfold (GEO GSE190756, with blind mole rat samples in GSE181413) [1]. They called a gene lifespan-correlated when its Spearman correlation with maximum lifespan exceeded 0.4 in absolute value at a Benjamini-Hochberg-adjusted P below 0.05, and their Table S2 lists 1,756 to 2,706 such genes per tissue (840 to 1,380 in each direction). The published adjusted P values correspond to 58 to 107 observations per tissue, close to the number of samples, whereas the tissues hold 17 to 26 species (Fig. 1B). The phylogenetic independent contrasts in the same table, which work on differences between related species and so use each species once, correspond to 14 to 21 observations and pass only 2 to 68 genes per tissue.\n\nClosely related species have similar lifespans and similar expression, so even a trait with no biological link to expression correlates with many genes when relatives and repeated samples count as independent [2][3]. We recomputed the counts from the deposited gene count tables with the published rule. Our per-gene correlations tracked the published ones (correlation of 0.84 to 0.94 across genes), and the counts were 2,090 to 2,808. We then replaced lifespan with 200 random traits simulated on the mammal tree [4], with the strength of phylogenetic signal fitted to log lifespan, and applied the same rule. The random traits passed a median of 1,188 to 1,794 genes per tissue, 51% to 73% of our recomputed counts and 58% to 82% of the published ones. On average, 33% to 38% of genes reached P < 0.05 (Fig. 1A, C). Between 7.5% and 25% of the random traits matched or exceeded the published count in each tissue.\n\nLifespan does carry real signal. Our recomputed counts were higher than those of 90% of random traits in 5 of 6 tissues. On species means, with each species counted once, 9 to 143 of the 3,376 to 4,687 genes annotated in every species passed the published rule, compared with 2 to 14 at the 90th percentile of random traits, again in 5 of 6 tissues (Fig. 1D). Phylogenetic regression on species means found 13 to 186 genes at a false discovery rate of 10%, and 0 to 4 once body mass was added. The claim therefore concerns the size of the published lists. Under the same rule, random traits account for most of their length. The genes that track lifespan across species form a much smaller set, consistent with the far shorter lists found per organ by a phylogenetic study of 103 mammals [5]. Testing the published genes on species means in species outside the atlas would be the most direct test.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Four-panel figure: per-tissue counts of lifespan-correlated genes, published and recomputed, over the counts given by random traits simulated on the tree; the number of observations implied by the published P values plotted against samples and species; the fraction of genes at P below 0.05 for random traits with samples or species means as units; and species-level gene counts per tissue.",
+   "caption": "Lifespan-correlated gene counts under the published sample-level rule are mostly reached by random traits. (A) Genes with Spearman |ρ| > 0.4 and Benjamini-Hochberg-adjusted P < 0.05 for maximum lifespan in each tissue, as published (diamonds) and recomputed from the deposited counts (circles), over the counts for 200 traits simulated on the mammal tree (gray points; bars, medians; vertical lines, 5th to 95th percentiles). (B) Number of observations implied by the published adjusted P values for the Spearman correlations, against samples per tissue (blue), and by the published phylogenetic independent contrasts, against species per tissue (magenta); dashed line, equality. (C) Mean fraction of genes at P < 0.05 for the simulated traits, with samples or species means as the units; dashed line, the nominal 5%. (D) Species-level counts on a log(count + 1) scale: genes passing the published rule on species means (genes annotated in every species of the tissue) for the 90th percentile of simulated traits and for lifespan, and genes at a false discovery rate below 10% in phylogenetic regression on log lifespan, without and with log body mass; counts of zero show no bar."
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "The published P values correspond to the number of samples in each tissue, whereas the tissues hold only 17 to 26 species.",
+   "body": "Fitting the adjusted P values of the Spearman sheets of Table S2 gives 58 observations for brain, 93 for heart, 107 for kidney, 97 for liver, 84 for lung, and 80 for skin, compared with 63, 97, 107, 100, 85, and 85 samples in the deposited data and 17 to 26 species (Fig. 1B). The phylogenetic independent contrast sheets of the same table imply 14 to 21 observations, and only 8, 4, 49, 15, 2, and 68 genes pass an adjusted P below 0.05 in them. The paper applied contrasts to its enrichment analyses, reporting a result \"suggesting that phylogenetic factors are not responsible\" [1], but the gene counts come from the sample-level correlations.",
+   "limitations": "The fit assumes the t approximation to the Spearman P value. Small differences from the deposited sample counts may reflect samples the published analysis excluded, the 40 mouse samples deposited separately in GSE181413 and not used here, or genes missing from some species' annotations, which in our tables leave a median of 59 to 96 samples per gene.",
+   "data": "Lu et al. 2022 Table S2 (per-gene Spearman correlations with adjusted P values, and contrast correlations with P values, per tissue); GEO GSE190756 and GSE181413 sample records",
+   "method": "For each tissue, the number of observations n from 5 to 300 whose t-approximation P values, after Benjamini-Hochberg adjustment, best match the published adjusted P values (smallest median absolute difference in log10 P); for the contrast sheets the same without adjustment."
+  },
+  {
+   "heading": "Random traits simulated on the species tree pass 51% to 73% as many genes as lifespan does in the same data, under the published rule.",
+   "body": "With lifespan replaced by 200 traits simulated on the tree (phylogenetic signal, Pagel's λ, fitted to log lifespan at 0.99 to 1.0), the median number of genes passing the published rule was 1,794 in brain, 1,436 in heart, 1,302 in kidney, 1,188 in liver, 1,633 in lung, and 1,436 in skin, compared with 2,706, 2,292, 2,241, 1,887, 2,009, and 1,756 published (Fig. 1A). The fraction of random traits matching or exceeding the published count was 0.075, 0.105, 0.085, 0.075, 0.25, and 0.225, so every published count lies within the 95th percentile of the random traits. Our recomputed counts exceeded it in 4 of 6 tissues. Recomputed from the deposited tables, the counts were 2,722, 2,808, 2,442, 2,090, 2,227, and 2,133, with per-gene correlations of 0.84 to 0.94 with the published ones. The random-trait medians were 51% to 73% of these counts.",
+   "limitations": "The random-trait counts estimate what the rule yields without lifespan signal, which differs from the number of false positives among the published genes when real signal is present. The null is computed on our recomputed data, whose counts are higher than the published ones in every tissue, so comparing it with the published counts mixes the two. Our tables also test more genes than Table S2 in five of six tissues (13,228 to 15,831 per tissue against 11,985 to 14,092), which raises both our counts and the null.",
+   "data": "GEO GSE190756 and GSE181413 Salmon gene counts; AnAge maximum lifespan (2.2 to 31 years) and adult weight, with three values for species absent from AnAge taken from Mammalian Methylation Consortium sample metadata (GEO GSE223748), the AnAge values of a close relative for two species, and *Rattus norvegicus* values for the rat samples, which GEO labels *R. rattus*; Upham et al. 2019 mammal tree",
+   "method": "Counts normalized by median-of-ratios size factors, with genes missing from a species' annotation treated as missing; Spearman correlation over samples, each carrying its species' lifespan, with t-approximation P values and Benjamini-Hochberg adjustment. Random traits were drawn from a multivariate normal with the tree's covariance scaled by λ (chosen by maximum likelihood on a grid of 23 values from 0 to 1), given to each sample by species, and counted with the same rule."
+  },
+  {
+   "heading": "Counting samples as units puts a third of genes at P below 0.05 for a random trait, compared with 7% to 9% on species means.",
+   "body": "For the simulated traits, 33% to 38% of genes reached P < 0.05 in each tissue when samples were the units, compared with 7.2% to 8.9% when each species was represented once by its mean (Fig. 1C). For lifespan itself, 39% to 48% of genes reached P < 0.05 at the sample level, only modestly above the random traits. A correlation of 0.4 is highly significant when computed over the 63 to 107 samples of a tissue but only marginal over its 17 to 26 species, where it would not survive correction for thousands of genes.",
+   "limitations": "Species means still give somewhat more than 5% because related species remain correlated, which phylogenetic regression addresses. The size of the inflation depends on the number of samples per species and on how strongly expression follows the tree in each tissue.",
+   "data": "GEO GSE190756 and GSE181413 Salmon gene counts; Upham et al. 2019 mammal tree",
+   "method": "Fraction of genes with unadjusted P < 0.05 for each simulated trait, averaged over traits, with samples or species means (genes annotated in all species of the tissue) as the units."
+  },
+  {
+   "heading": "On species means, 9 to 143 genes per tissue pass the published rule, and phylogenetic regression with body mass leaves almost none.",
+   "body": "With each species counted once, 13 genes in brain, 143 in heart, 38 in kidney, 30 in liver, 9 in lung, and 54 in skin passed the published rule, compared with 90th percentiles of 2 to 14 for the random traits (Fig. 1D). Phylogenetic regression of species-mean expression on log lifespan found 16, 161, 59, 37, 13, and 186 genes at a false discovery rate below 10%, and 2, 4, 0, 1, 0, and 1 with log body mass added.",
+   "limitations": "Species means use only the 3,376 to 4,687 genes annotated in every species of a tissue, and 17 to 26 species give limited power, especially with body mass in the model, so these counts are lower bounds on the genes that track lifespan.",
+   "data": "GEO GSE190756 and GSE181413 Salmon gene counts; AnAge; Upham et al. 2019 mammal tree",
+   "method": "Species means of normalized log expression; the published rule applied to species means; phylogenetic generalized least squares with λ fitted per gene on the same 23-value grid, on log lifespan and on log lifespan plus log adult weight, with Benjamini-Hochberg adjustment."
+  }
+ ],
+ "against": [
+  {
+   "heading": "Recomputed counts exceed the 90th percentile of random traits in five of six tissues, so lifespan adds genes beyond chance",
+   "body": "Our recomputed counts were matched or exceeded by 2% to 16% of the random traits. They were higher than the 90th percentile in 5 of 6 tissues and higher than the 95th in 4, and species-mean counts exceeded the 90th percentile in 5 of 6 as well. The published counts themselves were above the 90th percentile in brain, kidney, and liver. A count above chance means that some of the listed genes do track lifespan, and the claim concerns how much of each list chance can account for."
+  },
+  {
+   "heading": "A phylogenetic study of 103 mammals found up to 336 lifespan genes per organ, so comparative signal is real",
+   "body": "Liu et al. used phylogenetic regression across 103 species and reported 187 maximum-lifespan genes in liver, 152 in kidney, and 40 in brain, and 303, 295, and 336 for lifespan adjusted for adult weight [5]. A reanalysis of alternative splicing in the same 26-species data reported hundreds of splicing events associated with maximum lifespan, most of which survived phylogenetic contrasts [6], although splicing is a different feature from gene expression. Real lifespan-associated expression exists across mammals, and some of it is likely among the published genes."
+  },
+  {
+   "heading": "The atlas's main conclusions rest on pathway enrichments, and the authors found the leading ones persisted after phylogenetic contrasts",
+   "body": "Lu et al. based their conclusions on pathway and regulatory-network analyses of the gene lists, and reported that the leading enrichments, energy metabolism and inflammation among genes falling with lifespan and DNA repair among genes rising with it, persisted after phylogenetic contrasts, \"suggesting that phylogenetic factors are not responsible\" [1]. Inflated gene counts need not overturn pathway-level conclusions if the true lifespan genes are concentrated in the same networks. Whether the circadian and pluripotency network results hold among species-level genes was not tested here."
+  },
+  {
+   "heading": "The random traits depend on the tree and on a fitted phylogenetic signal near 1, and other assumptions would change the null",
+   "body": "Pagel's λ fitted to log lifespan was 0.99 to 1.0, so the simulated traits follow the tree closely, and 100 traits simulated under Brownian motion gave similar median counts of 1,284 to 1,824. Regression outcomes in comparative studies can be sensitive to the assumed tree, with high false-positive rates when the tree is wrong [7]. A weaker phylogenetic signal would lower the null counts, though counting samples as independent would still inflate them."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Re-rank the published genes on species means",
+    "plan": "For every gene in the published lists, fit phylogenetic regression on species means in the atlas data, with and without body mass, and report how many keep a lifespan association at a stated false discovery rate.",
+    "outcomes": "Most listed genes keeping an association would argue that the lists are mostly real despite the inflated P values. Only a small fraction keeping an association, in line with the species-level counts found here, would support the view that most of each list reflects counting samples. An intermediate share would set a per-gene reliability for reusing the lists."
+   },
+   {
+    "title": "Test the listed genes in species outside the atlas",
+    "plan": "Take the published genes and test their association with maximum lifespan in an independent comparative dataset of other mammals, using species means and phylogenetic regression.",
+    "outcomes": "Replication well above that of random gene sets of the same size would show that the lists carry real lifespan signal. Replication near the random level would mark most of them as chance, and replication limited to genes that also pass on species means in the atlas would identify the reliable core."
+   },
+   {
+    "title": "Repeat the pathway analyses with species-level genes",
+    "plan": "Rerun the circadian and pluripotency network analyses using genes selected on species means with phylogenetic regression, and compare with the published results.",
+    "outcomes": "Network results that persist would show that the main conclusions do not depend on the inflated lists. Results that weaken but remain would narrow them, and results that vanish would call for revisiting the network conclusions."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Why does counting samples inflate the counts so much?",
+   "a": "Each species contributes up to 5 samples per tissue that all carry the same lifespan, so a tissue with 85 samples holds only 23 independent lifespans. Related species also share both lifespan and expression, which lowers the effective number further [2]. P values computed as if every sample were independent are far too small, so a correlation of 0.4 easily survives correction for many genes."
+  },
+  {
+   "q": "Has the species composition of the atlas been noted before?",
+   "a": "Yes. A later comparative study noted that while these mammals are highly diverse in lifespan, they are mostly rodents and closely related, so that it may be unclear whether findings apply to other orders of mammals [8]. That point concerns how far results generalize, and the analysis here concerns how many genes the published rule yields by chance."
+  }
+ ],
+ "prior_art": "Lu et al. reported the per-tissue lists and used phylogenetic independent contrasts for their enrichment analyses [1], and the per-gene values are public in their Table S2. A later study noted that the atlas species are mostly rodents and closely related [8]. Phylogenetic non-independence and the problems of treating related species as independent are well described [2][3], as is the sensitivity of phylogenetic regression to the assumed tree [7]. A phylogenetic study of 103 mammals found far fewer lifespan genes per organ [5]. We add a comparison of the published counts with random traits simulated on the tree, evidence from the published P values that the counts rest on samples, and the small yield of the contrasts in the same table.",
+ "data": [
+  {
+   "name": "Comparative transcriptome atlas (GEO GSE190756 and GSE181413)",
+   "detail": "Salmon gene counts for the 537 samples of brain, heart, kidney, liver, lung, and skin from 26 species, including 20 blind mole rat samples deposited in GSE181413, with the series matrices for species and tissue.",
+   "links": [
+    {
+     "label": "GSE190756",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190756"
+    },
+    {
+     "label": "GSE181413",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181413"
+    }
+   ]
+  },
+  {
+   "name": "Lu et al. 2022 Table S2",
+   "detail": "Per-gene Spearman correlations with maximum lifespan and adjusted P values, and phylogenetic independent contrast results, for each tissue.",
+   "links": [
+    {
+     "label": "Table S2",
+     "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1550413122001383-mmc3.xlsx"
+    }
+   ]
+  },
+  {
+   "name": "AnAge and the mammal tree",
+   "detail": "Maximum lifespan and adult weight from AnAge (build 15). Three species missing from AnAge take values from the Mammalian Methylation Consortium metadata (GSE223748), two take the AnAge values of a close relative, and the rat samples, labeled *Rattus rattus* in GEO, take *R. norvegicus* values. The tree is the maximum clade credibility tree of Upham et al. 2019.",
+   "links": [
+    {
+     "label": "AnAge",
+     "url": "https://genomics.senescence.info/species/"
+    },
+    {
+     "label": "MamPhy_v1",
+     "url": "https://github.com/n8upham/MamPhy_v1"
+    }
+   ]
+  }
+ ],
+ "sketch": "sketches/rodent-lifespan-genes.svg",
+ "references": [
+  {
+   "n": 1,
+   "text": "Lu et al. 2022, Cell Metabolism. “Comparative transcriptomics reveals circadian and pluripotency networks as two pillars of longevity regulation.”",
+   "url": "https://doi.org/10.1016/j.cmet.2022.04.011"
+  },
+  {
+   "n": 2,
+   "text": "Felsenstein 1985, The American Naturalist. “Phylogenies and the comparative method.”",
+   "url": "https://doi.org/10.1086/284325"
+  },
+  {
+   "n": 3,
+   "text": "Dunn et al. 2018, PNAS. “Pairwise comparisons across species are problematic when analyzing functional genomic data.”",
+   "url": "https://doi.org/10.1073/pnas.1707515115"
+  },
+  {
+   "n": 4,
+   "text": "Upham et al. 2019, PLOS Biology. “Inferring the mammal tree: species-level sets of phylogenies for questions in ecology, evolution, and conservation.”",
+   "url": "https://doi.org/10.1371/journal.pbio.3000494"
+  },
+  {
+   "n": 5,
+   "text": "Liu et al. 2023, The EMBO Journal. “Large-scale across species transcriptomic analysis identifies genetic selection signatures associated with longevity in mammals.”",
+   "url": "https://doi.org/10.15252/embj.2022112740"
+  },
+  {
+   "n": 6,
+   "text": "Jiang et al. 2025, Nature Communications. “The implications of alternative splicing regulation for maximum lifespan.”",
+   "url": "https://doi.org/10.1038/s41467-025-65339-1"
+  },
+  {
+   "n": 7,
+   "text": "Duncan et al. 2025, BMC Ecology and Evolution. “Robust regression rescues poor phylogenetic decisions.”",
+   "url": "https://doi.org/10.1186/s12862-025-02451-2"
+  },
+  {
+   "n": 8,
+   "text": "Takasugi et al. 2023, Nucleic Acids Research. “Gene expressions associated with longer lifespan and aging exhibit similarity in mammals.”",
+   "url": "https://doi.org/10.1093/nar/gkad544"
+  }
+ ]
+}

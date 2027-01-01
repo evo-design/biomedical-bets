@@ -1,0 +1,151 @@
+{
+  "slug": "gnas-neojunction",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Cell therapy",
+  "topics": ["Splicing", "Neoantigens", "T-cell therapy"],
+
+  "title": "The *GNAS* junction behind a public neoantigen may be used equally in normal tissue, rarely reaching its cut-off",
+  "short": "GNAS neoantigen prevalence",
+  "card": "The *GNAS* junction behind a cancer neoantigen proposed for T-cell therapy may be used at about 0.04% in tumors and normal tissues alike. Only 1 of 9,961 tumors passes its 1% rule.",
+
+  "significance": "A splice error in *GNAS* has been proposed as a shared target for engineered T cells against glioma and other cancers. Healthy tissues may make it at the same low rate as tumors, and almost no tumor may reach the level used to call it shared. It was labeled public because at least a tenth of tumors in a reference collection were reported to make it at 1% or more of the gene's usual splice. In uniformly processed public tumor and normal samples it makes up about 0.04% of that splicing in both, and just one tumor passes the original 1% rule. If a rerun of the original pipeline agrees, fewer patients carry the target than its label implies, and safety would depend on whether normal cells display the fragment.",
+
+  "summary": "We propose that the *GNAS* neojunction (NJ) behind a published public neoantigen [1] may be spliced at the same low level in normal tissues as in tumors, and that in uniformly processed public RNA sequencing it almost never reaches the read frequency by which it was called public. The NJ joins *GNAS* exon 12 to an acceptor 2 nt inside exon 13, the last exon, and so shifts the reading frame. The last 48 residues of the 394-residue Gαs protein are replaced by 22 new ones carrying the peptide SLLLPSFHL (Fig. 1A). Kwok and colleagues found this peptide on HLA-A*02:01 by mass spectrometry in an unmodified glioblastoma line, isolated a T-cell receptor (TCR) against it that killed tumor cells, and detected the NJ throughout tumors with several biopsies in glioma, mesothelioma, prostate cancer, and liver cancer [1]. They called a junction public when at least 10% of patients in a TCGA cancer cohort expressed it at a read frequency of 1% or more relative to the canonical junction, and cancer-specific when fewer than 1% of 9,166 GTEx normal samples did [1]. The paper's text does not say whether its read minimums apply per sample, but its released analysis code applies them to each sample: at least 10 NJ reads and 20 reads in total for TCGA, and 2 and 10 for GTEx [2].\n\nWe counted reads at the junction in recount3 through Snaptron [3][4] for 9,961 TCGA primary tumor libraries [5] and 19,214 GTEx v8 samples [6]. Among libraries with at least 1,000 reads across the NJ and the canonical junction, the NJ's share of those reads (its usage, the same quantity as the study's read frequency) had a median of 0.036% in 9,529 tumors and 0.040% in 18,390 GTEx samples (Fig. 1B). Project and tissue medians overlapped, with 46 of 55 GTEx tissues and cell types at or above the median of prostate tumors (Fig. 1C), and adjacent normal tissue showed no significant tumor excess in any of 14 TCGA projects (Fig. 2C). Under the per-sample rule, 1 of 9,961 tumors was positive, a colon tumor with 10 NJ reads and a usage of 2.0%. No tumor with 1,000 or more reads reached 1%, and the highest reached 0.63% (Fig. 1D). Across the 12 cancer types of the original study the rule called 1 of 4,461 tumor libraries positive, and among the 429 gliomas that pass its purity filter it called none. A public call requires at least 10% (Fig. 2A). One GTEx sample of 19,214 was positive.\n\nSeveral checks argue against a blind spot in recount3. Depth is not limiting, since 289 tumors carried at least 10 NJ reads and only the colon tumor among them reached 1%. The same rule applied to the same data found EGFRvIII, a splice variant of *EGFR* absent from normal tissue [7], in 24 of 157 glioblastomas (15.3%) and in no GTEx sample (Fig. 2B). Adding the two other junctions that also encode the peptide changed no positive call. Tumors sequenced with 2x48 or 2x50 nt reads had a median usage of 0.035%, compared with 0.040% at 2x75 or 2x76 nt.\n\nThe gap may come from how reads were counted. Kwok and colleagues aligned to GRCh37 with STAR in two-pass mode, allowing up to 20 mapping loci and junction overhangs of 1 nt [1]. These settings may place reads differently at a junction 2 nt from its canonical partner, and recount3 used its own uniform pipeline on GRCh38 [3]. The same rule also calls only 3 of 9,961 tumor libraries positive for the study's *RPL22* junction ([a separate bet on this site](https://bets.evodesign.org/bets/rpl22-neojunction/) examines that junction). A wrong *GNAS* coordinate would not affect *RPL22*, so this suggests a general difference in how these junctions were counted. Until the same libraries are re-aligned with the study's settings, the discrepancy is a failure to reproduce the study's counts in recount3 and does not show that those counts are wrong. None of this calls into question the presentation of the peptide or the activity of the TCR, which the study measured directly [1].\n\nThe peptide alone does not identify the junction. Three local junctions encode SLLLPSFHL, and only the 2-nt acceptor shift matches the study's description. It carries 24,755 TCGA reads, compared with 1,912 and 216 for the other two (Fig. 2D). The shifted intron was absent from GENCODE release 33, used by the study to define non-annotated junctions [1], and is present in releases 44 and 48 as part of transcript GNAS-226 [8]. Its translation in UniProt, A0A590UJS2, belongs to the human reference proteome against which the study filtered its peptides [1], and has contained SLLLPSFHL since its sequence was revised on September 29, 2021 [9]. The study's non-annotated call was therefore correct for release 33, and its peptide filter, whose proteome release is not stated, would not have seen the peptide in releases before that date. Run on current releases, the same two checks may flag the junction as annotated and find the peptide in the reference proteome, although a transcript model and its translation do not show that normal cells make the protein. If the hypothesis holds, a TCR or vaccine against this peptide would need patients chosen by a direct junction assay, and normal tissues would need testing for the peptide. Re-aligning about 50 TCGA gliomas and 50 GTEx brain samples with the study's settings, alongside junction-specific RT-PCR, would show which count is right.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a schematic of the GNAS neojunction and the canonical junction into the last exon; the percentage of TCGA tumor and GTEx normal libraries at or above each level of neojunction usage on log axes, with a dashed line at 1%; median usage in each TCGA project and GTEx tissue; and usage against read depth for every library, all below 1% except one GTEx sample.",
+      "caption": "Tumors and normal tissues use the *GNAS* NJ at about 0.04%, far below the 1% read frequency used to call it public. (A) The NJ (magenta, above) and the canonical junction (gray, below) leave the same exon 12 donor; the NJ enters exon 13 2 nt later, shifting the frame so that the 394-residue Gαs protein loses its last 48 residues and gains 22 new ones that include SLLLPSFHL (violet; not to scale). (B) Percentage of libraries with at least 1,000 NJ plus canonical reads whose NJ usage is at or above each value, for TCGA primary tumors (magenta, 9,529) and GTEx samples (blue, 18,390). Libraries with no NJ read stay in the denominator but fall off the log axis, and a dot ends each curve at its highest library (0.63% and 1.10%); dashed line, 1%. (C) Median usage in each TCGA project (32) and GTEx tissue or cell type (55, including the K-562 leukemia line); bars, the medians over all libraries in B (0.036% and 0.040%). (D) Usage against NJ plus canonical reads for every library in B; each curved band at low usage holds libraries with the same small number of NJ reads.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: bars of the percentage of tumor libraries with at least 10 neojunction reads and positive by the study's rule in 12 TCGA cancer types and purity-filtered gliomas, all far below a 10% line; dot-and-whisker plots of rule-positive rates for EGFRvIII and the GNAS neojunction in glioblastoma, lower-grade glioma, other tumors, and GTEx; paired tumor-versus-normal test results in 14 projects for observed and simulated data; and read totals for the canonical junction and three peptide-encoding junctions.",
+      "caption": "Under the study's per-sample rule almost no tumor is positive, although the same rule finds EGFRvIII in glioblastoma. (A) Percentage of tumor libraries that carry at least 10 NJ reads (gray) or are positive by the rule (magenta; at least 10 NJ reads, at least 20 NJ plus canonical reads, and usage of at least 1%), in the study's 12 TCGA cancer types (primary, recurrent, and metastatic libraries, 66 to 542 per type) and in 429 gliomas with tumor purity of at least 0.6. One colon tumor is positive; dashed line, the 10% rate required for a public junction. (B) Percentage of libraries positive by the same rule for EGFRvIII (violet) and the *GNAS* NJ (magenta) in TCGA glioblastomas (157), lower-grade gliomas (514), and other primary tumors (9,290), and in GTEx samples (19,214, scored with the GTEx thresholds), with Wilson 95% CIs; dashed line, 10%. EGFRvIII is the positive control; scoring it with the rule rather than by usage at a depth floor is an exploratory choice. (C) One-sided Wilcoxon signed-rank tests of tumor over adjacent normal usage in 14 TCGA projects (19 to 108 pairs), shown as Benjamini–Hochberg q, for observed reads (filled) and with tumor NJ reads doubled on average by simulation (open; the power check); dashed line, q = 0.05. (D) Reads summed over 11,348 TCGA libraries (magenta) and 19,214 GTEx samples (blue) for the canonical junction and the three junctions that encode SLLLPSFHL (asterisks).",
+      "after": 3
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "Tumors and normal tissues use the junction at the same low level.",
+      "body": "Among libraries with at least 1,000 NJ and canonical reads, median NJ usage was 0.036% in 9,529 TCGA primary tumors and 0.040% in 18,390 GTEx samples, a tumor-to-normal ratio of 0.90 (95% CI 0.87–0.92) [5][6]. Usage reached 0.1% in 7.1% of tumors and 12.0% of GTEx samples. Medians ran from 0.018% to 0.062% across 32 TCGA projects, and 46 of 55 GTEx tissues and cell types had a median at or above that of prostate tumors (0.029%). Prostate tumors had a median of 0.029%, compared with 0.039% in GTEx prostate, and glioblastoma had 0.047%, compared with 0.046% in brain cortex. In liver, 68 of 371 tumors and 27 of 251 GTEx samples carried at least 2 NJ reads, close to the counts reported by an earlier liver cancer study for the same junction [10]. In TCGA adjacent normal tissue the median was 0.030%, and none of 702 samples reached 1%.",
+      "limitations": "All counts come from one pipeline, and a 2-nt acceptor shift is sensitive to alignment, so tumors and normal samples could be biased in the same direction. Bulk usage averages over cells and would miss a small tumor subpopulation that uses the junction heavily. Seven GTEx tissues have a median of 0 because most of their libraries carry no NJ read.",
+      "data": "TCGA and GTEx v8 junction counts from recount3 via Snaptron.",
+      "method": "Usage is NJ reads over NJ plus canonical reads (Snaptron introns chr20:58,910,402–58,910,684 and chr20:58,910,402–58,910,682, GRCh38). Medians use libraries with at least 1,000 such reads, and TCGA primary tumors are all libraries labeled Primary Tumor. GTEx samples are all those in recount3, including the K-562 leukemia cell line that GTEx sequenced alongside its tissues (one of the 55 groups, with a median above that of prostate tumors). The 95% CI of the ratio of medians comes from 2,000 bootstrap resamples of donors, each with all of its libraries."
+    },
+    {
+      "heading": "Under the study's own per-sample rule, almost no tumor in recount3 is positive.",
+      "body": "Kwok and colleagues called a junction public when its positive sample rate, the share of samples with a read frequency of at least 1% relative to the canonical junction, reached 10% in a TCGA cohort [1]. Their code counts a TCGA sample as positive with at least 10 NJ reads, at least 20 NJ and canonical reads, and a frequency of at least 1%, and a GTEx sample with at least 2 and 10 reads [2]. Applied to recount3, the rule called 1 of 9,961 TCGA primary tumors positive (upper 95% bound 0.06%), 1 of 4,461 tumor libraries in the study's 12 cancer types, none of 429 gliomas with tumor purity of at least 0.6 selected as in the study's code, and 1 of 19,214 GTEx samples, an adipose sample with 21 NJ reads (1.10%). Depth is not the limit: 289 primary tumors carried at least 10 NJ reads, as did 10 of 170 glioblastoma libraries in the study's cancer types, and only the colon tumor among them reached 1%. Counting the two other junctions that encode the peptide changed none of these positive calls.",
+      "limitations": "This is a non-reproduction pending re-alignment and does not show that the study's counts are wrong. The study aligned reads with its own pipeline on GRCh37 [1], the same libraries have not been re-aligned with its settings, and its supplementary tables could not be retrieved for a direct comparison of per-cohort rates. Its amplicon sequencing of four glioma lines plots *GNAS* NJ read frequencies of about 0.04 to 0.15 on an axis labeled “Read Frequency %” (Extended Data Fig. 6c) [1]; taken as percentages, these match recount3, and taken as fractions, they lie well above every tumor here.",
+      "data": "TCGA and GTEx v8 junction counts from recount3 via Snaptron; analysis code and glioma purity table of Kwok et al. (GitHub dakwok/SSNIP).",
+      "method": "Thresholds come from steps 07 and 09 of the released code, with depth as NJ plus canonical reads and the frequency rounded to four decimals as in the code. The code's TCGA step scores the purity-filtered glioma cohort; the same thresholds were applied here to every TCGA library. The 12 cancer types include primary, recurrent, and metastatic tumor libraries. Gliomas follow the code's step 01 (RNA-seq cases with an IDH and codeletion subtype and ABSOLUTE purity of at least 0.6), one library per patient."
+    },
+    {
+      "heading": "The same rule finds a known tumor-specific junction in glioblastoma, and read length does not explain the gap.",
+      "body": "EGFRvIII joins *EGFR* exon 1 to exon 8 and is not expressed in normal tissue [7]. Scored with the same rule against the exon 1 to exon 2 junction, it was positive in 24 of 157 TCGA glioblastomas (15.3%, 95% CI 10.5–21.7), 7 of 514 lower-grade gliomas, and 2 of 9,290 other primary tumors, while GTEx samples carried no EGFRvIII read. The *GNAS* NJ was positive in none of the same 157 glioblastomas, although they had 1,329,781 reads across the NJ and its canonical partner, compared with 24,148 at *EGFR* (Fig. 2B). TCGA tumors sequenced with 2x48 or 2x50 nt reads had a median NJ usage of 0.035% and those with 2x75 or 2x76 nt reads 0.040%, the same as GTEx samples at 2x76 nt (0.040%). The rule also called 3 of 9,961 tumor libraries positive for the study's *RPL22* junction, an exploratory comparison.",
+      "limitations": "EGFRvIII is a large deletion rather than a 2-nt shift, so it shows that the data and the rule can detect a common tumor-specific junction but says nothing about how each pipeline aligns a 2-nt shift.",
+      "data": "TCGA and GTEx v8 junction counts from recount3 via Snaptron, with recount3 read lengths.",
+      "method": "EGFRvIII is Snaptron intron chr7:55,019,366–55,155,829 and the wild-type exon 1 to exon 2 junction chr7:55,019,366–55,142,285; the *RPL22* junction and its canonical partner are chr1:6,193,049–6,197,651 and chr1:6,193,055–6,197,651. Read-length classes use recount3's average input read length."
+    },
+    {
+      "heading": "Paired tumor and adjacent normal samples show no significant tumor excess in 14 cancer types, though the test could miss a twofold excess in three of them.",
+      "body": "In 14 TCGA projects with at least 15 patients having both a primary tumor and an adjacent normal library with at least 1,000 local reads (19 to 108 pairs), no project showed higher NJ usage in the tumor at q < 0.05, and the smallest q was 0.11 (Fig. 2C). In prostate, usage was higher in the tumor in 25 of 50 pairs and lower in 19, with 6 tied; in liver it was higher in 11 of 27 and lower in 9, with 7 tied. When tumor NJ reads were doubled on average by simulation, the test detected the excess in 11 of 14 projects (79%), missing bladder, head and neck, and liver cancer, so it cannot exclude a twofold tumor excess in those three types.",
+      "limitations": "Adjacent normal tissue may carry tumor cells or field effects, and 4 of the 14 projects have fewer than 30 pairs. The paired test is a primary test and falls just short of its own 80% power bar, and the simulation leaves tumors without NJ reads at zero, which understates power where many tumors have none, as in liver.",
+      "data": "TCGA primary tumor and adjacent normal junction counts from recount3 via Snaptron.",
+      "method": "One-sided Wilcoxon signed-rank test of tumor minus normal usage on the non-zero differences, with Benjamini–Hochberg correction across projects, using the first library per patient and sample type. The simulation adds Poisson-distributed reads with a mean equal to each tumor's NJ reads, with a fixed seed."
+    },
+    {
+      "heading": "The peptide alone does not identify the junction, and current reference annotations contain both.",
+      "body": "The 27 nt that encode SLLLPSFHL lie at chr20:58,910,712–58,910,738, in the frame that the 2-nt shift opens. Among 1,035 acceptor and donor shifts of up to 12 nt in 48 GENCODE v48 protein-coding *GNAS* transcripts, three junctions create the peptide: the 2-nt acceptor shift, an 8-nt acceptor shift, and a 4-nt donor shift. Across TCGA they carry 24,755, 1,912, and 216 reads, compared with 60,203,045 for the canonical junction, and 99.2% of reads into the shifted acceptor come from the shared donor (Fig. 2D). The shifted intron is absent from GENCODE release 33, used by the study to define non-annotated junctions [1], and present in releases 44 and 48 as part of transcript GNAS-226 (ENST00000468895, transcript support level 3) [8]. Its translation, UniProt A0A590UJS2 (unreviewed, in reference proteome UP000005640), lacked the peptide in sequence version 1, first released on November 13, 2019, and has carried it at residue 356 since sequence version 2, released on September 29, 2021 [9].",
+      "limitations": "The study gives no coordinates for the junction, so the match rests on its description of “an A3 loss of two nucleotides” and on the peptide [1]. The proteome release used for its peptide filter is not stated, and the database rows are a transcript model and its translation and do not show that normal cells make the protein.",
+      "data": "GENCODE releases 33, 44, and 48; UCSC hg38; UniProt A0A590UJS2 and its UniSave history.",
+      "method": "Each acceptor and donor downstream of the start codon was shifted by up to 12 nt (with an AG acceptor or GT donor) and the transcript translated from its annotated start; junctions whose protein newly contains the peptide are reported. The annotation check looks for the exact intron in every *GNAS* transcript of each release."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The study's own amplicon data may show frequencies far above anything seen here, and a 2-nt shift is where aligners are most likely to differ.",
+      "body": "Amplicon sequencing of four glioma lines plots *GNAS* NJ read frequencies of about 0.04 to 0.15 on an axis labeled “Read Frequency %” [1]. Taken as percentages, they match recount3, but taken as fractions, they lie well above every tumor here. Kwok and colleagues aligned with settings that may place reads differently at a junction 2 nt from its partner [1], and the same libraries have not been re-aligned with them. If recount3 undercounts the shift, the finding that tumors rarely reach 1% could be an artifact of one pipeline. The equality of tumors and normal tissue, which share that pipeline, would be less affected."
+    },
+    {
+      "heading": "The peptide was found on a tumor line by mass spectrometry, so presentation, not a 1% read frequency, decides whether the target is useful.",
+      "body": "Kwok and colleagues detected SLLLPSFHL on HLA-A*02:01 of an unmodified glioblastoma line and showed that a TCR against it killed tumor cells [1]. If cells can present the peptide at usages near those measured here, the 1% cut-off may understate how many tumors carry a usable target, and the inference that few patients qualify would not follow. Equal usage in normal tissue then makes normal-cell presentation the key safety question. Whether normal cells present the peptide is untested, and differences in antigen processing could still separate them from tumor cells."
+    },
+    {
+      "heading": "Bulk usage could hide a minority of tumor cells that use the junction heavily, and the paired test could miss a twofold excess in three types.",
+      "body": "Usage is averaged over every cell in a library, so a small tumor subpopulation splicing the NJ at a high rate would barely move it, and no single-cell data were examined. In the paired tests, a simulated twofold excess was detected in 11 of 14 projects, missing bladder, head and neck, and liver cancer, and 4 projects had fewer than 30 pairs. The equality of tumors and normal tissue is therefore a failure to detect a difference at the bulk level rather than proof that none exists."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Re-align with the study's settings",
+        "plan": "Re-align about 50 TCGA glioblastomas and 50 GTEx brain cortex samples both with the study's published STAR settings on GRCh37 and with recount3's pipeline, and compare NJ usage library by library, with EGFRvIII counted as a positive control in the same libraries.",
+        "outcomes": "Both pipelines giving usage below 1% in more than 90% of the gliomas would confirm that the public call does not hold here. The study's pipeline giving 1% or more in at least 10% of gliomas but under 1% of normal brain would trace the gap to alignment settings and support the original call, and a rise in tumors and normal brain alike would point to alignment artifact."
+      },
+      {
+        "title": "Measure the junction and test the TCR",
+        "plan": "Measure the NJ with UMI-tagged RT-PCR amplicons across *GNAS* exons 12 and 13 in HLA-A*02:01 glioma lines, in glioma biopsies, and in RNA from normal brain, fibroblasts, and adipose tissue. Co-culture HLA-A*02:01 normal cells and glioma lines with T cells carrying the published TCR, and read out interferon-γ release and killing.",
+        "outcomes": "Normal usage within twofold of the glioma lines would show the junction is not tumor-specific in RNA, and TCR activity against normal cells would make it a safety concern. Glioma usage tenfold or more above normal cells would support the original label, and low usage in both with killing of glioma lines only would point to a presentation difference worth mapping."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Do normal cells present SLLLPSFHL on HLA-A*02:01?",
+      "a": "The study detected the peptide by mass spectrometry on an unmodified glioblastoma line [1]. The same immunopeptidomics on HLA-A*02:01 fibroblasts, adipose tissue, and brain, with NJ usage measured in parallel, would show whether usage near 0.04% yields presented peptide in normal cells as it may in tumor cells. Co-culture of those cells with the published TCR would show whether any such presentation is enough to trigger killing."
+    },
+    {
+      "q": "Do permissive alignment settings raise counts for short acceptor shifts in general?",
+      "a": "Reads that end a few bases past a junction 2 nt from its canonical partner can be placed in more than one way, and settings that accept 1-nt overhangs and reads mapping to many loci may resolve them differently from default settings. Re-aligning a few hundred libraries both ways and comparing every 2- to 6-nt acceptor shift would show whether this inflates or deflates such junctions as a class. The answer would matter for every public neojunction called from short reads."
+    }
+  ],
+
+  "prior_art": "Kwok and colleagues described the *GNAS* NJ as public and tumor-wide, showed that its peptide is presented on HLA-A*02:01 and recognized by a TCR that killed glioma cells, and defined the positive-sample rule applied here [1]. A liver cancer study already reported this junction, at the same coordinates, in normal tissue. In a follow-up check in that study, it was carried at two or more reads by 69 of 374 tumors, 3 of 50 matched normal samples, and 27 of 251 GTEx liver samples, without usage levels or the 1% rule [10]. A study showed that junctions thought to be cancer-specific, as a class, also appear in non-cancer tissues [11]. UniProt has carried the peptide since 2021 in entry A0A590UJS2, translated from GENCODE transcript GNAS-226 [8][9]. We add the usage comparison across GTEx tissues and TCGA projects, the per-sample rule applied in recount3 with a positive control, the paired tests, and the check of which junctions encode the peptide.",
+
+  "data": [
+    {
+      "name": "TCGA and GTEx v8 junction counts (recount3 via Snaptron)",
+      "detail": "Reads at the *GNAS* exon 12 donor and exon 13 acceptors, the *EGFR* exon 1 donor, and the *RPL22* exon 2 donor for 11,348 TCGA libraries and 19,214 GTEx samples, with sample metadata and read lengths.",
+      "links": [{"label": "snaptron.cs.jhu.edu", "url": "https://snaptron.cs.jhu.edu/"}, {"label": "rna.recount.bio", "url": "https://rna.recount.bio/"}]
+    },
+    {
+      "name": "Analysis code of Kwok et al. 2025 (SSNIP)",
+      "detail": "Per-sample positivity thresholds for TCGA and GTEx and the glioma tumor-purity table, read at a fixed commit of the public repository.",
+      "links": [{"label": "github.com/dakwok/SSNIP", "url": "https://github.com/dakwok/SSNIP"}]
+    },
+    {
+      "name": "GENCODE releases 33, 44, and 48 and UCSC hg38",
+      "detail": "*GNAS* transcripts for the peptide scan and the annotation history of the shifted intron, and the genome sequence.",
+      "links": [{"label": "gencodegenes.org", "url": "https://www.gencodegenes.org/human/"}, {"label": "hgdownload.soe.ucsc.edu", "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/"}]
+    },
+    {
+      "name": "UniProt A0A590UJS2 and UniSave",
+      "detail": "The current entry and its archived sequence versions, read on December 25, 2026.",
+      "links": [{"label": "uniprot.org", "url": "https://www.uniprot.org/uniprotkb/A0A590UJS2"}]
+    }
+  ],
+
+  "references": [
+    {"n": 1, "text": "Kwok et al. 2025, Nature. “Tumour-wide RNA splicing aberrations generate actionable public neoantigens.”", "url": "https://doi.org/10.1038/s41586-024-08552-0"},
+    {"n": 2, "text": "Kwok D. SSNIP: analysis code for “Tumour-wide RNA splicing aberrations generate actionable public neoantigens” (GitHub repository dakwok/SSNIP, commit 1137698).", "url": "https://github.com/dakwok/SSNIP"},
+    {"n": 3, "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”", "url": "https://doi.org/10.1186/s13059-021-02533-6"},
+    {"n": 4, "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”", "url": "https://doi.org/10.1093/bioinformatics/btx547"},
+    {"n": 5, "text": "Cancer Genome Atlas Research Network 2013, Nature Genetics. “The Cancer Genome Atlas Pan-Cancer analysis project.”", "url": "https://doi.org/10.1038/ng.2764"},
+    {"n": 6, "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”", "url": "https://doi.org/10.1126/science.aaz1776"},
+    {"n": 7, "text": "Gan et al. 2009, Journal of Clinical Neuroscience. “The EGFRvIII variant in glioblastoma multiforme.”", "url": "https://doi.org/10.1016/j.jocn.2008.12.005"},
+    {"n": 8, "text": "Frankish et al. 2023, Nucleic Acids Research. “GENCODE: reference annotation for the human and mouse genomes in 2023.”", "url": "https://doi.org/10.1093/nar/gkac1071"},
+    {"n": 9, "text": "UniProt Consortium 2025, Nucleic Acids Research. “UniProt: the Universal Protein Knowledgebase in 2025.”", "url": "https://doi.org/10.1093/nar/gkae1010"},
+    {"n": 10, "text": "Aygüneş-Jafari 2026, Biomedicines. “Normal-tissue absence, rather than cross-patient prevalence, limits a fixed splice-junction panel in hepatocellular carcinoma: from a pre-specified in silico screen to a genome-wide analysis.”", "url": "https://doi.org/10.3390/biomedicines14102396"},
+    {"n": 11, "text": "David et al. 2020, NAR Cancer. “Putatively cancer-specific exon–exon junctions are shared across patients and present in developmental and other non-cancer cells.”", "url": "https://doi.org/10.1093/narcan/zcaa001"}
+  ],
+
+  "sketch": "sketches/gnas-neojunction.svg"
+}

@@ -1,0 +1,25 @@
+number	field	source	note
+436	summary	[7]	Plage et al. 2025: "LOY was detectable in 436 (25.6%) ... of the 1,704 analyzable carcinomas" (Results)
+1,704	summary	[7]	Plage et al. 2025: 1,704 informative urothelial carcinoma spots from male patients (Results; abstract "26.0% of 1,704")
+26	summary	[7]	Plage et al. 2025: "LOY was found in 26% of 1,704 analyzable urothelial carcinomas" (Discussion); 436/1,704 = 25.6%
+18	summary	[8]	Stańkowska et al. 2024: "only 18% of non-cancerous samples showed LOY in more than 10% of cells" (Discussion)
+205	summary	[8]	Stańkowska et al. 2024: non-cancerous samples from bladder mucosa (n = 205), figure legend on LOY by PAR1 BAF
+10	summary	[8]	Stańkowska et al. 2024: LOY threshold of more than 10% of cells
+17	prior_art	[14]	Malone et al. 2025 abstract: loss of Y fraction in pre-transplant healthy proximal tubules (17%)
+0	figures[0].caption; evidence[0].body	identifier	cold-storage time of the fresh samples (hours) in the oesophagus dataset
+12	evidence[0].body	identifier	cold-storage time point (hours)
+24	evidence[0].body	identifier	cold-storage time point (hours)
+72	figures[0].caption; evidence[0].body	identifier	cold-storage time point (hours)
+5	evidence[0].method	parameter	minimum expected Y UMIs for an informative cell (ynull.py MIN_EXPECTED_Y)
+10	figures[0].caption; figures[1].caption; evidence[1].method; evidence[2].body	parameter	minimum expected Y UMIs for a deeply sequenced cell (02_oesophagus.py, 03_tissues.py DEEP)
+100	evidence[0].method; evidence[2].method	parameter	minimum cells per stratum in matched schemes
+1,000	evidence[0].method	parameter	bootstrap resamples of cells
+95	summary; figures[0].caption; figures[1].caption	parameter	confidence level of intervals
+500	figures[1].caption; evidence[2].body	parameter	minimum informative cells for a tissue sample to be shown (03_tissues.py MIN_INF)
+50	figures[1].caption	parameter	minimum deeply sequenced cells for a bar in Fig. 2B (06_fig2.py MIN_DEEP)
+10,000	figures[1].caption	parameter	scale of Y UMIs per 10,000 UMIs
+1	evidence[0].method	parameter	the term (1 - r) in the dropout probability
+60	terms.levels[1].plan	parameter	age threshold of the proposed experiment (years)
+0.5	terms.levels[1].outcomes	parameter	Y-null share (%) of activator-positive cells that would support the hypothesis in the proposed experiment
+2	terms.levels[1].outcomes	parameter	number of men (of 10) needed for that outcome
+0.1	terms.levels[1].outcomes	parameter	Y-null share (%) below which the gate's assumption would stand in the proposed experiment

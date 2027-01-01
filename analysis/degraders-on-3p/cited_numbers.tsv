@@ -1,0 +1,20 @@
+number	field	source	note
+56	summary; prior_art	[5]	Luo et al. 2022 screened a panel of 56 cell lines with dBET1 and MZ1 (abstract)
+869	prior_art	[20]	Umeta et al. 2026 profiled HBC-8 by PRISM in 869 cancer cell lines (abstract and Results)
+2.5	evidence[3].body; evidence[3].method; data	parameter	PRISM Repurposing screening dose in µM (Corsello et al. 2020 [7]; 24Q2 release readme)
+5	evidence[3].body; evidence[3].method; data	parameter	PRISM treatment length in days (Corsello et al. 2020 [7]; 24Q2 release readme)
+200	evidence[3].method	parameter	minimum number of lines per treatment in the PRISM ranking (07_prism.py)
+0.8	evidence[1].method; evidence[3].method	parameter	DepMap 3p loss threshold, median relative copy number (05_depmap.py, 07d_prism_arms.py)
+0.9	evidence[1].method	parameter	lower bound of the DepMap 3p-intact range (05_depmap.py)
+1.15	evidence[1].method; evidence[3].method	parameter	upper bound of the DepMap intact range; gain above it (05_depmap.py, 07d_prism_arms.py)
+-0.15	evidence[1].method	parameter	CPTAC 3p loss threshold, median WES log2 copy ratio (04_cptac.py)
+-0.05	evidence[1].method	parameter	CPTAC 3p-intact threshold, median WES log2 copy ratio (04_cptac.py)
+-0.5	evidence[2].body; evidence[2].method	parameter	Chronos dependency cutoff (05_depmap.py)
+-1	evidence[0].method; evidence[2].method	identifier	arm-call code for loss (Taylor et al. 2018) and Chronos scale anchor (median of common essential genes, Dempster et al. 2021 [14])
+-2	evidence[0].method	identifier	GISTIC2 thresholded code for deep deletion
+0	evidence[2].method	identifier	Chronos scale anchor (no effect)
+37	evidence[3].method	parameter	number of autosomal arms other than 3p and 3q in the aneuploidy score (07d_prism_arms.py)
+1.5	terms.levels[0].outcomes; terms.levels[1].outcomes	parameter	fold-shift threshold for a strong result in the proposed experiments
+1.3	terms.levels[1].outcomes	parameter	fold-shift below which the proposed dosage-editing experiment would count as a small effect
+44	data	identifier	GENCODE release number
+1.2	data; evidence[1].data	identifier	CPTAC pan-cancer data freeze version

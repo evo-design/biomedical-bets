@@ -1,0 +1,250 @@
+{
+ "slug": "compara-mouse-gaps",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Research data",
+ "modality": "Data quality",
+ "topics": [
+  "Orthology",
+  "Model organisms",
+  "Databases"
+ ],
+ "title": "Legacy Ensembl Compara may leave about 260 human genes without their consensus mouse ortholog, including *PTEN*",
+ "short": "Compara mouse gaps",
+ "card": "Ensembl's legacy gene trees give no mouse ortholog for 258 human genes that other databases match, many apparently in error. Mouse results mapped through them silently lose disease genes such as *PTEN*.",
+ "significance": "Ensembl, a genome database used by researchers to match human genes with their mouse counterparts (orthologs), may leave about 260 human genes unmatched in its legacy gene-tree tables, although other databases agree on the partner. Some of these genes have diverged enough to justify the omission. But most pairs are each other's closest match across the two species, and the list includes clear misses such as the tumor suppressor *PTEN*, whose human and mouse proteins are 99.8% identical. In release 116, 258 such genes lack a mouse ortholog. This matters because researchers still translate mouse results into human genes through these tables, directly or through common software, and the step silently drops well-studied disease genes such as *PTEN*, *BRD4*, and *VHL*.",
+ "summary": "We propose that the legacy gene-tree ortholog calls of Ensembl Compara leave about 260 human protein-coding genes without the mouse ortholog that other resources agree on, and that many of these omissions, including *PTEN*, are errors rather than judgments about divergent genes. Orthologs are genes in two species that descend from a single gene in their common ancestor. Translating mouse gene lists into human genes through them, or the reverse, is a routine step in genomics, often done through Ensembl BioMart, the biomaRt package [1], the Ensembl REST interface, or g:Profiler [2]. Compara, Ensembl's comparative genomics resource, calls orthologs from phylogenetic trees built for each gene family [3], and Ensembl has begun moving to a new platform, now in beta, while its legacy releases remain online [4]. Other resources assign orthologs by other means, among them the homology classes of Mouse Genome Informatics (MGI) [5], NCBI Orthologs, and HCOP, a tool of the HUGO Gene Nomenclature Committee that counts how many resources support each human-mouse pair [6]. Gene annotation is known to change orthology calls [7], and the choice of one canonical protein per gene can make near-identical orthologs differ greatly in length [8]. But a set of clear human-mouse misses in Compara had not been described.\n\nWe kept only pairs that MGI, NCBI, and at least three HCOP resources other than Ensembl agree are one to one, which gave 16,221 human genes. Of these, 258 have no mouse ortholog of any kind in BioMart release 116, and the count was 260, 234, and 231 in releases 113 to 115 (Fig. 1A). For 178 genes, including *PTEN*, *POLD3*, and *SETD1A*, the ortholog was missing in all four releases. *BRD4* and *PPP2R1A* lost theirs only in release 116, and *VHL* lacked one in releases 113 and 116 (Fig. 1B). The gap pairs are less similar overall than 1,000 length-matched pairs that Ensembl does link (median identity 75.4% against 88.2%), and 83 (32.2%) fall below the 5th percentile of the controls (Fig. 1C). The set therefore mixes errors with divergent genes. Still, 230 of the 258 are reciprocal best hits, compared with 993 of 1,000 controls. In a reciprocal best hit, each protein is the other's closest match in the other species. In an exploratory split, 165 are reciprocal best hits at normal identity, at or above the controls' 5th percentile (Fig. 1D). Human and mouse *PTEN* are 99.8% identical.\n\nIn a random sample of 40 gap genes (20 missing in all four releases and 20 in some), the human gene and its mouse partner lie in different Compara gene trees for 32, and 7 more share a tree but meet only at a node marked as a gene duplication, as for *PPP2R1A* (Fig. 1D). In an exploratory check across all 258, only 48 pairs share an ortholog in any third species, compared with all 1,000 controls. Of 5,174 mouse genes with a lethal single-gene mutation in MGI and a consensus human partner, mapping through Compara 116 silently drops 65 (1.26%), 27 of them disease or cancer genes such as *PTEN*, *BRD4*, and *VHL*. Ensembl's new platform pairs 218 of the 258 human genes with a mouse gene, 204 of them with the MGI partner. But it leaves 260 of the same 16,221 genes unpaired, and the legacy Compara pairs 220 of those. The most direct test would be for Ensembl curators to review the 165 high-identity reciprocal pairs, and for groups that mapped mouse genes through legacy releases to check whether the dropped genes change their results.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Four-panel figure: bars of strict one-to-one human genes without an Ensembl mouse ortholog in releases 113 to 116 (260, 234, 231, and 258), 178 of them missing in all four; a grid showing that PTEN, POLD3, and SETD1A lack a mouse ortholog in every release, BRD4 and PPP2R1A only in release 116, and VHL in releases 113 and 116, with most restored on the new platform; histograms of human-mouse protein identity for gap genes and controls; and stacked bars dividing the gap genes by identity and best-hit status and a 40-gene sample by gene-tree membership.",
+   "caption": "Ensembl's legacy Compara leaves about 260 strictly agreed one-to-one human genes without a mouse ortholog, many of them likely errors. (A) Genes among 16,221 strict one-to-one pairs (agreed by MGI, NCBI, and at least three HCOP resources other than Ensembl) with no mouse ortholog in the BioMart table of each release; dark, missing in all four releases. (B) Releases in which six named genes have a mouse ortholog (filled squares), and whether the new Ensembl platform pairs them with the MGI partner (New platform). Percentages give human-mouse protein identity. (C) Identity of the human protein to its MGI mouse partner for the gap genes and for 1,000 length-matched pairs that Ensembl 116 links one to one; dashed line, 5th percentile of the controls; triangles, five known distant pairs, human-mouse pairs with a known real difference (such as human *CXCL8* with mouse *Cxcl1*, since mice lack *CXCL8*), used as positive controls. (D) Top, the gap genes divided by identity (at or above the control 5th percentile, \"normal\") and reciprocal best-hit status (exploratory); bottom, a random sample of 40 gap genes (20 missing in all four releases and 20 in some) classified from the Compara 116 gene trees.",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "In Ensembl 116, 258 of 16,221 strictly agreed one-to-one human genes have no mouse ortholog, and 178 have lacked one in every release since 113",
+   "body": "Of 19,259 HGNC protein-coding genes with an Ensembl gene ID, 16,450 have a single mouse partner in the MGI homology classes of December 2026 [5]. Requiring that NCBI Orthologs name the same partner and that at least three HCOP resources other than Ensembl support the pair leaves 16,221 genes [6]. The BioMart table of release 116 lists no mouse ortholog of any type for 258 of them (1.59%), compared with 260, 234, and 231 in releases 113, 114, and 115. Of the 258, 178 lacked an ortholog in all four releases and 80 had one in at least one earlier release. *PTEN*, *POLD3*, and *SETD1A* lacked a mouse ortholog in all four, *BRD4* and *PPP2R1A* had one until release 115, and *VHL* had one only in releases 114 and 115.",
+   "limitations": "The strict set rests on MGI, NCBI, and HCOP, which share some inputs, so their agreement is not fully independent. A missing ortholog is a property of the database and does not by itself show which resource is right.",
+   "data": "Ensembl BioMart archives for releases 113 to 116 (human genes with mouse homolog attributes); HGNC complete set (December 18, 2026); MGI HOM_MouseHumanSequence and MRK_ENSEMBL reports; NCBI gene_orthologs and HCOP human-mouse 15-column file (both December 26, 2026)",
+   "method": "Starting from HGNC protein-coding genes with an Ensembl gene ID listed in the BioMart 116 table, a gene is in the strict set if its pooled MGI homology classes give it exactly one mouse partner with no other human partner, NCBI pairs it with the same mouse gene, and at least three HCOP resources other than Ensembl support the pair. A gene is a gap gene in a release if BioMart lists no mouse gene for it."
+  },
+  {
+   "heading": "Most gap pairs are reciprocal best hits, although as a group they are less conserved than ordinary orthologs",
+   "body": "The median gap gene's protein is 75.4% identical to its MGI mouse partner (interquartile range 57.1% to 89.9%), compared with 88.2% (78.8% to 95.3%) for 1,000 length-matched pairs that Ensembl 116 links one to one, a difference of 12.85 points (95% CI 9.7 to 16.5). In all, 83 gap pairs (32.2%) fall below the controls' 5th percentile of 61.6%, as do all five positive-control pairs with a known human-mouse difference. Yet 230 of the 258 (89.1%) are reciprocal best hits, compared with 993 of 1,000 controls (99.3%). Combining both measures, 165 are reciprocal best hits at normal identity, 10 have normal identity without being reciprocal best hits, 24 reach normal identity only with another mouse isoform, and 59 stay low on every isoform, 49 of them still reciprocal best hits. *PTEN* and *PPP2R1A* are 99.8% identical to their mouse partners, *BRD4* 95.7%, *SETD1A* 90.6%, *POLD3* 84.5%, and *VHL* 73.7%. For 65 gap pairs (25.2%), one of the two proteins was more than 25% longer than the other, compared with 60 controls (6.0%). For *PTEN*, the mouse protein has 572 residues, compared with 403 for the human protein.",
+   "limitations": "Identity cannot tell a true ortholog from a recent duplicate that has a close second copy. The four groups are an exploratory split that depends on one identity cutoff and on the protein chosen for each gene, so their boundaries are approximate. Identity counts human residues only, so extra mouse sequence is not penalized.",
+   "data": "Proteins used by Compara 116 (homology dumps and Ensembl 116 peptide files), Ensembl REST canonical proteins where Compara has none, and seven RefSeq proteins for partners without an Ensembl protein",
+   "method": "Global alignment with BLOSUM62 (gap open 10, extend 0.5, free end gaps); identity is the share of human residues matched by an identical mouse residue. Each gap gene was matched to four control genes of similar protein length, subsampled to 1,000, and the interval is a bootstrap of the median difference. Reciprocal best hits come from MMseqs2 searches of the primary-assembly proteomes in both directions, with one protein per gene, the one Compara uses or else the longest [9]; normal identity means at or above the control 5th percentile."
+  },
+  {
+   "heading": "Most gaps in a sample of 40 arise because Compara places the human gene and its mouse partner in separate gene trees",
+   "body": "In a random sample of 40 gap genes, 20 missing in all four releases and 20 missing only in some, the Ensembl REST interface placed the human gene and its MGI partner in different gene trees for 32, including all 20 persistent genes and 12 intermittent ones such as *BRD4*. In 25 of these, the mouse gene's tree held no human gene at all. Seven more, all intermittent, shared a tree but met only at a node labeled a duplication, as for *PPP2R1A*, which joins mouse *Ppp2r1a* through a Bilateria duplication despite 99.8% identity. The mouse partner of *GNG7* was in no tree. In an exploratory check across all 258, only 48 pairs share an ortholog in any third species, compared with all 1,000 controls. Of the mouse partners, 17 are absent from Compara and 16 are paired with a different human gene, as mouse *Vhl* is with the primate retrogene *VHLL*. Only 85 human gap genes have a rat ortholog, compared with 972 controls.",
+   "limitations": "The sample covers 40 of the 258 genes, the checks across all 258 are exploratory, and why the trees split was not determined. For 4 of the 32 split pairs, including *MMP10* and *BRD4*, the dumps still list orthologs shared with a third species, so the tree identifiers and the dumps do not agree in every case. Compara does not store paralogs between species, so pairs within one tree were classed by the event at their common ancestor node.",
+   "data": "Ensembl REST 116 (gene-tree membership, homology, and lookup endpoints); Compara 116 human and mouse homology dumps",
+   "method": "A random sample of 20 persistent and 20 intermittent gap genes. Separate trees means that the gene-tree identifiers of the human gene and its mouse partner differ. Third-species sharing asks whether any species holds an ortholog of both genes in the Compara 116 dumps."
+  },
+  {
+   "heading": "Mapping mouse genes with lethal mutations through Compara 116 silently drops 65 of them, including *PTEN*, *BRD4*, and *VHL*",
+   "body": "MGI annotates 5,792 mouse genes to a lethality phenotype through single-gene mutant genotypes (knockouts and other engineered alleles, as well as chemically induced, spontaneous, and insertional mutations), and 5,174 of them map to a human gene under the strict rule. Translating these through Compara 116 loses 65 (1.26%) without any warning, and requiring one-to-one orthologs loses 99 (1.91%). Of the 65, 27 are disease genes in GenCC or cancer genes in OncoKB, among them *PTEN*, *BRD4*, *VHL*, *PPP2R1A*, *POLD3*, *SETD1A*, *KDM5C*, and *GNAQ*. Compara orthologs reach users through biomaRt [1], the Ensembl REST interface, g:Profiler [2], and tools built on them. A 2026 study mapped a mouse single-nucleus dataset to human genes with Ensembl release 116 one-to-one orthologs [10].",
+   "limitations": "Lethality genes stand in for a typical gene list, and whether a dropped gene changes a conclusion depends on the analysis. No published result has yet been shown to change because of these gaps.",
+   "data": "MGI_GenePheno and VOC_MammalianPhenotype reports; GenCC submissions; OncoKB cancer gene list; BioMart release 116",
+   "method": "Lethality phenotypes are the 56 Mammalian Phenotype terms whose names contain lethality, counted for single-gene genotypes of any allele type. A mappable gene is dropped if its human partner is a gap gene, or, with the one-to-one filter, if BioMart 116 lists no one-to-one ortholog between the two. Disease genes have a definitive, strong, or moderate GenCC classification [11], and cancer genes are on the OncoKB list [12]."
+  }
+ ],
+ "against": [
+  {
+   "heading": "A third of the gap pairs are divergent enough that leaving them without an ortholog call may be justified",
+   "body": "The gap genes are less conserved than ordinary orthologs, and 83 of the 258 fall below the controls' 5th percentile of identity. Of these, 59 stay low on every mouse isoform, among them the chemokine genes *CCL1*, *CCL25*, *CCL26*, and *CXCL11*, the defensin genes *DEFB1* and *DEFB126*, and genes for small secreted proteins, where withholding a call is defensible. The five positive-control pairs with known human-mouse differences fall in the same range, so identity does detect real divergence. The count of 258 is therefore an upper bound on the errors, and the likely errors are closer to the 165 reciprocal best hits at normal identity."
+  },
+  {
+   "heading": "Ensembl's new platform already pairs most of these genes, so the gap may close as legacy releases retire",
+   "body": "The 2026_04 release of the new Ensembl platform [4] gives 218 of the 258 human genes a mouse homolog, 204 of them the MGI partner (matched by gene name or stable ID), including *PTEN*, *BRD4*, *VHL*, *POLD3*, and *SETD1A*. Users who switch avoid most of these gaps. The legacy releases remain online, however, and tools that call BioMart or the REST interface still read them. The new platform also leaves *PPP2R1A* unpaired and gives no mouse homolog to 260 of the same 16,221 genes, 220 of which the legacy Compara does pair."
+  },
+  {
+   "heading": "The consensus that defines the gap set is partly circular, because MGI, NCBI, and HCOP draw on overlapping sources",
+   "body": "HCOP counts support from resources such as OMA and PANTHER that also inform other orthology sets, so a pair that MGI, NCBI, and HCOP all accept is not confirmed by fully independent methods. Because HCOP's count already includes these resources, checking the gap genes against them directly would not be an independent test. Identity and reciprocal best hits also cannot detect a recent duplicate in one species, so a few of the 165 likely errors could be pairs where Compara correctly detected a more complex history."
+  },
+  {
+   "heading": "The share of genes lost in a typical mapping is small, and no published conclusion has been shown to depend on it",
+   "body": "Mapping genes with lethal mutations through Compara 116 loses 1.26% of them, and analyses that work at the level of pathways or large gene sets may barely change. Tools that map genes through a consensus resource such as HCOP are unaffected by design. The cost falls on studies that follow individual genes, where losing *PTEN*, *BRD4*, or *VHL* without warning could matter. That cost has not been measured on published work."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Curator review of the high-identity pairs",
+    "plan": "Ask Ensembl Compara curators to inspect the 165 reciprocal best hits at normal identity, starting with *PTEN*, *PPP2R1A*, and *BRD4*, and record for each whether the pair is a missed ortholog, a recent duplication, or an annotation problem in one species.",
+    "outcomes": "If most are confirmed as missed orthologs, the claim holds, and the legacy tables should be fixed or users warned. If many turn out to be duplications with close second copies, the error set is smaller than estimated. If few are confirmed, the gap mainly reflects real biology."
+   },
+   {
+    "title": "Find why the gene trees split",
+    "plan": "Trace the clustering step that assigns genes to families for the 32 split-tree genes in the sample, and test whether rodent-specific sequence features, gene models, or patch copies drive the split.",
+    "outcomes": "A shared cause, such as one clustering parameter, would explain most gaps and point to a single fix. Several unrelated causes would suggest a gene-by-gene repair, and no identifiable cause would leave the split unexplained."
+   },
+   {
+    "title": "Re-map published mouse gene lists",
+    "plan": "Collect studies that translated mouse genes to human genes through Ensembl orthologs, re-map their lists through HCOP or the new platform, and count how often dropped genes were among their reported hits.",
+    "outcomes": "If dropped genes such as *PTEN* were among key hits in several studies, the gaps changed published conclusions. If they rarely appear, the problem is real but mostly harmless in practice."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Which tools read the legacy Compara orthologs?",
+   "a": "BioMart and the biomaRt package [1], the Ensembl REST interface for release 116, and g:Profiler's g:Orth [2] all return Compara orthologs, as do packages that call them. Tools that map genes through a consensus resource such as HCOP avoid the gap."
+  },
+  {
+   "q": "How should mouse genes be mapped to human genes for now?",
+   "a": "Using a consensus resource, such as HCOP with a minimum number of supporting databases or the MGI homology classes, recovers all 258 genes by construction, and the new Ensembl platform pairs 204 of them with the MGI partner. Whatever the source, checking that genes such as *PTEN* survive the mapping catches the most visible losses."
+  },
+  {
+   "q": "Do rats and other rodents show the same gaps?",
+   "a": "Only 85 of the 258 human gap genes have a rat ortholog in Compara 116, compared with 972 of 1,000 controls. This fits the idea that the trees separate rodent genes as a group. Whether the same holds for other rodents and for monkeys has not been counted across the whole set."
+  }
+ ],
+ "prior_art": "We found no earlier description of this set of genes. Ensembl's documentation notes that some homologs are classed only as possible orthologs when their common ancestor is a weakly supported duplication. Gene annotation is known to change orthology calls [7], and the choice of canonical protein can pair near-identical orthologs of very different lengths [8]. The orthology tables used here are public [3][4][5][6]. We add the count of human genes that the legacy Compara leaves without a mouse ortholog despite agreement elsewhere, the named misses such as *PTEN*, *BRD4*, and *VHL*, the finding that most of them are caused by split gene trees, and the measured loss when mouse gene lists are mapped through the legacy Compara.",
+ "data": [
+  {
+   "name": "Ensembl BioMart archives 113 to 116",
+   "detail": "Human genes with mouse homolog attributes (gene, symbol, orthology type, percent identity) for each release.",
+   "links": [
+    {
+     "label": "ensembl.org archives",
+     "url": "https://www.ensembl.org/info/website/archives/index.html"
+    }
+   ]
+  },
+  {
+   "name": "Ensembl Compara 116 and Ensembl 116 proteins",
+   "detail": "Human and mouse protein-default homology dumps, peptide files, and REST responses for gene trees, homology, and lookups.",
+   "links": [
+    {
+     "label": "ftp.ensembl.org release-116",
+     "url": "https://ftp.ensembl.org/pub/release-116/"
+    },
+    {
+     "label": "rest.ensembl.org",
+     "url": "https://rest.ensembl.org/"
+    }
+   ]
+  },
+  {
+   "name": "New Ensembl platform homology",
+   "detail": "Human homology file of the new platform (2026_04 release, homology dated July 13, 2026).",
+   "links": [
+    {
+     "label": "ftp.ebi.ac.uk ensemblorganisms",
+     "url": "https://ftp.ebi.ac.uk/pub/ensemblorganisms/"
+    }
+   ]
+  },
+  {
+   "name": "HGNC and HCOP",
+   "detail": "HGNC complete set (December 18, 2026) and the HCOP human-mouse 15-column file with supporting resources (December 26, 2026).",
+   "links": [
+    {
+     "label": "genenames.org",
+     "url": "https://www.genenames.org/download/"
+    }
+   ]
+  },
+  {
+   "name": "MGI reports",
+   "detail": "HOM_MouseHumanSequence, MRK_ENSEMBL, MGI_GenePheno, and VOC_MammalianPhenotype (December 2026).",
+   "links": [
+    {
+     "label": "informatics.jax.org",
+     "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+    }
+   ]
+  },
+  {
+   "name": "NCBI Orthologs and RefSeq",
+   "detail": "gene_orthologs file (human-mouse pairs, December 26, 2026) and seven RefSeq proteins for partners without an Ensembl protein.",
+   "links": [
+    {
+     "label": "ftp.ncbi.nlm.nih.gov gene",
+     "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/"
+    }
+   ]
+  },
+  {
+   "name": "GenCC and OncoKB",
+   "detail": "GenCC gene-disease submissions and the OncoKB cancer gene list.",
+   "links": [
+    {
+     "label": "thegencc.org",
+     "url": "https://thegencc.org/"
+    },
+    {
+     "label": "oncokb.org",
+     "url": "https://www.oncokb.org/cancer-genes"
+    }
+   ]
+  }
+ ],
+ "sketch": "sketches/compara-mouse-gaps.svg",
+ "references": [
+  {
+   "n": 1,
+   "text": "Durinck et al. 2009, Nature Protocols. “Mapping identifiers for the integration of genomic datasets with the R/Bioconductor package biomaRt.”",
+   "url": "https://doi.org/10.1038/nprot.2009.97"
+  },
+  {
+   "n": 2,
+   "text": "Kolberg et al. 2023, Nucleic Acids Research. “g:Profiler—interoperable web service for functional enrichment analysis and gene identifier mapping (2023 update).”",
+   "url": "https://doi.org/10.1093/nar/gkad347"
+  },
+  {
+   "n": 3,
+   "text": "Vilella et al. 2009, Genome Research. “EnsemblCompara GeneTrees: complete, duplication-aware phylogenetic trees in vertebrates.”",
+   "url": "https://doi.org/10.1101/gr.073585.107"
+  },
+  {
+   "n": 4,
+   "text": "Dyer et al. 2025, Nucleic Acids Research. “Ensembl 2025.”",
+   "url": "https://doi.org/10.1093/nar/gkae1071"
+  },
+  {
+   "n": 5,
+   "text": "Baldarelli et al. 2024, Genetics. “Mouse Genome Informatics: an integrated knowledgebase system for the laboratory mouse.”",
+   "url": "https://doi.org/10.1093/genetics/iyae031"
+  },
+  {
+   "n": 6,
+   "text": "Seal et al. 2023, Nucleic Acids Research. “Genenames.org: the HGNC resources in 2023.”",
+   "url": "https://doi.org/10.1093/nar/gkac888"
+  },
+  {
+   "n": 7,
+   "text": "Prieto-Baños et al. 2025, Bioinformatics. “Annotation matters: the effect of structural gene annotation on orthology inference.”",
+   "url": "https://doi.org/10.1093/bioinformatics/btaf365"
+  },
+  {
+   "n": 8,
+   "text": "Insana et al. 2024, NAR Genomics and Bioinformatics. “Improved selection of canonical proteins for reference proteomes.”",
+   "url": "https://doi.org/10.1093/nargab/lqae066"
+  },
+  {
+   "n": 9,
+   "text": "Steinegger and Söding 2017, Nature Biotechnology. “MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets.”",
+   "url": "https://doi.org/10.1038/nbt.3988"
+  },
+  {
+   "n": 10,
+   "text": "Zhang et al. 2026, Briefings in Bioinformatics. “A calibration protocol for integrative single-cell and spatial analyses of white-matter disease.”",
+   "url": "https://doi.org/10.1093/bib/bbag693"
+  },
+  {
+   "n": 11,
+   "text": "DiStefano et al. 2022, Genetics in Medicine. “The Gene Curation Coalition: a global effort to harmonize gene–disease evidence resources.”",
+   "url": "https://doi.org/10.1016/j.gim.2022.04.017"
+  },
+  {
+   "n": 12,
+   "text": "Chakravarty et al. 2017, JCO Precision Oncology. “OncoKB: a precision oncology knowledge base.”",
+   "url": "https://doi.org/10.1200/PO.17.00011"
+  }
+ ]
+}

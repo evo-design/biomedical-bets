@@ -1,0 +1,290 @@
+{
+ "by_cohort": {
+  "BRCA": {
+   "rank": 1882,
+   "rho": 0.135,
+   "tested": 15129
+  },
+  "CCRCC": {
+   "rank": 1,
+   "rho": 0.666,
+   "tested": 14173
+  },
+  "COAD": {
+   "rank": 3191,
+   "rho": 0.087,
+   "tested": 14938
+  },
+  "GBM": {
+   "rank": 1,
+   "rho": 0.525,
+   "tested": 14627
+  },
+  "HNSCC": {
+   "rank": 47,
+   "rho": 0.334,
+   "tested": 14425
+  },
+  "LSCC": {
+   "rank": 1,
+   "rho": 0.715,
+   "tested": 14565
+  },
+  "LUAD": {
+   "rank": 35,
+   "rho": 0.409,
+   "tested": 14541
+  },
+  "OV": {
+   "rank": 13,
+   "rho": 0.43,
+   "tested": 15049
+  },
+  "PDAC": {
+   "rank": 17,
+   "rho": 0.364,
+   "tested": 14803
+  },
+  "UCEC": {
+   "rank": 1,
+   "rho": 0.499,
+   "tested": 14488
+  }
+ },
+ "by_cohort_summary": {
+  "rank1": 4,
+  "top50": 8
+ },
+ "cptac": {
+  "atp9a_above_atp9b": 9,
+  "cohorts": 10,
+  "forward_adj_atp9b_median": 0.425,
+  "forward_max": 0.715,
+  "forward_max_cohort": "LSCC",
+  "forward_median": 0.419,
+  "forward_min": 0.087,
+  "forward_min_cohort": "COAD",
+  "forward_positive": 10,
+  "n_max": 119,
+  "n_min": 56,
+  "paralog_adj_atp9a_median": 0.079,
+  "paralog_by_cohort": {
+   "BRCA": -0.015,
+   "CCRCC": -0.12,
+   "COAD": 0.151,
+   "GBM": -0.089,
+   "HNSCC": 0.101,
+   "LSCC": 0.164,
+   "LUAD": -0.209,
+   "OV": 0.099,
+   "PDAC": -0.202,
+   "UCEC": 0.071
+  },
+  "paralog_median": 0.028,
+  "pp_median": 0.51,
+  "pp_positive": 10,
+  "reverse_median": 0.089,
+  "tumors": 946
+ },
+ "egtex": {
+  "Colon": {
+   "n": 76,
+   "rho": 0.2
+  },
+  "Liver": {
+   "n": 55,
+   "rho": -0.05
+  },
+  "Lung": {
+   "n": 109,
+   "rho": -0.04
+  },
+  "Thyroid": {
+   "n": 130,
+   "rho": 0.1
+  },
+  "own_rna_itfg1": {
+   "Colon": -0.02,
+   "Liver": 0.01,
+   "Lung": 0.1,
+   "Thyroid": 0.1
+  },
+  "own_rna_median_max": 0.16,
+  "own_rna_median_min": 0.1,
+  "pooled": {
+   "atp9b_rho": 0.014,
+   "rank": 3992,
+   "rho": 0.058,
+   "samples": 370,
+   "se": 0.056,
+   "tested": 18807
+  }
+ },
+ "lines": {
+  "CCLE": {
+   "PP_both_RNAs": 0.465,
+   "PP_both_RNAs_n": 363,
+   "atp9a_rank": 1,
+   "atp9b_rank": 2116,
+   "cn_forward": 0.128,
+   "cn_forward_adj_ATP9A_RNA": 0.043,
+   "cn_forward_adj_ATP9A_RNA_n": 363,
+   "cn_forward_n": 363,
+   "cn_own_RNA": 0.158,
+   "cn_own_RNA_n": 363,
+   "cn_region": {
+    "genes_20q": 657,
+    "lines": 363,
+    "rho_20q": 0.82,
+    "rho_other": 0.03
+   },
+   "forward": 0.572,
+   "forward_adj_ATP9B": 0.574,
+   "forward_adj_ATP9B_n": 363,
+   "forward_n": 363,
+   "paralog": 0.062,
+   "paralog_adj_ATP9A": 0.079,
+   "paralog_adj_ATP9A_n": 363,
+   "paralog_n": 363,
+   "protein_rank_atp9b": 2,
+   "protein_rank_itfg1": 1,
+   "protein_rank_itgb1": 4173,
+   "protein_rank_slc2a1": 5548,
+   "protein_rank_tfrc": 5184,
+   "protein_rho_atp9b": 0.314,
+   "protein_rho_itfg1": 0.572,
+   "protein_rho_itgb1": -0.047,
+   "protein_rho_slc2a1": -0.082,
+   "protein_rho_tfrc": -0.072,
+   "proteins_tested": 7482,
+   "reverse": 0.014,
+   "reverse_n": 363,
+   "rna_tested": 13259,
+   "second_rna": "SALL4",
+   "second_rna_rho": 0.29,
+   "top10_on_20q": 6
+  },
+  "ProCan": {
+   "PP_both_RNAs": 0.219,
+   "PP_both_RNAs_n": 72,
+   "atp9a_rank": 1,
+   "atp9b_rank": 78,
+   "cn_forward": 0.101,
+   "cn_forward_adj_ATP9A_RNA": 0.016,
+   "cn_forward_adj_ATP9A_RNA_n": 214,
+   "cn_forward_n": 214,
+   "cn_own_RNA": 0.148,
+   "cn_own_RNA_n": 405,
+   "cn_region": {
+    "genes_20q": 657,
+    "lines": 405,
+    "rho_20q": 0.85,
+    "rho_other": 0.0
+   },
+   "forward": 0.518,
+   "forward_adj_ATP9B": 0.499,
+   "forward_adj_ATP9B_n": 214,
+   "forward_n": 214,
+   "paralog": 0.208,
+   "paralog_adj_ATP9A": 0.135,
+   "paralog_adj_ATP9A_n": 214,
+   "paralog_n": 214,
+   "protein_rank_itgb1": 3230,
+   "protein_rank_slc2a1": 3732,
+   "protein_rank_tfrc": 460,
+   "protein_rho_itgb1": -0.07,
+   "protein_rho_slc2a1": -0.109,
+   "protein_rho_tfrc": 0.061,
+   "proteins_tested": 4058,
+   "reverse": 0.066,
+   "reverse_n": 77,
+   "rna_tested": 13466,
+   "second_rna": "PLK2",
+   "second_rna_rho": 0.302
+  }
+ },
+ "procan_lines": 406,
+ "protein_coupling": {
+  "normal": {
+   "CCRCC_ATP9A": {
+    "n": 80,
+    "rho": 0.605
+   },
+   "CCRCC_ATP9B": {
+    "n": 80,
+    "rho": 0.044
+   },
+   "COAD_ATP9A": {
+    "n": 87,
+    "rho": 0.076
+   },
+   "HNSCC_ATP9A": {
+    "n": 62,
+    "rho": 0.264
+   },
+   "HNSCC_ATP9B": {
+    "n": 37,
+    "rho": 0.039
+   },
+   "LSCC_ATP9A": {
+    "n": 99,
+    "rho": 0.328
+   },
+   "LSCC_ATP9B": {
+    "n": 99,
+    "rho": -0.063
+   },
+   "LUAD_ATP9A": {
+    "n": 101,
+    "rho": 0.234
+   },
+   "LUAD_ATP9B": {
+    "n": 101,
+    "rho": -0.064
+   },
+   "PDAC_ATP9A": {
+    "n": 44,
+    "rho": 0.566
+   },
+   "PDAC_ATP9B": {
+    "n": 38,
+    "rho": 0.272
+   }
+  },
+  "tumor_atp9a_median": 0.676,
+  "tumor_atp9b_median": 0.211
+ },
+ "proteomehd": {
+  "experiments": 294,
+  "itfg1_rho": 0.514,
+  "rank": 270,
+  "shared": 24,
+  "tested": 4925,
+  "top_pct": 5.5
+ },
+ "scan_forward": {
+  "atp9a_rank": 1,
+  "atp9a_rho": 0.419,
+  "atp9b_rank": 4192,
+  "atp9b_rho": 0.028,
+  "second_gene": "CEP170B",
+  "second_rho": 0.245,
+  "tested": 12875
+ },
+ "scan_protein_side": {
+  "itfg1_rank": 1,
+  "itfg1_rho": 0.419,
+  "itgb1_rank": 2742,
+  "second_gene": "TGFB1I1",
+  "second_rho": 0.2,
+  "slc2a1_rank": 4549,
+  "tested": 7925,
+  "tfrc_rank": 2434
+ },
+ "scan_reverse": {
+  "cohorts": 10,
+  "itfg1_rank": 1001,
+  "itfg1_rho": 0.089,
+  "tested": 12874
+ }
+}

@@ -1,0 +1,123 @@
+{
+  "slug": "pouch-ileum-copy",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Gastroenterology",
+  "modality": "Data quality",
+  "topics": ["Single-cell RNA", "Inflammatory bowel disease", "Errors in public data"],
+
+  "title": "A public single-cell matrix of pouch disease may repeat one ileum sample as pouch, shrinking pouch differences",
+  "short": "Pouch sample copy",
+  "card": "In the merged matrix of a public single-cell dataset on Crohn's-like pouch disease, one patient's ileum sample is repeated exactly under the pouch label. Without the copy, all published pouch increases grow.",
+
+  "significance": "Anyone reanalyzing the merged public data behind a 2024 study of Crohn's-like disease of the pouch may be comparing one patient's ileum with itself, believing it to be pouch tissue. The disease affects some people with an ileal pouch after colectomy for ulcerative colitis. In the merged file, more than a quarter of the disease-group pouch cells are ileum cells, so pouch estimates drift toward the ileum and most differences from normal pouches shrink. For that patient, pouch and ileum look identical. The paper's figures appear to include these cells, but its reported pouch differences survive and grow without them. The per-sample files in the same deposit are sound, so the genuine pouch sample can be recovered. A duplicate check before reuse would catch such slips.",
+
+  "summary": "We propose that the merged expression matrix of GEO series GSE246987 holds participant cdp_1's prepouch ileum sample twice, once under its own label and once as that participant's pouch sample. We further propose that this copy pulls pouch analyses of the file toward the ileum and shrinks most of the pouch differences between disease and control. The series accompanies a 2024 study of Crohn's-like disease of the pouch (CDP), which profiled pouch body and prepouch ileum biopsies from 6 people with CDP and 5 controls with a normal pouch (all after colectomy for ulcerative colitis). The study reported increases in Th17 cells, inflammatory monocytes, and inflammatory fibroblasts in CDP [1]. GEO offers the data in two forms: a merged matrix of 174,916 cells with the authors' cell-type labels, and separate files for each sample [2]. In the merged matrix downloaded on December 25, 2026 (series last updated on August 3, 2024), the 12,373-cell blocks labeled pouch_cdp_1 and ileum_cdp_1 are identical in every one of 364,483,834 entries (Fig. 1A). Barcodes from three separately deposited libraries and the expression values place the block in the ileum sample (Fig. 1B–D). The copy is 26.9% of all CDP pouch cells. The per-sample files are sound, with no repeats, so the error appears confined to the merged release. A plausible innocent cause is a slip when the merged object was exported.\n\nThe published analysis appears to contain the copy. This is an inference from its cell counts and printed means, because the paper does not say which object fed each figure. The paper reports 174,917 cells. The release has 174,916, and with the deposited pouch library in place of the copy it could hold at most 174,758. The published compartment counts lie within 130 cells of the release with the copy (3 of 10 exactly), whereas without it the pouch counts would fall 2.4–16.9% short. For all 6 Figure 3B populations whose printed means can tell the two versions apart, the published disease-pouch mean matches the release with the copy (Fig. 2A, B). Removing the copy reverses no published pouch difference and enlarges all 9 positive ones. The CDP excess of Th17 cells rises from 0.71 to 1.02 percentage points of all cells, and that of inflammatory monocytes from 1.75 to 2.11 (Fig. 2C). The error matters mainly for reuse of the file. For participant cdp_1 the pouch and ileum compositions are identical, compared with total variation distances of 0.13 to 0.55 in the other 10 participants (Fig. 2D). A 2025 letter on the paper and the authors' reply discussed quality control, statistics, data integration, functional analysis, and consent; neither mentions the GEO files [3][4]. The most direct test of whether the figures include the copy would be to match the barcodes of the authors' own pouch_cdp_1 cells to the two deposited libraries.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a schematic of the merged matrix with two identical blocks, a heat map matching each merged block to each deposited RNA library, the share of each deposited library's barcodes found in the repeated block, and per-cell correlations of merged values with deposited counts.",
+      "caption": "The merged pouch_cdp_1 block of GSE246987 repeats participant cdp_1's ileum block. (A) The merged matrix holds 22 sample blocks in file order; the blocks labeled pouch_cdp_1 and ileum_cdp_1 (magenta) have the same SHA-256 digest and differ in 0 of 364,483,834 entries, and both trace to the deposited ileum library. (B) Share of each merged block's cell barcodes (sample suffix removed) found in each deposited RNA library, blocks and libraries in the same order; the magenta box marks the pouch_cdp_1 block against the cdp_1 ileum library, the dotted blue box the same block against its labeled pouch library. (C) Share of each deposited library's barcodes found in the repeated block, for 22 RNA, 20 T-cell receptor (TCR), and 17 B-cell receptor (BCR) libraries. Magenta, cdp_1 ileum libraries; open blue, cdp_1 pouch libraries; gray, all other libraries (0.8–3.4%, chance barcode collisions). (D) Median per-cell Pearson r between merged counts and deposited raw counts over shared barcodes (up to 500 cells, fixed seed). Gray, the other 21 blocks against their own libraries; open blue, the repeated block against the cdp_1 pouch library (172 shared barcodes); magenta, against the cdp_1 ileum library.",
+      "after": 1
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: published cell counts compared with the release with and without the repeated block, published disease-pouch means compared with the two versions, pouch differences between disease and control with and without the copy, and pouch-versus-ileum composition distance for each participant.",
+      "caption": "The published counts and pouch means match the release with the copy, and removing it enlarges the pouch differences. Magenta, release as deposited; open blue, without the repeated block (the block labeled pouch_cdp_1). (A) Cell counts per compartment in the release divided by the counts in the paper's Results [1]; without the copy, pouch compartments fall 2.4–16.9% short of the published counts, while ileum counts are unchanged. ILCs, innate lymphoid cells; MNPs, mononuclear phagocytes. (B) Disease-pouch mean (share of all cells, averaged over samples) in the release divided by the mean printed in Figure 3B of [1], for the 6 populations whose control mean matches the release and whose two versions differ by more than twice the match tolerance (0.00015). (C) Difference in pouch composition, CDP minus control, in percentage points of all cells, for the pouch populations starred in Figure 3B of [1] and total MNPs, which its text describes as elevated; plasma cells (18.13 to 19.58) are off scale. Macs, macrophages. (D) Total variation distance between each participant's pouch and ileum composition over 43 cell types; participant cdp_1 (magenta) has a distance of 0."
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "The merged release holds one repeated pair of sample blocks, and nothing else in the release repeats.",
+      "body": "We parsed the full merged matrix (174,916 cells by 29,458 genes; 293,970,764 nonzero values) and located each sample's block from the metadata. The blocks labeled pouch_cdp_1 and ileum_cdp_1 contain the same 12,373 barcodes in the same order with the same cell-type labels, have the same SHA-256 digest (a5315903), and differ in 0 of 364,483,834 entries. Each holds 19,765,115 nonzero values. Exact content hashes of all 174,916 cells found 12,373 cell profiles that occur twice, each once in each of these two blocks, and no other repeat. Among the other 230 block pairs, none shares a cell, and the largest barcode overlap is 576 cells, in line with the chance collisions seen between unrelated libraries (Fig. 1C).",
+      "limitations": "The identical blocks show that the merged file is wrong, but not how the error arose. GEO's directory listing gives the merged counts file a last-modified date of November 2, 2023, and the series was last updated on August 3, 2024. If the file is later replaced, this observation would be out of date, which a fresh download and digest would show.",
+      "data": "GSE246987_counts.txt.gz and GSE246987_metadata.txt.gz, downloaded December 25, 2026 [2]",
+      "method": "Blocks were located as contiguous runs of the metadata's sample label. The SHA-256 digest covers the gene name and the block's text fields on every gene line (header removed). Values were converted to counts with round(expm1(x)) (largest deviation from an integer 0.004), and each cell was hashed by its gene indices and counts."
+    },
+    {
+      "heading": "Barcodes from three separately deposited libraries and the expression values place the repeated block in the ileum sample.",
+      "body": "All 12,373 barcodes of the repeated block occur in participant cdp_1's deposited ileum RNA library (GSM7881819, 20,773 barcodes), compared with 172 of the 12,215 barcodes in the participant's pouch library (GSM7881818), which is within the 0.8–3.4% that unrelated libraries share with the block (Fig. 1C). The receptor libraries, deposited as separate files, agree: 3,547 of 5,055 ileum T-cell receptor barcodes match the block against 19 of 1,408 pouch barcodes, and 4,028 of 5,409 ileum B-cell receptor barcodes against 38 of 3,000. Every other merged block is found in full in its own-labeled RNA library (21 of 21; Fig. 1B). The expression values point the same way. The median per-cell correlation between merged and deposited counts is 0.999 against the ileum library and 0.25 against the pouch library, while the other 21 blocks correlate with their own libraries at 0.998 to 0.999 (Fig. 1D).",
+      "limitations": "The receptor libraries come from the same cell captures as the RNA libraries, so they confirm the file assignment without being independent experiments. The merged values are processed counts, so they do not equal the raw counts exactly even for correctly labeled blocks. The correlation is therefore calibrated against those blocks.",
+      "data": "Per-sample RNA, T-cell receptor, and B-cell receptor files in GSE246987_RAW.tar (GSM7881808–GSM7881866) [2]",
+      "method": "Barcodes were compared after removing the merged matrix's sample suffix. For each block and RNA library sharing at least 20 barcodes, up to 500 shared cells were drawn with a fixed seed, and the Pearson r between merged and raw counts was computed per cell over genes matched by a unique symbol in both; the median is reported."
+    },
+    {
+      "heading": "The per-sample deposits are sound, so the error appears confined to the merged release.",
+      "body": "The archive of per-sample files has 103 members, matching GEO's file list, and no two share a SHA-256 digest. Across the 22 RNA libraries, no cell passing the paper's quality thresholds repeats within a library, and none of the 231 library pairs shares a cell with identical content. None of the 666 pairs of receptor files shares a contig record, and each of the 37 receptor files maps best to its own-labeled RNA library. Only 5,055 of the 12,215 barcodes in the deposited cdp_1 pouch library pass the paper's thresholds of 200 to 6,000 detected genes and under 15% mitochondrial counts [4], so the genuine pouch sample would contribute fewer cells than the copy does.",
+      "limitations": "GEO notes that some raw files were withheld for patient privacy, so the scan covers deposited files only. The quality filter here applies the stated thresholds without doublet removal or the authors' other steps.",
+      "data": "GSE246987_RAW.tar, GEO file list, and series record [2]; quality thresholds from [4]",
+      "method": "File digests over all archive members; exact per-cell content hashes (gene indices and counts) for cells passing the quality thresholds; receptor contig records keyed by barcode, contig, CDR3 nucleotide sequence, UMIs, and reads."
+    },
+    {
+      "heading": "The paper's cell totals and Figure 3B pouch means match the release with the copy.",
+      "body": "The paper states that 174,917 cells passed quality control [1]. The release holds 174,916, and replacing the copy with every barcode of the deposited pouch library would give at most 174,758. The published mononuclear-phagocyte counts (2,560 pouch, 1,723 ileum) and the ileum stromal count equal the release exactly, and the other seven compartment counts differ by 1 to 130 cells. Without the copy, the pouch counts would fall 2.4–16.9% short of the published ones (Fig. 2A). In Figure 3B, the published control means agree with the release for 15 of the 28 populations outside the T-cell panel that have a matching cell-type label. The printed means of the T-cell and innate lymphoid cell panel are illegible at the published resolution. For the 6 populations whose control mean agrees, whose disease value is legible, and whose disease mean changes enough without the copy, all 6 published disease means lie within 0.00015 of the release with the copy (2 of them equal at four decimals), and none within 0.00049 of the release without it (Fig. 2B). Inflammatory monocytes, for example, are printed at 0.0176; the release gives 0.0176 with the copy and 0.0211 without it.",
+      "limitations": "This is inference. The paper does not state which object fed each figure, and only about half of the published control means agree with the deposit, which suggests that the authors' labels differ from the deposited ones for some populations. The comparison is exploratory.",
+      "data": "Cao et al. 2024, Results text and Figure 3B (author manuscript, Europe PMC) [1]; merged metadata [2]",
+      "method": "Compartment membership follows the paper's subset counts. Composition is each cell type's share of all cells in a sample, averaged over samples. Published means were transcribed from the bar labels of the B-cell, mononuclear-phagocyte, epithelial, and stromal panels, and the three starred T-cell populations were read from the stars of the T-cell panel; a value matches when it lies within 0.00015 of the release (one and a half units of the last printed digit)."
+    },
+    {
+      "heading": "Removing the copy enlarges the published pouch differences and reverses none, so the error matters mainly for reuse of the file.",
+      "body": "With participant cdp_1 removed (5 against 5 donors instead of 6 against 5), all 9 positive pouch differences that the paper marks or describes as changed grow, among them Treg cells (1.23 to 1.60 percentage points), total mononuclear phagocytes (3.79 to 4.65), and plasma cells (18.13 to 19.58); none of the 11 changes sign (Fig. 2C). Leaving out each CDP participant in turn keeps the Th17 and inflammatory-monocyte differences positive (minimum 0.424 and 0.273 points). With an unadjusted two-sided Mann–Whitney U test on per-sample shares (the test named in the paper's figure legends; the authors' reply reports adjusted P values, which could only be larger), only 1 of the 10 starred pouch findings reaches P < 0.05 in the release as deposited (plasma cells), which points to label or pipeline differences. The one unadjusted pouch P value that crosses 0.05 without the copy moves toward the paper (proliferating T cells, 0.055 to 0.036). Across all 43 cell types in both tissues, 5 of 86 differences change sign, and the two in the ileum reflect dropping a genuine sample.",
+      "limitations": "There are five or six donors per group, so P values are fragile. Removing the participant also removes a genuine ileum sample, which moves five ileum P values across 0.05. A corrected release, with the pouch sample rebuilt from its deposited library and labeled, was not attempted.",
+      "data": "Merged metadata (author cell-type labels) [2]; published findings from [1]",
+      "method": "Two arms: the release as deposited and the release without participant cdp_1. Differences are CDP mean minus control mean of per-sample shares, in percentage points. Two-sided Mann–Whitney U was computed with scipy (exact without ties, normal approximation with continuity correction otherwise), without adjustment for multiple comparisons."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "That the published figures include the copy is an inference from cell counts and six printed means, not from the authors' own object.",
+      "body": "The paper does not say which object fed each figure. Only 15 of 28 transcribed published control means agree with the deposit. With the Mann–Whitney U test named in the paper's figure legends, unadjusted, just 1 of 10 starred pouch findings reaches P < 0.05 in the release, so the authors' labels or pipeline differ from the deposit in other ways. The six discriminating means all fit the release with the copy, which makes inclusion likely, but only the authors' barcodes can confirm it."
+    },
+    {
+      "heading": "The error matters mainly for reuse, and no reanalysis of the merged file is yet known to have been misled.",
+      "body": "Removing the copy reverses none of the paper's pouch differences and enlarges all 9 positive ones, so the study's conclusions are, if anything, understated. The error affects anyone who reuses the merged file for participant cdp_1 or for pooled pouch estimates. We have not identified such a reuse, and with five or six donors per group, any shift it caused would be fragile in either direction."
+    },
+    {
+      "heading": "Dropping participant cdp_1 is not a full correction, and the genuine pouch sample is small.",
+      "body": "Removing the participant also discards a genuine ileum sample, which moves five ileum P values across 0.05. Only 5,055 of the 12,215 barcodes in the deposited cdp_1 pouch library pass the paper's thresholds, and rebuilding that sample with the authors' cell-type labels was not attempted. The corrected pouch differences shown here therefore come from a 5-against-5 comparison, not from the dataset as it should have been released."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Match the authors' barcodes",
+        "plan": "Ask the authors to match the barcodes of the cells that their analysis object labels pouch_cdp_1 against the deposited libraries GSM7881818 (pouch) and GSM7881819 (ileum), and re-download the merged GEO file to recompute the digests of the two blocks.",
+        "outcomes": "If at least 99% of the authors' pouch_cdp_1 barcodes lie in the ileum library, the figures include the copy, and if at least 99% lie in the pouch library, the copy is confined to the deposit. A mix of the two would point to a merge error in the analysis object itself, and a changed digest would show that the file has since been replaced."
+      },
+      {
+        "title": "Rebuild the pouch sample",
+        "plan": "Rebuild the pouch_cdp_1 sample from its deposited library with the authors' stated quality thresholds, doublet removal, and cell-type labels, rerun the published CDP-versus-control pouch comparisons on the corrected release with the same five or six donors per group, and post the corrected matrix to GEO with a note on the series.",
+        "outcomes": "If the CDP-minus-control pouch differences for Th17 cells and inflammatory monocytes exceed those in the current release (0.71 and 1.75 percentage points), that would confirm that the copy shrank them. Similar differences would suggest that this patient's genuine pouch resembles the ileum, and smaller ones would show that the copy had, if anything, inflated them."
+      }
+    ]
+  },
+
+  "followups": [
+    {"q": "Which reanalyses used the merged file?", "a": "A 2026 method for embedding B-cell receptor and expression data reused the CDP dataset and reported memory B cells and plasma cells close together in controls but sharply separated in disease samples [5]. Its main text does not say whether it used the merged matrix or the per-sample files, or whether it kept pouch and ileum apart. If it drew CDP pouch cells from the merged matrix, some of them were ileum cells."},
+    {"q": "How often do merged single-cell deposits repeat a sample?", "a": "Hidden duplicates and mislabeled samples are known problems in public bulk expression data [6][7]. The checks used here (block digests, exact cell hashes, and barcode matching against per-sample files) take minutes and could be run on every GEO series that deposits a merged single-cell matrix alongside per-sample files."},
+    {"q": "What would a corrected pouch sample look like?", "a": "The deposited pouch library of participant cdp_1 has 12,215 barcodes, of which 5,055 pass the stated quality thresholds. Rebuilding it needs the authors' processing and cell-type labels, or a label transfer validated on samples whose labels are known. The depositors could also replace or annotate the merged file."}
+  ],
+
+  "prior_art": "No earlier report of this duplication has been found. The paper and the GEO record do not mention it [1][2]. In the 2025 correspondence, a letter asked for more detail on quality control, on test assumptions and multiple comparisons, on batch effects from integration, on functional analysis, and on informed consent [3]. The authors' reply gave the quality thresholds, normalization, batch correction, adjusted P values, further analyses, and consent [4]. Neither mentions the GEO deposit, a duplicated sample, or the pouch and ileum samples being the same. Hidden duplicates and misannotated samples in public expression databases are a known general problem [6][7]. We add the finding that the two blocks are identical, the attribution of the block to the ileum sample, the evidence that the published figures appear to include it, and what removing it does to the pouch comparisons. The same dataset is used, without the copy, in [a separate bet on this site](https://bets.evodesign.org/bets/pouch-sulfate-transporter/) on sulfate transport in pouches.",
+
+  "data": [
+    {"name": "GEO series GSE246987", "detail": "Merged counts and metadata (174,916 cells in 22 sample blocks) and the 103 per-sample files: 22 RNA libraries, 20 T-cell receptor, and 17 B-cell receptor contig files; downloaded December 25, 2026.", "links": [{"label": "GEO GSE246987", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246987"}]},
+    {"name": "Cao et al. 2024, author manuscript", "detail": "Results text (cell totals and compartment counts) and Figure 3B pouch means, transcribed from the Europe PMC copy.", "links": [{"label": "Europe PMC PMC11973979", "url": "https://europepmc.org/article/PMC/PMC11973979"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Cao et al. 2024, Gastroenterology. “Mucosal single-cell profiling of Crohn’s-like disease of the pouch reveals unique pathogenesis and therapeutic targets.”", "url": "https://doi.org/10.1053/j.gastro.2024.07.025"},
+    {"n": 2, "text": "Gene Expression Omnibus series GSE246987. “Mucosal single-cell profiling of Crohn’s-like disease of the pouch reveals unique pathogenesis and therapeutic targets.” Accessed 25 December 2026.", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246987"},
+    {"n": 3, "text": "Li 2025, Gastroenterology. “Pouch Crohn’s-like disease: mucosal single-cell profiling uncovers pathogenesis and targets.” Letter.", "url": "https://doi.org/10.1053/j.gastro.2024.08.048"},
+    {"n": 4, "text": "Cao, Nguyen, and Colonna 2025, Gastroenterology. “Reply.”", "url": "https://doi.org/10.1053/j.gastro.2025.01.007"},
+    {"n": 5, "text": "Zou et al. 2026, Bioinformatics. “CoMBCR: co-learning multi-modalities of BCRs and gene expressions.”", "url": "https://doi.org/10.1093/bioinformatics/btag115"},
+    {"n": 6, "text": "Waldron et al. 2016, Journal of the National Cancer Institute. “The doppelgänger effect: hidden duplicates in databases of transcriptome profiles.”", "url": "https://doi.org/10.1093/jnci/djw146"},
+    {"n": 7, "text": "Toker et al. 2016, F1000Research. “Whose sample is it anyway? Widespread misannotation of samples in transcriptomics studies.”", "url": "https://doi.org/10.12688/f1000research.9471.2"}
+  ],
+
+  "sketch": "sketches/pouch-ileum-copy.svg"
+}

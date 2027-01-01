@@ -1,0 +1,36 @@
+number	field	source	note
+17	summary; evidence[0].body; against[1].heading	[1]	printed fold for GPC and lower end of the printed range, Results: "17-to-830–fold ... GPC 17-fold" (01_audit.py checks the sentence verbatim in the XML)
+830	summary; evidence[0].body; against[1].heading	[1]	printed fold for GPG, Results: "GPG 830-fold"
+440	summary; evidence[0].body	[1]	printed fold for GPI, Results: "GPI 440-fold"
+95	summary; evidence[0].body	[1]	printed fold for GPS, Results: "GPS 95-fold"
+42	summary; evidence[0].body	[1]	printed fold for GPE, Results: "GPE 42-fold"
+8	summary; evidence[1].body; figures[0].caption	[1]	printed whole-cell GPS fold, Results: "namely, GPS (8-fold)"; also youngest patient age in Table 1 (8 yr)
+4.8	summary; evidence[1].body; figures[0].caption	[1]	Discussion: "at least 5-fold (between 4.8-to-43–fold) lower"
+43	summary; evidence[1].body; evidence[1].limitations; figures[0].caption	[1]	Discussion: "between 4.8-to-43–fold"
+5	evidence[1].body	[1]	Discussion: "at least 5-fold"
+13	summary	[1]	Table 1: oldest homozygous patient 13 yr 2 mo (ages 8 yr to 13 yr 2 mo)
+52	summary	[1]	Table 1: retinal-only patient aged 52 yr
+29	evidence[0].body	[1]	Table 1: retinal-only patient's age at onset 29 yr
+0.0193	summary; evidence[2].body	[1]	printed adjusted P for lysosomal GPG in Figure 6C (equal to our value in numbers.json)
+0.0201	summary; evidence[2].body	[1]	printed adjusted P for lysosomal GPI in Figure 6C (equal to ours)
+0.0035	evidence[2].body	[1]	printed adjusted P for lysosomal GPS in Figure 6C (equal to ours)
+0.0034	evidence[2].body	[1]	printed adjusted P for lysosomal GPE in Figure 6C (equal to ours)
+0.0020	evidence[2].body	[1]	printed adjusted P for lysosomal GPC in Figure 6C (equal to ours)
+0.0451	summary; evidence[2].body; against[2].body	[1]	printed adjusted P for whole-cell GPS in Figure 6C (equal to ours)
+0.05	summary; evidence[2].body; figures[0].caption	[1]	Methods: "A P value less than 0.05 was considered significant"
+1	summary; evidence[2].body; figures[0].caption; prior_art	[1]	legend: "(1% FDR)"; also the 1% tolerance used to call a fold reproduced (parameter)
+1	terms.levels[0].plan	identifier	participant numbers 1, 4, 7, and 9 of Table 1 (the four homozygous patients)
+4	terms.levels[0].plan	identifier	participant number in Table 1
+7	terms.levels[0].plan	identifier	participant number in Table 1
+9	terms.levels[0].plan	identifier	participant number in Table 1
+25	prior_art; evidence[0].data; references	identifier	date the article, Crossref record, PMC bucket listing, Zenodo record, and preprint full text [8] were read (25 December 2026)
+14827155	evidence[0].data; data[1]	identifier	Zenodo record number
+11827837	evidence[0].data; data[0]	identifier	PubMed Central identifier PMC11827837
+6	evidence[0].data; prior_art	identifier	Figure 6 of the article (prior_art: "the Figure 6 source data reanalyzed here")
+4	data[1]	identifier	sheet name Fig4C in the Zenodo workbook
+5	evidence[2].body	parameter	Q = 5%, the alternative FDR level tested
+15	prior_art	identifier	date of the third and latest comment in the PubPeer thread on the article [9] (15 December 2026), from the PubPeer API record for DOI 10.1172/JCI183592 read on 25 December 2026 (three comments); the thread itself was read on 26 December 2026 (comment shown as 11 days old)
+26	references	identifier	date the PubPeer thread [9] was read (26 December 2026; three comments)
+2	references	identifier	preprint version read: bioRxiv 10.1101/2024.05.17.594681 version 2 [8] (the unversioned bioRxiv full-text address redirected to v2, the latest, on 25 December 2026)
+27	references	[8]	posting date of preprint version 2 (27 May 2024), as shown on the bioRxiv page
+5.5	evidence[0].method	identifier	language model version (Claude Opus 5.5, Anthropic) that matched the figure's open circle to the retinal-only sheet row

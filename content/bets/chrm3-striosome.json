@@ -1,0 +1,190 @@
+{
+  "slug": "chrm3-striosome",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Neurology",
+  "modality": "Drug delivery",
+  "topics": [
+    "Single-nucleus RNA",
+    "Spatial transcriptomics",
+    "Muscarinic receptors"
+  ],
+  "title": "In human dorsal striatum, *CHRM3* RNA may be far higher in matrix than striosome D1 cells, so its D2 bias varies",
+  "short": "M3 receptor RNA by compartment",
+  "card": "*CHRM3* RNA, a D2-neuron marker, may be far higher in matrix than in striosome D1 neurons of human striatum. If the protein follows, M3 muscarinic drugs could reach many D1 neurons.",
+  "significance": "In the human dorsal striatum, RNA of the M3 muscarinic receptor gene *CHRM3* may sharply separate the two main neuron types, D2 and D1, only inside striosomes, the small islands scattered through the striatum. In the surrounding matrix, D1 neurons carry it too. In three single-nucleus datasets, matrix D1 neurons had 5 to 17 times more *CHRM3* RNA than striosome D1 neurons, and a fourth dataset and tissue sections pointed the same way. Mouse studies and a human spatial map treat *CHRM3* as a D2-neuron gene. If the receptor follows the RNA, drugs acting at M3, or genetic tools built on *CHRM3*, would also reach many matrix D1 neurons while largely sparing striosomal ones. Measuring M3 protein in each compartment would test whether the difference matters.",
+  "summary": "We propose that in the human dorsal striatum, RNA of *CHRM3*, the gene for the M3 muscarinic acetylcholine receptor, may be far more abundant in D1 spiny neurons of the matrix than in D1 spiny neurons of striosomes. If so, the preference of *CHRM3* for D2 neurons is sharp only in striosomes. Spiny neurons make up most of the striatum. They come in two main types, D1 neurons of the direct pathway and D2 neurons of the indirect pathway, and are distributed between two compartments, small islands called striosomes and the surrounding matrix. *Chrm3* is treated in mice as an indirect-pathway marker as prominent as *Drd2* [1], and a spatial map of the human basal ganglia lists *CHRM3* among genes enriched in D2 matrix neurons [2].\n\nIn three human single-nucleus cohorts with author labels for compartment, *CHRM3* counts per million were 17.5, 5.3, and 7.6 times higher in D1 matrix than in D1 striosome nuclei (GSE225158 [3], the caudate of GSE327450 [4], and SEA-AD caudate; Fig. 1A). *CHRM3* was detected in 61.8%, 52.3%, and 79.7% of D1 matrix nuclei, compared with 10.5%, 14.5%, and 44.6% of D1 striosome nuclei, while 89.9% to 99.8% of D2 nuclei in either compartment carried it. The ratio of D2 to D1 *CHRM3* counts per million was therefore only 4.3 to 5.1 in matrix but 23.1 to 86 in striosomes. The difference held in every donor with enough nuclei in two cohorts and in 40 of 41 in the third (Fig. 1B). It also held after adjustment for sequencing depth and donor, and in D1 nuclei with no D2-gene counts. Compartments called from two marker genes, without *CHRM3* or author labels, gave the same split in a fourth dataset, GSE293075 [5] (Fig. 1C).\n\nThe split also appears in tissue. In SEA-AD caudate sections profiled by Xenium in situ sequencing, compartment was assigned from each cell's neighbors rather than from its own transcripts. There, 12.4% of D1 cells in matrix territory carried *CHRM3*, compared with 4.0% in striosome territory, with matrix higher in all 9 donors, while D2 cells differed much less (Fig. 2). If receptor levels follow the RNA, a drug acting at M3 or a genetic tool built on *CHRM3* would reach matrix D1 neurons along with D2 neurons while largely sparing striosomal D1 neurons. *CHRM3* selectivity measured in one compartment would then not transfer to the other. The data are RNA only, and the split is clearest in the dorsal striatum. In the nucleus accumbens of GSE327450, *CHRM3* was found in 12.7% of D1 matrix and 10.8% of D1 striosome nuclei, a much smaller difference.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure: grouped bars showing CHRM3 counts per million several-fold lower in D1 striosome than D1 matrix nuclei in three cohorts, with D2 nuclei high in both compartments; paired dots for each donor showing higher CHRM3 detection in D1 matrix than D1 striosome nuclei in nearly every donor; and bars showing the same difference when compartments are called from two marker genes.",
+      "caption": "*CHRM3* RNA is far lower in D1 striosome than D1 matrix nuclei of the human dorsal striatum. (A) *CHRM3* counts per million (log scale), pooled over D1 and D2 spiny-neuron nuclei of the matrix and striosome compartments by author label, in GSE225158 (caudate and putamen, 12 donors), the caudate of GSE327450 (6 donors), and SEA-AD caudate (41 donors). (B) Share of D1 nuclei with at least one *CHRM3* count, matrix (blue) and striosome (magenta), for each donor with at least 20 nuclei of each kind; lines join donors. (C) The same share in D1 nuclei called matrix-like (*EPHA4* without *KCNIP1*) or striosome-like (*KCNIP1* without *EPHA4*) from two marker genes, in GSE293075 and SEA-AD caudate.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: a map of one caudate section with striosome patches and scattered D1 cells carrying CHRM3 mostly outside the patches; paired dots for 9 donors showing lower CHRM3 detection in D1 cells of striosome territory; bars of matrix-to-striosome detection ratios showing CHRM3 about threefold in D1 cells, the striosome control PDYN below one, PDE10A at one, and CHRM3 near one in D2 cells; and lines showing the difference in every depth quintile.",
+      "caption": "In caudate tissue, D1 cells in striosome territory carry *CHRM3* RNA less often. (A) One SEA-AD Xenium section; D1 and D2 spiny-neuron cells are colored by territory, defined from the striosome-marker density (*KCNIP1*, *OPRM1*, *PTPRQ*) of neighboring cells within 100 µm (magenta, top 15% within the section; blue, bottom 60%; gray, intermediate). Black dots are D1 cells with at least one *CHRM3* count. (B) Share of D1 cells with *CHRM3* in matrix and striosome territory for each of 9 donors. (C) Ratio of detection in matrix to striosome territory (log scale; below 1, more frequent in striosome territory) for *CHRM3*, the striosome-enriched control *PDYN*, and the pan-spiny-neuron control *PDE10A* in D1 cells, and for *CHRM3* in D2 cells. (D) Share of D1 cells with *CHRM3* by territory in quintiles of total counts per cell (exploratory).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "*CHRM3* is several-fold lower in D1 striosome than D1 matrix nuclei in three labeled human cohorts.",
+      "body": "In GSE225158 (12 donors, caudate and putamen) [3], *CHRM3* was detected in 2,866 of 4,635 D1 matrix nuclei (61.8%) and 88 of 836 D1 striosome nuclei (10.5%), at 173.4 and 9.9 counts per million. In the caudate of GSE327450 (6 donors) [4], it was detected in 52.3% of 11,340 and 14.5% of 1,330 such nuclei (163.7 and 31.2 counts per million), and in SEA-AD caudate (41 donors), in 79.7% of 138,545 and 44.6% of 40,180 (227.7 and 29.8). D2 nuclei carried *CHRM3* in both compartments, in 98.7% and 98.5%, 89.9% and 93.0%, and 99.8% and 97.2% of matrix and striosome nuclei (Fig. 1A).",
+      "limitations": "Compartment labels come from transcriptomes, transferred from a macaque reference in GSE225158 [6] and from clustering in GSE327450 and SEA-AD. A label that leaned on *CHRM3* or correlated genes could exaggerate the split, which the marker-rule and spatial tests below avoid. Detection depends on depth and assay sensitivity. In SEA-AD, 44.6% of D1 striosome nuclei had at least one count, so the data firmly support fold-lower expression rather than absence.",
+      "data": "GEO GSE225158 (h5ad with author labels) and GSE327450 (spiny-neuron Seurat object); Allen Brain Cell Atlas SEA-AD-CaH-10X and SEA-AD-CaH-taxonomy",
+      "method": "Nuclei were selected by author label: celltype2 D1-Matrix, D1-Striosome, D2-Matrix, and D2-Striosome in GSE225158; D1 or D2 matrix or striosome MSN in GSE327450 (caudate only); and the dorsal D1 or D2 matrix or striosome supertypes among nuclei used in the authors' analysis in SEA-AD. Detection is at least one raw count. Counts per million pool all counts of a group."
+    },
+    {
+      "heading": "The difference holds within donors, after adjustment for depth and donor, and in D1 nuclei free of D2 genes.",
+      "body": "Among donors with at least 20 D1 nuclei in each compartment, matrix exceeded striosome in 9 of 9 (GSE225158), 6 of 6 (GSE327450 caudate), and 40 of 41 (SEA-AD), with median differences of 54.1, 28.0, and 32.9 percentage points (Fig. 1B). In a logistic model with log depth and donor, the odds ratio for detection in striosome against matrix D1 nuclei was 0.058 (95% CI 0.046 to 0.073), 0.094 (0.080 to 0.112), and 0.191 (0.186 to 0.196). Keeping only D1 nuclei with no *DRD2*, *PENK*, or *ADORA2A* counts, which removes likely doublets with D2 neurons, left differences of 51.5, 41.8, and 40.0 percentage points (3,526, 8,543, and 76,686 nuclei). Matrix exceeded striosome in all five depth quintiles of each cohort.",
+      "limitations": "GSE225158 and GSE327450 have few donors. Half the donors of GSE225158 had opioid use disorder, and half of those of GSE327450 had early-grade Huntington's disease. The split held in every eligible donor of both cohorts, which include donors with and without these conditions. SEA-AD donors are elderly and span a range of Alzheimer's disease pathology. SEA-AD single-nucleus and Xenium data share donors, so they are one cohort measured with two assays.",
+      "data": "As above",
+      "method": "Logistic regression of detection on compartment, log10 total counts, and donor (fixed effects) within D1 nuclei; the intervals treat nuclei as independent within a donor, so they are too narrow, and the donor counts are the firmer test. Depth quintiles were formed within each cohort's D1 nuclei."
+    },
+    {
+      "heading": "Compartments called from two marker genes, without *CHRM3* or author labels, give the same split.",
+      "body": "GSE293075 [5] has no compartment labels. We called its D1 nuclei (author spiny-neuron singlets with *DRD1* and no *DRD2* counts) striosome-like when they carried the striosome marker *KCNIP1* without the matrix marker *EPHA4*, and matrix-like for the reverse. *CHRM3* was found in 77.7% of 2,384 matrix-like and 32.4% of 709 striosome-like nuclei, and more often in matrix-like nuclei in all 8 donors. The same rule applied to SEA-AD D1 nuclei gave 81.0% of 84,727 against 40.6% of 18,173 (Fig. 1C).",
+      "limitations": "Calls from two genes in shallow single-nucleus data are impure and blur the contrast, so this test supports the direction more than the size. GSE293075 undercounts hundreds of genes that lie inside readthrough gene models ([a separate bet on this site](https://bets.evodesign.org/bets/readthrough-undercount/)). *CHRM3* and the marker genes used here are not among them.",
+      "data": "GEO GSE293075 (human caudate and putamen matrix with author annotation); Allen Brain Cell Atlas SEA-AD-CaH-10X",
+      "method": "A gene is present with at least one count. In GSE293075, donors were identified by the combination of age, post-mortem interval, sex, and race in the sample metadata, and donors with at least 10 nuclei of each kind were compared."
+    },
+    {
+      "heading": "In caudate tissue, D1 cells in striosome territory carry *CHRM3* about three times less often than D1 cells in matrix territory.",
+      "body": "In 25 SEA-AD caudate sections from 9 donors profiled by Xenium, we defined territory from neighboring cells only, as the summed counts of three striosome markers (*KCNIP1*, *OPRM1*, and *PTPRQ*) over all counts within 100 µm, excluding the cell itself. Spiny-neuron cells in the top 15% of this density in each section were assigned to striosome territory and those in the bottom 60% to matrix territory (Fig. 2A). *CHRM3* was detected in 12.4% of 61,525 D1 cells in matrix territory and 4.0% of 14,815 in striosome territory (ratio 3.12), more often in matrix territory in all 9 donors (ratios 1.86 to 4.92) and, in an exploratory check, in every depth quintile (Fig. 2B, D). Adjusted for depth and section, the odds ratio for detection in striosome territory was 0.247 (95% CI 0.226 to 0.270). The striosome-enriched control *PDYN* was 1.79 times more frequent in striosome territory. *PDE10A*, present in all spiny neurons, did not differ (ratio 0.98), and D2 cells differed less (57.2% against 51.2%, ratio 1.12; adjusted odds ratio 0.626; Fig. 2C). Within 500 µm tiles, which hold dorsolateral position nearly constant, the odds ratio for matrix against striosome territory was 2.77 (95% CI 2.41 to 3.18, 756 tiles) with depth adjusted, and 2.39 (2.10 to 2.73) pooled without adjustment.",
+      "limitations": "Xenium detects fewer molecules per cell than single-nucleus sequencing, and transcripts bleed between neighboring cells: 37.0% of mapped D1 cells in either territory carried *DRD2*, and 37.8% and 33.7% of D2 cells in matrix and striosome territory carried *DRD1*. Cell classes come from mapping to the SEA-AD taxonomy with a gene panel that includes *CHRM3*; territory does not use it. Neighborhood density blurs patch borders, which dilutes the contrast rather than inflating it. The tissue result rests on one spatial dataset, whose donors overlap with those of the SEA-AD single-nucleus cohort.",
+      "data": "Allen Brain Cell Atlas SEA-AD-CaH-Xenium (raw counts, cell coordinates, and MapMyCells mapping)",
+      "method": "Cells with at least 20 counts; coordinates converted at 0.2125 µm per unit; sections with at least 100 D1 or D2 spiny-neuron cells. Logistic regression with log10 total counts and section fixed effects; Mantel-Haenszel pooling, and conditional logistic regression on territory and log10 total counts, within 500 µm tiles with at least 3 D1 cells in each territory. Both treat cells as independent within a section or tile, so their intervals are too narrow; the donor counts are the firmer test."
+    },
+    {
+      "heading": "The D2 selectivity of *CHRM3* RNA is weak in matrix and sharp in striosomes of the dorsal striatum.",
+      "body": "Because D2 nuclei carry *CHRM3* in both compartments, the ratio of D2 to D1 *CHRM3* counts per million was 5.1, 4.4, and 4.3 in matrix and 86, 23.1, and 25.9 in striosomes of the three labeled cohorts. *CHRM3* RNA therefore separates D2 from D1 neurons about fivefold in the matrix, where most spiny neurons lie, and 23- to 86-fold in striosomes. The split is much weaker in the nucleus accumbens. In GSE327450, *CHRM3* was found in 12.7% of D1 matrix and 10.8% of D1 striosome nuclei (counts per million ratio 1.44), although with depth and donor adjusted the odds ratio for striosome was 0.316 (95% CI 0.247 to 0.404), and matrix was higher in 5 of 6 donors. That odds ratio is driven by one donor whose D1 matrix nuclei carried *CHRM3* in 83.4%; without that donor it was 0.836 (0.634 to 1.10). Low accumbens levels fit the dorsolateral bias of *CHRM3* reported in humans [4].",
+      "limitations": "RNA abundance need not track receptor protein or binding. M3 is a minor muscarinic subtype in the striatum, and we know of no compartment-resolved M3 protein or binding data in any species.",
+      "data": "GEO GSE225158 and GSE327450; Allen Brain Cell Atlas SEA-AD-CaH-10X",
+      "method": "Counts per million pooled within each class and compartment; nucleus accumbens nuclei of GSE327450 analyzed separately from caudate."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The evidence is RNA only, and M3 is a minor striatal receptor whose protein has never been mapped by compartment.",
+      "body": "No study has resolved M3 protein or binding by compartment, and in rat striatum m3 protein was found in small spiny dendrites and axon terminals rather than cell bodies [7]. Agreement between RNA and protein for low-abundance receptors can be weak, so a several-fold RNA difference may not produce a receptor difference. Peripheral M3 receptors also limit systemic use of M3 drugs. The consequence for drugs therefore depends entirely on an untested link between RNA and protein, and only tools that read *CHRM3* RNA or its regulatory sequence follow directly from the data."
+    },
+    {
+      "heading": "In tissue the compartment effect is smaller than in single nuclei, and part of it reflects position within the striatum.",
+      "body": "Across Xenium sections, D1 cells in striosome territory had about a quarter of the odds of carrying *CHRM3* (odds ratio 0.247, adjusted for depth and section). But within 500 µm tiles, which hold dorsolateral position nearly constant, matrix cells had 2.77 times the odds with the same depth adjustment, so striosome cells had about a third of the odds. *CHRM3* is more abundant toward the dorsolateral striatum [4], so position explains part of the overall contrast, though not all of it. No second spatial dataset has confirmed the tissue result. The direction looks secure, but the true size of the compartment effect may be well below the 5- to 17-fold seen in single nuclei."
+    },
+    {
+      "heading": "Compartment labels come from transcriptomes, and the cohorts are small, diseased, or elderly.",
+      "body": "In the three labeled cohorts, compartment was assigned from each nucleus's own transcriptome, so labels that leaned on genes correlated with *CHRM3* could exaggerate the split. The two-gene rule and the spatial test avoid this but give blurrier contrasts. GSE225158 and GSE327450 have 12 and 6 donors, half with opioid use disorder or early-grade Huntington's disease. SEA-AD donors are elderly with a range of Alzheimer's disease pathology, and their single-nucleus and Xenium data come from the same people. The split was much weaker in the nucleus accumbens, and whether it holds in healthy younger adults is untested."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check more regions and species",
+        "plan": "Repeat the comparison in further single-nucleus or spatial datasets of human caudate and putamen, with compartments called without *CHRM3*, and in macaque and mouse striatal data with compartment labels, to see whether the split holds in putamen and whether other species share it.",
+        "outcomes": "Finding the split in putamen and in further human donors would extend it beyond the cohorts tested. The same split in macaque or mouse would allow experiments in animals, and its absence in other species would make human tissue the only place to test the receptor."
+      },
+      {
+        "title": "Count *CHRM3* puncta by compartment",
+        "plan": "In post-mortem caudate and putamen sections from at least 6 donors, combine RNA in situ hybridization for *CHRM3*, *DRD1*, and *DRD2* with immunostaining for the striosome marker mu-opioid receptor, and count *CHRM3* puncta in D1 neurons inside and outside striosomes, blind to compartment. Where a validated antibody or M3-selective ligand exists, measure M3 protein or binding in the same compartments.",
+        "outcomes": "*CHRM3* puncta per D1 neuron at least threefold higher in matrix than in striosomes in 80% or more of donors, with D2 neurons differing less than 1.5-fold, would confirm the split in tissue. A smaller but consistent difference would leave a gradient of uncertain consequence, and less than 1.5-fold in most donors would point to an artifact of the single-cell data."
+      },
+      {
+        "title": "Measure M3 receptor and response",
+        "plan": "With a validated M3 antibody or selective ligand, map M3 protein or binding in matrix and striosome D1 neurons of human striatum, and of macaque if the split is shared. In acute striatal slices from a species that shares the split, record responses of identified D1 neurons in each compartment to an M3-preferring agonist, with and without an M3 antagonist.",
+        "outcomes": "M3 protein and responses that follow the RNA would mean M3 drugs and *CHRM3*-based tools reach matrix D1 neurons while largely sparing striosomal ones. Protein without a functional response would limit the consequence to genetic tools built on the gene, and protein that does not follow the RNA would confine the finding to transcription."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would matrix and striosome D1 neurons differ in *CHRM3*?",
+      "a": "We do not know. The two compartments differ in their inputs, development, and dopamine signaling, and striosomal D1 neurons have their own gene program, including more *PDYN* and *OPRM1*. *CHRM3* is also more abundant toward the dorsolateral striatum [4], but the split persisted within 500 µm tiles of tissue, so position alone does not explain it."
+    },
+    {
+      "q": "Does the receptor protein follow the RNA?",
+      "a": "Unknown. In rat striatum, m3 receptor protein was seen in a distinct population of small spiny dendrites and in axon terminals but not in cell bodies [7], and we know of no study that has resolved M3 protein or binding by compartment. Agreement between RNA and protein for low-abundance receptors can be weak, which is why the most direct test pairs in situ RNA with protein or binding."
+    },
+    {
+      "q": "What would change for drugs and tools?",
+      "a": "Mouse work treats *Chrm3* as an indirect-pathway marker [1]. If the protein follows the RNA, a drug acting at M3 in the human dorsal striatum would also act on matrix D1 neurons, the larger D1 population, while largely sparing striosomal D1 neurons. A *CHRM3*-based promoter or expression gate would also label many matrix D1 neurons. Effects measured in striosome-rich or ventral samples would understate D1 involvement. Peripheral M3 receptors still limit systemic use of M3 drugs."
+    }
+  ],
+  "prior_art": "*Chrm3* is described as an indirect-pathway marker in mouse striatum, as prominent as *Drd2* in models of Huntington's disease [1], and mouse indirect-pathway matrix clusters are enriched for *Chrm3* along with *Penk* and *Epha4* [8]. In humans, Linville et al. reported that *CHRM3* is zoned toward the dorsolateral striatum [4], and a spatial map of the human basal ganglia lists *CHRM3* among genes enriched in D2 matrix neurons [2]. We know of no report of the split between D1 matrix and D1 striosome neurons in humans, or of its consequence for the D2 selectivity of *CHRM3*.",
+  "data": [
+    {
+      "name": "GEO single-nucleus data of human striatum",
+      "detail": "GSE225158 (caudate and putamen, author compartment labels), GSE327450 (caudate and nucleus accumbens spiny neurons, author labels), and GSE293075 (human caudate and putamen, author annotation).",
+      "links": [
+        {
+          "label": "GSE225158",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225158"
+        },
+        {
+          "label": "GSE327450",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE327450"
+        },
+        {
+          "label": "GSE293075",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE293075"
+        }
+      ]
+    },
+    {
+      "name": "SEA-AD caudate (Allen Brain Cell Atlas)",
+      "detail": "Single-nucleus RNA-seq of caudate with taxonomy supertypes (SEA-AD-CaH-10X, SEA-AD-CaH-taxonomy) and Xenium in situ sequencing with cell coordinates and MapMyCells mapping (SEA-AD-CaH-Xenium).",
+      "links": [
+        {
+          "label": "Allen Brain Cell Atlas",
+          "url": "https://portal.brain-map.org/atlases-and-data/bkp/abc-atlas"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Matsushima et al. 2023, Nature Communications. “Transcriptional vulnerabilities of striatal neurons in human and rodent models of Huntington’s disease.”",
+      "url": "https://doi.org/10.1038/s41467-022-35752-x"
+    },
+    {
+      "n": 2,
+      "text": "Berackey et al. 2025, bioRxiv. “Multiscale spatial transcriptomic atlas of human basal ganglia cell-type and cellular community organization.”",
+      "url": "https://doi.org/10.64898/2025.12.02.691876"
+    },
+    {
+      "n": 3,
+      "text": "Phan et al. 2024, Nature Communications. “Single nuclei transcriptomics in human and non-human primate striatum in opioid use disorder.”",
+      "url": "https://doi.org/10.1038/s41467-024-45165-7"
+    },
+    {
+      "n": 4,
+      "text": "Linville et al. 2026, Cell. “Cross-species single-cell atlas of the striatum defines cell-type and subregion disease vulnerabilities.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.08.006"
+    },
+    {
+      "n": 5,
+      "text": "Buyukkahraman et al. 2026, Nature Communications. “Comparative analysis of the cellular landscape in mammalian striatum.”",
+      "url": "https://doi.org/10.1038/s41467-026-73305-8"
+    },
+    {
+      "n": 6,
+      "text": "He et al. 2021, Current Biology. “Transcriptional and anatomical diversity of medium spiny neurons in the primate striatum.”",
+      "url": "https://doi.org/10.1016/j.cub.2021.10.015"
+    },
+    {
+      "n": 7,
+      "text": "Hersch et al. 1994, Journal of Neuroscience. “Distribution of m1-m4 muscarinic receptor proteins in the rat striatum: light and electron microscopic immunocytochemistry using subtype-specific antibodies.”",
+      "url": "https://doi.org/10.1523/JNEUROSCI.14-05-03351.1994"
+    },
+    {
+      "n": 8,
+      "text": "Anderson et al. 2020, Cell Reports. “Single-cell analysis of Foxp1-driven mechanisms essential for striatal development.”",
+      "url": "https://doi.org/10.1016/j.celrep.2020.02.030"
+    }
+  ],
+  "sketch": "sketches/chrm3-striosome.svg"
+}

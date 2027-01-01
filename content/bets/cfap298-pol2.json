@@ -1,0 +1,148 @@
+{
+  "slug": "cfap298-pol2",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": ["Genetic dependencies", "CRISPR screens", "Cilia"],
+  "title": "The ciliary dynein-assembly gene *CFAP298* may also support RNA polymerase II assembly in dividing cells",
+  "short": "CFAP298 and RNA polymerase II",
+  "card": "In CRISPR screens, cancer cells losing *CFAP298*, a primary ciliary dyskinesia gene that builds cilia motors, resemble cells lacking RNA polymerase II or its assembly helpers. It may help assemble the polymerase.",
+  "significance": "Besides its known job of building the dynein motors that make cilia beat, the CFAP298 protein may help put together RNA polymerase II, the enzyme that copies protein-coding genes into RNA. Mutations in *CFAP298* cause primary ciliary dyskinesia, a disease of immotile cilia, yet cancer cell lines also need the gene to grow, for reasons that are unclear. In large knockout screens, cells lacking *CFAP298* tend to fare like cells lacking the polymerase or the proteins that assemble it, and a gene-expression screen agrees. If the proposal holds, CFAP298 would join RUVBL1 and RUVBL2 as a helper shared by cilia and transcription, and disease-causing mutations would be expected to spare its essential function. An RNA-interference screen does not agree, and no biochemical test has been done.",
+  "summary": "We propose that *CFAP298*, a gene known for its role in building the dynein motors of motile cilia, may also help assemble RNA polymerase II (Pol II) in dividing cells. Recessive *CFAP298* mutations (under its former name *C21orf59*) cause primary ciliary dyskinesia [1], and the zebrafish gene, *kurly*, is needed for cilia motility [2]. In the alga *Chlamydomonas*, its counterpart FBB18 binds the ATPases RuvBL1 and RuvBL2 while helping fold axonemal dyneins in the cytoplasm [3], and pull-downs of the dynein-assembly factor DNAAF19 from mouse lung and testis recover RUVBL1/2 together with CFAP298 [4]. RUVBL1 and RUVBL2 also belong to the R2TP/prefoldin-like cochaperone that helps assemble Pol II in the cytoplasm [5]. *CFAP298* is a common essential gene in cancer cell lines [6], and two screens found non-ciliary roles in DNA damage responses [6][7], but no study has linked it to Pol II.\n\nThree data sets point to the link. In the 325-line public release of the Project Score CRISPR screens [8], the primary test found that *CFAP298* co-varies with 12 Pol II assembly factors (mean r 0.441 against 0.312 for random genes of matched essentiality; z = 3.41) and with Pol II subunits (z = 4.53). Large ribosomal subunit genes, however, score as high (z = 4.16). In DepMap 26Q1 (1,208 lines) [9], the assembly factor, Pol II, and prefoldin sets stay positive (z 2.91 to 3.49) while the ribosome and the proteasome turn negative. The K562 Perturb-seq screen [10] is part of the basis for the hypothesis. In an exploratory check, the expression profile after *CFAP298* knockdown ranks 8th of 1,124 knockdowns of similar strength for similarity to the assembly factors (top 0.7%), ahead of Mediator (9.2%), the ribosome (27.7%), and the proteasome (34.8%).\n\nThe case is correlational and has gaps. The DEMETER2 RNAi screens [11] show no co-dependency with the assembly factors (p = 0.42). CFAP298 is conserved in organisms with motile cilia [3], whereas every eukaryote, ciliated or not, assembles Pol II, so CFAP298 would be at most an accessory factor. RUVBL1 and RUVBL2 pull down CFAP298 in human cells, but the CFAP298 pull-down does not recover them [12]. The direct test is to deplete CFAP298 acutely and ask whether Pol II subunits fail to assemble or to reach the nucleus.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four panels: a schematic of the known ciliary role of CFAP298 and the proposed Pol II role; K562 Perturb-seq knockdowns ranked by similarity to the CFAP298 knockdown, with Pol II assembly factors, Pol II subunits, and Mediator near the top; bar charts of set co-dependency z in Project Score, DepMap, DEMETER2, and K562 Perturb-seq; and peer ranks for each set.",
+      "caption": "*CFAP298* loss resembles loss of RNA polymerase II and its assembly factors in CRISPR and Perturb-seq screens, but not in RNAi screens. (A) The known role and the proposal. (B) Similarity (Pearson r of pseudobulk expression changes) of the *CFAP298* knockdown to each of 11,257 other knockdowns in the K562 genome-wide Perturb-seq screen, ranked; colored points mark members of three reference sets (each gene at its knockdown with the most changed genes). This screen is part of the basis for the hypothesis. (C) Co-dependency of *CFAP298* with eight of the 13 reference sets scored (Pol I, Pol III, CCT, MCM, and TFIIH are not shown), as z against random sets matched gene by gene on mean effect (CRISPR and RNAi screens; 1,000 draws) or on the number of changed genes (Perturb-seq; 2,000 draws); dashed line, z = 2. Only 2 dynein assembly factors were targeted in the K562 screen. (D) Rank of *CFAP298* for mean similarity to each set among genes in the same tenth of essentiality (CRISPR) or knockdowns in the same tenth of phenotype strength (Perturb-seq); further right is more specific. Mediator and dynein assembly factors were ranked in Perturb-seq only. The Perturb-seq scores in (C) and (D) are exploratory.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In the primary test, Project Score links *CFAP298* to Pol II and its assembly factors beyond its essentiality, but ribosome genes score as high.",
+      "body": "Project Score [8] measured CRISPR knockout fitness in cancer cell lines, and its public release covers 325 lines. *CFAP298* (mean corrected log fold change −1.82) is among the most essential tenth of genes, where any two genes tend to co-vary, so each set was compared with random sets matched gene by gene on mean effect. Mean r with the 12 assembly factors (*RPAP2*, *RPAP3*, the three *GPN* GTPases, *URI1*, *UXT*, *PDRG1*, *PFDN6*, *PIH1D1*, *RUVBL1*, and *RUVBL2*) is 0.441, compared with 0.312 for matched random sets (z = 3.41, p = 0.001), and with 11 Pol II subunits 0.522, compared with 0.338 (z = 4.53). *GPN2* is the closest of 17,994 genes (r = 0.64), and *RUVBL2* (0.60) and *PDRG1* (0.58) follow among the factors, while *PIH1D1* does not co-vary (0.03). The large ribosomal subunit (z = 4.16), the U2 snRNP core (2.89), the chaperonin CCT (2.53), the MCM helicase (2.45), and TFIIH (2.22) also score. Ranked against genes of the same essentiality, *CFAP298* is 344th of 1,789 for the assembly factors (top 19.2%) and in the top 17.4% for Pol II, compared with 33.5% for the ribosome.",
+      "limitations": "The signal in this screen exceeds that of matched random sets but is only modestly specific: about a fifth of genes of similar essentiality are closer to the assembly factors than *CFAP298* is, and the ribosome result suggests that matching on mean effect does not remove all of the co-variation shared by highly essential genes. Co-dependency is correlational and cannot show whether CFAP298 acts on Pol II assembly itself or on a process that feeds into it.",
+      "data": "Sanger Project Score essentiality matrices, corrected CRISPR log fold changes (Behan et al. 2019; 17,995 genes, 325 cell lines)",
+      "method": "Pearson r of *CFAP298* with each gene across cell lines was averaged over a set's members and compared with 1,000 random sets in which each member is replaced by a gene from the same tenth of mean effect; z is in standard deviations of this null, p is the one-sided share of random sets that score as high. The peer rank orders the genes in *CFAP298*'s tenth of mean effect by their own mean r with the set."
+    },
+    {
+      "heading": "In DepMap, the Pol II, assembly factor, and prefoldin signals remain while the ribosome and proteasome fall below chance.",
+      "body": "DepMap 26Q1 [9] scored 1,208 lines with Chronos. *CFAP298* has a mean gene effect of −1.40, again in the most essential tenth, but correlations are much lower than in Project Score (random sets average r = −0.008 against 0.312). Compared with the same matched null, the assembly factors score z = 2.91 (p = 0.003), Pol II subunits 3.15, and prefoldin 3.49, while the large ribosomal subunit (−2.39) and the proteasome (−1.72) fall below chance. The U2 snRNP core scores 2.24. Among genes of similar essentiality, *CFAP298* ranks 57th of 1,812 for prefoldin (top 3.1%) and 264th of 1,805 for the assembly factors (top 14.6%). Its top partners include *PFDN2* (r = 0.27), *ZNHIT2* (0.25), *RPAP1* (0.24), and *POLR2I* (0.24), but its correlations with *RUVBL1* (0.01) and *RUVBL2* (0.05) are weak.",
+      "limitations": "These DepMap partners are part of the basis for the hypothesis, so this screen is supporting rather than independent evidence. At least 310 of the 325 Project Score lines (95%) are also among the DepMap lines, so the two CRISPR results do not come from separate sets of cell lines. Correlations here are small in absolute terms (mean r 0.062 with the assembly factors), so the z-scores rest on small differences in r.",
+      "data": "DepMap Public 26Q1, Chronos CRISPR gene effects (18,531 genes, 1,208 cell lines)",
+      "method": "As for Project Score, with the same gene lists: the mean Pearson r of *CFAP298* with each set's members was compared with 1,000 random sets matched member by member on the tenth of mean Chronos effect. The peer rank orders the genes in *CFAP298*'s tenth by their own mean r with the set."
+    },
+    {
+      "heading": "In K562 Perturb-seq, the *CFAP298* knockdown profile resembles knockdowns of Pol II assembly factors more than those of other essential machines.",
+      "body": "Genome-wide Perturb-seq in K562 cells [10] reduced *CFAP298* mRNA to 9.4% of control in 164 cells, a weak transcriptional phenotype (20 genes changed; energy test p = 0.003). Among 11,257 other knockdowns, the most similar profiles are those of *NUMA1* (r = 0.27), *UXT* (2nd), *GPN3* (5th), and *PDRG1* (6th), with *POLR2B* and *POLR2A* 13th and 14th. General transcription factors are also close: the TFIIH subunits *GTF2H1* (4th) and *ERCC2* (8th) and the TFIIE subunit *GTF2E1* (10th). Compared with random knockdowns matched on phenotype strength, the assembly factors score z = 10.1, Pol II subunits 9.86, Mediator 7.67, the ribosome 0.51, and the proteasome 1.37. Ranked among the 1,124 knockdowns of similar strength, *CFAP298* is 8th for the assembly factors and 8th for Pol II (top 0.7% for both), compared with 9.2% for Mediator, 27.7% for the ribosome, and 34.8% for the proteasome.",
+      "limitations": "This screen is part of the basis for the hypothesis, and the peer ranking is exploratory, so it sharpens the control without adding independent data. With few genes changed, the *CFAP298* profile carries little signal. Because TFIIH and TFIIE knockdowns are also close, the profile may reflect a general fall in transcription rather than a defect in Pol II assembly. All of it comes from one cell line.",
+      "data": "K562 genome-wide CRISPRi Perturb-seq (Replogle et al. 2022), pseudobulk expression changes of 11,258 knockdowns normalized to non-targeting controls (figshare 20029387)",
+      "method": "Similarity is the Pearson r between the centered expression-change profiles of two knockdowns over the measured genes; knockdown level, cell count, changed-gene count, and energy-test p are as reported with the data. With the same gene lists as in the CRISPR screens (members not targeted in K562 skipped), each gene enters through its knockdown with the most changed genes; set z compares the members' mean r with 2,000 random sets of genes outside the reference sets, matched member by member on the tenth of changed-gene count, and the peer rank orders the knockdowns in *CFAP298*'s tenth by their own mean r with the set."
+    },
+    {
+      "heading": "RUVBL1 and RUVBL2 pull down CFAP298 in human cells, though the reverse pull-down does not recover them.",
+      "body": "OpenCell [12] tagged endogenous proteins in HEK293T cells and identified their partners by mass spectrometry. CFAP298 is among the partners of tagged RUVBL1 and RUVBL2 (enrichment scores 5.53 and 7.23). The pull-down of tagged CFAP298 recovers JUN, VARS, ZC3H4, and ZCCHC3, but neither ATPase. In *Chlamydomonas*, FBB18 binds RuvBL1/2 without the complete R2TP complex [3], and pull-downs of DNAAF19 from mouse lung and testis recover RUVBL1/2 together with CFAP298 [4].",
+      "limitations": "These contacts fit a dynein-assembly role as well as a Pol II one, so on their own they do not point to Pol II. No Pol II subunit or other assembly factor is among CFAP298's OpenCell partners in either direction, and pull-downs do not show whether binding is direct.",
+      "data": "OpenCell protein interaction table (HEK293T, endogenous tags; Cho et al. 2022); published pull-downs in *Chlamydomonas* (Wang et al. 2022) and mouse lung and testis (de Almeida Gomes et al. 2026)",
+      "method": "All OpenCell rows in which CFAP298 (Ensembl ENSG00000159079, listed as C21ORF59 among partners) is the tagged protein or a recovered partner were read from the table; enrichment scores are OpenCell's own."
+    },
+    {
+      "heading": "The RNAi screens do not agree, and *CFAP298* is conserved in species with motile cilia, whereas Pol II assembly is universal.",
+      "body": "In DEMETER2 [11], which combines three RNAi screen collections, mean r with the assembly factors is 0.032, compared with 0.027 for matched random sets (z = 0.19, p = 0.42), and Pol II subunits give z = 0.56. Of the 13 reference sets, only RNA polymerase III scores above 2 there (z = 4.06). *CFAP298* knockdown has little effect on growth there (mean −0.11 in 343 lines). CFAP298 is conserved in organisms with motile cilia [3], whereas every eukaryote assembles Pol II, so a Pol II role would be an addition made in ciliated lineages.",
+      "limitations": "Unlike CRISPR knockout, RNAi barely slows growth, so the RNAi reagents may deplete *CFAP298* poorly. Depletion was not checked here, so the RNAi result cannot be dismissed. The conservation pattern, taken from published work [3], argues that a Pol II role would be accessory, not that there is none.",
+      "data": "DEMETER2 v6 combined RNAi dependency scores (McFarland et al. 2018; 17,309 genes, *CFAP298* scored in 343 cell lines; figshare 6025238); conservation from Wang et al. 2022",
+      "method": "As in the CRISPR screens, the mean Pearson r of *CFAP298* with each set's members was compared with 1,000 random sets matched member by member on the tenth of mean dependency score. The growth effect is the mean DEMETER2 score of *CFAP298* over the lines in which it was measured."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Much of the CRISPR signal may come from the co-variation that all highly essential genes share.",
+      "body": "In Project Score, the large ribosomal subunit scored as high as the assembly factors (z = 4.16 against 3.41) [8], and about a fifth of genes of similar essentiality are closer to the assembly factors than *CFAP298* is. In DepMap the correlations are tiny (mean r 0.062 with the assembly factors) [9], and *CFAP298* barely correlates with *RUVBL1* (0.01) or *RUVBL2* (0.05), the proteins that link it to Pol II assembly. Matching on mean effect may not remove all of this shared variation, which could explain part or most of the screen result."
+    },
+    {
+      "heading": "The Perturb-seq profile is weak and may reflect a general fall in transcription rather than a Pol II assembly defect.",
+      "body": "*CFAP298* knockdown changed only 20 genes in K562 cells [10], so its expression profile carries little signal. Knockdowns of the TFIIH subunits *GTF2H1* and *ERCC2* and of the TFIIE subunit *GTF2E1* rank among its ten closest matches alongside the assembly factors, and its closest match is *NUMA1*. Any defect that lowers transcription, including the DNA damage and replication problems already reported after *CFAP298* loss [6][7], could produce such a profile. This screen is also part of the basis for the hypothesis, so it cannot serve as an independent test."
+    },
+    {
+      "heading": "RNAi screens show no link, and CFAP298 is conserved with motile cilia, whereas every eukaryote assembles Pol II.",
+      "body": "In DEMETER2 the assembly factors gave z = 0.19 (p = 0.42) [11]. Poor knockdown could explain the miss, but it has not been checked. CFAP298 is conserved in organisms with motile cilia [3], whereas every eukaryote assembles Pol II, so at most it could be an accessory factor added in ciliated lineages. Its known contacts with RUVBL1 and RUVBL2 fit its dynein-assembly role [3][4], and no Pol II subunit or other assembly factor appears among its partners in either direction of the OpenCell pull-downs [12]."
+    },
+    {
+      "heading": "Patients with two truncating *CFAP298* alleles survive, which a Pol II role would have to explain.",
+      "body": "The first patients described carry p.Tyr245*, apparently on both alleles, or p.Tyr264* with p.Arg98* [1], and develop primary ciliary dyskinesia rather than a lethal disorder. If CFAP298 were needed to assemble Pol II in dividing cells, these alleles would have to keep enough protein for that job, and whether patient cells keep any CFAP298 at all has not been measured. If they keep none, the essential function seen in cancer lines would not be one that human development requires, which argues against a core Pol II role."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check Pol II location after knockout",
+        "plan": "In HCT116 cells, knock out *CFAP298* with two guides, alongside *URI1*, *RPAP3*, a large ribosomal subunit gene, and a non-targeting control. A few days later, before growth stops, measure nuclear and cytoplasmic RPB1 (POLR2A) by fractionation and immunoblot. Measure how well the RNAi reagents for *CFAP298* deplete its mRNA in one line.",
+        "outcomes": "Cytoplasmic RPB1 building up as after *URI1* or *RPAP3* loss, but not after ribosomal gene loss, would justify degron work. A change also seen with the ribosomal control would reflect the loss of any essential gene, and poor depletion by the RNAi reagents would explain the RNAi miss without weighing against the link."
+      },
+      {
+        "title": "Deplete CFAP298 acutely with a degron",
+        "plan": "Tag endogenous *CFAP298* with a degron in HCT116 or K562 cells, with *URI1* or *RPAP3* degron lines as positive controls and the parental line as negative control. Within 24 hours of depletion, measure nuclear and cytoplasmic RPB1, its co-purification with the other Pol II subunits, and nascent transcription by EU labeling, then repeat with a degron-resistant CFAP298 added back.",
+        "outcomes": "Lower nuclear RPB1, weaker subunit association, and less nascent transcription, as with URI1 or RPAP3 loss and restored by add-back, would place CFAP298 in Pol II assembly. Less transcription with normal assembly would point to a later step or a general stress, and no change while the controls shift would leave growth arrest to another cause, such as DNA damage."
+      },
+      {
+        "title": "Map the contact and test patient mutations",
+        "plan": "Purify CFAP298 with RUVBL1, RUVBL2, other R2TP/prefoldin-like subunits, and Pol II assembly intermediates, test direct binding, and map the contact surface. In the degron line, add back forms of CFAP298 carrying primary ciliary dyskinesia mutations and measure Pol II assembly and growth, and in human airway cells grown to form motile cilia measure dynein assembly with the same forms.",
+        "outcomes": "Direct binding to an assembly intermediate, with patient mutations that keep Pol II assembly but disrupt dynein assembly, would make CFAP298 a helper shared by both machines. Binding only through RUVBL1 and RUVBL2 would suggest an indirect role, and mutations that also disrupt Pol II assembly would make survival of patients hard to reconcile with an essential role."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "If *CFAP298* is essential, how do patients with mutations survive?",
+      "a": "The first patients described carry p.Tyr245*, apparently on both alleles, or p.Tyr264* together with p.Arg98* [1]. Mouse embryos homozygous for a three-residue in-frame change in a conserved region are recovered at Mendelian ratios at mid-gestation, with left-right patterning defects [13]. Alleles that remove the ciliary function but leave enough protein for an essential one would fit the proposal. Whether patient cells keep any CFAP298 protein has not been measured."
+    },
+    {
+      "q": "Could the published DNA damage findings explain the same data?",
+      "a": "One screen found that *CFAP298* loss weakens a DNA damage signal (RPA2 phosphorylation after camptothecin) and suggested an indirect effect through DNA replication [6]. Another found that its loss increases spontaneous DNA double-strand breaks [7]. Faulty Pol II assembly and a replication defect predict different early changes: less nuclear Pol II and nascent transcription in the first case, slower replication forks in the second. Measuring both within a day of acute depletion would separate them."
+    }
+  ],
+  "prior_art": "Published work shows that *CFAP298* is essential in cancer cell lines and has a role outside cilia: a DNA damage signaling screen noted it as a common essential gene [6], and a genome-scale screen found that it suppresses spontaneous DNA breaks [7]. Its binding to RUVBL1 and RUVBL2 is published for dynein assembly only [3][4], and the R2TP/prefoldin-like route of Pol II assembly is established [5]. We add the link to Pol II and its assembly factors in two CRISPR screens and in Perturb-seq, the controls for shared essentiality and phenotype strength, and the RNAi and pull-down caveats.",
+  "data": [
+    {
+      "name": "Sanger Project Score",
+      "detail": "Corrected CRISPR log fold changes of 17,995 genes in 325 cancer cell lines (essentiality matrices).",
+      "links": [{"label": "cog.sanger.ac.uk", "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"}]
+    },
+    {
+      "name": "DepMap Public 26Q1 and DEMETER2",
+      "detail": "Chronos CRISPR gene effects of 1,208 cancer cell lines; DEMETER2 combined RNAi dependency scores (version 6).",
+      "links": [
+        {"label": "depmap.org", "url": "https://depmap.org/portal/data_page/"},
+        {"label": "DEMETER2 on figshare", "url": "https://doi.org/10.6084/m9.figshare.6025238.v6"}
+      ]
+    },
+    {
+      "name": "K562 genome-wide Perturb-seq",
+      "detail": "Pseudobulk expression changes of 11,258 CRISPRi knockdowns, normalized to non-targeting controls (Replogle et al. 2022).",
+      "links": [{"label": "figshare", "url": "https://plus.figshare.com/articles/dataset/20029387"}]
+    },
+    {
+      "name": "OpenCell",
+      "detail": "Protein interactions from endogenously tagged HEK293T cells.",
+      "links": [{"label": "opencell.czbiohub.org", "url": "https://opencell.czbiohub.org/"}]
+    }
+  ],
+  "references": [
+    {"n": 1, "text": "Austin-Tse et al. 2013, American Journal of Human Genetics. “Zebrafish ciliopathy screen plus human mutational analysis identifies C21orf59 and CCDC65 defects as causing primary ciliary dyskinesia.”", "url": "https://doi.org/10.1016/j.ajhg.2013.08.015"},
+    {"n": 2, "text": "Jaffe et al. 2016, Cell Reports. “c21orf59/kurly controls both cilia motility and polarization.”", "url": "https://doi.org/10.1016/j.celrep.2016.01.069"},
+    {"n": 3, "text": "Wang et al. 2022, PLOS Genetics. “FBB18 participates in preassembly of almost all axonemal dyneins independent of R2TP complex.”", "url": "https://doi.org/10.1371/journal.pgen.1010374"},
+    {"n": 4, "text": "de Almeida Gomes et al. 2026, Proceedings of the National Academy of Sciences. “DNAAF19–RUVBL1/2 complex recruits multiple adaptors to promote dynein arm assembly.”", "url": "https://doi.org/10.1073/pnas.2612755123"},
+    {"n": 5, "text": "Boulon et al. 2010, Molecular Cell. “HSP90 and its R2TP/prefoldin-like cochaperone are involved in the cytoplasmic assembly of RNA polymerase II.”", "url": "https://doi.org/10.1016/j.molcel.2010.08.023"},
+    {"n": 6, "text": "Huang et al. 2023, Molecular Cell. “FACS-based genome-wide CRISPR screens define key regulators of DNA damage signaling pathways.”", "url": "https://doi.org/10.1016/j.molcel.2023.07.004"},
+    {"n": 7, "text": "Zhao et al. 2023, Molecular Cell. “Genome-scale mapping of DNA damage suppressors through phenotypic CRISPR-Cas9 screens.”", "url": "https://doi.org/10.1016/j.molcel.2023.06.025"},
+    {"n": 8, "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR–Cas9 screens.”", "url": "https://doi.org/10.1038/s41586-019-1103-9"},
+    {"n": 9, "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”", "url": "https://doi.org/10.1186/s13059-021-02540-7"},
+    {"n": 10, "text": "Replogle et al. 2022, Cell. “Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.”", "url": "https://doi.org/10.1016/j.cell.2022.05.013"},
+    {"n": 11, "text": "McFarland et al. 2018, Nature Communications. “Improved estimation of cancer dependencies from large-scale RNAi screens using model-based normalization and data integration.”", "url": "https://doi.org/10.1038/s41467-018-06916-5"},
+    {"n": 12, "text": "Cho et al. 2022, Science. “OpenCell: Endogenous tagging for the cartography of human cellular organization.”", "url": "https://doi.org/10.1126/science.abi6983"},
+    {"n": 13, "text": "Cortez et al. 2025, Journal of Cell Science. “A conserved domain of Cfap298 governs left–right symmetry breaking in vertebrates.”", "url": "https://doi.org/10.1242/jcs.264129"}
+  ],
+  "sketch": "sketches/cfap298-pol2.svg"
+}

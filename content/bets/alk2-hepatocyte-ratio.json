@@ -1,0 +1,236 @@
+{
+  "slug": "alk2-hepatocyte-ratio",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Hematology",
+  "modality": "Drug targets",
+  "topics": [
+    "Iron and hepcidin",
+    "Animal models",
+    "BMP signaling",
+    "Single-cell RNA"
+  ],
+  "title": "Human hepatocytes may favor ALK2 and mouse ones ALK3, so ALK3-first mouse hepcidin genetics may not transfer",
+  "short": "ALK2 in human liver",
+  "card": "Human hepatocytes favor transcripts of the iron-control receptor ALK2 over ALK3, while mouse hepatocytes favor ALK3. Mouse genetics ranking ALK3 first may not predict how ALK2 inhibitors change iron in patients.",
+  "significance": "Hepcidin, the liver hormone that sets how much iron enters the blood, may depend more on the receptor ALK2 in people than mouse genetics suggest, because human hepatocytes appear to carry more ALK2 relative to its partner ALK3 than mouse hepatocytes. Mouse knockouts made ALK3 the main receptor for everyday hepcidin output, with ALK2 a minor helper. Yet ALK2 transcripts made up a modest majority of the two in human hepatocytes, compared with about a quarter in mouse hepatocytes. This would be interesting beyond iron biology because it would mean that a receptor ranking built from mouse knockouts, the usual source of such rankings, need not hold in human liver. It also matters for how ALK2 inhibitors, now given for myelofibrosis and a rare bone disease, change iron in patients.",
+  "summary": "We propose that human hepatocytes carry more of the BMP type I receptor ALK2 (encoded by *ACVR1*) relative to ALK3 (*BMPR1A*) than mouse hepatocytes do, so that mouse genetics placing ALK3 first in the control of the iron hormone hepcidin may not transfer to people. Hepatocytes make hepcidin in response to BMP signals, and ALK2 and ALK3 are the only BMP type I receptors detected in human liver [1][2]. In mice, deleting either receptor from hepatocytes causes iron overload, but the overload was “more marked in Alk3- than in Alk2-deficient mice,” and the authors concluded that ALK3 is “the type I BMP receptor responsible for basal hepcidin expression in hepatocytes” [3]. They suggested, without measuring it, that ALK3 might be “more highly expressed in hepatocytes than is Alk2” [3]. Later work restated the mouse view that ALK3 “plays a dominant role while ALK2 makes only a minor contribution,” but found that ALK2 may contribute more [4]. In a human hepatoma cell line, hepcidin expression seemed “more influenced by signalling through ALK2” [5]. ALK2 inhibitors are already given to patients: momelotinib, a JAK inhibitor that also blocks ALK2, lowers hepcidin in myelofibrosis [6], and zilurgisertib, a treatment for the bone disease fibrodysplasia ossificans progressiva (FOP), raised serum iron [7].\n\nAcross the CZ CELLxGENE Census (release 2025-11-08) [8], ALK2 made up a median 0.590 of *ACVR1* plus *BMPR1A* counts in 19 groups of human hepatocytes from 12 datasets, compared with 0.276 in 3 mouse groups. The lowest human group (0.464) was above the highest mouse group (0.300) (Fig. 1A). The difference held for whole cells alone (0.564 against 0.276), donor by donor (24 of 28 human donors measured as whole cells above one half against 1 of 19 mouse donors; Fig. 1B), and after removing cells labeled as diseased or prenatal. The same cells showed a large species difference in an AMPK subunit pair, with *PRKAB1* at 0.234 of *PRKAB1* plus *PRKAB2* in human and 0.959 in mouse (Fig. 1C), a difference also seen in bulk macaque and mouse liver. Of four liver cell types in Human Protein Atlas version 26 [9], only hepatocytes had more *ACVR1* than *BMPR1A* (58.7 against 32.7 nCPM), so RNA from bile duct, stellate, or Kupffer cells would lower the human hepatocyte value rather than raise it (Fig. 1D). Endothelial cells, which that table pools across organs, lean further toward *ACVR1*. Bulk human liver in GTEx [10] gave 0.809.\n\nOther species give mixed results. In bulk liver processed together in one study, macaque gave 0.505, dog 0.690, and pig 0.779, compared with 0.359 in mouse, but rat gave 0.684 (Fig. 1E). In the liver of 22 rodent and mole species, the five species leaning most toward ALK3, including the house mouse, were all mouse-like rodents, while guinea pig, chinchilla, and coypu leaned toward ALK2 (Fig. 1F). The data are transcripts only, and the human majority is modest. If the difference holds for protein and function, receptor roles inferred from mouse knockouts would need checking in human hepatocytes. This matters for how ALK2 inhibitors change iron in patients. Comparing hepcidin after selective loss of each receptor in primary human and mouse hepatocytes would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: ALK2 share in human and mouse hepatocyte groups and donors, higher in human; PRKAB1 share in the same groups, low in human and high in mouse; ACVR1 and BMPR1A levels in four human liver cell types, with only hepatocytes higher in ACVR1; bulk liver ALK2 share in macaque, dog, pig, mouse, and rat; and log ratios of ACVR1 to BMPR1A in liver of 22 rodent and mole species.",
+      "caption": "Human hepatocytes carry more *ACVR1* (ALK2) relative to *BMPR1A* (ALK3) than mouse hepatocytes. ALK2 share is *ACVR1* / (*ACVR1* + *BMPR1A*); dashed lines mark 0.5 or equal levels. (A) CELLxGENE hepatocytes, one point per dataset, assay, and suspension type with at least 50 cells (human whole cells 15, human nuclei 4, mouse whole cells 3); bars, medians. (B) The same per donor with at least 20 hepatocytes and at least 20 receptor counts, each animal counted once (28, 19, and 19 donors). (C) Control gene pair with a large human-mouse difference: *PRKAB1* / (*PRKAB1* + *PRKAB2*) in the groups of (A). (D) *ACVR1* and *BMPR1A* in four liver cell types of Human Protein Atlas version 26 (nCPM). (E) Bulk liver of five species processed together in one study (raw counts, not adjusted for the longer *BMPR1A* transcript, so in E and F the dashed line marks equal counts rather than equal expression), one point per sample (macaque 8, dog 5, pig 6, mouse 10, rat 6); bars, medians; mouse and rat are in the mouse-like rodent color of (F). (F) Liver of 22 rodent and mole species from one study: median log2 ratio of *ACVR1* to *BMPR1A* per species, with gray lines spanning the samples; the house mouse is outlined, and the color key beside (E) applies to (F).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In CELLxGENE, every human hepatocyte group had a higher ALK2 share than every mouse group.",
+      "body": "In 19 human hepatocyte groups (112,462 cells, 12 datasets), *ACVR1* made up a median 0.590 of *ACVR1* plus *BMPR1A* counts (range 0.464 to 0.802), compared with 0.276 in 3 mouse groups (15,243 cells, 0.274 to 0.300) (Fig. 1A). Whole cells, the only kind of mouse data, gave 0.564 in 15 human groups; human nuclei gave 0.669 in 4 groups. Pooled over all mouse hepatocytes, *Acvr1* had 5,373 counts and *Bmpr1a* 14,019. The third type I receptor, *BMPR1B*, made up 1.1% of type I counts in human hepatocytes and 0.05% in mouse. As a control, *PRKAB1* made up 0.234 of the two AMPK beta subunit transcripts in human hepatocyte groups and 0.959 in mouse groups (Fig. 1C).",
+      "limitations": "Only 3 mouse groups qualified, 2 of them from Tabula Muris Senis. One of these (0.276) counts full-length Smart-seq2 reads, which favor the longer *Bmpr1a* transcript, and this group supplies most of the pooled mouse counts. But the two 10x groups gave similar shares (0.274 and 0.300). Many human whole-cell groups had few receptor counts, so pooled human whole-cell counts come mostly from Tabula Sapiens (14,736 *ACVR1* against 11,692 *BMPR1A*, 0.558). The two highest whole-cell groups (0.727 and 0.786) come from a dataset of liver endothelial cells. Cells labeled as hepatocytes in that dataset may carry endothelial RNA, which leans toward *ACVR1*. Without these groups, the whole-cell median is 0.558 and the median over all human groups 0.581.",
+      "data": "CZ CELLxGENE Census release 2025-11-08 (primary cells labeled as hepatocytes of liver)",
+      "method": "Counts of *ACVR1* and *BMPR1A* were summed over the hepatocytes of each dataset, assay, and suspension type with at least 50 cells, and the share computed on the sums. Medians are over groups."
+    },
+    {
+      "heading": "The difference holds donor by donor and after removing cells labeled as diseased or prenatal.",
+      "body": "Among donors with at least 20 hepatocytes and at least 20 receptor counts, the median ALK2 share was 0.580 in 28 human donors measured as whole cells (24 above one half) and 0.664 in 19 human donors measured as nuclei (18 above one half). In 19 mouse donors it was 0.256, with 1 above one half (Fig. 1B). Many human hepatocytes in the collection come from liver biopsies of patients with metastatic breast cancer or from fetal liver. Removing cells labeled as diseased or as prenatal left 11 groups (32,029 cells), with a whole-cell median of 0.564 over 9 groups and nucleus values of 0.652 and 0.802.",
+      "limitations": "Twenty receptor counts per donor is a low bar, and donor values scatter widely. This subset rests on dataset labels, and one of its two nucleus groups (0.802) comes from a hepatoblastoma study and carries no stage label.",
+      "data": "CZ CELLxGENE Census release 2025-11-08",
+      "method": "Per donor, counts were summed over that donor's hepatocytes within each dataset, assay, and suspension type. Each animal counts once. Three Tabula Muris Senis 10x profiles of mice also profiled by Smart-seq2 (one a pool of two mice) were set aside in favor of the profile with more receptor counts. Four of the remaining mouse donor labels are pools of two mice. The subset excluded cells whose disease label was not normal and cells labeled with Carnegie, post-fertilization week, embryonic, or fetal stages; cells without a stage label were kept."
+    },
+    {
+      "heading": "Of four liver cell types in the Human Protein Atlas, only hepatocytes lean toward ALK2.",
+      "body": "In the single-cell tables of Human Protein Atlas version 26 [9], hepatocytes carried 58.7 nCPM of *ACVR1* and 32.7 of *BMPR1A* (ALK2 share 0.642). Cholangiocytes (29.2 against 73.6), hepatic stellate cells (33.2 against 73.1), and Kupffer cells (28.3 against 53.6) leaned toward *BMPR1A* (Fig. 1D), so RNA from these cells mixed into hepatocyte profiles would lower the hepatocyte share. In GTEx [10], bulk human liver, a tissue made mostly of hepatocytes, gave median levels of 7.08 TPM for *ACVR1* and 1.67 for *BMPR1A*, a share of 0.809.",
+      "limitations": "Endothelial cells, which the table pools across organs rather than listing for liver, lean further toward *ACVR1* (ALK2 share 0.864 for vascular and 0.781 for lymphatic endothelial cells), so endothelial RNA in hepatocyte profiles, or in bulk liver, would raise the share. Both resources measure RNA. The Human Protein Atlas values are pooled over its liver datasets, and bulk liver mixes cell types.",
+      "data": "Human Protein Atlas single-cell type table (version 26); GTEx v8 median gene TPM",
+      "method": "ALK2 share = *ACVR1* / (*ACVR1* + *BMPR1A*) on nCPM per cell type and on median TPM for GTEx liver."
+    },
+    {
+      "heading": "In bulk liver of five species processed together, macaque, dog, and pig lean more toward ALK2 than mouse, but so does rat.",
+      "body": "In one study that sequenced many organs of several laboratory species with the same pipeline, the median liver ALK2 share was 0.505 in macaque (8 samples), 0.690 in dog (5), 0.779 in pig (6, range 0.673 to 0.906), and 0.359 in mouse (10, range 0.295 to 0.413), so every mouse sample fell below the macaque median (Fig. 1E). Rat liver, however, gave 0.684 (6). The *PRKAB1* share showed the expected species difference, 0.929 in mouse compared with 0.331 in macaque and 0.698 in pig.",
+      "limitations": "Raw counts are not adjusted for transcript length, and canonical *BMPR1A* transcripts are about 1.6 to 1.9 times as long as *ACVR1* ones, so every share is lower than expression levels alone would give. The shares should therefore be compared between species rather than with one half. The rat result runs against the mouse pattern, so the claim is limited to mice. The data come from one study, with a few animals per species.",
+      "data": "GEO GSE325522 (raw counts)",
+      "method": "Share per liver sample = *ACVR1* / (*ACVR1* + *BMPR1A*) raw counts; medians per species."
+    },
+    {
+      "heading": "Across 22 rodent and mole species, the five leaning most toward ALK3, the house mouse among them, are all mouse-like rodents.",
+      "body": "In liver of 22 species from one study (84 libraries), the median log2 ratio of *ACVR1* to *BMPR1A* was −1.52 in the house mouse, the fifth lowest, with the black rat at −1.10 and the golden spiny mouse at −1.75. Only 4 species had a median above zero: guinea pig (1.74), chinchilla (0.68), coypu (2.49), and, barely, woodchuck (0.04) (Fig. 1F). The pattern places the laboratory mouse near the ALK3-leaning end of its order.",
+      "limitations": "Gene values are read counts as deposited, not adjusted for the longer *BMPR1A* transcript, so zero marks equal counts rather than equal expression. There are few libraries for some species and no primates. Two gray squirrel libraries without signal for either gene were left out.",
+      "data": "GEO GSE190756 (liver libraries; salmon read counts as deposited)",
+      "method": "Per library, log2((*ACVR1* + 0.5) / (*BMPR1A* + 0.5)); species values are medians over libraries. Species without annotation of either gene were left out."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Rat liver leans toward ALK2 in one study, so the contrast may be specific to mice",
+      "body": "Bulk rat liver processed alongside mouse gave an ALK2 share of 0.684, close to dog (0.690) and pig (0.779) and above macaque (0.505). But the black rat in the 22-species series grouped with the mouse, at a log2 ratio of −1.10. Rats are the main species for toxicology, and if their hepatocytes resemble human ones, the difference described here concerns mice alone and is not a general property of rodents."
+    },
+    {
+      "heading": "Patients on an ALK2 inhibitor have not shown iron overload, whereas rats on the same drug accumulated liver iron",
+      "body": "The zilurgisertib label reports that mean serum iron, hemoglobin, and transferrin saturation rose but stayed within the normal range, and that through week 100 the increases “were not associated with signs or symptoms of iron overload” [7]. Rats given the drug developed hepatic iron accumulation at exposures comparable to clinical exposure [7]. A report on 13 patients with FOP, who carry an overactive ALK2, stated without showing data that they had no iron alterations [11]. These observations do not suggest that people are more sensitive to ALK2 inhibition than rodents."
+    },
+    {
+      "heading": "Mouse ALK3 primacy may come from which BMP ligands signal rather than from receptor amounts",
+      "body": "Erythroferrone lowers hepcidin by keeping a BMP2 and BMP6 heterodimer from binding ALK3 [12], and reviews describe ligand-based models of hepcidin control [13]. If ligand preference decides which receptor matters, a shift in transcript balance between species need not change the ranking of receptors, and the mouse genetics could still describe people."
+    },
+    {
+      "heading": "The human majority is modest, rests on transcripts, and depends on the kind of data",
+      "body": "Human whole cells gave 0.564, and Tabula Sapiens, the whole-cell dataset with the most receptor counts, gave 0.558. Human nuclei gave 0.669, so nuclei raise the share, and the like-for-like comparison is between whole cells of both species. No study has compared ALK2 and ALK3 protein in human and mouse hepatocytes. In Human Protein Atlas immunostaining of liver, hepatocytes are annotated as low for ALK2 and medium for ALK3, although intensities from different antibodies are not directly comparable. Receptor protein, surface display, and signaling need not follow messenger RNA."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure the two receptor proteins",
+        "plan": "Quantify ALK2 and ALK3 protein by targeted mass spectrometry with labeled standard peptides in primary human and mouse hepatocytes and in liver from several donors and strains, with rat and dog liver alongside.",
+        "outcomes": "A higher ALK2 to ALK3 protein ratio in human than mouse hepatocytes would extend the transcript result to protein. Similar ratios would suggest the RNA difference has little effect on receptor amounts, and an intermediate result would leave the question open for functional tests."
+      },
+      {
+        "title": "Compare receptor dependence in primary hepatocytes",
+        "plan": "Knock down *ACVR1* or *BMPR1A*, or apply selective ALK2 and ALK3 inhibitors, in primary human and mouse hepatocytes, and measure basal and BMP6-induced hepcidin RNA and SMAD1/5 phosphorylation.",
+        "outcomes": "A larger loss of basal hepcidin after ALK2 loss in human cells than in mouse cells would show the receptor ranking differs between species. Equal rankings would favor the ligand explanation, and partial differences would point to both."
+      },
+      {
+        "title": "Test in mice with humanized livers",
+        "plan": "Treat mice whose livers are repopulated with human hepatocytes with ALK2-selective and ALK3-selective inhibitors, and compare human hepcidin transcripts from the graft with mouse hepcidin from residual mouse cells in the same animals.",
+        "outcomes": "Stronger suppression of human than mouse hepcidin by the ALK2 inhibitor would show the species difference in a shared circulation. Matching suppression would suggest the transcript difference does not change drug response."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "What would this mean for ALK2 inhibitors in patients?",
+      "a": "Momelotinib lowers hepcidin in myelofibrosis [6], and zilurgisertib raised serum iron in FOP within the normal range [7]. If ALK2 carries more of basal hepcidin output in human hepatocytes than in mouse hepatocytes, ALK2-selective drugs could lower hepcidin more than mouse genetics predict, and the developers of another ALK2 inhibitor have noted that ALK2 inhibition can lead to iron overload [14]. So far the drug data point the other way. The zilurgisertib label reports no signs of iron overload through week 100, while rats accumulated liver iron [7]. Iron indices over years of treatment would show whether greater human sensitivity appears."
+    },
+    {
+      "q": "Which animals resemble people here?",
+      "a": "In bulk liver, pig (0.779), dog (0.690), and macaque (0.505) gave ALK2 shares above mouse (0.359), and in the rodent series guinea pig, chinchilla, and coypu leaned toward ALK2. The Norway rat of one study and the black rat of the other point in opposite directions. Hepcidin genetics done in a species whose hepatocytes match the human balance would be a useful check on the mouse findings."
+    }
+  ],
+  "prior_art": "The mouse genetics study that ranked ALK3 above ALK2 for basal hepcidin suggested, without data, that ALK3 might be more highly expressed in hepatocytes [3], and ALK2 and ALK3 have been reported as the only BMP type I receptors detected in human liver [1]. In a human hepatoma line, hepcidin seemed more dependent on ALK2 [5], an ALK2 antibody suggested that ALK2 contributes more than thought in mice [4], and the risk of iron loading with ALK2 inhibitors in FOP has been raised [14]. We add the difference between human and mouse hepatocytes in the balance of ALK2 to ALK3 transcripts, and the inference that mouse knockout rankings may not transfer to people.",
+  "data": [
+    {
+      "name": "CZ CELLxGENE Census",
+      "detail": "Release 2025-11-08, raw counts of human and mouse liver hepatocytes (19 human and 3 mouse groups).",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas",
+      "detail": "Version 26. Single-cell type table, nCPM of *ACVR1*, *BMPR1A*, *PRKAB1*, and *PRKAB2* in liver and endothelial cell types; annotated liver hepatocyte immunostaining levels for ALK2 and ALK3 from the gene entries.",
+      "links": [
+        {
+          "label": "proteinatlas.org",
+          "url": "https://www.proteinatlas.org/"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8",
+      "detail": "Median gene TPM in liver.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE325522",
+      "detail": "Raw counts of many organs of macaque, dog, pig, mouse, and rat processed together; liver samples of all five used.",
+      "links": [
+        {
+          "label": "GSE325522",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325522"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE190756",
+      "detail": "Liver RNA-seq of rodent and mole species; 84 libraries from 22 species with both genes annotated.",
+      "links": [
+        {
+          "label": "GSE190756",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190756"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Xia et al. 2008, Blood. “Hemojuvelin regulates hepcidin expression via a selective subset of BMP ligands and receptors independently of neogenin.”",
+      "url": "https://doi.org/10.1182/blood-2007-09-111567"
+    },
+    {
+      "n": 2,
+      "text": "Dogan et al. 2024, Blood Advances. “Hemojuvelin-mediated hepcidin induction requires both bone morphogenetic protein type I receptors ALK2 and ALK3.”",
+      "url": "https://doi.org/10.1182/bloodadvances.2023012322"
+    },
+    {
+      "n": 3,
+      "text": "Steinbicker et al. 2011, Blood. “Perturbation of hepcidin expression by BMP type I receptor deletion induces iron overload in mice.”",
+      "url": "https://doi.org/10.1182/blood-2011-03-339952"
+    },
+    {
+      "n": 4,
+      "text": "Wang et al. 2025, American Journal of Hematology. “A recombinant antibody against ALK2 promotes tissue iron redistribution and contributes to anemia resolution in a mouse model of anemia of inflammation.”",
+      "url": "https://doi.org/10.1002/ajh.27578"
+    },
+    {
+      "n": 5,
+      "text": "Marañón et al. 2024, Redox Biology. “Inhibition of ALK3-mediated signalling pathway protects against acetaminophen-induced liver injury.”",
+      "url": "https://doi.org/10.1016/j.redox.2024.103088"
+    },
+    {
+      "n": 6,
+      "text": "OJJAARA (momelotinib) US prescribing information, GlaxoSmithKline, label version of December 18, 2026. Section 12, Clinical Pharmacology.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a672fd1-eb7b-4aa9-9b23-845e4b5dc400"
+    },
+    {
+      "n": 7,
+      "text": "ATEBRIOZ (zilurgisertib) US prescribing information, Mirum Pharmaceuticals, label effective September 9, 2026. Sections 6 and 13.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f542e4b0-072a-42c6-80c9-5977054971e0"
+    },
+    {
+      "n": 8,
+      "text": "CZI Cell Science Program et al. 2025, Nucleic Acids Research. “CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data.”",
+      "url": "https://doi.org/10.1093/nar/gkae1142"
+    },
+    {
+      "n": 9,
+      "text": "Karlsson et al. 2021, Science Advances. “A single-cell type transcriptomics map of human tissues.”",
+      "url": "https://doi.org/10.1126/sciadv.abh2169"
+    },
+    {
+      "n": 10,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 11,
+      "text": "Pagani et al. 2017, Blood. “A new form of IRIDA due to combined heterozygous mutations of TMPRSS6 and ACVR1A encoding the BMP receptor ALK2.”",
+      "url": "https://doi.org/10.1182/blood-2017-03-773481"
+    },
+    {
+      "n": 12,
+      "text": "Wang et al. 2020, Blood. “Erythroferrone lowers hepcidin by sequestering BMP2/6 heterodimer from binding to the BMP type I receptor ALK3.”",
+      "url": "https://doi.org/10.1182/blood.2019002620"
+    },
+    {
+      "n": 13,
+      "text": "Fisher and Babitt 2022, Developmental Dynamics. “Coordination of iron homeostasis by bone morphogenetic proteins: current understanding and unanswered questions.”",
+      "url": "https://doi.org/10.1002/dvdy.372"
+    },
+    {
+      "n": 14,
+      "text": "Wang et al. 2026, JBMR Plus. “BCX9250 is a potent small-molecule inhibitor of activin A receptor type 1 (ACVR1/ALK2) for fibrodysplasia ossificans progressiva.”",
+      "url": "https://doi.org/10.1093/jbmrpl/ziag145"
+    }
+  ],
+  "sketch": "sketches/alk2-hepatocyte-ratio.svg"
+}

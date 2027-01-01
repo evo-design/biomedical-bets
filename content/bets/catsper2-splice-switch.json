@@ -1,0 +1,215 @@
+{
+  "slug": "catsper2-splice-switch",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Male fertility",
+    "Splicing",
+    "Gene annotation"
+  ],
+  "title": "*CATSPER2*'s common 'knockout' allele may be an ancestral in-frame splice switch that spares the sperm channel",
+  "short": "CATSPER2 splice switch",
+  "card": "In GTEx donors inferred homozygous for *CATSPER2*'s common 'null' allele, exon 11 is spliced in frame at a backup site. Carriers may keep the sperm channel whose loss causes male infertility.",
+  "significance": "A common variant that makes *CATSPER2* look like a pseudogene may move a splice site in frame and leave the gene working. *CATSPER2* encodes part of CatSper, the calcium channel that drives the vigorous swimming sperm need to fertilize an egg, and men lacking the gene are infertile. Because the variant destroys one exon's usual splice site, annotation tools count it as a knockout, yet about half of people of African ancestry carry two copies. In RNA from people inferred to carry two copies, a second site six bases away takes over, removing two amino acids from the channel's flexible tail. If the shorter channel works, *CATSPER2* should come off lists of genes humans can lose, and genetic tests should not count the allele as a loss of the channel.",
+  "summary": "We propose that c.1179-2A>T (rs7169097), the common variant that makes *CATSPER2* look like a human polymorphic pseudogene, moves the exon 11 splice acceptor to a backup site in frame and may leave the gene working. CatSper is the sperm calcium channel that drives hyperactivated motility, the vigorous swimming sperm need to penetrate the egg's coat. Male mice lacking *Catsper2* are infertile [1], a deletion removing *CATSPER2* was found in infertile brothers [2], and human fertilization in vivo and in vitro requires CatSper [3]. The variant changes the A of the exon 11 acceptor AG on the standard (MANE) transcript, so the annotation tool LOFTEE rates it a high-confidence loss-of-function variant. Yet its allele frequency in gnomAD v4.1 is 72.8% in African exomes and 30.1% across all groups [4]. A survey of human polymorphic pseudogenes accordingly listed genes for \"fertilization, reproduction and sperm motility (ADAM2, CATSPER2, SERPINA2)\" [5]. Common predicted loss-of-function variants are often misannotated [6][7][8], and RNA data can show whether this one abolishes splicing of exon 11 or moves it.\n\nThe variant allele is ancestral. Ensembl infers it for the human-chimpanzee ancestor, and the chimpanzee and gorilla reference genomes carry it, whereas orangutan and monkey genomes carry the human reference base. An AG six nucleotides into exon 11 can serve as the acceptor. Using it keeps the reading frame and removes two residues, Ser393 and Ser394, from the cytoplasmic tail of the 530-residue protein. These residues lie beyond the six membrane segments and pore, in a stretch UniProt marks as disordered (Fig. 1A). Three Ensembl protein-coding transcripts use this backup acceptor, and RefSeq notes that one of its transcripts \"uses an alternate in-frame splice site in the 3' coding region\". In gnomAD, homozygotes are as common as the allele frequencies predict (Hardy-Weinberg proportions, 82,549 observed and 79,224 expected), and 52% of people in the African group carry two copies (Fig. 1B).\n\nRNA from GTEx [9] shows the switch. Of 90,300 junction reads at the two exon 11 acceptors in Snaptron [10], 55.7% use the reference acceptor and the rest the backup site. Among 1,473 samples with at least 10 reads, acceptor use falls into three groups, as expected for three genotypes. Of these samples, 600 use only the reference acceptor, 574 use both, and 299 use only the backup site (Fig. 1C). The 375 testis donors fall into these groups at Hardy-Weinberg proportions for an allele frequency of 35.2%, and in 329 of 365 donors with two or more classified samples all samples fall into the same group. Testis samples from donors inferred to be homozygous splice exon 11 almost entirely at the backup site (4.5% of their reads go to a frameshifting acceptor 2 nucleotides further) and keep their junction reads, with a median of 98.5 reads, compared with 58 in donors using only the reference acceptor (Fig. 1D). These groupings are exploratory, the genotypes are inferred from the reads, and the site lies in a segmental duplication. If the switch is harmless, *CATSPER2* should be removed from lists of human pseudogenes and dispensable genes. Testis RNA and sperm function in genotyped homozygous men would be the most direct tests.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: the exon 11 acceptor sequence of CATSPER2 with the reference acceptor and the backup acceptor six nucleotides downstream used by the common variant, with a protein diagram marking the two serines removed in the cytoplasmic tail; the variant's allele frequency by gnomAD ancestry group; a histogram of the share of junction reads using the backup acceptor in GTEx samples, with peaks at both ends and a third peak between them; and exon 11 junction reads in testis donors grouped by acceptor use.",
+      "caption": "The common *CATSPER2* 'null' allele moves the exon 11 acceptor 6 nucleotides downstream in frame, and GTEx samples inferred to be homozygous keep splicing exon 11. (A) The exon 11 acceptor region in transcript orientation (intron lowercase, exon shaded) for the reference allele and the common variant, which changes the A of the reference acceptor AG, so splicing uses the next AG (boxes). Below, the 530-residue CATSPER2 protein with its six membrane segments and pore helix (UniProt Q96P56) and the two serines missing when the backup acceptor is used. (B) Variant allele frequency in gnomAD v4.1 exomes and genomes combined, by genetic ancestry group. (C) Share of exon 11 junction reads using the backup acceptor in GTEx v8 samples with at least 10 such reads (Snaptron; runs of one sample summed). (D) Exon 11 junction reads at the two in-frame acceptors in testis, one point per donor, grouped by acceptor use (reference acceptor below 10% backup reads; backup acceptor only above 90%), with medians (lines) and donor counts. The groupings in C and D are exploratory, and genotypes are inferred from the reads.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The variant is the ancestral allele and occurs at Hardy-Weinberg proportions across gnomAD.",
+      "body": "In gnomAD v4.1 [4], c.1179-2A>T has an allele frequency of 72.8% in African exomes and 71.1% in African genomes, from 18.1% (Finnish) to 39.5% (Middle Eastern) in the other groups, and 30.1% overall (Fig. 1B). Exomes and genomes together hold 82,549 homozygotes where 79,224 are expected from the allele frequencies (ratio 1.04), including 18,997 in the African group, 52% of its members. The Ensembl ancestral allele is the variant base. In the Ensembl primate alignment, the human-chimpanzee ancestor and chimpanzee carry it, and in the mammal alignment gorilla carries it, whereas orangutan, vervet, and marmoset carry the human reference base. A frequency this high with no deficit of homozygotes fits an allele that costs little.",
+      "limitations": "gnomAD flags the site as lying in a segmental duplication, and its exome calls fail the AS_VQSR filter, although genome calls pass. The mammal alignment, which lacks chimpanzee, infers the reference base for the human-gorilla ancestor, so the ancestral call rests mainly on chimpanzee and gorilla sharing the variant. Whether these apes' reference genomes are homozygous, and whether they use the backup acceptor, has not been checked.",
+      "data": "gnomAD v4.1 variant 15-43632936-T-A (exomes and genomes, GraphQL API); Ensembl variation (rs7169097) and EPO alignments (primates and mammals).",
+      "method": "Joint values sum exome and genome allele counts by group. Expected homozygotes = sum over groups and data sets of (AN / 2) q², with q = AC / AN. Bases at the site are read from the column of the human base in each EPO alignment block (plus strand; the variant is A on the plus strand and T in the transcript)."
+    },
+    {
+      "heading": "The backup acceptor keeps the frame and removes two serines from the disordered cytoplasmic tail.",
+      "body": "In transcript orientation, the reference acceptor AG is followed by TTCAAG, whose last two bases form the next AG. When the variant destroys the first AG, splicing at this backup AG starts exon 11 six nucleotides later, so the shortened exon stays in frame (Fig. 1A). Comparing the protein of the MANE transcript (530 residues) with that of an Ensembl transcript using the backup acceptor (528 residues) shows that only Ser393 and Ser394 are lost. On the UniProt topology of CATSPER2, these lie in the cytoplasmic tail, after the six membrane segments and pore helix, which end at residue 341, and inside a region marked as disordered. Three Ensembl protein-coding transcripts (CATSPER2-201, CATSPER2-202, and CATSPER2-213) use the backup acceptor, compared with two that use the reference acceptor. RefSeq NM_001282309.3 \"uses an alternate in-frame splice site in the 3' coding region\", and UniProt describes an isoform lacking residues 393 and 394.",
+      "limitations": "Annotated transcripts show that the backup acceptor is used, but they do not show that the shorter protein works. Disordered tails can carry regulatory sites, and no experiment has tested the 528-residue channel.",
+      "data": "Ensembl CATSPER2 gene model, reference sequence (GRCh38), and proteins of ENST00000396879 (MANE) and ENST00000321596; RefSeq NM_001282309.3; UniProt Q96P56.",
+      "method": "Transcripts were assigned to an acceptor by whether an exon ends at the first base of exon 11 after the reference AG or 6 nucleotides further. The two proteins were compared position by position, and the missing residues were placed on the UniProt transmembrane, intramembrane, topological domain, and region features."
+    },
+    {
+      "heading": "GTEx samples split into three groups by acceptor use, and testis donors fall into them at genotype proportions.",
+      "body": "Snaptron's GTEx v8 junctions [9][10] hold 50,278 reads ending at the reference acceptor and 40,022 at the backup acceptor across 12,747 runs, so the backup acceptor carries 0.80 reads per reference read. Among 1,473 samples from 653 donors with at least 10 such reads, the share of backup reads peaks at both ends with a third group between them (Fig. 1C). Of these samples, 600 use only the reference acceptor, 574 use both, and 299 use only the backup site. Among 365 donors with two or more classified samples, 329 have all samples in one group, as expected if the groups reflect each donor's genotype. Treating the testis groups as genotypes gives an allele frequency of 35.2% and counts close to Hardy-Weinberg proportions (50 backup-only donors observed, 46.5 expected; 164 and 171.1 using both; 161 and 157.5 reference-only).",
+      "limitations": "This grouping is exploratory. GTEx genotypes were not used, so each group is inferred from the reads, and allelic imbalance, low depth, or other variants near the acceptor could move a sample between groups. The share of backup reads summed over all samples (0.80 per reference read) cannot by itself show whether the variant shifts splicing or abolishes it. The argument rests on the per-sample groups.",
+      "data": "Snaptron gtexv2 junctions overlapping the exon 11 acceptor and the gtexv2 sample table (GTEx v8 RNA-seq).",
+      "method": "Reads of junctions ending at the reference acceptor or 6 nucleotides downstream, from any upstream donor, were counted. Runs were summed per GTEx sample, and testis samples per donor. Samples with at least 10 reads were grouped by backup share (below 10%, 10% to 90%, above 90%). Hardy-Weinberg expected counts use the allele frequency implied by the testis groups."
+    },
+    {
+      "heading": "Testis samples from donors inferred to be homozygous splice exon 11 at the backup site with undiminished read counts.",
+      "body": "Of 375 GTEx donors with at least 10 testis junction reads at exon 11, 161 use only the reference acceptor, 164 use both, and 50 use only the backup acceptor. The 50 inferred homozygotes have a median of 98.5 exon 11 junction reads, compared with 78 in donors using both acceptors and 58 in donors using only the reference acceptor (Fig. 1D). If the variant abolished splicing, these donors would show few exon 11 junctions. Instead, they splice exon 11 mainly at the backup site. A third acceptor 2 nucleotides beyond the backup site, which shifts the reading frame, carries 4.5% of these donors' reads at the three acceptors (up to 29% in one donor), compared with almost none in donors using only the reference acceptor. Across these 375 donors, the backup acceptor carries 0.84 reads per reference read.",
+      "limitations": "Junction counts are not normalized for sequencing depth or testis composition, so they show that splicing persists but cannot show that mRNA levels are equal. RNA does not show protein, and reads from the pseudogene CATSPER2P1 could add to either junction. Donors using both acceptors carry a median of 65% of their reads at the backup site (above half in 156 of 164), so the backup allele yields more junction reads than the reference allele. The excess could reflect allelic expression or mapping, and it fits the higher counts of homozygotes.",
+      "data": "Snaptron gtexv2 junctions and sample table, testis samples.",
+      "method": "Testis junction reads were summed per donor; groups as in the previous item. Medians are of the summed reads at both acceptors. Reads at the frameshifting acceptor 8 nucleotides downstream of the reference acceptor were counted in the same way."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The genotypes were inferred from splicing itself, so the three groups could partly reflect other causes of acceptor choice",
+      "body": "No GTEx genotype was used. Allelic imbalance, a second variant on the same haplotype, or low depth could place heterozygotes among the backup-only or reference-only samples. The fit to Hardy-Weinberg proportions in testis and the consistency of each donor across samples argue that the groups track genotype, but calling rs7169097 in the GTEx genomes would be the direct check."
+    },
+    {
+      "heading": "The site lies in a segmental duplication, and reads from the pseudogene CATSPER2P1 could map to CATSPER2",
+      "body": "gnomAD flags the site as segmental duplication, and the exome calls fail a quality filter, although genome calls pass and homozygotes occur at Hardy-Weinberg proportions. Multi-mapped RNA reads from *CATSPER2P1* could inflate either junction count. Both concerns would be resolved by long reads spanning exon 11 and distinguishing gene from pseudogene."
+    },
+    {
+      "heading": "No experiment shows that the channel lacking two serines works in human sperm",
+      "body": "The argument that the shorter protein works rests on the position of the lost residues in a disordered tail, on the allele's high frequency without a deficit of homozygotes, and on chimpanzee and gorilla genomes carrying it. Serines in disordered regions can be phosphorylation sites, and CatSper is a large complex. Sperm hyperactivation or CatSper currents in homozygous men would test this directly."
+    },
+    {
+      "heading": "Flagging common predicted knockouts as annotation errors is an established approach, and this page adds one case",
+      "body": "MacArthur et al. described splice rescue and frame restoration among apparent loss-of-function variants [6], Rausell et al. found that 28 variants (15%) of a set of common homozygous ones had been misannotated [7], and Singer-Berk et al. classified 27.3% (304 of 1,113) as evasion or artifacts [8]. The page claims nothing about fertility genes as a class. It concerns one gene whose loss causes infertility and that has been listed as dispensable."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Genotype the GTEx testis donors",
+        "plan": "Call rs7169097 from the GTEx whole-genome data for the 375 testis donors and the other donors with classified samples, and compare each call with the acceptor group inferred from RNA.",
+        "outcomes": "Backup-only donors homozygous for the variant and reference-only donors without it would confirm that the variant sets the acceptor. Many mismatches would show that other causes move acceptor choice, and would weaken the inference about homozygotes."
+      },
+      {
+        "title": "Read whole CATSPER2 transcripts from testis",
+        "plan": "Sequence full-length *CATSPER2* transcripts by long reads, or exon 10 to 11 products by RT-PCR, from testis RNA of genotyped men homozygous for each allele, with reads assigned to the gene and to *CATSPER2P1* by sequence differences.",
+        "outcomes": "Intact open reading frames using the backup acceptor in homozygotes would show that the variant gives a two-residue-shorter protein. Exon skipping, intron retention, or frameshifted products would show that the variant does damage the transcript."
+      },
+      {
+        "title": "Test sperm from homozygous men",
+        "plan": "Measure hyperactivated motility, CatSper currents by whole-cell patch clamp, and CATSPER2 protein in sperm from men homozygous for the variant and for the reference allele, recruited through genotyped cohorts of African ancestry, where homozygotes are common.",
+        "outcomes": "Normal hyperactivation and currents in homozygotes would show that the shorter channel works. Reduced currents with normal motility would point to a partial effect, and loss of hyperactivation would show that the two serines are needed."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Should the variant be reported in genetic tests for male infertility?",
+      "a": "ClinVar already classifies c.1179-2A>T as benign, yet LOFTEE rates it a high-confidence loss-of-function variant. Pipelines that rely on predicted consequence could therefore flag it, and about half of men of African ancestry would carry two copies. The splice data here suggest it should not count as a loss of *CATSPER2*, unlike deletions of the gene, which do cause infertility [2]."
+    },
+    {
+      "q": "Does the result affect lists of genes humans can lose?",
+      "a": "*CATSPER2* appears on a list of human polymorphic pseudogenes [5], genes defined by common variants predicted to destroy them, as this one is. If the switch is harmless, the gene should be removed from such lists, and other entries resting on splice-site variants could be checked against junction reads in the same way."
+    },
+    {
+      "q": "Why do the chimpanzee and gorilla genomes matter?",
+      "a": "Both reference genomes carry the variant base. If these apes splice *CATSPER2* at the backup acceptor, the two-residue-shorter channel would be their standard form, and the reference acceptor used by most non-African human chromosomes would be the newer one. Testis RNA from either ape would show which acceptor they use."
+    }
+  ],
+  "prior_art": "Lopes-Marques et al. listed *CATSPER2* among human polymorphic pseudogenes, under \"fertilization, reproduction and sperm motility (ADAM2, CATSPER2, SERPINA2)\" [5]. ClinVar classifies c.1179-2A>T as benign (multiple submitters, no conflicts), and a whole-blood study of isoform variation lists rs7169097 as a splicing QTL of *PPIP5K1* without naming *CATSPER2* [11]. RefSeq and UniProt annotate the in-frame isoform that uses the backup acceptor. The general point that many common predicted loss-of-function variants are misannotated is established [6][7][8]. We add the ancestral state of the variant, the three genotype-like groups of acceptor use across GTEx, testis splicing at the backup site in donors inferred to be homozygous, and the position of the two lost residues in the protein.",
+  "data": [
+    {
+      "name": "gnomAD v4.1",
+      "detail": "Allele counts and homozygotes by ancestry group, flags, filters, and LOFTEE annotation of 15-43632936-T-A (exomes and genomes).",
+      "links": [
+        {
+          "label": "gnomad.broadinstitute.org",
+          "url": "https://gnomad.broadinstitute.org/variant/15-43632936-T-A?dataset=gnomad_r4"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 junctions (Snaptron gtexv2)",
+      "detail": "Splice junction reads overlapping the exon 11 acceptor in every GTEx v8 RNA-seq run, and the run metadata (sample, donor, and tissue).",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl (GRCh38)",
+      "detail": "CATSPER2 transcripts and proteins, reference sequence, ancestral allele of rs7169097, and EPO primate and mammal alignments.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    },
+    {
+      "name": "RefSeq, UniProt, and ClinVar",
+      "detail": "NM_001282309.3 transcript note; Q96P56 membrane topology and isoforms; ClinVar record of c.1179-2A>T.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/nuccore",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_001282309.3"
+        },
+        {
+          "label": "uniprot.org",
+          "url": "https://www.uniprot.org/uniprotkb/Q96P56"
+        },
+        {
+          "label": "ncbi.nlm.nih.gov/clinvar",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/402497/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Quill et al. 2003, Proceedings of the National Academy of Sciences of the USA. “Hyperactivated sperm motility driven by CatSper2 is required for fertilization.”",
+      "url": "https://doi.org/10.1073/pnas.2136654100"
+    },
+    {
+      "n": 2,
+      "text": "Avidan et al. 2003, European Journal of Human Genetics. “CATSPER2, a human autosomal nonsyndromic male infertility gene.”",
+      "url": "https://doi.org/10.1038/sj.ejhg.5200991"
+    },
+    {
+      "n": 3,
+      "text": "Young et al. 2024, Journal of Clinical Investigation. “Human fertilization in vivo and in vitro requires the CatSper channel to initiate sperm hyperactivation.”",
+      "url": "https://doi.org/10.1172/JCI173564"
+    },
+    {
+      "n": 4,
+      "text": "Karczewski et al. 2020, Nature. “The mutational constraint spectrum quantified from variation in 141,456 humans.”",
+      "url": "https://doi.org/10.1038/s41586-020-2308-7"
+    },
+    {
+      "n": 5,
+      "text": "Lopes-Marques et al. 2024, Human Genetics. “Polymorphic pseudogenes in the human genome: a comprehensive assessment.”",
+      "url": "https://doi.org/10.1007/s00439-024-02715-9"
+    },
+    {
+      "n": 6,
+      "text": "MacArthur et al. 2012, Science. “A systematic survey of loss-of-function variants in human protein-coding genes.”",
+      "url": "https://doi.org/10.1126/science.1215040"
+    },
+    {
+      "n": 7,
+      "text": "Rausell et al. 2020, Proceedings of the National Academy of Sciences of the USA. “Common homozygosity for predicted loss-of-function variants reveals both redundant and advantageous effects of dispensable human genes.”",
+      "url": "https://doi.org/10.1073/pnas.1917993117"
+    },
+    {
+      "n": 8,
+      "text": "Singer-Berk et al. 2023, American Journal of Human Genetics. “Advanced variant classification framework reduces the false positive rate of predicted loss-of-function variants in population sequencing data.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2023.08.005"
+    },
+    {
+      "n": 9,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 10,
+      "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 11,
+      "text": "Zhang et al. 2015, Nature Genetics. “Identification of common genetic variants controlling transcript isoform variation in human whole blood.”",
+      "url": "https://doi.org/10.1038/ng.3220"
+    }
+  ],
+  "sketch": "sketches/catsper2-splice-switch.svg"
+}

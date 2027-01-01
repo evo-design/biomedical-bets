@@ -1,0 +1,36 @@
+name: Feedback on a bet
+description: Report an error, point to prior work, share a test, or suggest a change to one bet.
+title: "Bet "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for looking closely at a bet. Feedback here is public. Please keep each issue to one bet.
+  - type: input
+    id: bet
+    attributes:
+      label: Bet
+      description: The bet's number and address. This is filled in when you arrive from the bet's page.
+      placeholder: "Bet I.1, https://bets.evodesign.org/bets/degraders-on-3p/"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of feedback
+      options:
+        - An error in the code, data, numbers, or figures
+        - Prior work that already reports the main claim
+        - A test of the bet, planned or done
+        - Wording that is unclear or overstated
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What did you find? Links, numbers, and references help.
+    validations:
+      required: true

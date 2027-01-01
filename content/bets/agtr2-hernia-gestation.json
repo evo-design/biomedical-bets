@@ -1,0 +1,208 @@
+{
+  "slug": "agtr2-hernia-gestation",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Musculoskeletal",
+  "modality": "Gene function",
+  "topics": [
+    "Inguinal hernia",
+    "Gestational duration",
+    "Colocalization"
+  ],
+  "title": "An *AGTR2* haplotype known to lengthen pregnancy may also lower inguinal hernia risk through one shared signal",
+  "short": "AGTR2, pregnancy length, and hernia",
+  "card": "A stretch of the X chromosome near *AGTR2*, known to lengthen pregnancy, also appears to lower inguinal hernia risk, mostly in men. The two signals look like one.",
+  "significance": "A haplotype (a block of DNA variants inherited together) near *AGTR2* on the X chromosome, known to raise the gene's expression in the uterus and to lengthen pregnancy, may also lower inguinal hernia risk through the same signal. In a Finnish biobank, the allele that lengthens pregnancy lowers the odds of inguinal hernia, and colocalization analysis gives probabilities near 0.98 that *AGTR2* expression shares one causal variant with hernia and with pregnancy length. This would link inguinal hernia, whose repair is among the most common operations, to the timing of birth, two traits studied by separate fields. It would also point to biology shared by the groin and the pregnant uterus. The hernia effect is concentrated in men, so the tissue through which it acts is unknown.",
+  "summary": "We propose that one genetic signal near *AGTR2* on the X chromosome, already known to lengthen pregnancy, may also lower the risk of inguinal hernia, a bulge of abdominal contents through the groin. Each half is known on its own. Genome-wide studies of the timing of birth found a locus near *AGTR2* [1][2], and Wang et al. showed that alleles linked to lower *AGTR2* expression in the uterus raise the risk of preterm birth and shorten gestation, suggesting that enhancing the activity of its product, the angiotensin II type 2 receptor, might help prevent preterm birth [3]. A multiethnic study of inguinal hernia found a locus between *DANT2* and *AGTR2*, where the G allele of rs140000208 (a synonym of rs6608476) had an odds ratio of 0.94 [4]. These two findings had not been connected.\n\nIn FinnGen release 12 [5], the G allele of rs6608476 (frequency 64%) lowered the odds of inguinal hernia (odds ratio 0.94 per allele, P = 4.1 × 10⁻²⁴; 43,066 cases), raised the odds of prolonged pregnancy (1.11, P = 1.1 × 10⁻⁸), and lowered the odds of preterm birth (0.93, P = 1.6 × 10⁻⁶) (Fig. 1C). In GTEx v8 data [6] from the eQTL Catalogue [7], the same allele raised *AGTR2* expression in uterus and adrenal gland, so it marks an expression quantitative trait locus (eQTL) for the gene. The hernia and pregnancy peaks lie over the uterine eQTL peak (Fig. 1A), and all 164 variants associated with either trait at P < 10⁻⁵ had opposite effects on the two (Fig. 1B). Colocalization analysis [8] estimates the posterior probability that two association signals share one causal variant. By this analysis, the uterine *AGTR2* eQTL shared one signal with inguinal hernia and prolonged pregnancy (posterior probability 0.98 for each) and with preterm birth (0.977), while eQTLs of six other genes in the window did not (0.03 to 0.21) (Fig. 1E). The Open Targets Platform [9] gives the same posterior, 0.98, between the hernia study of Choquet et al., whose cohorts lie outside FinnGen, and the gestational duration study of Solé-Navais et al.\n\nThe hernia effect is concentrated in men. In the sex-specific analyses of Choquet et al., the odds ratio per G allele was 0.937 in men and 0.993 in women (P = 0.81), although the estimate in women is imprecise and the difference between sexes is nominal (P = 0.048) (Fig. 1D) [4]. Uterine expression cannot explain hernia in men, and the eQTL also acts in adrenal gland, so the tissue that links the two traits is unknown. In FinnGen the effect was specific to inguinal hernia; umbilical, ventral, and femoral hernia showed little or no association (Fig. 1C). Fine-mapping across ancestries and measuring *AGTR2* and the haplotype's effect in the tissues of the developing groin would most directly test whether one variant and one gene link the timing of birth to the strength of the inguinal canal.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five panels: regional association plots on the X chromosome in which inguinal hernia, prolonged pregnancy, and the uterine AGTR2 eQTL peak at the same place; a scatter of hernia against prolonged-pregnancy z-scores falling along a negative diagonal; FinnGen odds ratios per G allele, below one for inguinal hernia and preterm birth and above one for prolonged pregnancy; sex-specific hernia odds ratios, below one in men and near one in women; and colocalization posteriors near one for AGTR2 eQTLs and low for other genes.",
+      "caption": "One signal near *AGTR2* raises the gene's expression, lengthens pregnancy, and lowers inguinal hernia risk, mostly in men. Pink marks rs6608476 (diamonds in A and B), the three traits of the shared signal (C), men (D), and *AGTR2* eQTL-trait pairs (E). (A) Association across chrX:115.9 to 116.2 Mb (GRCh38) for FinnGen R12 inguinal hernia (43,066 cases, 426,666 controls), FinnGen prolonged pregnancy (7,049 cases, 221,186 controls), and the GTEx v8 uterus *AGTR2* eQTL (eQTL Catalogue). (B) Inguinal hernia against prolonged pregnancy z-scores for the same alleles at 2,105 variants; the 164 variants with P < 10⁻⁵ for either trait (darker points) all lie in opposite quadrants (Spearman ρ = −0.86 among them). (C) FinnGen odds ratios per G allele of rs6608476 with 95% intervals; inguinal hernia 0.94 (P = 4.1 × 10⁻²⁴), umbilical 0.99 (P = 0.35), ventral 0.98 (P = 0.067), femoral 0.98 (P = 0.42), prolonged pregnancy 1.11 (P = 1.1 × 10⁻⁸), and preterm birth 0.93 (P = 1.6 × 10⁻⁶). (D) Inguinal hernia odds ratios per G allele of rs140000208 (= rs6608476) in the sex-specific meta-analyses of two cohorts in Choquet et al. (Data S7), with 95% intervals; men 0.937 (P = 1.0 × 10⁻²⁰), women 0.993 (P = 0.81); difference between sexes z = 1.97 (P = 0.048, two-sided). (E) Posterior probability of one shared causal variant (PP.H4) from approximate Bayes factor colocalization in the window. The other genes are *PLS3*, *IL13RA2*, *LRCH2*, *DANT2*, and two unnamed transcripts, with eQTLs in uterus or adrenal gland, each against four FinnGen endpoints (inguinal hernia, any hernia, prolonged pregnancy, and preterm birth). The last two rows compare the uterine with the adrenal *AGTR2* eQTL, and FinnGen inguinal hernia with prolonged pregnancy.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In FinnGen, the allele that raises *AGTR2* expression lowers inguinal hernia risk and lengthens pregnancy.",
+      "body": "At rs6608476, the G allele lowered the odds of inguinal hernia (odds ratio 0.94, 95% interval 0.93 to 0.95; P = 4.1 × 10⁻²⁴), raised the odds of prolonged pregnancy (1.11, 1.07 to 1.15; P = 1.1 × 10⁻⁸), and lowered the odds of preterm labor and delivery (0.93, 0.91 to 0.96; P = 1.6 × 10⁻⁶) in FinnGen R12 [5] (Fig. 1C). In GTEx v8 [6], G raised *AGTR2* in uterus (normalized effect 0.756, P = 4.8 × 10⁻¹⁴) and adrenal gland (0.416, P = 2.7 × 10⁻⁹). The directions agree with the published studies. The expression-raising allele lengthened gestation by 0.486 days in Solé-Navais et al. [2], and G had odds ratios for hernia of 0.94 in Choquet et al. (P = 7.3 × 10⁻²⁰) and in their 23andMe replication (P = 1.14 × 10⁻²⁰) [4].",
+      "limitations": "These are associations of one marker of a long haplotype. *AGTR2* is expressed at low levels in both tissues (median 0.52 TPM in uterus in these data). In the Open Targets Platform [9], both rows for Zhang et al. [1] at this locus, imported from the GWAS Catalog, attach the effect to the other allele, so that study's sign appears reversed there, likely because of an allele-coding mismatch in those rows. The paper's own table agrees in direction with FinnGen.",
+      "data": "FinnGen R12 public summary statistics (seven endpoints) and manifest; eQTL Catalogue GTEx v8 uterus and adrenal gland summary statistics.",
+      "method": "Rows for chrX:116,050,678 A>G were read from region extracts of each file; odds ratios = exp(β) with 95% intervals exp(β ± 1.96 SE)."
+    },
+    {
+      "heading": "Hernia, pregnancy length, and *AGTR2* expression colocalize, with posteriors near 0.98, while neighboring genes do not.",
+      "body": "In the window chrX:115.9 to 116.2 Mb, approximate Bayes factor colocalization [8] gave a posterior probability of one shared causal variant (PP.H4) of 0.98 between the uterine *AGTR2* eQTL and FinnGen inguinal hernia, 0.98 with prolonged pregnancy, and 0.977 with preterm birth. The adrenal *AGTR2* eQTL gave 0.976 to 0.981. eQTLs of six other genes measured in the window gave 0.03 to 0.21 with the same endpoints, and the uterine and adrenal *AGTR2* eQTLs shared one signal (0.984), as expected for one eQTL in two tissues (Fig. 1E). In the Open Targets Platform [9], the hernia signal of Choquet et al. and the gestational duration signal of Solé-Navais et al. colocalize at 0.98.",
+      "limitations": "Colocalization assumes at most one causal variant per trait in the window and cannot tell apart variants in tight linkage. Most of the other genes show little or no eQTL in the window, so their low posteriors show that *AGTR2* is the only gene here with a matching expression signal in these adult tissues, not that the others are excluded. The eQTL Catalogue tests *IL13RA2* only up to the start of the hernia peak, so its low posterior says little either way. The pregnancy endpoints are measured only in women, and the gestational duration meta-analysis of Solé-Navais et al. includes FinnGen.",
+      "data": "FinnGen R12 regions; eQTL Catalogue GTEx v8 uterus (QTD000346) and adrenal gland (QTD000126) full summary statistics.",
+      "method": "Wakefield approximate Bayes factors with the single-causal-variant model of coloc; priors p1 = p2 = 10⁻⁴ and p12 = 10⁻⁵; prior effect standard deviation 0.15 for eQTLs and 0.2 for case-control log odds ratios; variants matched on position and alleles (681 for uterus, 726 for adrenal gland)."
+    },
+    {
+      "heading": "Every variant associated with either trait in the region has opposite effects on hernia and on pregnancy length.",
+      "body": "Among 2,105 variants with FinnGen results for both inguinal hernia and prolonged pregnancy in the window, 164 reached P < 10⁻⁵ for at least one trait, and all 164 had opposite signs for the two (Spearman ρ = −0.86 between their z-scores) (Fig. 1B). The colocalization of the two FinnGen traits with each other gave a PP.H4 of 0.98. The pattern fits one haplotype that protects against hernia and delays birth.",
+      "limitations": "The hernia and prolonged-pregnancy analyses share FinnGen control individuals, which can make two signals look more alike. The agreement with independent hernia cohorts in Open Targets lessens this concern.",
+      "data": "FinnGen R12 regions for inguinal hernia and prolonged pregnancy.",
+      "method": "z = β/SE for the same alleles in both files; Spearman correlation among variants with P < 10⁻⁵ for either trait."
+    },
+    {
+      "heading": "The protective effect is specific to inguinal hernia and weak or absent in umbilical, ventral, and femoral hernia.",
+      "body": "In FinnGen, the G allele had odds ratios of 0.99 for umbilical hernia (P = 0.35; 11,934 cases), 0.98 for ventral hernia (P = 0.067; 10,405 cases), and 0.98 for femoral hernia (P = 0.42; 1,660 cases), compared with 0.94 for inguinal hernia (Fig. 1C). The association with any hernia (0.96, P = 8.3 × 10⁻¹⁷) is consistent with the inguinal cases it includes. A general weakness of the abdominal wall would be expected to affect all hernia types, so the specificity points to the inguinal canal itself.",
+      "limitations": "Femoral hernia has few cases, so a small effect cannot be excluded. The endpoints come from hospital records and overlap in individuals with more than one hernia.",
+      "data": "FinnGen R12 regions for five hernia endpoints.",
+      "method": "As above."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The hernia effect is concentrated in men, so uterine *AGTR2* expression cannot be its mechanism.",
+      "body": "In the sex-specific meta-analyses of Choquet et al. [4], the G allele had an odds ratio for inguinal hernia of 0.937 in men (95% interval 0.924 to 0.950) and 0.993 in women (0.939 to 1.051; P = 0.81), a nominal difference (z = 1.97, P = 0.048, two-sided) (Fig. 1D). Choquet et al. did not list this locus among the four whose effects differed significantly between the sexes. The estimate in women is wide and does not exclude a smaller effect. Whatever the shared variant does in the uterus, its effect on hernia in men must act in another tissue, perhaps during development of the inguinal canal. No eQTL data from such tissues were examined here."
+    },
+    {
+      "heading": "The signal lies in a long block of correlated variants, so neither the causal variant nor the gene through which hernia risk acts is established.",
+      "body": "In FinnGen, 21 variants spanning 40 kb (116.014 to 116.053 Mb) lie within one order of magnitude of the strongest hernia P value (Fig. 1A), and colocalization cannot single out one of them. *AGTR2* is the only gene whose eQTLs colocalize, but the eQTLs come from adult uterus and adrenal gland. Nearby, *PLS3* missense variants cause X-linked congenital diaphragmatic hernia and body-wall defects [10], although *PLS3* eQTLs did not colocalize here (0.03 to 0.06). The link between *AGTR2* expression and hernia is therefore inferred and untested."
+    },
+    {
+      "heading": "The same variant is associated with uterine fibroids, and no hernia or parturition phenotype is recorded for *Agtr2*-deficient mice.",
+      "body": "The same variant is associated with uterine leiomyoma, or fibroids (odds ratio 0.96, P = 1.9 × 10⁻⁸) [11], so the haplotype may act broadly on smooth muscle or connective tissue rather than on a pathway shared only by hernia and birth timing. Mouse Genome Informatics lists phenotypes for *Agtr2* mutant mice but none for hernia or parturition, so there is no animal evidence yet that the receptor affects either trait."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Fine-map the shared signal",
+        "plan": "Fine-map inguinal hernia, gestational duration, and the *AGTR2* eQTL jointly across ancestries, using the multiethnic hernia meta-analysis and X-chromosome linkage disequilibrium from each population, and test the leading variants for allele-specific enhancer activity in uterine and fibroblast cells.",
+        "outcomes": "One small credible set shared by all three traits, with an allele-specific enhancer, would support one causal variant. Overlapping but distinct credible sets would indicate linked signals and weaken the bet."
+      },
+      {
+        "title": "Find the tissue that links hernia in men",
+        "plan": "Score *AGTR2* in public fetal single-cell data covering the gonads, gubernaculum, and abdominal wall, and test the haplotype's effect on *AGTR2* in tissues collected from men, such as cremaster muscle, groin fibroblasts, or transversalis fascia from hernia repairs.",
+        "outcomes": "Expression in developing inguinal structures, with higher *AGTR2* on the G haplotype in male groin tissue, would support one gene acting in two tissues. No *AGTR2* expression or allelic effect in male groin tissues would point to another gene for the hernia half."
+      },
+      {
+        "title": "Test the receptor in mice",
+        "plan": "In *Agtr2*-deficient mice and in mice given an AT2 receptor agonist, measure closure of the processus vaginalis and inguinal canal strength in males, and gestation length and the timing of labor in pregnant females.",
+        "outcomes": "Open processus vaginalis or a weaker inguinal canal in deficient males, together with earlier labor in deficient females, would support the receptor as the shared cause. Effects on only one trait would split the two halves of the signal."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could the hernia effect run through the timing of birth?",
+      "a": "An allele that lengthens gestation could lower hernia risk by making preterm birth less common. The change per allele in Solé-Navais et al. is about half a day [2], which seems too small to explain the hernia effect. However, that association was measured in mothers, and a man's single X chromosome comes from his mother, so his genotype is correlated with hers and this route cannot be ruled out. A mediation analysis in cohorts with both birth records and hernia diagnoses would test this directly."
+    },
+    {
+      "q": "Is the fibroid association part of the same signal?",
+      "a": "The same variant is associated with uterine leiomyoma [11]. Colocalization with fibroid summary statistics would show whether one haplotype acts on hernia, birth timing, and fibroids through *AGTR2*, which would point to a shared effect on smooth muscle or connective tissue."
+    }
+  ],
+  "prior_art": "Each half of the link is published. Zhang et al. [1] and Solé-Navais et al. [2] found a locus near *AGTR2* for gestational duration, and Wang et al. [3] showed that alleles lowering uterine *AGTR2* expression raise preterm-birth risk and shorten gestation, suggesting that enhancing AGTR2 activity might prevent preterm birth. Choquet et al. [4] reported the *DANT2*/*AGTR2* locus for inguinal hernia (odds ratio 0.94 for G at rs140000208), with sex-specific results and the credible set in their supplementary data. The gestation lead variants appear among the credible set rows without comment. Colocalization values are public in the Open Targets Platform [9] and FinnGen. We add the match between the hernia signal and the gestation-lengthening, expression-raising haplotype, the protective direction for hernia, its specificity to inguinal hernia, and its concentration in men.",
+  "data": [
+    {
+      "name": "FinnGen R12",
+      "detail": "Public summary statistics (GRCh38) for inguinal, any, umbilical, ventral, and femoral hernia, prolonged pregnancy, and preterm labor and delivery, read as the region chrX:115.85 to 116.4 Mb; manifest with case and control counts.",
+      "links": [
+        {
+          "label": "finngen.fi",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "eQTL Catalogue (GTEx v8)",
+      "detail": "Full eQTL summary statistics for uterus (QTD000346) and adrenal gland (QTD000126), region chrX:115.9 to 116.2 Mb.",
+      "links": [
+        {
+          "label": "eQTL Catalogue",
+          "url": "https://www.ebi.ac.uk/eqtl/"
+        }
+      ]
+    },
+    {
+      "name": "Choquet et al. 2022, supplementary data",
+      "detail": "Sex-specific inguinal hernia meta-analyses (Data S7), from Europe PMC (PMC9262393).",
+      "links": [
+        {
+          "label": "PMC9262393",
+          "url": "https://europepmc.org/article/PMC/PMC9262393"
+        }
+      ]
+    },
+    {
+      "name": "Mouse Genome Informatics",
+      "detail": "Phenotype annotations for *Agtr2* (MGI:87966), from the gene-phenotype report and the phenotype vocabulary.",
+      "links": [
+        {
+          "label": "MGI:87966",
+          "url": "https://www.informatics.jax.org/marker/MGI:87966"
+        }
+      ]
+    },
+    {
+      "name": "Open Targets Platform",
+      "detail": "Colocalization results for the Choquet et al. inguinal hernia credible set, and the credible sets of Zhang et al. imported from the GWAS Catalog, read through the platform's GraphQL API.",
+      "links": [
+        {
+          "label": "Open Targets Platform",
+          "url": "https://platform.opentargets.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Zhang et al. 2017, New England Journal of Medicine. “Genetic associations with gestational duration and spontaneous preterm birth.”",
+      "url": "https://doi.org/10.1056/NEJMoa1612665"
+    },
+    {
+      "n": 2,
+      "text": "Solé-Navais et al. 2023, Nature Genetics. “Genetic effects on the timing of parturition and links to fetal birth weight.”",
+      "url": "https://doi.org/10.1038/s41588-023-01343-9"
+    },
+    {
+      "n": 3,
+      "text": "Wang et al. 2023, BMC Medicine. “A functional mechanism for a non-coding variant near AGTR2 associated with risk for preterm birth.”",
+      "url": "https://doi.org/10.1186/s12916-023-02973-w"
+    },
+    {
+      "n": 4,
+      "text": "Choquet et al. 2022, Human Molecular Genetics. “Ancestry- and sex-specific effects underlying inguinal hernia susceptibility identified in a multiethnic genome-wide association study meta-analysis.”",
+      "url": "https://doi.org/10.1093/hmg/ddac003"
+    },
+    {
+      "n": 5,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 6,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 7,
+      "text": "Kerimov et al. 2021, Nature Genetics. “A compendium of uniformly processed human gene expression and splicing quantitative trait loci.”",
+      "url": "https://doi.org/10.1038/s41588-021-00924-w"
+    },
+    {
+      "n": 8,
+      "text": "Giambartolomei et al. 2014, PLoS Genetics. “Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1004383"
+    },
+    {
+      "n": 9,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 10,
+      "text": "Petit et al. 2023, American Journal of Human Genetics. “PLS3 missense variants affecting the actin-binding domains cause X-linked congenital diaphragmatic hernia and body-wall defects.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2023.09.002"
+    },
+    {
+      "n": 11,
+      "text": "Räisänen et al. 2025, Nature Communications. “Chromatin state origins of uterine leiomyoma.”",
+      "url": "https://doi.org/10.1038/s41467-025-59646-w"
+    }
+  ]
+}

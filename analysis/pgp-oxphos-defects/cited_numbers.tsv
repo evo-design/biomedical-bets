@@ -1,0 +1,33 @@
+number	field	source	note
+-0.3	figures[0].caption; figures[2].caption; evidence[0].body	parameter	qGI cutoff for a negative call, the source authors' threshold (01_hap1.py CUT_QGI; ORCS index significance criteria)
+0.3	evidence[0].body	parameter	qGI cutoff magnitude (01_hap1.py)
+0.1	figures[0].caption; figures[2].caption; evidence[0].body	parameter	FDR cutoff for a call, the source authors' threshold (01_hap1.py CUT_FDR)
+0.01	evidence[0].body	parameter	P cutoff for the complex I masking check (04_numbers.py ci_mask_cut)
+200	figures[0].caption; evidence[1].body; evidence[1].method	parameter	10 OXPHOS-related plus 190 non-mitochondrial queries in which a gene must be scored (01_hap1.py)
+-2.4	evidence[3].body; figures[2].caption	[2]	hit threshold of the To et al. 2019 K562 screens (dZ < -2.4), as stated in the BioGRID ORCS records of screens 1364-1372
+2.4	evidence[3].body	[2]	same threshold, magnitude
+25	figures[1].caption	parameter	reference line at the 25th percentile in Fig. 2C (06_fig2.py)
+75	figures[1].caption	parameter	reference line at the 75th percentile in Fig. 2C (06_fig2.py)
+14	figures[1].alt; terms.levels[1].plan	identifier	number of screens shown in Fig. 2C (06_fig2.py rows); duration of the proposed growth assay in days
+1	evidence[3].body	threshold	descriptive bound for a result: CLPP in the top 1% of genes in both ONC201 and ONC212 screens (the result is numbers.json onc.ONC201.clpp_pct and onc.ONC212.clpp_pct, both 100.0 after rounding; 02_screens.py)
+10	evidence[4].method	parameter	minimum number of measured complex I subunits per line (03_depmap.py MIN_PROT)
+5	evidence[4].method	parameter	minimum number of lines for a lineage of its own (03_depmap.py MIN_LIN)
+0.05	evidence[4].body	parameter	P threshold for the base rate (03_depmap.py)
+1364	evidence[3].data	identifier	BioGRID ORCS screen ID (To et al. 2019, antimycin)
+1365	evidence[3].data	identifier	BioGRID ORCS screen ID (Jacques et al. 2020, ONC201)
+1366	evidence[3].data	identifier	BioGRID ORCS screen ID (Jacques et al. 2020, ONC212)
+1367	evidence[3].data	identifier	BioGRID ORCS screen ID (To et al. 2019, antimycin plus oligomycin)
+1368	evidence[2].data	identifier	BioGRID ORCS screen ID (To et al. 2019, chloramphenicol)
+1372	evidence[3].data	identifier	BioGRID ORCS screen ID (To et al. 2019, piericidin)
+2002	evidence[3].data	identifier	BioGRID ORCS screen ID (Baccelli et al. 2019, mubritinib)
+2573	evidence[3].data	identifier	BioGRID ORCS screen ID (Mennuni et al. 2022, IMT1)
+2.0.19	data; evidence[*].data	identifier	BioGRID ORCS release
+3.0	data; evidence[*]	identifier	MitoCarta release (MitoCarta3.0)
+24	data; evidence[4].data	identifier	DepMap release 24Q4
+1,136	data	[9]	number of human genes in MitoCarta3.0 (also checked when parsing, common.py)
+8,498	data	identifier	number of proteins in the name of the ProCan averaged matrix file
+2	terms.levels[1].outcomes	parameter	threshold in the proposed isogenic experiment (at least twice the slowing)
+1.5	terms.levels[1].outcomes; figures[0].caption; evidence[1].body	parameter	threshold in the proposed isogenic experiment (no more than 1.5-fold); also the factor of the frequency-matched band of non-mitochondrial call rates (01_hap1.py)
+3	figures[2].caption; evidence[0].body; evidence[4].body; prior_art	identifier	Figure 3 (Fig. 3)
+0.25	figures[0].caption; evidence[1].body	parameter	half-width of the knockout-cost-matched band (median log2 fold change within 0.25 of PGP's; 01_hap1.py)
+15	evidence[2].body; figures[1].caption	[6]	duration of the HEK293 screen of Monteuuis et al. (15 days), a design fact of the source

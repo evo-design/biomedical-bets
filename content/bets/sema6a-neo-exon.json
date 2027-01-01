@@ -1,0 +1,246 @@
+{
+  "slug": "sema6a-neo-exon",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug safety",
+  "topics": [
+    "Splicing",
+    "Target safety",
+    "Melanoma"
+  ],
+  "title": "SNAF’s *SEMA6A* neo-exon may not be tumor-specific, as normal nerve uses it in the same proportion as melanoma",
+  "short": "SEMA6A neo-exon in nerve",
+  "card": "Normal tibial nerve splices a *SEMA6A* exon, called a tumor-specific antibody target in melanoma, into the same share of transcripts as melanoma does. The exon may add little selectivity over total SEMA6A.",
+  "significance": "An extra segment of the SEMA6A protein, proposed as a tumor-only target in melanoma for antibodies and engineered immune cells, may also be made by healthy nerve, in the same proportion to SEMA6A as in the tumor. It is encoded by an optional exon, which a 2024 study listed among a few tumor-specific changes to melanoma surface proteins. In public RNA data, normal tibial nerve splices the exon into about one in twenty of its *SEMA6A* transcripts, the same share as metastatic melanoma. Melanoma carries more of the isoform in total, mainly because it makes more SEMA6A. If the protein follows, an antibody against the new segment would distinguish tumor from nerve little better than one against SEMA6A itself. Nerve would be the first normal tissue to test.",
+  "summary": "We propose that the *SEMA6A* neo-exon nominated by the SNAF study as a tumor-specific extracellular target in melanoma [1] is spliced into as large a share of *SEMA6A* transcripts in normal tibial nerve as in metastatic melanoma. An antibody against it may then add little selectivity over an antibody against total SEMA6A. SNAF screened TCGA melanoma RNA for splice junctions marked as tumor-specific by its normal-tissue reference and named SEMA6A among 5 isoforms “predicted to alter the extracellular region of the protein,” drawn from 12 long-read-supported candidates “with high GTEx evidence of tumor-specificity” [1]. Its abstract states that these “ExNeoEpitope full-length mRNA predictions were tumor specific” [1]. The *SEMA6A* junction in SNAF’s analysis code (ENSG00000092421:E22.1-E24.1_116468915) [2] joins exon 17 of the main transcript to a 66-nucleotide exon, which is joined to exon 18 by a second junction (Fig. 1A). The exon is in three *SEMA6A* transcripts of the CHESS 2.2 gene catalog [3] but in no transcript of GENCODE v44 [4] or of the later CHESS 3.1.3. It keeps the reading frame and replaces glycine 577 with 23 mostly hydrophobic residues, 73 residues before the membrane-spanning segment [5].\n\nWe counted RNA-sequencing reads on the three junctions in recount3 [6], served by Snaptron [7], for 659 GTEx tibial nerve libraries from 649 donors [8] and 367 TCGA metastatic melanomas [9]. Among libraries with at least 20 reads across the inclusion junction and the junction that skips the exon, the median share of reads that included it was 4.65% in nerve (198 libraries) and 4.55% in melanoma (251), a nerve-to-melanoma ratio of 1.02 (95% CI 0.83–1.26) (Fig. 1B). By this measure, no GTEx tissue with 50 or more such libraries had a higher median than tibial nerve. The nerve signal does not look like an alignment artifact. It comes from 179 donors, uses canonical splice sites, and is matched by the downstream junction in 149 of 181 positive libraries (Fig. 2A). Two other definitions of the share gave ratios of 1.05 and 1.12 (Fig. 2B). GTEx spinal cord, in an exploratory comparison, had a median share of 4.24%. When reads from both junctions of the exon were counted, spinal cord had as much exon RNA per junction read as metastatic melanoma and ranked above tibial nerve (Fig. 2C). In independent public libraries, six from adult dorsal root ganglia of one patient gave 4.6%, compared with 4.9% in 879 melanoma libraries from 82 projects and 3.4% in 191 libraries of normal melanocytes (Fig. 2D).\n\nRead counts point the other way, which may explain how the exon came to be called tumor-specific. At least 5 reads of the junction appeared in 110 of 367 melanomas (30%) but in only 27 of 659 nerve libraries (4.1%). Melanoma libraries carry more *SEMA6A* reads across the inclusion and skipping junctions (median 39 against 15). Among libraries with 20 to 49 such reads, where depth is matched, 7.1% of melanomas and 7.2% of nerves passed the same threshold (Fig. 1C). SNAF compared junction counts in tumors with a normal-tissue reference and scored specificity with a model trained on normalized junction counts [1][10]. By counts, melanoma does have more. Melanoma also has more of the isoform per junction read, 1.50 times nerve at the median. But total *SEMA6A* is 1.78 times higher, so the junction’s tumor-to-nerve ratio is 0.84 times the gene’s (Fig. 1D, E). This median-based estimate has no upper confidence limit, because 48% of nerves have no junction reads. With means, which give weight to the tumors that make the most, the junction’s ratio is 1.56 times the gene’s (95% CI 1.31–1.86), below the twofold margin required for a wider window. Against adult skin, where the junction is almost absent, the isoform does widen the window. A count-based call is therefore right that melanoma carries more junction reads, but most of that excess follows *SEMA6A* expression rather than tumor-specific splicing.\n\nNone of this disputes what SNAF measured directly: long reads support the full-length isoform in cancer cell lines, and a tagged copy partly reached the cell membrane when expressed in HEK-293 cells [1]. Nor does it test SNAF’s method as a whole or its other candidates. The disagreement concerns one inference, that this exon is tumor-specific. The paper carried no correction when we read it on December 25, 2026. The SNAF authors themselves noted that normal-tissue references need deeper sequencing [1], and tibial nerve libraries are shallow at this site. All of the data here are RNA, short reads show only the two junctions, and whether nerve makes the protein or exposes the insert is unknown. If the RNA result holds, an isoform-specific antibody would encounter nerve, and possibly spinal cord, much as an antibody against total SEMA6A would. Screens for splice-derived surface targets would then need to compare the share of transcripts carrying an exon in normal tissue as well as its junction counts. Junction-specific PCR on banked nerve, ganglia, and melanoma would address the RNA question most directly, and staining with an antibody against the insert would address the protein question.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Schematic of the SEMA6A cassette exon and its position in the protein; dot plots showing equal exon usage in metastatic melanoma and tibial nerve; the share of libraries passing a read-count threshold by read depth; and melanoma-to-nerve ratios for the junction, total SEMA6A, and PMEL.",
+      "caption": "Normal tibial nerve splices the *SEMA6A* neo-exon into the same share of transcripts as metastatic melanoma, and melanoma’s excess of junction reads follows its higher *SEMA6A* expression. (A) In transcript order, J1 (the junction in SNAF’s analysis code) joins exon 17 of the MANE Select transcript ENST00000343348 to a 66-nt exon, J2 joins that exon to exon 18, and S skips it. The in-frame exon replaces G577 with 23 residues in the extracellular segment (UniProt Q9H2E6: extracellular 19–649, transmembrane 650–670). (B) Exon usage, J1/(J1 + S), in each library with at least 20 reads across J1 and S: TCGA metastatic (251 of 367) and primary (73 of 103) melanoma, and GTEx tibial nerve (198 of 659), cervical spinal cord (153 of 171), and adrenal gland (263 of 274). Boxes, interquartile range; bars, medians; one primary melanoma above 40% is drawn as an open triangle. Two-sided Mann–Whitney P = 0.60 for metastatic melanoma against nerve; the spinal cord and adrenal gland comparisons are exploratory. (C) Share of libraries with at least 5 J1 reads, among all libraries and by reads across J1 and S, with Wilson 95% CIs. The open circle is a bin with 4 nerve libraries, and no nerve library had 100 or more reads. (D) Ratio of metastatic melanoma to tibial nerve for J1 reads per million junction reads, total *SEMA6A* coverage per mapped base, and *PMEL*, a melanocyte gene used as a positive control, from medians (filled) and means (open) over all 367 and 659 libraries. (E) The junction’s melanoma-to-normal ratio divided by the gene’s, with bootstrap 95% CIs (2,000 resamples); the arrow marks the median-based nerve interval, which has no upper limit because the nerve median is zero in 351 resamples. Dashed lines at 1.25 and 2 bracket the range between no wider window and the twofold margin required for a wider one; the skin rows are descriptive and were not part of that test.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Scatter plot of reads on the two cassette junctions per library; ratios of nerve to melanoma usage under three definitions; exon inclusion against abundance across GTEx tissues and TCGA tumor types; and exon usage in independent public libraries of melanoma, melanocytes, sensory ganglia, Schwann-cell models, and spinal cord.",
+      "caption": "The nerve signal holds under other definitions and recurs in adult sensory ganglia and normal melanocytes outside GTEx and TCGA. (A) Reads on J1 and J2 per library (jittered, log scale) in tibial nerve (Spearman ρ = 0.47) and metastatic melanoma (ρ = 0.83). (B) Ratio of nerve to melanoma median usage under three definitions, with bootstrap 95% CIs: J1/(J1 + S); J1 over all reads leaving the exon 17 donor; and half the summed reads of J1, J2, and the junction from an alternative upstream donor, over that value plus both skipping junctions. (C) Median exon inclusion, (J1 + J2)/2 over that mean plus S, against mean inclusion reads per million junction reads for GTEx tissues (circles) and TCGA tumor types (triangles) with at least 20 informative libraries. The unlabeled triangle beside primary melanoma is testicular germ cell tumors. This panel is exploratory. (D) Exon usage in public SRA libraries with at least 20 reads across J1 and S, grouped by sample metadata: melanoma (879 libraries), normal melanocytes (191), adult dorsal root ganglia (6, one patient), adult trigeminal ganglia (5), Schwann-cell models (12), fetal spinal cord (40), and spinal cord progenitors made in vitro (6). Five melanoma libraries above 40% are drawn as open triangles.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The junction SNAF named for *SEMA6A* marks one end of a 66-nt in-frame cassette exon that inserts 23 residues into the extracellular region.",
+      "body": "In SNAF’s analysis script, the *SEMA6A* event is plotted against GTEx under the uid ENSG00000092421:E22.1-E24.1_116468915, using raw counts (norm=False) [2]. Its acceptor coordinate, 116468915, is the upstream end of a 66-nt exon at chr5:116468850-116468915 (GRCh38, minus strand). J1 (chr5:116468916-116473072) joins the end of exon 17 of the MANE Select transcript ENST00000343348 [4] to this exon, J2 (chr5:116467748-116468849) joins it to exon 18, and S (chr5:116467748-116473072) is the annotated junction that skips it. All three have canonical GT–AG splice sites. The exon is in three *SEMA6A* transcript models of CHESS 2.2 [3] but in no transcript of GENCODE v44 [4] or of the later CHESS release 3.1.3. Translated in the frame of the main transcript, whose protein matches UniProt Q9H2E6 exactly [5], it replaces G577 with EANILFIMCMVIILQGWSFWSCW, a net gain of 22 residues within the extracellular segment (residues 19–649). The insert is hydrophobic, with a Kyte–Doolittle mean of 1.34, compared with −0.45 for the whole protein.",
+      "limitations": "Short reads show only the two junctions, so the isoform that nerve makes may differ elsewhere from the full-length isoform that SNAF supported with long reads. Hydrophobicity is a property of the sequence, and whether the insert is displayed on the cell surface was not tested.",
+      "data": "SNAF analysis script (GitHub, commit e0cce1b); GENCODE v44; CHESS 2.2 and 3.1.3; UniProt Q9H2E6; hg38",
+      "method": "The uid’s acceptor coordinate was matched to junction ends in Snaptron. Exons and coding sequence of ENST00000343348 were read from GENCODE v44 and the exon sequence from hg38; the alternative coding sequence was translated and compared with the reference protein. GENCODE and CHESS files were searched for an exon with the same coordinates on the minus strand."
+    },
+    {
+      "heading": "Normal tibial nerve includes the exon in the same share of transcripts as metastatic melanoma, and the signal does not look like an alignment artifact.",
+      "body": "In recount3 counts served by Snaptron [6][7], 198 of 659 GTEx tibial nerve libraries and 251 of 367 TCGA metastatic melanomas had at least 20 reads across J1 and S [8][9]. Median usage, J1/(J1 + S), was 4.65% (95% CI 3.85–5.00%) in nerve and 4.55% (3.90–5.11%) in melanoma, a ratio of 1.02 (0.83–1.26; Mann–Whitney P = 0.60). In 50 nerves (25%) and 54 melanomas (22%), the exon took at least 10% of reads. Among the 18 GTEx tissues with at least 50 informative libraries, tibial nerve had the highest median by this measure. Primary melanomas gave 5.49% (73 libraries) and adrenal gland 2.25% (263).\n\nThe nerve signal is spread across donors: 181 nerve libraries from 179 donors had at least 2 J1 reads, and 149 of them also had J2 reads. J1 and J2 counts were correlated within libraries (Spearman ρ = 0.47 in nerve, 0.83 in melanoma). Defining usage as J1 over all reads leaving the exon 17 donor gave a nerve-to-melanoma ratio of 1.05 (0.86–1.24). Another definition, half the summed reads of the three inclusion junctions (J1, J2, and one from an alternative upstream donor) over that value plus both skipping junctions, gave 1.12 (0.93–1.51) (Fig. 2A, B). GTEx cervical spinal cord, in an exploratory comparison, had a median of 4.24% (153 libraries). When inclusion was counted from both junctions, as (J1 + J2)/2 over that mean plus S, its median was higher than tibial nerve's (6.6% against 5.0%; Fig. 2C).",
+      "limitations": "These are bulk tissues of different make-up (a tumor with its stroma, and a nerve trunk with Schwann cells, fibroblasts, fat, and vessels), sequenced with different read lengths and protocols. Only libraries deep enough at the site enter the comparison (68% of melanomas and 30% of nerves). A share of transcripts says nothing about protein. Measures that count both junctions favor the neural tissues, where J2 carries more reads than J1 (954 against 588 in spinal cord and 1,024 against 735 in nerve, but 2,143 against 2,029 in melanoma), for reasons not resolved here.",
+      "data": "GTEx v8 and TCGA junction counts (recount3, via Snaptron); GENCODE v44",
+      "method": "Reads on J1, J2, S, and the two junctions from an alternative upstream donor were taken per library from Snaptron’s gtexv2 and tcgav2 compilations, using all metastatic and primary melanoma libraries (one per patient) and all GTEx libraries of each tissue. Informative libraries had at least 20 reads across J1 and S. Medians carry percentile bootstrap 95% CIs (2,000 resamples), and the ratio CI resamples both groups."
+    },
+    {
+      "heading": "Read-count thresholds favor melanoma because its libraries carry more *SEMA6A* reads at the site; at equal depth, nerve passes them as often.",
+      "body": "At least 5 J1 reads appeared in 110 of 367 metastatic melanomas (30%) and 27 of 659 tibial nerve libraries (4.1%), and at least 2 in 172 and 181. The median library had 39 reads across J1 and S in melanoma and 15 in nerve, 2.6 times as many, and no nerve library reached 100. In the depth range where both groups were well represented (20 to 49 reads), 7 of 99 melanomas (7.1%) and 14 of 194 nerves (7.2%) had at least 5 J1 reads. Across depth strata, the odds of passing were similar (Mantel–Haenszel odds ratio for melanoma against nerve 0.86, 95% CI 0.37–1.96) (Fig. 1C). SNAF compared tumor junction counts with a normal-tissue reference and scored specificity with a model trained on normalized junction counts in normal tissues [1][10]. A threshold on counts reflects how much *SEMA6A* a sample makes as well as how it splices.",
+      "limitations": "Depth strata above 50 reads hold few nerve libraries (4 between 50 and 99 reads, none above), so the stratified comparison rests mainly on shallow libraries. We did not rerun SNAF or its scoring model, so it is not known how much each of its steps contributed to the call.",
+      "data": "GTEx v8 and TCGA junction counts (recount3, via Snaptron)",
+      "method": "Local depth is J1 + S. The share of libraries with at least 5 J1 reads was compared within depth strata (20–49, 50–99, 100–199, and 200 or more reads) with a Mantel–Haenszel pooled odds ratio over strata containing both groups, adding 0.5 to each cell. This test is exploratory."
+    },
+    {
+      "heading": "Melanoma carries more junction RNA than nerve, but roughly in proportion to its higher total *SEMA6A*, so the isoform’s RNA window against nerve is close to the gene’s.",
+      "body": "Per million junction reads, the median metastatic melanoma had 1.50 times the J1 reads of the median nerve. Total *SEMA6A* coverage per mapped base was 1.78 times higher, so the junction’s ratio was 0.84 times the gene’s (95% CI 0.64 to unbounded, because the nerve median of junction reads was zero in 351 of 2,000 resamples) (Fig. 1D, E). As a positive control, *PMEL*, a melanocyte gene, was 2,749 times higher in melanoma. Means, which give weight to the tumors with the most junction reads, gave ratios of 4.47 for the junction and 2.86 for the gene. The junction's ratio was thus 1.56 times the gene's (1.31–1.86), between parity and the twofold margin required for a wider window. Against adult skin, the junction does widen the window. Median J1 abundance was 0 at both GTEx skin sites, and on means the junction’s ratio was 3.47 (2.73–4.46) and 4.51 (3.62–5.63) times the gene’s for suprapubic and lower-leg skin. GTEx median *SEMA6A* expression is 14.0 TPM in tibial nerve, 35.4 in spinal cord, 48.7 in adrenal gland, and 5.8 to 6.4 in skin [8].",
+      "limitations": "RNA abundance is not surface protein, and glycosylation, folding, or display of the insert could still differ between tissues. TCGA and GTEx were sequenced with 2x48 and 2x76 nt reads, which yield 0.176 and 0.249 junction reads per uniquely mapped read. Junction counts were therefore normalized to junction reads and gene coverage to mapped bases, but amounts compared across the two cohorts remain approximate.",
+      "data": "GTEx v8 and TCGA junction counts and gene coverage (recount3, via Snaptron); GTEx v8 median gene TPM",
+      "method": "Junction abundance is J1 reads per million junction reads in the library; gene abundance is recount3 base-pair coverage of *SEMA6A* or *PMEL* divided by uniquely mapped reads times read length. Ratios compare medians or means over all libraries, zeros included. Intervals for the ratio of ratios come from 2,000 bootstrap resamples of libraries within each group; resamples in which the nerve median is zero give an infinite ratio and are kept, so the median-based interval has no upper limit."
+    },
+    {
+      "heading": "Outside TCGA and GTEx, adult dorsal root ganglia and normal melanocytes use the exon at shares close to melanoma, while cultured Schwann-cell models and fetal spinal cord barely use it.",
+      "body": "Among 316,449 libraries in Snaptron’s SRA compilation [7], we grouped those whose metadata mention melanoma, melanocytes, dorsal root or trigeminal ganglia, Schwann cells, spinal cord, or peripheral nerve, keeping libraries with at least 20 reads across J1 and S (Fig. 2D). Melanoma gave a median of 4.9% (interquartile range 2.0–10.5%; 879 libraries from 82 projects) and normal melanocytes 3.4% (2.1–6.3%; 191 from 20 projects), or 3.1% (158 libraries) after removing those whose metadata also mention melanoma. Six libraries of adult dorsal root ganglia from one patient treated with intrathecal resiniferatoxin (SRP149781) gave 4.6%, whereas five shallow libraries of adult trigeminal ganglia (21 to 26 reads at the site; SRP113004) gave 0%. Cultured Schwann-cell models gave 0.29% (12 libraries; SRP082143), fetal spinal cord 0% (40; ERP016243), and spinal cord progenitors made in vitro 4.7% (6; ERP108322). Peripheral nerve could not be tested, because only 3 libraries were informative.",
+      "limitations": "Groups come from text matching, so the melanoma group pools tumors and cell lines, and the melanocyte group includes studies that also profiled melanoma lines. The ganglion result rests on one patient with technical replicates, and which cell in nerve uses the exon is unresolved.",
+      "data": "Snaptron SRA human compilation (srav3h, recount3): junction counts and sample metadata",
+      "method": "Groups were assigned by regular expressions on study title, sample attributes, sample and experiment titles, and description; per-study medians are in the analysis repository. The melanocyte comparison and the melanocyte group without melanoma text are exploratory. One study matched the ganglion terms through its title (SRP125441), but its 18 informative libraries are undifferentiated induced pluripotent stem cells, so it is not reported as ganglia."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "On means the isoform does widen the window over total SEMA6A, and against skin it widens it severalfold.",
+      "body": "Weighted toward the tumors that make the most junction RNA, the junction's tumor-to-nerve ratio was 1.56 times the gene's (95% CI 1.31–1.86), short of the twofold margin but above parity. The median-based estimate of 0.84 has no upper confidence limit, so it cannot exclude a wider window. Against adult skin, where the junction is almost absent, the window was 3.47 and 4.51 times the gene's. The exon may therefore add modest selectivity in the highest-expressing tumors and real selectivity over tissues such as skin. The claim holds most firmly for nerve and spinal cord, not for every normal tissue."
+    },
+    {
+      "heading": "The nerve comparison rests on shallow bulk libraries of mixed tissue, and which nerve cell uses the exon is unknown.",
+      "body": "Only 30% of nerve libraries had enough reads at the site to enter the comparison, none reached 100 reads, and TCGA and GTEx used different read lengths and protocols. Tibial nerve mixes Schwann cells, fibroblasts, fat, and vessels. Cultured Schwann-cell models barely used the exon (0.29%), and the one independent ganglion result comes from a single patient. If a minor cell type supplies the nerve signal, or if it lies behind the barrier that limits antibody entry into nerve, exposure of nerve to an antibody could be smaller than the equal share of transcripts implies."
+    },
+    {
+      "heading": "All the data are RNA, and the hydrophobic insert may not be displayed where an antibody can reach it in any tissue.",
+      "body": "The 23 inserted residues are mostly hydrophobic (Kyte–Doolittle mean 1.34), and a tagged copy of the isoform only partly reached the cell membrane in HEK-293 cells [1]. Whether nerve makes the protein, and whether the insert is exposed on intact nerve or melanoma cells, is untested. Glycosylation, folding, or display could differ between tissues, which could make the isoform more selective than the RNA suggests, or a poor target in both."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure inclusion with direct assays",
+        "plan": "In banked RNA from about 10 normal tibial nerves, 5 adult dorsal root ganglia, and 10 metastatic melanomas, measure the exon's two junctions against the skipping junction by junction-specific digital PCR, and sequence *SEMA6A* transcripts with long reads to see whether nerve makes the full-length isoform.",
+        "outcomes": "Nerve inclusion at half the melanoma share or more, in full-length transcripts that encode the surface isoform, would confirm the RNA result in direct assays. Inclusion below half would restore some isoform selectivity over nerve. If nerve uses the exon only in transcripts that cannot encode the surface isoform, the exon would remain a tumor-selective target despite the similar share."
+      },
+      {
+        "title": "Stain the insert against total SEMA6A",
+        "plan": "Raise an antibody against the 23-residue insert and confirm its specificity on cells expressing SEMA6A with and without the exon. Stain sections of the same nerves, ganglia, and melanomas, with spinal cord added, alongside an antibody against total SEMA6A, and score each blind to tissue.",
+        "outcomes": "Insert staining relative to total SEMA6A similar in nerve and tumor would mean an isoform-specific antibody adds little selectivity over one against SEMA6A. Clearly lower insert staining in nerve would point to selectivity at the protein level missed by RNA. No insert staining in any tissue, melanoma included, would call into question whether the insert is displayed at all."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does nerve make the isoform as protein, and would an antibody reach the insert?",
+      "a": "This is unknown. The insert is a stretch of 23 mostly hydrophobic residues beside the membrane, and SNAF saw only partial membrane localization of the tagged isoform in HEK-293 cells [1], so it may be poorly exposed in any tissue. Staining nerve, ganglia, and melanoma with an antibody against the insert, measured against total SEMA6A, would answer both questions. SEMA6A is an axon-guidance protein, and heterozygous damaging variants may raise the risk of neurodevelopmental phenotypes and brain anomalies [11]. We found no report on this isoform in adult nerve."
+    },
+    {
+      "q": "Which cells in nerve use the exon?",
+      "a": "Bulk RNA cannot say. Cultured Schwann-cell models barely use it (0.29%), adult dorsal root ganglia use it at the melanoma share, and fetal spinal cord does not, although adult spinal cord does. Single-nucleus RNA sequencing of human nerve and ganglia with enough depth at this site, or in situ hybridization with probes for J1 and S, would identify the cells."
+    },
+    {
+      "q": "Could the same gap affect other splice-derived surface targets?",
+      "a": "Any screen that scores normal tissue by junction counts may pass an exon whose share is the same in a tissue that simply makes less of the gene. SNAF’s other extracellular candidates (*DCBLD2*, *NALCN*, *MET*, and *IGSF11*) [1] could be checked the same way, and separate bets on this site make related arguments for [fibronectin’s EDB exon](https://bets.evodesign.org/bets/fibronectin-edb/) and for [a public *RPL22* splicing neoantigen](https://bets.evodesign.org/bets/rpl22-neojunction/). In glioma, all 55 candidate retained-intron events in surface-protein genes were detectable in more than 1% of GTEx brain samples [12]."
+    }
+  ],
+  "prior_art": "SNAF named the SEMA6A isoform as an extracellular target, among candidates “with high GTEx evidence of tumor-specificity” judged against a normal-tissue reference of junction counts and scored with the BayesTS model [1][10]. A glioma study found that candidate splice-derived surface antigens were often detectable in normal brain [12], and a 2026 review states that the restricted normal expression of such epitopes “provides a wider therapeutic window than conventional surface antigens” [13]. *SEMA6A* itself has known neural roles [11]. The junction counts used here are public in recount3, and the exon is in CHESS 2.2. But we know of no report of this exon’s share of transcripts in normal nerve, or of a comparison of its tumor-to-normal ratio with the gene’s, and this bet adds both.",
+  "data": [
+    {
+      "name": "GTEx v8 and TCGA junction counts and gene coverage (recount3, via Snaptron)",
+      "detail": "Reads on the *SEMA6A* junctions and base-pair coverage of *SEMA6A* and *PMEL* in 19,214 GTEx and 11,348 TCGA libraries, with GTEx tissue and donor and TCGA project and sample type.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "Snaptron SRA human compilation (srav3h)",
+      "detail": "Junction counts and sample metadata for 316,449 public RNA-sequencing libraries, used for melanoma, melanocyte, ganglion, Schwann-cell, and spinal cord libraries outside GTEx and TCGA.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44, CHESS 2.2 and 3.1.3, hg38",
+      "detail": "Exons and coding sequence of the MANE Select transcript ENST00000343348, annotation of the cassette exon, splice-site motifs, and translation.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        },
+        {
+          "label": "github.com/chess-genome",
+          "url": "https://github.com/chess-genome/chess/releases"
+        }
+      ]
+    },
+    {
+      "name": "UniProt Q9H2E6",
+      "detail": "Topology of SEMA6A (extracellular, transmembrane, and cytoplasmic segments) and the canonical sequence, entry version 191 (last updated November 4, 2026).",
+      "links": [
+        {
+          "label": "uniprot.org",
+          "url": "https://www.uniprot.org/uniprotkb/Q9H2E6/entry"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 median gene expression",
+      "detail": "Median *SEMA6A* TPM in tibial nerve, spinal cord, adrenal gland, and skin.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    },
+    {
+      "name": "SNAF analysis script",
+      "detail": "The script at commit e0cce1b that plots the *SEMA6A* junction against GTEx, read to confirm the junction’s identity.",
+      "links": [
+        {
+          "label": "github.com/frankligy/SNAF",
+          "url": "https://github.com/frankligy/SNAF/blob/e0cce1bfcd5ee4a3cd950eae6da152b273e91a4f/reproduce/resubmission_2023/tcga_melanoma_revision/analysis_new.py"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Li et al. 2024, Science Translational Medicine. “Splicing neoantigen discovery with SNAF reveals shared targets for cancer immunotherapy.”",
+      "url": "https://doi.org/10.1126/scitranslmed.ade2886"
+    },
+    {
+      "n": 2,
+      "text": "SNAF analysis script, reproduce/resubmission_2023/tcga_melanoma_revision/analysis_new.py, commit e0cce1b, line 246 (GitHub).",
+      "url": "https://github.com/frankligy/SNAF/blob/e0cce1bfcd5ee4a3cd950eae6da152b273e91a4f/reproduce/resubmission_2023/tcga_melanoma_revision/analysis_new.py"
+    },
+    {
+      "n": 3,
+      "text": "Pertea et al. 2018, Genome Biology. “CHESS: a new human gene catalog curated from thousands of large-scale RNA sequencing experiments reveals extensive transcriptional noise.”",
+      "url": "https://doi.org/10.1186/s13059-018-1590-2"
+    },
+    {
+      "n": 4,
+      "text": "Frankish et al. 2023, Nucleic Acids Research. “GENCODE: reference annotation for the human and mouse genomes in 2023.”",
+      "url": "https://doi.org/10.1093/nar/gkac1071"
+    },
+    {
+      "n": 5,
+      "text": "UniProt entry Q9H2E6 (SEM6A_HUMAN), semaphorin-6A.",
+      "url": "https://www.uniprot.org/uniprotkb/Q9H2E6/entry"
+    },
+    {
+      "n": 6,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 7,
+      "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 8,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 9,
+      "text": "Cancer Genome Atlas Network 2015, Cell. “Genomic classification of cutaneous melanoma.”",
+      "url": "https://doi.org/10.1016/j.cell.2015.05.044"
+    },
+    {
+      "n": 10,
+      "text": "Li et al. 2024, Cell Reports Methods. “Quantifying tumor specificity using Bayesian probabilistic modeling for drug and immunotherapeutic target discovery.”",
+      "url": "https://doi.org/10.1016/j.crmeth.2024.100900"
+    },
+    {
+      "n": 11,
+      "text": "Burchfiel et al. 2026, Clinical Genetics. “Neurodevelopmental phenotypes and brain anomalies in individuals with heterozygous SEMA6A variants.”",
+      "url": "https://doi.org/10.1111/cge.70197"
+    },
+    {
+      "n": 12,
+      "text": "Nejo et al. 2024, Scientific Reports. “Challenges in the discovery of tumor-specific alternative splicing-derived cell-surface antigens in glioma.”",
+      "url": "https://doi.org/10.1038/s41598-024-56684-0"
+    },
+    {
+      "n": 13,
+      "text": "Tang et al. 2026, Frontiers in Immunology. “Targeting splicing-derived neoantigens for precision cancer immunotherapy.”",
+      "url": "https://doi.org/10.3389/fimmu.2026.1900283"
+    }
+  ],
+  "sketch": "sketches/sema6a-neo-exon.svg"
+}

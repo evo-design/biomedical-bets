@@ -1,0 +1,20 @@
+number	field	source	note
+12	summary	[2]	Carlsson et al. 2025: transplanted gene-edited islet cells survived without immunosuppression and without an immune response at 12 weeks
+500	evidence[0].method	parameter	minimum UMIs per cell (common.MIN_UMI)
+200	evidence[0].method	parameter	minimum detected genes per cell (common.MIN_GENES)
+25%	evidence[0].method	parameter	maximum mitochondrial read share per cell (common.MAX_MITO)
+2%	evidence[0].method	parameter	minimum INS share of a cell's UMIs for the beta-cell gate (common.INS_SHARE)
+5	summary; evidence[0].body; figures[0].caption	parameter	minimum gated beta cells per graft for the graft test
+10	evidence[0].method; evidence[2].method	parameter	minimum CPM in either group for the genome-wide ranking; minimum hashtag counts for assignment
+20	evidence[1].method; evidence[2].method; figures[0].caption	parameter	minimum gated beta cells per donor or condition
+32	summary; evidence[1].body; evidence[1].method; figures[0].caption	parameter	minimum induction (fold) in grafts and in co-culture for the locus rule
+1	summary; evidence[0].body; evidence[0].method; evidence[1].method; evidence[3].method; figures[0].caption	parameter	maximum resting group median (CPM) for the locus rule; pseudocount added to CPM; minimum mean CPM for bulk ranking
+0.6	evidence[1].method	parameter	minimum gnomAD LOEUF for the locus rule
+3	evidence[2].method; summary; terms.levels[0].outcomes; terms.levels[1].outcomes; figures[1].caption	parameter	hashtag assignment ratio (top over second); threefold ER-stress limit of the proposed test; dashed line in Fig. 2A
+1%	summary; terms.levels[1].outcomes	parameter	maximum resting reporter output, as a share of the interferon gamma level, in the proposed test
+24	evidence[0].body	identifier	co-culture time point in hours (GSE200084 sample names)
+48	evidence[0].body; evidence[2].body; figures[1].caption; data	identifier	co-culture and viral time point in hours (GSE200084 and GSE274264 sample names)
+4.1	evidence[1].data; evidence[1].method; data	identifier	gnomAD release v4.1
+2	summary; figures	identifier	Fig. 2; type 2 diabetes; study 2 in Fig. 2C
+1	summary; figures	identifier	Fig. 1; type 1 diabetes; study 1 in Fig. 2C
+5	evidence[2].data	identifier	GSE237448 patients 1 to 5

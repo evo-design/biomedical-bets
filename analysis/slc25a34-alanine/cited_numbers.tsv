@@ -1,0 +1,22 @@
+number	field	source	note
+33	card, summary, figures, evidence[2], evidence[4], against[3], data[1]	[9]	Karjalainen et al. 2024: "up to 136,016 participants from 33 cohorts"; UK Biobank used only as an independent check population
+136,016	evidence[2].body	[9]	Karjalainen et al. 2024: "up to 136,016 participants from 33 cohorts"
+1.96	figures[0].caption	parameter	z for two-sided P = 0.05 (dashed lines in Fig. 1D)
+0.05	figures[0].caption	parameter	two-sided P matching z 1.96
+10⁻⁶	summary, evidence[0], figures[0].caption	parameter	specificity threshold P = 1e-6 (z 4.89 in numbers.json burden.z_p1e6)
+10⁻³	evidence[0].body	parameter	secondary threshold P = 1e-3 (numbers.json burden.n_sig_1e3)
+15.60	figures[1].caption, evidence[2], data	parameter	regional window start, chr1 Mb (GRCh38), set in fetch_data.sh and 07_fig2.py
+15.90	figures[1].caption, evidence[2], data	parameter	regional window end, chr1 Mb (GRCh38)
+300	summary	parameter	width of the regional window chr1:15.60-15.90 Mb (kb)
+15,738,693	evidence[2].method	identifier	GRCh38 position of R233W (rs150136696), chr1:15738693 C>T
+116	evidence[1].data, evidence[3].data, data[3]	identifier	Ensembl release used for VEP, gnomAD frequencies, and orthologs
+233	terms.levels[1].plan, title, summary	identifier	residue number of Arg233 in SLC25A34 (Q6PIV7)
+250.2	data[6]	identifier	Pan-UK Biobank phecode for type 2 diabetes
+0.5	summary, evidence[0], figures[0].caption	parameter	maximum allele frequency (percent) of the burden masks used
+1	evidence[1]	parameter	maximum effect-allele frequency (percent) for the rare-variant classes
+95	summary, figures, against[4]	parameter	confidence level of intervals (percent)
+4	evidence[3].method	parameter	contact distance cutoff (angstrom) in 03_structure.py
+8	data	identifier	GTEx release v8
+12	data	identifier	FinnGen release R12
+120	summary, against[4]	parameter	number of endpoints for the wider Bonferroni comparison of the FinnGen type 2 diabetes result (threshold 0.05/120)
+4.2e-4	summary, against[4]	parameter	Bonferroni threshold 0.05/120

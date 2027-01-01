@@ -1,0 +1,177 @@
+{
+  "slug": "sasp-myeloid-aging",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Biomarkers",
+  "topics": [
+    "Senescence",
+    "Macrophages",
+    "Aging biomarkers"
+  ],
+  "title": "In aging human organs, SenMayo senescence-score rises may partly track myeloid cells, unlike *CDKN2A* and *CDKN1A*",
+  "short": "Senescence scores and myeloid cells",
+  "card": "In 47 human tissues, adjusting for myeloid cells removed a median 39% of the SenMayo senescence score's age rise, compared with 6% for *CDKN2A*. Senolytic trial readouts may partly track immune cells.",
+  "significance": "As human organs age, part of the rise in tissue RNA of SenMayo may track macrophages and other myeloid immune cells, whereas the rise of the senescence marker *CDKN2A* tracks them much less. SenMayo is a published set of 125 senescence genes that includes many factors senescent cells secrete. Senescent cells, which have stopped dividing, accumulate with age, and such gene scores are common readouts of their number, but myeloid cells make many of the same factors. If so, a common senescence readout would partly measure immune cells. A drug that changes myeloid content could shift it without touching senescent cells, and *CDKN2A* would be the cleaner marker. The evidence is correlational, from public data on 47 tissues and 18 organs, and most of the score's rise remains after adjustment.",
+  "summary": "We propose that part of the age-related rise in bulk expression of senescence genes across human organs may track myeloid content, the macrophages and monocytes a tissue holds, whereas the rises of the senescence markers *CDKN2A* and *CDKN1A* largely do not. Senescent cells secrete inflammatory cytokines, chemokines, and proteases, the senescence-associated secretory phenotype (SASP), and bulk expression of senescence and SASP genes and of *CDKN2A*, which encodes p16INK4a, are common readouts of senescent-cell burden. Macrophages make many of the same factors, immune cells have been called the predominant producers of SASP factors [1], and in mice, macrophages express p16Ink4a and senescence-associated β-galactosidase [2, 3]. How much of the age-related rise of each marker across human organs tracks myeloid content had not been reported. In 47 tissues from GTEx v8 [4], we scored SenMayo, a published set of 125 senescence genes that includes many SASP factors [5]. In the 21 tissues where the score rose with age, its age effect lost a median 39% when a myeloid score was added to the model. The age effect on *CDKN2A* lost 6% in 40 tissues, and the effect on *CDKN1A*, which encodes p21, lost 12% in 36 (Fig. 1A, B). In the 20 tissues where both the SenMayo score and *CDKN2A* rose, the losses were 35% and 7%. In Tabula Sapiens [6], myeloid cells made up 7.5% of cells in the median solid organ but held 17.2% of SenMayo transcripts and 5.6% of *CDKN2A* transcripts (Fig. 1C).\n\nThe effect is partial and varies between tissues. After adjustment the SenMayo score still rose in 16 of its 21 rising tissues. Dropping the 21 genes that hold at least half of their Tabula Sapiens transcripts in myeloid cells left an attenuation of 31%, 5.5 times that of *CDKN2A*. Macrophage genes outside the set lost 60% to 76% of their age rise, and albumin lost 2%, so the adjustment behaves as intended. The analysis shows association only. SASP chemokines attract monocytes and macrophages, so myeloid content and senescence-gene expression could rise together even if senescent cells made most of the transcripts. A GTEx study that scored SenMayo and other senescence gene sets reported that age associations did not change after correction for cell composition estimated another way [7]. Single-cell data across ages, or tissue sections stained for SASP proteins and macrophage markers, would show which cells carry the rise.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Three-panel figure: per-tissue percentages of the age effect removed by myeloid adjustment for SenMayo senescence scores, GLB1, CDKN1A, CDKN2A, macrophage control genes, and albumin; a scatter of age t values before and after adjustment for the SenMayo score and CDKN2A in 47 tissues; and a scatter of the myeloid share of SenMayo and CDKN2A transcripts against the myeloid share of cells in 18 Tabula Sapiens organs.",
+      "caption": "In GTEx tissues, adjusting for myeloid content removes part of the age-related rise of the SenMayo senescence score but little of the rise of *CDKN2A*. (A) Share of the age effect removed by adding a myeloid score (12 marker genes) to a model of expression on age, sex, RNA integrity, and ischemic time, in GTEx v8 tissues where the metric rose with age (base t > 1.5). Dots, tissues; black lines, medians. The SenMayo score has 125 genes; the sensitivity scores drop the 21 genes that hold at least half of their Tabula Sapiens transcripts in myeloid cells or split the set in half by each gene's correlation with the myeloid score. *LYZ*, *MRC1*, and *MS4A7* are macrophage genes outside the set; *ALB* (albumin) is a negative control. Two of 219 values outside −50% to 150% are drawn at the limits. (B) Age t of the SenMayo score (blue) and *CDKN2A* (magenta) in each of 47 tissues, before (x) and after (y) myeloid adjustment; gray lines, identity and t = 1.5. (C) In 18 solid organs of Tabula Sapiens, the share of SenMayo (blue) and *CDKN2A* (magenta) transcripts held by myeloid cells against the share of cells that are myeloid; gray line, identity.",
+      "after": 1
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Across 47 human tissues, adjusting for myeloid content removes a median 39% of the age-related rise of the SenMayo senescence score but 6% to 7% of the rise of *CDKN2A*.",
+      "body": "We used bulk RNA-seq of 16,651 GTEx v8 samples [4] from the 47 tissues with at least 40 samples. In each tissue we regressed standardized expression on age with sex, RNA integrity, and ischemic time as covariates, then added a myeloid score built from 12 marker genes such as *CD68*, *CD163*, *C1QA*, and *CSF1R*. A score of the 125 SenMayo genes rose with age (t > 1.5) in 21 tissues. Adding the myeloid score removed a median 39.2% of the age effect, with wide variation between tissues (interquartile range 5.8% to 57.1%). It removed more than half in 7 tissues, and the rise stayed above t = 1.5 in 16. *CDKN2A* rose in 40 tissues and lost a median 5.7%, still rising in 36. *CDKN1A* rose in 36 and lost 11.7% (Fig. 1A, B). Each median covers the tissues where that metric rose, so the sets differ. In the 20 tissues where both the SenMayo score and *CDKN2A* rose, they lost 35.2% and 7.4%, and in the 18 where the SenMayo score and *CDKN1A* rose, 35.2% and 11.3%. Adding a lymphoid score as well removed 46.7% for the SenMayo score and 13.0% for *CDKN2A*.",
+      "limitations": "Donor age is known only in 10-year brackets, and GTEx samples are post mortem. A myeloid score reflects both the number of myeloid cells and their activation, and the adjustment cannot separate content from cell state. Bulk *CDKN2A* counts transcripts of both p16INK4a and p14ARF. The models do not adjust for manner of death; adding the Hardy scale of death and the collection center as covariates kept the contrast, with the SenMayo score losing a median 55.0% of its rise (15 tissues) and *CDKN2A* 7.3% (37).",
+      "data": "GTEx v8 sample-level gene TPM, sample attributes, and subject phenotypes.",
+      "method": "The score uses all 125 genes of the published SenMayo senescence gene set [5], which includes many SASP factors along with receptors and other senescence-associated genes. No SenMayo gene is in the myeloid or lymphoid score or is *CDKN2A* or *CDKN1A*, so the score shares no genes with the covariates or the comparison genes. *CCL3L1* is read from the GTEx v8 gene named *CCL3L3*, the same Ensembl gene. Expression log2(TPM + 0.1); tissues by detailed site with at least 40 samples and 3 age brackets, cell lines excluded. Scores are means of within-tissue z-scores; the lymphoid score uses nine lymphocyte genes, such as *CD3E*, *MS4A1*, and *NKG7*, and the pan-leukocyte marker *PTPRC*. Age in decades (bracket midpoint); sex, RNA integrity number, and ischemic time (z-scored) as covariates. Attenuation = 100 × (1 − b_adjusted / b_base), summarized over tissues with base t > 1.5. With log2(TPM + 1), the SenMayo score lost 41.2% (21 tissues) and *CDKN2A* 5.4%."
+    },
+    {
+      "heading": "Control genes behave as expected, and part of the SenMayo result survives removing the genes that myeloid cells express.",
+      "body": "Three macrophage genes outside the set lost a median 74.1% (*LYZ*, 9 tissues), 76.0% (*MRC1*, 14), and 60.0% (*MS4A7*, 26) of their age rise, whereas *ALB*, which encodes albumin, lost 2.4% (5 tissues). Removing the 21 SenMayo genes that hold at least half of their Tabula Sapiens transcripts in myeloid cells, such as *IL1B*, *CXCL8*, *SPP1*, *MMP9*, and *TNF*, left 104 genes whose age rise lost a median 31.4% in 21 tissues, 5.5 times the *CDKN2A* median of 5.7%. In the 20 tissues where both rose, the values were 28.9% and 7.4%. Splitting the set by each gene's median correlation with the myeloid score, the 62 genes least tied to it lost 21.6% (18 tissues) and the 63 most tied lost 48.5% (20 tissues) (Fig. 1A). In the 17 tissues where the less tied half and *CDKN2A* both rose, the values were 20.4% and 6.5%.",
+      "limitations": "Genes that macrophages express correlate with a myeloid score by construction, so part of the attenuation is expected. The attenuation of 22% to 31% left after removing or splitting off those genes is the more conservative estimate, and it is not free of myeloid signal, since the 104 retained genes include *MMP12*, *AREG*, and *CXCL10*, which hold 49.8%, 43.4%, and 41.8% of their Tabula Sapiens transcripts in myeloid cells. *ALB* rose in only 5 tissues, none of them the liver, where it is mainly made, so it is a weak negative control.",
+      "data": "GTEx v8 sample-level gene TPM, sample attributes, and subject phenotypes.",
+      "method": "Same models as above. A gene counts as myeloid-expressed when myeloid cells hold at least half of its Tabula Sapiens transcripts in the median solid organ, over the 18 organs of the next analysis in which the gene is detected. This flags 21 of the 125 genes, which hold a median 70.1% of their transcripts in myeloid cells, compared with 4.8% for the other 104, and 14 of the 21 fall in the half of the set most tied to the myeloid score. The split uses each gene's median Spearman correlation with the myeloid score across the 47 tissues; the halves meet at a correlation of 0.26."
+    },
+    {
+      "heading": "In Tabula Sapiens, myeloid cells hold more than twice their share of SenMayo transcripts but less than their share of *CDKN2A* transcripts.",
+      "body": "The September 2023 CELLxGENE release of Tabula Sapiens [6] holds 483,152 cells from adult human organs. In the 18 solid organs with at least 1,500 cells and immune cells labeled by lineage, myeloid cells made up a median 7.5% of cells but held 17.2% of SenMayo transcripts, 2.3 times their share of cells, and their share of SenMayo transcripts exceeded their share of cells in 17 of the 18. They held 5.6% of *CDKN2A* transcripts (lymphoid cells held 31.1%), 13.8% of *CDKN1A* transcripts, and 13.6% of *GLB1* transcripts (Fig. 1C).",
+      "limitations": "This shows where the transcripts are. How they change with age would need donors sampled across ages, which this dataset was not designed for. Compartments were assigned from cell-type names. Summed transcripts weight the most highly expressed SenMayo genes most, whereas the GTEx score weights each gene equally. About 83% of SenMayo transcripts came from cells that are not myeloid.",
+      "data": "Tabula Sapiens, all cells (CELLxGENE Discover, dataset version of September 5, 2023).",
+      "method": "Raw counts of each cell normalized to counts per million and summed by compartment (myeloid, lymphoid, stromal or endothelial, and parenchymal or epithelial, assigned by matching cell-type names). Cells labeled only as leukocytes, without a lineage, count toward tissue totals but toward neither immune compartment, and the tongue, where every immune cell carries that label, was left out. Share = compartment sum over the tissue total; medians over solid organs, with blood, bone marrow, lymph node, spleen, and thymus excluded. Keeping the tongue, with its immune cells counted as not myeloid, gives medians over 19 organs of 6.6% of cells, 13.6% of SenMayo transcripts, and 4.4% of *CDKN2A* transcripts."
+    },
+    {
+      "heading": "*GLB1*, the gene behind the senescence-associated β-galactosidase stain, rarely rises with age in bulk tissue, and where it does, the rise largely tracks myeloid content.",
+      "body": "*GLB1* encodes lysosomal β-galactosidase, the enzyme detected by the most widely used senescence stain. It rose with age (t > 1.5) in 9 of 47 tissues and had a negative age coefficient in 22. In the 9, myeloid adjustment removed a median 76.0% of the rise, and only 3 still rose above t = 1.5. Macrophages in old mice stain positive for this enzyme [2], and in visceral fat from people with obesity about 70% of stained cells express the macrophage marker CD68 [8].",
+      "limitations": "Nine tissues are few. The stain measures enzyme activity, which depends on lysosomal content as well as on *GLB1* mRNA.",
+      "data": "GTEx v8 sample-level gene TPM, sample attributes, and subject phenotypes.",
+      "method": "Same models as above, for *GLB1* expression alone."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The adjustment shows association and cannot tell whether myeloid cells make the transcripts or are drawn in by senescent cells",
+      "body": "SASP chemokines attract monocytes and macrophages, so in tissues that hold more senescent cells, myeloid content and senescence-gene expression would rise together even if senescent cells made most of those transcripts. Adjusting for a myeloid score would then remove real senescence signal along with immune signal. The Tabula Sapiens shares show that myeloid cells carry SenMayo transcripts out of proportion to their numbers. They do not show how either changes with age."
+    },
+    {
+      "heading": "A GTEx study found that age associations of senescence scores did not change after correcting for cell composition",
+      "body": "Martins-Silva and colleagues scored senescence gene sets, SenMayo among them, across GTEx tissues and reported that the age associations they observed did not change after correction for cell composition [7]. Their correction used xCell2 estimates of the six cell types with the highest score variance, was shown mainly for a different gene set, and did not compare a senescence score with *CDKN2A*. They also split SenMayo into 81 inflammation-related and 44 other genes. The age associations of the two subsets varied across tissues without a consistent trend, and the authors concluded that SenMayo's age associations could not be attributed to inflammation alone. The two analyses differ in how composition was estimated and in how its effect was measured, so the size of a composition effect may depend on both."
+    },
+    {
+      "heading": "Most SenMayo transcripts come from cells that are not myeloid, and most tissue rises survive adjustment",
+      "body": "In Tabula Sapiens, 82.8% of SenMayo transcripts in the median solid organ came from cells that are not myeloid. After adjustment, the SenMayo score still rose (t > 1.5) in 16 of 21 tissues, the attenuation varied widely between tissues, and removing myeloid-expressed genes lowered it from 39.2% to 31.4%. Myeloid content therefore accounts for part of the rise at most, and stromal, endothelial, and parenchymal cells may supply the rest."
+    },
+    {
+      "heading": "The *CDKN2A* comparison mixes two proteins and includes a lymphoid component",
+      "body": "Bulk *CDKN2A* reads include transcripts for both p16INK4a and p14ARF, which RNA-seq at gene level does not separate. In Tabula Sapiens, lymphoid cells held 31.1% of *CDKN2A* transcripts, and adding a lymphoid score alongside the myeloid score removed 13.0% of its age rise in total. The contrast concerns myeloid cells, and *CDKN2A* is not free of immune contribution."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Split the rise by cell type",
+        "plan": "In single-cell or single-nucleus data from human organs sampled across adult ages, estimate for each cell type the change with age of SenMayo and *CDKN2A* expression and of the cell type's abundance, and divide the bulk rise into a part due to more myeloid cells and a part within cells.",
+        "outcomes": "A myeloid-abundance part near the bulk estimate (about 22% to 39% for SenMayo and 6% to 7% for *CDKN2A*) would support the hypothesis. A SenMayo rise carried almost entirely within stromal and parenchymal cells would argue against it, and a rise carried mostly by myeloid cells would suggest a larger effect than the bulk estimate."
+      },
+      {
+        "title": "Stain tissue sections",
+        "plan": "In skin, adipose tissue, artery, and muscle from young and old donors, co-stain SASP proteins such as IL-6 and PAI-1 with p16INK4a and the macrophage marker CD68, and count at each age the share of SASP-positive cells that are macrophages.",
+        "outcomes": "A share of macrophages among SASP-positive cells that grows with age, with few macrophages among p16INK4a-positive cells, would support the hypothesis. A stable share would suggest that recruitment and production rise together, and a share near zero would argue against it."
+      },
+      {
+        "title": "Re-read senolytic trial readouts",
+        "plan": "In trials of senolytic drugs that measured SenMayo genes, other SASP genes, or SASP proteins in tissue or blood, add myeloid markers (tissue *CD68* and *CD14* expression or blood monocyte counts) as covariates and compare treatment effects on these readouts and on *CDKN2A* before and after adjustment.",
+        "outcomes": "Treatment effects on SenMayo or SASP readouts that shrink after adjustment, with *CDKN2A* effects unchanged, would suggest that these readouts partly measure immune-cell content. Effects that hold would support them as senescence readouts in that setting."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why does *CDKN2A* behave differently?",
+      "a": "In Tabula Sapiens, myeloid cells held 5.6% of *CDKN2A* transcripts, less than their 7.5% share of cells, so more macrophages would add little *CDKN2A* to a tissue. Macrophages can express *CDKN2A* in some states [1, 3], but across 47 human tissues the myeloid score explained little of its rise. Whether p16INK4a or p14ARF carries the rise would need isoform-level quantification."
+    },
+    {
+      "q": "Does the myeloid score measure cell numbers or inflammation?",
+      "a": "The 12 genes include identity genes of macrophages and monocytes (*CD68*, *CD163*, *C1QA*, *C1QB*, *C1QC*, and *CSF1R*) and genes that also mark activation (*FCER1G* and *TYROBP*), so both more cells and more activated cells would raise it. Estimates of cell abundance from deconvolution, or single-cell counts from the same donors, would separate the two."
+    },
+    {
+      "q": "Would blood-based SASP panels be affected in the same way?",
+      "a": "This analysis covers tissue RNA. Circulating SASP proteins come from many organs as well as from blood cells, and monocyte counts vary between people. Measuring monocyte counts alongside plasma SASP panels would show whether the same adjustment changes blood readouts."
+    }
+  ],
+  "prior_art": "The SenNet consortium noted that immune cells, including monocytes and tissue-resident macrophages, are the predominant producers of SASP factors and called for markers that separate them from senescent cells [1]. Hall and colleagues showed that macrophages in mice express p16Ink4a and senescence-associated β-galactosidase [2, 3], and in human visceral fat most cells positive for the enzyme are macrophages [8]. In GTEx, co-expression modules of senescence genes are specific to cell types, in particular fibroblasts, endothelial cells, and immune cells [9]. Martins-Silva and colleagues scored SenMayo across GTEx tissues and noted that its age associations might partly reflect inflammation. They found that the age associations of its inflammation-related and other genes varied across tissues without a consistent trend, and they reported unchanged age associations of senescence scores after cell-composition correction [7]. We add the quantitative contrast across 47 GTEx tissues between the SenMayo score and *CDKN2A* or *CDKN1A* under myeloid adjustment, with positive and negative controls and agreement from Tabula Sapiens. The values are public, but the pattern had not been reported.",
+  "data": [
+    {
+      "name": "GTEx v8",
+      "detail": "Sample-level gene TPM, sample attributes (tissue, RNA integrity, ischemic time), and donor phenotypes (age bracket and sex) for 16,651 samples in 47 tissues.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Sapiens (CELLxGENE Discover)",
+      "detail": "All cells, 483,152 cells from 24 tissues with raw counts and cell-type annotations (dataset version of September 5, 2023).",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/collections/e5f58829-1a66-40b5-a624-9046778e74f5"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Suryadevara et al. 2024, Nature Reviews Molecular Cell Biology. “SenNet recommendations for detecting senescent cells in different tissues.”",
+      "url": "https://doi.org/10.1038/s41580-024-00738-8"
+    },
+    {
+      "n": 2,
+      "text": "Hall et al. 2016, Aging. “Aging of mice is associated with p16(Ink4a)- and β-galactosidase-positive macrophage accumulation that can be induced in young mice by senescent cells.”",
+      "url": "https://doi.org/10.18632/aging.100991"
+    },
+    {
+      "n": 3,
+      "text": "Hall et al. 2017, Aging. “p16(Ink4a) and senescence-associated β-galactosidase can be induced in macrophages as part of a reversible response to physiological stimuli.”",
+      "url": "https://doi.org/10.18632/aging.101268"
+    },
+    {
+      "n": 4,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 5,
+      "text": "Saul et al. 2022, Nature Communications. “A new gene set identifies senescent cells and predicts senescence-associated pathways across tissues.”",
+      "url": "https://doi.org/10.1038/s41467-022-32552-1"
+    },
+    {
+      "n": 6,
+      "text": "Tabula Sapiens Consortium 2022, Science. “The Tabula Sapiens: A multiple-organ, single-cell transcriptomic atlas of humans.”",
+      "url": "https://doi.org/10.1126/science.abl4896"
+    },
+    {
+      "n": 7,
+      "text": "Martins-Silva et al. 2026, NAR Genomics and Bioinformatics. “Exploring molecular signatures of senescence with markeR, an R toolkit for evaluating gene sets as phenotypic markers.”",
+      "url": "https://doi.org/10.1093/nargab/lqag057"
+    },
+    {
+      "n": 8,
+      "text": "Matacchione et al. 2022, GeroScience. “Senescent macrophages in the human adipose tissue as a source of inflammaging.”",
+      "url": "https://doi.org/10.1007/s11357-022-00536-0"
+    },
+    {
+      "n": 9,
+      "text": "Xu et al. 2022, Molecular Neurodegeneration. “The landscape of human tissue and cell type specific expression and co-regulation of senescence genes.”",
+      "url": "https://doi.org/10.1186/s13024-021-00507-7"
+    }
+  ],
+  "sketch": "sketches/sasp-myeloid-aging.svg"
+}

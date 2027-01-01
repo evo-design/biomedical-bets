@@ -1,0 +1,13 @@
+number	field	source	note
+1,068	evidence[0].body	[13]	total samples in the preprint's analysis (abstract: "1,068 cardiac tissue samples from five publicly available GEO datasets"); the 889 Penn samples are our own count (numbers.json n_samples.penn3)
+95	summary; captions; evidence; terms	parameter	confidence level of intervals and the prediction interval
+1	evidence[0].method; evidence[2].method; evidence[3].method	parameter	the constant in 1/n1 + 1/n0, 1 - tau2 ratio, and the simulated SD value 1
+2	evidence[1].method	parameter	k - 2 degrees of freedom of the prediction interval
+0.25	evidence[3].method	parameter	simulated between-cohort SD of arm levels
+0.5	evidence[3].method; terms.levels[0].outcomes	parameter	simulated arm-specific between-cohort SD, SD of the shared cohort offset, and failing-arm shift in the simulation null (02_meta.py); effect-size thresholds of the kill experiment
+0.8	terms.levels[0].outcomes	parameter	Penn-like effect size threshold of the kill experiment
+0.05	terms.levels[1].outcomes	parameter	significance threshold
+5,000	evidence[2].method	parameter	permutations of the region labels
+1,000	summary; evidence[2]; evidence[3].method; figures[0].caption	parameter	number of random gene sets and of split-sample repeats (also numbers.json random_sets.n)
+3	evidence[3].heading; evidence[3].data; figures[1].caption; evidence[3].body	identifier	Affymetrix 3' (3-prime) expression arrays
+24	evidence[0].data	identifier	access date (24 December 2026)

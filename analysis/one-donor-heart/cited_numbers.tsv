@@ -1,0 +1,16 @@
+number	field	source	note
+50	summary; evidence; captions	parameter	minimum cardiomyocytes per donor or fetal stage
+30	evidence[0].body; terms.levels[0].outcomes	parameter	the claim fails if any other donor has 30% or more CLDN6-positive cardiomyocytes
+200	terms.levels[0].plan	parameter	minimum cardiomyocytes per donor in the proposed scan
+1	evidence; terms; captions	parameter	at least one count per cell; 1 TPM threshold; troponin ratio above 1
+8	evidence[1].body	parameter	calibration valid if at least 8 of 10 matched genes reach 1 TPM
+10	evidence; summary; terms; captions	parameter	number of calibration genes per target; 10% threshold of the donor failure check
+2	evidence[3]; captions	parameter	source genes detected in under 2% of reference adult cardiomyocytes
+95	evidence[0]	parameter	Clopper-Pearson interval level
+10,000	evidence[2]	parameter	counts per 10,000 (CP10K) normalisation
+18	evidence[1].method; evidence[2].body; figures[1].caption	parameter	adult = 18 years or older
+82197577	evidence[0].data; data	identifier	CELLxGENE dataset version id (82197577-7914-45c0-9fde-6597a1da920f)
+11	evidence[0].data; data	identifier	collection revision date, 11 June 2026
+24	evidence[0].limitations; data	identifier	access date, 24 December 2026
+1,782	prior_art	[16]	Montserrat-Ayuso and Esteve-Codina 2024, Table (Tabula Sapiens cell types): cardiac muscle cell, 1782 MALAT1-negative of 7205
+40	evidence[1].body	[4]	Madsen et al. 2025, Discussion: "Our previous IHC analysis of 40 normal tissue types from adults found no CLDN6 expression"

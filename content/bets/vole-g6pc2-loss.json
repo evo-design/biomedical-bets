@@ -1,0 +1,145 @@
+{
+  "slug": "vole-g6pc2-loss",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Metabolism",
+  "modality": "Drug targets",
+  "topics": ["Natural knockouts", "Fasting glucose", "Gene loss"],
+  "title": "Voles, spiny tenrecs, and lion tamarins may have lost *G6PC2*, a fasting-glucose gene thought lost only in rats",
+  "short": "*G6PC2* loss in voles",
+  "card": "Gene-loss calls across mammals and seven more vole genomes suggest voles, spiny tenrecs, and lion tamarins lost *G6PC2*. The gene helps set fasting glucose and is a proposed target for lowering it.",
+  "significance": "Several groups of voles, two spiny tenrecs, and both lion tamarins may live without *G6PC2*, the gene for an enzyme in insulin-making cells that raises fasting blood sugar. The rat had been the only vertebrate known to lack it. In seven vole genomes checked separately, no intact copy remains, and where the gene’s position can be read, its second half is gone. People who carry broken copies have lower blood sugar, and blocking the enzyme has been proposed as a way to lower it. The result would interest scientists outside the field because knockout mice develop low blood sugar during long fasts. Wild mammals that have long lived without the gene would be a natural test of what losing it costs.",
+  "summary": "We propose that *G6PC2* has been lost not only in rats but also in several lineages of arvicoline voles, in spiny tenrecs, and in lion tamarins. *G6PC2* encodes a glucose-6-phosphatase made in pancreatic beta cells. By turning glucose-6-phosphate back into glucose, it opposes glucokinase and raises the glucose level at which beta cells release insulin, so it helps set fasting glucose. A common variant in the gene was among the first genetic signals for fasting glucose [1]. In UK Biobank exomes, carriers of rare damaging variants have lower glucose (burden effect −0.261 standard deviations, P = 9.56 × 10⁻¹⁷²) and lower glycated hemoglobin (HbA1c, a measure of average blood sugar; −0.168, P = 1.59 × 10⁻⁹⁴) [2]. Inhibiting G6PC2 has been proposed as a way to lower fasting glucose [3]. The rat gene is a pseudogene [4], and the rat has been described as the exception among the vertebrates examined [3].\n\nTOGA is a method that projects human genes onto other genomes and classifies each copy as intact or lost [6]. It has been run on 681 mammal genome assemblies and calls *G6PC2* lost in 36 of the 540 species with a call (Fig. 1A). Four clades in which every sampled species is called lost pass a check for noisy assemblies: 10 arvicoline rodents in five genera, the two spiny tenrecs (the one other tenrec sampled is called intact), the two lion tamarins, and the two rats. Vole genomes not used by TOGA agree. In five more vole species and in second assemblies of two TOGA species, a genome-wide protein search finds no G6PC2 of their own, and the best match to human G6PC2 is the related enzyme G6PC1, at about 50% identity (Fig. 1B). The conserved position between *SPC25* and *ABCB11* lies on one sequence in all seven assemblies and is gap-free in six. There, no more than the first 190 of 355 residues still align, whereas mouse, hamster, deer mouse, and marmoset carry the full, intact gene (Fig. 1C). The two lion tamarins share a 1-base deletion at codon 113 and a CGA-to-TGA stop at codon 283, and the lesser hedgehog tenrec carries stops at codons 113 and 283 (Fig. 1D).\n\nThe loss is not shared by the whole vole subfamily (Arvicolinae). The collared lemming, a member of that subfamily, keeps a full-length gene with a single frameshift, and the TOGA vole species carry different lesions in different tribes, so the gene probably decayed more than once. The tenrec and tamarin calls rest on TOGA’s assemblies alone. TOGA also calls *G6PC2* lost in 41 assemblies from 12 families, so the gene may be weakly constrained in general. Knockout mice become hypoglycemic during long fasts [7]. The wild species show only what their own physiology tolerates, and the question of safety in people remains open. Comparing prairie voles with mice for fasting glucose and the glucose threshold for insulin release would show what the loss has changed.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: bars of TOGA G6PC2 calls by clade in which voles, rats, spiny tenrecs, and lion tamarins are all called lost; dots showing that in seven vole assemblies the best human G6PC2 match lies on the G6PC1 locus at identity about 0.50, while lemming, controls, and rat match at the G6PC2 locus; bars showing that only part of the first half of G6PC2 aligns between SPC25 and ABCB11 in seven vole assemblies but the full protein aligns in the collared lemming, mouse, hamster, deer mouse, marmoset, and rat; and a map of TOGA stops and frameshifts in tenrecs and tamarins with shared positions at codons 59, 113, and 283.",
+      "caption": "*G6PC2* is called lost in whole clades of mammals, and vole genomes outside TOGA lack an intact gene. (A) TOGA *G6PC2* calls per species (assemblies and subspecies merged, best call kept), as shares of the called species in each group (n at right). (B) Identity of the best genome-wide alignment of human G6PC2 in 13 assemblies, colored by whether it lies on the *G6PC1* locus or with *SPC25* and *ABCB11* at the *G6PC2* locus; frameshifts (FS) at right; every alignment covers the full protein. (C) Human G6PC2 residues that align in a relaxed search of the interval between *SPC25* and *ABCB11* (magenta, voles; blue, other species; gray, the full 355-residue protein); frameshifts, stops, and assembly gaps in the interval at right. (D) Unmasked stops, frameshifts, and splice-site mutations in TOGA’s *G6PC2* projections for tenrecs and callitrichine tamarins; dashed lines mark codons 59, 113, and 283. *T. ecaudatus* (a) and (b) are TOGA’s two assemblies of that species, probably the two haplotypes of one animal; *S. oedipus* is an uncertain loss (UL). The deletion at codon 59 shared by the three *Saguinus* species is an exploratory observation, and one *S. imperator* splice-site mutation reported without a codon position is not shown.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "TOGA calls *G6PC2* lost in 36 of 540 mammal species, including every sampled species of four clades.",
+      "body": "We merged the TOGA annotations of 681 mammal assemblies against the human reference [6] by species (subspecies included), keeping the best call. Of these species, 540 had a call and 36 were called lost. Every called species was lost in 10 arvicoline rodents from five genera (*Arvicola*, *Ellobius*, *Microtus*, *Myodes*, and *Ondatra*), in the two spiny tenrecs (subfamily Tenrecinae; *Echinops telfairi* and *Tenrec ecaudatus*), in the two lion tamarins, and in the two rats (Fig. 1A). The one other tenrec with a call, *Microgale talazaci*, is called intact. These four clades pass a check for noisy assemblies. The check requires at least three species in two genera, or species whose assemblies call fewer than 1% of 334 essential, loss-intolerant genes lost. A fifth all-lost pair, two dasyurid marsupials, fails the check because both assemblies exceed that rate.",
+      "limitations": "Two of the ten arvicoline assemblies, *Arvicola amphibius* and *Ellobius talpinus*, also exceed the 1% background rate, so the vole clade passes only because of its size. The clade rule and the noise check are exploratory, which is why the vole result is tested again in genomes that TOGA did not use. TOGA calls the gene lost in 41 assemblies from 12 families, so many single-species calls are probably noise or signs of relaxed constraint.",
+      "data": "TOGA human hg38 reference tables (Kirilenko et al. 2023); DepMap 24Q4 common essential genes; gnomAD v4.1 gene constraint",
+      "method": "Gene calls for *G6PC2* (ENSG00000152254) were read from each assembly’s loss summary, pooled by species (subspecies included, and two species filed by TOGA under two genus names merged), and merged with precedence intact, partly intact, uncertain loss, lost, missing. Lost clades are the highest taxonomic nodes whose called species are all lost. Background genes are DepMap common essential genes with gnomAD v4.1 LOEUF below 0.35 that are called in at least 100 species, and a species’ background rate is the share of them called lost."
+    },
+    {
+      "heading": "In seven vole assemblies outside TOGA, the best genome-wide match to human G6PC2 is the related enzyme G6PC1.",
+      "body": "A protein-to-genome search of five vole species that TOGA did not include (*Microtus californicus*, *M. oregoni*, *M. pennsylvanicus*, *M. richardsoni*, and *Chionomys nivalis*) and of second assemblies of two TOGA species (*M. arvalis* and *Alexandromys oeconomus*) found no G6PC2 alignment of their own. In all seven, the best match to human G6PC2 was full length and lay on the *G6PC1* locus at identity 0.50. Human G6PC1 itself aligned there at identity 0.88 to 0.89 (Fig. 1B). Mouse, golden hamster, deer mouse, and marmoset each carried an intact, full-length gene beside *SPC25* and *ABCB11*. The rat gene carried 4 frameshifts, as expected for the known pseudogene [4].",
+      "limitations": "A genome-wide search reports the strongest hits, so a decayed remnant can rank below the paralog. The next item therefore searches the expected position directly.",
+      "data": "Thirteen NCBI genome assemblies (genomes.tsv); human G6PC2, G6PC1, G6PC3, SPC25, and ABCB11 from UniProt; mouse G6pc2 (NP_067306.1)",
+      "method": "miniprot 0.18 (-N 5 -p 0.3) aligned the six proteins to each whole assembly. The rank-1 human G6PC2 alignment was classed as on the *G6PC1* locus if it overlapped the rank-1 G6PC1 alignment, and as at the *G6PC2* locus if it lay with the rank-1 SPC25 and ABCB11 alignments."
+    },
+    {
+      "heading": "Between *SPC25* and *ABCB11*, seven vole assemblies keep no more than the first 190 of 355 G6PC2 residues.",
+      "body": "In all seven vole assemblies, *SPC25* and *ABCB11* lie on one sequence, and in six the stretch between them has no assembly gaps, so it can be read whole. A relaxed search of that stretch found G6PC2 residues 74 to 184 in *M. californicus*, *M. oregoni*, *M. pennsylvanicus*, and *M. richardsoni* (whose stretch has gaps), 74 to 190 with a stop in *M. arvalis*, and 1 to 190 in *A. oeconomus* and in *Chionomys nivalis*, the latter with 2 frameshifts. The same search found all 355 residues intact in mouse, hamster, deer mouse, and marmoset, with 1 frameshift in the collared lemming, and with 4 frameshifts in rat (Fig. 1C). The vole intervals between the flanking genes are 22.6 to 28.2 kb long, compared with 33.9 kb in mouse and 32.4 kb in hamster, as expected if a deletion removed the second half of the gene.",
+      "limitations": "The seven assemblies share the same truncation, so they probably record a single deletion in an ancestor of these voles. Assembly gaps in the *M. richardsoni* stretch could hide sequence there. Whether the remaining fragment is transcribed was not examined.",
+      "data": "The same NCBI assemblies; human G6PC2 and mouse G6pc2",
+      "method": "The interval from 15 kb before the first to 15 kb after the last flanking gene was cut out, and its N bases were counted. It was then searched with miniprot (-N 10 -p 0.05 --outs=0.05) using the two G6PC2 proteins. Spans are from the rank-1 human G6PC2 alignment."
+    },
+    {
+      "heading": "Both lion tamarins share a frameshift and a stop, and the tenrec assemblies carry stops or a shared frameshift.",
+      "body": "In TOGA’s mutation tables for the *G6PC2* reference transcript, the golden lion tamarin and the golden-headed lion tamarin share a 1-base deletion at codon 113 and a CGA-to-TGA stop at codon 283 (Fig. 1D). *Echinops telfairi* carries stops at codon 113 (TCT to TAG) and codon 283 (CGA to TGA). Both TOGA assemblies of *Tenrec ecaudatus*, which by TOGA’s naming are probably the two haplotypes of one animal, share a 1-base deletion at codon 254. Among the voles, all five TOGA *Microtus* species lack exon 5 and the two *Ellobius* mole voles share three lesions, but no lesion is shared by all ten arvicoline species.",
+      "limitations": "The tenrec and tamarin calls rest on TOGA’s assemblies alone. No lion tamarin or tenrec genome outside TOGA was checked, and the shared *T. ecaudatus* deletion probably comes from one animal, so it does not show that the lesion is fixed in the species. The stop at codon 283 arose separately in tenrec and tamarins, at a CpG site where such changes are frequent.",
+      "data": "TOGA mutation tables for 34 vole, tenrec, marmoset, tamarin, rat, and mouse assemblies",
+      "method": "Inactivating mutations of transcript ENST00000375363 were read from the projections whose status matched the transcript’s call. A lesion counted as shared if it was present, unmasked, in every assembly of the group."
+    },
+    {
+      "heading": "People who carry rare damaging *G6PC2* variants have lower blood glucose and HbA1c.",
+      "body": "We used the exome burden tests of UK Biobank participants reported by Backman and colleagues [2], as collected by Open Targets. In these tests, carriers of rare damaging *G6PC2* variants had lower glucose, measured mostly without fasting (effect −0.261 standard deviations, P = 9.56 × 10⁻¹⁷², 377,948 people of European ancestry), and lower HbA1c (−0.168, P = 1.59 × 10⁻⁹⁴, 412,234 people). These rare-variant results add to the common-variant and mouse evidence behind the proposal to inhibit G6PC2 [3]. They are also why natural knockouts in other mammals are relevant to a drug.",
+      "limitations": "The burden test pools many rare variants, nearly all carried in one copy, so it says little about complete loss in people and nothing about the fasting hypoglycemia seen in knockout mice [7].",
+      "data": "Open Targets Platform 26.12, gene burden evidence",
+      "method": "Rows for ENSG00000152254 whose trait names glucose or HbA1c were kept. The values shown are the Regeneron M3.1 tests, which pool predicted loss-of-function variants and missense variants called deleterious by all five predictors, at alternate-allele frequency of at most 1%, on rank-based inverse-normal transformed traits."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The collared lemming keeps a nearly intact *G6PC2*, so the loss is not shared by all arvicoline rodents",
+      "body": "*Dicrostonyx torquatus*, an arvicoline outside TOGA’s set, carries a full-length *G6PC2* beside *SPC25*, aligned at identity 0.79 to the human protein with a single frameshift that could be an assembly error. Within TOGA, the *Microtus* species lack exon 5, the mole voles share different lesions, and no lesion is common to all ten arvicolines. The gene therefore probably decayed more than once in the subfamily, or was silenced once outside the coding sequence and then eroded separately. The claim of loss should be limited to named vole lineages."
+    },
+    {
+      "heading": "TOGA calls *G6PC2* lost in many unrelated mammals, so the gene may simply be weakly constrained",
+      "body": "Lost calls come from 41 assemblies in 12 families, including murids outside *Rattus*, Old World monkeys, *Saguinus* tamarins, and marsupials. If the gene is often dispensable in mammals, a few more losses say little about whether blocking it is safe in people. Some single-species calls are also likely noise. The four clades here pass the noise check, and the vole loss holds up in separate assemblies, but the tenrec and tamarin calls have no such confirmation."
+    },
+    {
+      "heading": "Mice without *G6pc2* become hypoglycemic during long fasts, a risk that wild knockouts cannot rule out in people",
+      "body": "Bosma and colleagues found that blood glucose fell to 70 mg/dl or less in *G6pc2* knockout mice, but not in wild-type mice, after a 24-hour fast or on a ketogenic diet. They suggested that the enzyme may have evolved partly to prevent hypoglycemia [7]. Voles, tenrecs, and tamarins have their own diets and feeding patterns, and tenrecs use torpor, so their tolerance of the loss does not transfer to people. *Myodes rufocanus*, from a vole genus in which the gene is called lost, even develops type 2 diabetes spontaneously [9]."
+    },
+    {
+      "heading": "The rat already showed that a mammal can live without *G6PC2*, so further knockouts add only modestly to the drug case",
+      "body": "The rat pseudogene has been known since 2001 [4], and the case for inhibition rests mainly on human genetics [1, 2, 3]. More knockouts strengthen the argument that loss is tolerated across mammals, but none of these species has been studied for glucose, insulin release, or hypoglycemia. G6PC2 inhibitors are still preclinical, and one characterized in 2024 did not inhibit the mouse enzyme, which limits testing in rodents [8]."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Confirm the losses in more animals",
+        "plan": "Sequence *G6PC2* exons 1, 3, and 5 by PCR in several individuals each of *Echinops telfairi*, *Tenrec ecaudatus*, both lion tamarins, and three *Saguinus* species, and assemble the *SPC25*–*ABCB11* interval from long reads in two more *Microtus* species and in *Dicrostonyx torquatus*.",
+        "outcomes": "The same stops and frameshifts in every individual would show fixed losses, while their absence in other individuals would point to assembly errors or polymorphic alleles. A lemming interval without the frameshift would show that lemmings keep a working gene, so the vole losses happened within vole lineages and not once in an ancestor of the whole subfamily."
+      },
+      {
+        "title": "Look for G6PC2 transcripts in vole islets",
+        "plan": "Sequence RNA from isolated pancreatic islets of prairie voles and laboratory mice, and count reads from *G6PC2*, the vole fragment, and the paralogs *G6PC1* and *G6PC3*.",
+        "outcomes": "If vole islets show no reads beyond the fragment while mouse islets show abundant *G6pc2* reads, the loss would be confirmed at the RNA level. Raised *G6PC1* or *G6PC3* in vole islets would point to compensation by a paralog, and full-length reads would mean the genome search missed a copy."
+      },
+      {
+        "title": "Measure fasting glucose and the insulin-release threshold in voles",
+        "plan": "In prairie voles and age-matched laboratory mice, measure fasting blood glucose, the glucose concentration at which isolated islets release half-maximal insulin, and blood glucose after a 24-hour fast.",
+        "outcomes": "Lower fasting glucose and insulin release at lower glucose in voles would match the human carriers and the knockout mice. A fall below 70 mg/dl on fasting would show that a natural knockout pays the same cost as the knockout mouse. No difference would suggest that vole islets compensate in another way."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Do *Saguinus* tamarins carry a second, separate loss?",
+      "a": "Possibly. In TOGA, *S. imperator* and *S. midas* are called lost and *S. oedipus* an uncertain loss. All three share a 1-base deletion at codon 59 that the lion tamarins lack, while Goeldi’s marmoset and the pygmy marmoset are called intact. This exploratory observation fits a loss in an ancestor of *Saguinus*, separate from the lion tamarin loss, but it rests on one assembly per species and no independent genome."
+    },
+    {
+      "q": "Why does the same stop at codon 283 appear in a tenrec and in both lion tamarins?",
+      "a": "Codon 283 is CGA in the reference, and its CpG makes a C-to-T change to TGA frequent, so the same stop can arise separately once a gene is no longer under selection. The stop appears in *Echinops* and the lion tamarins, which are only distantly related, so it probably marks relaxed constraint after the loss began and is unlikely to be what started it."
+    }
+  ],
+  "prior_art": "The rat *G6PC2* pseudogene was described in 2001 [4], and a 2013 review proposed G6PC2 inhibition to lower fasting glucose and described the rat as the exception among the vertebrates examined [3]. A 2017 evolutionary analysis of the gene left the rat out because its gene is nonfunctional [5]. The vole, tenrec, and tamarin calls are public in TOGA [6], but no publication reports these losses. The 2017 analysis treated a lesser hedgehog tenrec sequence as a working gene, although it had unknown residues at codons 113 and 283, where TOGA finds stops [5].",
+  "data": [
+    {
+      "name": "TOGA gene-loss tables (human hg38 reference)",
+      "detail": "Gene, transcript, and projection calls for 681 mammal assemblies, and inactivating mutations for 34 vole, tenrec, marmoset, tamarin, rat, and mouse assemblies.",
+      "links": [{"label": "genome.senckenberg.de/download/TOGA", "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"}]
+    },
+    {
+      "name": "NCBI genome assemblies",
+      "detail": "Seven vole assemblies, the collared lemming, mouse, golden hamster, deer mouse, marmoset, and rat, searched whole with miniprot.",
+      "links": [{"label": "ncbi.nlm.nih.gov/datasets", "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/"}]
+    },
+    {
+      "name": "Query proteins",
+      "detail": "Human G6PC2, G6PC1, G6PC3, SPC25, and ABCB11 from UniProt, and mouse G6pc2 from NCBI.",
+      "links": [{"label": "uniprot.org/uniprotkb/Q9NQR9", "url": "https://www.uniprot.org/uniprotkb/Q9NQR9/entry"}]
+    },
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "Gene burden evidence, including the Regeneron UK Biobank exome tests for glucose and HbA1c.",
+      "links": [{"label": "platform.opentargets.org", "url": "https://platform.opentargets.org/target/ENSG00000152254"}]
+    },
+    {
+      "name": "gnomAD v4.1 constraint and DepMap 24Q4 common essentials",
+      "detail": "Used to choose essential, loss-intolerant background genes for the assembly-noise check.",
+      "links": [{"label": "gnomad.broadinstitute.org", "url": "https://gnomad.broadinstitute.org/downloads"}, {"label": "depmap.org", "url": "https://depmap.org/portal/data_page/"}]
+    }
+  ],
+  "references": [
+    {"n": 1, "text": "Bouatia-Naji et al. 2008, Science. “A polymorphism within the G6PC2 gene is associated with fasting plasma glucose levels.”", "url": "https://doi.org/10.1126/science.1156849"},
+    {"n": 2, "text": "Backman et al. 2021, Nature. “Exome sequencing and analysis of 454,787 UK Biobank participants.”", "url": "https://doi.org/10.1038/s41586-021-04103-z"},
+    {"n": 3, "text": "O’Brien 2013, Current Diabetes Reports. “Moving on from GWAS: functional studies on the G6PC2 gene implicated in the regulation of fasting blood glucose.”", "url": "https://doi.org/10.1007/s11892-013-0422-8"},
+    {"n": 4, "text": "Martin et al. 2001, Journal of Biological Chemistry. “Cloning and characterization of the human and rat islet-specific glucose-6-phosphatase catalytic subunit-related protein (IGRP) genes.”", "url": "https://doi.org/10.1074/jbc.M101549200"},
+    {"n": 5, "text": "Al-Daghri et al. 2017, BMC Evolutionary Biology. “Susceptibility to type 2 diabetes may be modulated by haplotypes in G6PC2, a target of positive selection.”", "url": "https://doi.org/10.1186/s12862-017-0897-z"},
+    {"n": 6, "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”", "url": "https://doi.org/10.1126/science.abn3107"},
+    {"n": 7, "text": "Bosma et al. 2020, Molecular Metabolism. “G6PC2 confers protection against hypoglycemia upon ketogenic diet feeding and prolonged fasting.”", "url": "https://doi.org/10.1016/j.molmet.2020.101043"},
+    {"n": 8, "text": "Hawes et al. 2024, Biochimie. “Biochemical and metabolic characterization of a G6PC2 inhibitor.”", "url": "https://doi.org/10.1016/j.biochi.2024.02.012"},
+    {"n": 9, "text": "Ullah et al. 2026, International Journal of Molecular Sciences. “Multi-omics analysis of a spontaneous type 2 diabetes model in Myodes rufocanus and its underlying mechanisms.”", "url": "https://doi.org/10.3390/ijms27031539"}
+  ],
+  "sketch": "sketches/vole-g6pc2-loss.svg"
+}

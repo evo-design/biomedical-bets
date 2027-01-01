@@ -1,0 +1,13 @@
+key	analysis	ld_exposure	ld_outcome	beta	se	OR	OR_lo	OR_hi	p	note	exposure_joint_beta
+wald_rs6048	Wald ratio, rs6048 only			-0.186824	0.0243966	0.82959	0.790855	0.870223	1.89201e-14		
+wald_rs12008759_marginal	Wald ratio, rs12008759 only (marginal)			-0.100833	0.0274167	0.904084	0.856784	0.953996	0.000235263	linkage with rs6048 not removed	
+joint_rs6048_GBR_FIN	Wald ratio, rs6048 conditional on rs12008759	GBR	FIN	-0.347512	0.0470863	0.706444	0.644165	0.774744	1.57921e-13	joint exposure +0.2912 (z 28.86); joint outcome -0.1012 (z -7.63)	0.291155
+cond_rs12008759_GBR_FIN	Wald ratio, rs12008759 conditional on rs6048 (rs6048 removed)	GBR	FIN	0.532862	0.166826	1.7038	1.22861	2.36278	0.00140258	joint exposure +0.0983 (z 8.25); joint outcome +0.0524 (z 3.46)	0.0983312
+ivw_GBR_FIN	Generalized IVW, both variants	GBR	FIN	-0.165849	0.0237427	0.847174	0.808654	0.88753	2.84329e-12		
+joint_rs6048_EUR_EUR	Wald ratio, rs6048 conditional on rs12008759	EUR	EUR	-0.319764	0.0448699	0.72632	0.665172	0.79309	1.02976e-12	joint exposure +0.2842 (z 29.38); joint outcome -0.0909 (z -7.35)	0.284199
+cond_rs12008759_EUR_EUR	Wald ratio, rs12008759 conditional on rs6048 (rs6048 removed)	EUR	EUR	0.345681	0.12949	1.41295	1.09624	1.82117	0.0075949	joint exposure +0.1132 (z 9.90); joint outcome +0.0391 (z 2.77)	0.113212
+ivw_EUR_EUR	Generalized IVW, both variants	EUR	EUR	-0.162656	0.02352	0.849884	0.811594	0.88998	4.65723e-12		
+joint_rs6048_CEU_FIN	Wald ratio, rs6048 conditional on rs12008759	CEU	FIN	-0.361749	0.0489109	0.696457	0.632791	0.766528	1.40262e-13	joint exposure +0.2797 (z 29.85); joint outcome -0.1012 (z -7.63)	0.279696
+cond_rs12008759_CEU_FIN	Wald ratio, rs12008759 conditional on rs6048 (rs6048 removed)	CEU	FIN	0.421364	0.12728	1.52404	1.18755	1.95587	0.000931223	joint exposure +0.1244 (z 11.23); joint outcome +0.0524 (z 3.46)	0.124351
+ivw_CEU_FIN	Generalized IVW, both variants	CEU	FIN	-0.165849	0.0237427	0.847174	0.808654	0.88753	2.84329e-12		
+wald_rs6048_activity	Wald ratio, rs6048 only, exposure FIX clotting activity (NEO)			1.24708	0.541124	3.48018	1.205	10.0511	0.0211878	exposure -0.0530 SD, F 5.83 (weak instrument)	

@@ -1,0 +1,21 @@
+number	field	source	note
+15622	summary	[5]	size of the Tayside genome-wide study of primary hyperparathyroidism: 15,622 individuals (778 cases and 14,844 controls)
+95	figures; evidence; terms.levels[1].outcomes	parameter	confidence level of all intervals (Wald 95% intervals)
+48	figures[0].caption	parameter	left edge (Mb, GRCh38) of the regional plot in Fig. 1B
+54	figures[0].caption	parameter	right edge (Mb, GRCh38) of the regional plot in Fig. 1B
+50.96	figures[1].caption	parameter	left edge (Mb, GRCh38) of the ENCODE window in Fig. 2D (50.956 Mb in 10_fig2.py)
+51.36	figures[1].caption	parameter	right edge (Mb, GRCh38) of the ENCODE window in Fig. 2D (51.355 Mb in 10_fig2.py)
+5e-8	evidence[2].method	parameter	genome-wide significance threshold for calcium leads (01_scan.py, neglog10 p >= 7.3)
+99.5	evidence[2].method	parameter	upper allele-frequency bound for calcium leads (01_scan.py)
+500	evidence[2].method	parameter	greedy clumping distance for calcium leads, kb (01_scan.py)
+252.1	figures; evidence; data	identifier	phecode for hyperparathyroidism (excludes renal)
+588.2	figures; evidence; data	identifier	phecode for secondary hyperparathyroidism of renal origin
+585.33	evidence[1].data	identifier	phecode for chronic kidney disease stage III
+585.3	data[1]	identifier	phecode for chronic renal failure (Pan-UKBB)
+261.4	evidence[1].data	identifier	phecode for vitamin D deficiency
+227.2	followups[0].a; data[1]	identifier	phecode for benign neoplasm of the parathyroid gland (Pan-UKBB)
+30680	evidence[2].data	identifier	UK Biobank data field for serum calcium
+30810	evidence[2].data	identifier	UK Biobank data field for serum phosphate
+26	summary; figures[1].caption; evidence[3].body; evidence[3].data; data[4]	identifier	Human Protein Atlas version 26 (v26.proteinatlas.org)
+15	figures[1].caption	parameter	minimum drawn peak height in Fig. 2D, as a share of the track maximum (10_fig2.py: max(0.8 * signal / max, 0.12), and 0.12 / 0.8 = 15%)
+1000	summary; evidence[3].body; evidence[3].data; evidence[3].method	identifier	1000 Genomes Project (name of the LD reference panel)

@@ -1,0 +1,240 @@
+{
+  "slug": "dmbt1-tail-splice",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Gastroenterology",
+  "modality": "Gene function",
+  "topics": [
+    "Splicing",
+    "IgA",
+    "Colorectal cancer"
+  ],
+  "title": "Human gut may essentially lack the membrane-anchored DMBT1 through which IgA curbs colon tumors in mice",
+  "short": "DMBT1 membrane tail in humans",
+  "card": "IgA curbs colon tumors in mice through a membrane-anchored form of DMBT1. Human gut RNA almost never splices in its membrane exon, and the rare join breaks the reading frame.",
+  "significance": "The receptor through which IgA antibodies slow colon cell division in mice may not exist in the human gut in the same form. A 2026 study found that gut IgA binds a colon-cell protein, DMBT1, and that cutting off its membrane anchor and inner tail canceled both the faster division and the extra tumors of mice lacking IgA. In mice, nearly every gut RNA copy carries the exon encoding this anchor. Across 1,992 human gut sequencing runs, one read in about 1.7 million did, and that join breaks the reading frame. If this holds, the mouse brake should not be assumed to work the same way in people, and macaques, which share the frame shift, could not model it. IgA may still protect the human colon by other routes.",
+  "summary": "We propose that the human intestine may essentially lack the membrane-anchored form of DMBT1 on which a newly described IgA brake on colon cell division depends in mice. Donaldson et al. showed that mice without IgA develop more colon tumors in several models, that IgA binds the epithelial surface protein DMBT1, and that deleting the transmembrane and cytoplasmic portions of DMBT1, encoded by the last exon of mouse *Dmbt1*, reversed both the increased proliferation and the tumor susceptibility of IgA knockouts [1]. The paper states that the gene encodes a single transmembrane domain on its final exon in both mice and humans, citing a 1999 genomic study that identified a “putative exon with coding potential for a transmembrane domain” [2]. Whether human cells splice that exon into mature RNA was not examined. A gene review noted in 2007 that the exon “has not yet been identified in a human transcript” [3], and a study of pig DMBT1 reported large differences between species in use of the transmembrane exon [4]. UniProt annotates human DMBT1 as secreted, by similarity to other species, and adds that some isoforms may be membrane-bound [5]. Human DMBT1 protein lines mucosal surfaces [6], a pattern that secreted protein held by binding partners could also explain.\n\nWe counted RNA-sequencing reads that join the last coding exon of *DMBT1* to the membrane-tail exon and compared them with reads that enter the last coding exon, using public compilations aligned by recount3 [7] and served by Snaptron [8] (Fig. 1A). In 1,992 human intestinal runs from 93 studies, each with at least 100 incoming reads, there was 1 tail read among 1,656,426 incoming reads, from an enteroid culture (Fig. 1B, C). Across all human runs in the recount3 compilation of the Sequence Read Archive, the join appeared once in 3,541,107 incoming reads. GTEx and TCGA together held 4 tail reads among 2,779,954 incoming reads, and three compilations aligned independently with Rail-RNA [9] held none in 855 intestinal runs. In mouse runs, by contrast, 8,335 of 8,337 with at least 100 incoming reads carried the join, and intestinal runs had 1.02 tail reads per incoming read. Long reads agree. Of 8,871 human reads covering the last coding exon in 26 intestinal experiments on the ENCODE portal [10], 96.4% ran unspliced past the exon's end and none carried the tail join, whereas 1,328 of 1,449 such reads from a mouse cecum did (Fig. 1D).\n\nEven the rare human join could not encode the mouse protein. One extra base near the end of the human exon, where a run of cytosines is longer than in mouse, shifts the reading frame. The human join therefore enters the tail exon out of frame and stops after 5 residues, whereas the mouse join opens a 55-residue tail with a membrane helix (Fig. 2A). Without splicing, the human frame meets a stop codon inside the splice donor itself, and peptides detected in human samples end exactly there [11][12][13] (Fig. 2D). Chimpanzee, orangutan, macaques, baboon, and green monkey share the shift, whereas mouse, rat, pig, cow, sheep, horse, and elephant keep an in-frame tail with a membrane helix (Fig. 2B, C). The gibbon genome also reads in frame, though this call is less certain. If human colon cells lack the anchored form, the route by which IgA restrains proliferation through the membrane tail of DMBT1 in mice may not operate in people, and macaques could not model it. A human IgA brake may still work in another way, since people with IgA deficiency have more dividing cells in small-intestinal crypts [14] and a moderately raised risk of gastrointestinal cancer [15]. Long-read sequencing of adult colon epithelium and a search for tail peptides in colon proteomes would test most directly whether the anchored form exists in humans.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a schematic of mouse and human DMBT1 3' ends in which only mouse joins the last coding exon to the membrane-tail exon; tail reads per incoming read in six human compilations, at or below about one in a million, against about one in mouse; per-run tail fractions, all zero but one in 1,992 human runs and near one in 4,390 mouse runs; and long reads, unspliced in human intestine and mostly tail-joined in mouse cecum.",
+      "caption": "Human intestinal RNA almost never joins the last coding exon of *DMBT1* to the membrane-tail exon that mouse gut uses in nearly every transcript. (A) The mouse gene splices its last coding exon to a final exon that encodes a membrane helix and a cytoplasmic tail; the human gene ends its coding sequence at the exon's end, and the join to the homologous exon is rare. (B) Tail reads per incoming read in intestinal runs with at least 100 incoming reads, pooled within each compilation; lines run to the upper end of the exact 95% confidence interval (none is drawn for mouse, where tail reads outnumber incoming reads), and arrows mark compilations with no tail read (SRA recount3, 1,992 runs; GTEx v8, 324; TCGA colon and rectum, 294; Rail-RNA SRA, 446; GTEx v6, 167; TCGA, 242; mouse SRA, 4,390). (C) Tail reads per incoming read in each human and mouse intestinal SRA run; runs with no tail read are drawn at 0, with jitter, and the dashed line marks a fraction of 0.10. (D) Classes of long reads that cover at least 30 nt of the last coding exon in ENCODE adult colon (207 reads), fetal large intestine (5,232), and fetal small intestine (3,432), and in a mouse cecum run (1,449): unspliced (running at least 50 nt past the donor), ending at the exon, spliced from the donor elsewhere, joined to an alternative exon, or joined to the tail exon.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: codons across the splice join, where mouse continues into a 55-residue membrane tail and human stops after 5 residues; residues encoded after the join in 25 mammals, short in human, chimpanzee, orangutan, Old World monkeys, and tree shrew, and long with a membrane helix in mouse, rat, pig, cow, sheep, horse, elephant, and gibbon; the maximum hydropathy of those residues and of the tail exon read in the mouse frame; and human DMBT1 peptides, six of which end at the C-terminus.",
+      "caption": "The rare human join is out of frame, the frame shift is shared with great apes and Old World monkeys, and human DMBT1 peptides end where the exon read without splicing ends. (A) The last six codons of the last coding exon and the codons after the join (the vertical bar marks the splice site). The human exon is 273 nt long and ends in phase 2, the mouse exon 272 nt in phase 1. (B) Residues encoded after the join in each species' own frame, from Ensembl genomes (blue, an in-frame tail with a membrane helix; magenta, 5 residues and a stop; gray, other; crosses, exon end or tail exon not aligned in the genome). (C) Maximum Kyte–Doolittle hydropathy over 19 residues of the sequence after the join (dots) and of the tail exon read in the mouse frame (rings; a dot inside a ring means the two coincide); the dashed line marks 1.6, a common threshold for a membrane helix. (D) Mass-spectrometry peptides that reach into the last 60 residues of human DMBT1, drawn whole, from PeptideAtlas and ProteomicsDB, in magenta if they end at the C-terminus (residue 2413).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Across about 2,000 human intestinal RNA-sequencing runs, one read joins the last coding exon of *DMBT1* to the membrane-tail exon, while mouse runs use the join nearly always.",
+      "body": "For every run in a compilation, Snaptron returns the reads on each splice junction [7][8]. We counted the reads entering the last coding exon of *DMBT1* and the reads joining that exon to the acceptor of the membrane-tail exon. Among human runs of the Sequence Read Archive whose sample descriptions name the colon, rectum, small intestine, gut, crypts, or intestinal organoids, 1,992 runs from 93 studies had at least 100 incoming reads. Together they held 1,656,426 incoming reads and 1 tail read, in run ERR2870208, an enteroid culture with 393 incoming reads. GTEx v8 colon and small intestine held 2 tail reads in one sample among 324 runs and 470,462 incoming reads, and 294 colon and rectal samples from TCGA held none among 207,665. The mouse compilation showed the reverse. In it, 4,389 of 4,390 intestinal runs carried the join, 98.5% of them at a tail fraction of at least 0.10, with a pooled 1.02 tail reads per incoming read (median 1.08 per run).",
+      "limitations": "Intestinal runs were found by keywords in free-text sample descriptions, so a few runs may be misclassified. The absence holds in all human runs as well. Short reads count junctions, and a junction that is hard to align would be undercounted, although the mouse join is counted readily by the same aligner.",
+      "data": "Snaptron srav3h (recount3, all human SRA), gtexv2 (GTEx v8), tcgav2 (TCGA), and srav1m (all mouse SRA) junction tables and sample metadata",
+      "method": "Junctions were matched exactly: the incoming junction ends at GRCh38 chr10:122643121 and the tail junction joins the donor at 122643395 to the acceptor at 122645052 (mouse mm10 chr7:131119679 to 131121069). A run counted when it had at least 100 incoming reads. The tail fraction is tail reads divided by incoming reads, and pooled fractions sum both over runs. The two junctions are counted in different reads, so the ratio can exceed 1."
+    },
+    {
+      "heading": "The absence holds with an independent aligner and in every human tissue, and the human donor is used mainly for a short intron in the 3′ untranslated region.",
+      "body": "Three compilations aligned with Rail-RNA instead of STAR [9] (SRA, GTEx v6, and TCGA) held no tail read in 855 intestinal runs with 536,671 incoming reads. Across all human runs of any tissue, the join appeared once in 3,541,107 incoming reads in the SRA compilation and 4 times in 2,779,954 in GTEx and TCGA. No human run with at least 100 incoming reads reached a tail fraction of 0.10 in any compilation. The donor at the end of the human exon is still used. The SRA compilation holds 865 reads that splice from it to any acceptor (0.024% of incoming reads), 678 of them to a 95-nt intron inside the 3′ untranslated region. The mouse donor is used by 20,959,168 reads, most of them into the tail exon.",
+      "limitations": "Only the Rail-RNA compilations are independent of the recount3 alignments, and they are smaller. The four GTEx and TCGA reads and the enteroid read show that the human join can occur, so the claim is a near-absence.",
+      "data": "Snaptron srav2, gtex, and tcga (Rail-RNA) and srav3h, gtexv2, and tcgav2 (recount3) junction tables",
+      "method": "The same exact junctions and thresholds were used in every compilation. GTEx runs were classed as intestinal by tissue (colon, small intestine), TCGA runs by project (colon and rectal adenocarcinoma). Donor use counts every junction on the plus strand that starts at the human donor (chr10:122643395) or the mouse donor."
+    },
+    {
+      "heading": "None of 8,871 human intestinal long reads on the last coding exon carries the tail join, while most mouse cecum long reads do.",
+      "body": "Long reads span whole transcripts, so they show the 3′ end of each RNA directly. In 27 alignments from the 26 long-read experiments on human intestine and intestinal cell lines released on the ENCODE portal as of December 25, 2026 [10], 8,871 reads covered the last coding exon: 207 from 3 adult colon samples and 8,664 from 19 of 21 fetal intestine samples. Of these, 8,554 (96.4%) continued unspliced at least 50 nt past the donor, 3 spliced from the donor elsewhere, and none joined the tail exon. This bounds the tail share below 0.042% with 95% confidence (below 1.8% for the 207 adult colon reads alone). In an Oxford Nanopore run of mouse cecum, 1,328 of 1,449 reads on the same exon (91.6%) carried the tail join and 96 used an alternative exon before the tail.",
+      "limitations": "Most human long reads are fetal, adult colon contributed 207 reads, and the colon cancer and Caco-2 lines had none on the exon. One mouse run served as the positive control.",
+      "data": "ENCODE long-read RNA-seq (PacBio and Oxford Nanopore), GRCh38 alignments of 26 intestinal experiments; Oxford Nanopore cDNA of SPF mouse cecum (SRR28289091, BioProject PRJNA1086456)",
+      "method": "Each human alignment was streamed once and the reads on chr10:122540000-122700000 kept. The mouse run was aligned with minimap2 in splice mode to GRCm39 chr7:130600000-130760000. Primary reads covering at least 30 nt of the exon were classed by whether an intron starts within 3 nt of the donor and ends within 3 nt of the tail acceptor, ends at the alternative exon, ends elsewhere, or the read runs at least 50 nt past the donor without a gap."
+    },
+    {
+      "heading": "The human join is out of frame because of one extra nucleotide that great apes and Old World monkeys share, and human DMBT1 peptides end where the unspliced exon ends.",
+      "body": "The human last coding exon is 273 nt and ends in phase 2, the mouse exon 272 nt in phase 1. Near the exon's end, a run of cytosines is seven long in human and five in mouse. Spliced to the tail exon, the human frame gives 5 residues and a stop, whereas the mouse frame gives the 55-residue membrane tail (Fig. 2A). Without splicing, the human frame reaches a stop codon inside the splice donor itself, so human DMBT1 ends at the exon's end. The human tail exon is otherwise intact. Read in the mouse frame, it encodes 52 residues with a hydropathy maximum of 2.47, compared with 2.44 for the mouse tail. Among 25 mammals, chimpanzee, orangutan, rhesus and crab-eating macaques, olive baboon, and green monkey share the human result, as does tree shrew. Gibbon, mouse, rat, pig, cow, sheep, horse, and elephant keep an in-frame tail with a membrane helix (hydropathy maximum 2.44 to 3.11) (Fig. 2B, C). At the protein level, we examined the PeptideAtlas [11] and ProteomicsDB [12] peptides that UniProt mapped to DMBT1 in December 2026. Of these, 15 reach into the last 60 residues of human DMBT1 and 6 end exactly at the annotated C-terminus, while 2 mouse peptides span the join into the tail. The 29 C-terminal human residues have an average mass of 3,335.7 Da, matching the 3,335 Da DMBT1 peptide that some pancreatic cancer cell lines secrete [13] (Fig. 2D).",
+      "limitations": "Genome sequence shows the frame and cannot show whether primate tissues splice the exon; macaque RNA was not examined. The in-frame gibbon call rests on a single genome assembly and is less certain than the others. Trypsin cuts after the last human arginine whichever way the RNA is spliced, so the peptides confirm the human frame and cannot by themselves exclude a rare tail isoform.",
+      "data": "Ensembl REST genomic sequence for 25 mammals; UniProt proteomics mappings (PeptideAtlas, ProteomicsDB) for human Q9UGM3 and mouse Q60997",
+      "method": "In each species the homologs of the human last coding exon and of the mouse tail exon were located by semi-global alignment in a window around the Ensembl ortholog's 3′ end, and the exon was translated across the join, taking the reading frame on entry to the exon to be the one human and mouse share (the entry frame of each species was not determined separately; in every species with the human-like shift, the exon read this way ends in the same EEEP residues as the human exon). Hydropathy is the maximum Kyte–Doolittle mean over 19 residues. The average peptide mass was computed with Biopython."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "DMBT1 may still sit on human colon cells by other means, so the IgA brake could work without the tail exon.",
+      "body": "Human DMBT1 protein lines mucosal surfaces [6], earlier reports place it on both the luminal and basolateral sides of colon cells [1], and UniProt notes that some isoforms may be membrane-bound [5]. Secreted DMBT1 held by other surface proteins could relay IgA binding, and people with IgA deficiency have more dividing crypt cells [14] and a raised risk of gastrointestinal cancer [15]. None of this contradicts the RNA finding, but it means the absence of the tail join does not show that IgA fails to restrain human colon growth."
+    },
+    {
+      "heading": "The adult colon has been sampled thinly by long reads, and the anchored form could be confined to cells or states that bulk data miss.",
+      "body": "Of the 8,871 human long reads on the last coding exon, only 207 came from adult colon, most were fetal, and the colon cancer and Caco-2 lines had none on the exon. Short-read data are bulk tissue, so a tail isoform used only in a rare epithelial cell type, in regenerating crypts, or during inflammation could be diluted below detection. The few human joins found, in GTEx, TCGA, and an enteroid culture, show the splice can occur, so the claim is a near-absence in the tissues sampled."
+    },
+    {
+      "heading": "The frame shift rests on genome sequence, and the peptides cannot exclude a rare tail isoform.",
+      "body": "The out-of-frame join was read from reference genomes. It comes from one extra base near the end of the exon, where a cytosine run is longer in human. Chimpanzee and orangutan share the human phase with runs of six and five cytosines, so the run length alone does not set the frame. RNA from macaques and other primates was not examined, so their splicing is inferred, and the in-frame gibbon call rests on one assembly. Trypsin cuts after the last human arginine whichever way the RNA is spliced, so the peptides that end at the annotated C-terminus confirm the frame of the main form but would miss a minor tail-bearing one. Amplifying across the join in human colon is still needed."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Amplify across the tail join",
+        "plan": "Amplify across the last coding exon and the tail exon of *DMBT1* by RT-PCR from adult human colon RNA and colon organoids, with mouse colon as a positive control, and sequence any product. Search public deep colon proteomes for peptides that a spliced tail would encode in either frame.",
+        "outcomes": "No human product while mouse colon gives one, and no tail peptides, would support a near-absence of the anchored form. A faint human product would call for counting by long reads, and a product joining in frame to an exon encoding a membrane helix would show an isoform missed by the short-read data."
+      },
+      {
+        "title": "Count tail joins with long reads",
+        "plan": "Sequence full-length *DMBT1* transcripts with long reads from fresh adult colon epithelium of several donors and from colon organoids, aiming for at least 200 transcripts covering the last coding exon per sample. In parallel, test whether IgA binds human colon epithelial cells at the surface through DMBT1, with *DMBT1* knockout organoids as the control.",
+        "outcomes": "Fewer than 0.5% of transcripts carrying the tail join, and no surface IgA binding that needs DMBT1, would show that adult human colon lacks the mouse receptor. A share between 0.5% and 5% would leave a minor isoform to test, and 5% or more with an in-frame membrane helix would show the anchored form exists."
+      },
+      {
+        "title": "Test the IgA brake in human cells",
+        "plan": "Treat human colon organoids with secretory IgA, with and without DMBT1, and measure proliferation. Add back an anchored form of DMBT1 like the mouse protein as a positive control. In colon biopsies from people with IgA deficiency and matched controls, count dividing crypt cells.",
+        "outcomes": "An IgA effect on proliferation only after anchored DMBT1 is added back would show that the mouse route is missing in human cells but can work there. An effect without the anchor, or more dividing cells in IgA-deficient colon, would point to another human route, and no effect in either would leave the human brake to other tissues or mechanisms."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could secreted DMBT1 still carry an IgA signal in human colon?",
+      "a": "Human DMBT1 protein lines mucosal surfaces [6], and the mouse study cites earlier reports of the protein on both the luminal and the inner (basolateral) sides of colon cells in humans and mice [1]. Secreted DMBT1 held by other surface proteins could in principle relay IgA binding, but the mouse experiment that removed the tail tested only the anchored route. Whether held DMBT1 signals at all is the open question."
+    },
+    {
+      "q": "Which animals could test the IgA–DMBT1 brake for humans?",
+      "a": "Mouse, rat, pig, cow, and sheep keep an in-frame membrane tail, so they could model the mouse route. Macaques share the human frame shift and could show whether IgA restrains colon growth without the anchored form. A mouse carrying the human extra base would test the same question in the system where the brake was found."
+    },
+    {
+      "q": "Does this mean IgA does not protect the human colon?",
+      "a": "No. Jejunal biopsies from people with IgA deficiency showed more dividing crypt cells, 26% compared with 13% in controls [14], and a Swedish cohort found a moderately raised risk of gastrointestinal cancer (hazard ratio 1.64) [15]. A human IgA brake may work through another partner or through secreted DMBT1, and this bet concerns only the tail-dependent route shown in mice."
+    }
+  ],
+  "prior_art": "A 2007 gene review stated that the transmembrane exon “has not yet been identified in a human transcript” [3], a study of pig DMBT1 noted large differences between species in use of the transmembrane exon [4], and UniProt annotates human DMBT1 as secreted by similarity [5]. None of these reports a measured absence in human tissue. The review's remark is a provisional non-detection, with no tissue, counts, frame, or consequence given. The 2026 mouse study states the opposite for humans, based on the putative exon described in 1999 [1][2]. The read counts used here are public in recount3, GTEx, and TCGA, but the pattern was not reported. We add the quantified near-absence of the join in human short and long reads, compared with its near-universal use in mouse. We also describe the frame shift that keeps the rare human join from encoding the tail, its distribution across primates, and what it means for transferring the mouse IgA–DMBT1 mechanism to humans.",
+  "data": [
+    {
+      "name": "Snaptron junction compilations (recount3 and Rail-RNA)",
+      "detail": "Reads on the *DMBT1* incoming and tail junctions in all human SRA runs (srav3h), GTEx v8 (gtexv2), TCGA (tcgav2), the Rail-RNA compilations (srav2, gtex, tcga), and all mouse SRA runs (srav1m), with sample metadata to identify intestinal runs.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "ENCODE long-read RNA-seq",
+      "detail": "GRCh38 alignments of 26 human intestinal long-read experiments (3 adult colon, 21 fetal intestine, Caco-2, and HCT116), of which the DMBT1 region was kept.",
+      "links": [
+        {
+          "label": "encodeproject.org",
+          "url": "https://www.encodeproject.org/search/?type=Experiment&assay_title=long+read+RNA-seq"
+        }
+      ]
+    },
+    {
+      "name": "Mouse cecum Oxford Nanopore cDNA (PRJNA1086456)",
+      "detail": "One run of SPF mouse cecum (SRR28289091), aligned to the mouse Dmbt1 region as a positive control.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/ena (PRJNA1086456)",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1086456"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl genomes",
+      "detail": "Genomic sequence around the DMBT1 3′ end in 25 mammals, fetched through the Ensembl REST API.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    },
+    {
+      "name": "UniProt proteomics mappings",
+      "detail": "PeptideAtlas and ProteomicsDB peptides mapped to human (Q9UGM3) and mouse (Q60997) DMBT1.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/proteins/api",
+          "url": "https://www.ebi.ac.uk/proteins/api/doc/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Donaldson et al. 2026, Nature. “Suppression of epithelial proliferation and tumorigenesis by IgA.”",
+      "url": "https://doi.org/10.1038/s41586-026-11264-2"
+    },
+    {
+      "n": 2,
+      "text": "Mollenhauer et al. 1999, Oncogene. “The genomic structure of the DMBT1 gene: evidence for a region with susceptibility to genomic instability.”",
+      "url": "https://doi.org/10.1038/sj.onc.1203071"
+    },
+    {
+      "n": 3,
+      "text": "Mollenhauer and Poustka 2007, Atlas of Genetics and Cytogenetics in Oncology and Haematology. “DMBT1 (deleted in malignant brain tumors 1).”",
+      "url": "https://atlasgeneticsoncology.org/gene/309/dmbt1"
+    },
+    {
+      "n": 4,
+      "text": "Haase et al. 2006, Gene. “Molecular characterization of the porcine deleted in malignant brain tumors 1 gene (DMBT1).”",
+      "url": "https://doi.org/10.1016/j.gene.2006.03.002"
+    },
+    {
+      "n": 5,
+      "text": "UniProt Consortium. UniProtKB entry Q9UGM3 (DMBT1_HUMAN).",
+      "url": "https://www.uniprot.org/uniprotkb/Q9UGM3/entry"
+    },
+    {
+      "n": 6,
+      "text": "Bathum Nexoe et al. 2020, Journal of Histochemistry and Cytochemistry. “Immunohistochemical localization of deleted in malignant brain tumors 1 in normal human tissues.”",
+      "url": "https://doi.org/10.1369/0022155420927109"
+    },
+    {
+      "n": 7,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 8,
+      "text": "Wilks et al. 2017, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 9,
+      "text": "Nellore et al. 2016, Bioinformatics. “Rail-RNA: scalable analysis of RNA-seq splicing and coverage.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btw575"
+    },
+    {
+      "n": 10,
+      "text": "ENCODE Project Consortium 2020, Nature. “Expanded encyclopaedias of DNA elements in the human and mouse genomes.”",
+      "url": "https://doi.org/10.1038/s41586-020-2493-4"
+    },
+    {
+      "n": 11,
+      "text": "Desiere et al. 2006, Nucleic Acids Research. “The PeptideAtlas project.”",
+      "url": "https://doi.org/10.1093/nar/gkj040"
+    },
+    {
+      "n": 12,
+      "text": "Schmidt et al. 2018, Nucleic Acids Research. “ProteomicsDB.”",
+      "url": "https://doi.org/10.1093/nar/gkx1029"
+    },
+    {
+      "n": 13,
+      "text": "Sasaki et al. 2002, Cancer Research. “Peptidomics-based approach reveals the secretion of the 29-residue COOH-terminal fragment of the putative tumor suppressor protein DMBT1 from pancreatic adenocarcinoma cell lines.”",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12208737/"
+    },
+    {
+      "n": 14,
+      "text": "Klemola et al. 1995, Gut. “Immunohistochemical findings in jejunal specimens from patients with IgA deficiency.”",
+      "url": "https://doi.org/10.1136/gut.37.4.519"
+    },
+    {
+      "n": 15,
+      "text": "Ludvigsson et al. 2015, Journal of Clinical Immunology. “IgA deficiency and risk of cancer: a population-based matched cohort study.”",
+      "url": "https://doi.org/10.1007/s10875-014-0124-2"
+    }
+  ],
+  "sketch": "sketches/dmbt1-tail-splice.svg"
+}

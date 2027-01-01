@@ -1,0 +1,175 @@
+{
+ "slug": "pancreas-visium-swaps",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Endocrinology",
+ "modality": "Data quality",
+ "topics": [
+  "Spatial transcriptomics",
+  "Type 2 diabetes",
+  "Public data"
+ ],
+ "title": "GSE264331 may file four pancreas Visium matrices under the wrong donor and diabetes label and repeat a fifth",
+ "short": "Pancreas Visium file swaps",
+ "card": "A public spatial gene-expression dataset of pancreas may file four count matrices under the wrong donor and diabetes label. Type 2 diabetes studies that trust the labels would mix patients with controls.",
+ "significance": "A quarter of the count matrices in GSE264331, a public spatial gene-expression dataset of human pancreas, may be filed under the wrong donor and the opposite diabetes label, and one section may be counted twice. The Gene Expression Omnibus offers these files to anyone, whereas the reads behind them need controlled access. This would matter because a comparison of type 2 diabetes with normal glucose tolerance that trusts the labels would mix the two groups without warning, and no single file reveals the error. Each misplaced matrix is genuine pancreas, and only cross-checks against tissue outlines, file names, and donor sex reveal the slip. The depositors' analyses started from their own processing and are probably unaffected, and remapping the files with their published sample key avoids the problem.",
+ "summary": "We propose that in Gene Expression Omnibus (GEO) series GSE264331, a public Visium spatial transcriptomics set of frozen human pancreas, four of the 16 count matrices sit under the record and diabetes label of the other donor, two more sit under another tissue section of the same donor, and one matrix fills two records while one section is missing. Howell and colleagues described the data, from three donors with type 2 diabetes (T2D) and three with normal glucose tolerance (NGT), and gave a key to how the sections are named in GEO, in the controlled-access database dbGaP, and in Zenodo [1]. Each GEO record carries a title, a diabetes label, a raw count matrix, and, since June 3, 2026, the tissue mask that marks which of the 4,992 spots lie on tissue [2]. In files downloaded on December 27, 2026, the 16 matrices have 16 different file hashes but 15 different contents. The matrices of records Vis3-C and Vis3-D, both labeled T2D, carry different names and capture areas yet hold the same counts in every spot (Fig. 1E), although the descriptor's Zenodo files for these two sections differ in size [3].\n\nThe other misplacements appear when each matrix is compared with each mask. The first eight records come from one T2D donor and one NGT donor, sectioned four times each. Measured as an area under the curve (AUC), where 1 means that every tissue spot has more reads than every bare spot and 0.5 means no difference, spot depth fits a record's own mask best in only 1 of these 8 records, compared with all 8 later records (Fig. 1B). Each matrix file is named after a dbGaP section, which the descriptor's key ties to a GEO title. The mask of that titled record fits best in 6 of the 8, including all four whose file belongs to the other donor (AUC 0.802 to 0.939, against 0.450 to 0.711 for the record's own mask; Fig. 1A, C). Expression of *XIST* and seven Y-chromosome genes agrees with the descriptor's donor for the file in 16 of 16 matrices and with the donor for the record in only 12. The four exceptions are those same files (Fig. 1D).\n\nThe pattern fits an ordinary upload slip. In accession order, the matrix file names, which begin with a donor identifier, run alphabetically, and so do the record titles. Pairing a list of files sorted by name with a list of records sorted by title therefore gives exactly these placements. Because the internal library names of the two identical files differ, the duplicate looks like a separate slip in preparing one file. The masks added in 2026 follow the titles. Two consequences follow for anyone who reuses the GEO files with their labels: two NGT matrices count as T2D and two T2D matrices as NGT, and one T2D section counts twice while another is absent. The descriptor's analyses came from the depositors' own processing [1]. No published result has been shown to depend on the GEO labels, although by April 2026 at least one user had downloaded the GEO matrices [4]. Remapping the files by name with the descriptor's key would be the simplest remedy, and the descriptor's Zenodo or dbGaP copies are alternatives.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-panel figure: a diagram linking each of the first eight GEO records to the section whose count matrix it carries, a 16 by 16 heatmap of how well each matrix fits each record's tissue mask, own-mask and file-named-mask fits for all 16 records, XIST against Y-chromosome gene expression for the 16 matrices, and spot-by-spot read counts of the two identical matrices and of two sequential sections.",
+   "caption": "Count matrices and records disagree in the first eight GEO records of GSE264331. (A) Each GEO record (left; title and diabetes label) linked to the section its attached matrix comes from (right), identified by the dbGaP section in the file name and the descriptor's sample key. Right-hand boxes are placed in the same row as the GEO record that should carry that section. Red, a matrix of the other donor under the opposite diabetes label; gray, another section of the same donor; dashed, the matrix that two records share, which belongs to section 3 or 4 of the T2D donor. (B) Fit of each record's matrix (rows) to each record's tissue mask (columns), as the AUC of total UMIs per spot for spots the mask marks as tissue against the rest. Outlined squares are each record's own mask; dots mark the mask of the record named by the file (red, other donor; gray, same donor); open circles mark the two records sharing one matrix. The first eight records (upper left) are separated from the later eight. (C) For each record, the fit to its own mask (open) and to the mask of the record named by its file (filled; the same mask for the later eight records and for Vis3-C and Vis3-D, where the open circle hides it). (D) *XIST* against the sum of seven Y-chromosome genes, counts per million over each whole matrix; the two identical matrices plot as one point. Red, matrices whose expressed sex contradicts the sex the descriptor gives for the record's donor. (E) Total UMIs per in-tissue spot at matching barcodes for the two identical matrices (blue; 958 spots, all identical) and for two sequential sections of one donor, Vis5-1A and Vis5-1B (gray; 702 spots, none identical).",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Two GEO records labeled type 2 diabetes carry the same count matrix under different file names, so one section appears twice and its partner not at all.",
+   "body": "The 16 raw count matrices have 16 different SHA-256 file hashes but only 15 different contents once barcodes, genes, and counts are compared. The two that match belong to records Vis3-C and Vis3-D, which the descriptor assigns to sections 3 and 4 of one T2D donor [1]. Their files are named for different capture areas and carry different internal library names, yet both are 6,897,213 bytes and hold 12,519,541 unique molecular identifiers (UMIs), with identical counts in all 958 in-tissue spots. Two sequential sections of another donor share no spot with an identical count (0 of 702). The descriptor's Zenodo files for the two sections are 1,739,387,755 and 1,766,440,504 bytes [3], which suggests that two distinct matrices existed before deposit.",
+   "limitations": "Which section the shared counts come from cannot be told, since the matrix fits the two records' masks about equally (AUC 0.815 and 0.833). The Zenodo files were compared by size only, and the dbGaP copies were not examined.",
+   "data": "GEO GSE264331 raw count matrices (raw_feature_bc_matrix.h5) of 16 records, downloaded December 27, 2026; Zenodo record 15177311 file list",
+   "method": "File hash: SHA-256 of the file bytes. Content digest: SHA-256 over the barcodes, gene IDs and names, counts, indices, column pointers, and shape of the sparse matrix, so files with different bytes but the same counts share a digest. Spot comparison: total UMIs per barcode at the in-tissue spots of the first record's mask."
+  },
+  {
+   "heading": "In the first eight records, the tissue masks fit other records' matrices better than their own, while in the later eight every mask fits its own matrix best.",
+   "body": "A matrix that belongs with a mask should have many more reads in the spots the mask calls tissue than in the rest. Measured as an AUC, each record's own mask fit its matrix best in all 8 later records (AUC 0.763 to 0.982) but in only 1 of the first 8. For four of the first eight records the own mask fit poorly (AUC 0.450, 0.513, 0.711, and 0.498, where 0.5 is chance), while another record's mask fit well (0.935, 0.859, 0.939, and 0.802). Counting detected genes per spot instead of reads chose the same best mask for 14 of 16 matrices, differing only for the two identical matrices, and again fit all 8 later records best to their own masks. The masks themselves match their records' images, which are darkest at the spots each mask calls tissue, in 16 of 16 records (AUC 0.989 to 0.999).",
+   "limitations": "Spot depth is an indirect guide to where tissue lay, and sequential sections of one donor have similar shapes, so assignments within a donor are less certain than between donors. The masks and images were added in 2026 and were taken as given.",
+   "data": "GEO GSE264331 raw count matrices, tissue positions, scale factors, and low-resolution images of 16 records",
+   "method": "For every matrix and every mask, the Mann-Whitney AUC of total UMIs per spot (and, separately, detected genes per spot) for in-tissue against out-of-tissue spots, over the 4,992 shared barcodes. Image fit: AUC of image darkness (255 minus the gray level, averaged over 3 by 3 pixels at each spot center in the low-resolution image) for the same split."
+  },
+  {
+   "heading": "File names, the descriptor's sample key, and the mask fits point to the same placements.",
+   "body": "Each matrix file is named after a dbGaP section and capture area, and the descriptor's key ties every dbGaP section to one GEO title [1]. The capture area agrees with that key for 16 of 16 files. By the key, four of the first eight records carry the matrix of the other donor in the batch, two carry another section of their own donor, and two carry the shared matrix. The mask of the record named by the file was the best fit in 6 of the 8, including all four from the other donor, and the best mask came from the donor named by the file in 8 of 8. The histology images uploaded on April 18, 2024 carry the same section names as the matrices in all 16 records, so the images moved with the matrices. The records themselves contain two smaller inconsistencies: the series summary describes “six pancreas samples from healthy donors” although half the donors are labeled T2D [2], and the key's Zenodo column lists Vis2_S3 and Vis2_S4 for the T2D donor's sections 3 and 4, where Zenodo holds Vis3_S3 and Vis3_S4 [1][3].",
+   "limitations": "The key is the depositors' own and contains at least one typo, so it is not an independent truth. One file-named placement within a donor was not the best fit (AUC 0.794 against 0.822 for a sequential section of the same donor).",
+   "data": "GEO GSE264331 sample records and supplementary file list; Tables 1 and 2 of the descriptor [1]",
+   "method": "Each file's dbGaP section and capture area were read from its name, mapped to a GEO title through Table 2, and compared with the record it is attached to; the best-fitting mask was taken from the depth AUCs."
+  },
+  {
+   "heading": "Sex-chromosome genes agree with the donor named in every file, and contradict the record's donor for the four cross-donor matrices.",
+   "body": "The two donors of the first eight records differ in sex in the descriptor's donor table [1], which gives an independent check. Four matrices express *XIST* at 85.1 to 101.0 counts per million and seven Y-chromosome genes at 0.4 to 4.5, and the other 12 express *XIST* at 0 to 1.02 and the Y genes at 158.5 to 348.0. Expressed sex matches the descriptor's sex for the donor named in the file in 16 of 16 matrices and for the donor of the record in 12 of 16. The four disagreements are exactly the four matrices placed with the other donor by the file names and masks, two under records labeled T2D and two under records labeled NGT.",
+   "limitations": "Sex separates only donors of different sex, so it cannot test the placements within a donor or the duplicate. Counts per million were taken over each whole matrix, including spots off tissue.",
+   "data": "GEO GSE264331 raw count matrices; donor table (Table 1) of the descriptor [1]",
+   "method": "Counts per million of *XIST* and of the sum of *RPS4Y1*, *DDX3Y*, *KDM5D*, *UTY*, *EIF1AY*, *USP9Y*, and *ZFY* over all barcodes. A matrix is called female when *XIST* exceeds 10 times the Y sum (floored at 1 count per million) and male in the reverse case."
+  },
+  {
+   "heading": "The pattern matches files sorted by name laid beside records sorted by title, with the masks added two years later following the titles.",
+   "body": "The matrices were uploaded on April 17, 2024 and the histology images on April 18, the series became public on August 31, 2024, and the tissue positions, scale factors, and processed images were added on June 3, 2026, the record's last update [2]. Taken in accession order, the 16 matrix file names, which begin with the donor identifier, are in alphabetical order, and so are the 16 record titles. In the descriptor's key, the T2D donor holds titles Vis2-A and Vis2-B, but its identifier sorts after the NGT donor's. Pairing the two sorted lists therefore reproduces every placement in the first eight records, while in the later eight the two orders agree. The masks, added for the titles, therefore disagree with the matrices in the first batch.",
+   "limitations": "The order of upload is inferred from accession numbers and names; how the files were actually assembled is not recorded. The duplicate is not explained by the sorting and looks like a separate slip.",
+   "data": "GEO GSE264331 supplementary file list with upload dates, series and sample records",
+   "method": "Upload dates from the GEO file list; file names and titles compared with their sorted order, with donor identifiers kept out of the outputs."
+  }
+ ],
+ "against": [
+  {
+   "heading": "No published analysis is known to rest on the GEO labels, so the harm may remain potential",
+   "body": "The descriptor's own results came from the depositors' processing of the sequencing reads [1], which the GEO placements would not affect. No published result has been shown to depend on the GEO matrices with their labels, although users do download them [4]. A careful user who reads the file names, or checks sex-chromosome genes, would also catch the four cross-donor placements, though neither check reveals the shifts within a donor or the duplicate."
+  },
+  {
+   "heading": "Which section the duplicated counts come from, and whether the remaining files are intact, cannot be decided from the public copies alone",
+   "body": "The shared matrix fits the two records' masks about equally, so it could be either section of the T2D donor. The Zenodo files differ in size, which suggests that two distinct matrices once existed, but they were compared by size only. A full comparison of the GEO matrices with the dbGaP Space Ranger output, which needs controlled access, would show whether the other 14 files are exact copies."
+  },
+  {
+   "heading": "Placements within one donor rest on sequential sections whose shapes are similar, so two of the six shifted placements are weakly supported",
+   "body": "For the two records that carry another section of their own donor, mask fits differ by small margins, and in one case a sequential section's mask fit slightly better than the mask the file name points to (AUC 0.822 against 0.794). These two placements rest mainly on the file names and the key. A wrong section of the right donor would also matter less for most analyses than a wrong donor."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Compare with the controlled-access matrices",
+    "plan": "With dbGaP access, take the Space Ranger output for the 16 sections and compare each GEO matrix with it by content digest, and check which of the two T2D sections the shared matrix reproduces.",
+    "outcomes": "Fourteen GEO matrices matching dbGaP files at the sections their names give, and the shared matrix matching one of two, would confirm every placement. Matches that differ from the file names would point to a different slip, and matrices with no dbGaP match would widen the problem beyond placement."
+   },
+   {
+    "title": "Measure the effect on a diabetes comparison",
+    "plan": "Run a standard donor-level comparison of T2D and NGT sections, for example per-section pseudobulk expression in islet and exocrine spots, once with the GEO matrices, masks, and labels as deposited and once with the files remapped and the duplicate removed.",
+    "outcomes": "Different gene lists or effect sizes would show how far a naive reuse misleads. Near-identical results would show that, for this kind of analysis, the error mainly costs one section and adds noise, while spot-level and spatial analyses could still suffer from the mismatched masks."
+   },
+   {
+    "title": "Screen other spatial deposits",
+    "plan": "Apply the same content digests, mask fits, and sex checks to other public Visium series in GEO that carry both raw matrices and tissue positions.",
+    "outcomes": "Further duplicates or mask mismatches would make these checks worth running on every spatial deposit before reuse. Clean results elsewhere would mark this as a single upload slip."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "How should someone use the GEO files today?",
+   "a": "Map each matrix to its section by the dbGaP name in its file name, using the descriptor's key [1], instead of by the record it is attached to. By that rule, the matrices attached to Vis2-A, Vis2-B, Vis2-C, Vis2-D, Vis3-A, and Vis3-B belong to Vis2-C, Vis2-D, Vis3-A, Vis3-B, Vis2-A, and Vis2-B, and only one of Vis3-C and Vis3-D should be kept. The later eight records need no change. The mapping table and file hashes are in the analysis files."
+  },
+  {
+   "q": "Why do tissue masks expose a misplaced matrix?",
+   "a": "In Visium, each of the 4,992 barcoded spots on a capture area has a fixed position, and the mask records which spots the tissue section covered. Spots under tissue collect far more RNA than bare spots, so a matrix lights up the outline of its own section. Laid on the mask of a different section, the same matrix gives an AUC near chance wherever the outlines differ, which is what the first eight records show."
+  },
+  {
+   "q": "Could the labels rather than the files be wrong?",
+   "a": "The titles, diabetes labels, masks, and 2026 images agree with one another and with the descriptor's key, while the matrices carry the dbGaP names of other sections, as do the 2024 histology images attached with them. Either way, four matrices sit under the other donor's diabetes label, so a reuse that trusts the GEO labels is affected whichever side moved."
+  }
+ ],
+ "prior_art": "The descriptor notes that sample names differ between repositories and supplies a key across GEO, dbGaP, and Zenodo [1]. It reports no misplaced file or duplicate, and its key's Zenodo column repeats two dbGaP names. The GEO record carries no correction note, and the one public question about the deposit we found asked for the then-missing tissue positions without mentioning a problem with the matrices [4]. Hidden duplicate profiles in public expression databases [5], and mislabeled samples exposed by sex-chromosome genes [6], are known general problems. We report the duplicate in this deposit, the placement of the first eight matrices as shown by mask fits, file names, and sex genes, and the consequence for the diabetes labels.",
+ "data": [
+  {
+   "name": "GEO series GSE264331",
+   "detail": "Sample records, supplementary file list with upload dates, raw count matrices, tissue positions, scale factors, and low-resolution images of the 16 sections, downloaded December 27, 2026.",
+   "links": [
+    {
+     "label": "GEO GSE264331",
+     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264331"
+    }
+   ]
+  },
+  {
+   "name": "Descriptor tables",
+   "detail": "Donor table (Table 1) and sample key across repositories (Table 2) of the data descriptor, transcribed in the analysis files.",
+   "links": [
+    {
+     "label": "Scientific Data",
+     "url": "https://doi.org/10.1038/s41597-025-05450-6"
+    }
+   ]
+  },
+  {
+   "name": "Zenodo record 15177311",
+   "detail": "File names and sizes of the 16 Loupe Browser files deposited with the descriptor.",
+   "links": [
+    {
+     "label": "Zenodo",
+     "url": "https://doi.org/10.5281/zenodo.15177311"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Howell et al. 2025, Scientific Data. “A spatial transcriptomics dataset of pancreas sections in normal glucose tolerance and type 2 diabetic donors.”",
+   "url": "https://doi.org/10.1038/s41597-025-05450-6"
+  },
+  {
+   "n": 2,
+   "text": "NCBI Gene Expression Omnibus, series GSE264331. “Type 2 Diabetes Specific Spatial Differential Gene Expression in Pancreas Visium Data.” Public August 31, 2024; last updated June 3, 2026; accessed December 27, 2026.",
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264331"
+  },
+  {
+   "n": 3,
+   "text": "Zenodo record 15177311. Loupe Browser files of the 16 pancreas Visium sections described in reference 1; file list accessed December 27, 2026.",
+   "url": "https://doi.org/10.5281/zenodo.15177311"
+  },
+  {
+   "n": 4,
+   "text": "GitHub, repository publication-visium_preprocessing (the code named in reference 1), issue 1. “Request for spatial coordinate files (tissue_positions.csv).” Opened April 26, 2026.",
+   "url": "https://github.com/CollinsLabBioComp/publication-visium_preprocessing/issues/1"
+  },
+  {
+   "n": 5,
+   "text": "Waldron et al. 2016, Journal of the National Cancer Institute. “The Doppelgänger effect: hidden duplicates in databases of transcriptome profiles.”",
+   "url": "https://doi.org/10.1093/jnci/djw146"
+  },
+  {
+   "n": 6,
+   "text": "Toker et al. 2016, F1000Research. “Whose sample is it anyway? Widespread misannotation of samples in transcriptomics studies.”",
+   "url": "https://doi.org/10.12688/f1000research.9471.2"
+  }
+ ],
+ "sketch": "sketches/pancreas-visium-swaps.svg"
+}

@@ -1,0 +1,276 @@
+{
+  "slug": "myh10-myh9",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug targets",
+  "topics": [
+    "Genetic dependencies",
+    "Paralogs",
+    "Biomarkers"
+  ],
+  "title": "Low *MYH10* may mark cancer cells dependent on paralog *MYH9* in CRISPR knockout screens, independent of 17p loss",
+  "short": "Low MYH10 and MYH9 dependency",
+  "card": "In 1,060 cancer cell lines and 162 tumor organoids, cells with less *MYH10* depended more on its paralog *MYH9*. *MYH10* RNA or protein could select patients for a future myosin IIA drug.",
+  "significance": "Tumor cells that make little myosin IIB, a motor protein of the cytoskeleton, may not survive loss of its close relative, myosin IIA. In more than a thousand cancer cell lines, knocking out *MYH9*, the gene for myosin IIA, hurt most where *MYH10*, the gene for myosin IIB, was least active. Of 17,205 genes, no other tracked *MYH10* so closely. The pattern held, more weakly, in 162 tumor organoids. Loss of the chromosome arm that carries *MYH10* explained almost none of it, so a test would measure *MYH10* RNA or protein rather than DNA. No drug yet blocks myosin IIA alone. If one is made, this marker could help choose patients. Partial-knockdown screens lack the pattern, though, so the drug may need to remove most of the protein.",
+  "summary": "We propose that cancer cells with low levels of *MYH10*, which encodes the heavy chain of non-muscle myosin IIB, depend on its paralog *MYH9* (myosin IIA) when *MYH9* is knocked out. We also propose that the residual *MYH10* level, more than loss of the chromosome arm 17p that carries the gene, marks these cells. The two heavy chains drive cell division, adhesion, and migration, with partly overlapping functions [1] (Fig. 1A). *MYH10* lies in 17p13, which is often deleted in tumors. In liver cancer, deletion of the gene and loss of its expression were tied to metastasis [2]. Genes with a paralog are often dispensable because the paralog compensates, and screens of cancer cell lines have mapped such buffering, including cases in which low expression of one paralog predicts dependence on the other [3][4][5][6][7][8]. The *MYH9*–*MYH10* pair appears in the supplementary tables of two such studies. One lists lower *MYH10* RNA in lines that depend on *MYH9*, among 238 pairs, and flags the pair as possibly driven by copy number, without discussing it in the text [3]. The other calls the double knockout lethal in 9 of 20 cancer lines [9]. Neither study tested whether arm loss or the *MYH10* level drives the association.\n\nIn the CRISPR screens of the Cancer Dependency Map (DepMap) [10][11], we took one cell line per patient (1,060 lines) and accounted for lineage, screen strength, proliferation, and *MYH9* copy number. *MYH10* RNA then had a partial correlation of 0.408 with the *MYH9* gene effect. Among 17,205 genes, *MYH9* ranked first (r = 0.405; next *RAB6A*, 0.233; Fig. 1B). In the fifth of lines with the least *MYH10* RNA, 74% passed the usual dependency cutoff, compared with 18% in the fifth with the most (Fig. 1C, D). In a held-out set of 325 patients, defined by a fixed hash of the patient identifier, *MYH10* RNA gave r = 0.403, 17p arm dosage 0.094, and *MYH10* copy number 0.067. Conditioning on 17p left 0.394 (Fig. 1E). At the protein level [12], in 356 lines that keep 17p, each standard deviation of MYH10 protein lowered *MYH9* dependence by 0.367 standard deviations (95% CI 0.244 to 0.489). *MYH9* again ranked first of 17,100 genes (Fig. 2D, E). In the 143 lines that lost 17p, the protein slope was weaker and its interval reached zero (−0.243, 95% CI −0.491 to 0.006).\n\nScreens outside the DepMap discovery data agree. In 162 cancer organoids from 155 patients screened at the Wellcome Sanger Institute [13], none of them a DepMap line, *MYH10* RNA correlated with the *MYH9* knockout fold change in the primary test (Spearman ρ = 0.258, 95% CI 0.106 to 0.399; one-sided P = 0.00045), and *MYH9* ranked eighth of 16,559 genes (Fig. 2A, B). This correlation is weaker than in cell lines, perhaps because organoids express little *MYH10*. In knockout screens from 20 other studies collected in BioGRID ORCS [14], lines with less *MYH10* RNA ranked *MYH9* as more essential (ρ = −0.669, 72 lines; Fig. 2C). However, 65 of these lines were also screened in DepMap, and 31 of the 90 screens were earlier DepMap screens with another library, so these are new screens of mostly the same lines.\n\nThe buffering works in one direction only, because *MYH10* knockout costs cancer lines almost nothing (median gene effect 0.06). It may also be limited to knockout. In RNA interference screens [15], which lower *MYH9* only partly, MYH10 protein did not predict *MYH9* dependence, even in the 241 lines screened both ways, where CRISPR showed it (Fig. 2D). Incomplete knockdown or noisier scores could explain this null, which this analysis did not resolve. If MYH10-poor cells need MYH9 only when it is nearly gone, a selective drug would need to remove most of the protein, for example as a degrader. Inhibitors of both myosin IIA and IIB, such as MT-125 [16], should not discriminate by *MYH10* level. All of this evidence comes from cultured cell lines and organoids. Restoring *MYH10* in MYH10-poor lines, and deleting it in MYH10-rich lines, would show whether MYH10 itself sets the dependency.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of the two myosin heavy-chain genes; a histogram of partial correlations for 17,205 genes with MYH9 alone far to the right of all genes and of all shuffle maxima; a scatter of MYH10 RNA against MYH9 gene effect colored by 17p status; boxplots of MYH9 gene effect by MYH10 RNA fifth, similar in lines that kept or lost 17p; and partial correlations showing that MYH10 RNA, but not 17p dosage or MYH10 copy number, predicts MYH9 dependence.",
+      "caption": "In DepMap, *MYH9* is the dependency most tied to *MYH10* RNA, and loss of 17p does not explain the link. (A) *MYH9* and *MYH10* encode the heavy chains of non-muscle myosin IIA and IIB, on chromosomes 22q and 17p; the hypothesis is that myosin IIB backs up IIA. (B) Partial correlation of each gene's CRISPR effect with *MYH10* RNA in 1,060 lines (one per patient; lineage, median gene effect, and *MKI67* RNA as covariates) for 17,205 genes; *MYH9* is first (r = 0.405). The box and whiskers above show the largest r over all genes in each of 1,000 shuffles of *MYH10* RNA within lineage (median 0.122, largest 0.172). (C) *MYH10* RNA against *MYH9* gene effect (Chronos; more negative is a stronger dependency); dashed line, the −0.5 dependency cutoff. (D) *MYH9* gene effect by fifth of *MYH10* RNA (an exploratory, descriptive view), in lines whose 17p is retained (median relative copy number of its genes at least 0.8; 735 lines) or lost (325 lines); boxes show quartiles, whiskers 1.5 times the interquartile range, outliers not shown. (E) Partial correlations with *MYH9* effect (95% CI), adding *MYH9* copy number as a covariate, in 325 held-out patients and in all 1,060 lines; the *MYH10* copy-number row is exploratory.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five-panel figure: MYH10 RNA against MYH9 fold change in 162 organoids, rising together; a histogram of organoid correlations for 16,559 genes with MYH9 near the top; MYH10 RNA against MYH9 essentiality percentile in 72 lines from other studies' screens, falling together; a forest plot of MYH10 protein slopes under controls, negative for CRISPR and near zero for RNA interference; and the top ten genes for MYH10 protein, led by MYH9.",
+      "caption": "The link holds in organoids, in other knockout screens, and at the protein level, but not in RNA interference screens. (A) *MYH10* RNA against *MYH9* fold change (log2) in 162 Sanger organoid CRISPR screens, none of them a DepMap line; Spearman ρ = 0.258 (one-sided P = 0.00045). (B) Spearman ρ of *MYH10* RNA with the fold change of each of 16,559 genes in the organoids; *MYH9* (magenta line) ranks eighth. (C) *MYH10* RNA (DepMap) against the *MYH9* essentiality percentile (100 is most essential) in 72 lines screened in 20 other studies in BioGRID ORCS; ρ = −0.669 (an exploratory comparison). (D) Standardized slope of *MYH9* dependence on MYH10 protein (95% CI) in lines that keep 17p, from least squares with robust errors adjusted for *MYH9* copy number, 17p dosage, *MKI67* RNA, and lineage, with the controls listed. Negative values mean less dependence where MYH10 protein is higher. The bar marks the range when each of 22 lineages is left out in turn; the 17p-lost row uses lines whose 17p is lost; RNAi rows use DEMETER2 scores. Rows for growth rate, 17p-lost lines, and the same-line CRISPR and RNAi pair are exploratory. (E) The ten genes whose CRISPR effect is most tied to MYH10 protein among 17,100 (ordinary least-squares t with the same covariates except *MYH9* copy number), in the 356 lines of the primary model.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Among 17,205 genes, *MYH9* is the CRISPR dependency most closely tied to *MYH10* RNA.",
+      "body": "*MYH9* is a common dependency. In 1,060 DepMap 24Q4 lines its median gene effect was −0.42, and 42.4% of lines fell below −0.5 [11]. Its effect tracked *MYH10* RNA, with a partial correlation of 0.408 (95% CI 0.356 to 0.458; P = 1.2 × 10⁻⁴²) after adjusting for lineage, the line's median gene effect, *MKI67* RNA, and *MYH9* copy number. The median *MYH9* effect was −0.70 in the fifth of lines with the least *MYH10* RNA and −0.21 in the fifth with the most. Scanning every gene the same way placed *MYH9* first of 17,205 (r = 0.405), 1.74 times the second gene, *RAB6A* (0.233). In 1,000 shuffles of *MYH10* RNA within lineage, the largest correlation over all genes had a median of 0.122 and never exceeded 0.172. As a positive control, the same scan with *SMARCA4* RNA placed *SMARCA2*, the established synthetic lethal partner of *SMARCA4* loss [17], first (r = 0.454).",
+      "limitations": "All of this rests on one screening resource and one release. Because the pair stands out in these same data, the genome-wide rank shows specificity and does not count as an independent test.",
+      "data": "DepMap 24Q4 Chronos CRISPR gene effects, protein-coding expression, gene-level relative copy number, and model annotations",
+      "method": "Lines with CRISPR, RNA, copy-number, and signature data, outside normal, fibroblast, and B-lymphoblast lineages, one per patient (lowest identifier). Partial correlations residualize both variables on lineage indicators, the median gene effect, *MKI67* log2(TPM + 1), and *MYH9* relative copy number (omitted in the scan). The scan covers genes with effects in at least 98% of lines (missing values set to the gene mean)."
+    },
+    {
+      "heading": "The association follows *MYH10* expression and is not explained by 17p arm loss or *MYH10* copy number.",
+      "body": "Patients were split by a fixed hash of their identifier into a discovery set and 325 held-out patients. In the held-out set, *MYH10* RNA gave a partial correlation of 0.403 (95% CI 0.303 to 0.495) with the *MYH9* effect, the median copy number of 17p genes gave 0.094 (−0.021 to 0.206), and *MYH10*'s own copy number gave 0.067 (−0.047 to 0.180). With 17p dosage as a covariate, *MYH10* RNA kept 0.394. In all 1,060 lines, *MYH10* RNA gave 0.408, 17p dosage 0.028, *MYH10* copy number 0.038, and *MYH10* RNA given 17p 0.413. The association held within lines that had lost 17p (325 lines; r = 0.351) and within lines that kept it (735 lines; r = 0.451). Of the 212 lines lowest in *MYH10* RNA, 60.4% kept 17p. *MYH10* RNA correlated only modestly with its copy number (Spearman 0.26), so most of the variation that matters is in expression.",
+      "limitations": "Copy number is measured with error, which weakens any copy-number predictor. Why *MYH10* expression varies (for example, cell state or silencing) was not examined.",
+      "data": "DepMap 24Q4 CRISPR gene effects, expression, gene-level relative copy number; DepMap gene table for chromosome-arm positions",
+      "method": "Held-out patients are those whose SHA-256 digest of the patient identifier, read as a fraction, is at least 0.7. 17p dosage is the median relative copy number of 307 protein-coding 17p genes; 17p counts as retained at 0.8 or more. Intervals use Fisher's z."
+    },
+    {
+      "heading": "In lines that keep 17p, MYH10 protein predicts *MYH9* dependence after controls for screen strength, cell state, and lineage.",
+      "body": "In 356 lines with ProCan proteomics [12] whose 17p is retained, the standardized slope of *MYH9* dependence on MYH10 protein was −0.367 (95% CI −0.489 to −0.244), and *MYH9* ranked first of 17,100 genes (t = 6.52; next *STRAP*, 4.85). Adding the mean effect of 1,242 common-essential genes gave −0.364, adding epithelial and mesenchymal markers (*VIM*, *CDH1*, *EPCAM*, *MYH14*) −0.378, and replacing lineage with primary disease −0.318 (327 lines). Using the inferred growth rate instead of *MKI67* gave −0.347 (407 lines), dropping screens done with the KY library −0.327 (186 lines), and dropping the lowest tenth of MYH10 protein −0.329. Leaving out each of 22 lineages in turn gave −0.402 to −0.347. With *MYH10* RNA in the model, protein still contributed (−0.182). The 15 lines in which ProCan did not detect MYH10 were more dependent on *MYH9* (mean effect −0.79 against −0.41).",
+      "limitations": "In 143 lines that lost 17p the protein slope was weaker and its interval reached zero (−0.243, 95% CI −0.491 to 0.006). All controls were run on the same lines and screens.",
+      "data": "ProCan-DepMapSanger proteomics (averaged matrix); DepMap 24Q4 CRISPR gene effects, expression, copy number, growth rates, screen map, and common-essential controls",
+      "method": "Least squares with HC3 errors of z(−*MYH9* effect) on z-scored MYH10 protein, *MYH9* copy number, 17p dosage, and *MKI67* RNA, with lineage indicators, one line per patient, leaving out lines from lineages with fewer than 3 lines. The protein scan regressed each gene's effect on MYH10 protein with lineage, 17p dosage, and *MKI67* as covariates."
+    },
+    {
+      "heading": "The association replicates in organoids outside DepMap and in other knockout screens.",
+      "body": "The Cell Model Passports organoid screens (release 2026-07-23) [13] cover 162 cancer organoids from 155 patients (large intestine, esophagus, ovary, pancreas, and stomach), none matching a DepMap line by identifier, name, or patient. The primary test was a one-sided Spearman correlation of *MYH10* RNA with the *MYH9* fold change: ρ = 0.258 (95% CI 0.106 to 0.399; P = 0.00045). It held with one organoid per patient (0.254), as a rank partial correlation adjusted for tissue (0.222), and in esophageal organoids (59; ρ = 0.300). Large-intestine organoids gave 0.175 (85). Two exploratory checks agree: adjusting for tissue and screen strength gave 0.221, and screen strength itself did not track *MYH10* (ρ = 0.024). As a positive control, *DDX3Y* RNA predicted *DDX3X* fold change (ρ = 0.439), a paralog pair whose products substitute for each other [18]. In an exploratory comparison using BioGRID ORCS 2.0.19 [14], 90 knockout screens from 20 studies other than DepMap's main screens and Project Score passed quality control and covered *MYH9* in 72 lines with DepMap RNA. *MYH10* RNA correlated with the *MYH9* essentiality percentile at ρ = −0.669 (P = 1.4 × 10⁻¹⁰), −0.582 after adjusting for lineage, and −0.440 in 51 solid-tumor lines after adjusting for lineage. Without the 31 earlier GeCKO-library screens from the DepMap group, ρ was −0.543 in 45 lines and −0.124 in the 24 solid-tumor lines.",
+      "limitations": "Organoids express little *MYH10* (median 1.92 log2(TPM + 1), against 4.24 in the cell lines, with three quarters of organoids below the cell lines' lower quartile of 2.81), which may explain why the correlation is weaker than in cell lines. The *SMARCA4*–*SMARCA2* control was uninformative in organoids, none of which lacks *SMARCA4* RNA. Only 7 of the 72 ORCS lines lack DepMap CRISPR data, so those screens are separate experiments on mostly shared lines.",
+      "data": "Cell Model Passports organoid CRISPR fold changes (release 2026-07-23), model list (2026-10-13), and RNA-seq; BioGRID ORCS 2.0.19; DepMap 24Q4 expression and common-essential controls",
+      "method": "Organoid *MYH10* RNA is log2 of the mean TPM over Sanger RNA-seq profiles, plus 1. ORCS screens were genome-wide (at least 15,000 genes) negative-selection knockout screens of proliferation without treatment whose scores separated DepMap common-essential from nonessential genes (AUROC at least 0.8); each screen's genes were ranked to percentiles and *MYH9* percentiles averaged (median) per line."
+    },
+    {
+      "heading": "RNA interference knockdown does not reproduce the association with MYH10 protein.",
+      "body": "In DEMETER2 v6 combined RNAi scores [15], the slope of *MYH9* dependence on MYH10 protein in 17p-retained lines was 0.016 (95% CI −0.145 to 0.177; 288 lines). In the 241 lines with both kinds of screen, CRISPR gave −0.387 (−0.552 to −0.222) and RNAi gave essentially zero (−0.180 to 0.179), although the two *MYH9* scores correlated (r = 0.427). With *MYH10* RNA as the predictor, RNAi showed a weak association (partial r = 0.163; 629 lines), which disappeared in 96 lines from patients without a CRISPR screen (0.002).",
+      "limitations": "Knockdown removes only part of a protein, and DEMETER2 merges three screening efforts, so this null may reflect incomplete suppression or noise, which was not resolved here. It does weaken the case for drugs that inhibit MYH9 only partly.",
+      "data": "DEMETER2 v6 combined RNAi gene scores; DepMap 24Q4 annotations, expression, and copy number; ProCan proteomics",
+      "method": "The protein model of the previous section with the negated DEMETER2 *MYH9* score as outcome. The RNA model used lineage, *MKI67* RNA, the line's median RNAi score, and *MYH9* copy number, one line per patient."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Partial knockdown of *MYH9* shows no link to MYH10 protein, even in the same lines where knockout does.",
+      "body": "In RNA interference screens, the slope of *MYH9* dependence on MYH10 protein was 0.016, and in the 241 lines screened both ways CRISPR showed the association while RNAi showed essentially none. The weak RNAi association with *MYH10* RNA disappeared in lines from patients without a CRISPR screen. Incomplete knockdown or noisy scores could explain this discrepancy, which has not been resolved. The discrepancy at least narrows the claim to near-complete loss of MYH9, and it may mean that something specific to knockout screens contributes to the signal."
+    },
+    {
+      "heading": "Low *MYH10* may mark a cell state that needs myosin IIA for other reasons, and no experiment has changed *MYH10* to test it.",
+      "body": "*MYH10* expression varies mostly through regulation rather than copy number, and why it varies was not examined. Lineage and a few epithelial and mesenchymal markers were controlled, but cells that make little myosin IIB may differ in adhesion, division, or shape in ways those markers miss. All of the evidence is correlational and comes from cultured cells. Until *MYH10* is restored in MYH10-poor lines and deleted in MYH10-rich ones, it remains possible that MYH10 is a marker of dependence rather than its cause. A marker could still serve as a test, but the paralog explanation would be weaker."
+    },
+    {
+      "heading": "Normal cells that rely on myosin IIA could limit any drug that removes most of it.",
+      "body": "*MYH9* is already a common dependency, with 42.4% of lines below the usual cutoff, and inherited *MYH9* defects cause low platelet counts, kidney disease, and hearing loss in people [19]. Blood cells and platelets depend mainly on myosin IIA, so normal tissues low in myosin IIB would face the same vulnerability as the tumor cells the marker selects. *MYH9* also acts as a tumor suppressor in some settings [20]. A degrader strong enough to reveal the dependency may therefore have a narrow margin of safety."
+    },
+    {
+      "heading": "Outside DepMap the signal is weaker, and nothing yet shows it in tumors.",
+      "body": "In organoids the correlation fell to ρ = 0.258, perhaps because organoids express little *MYH10*. Only 7 of the 72 lines in the other studies' screens lack DepMap data, and in solid-tumor lines that signal rests mainly on DepMap's own earlier screens. We do not know whether *MYH10* levels in patient tumors span the range seen in cell lines, or whether stromal cells would blur a tumor measurement. The marker could therefore prove harder to read in patients than in culture."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Restore and delete MYH10 in cell lines",
+        "plan": "In two or three MYH10-poor, MYH9-dependent cancer lines that keep 17p, re-express MYH10 and then remove MYH9 by knockout and by titrated degradation; in two or three MYH10-rich lines, knock out *MYH10* and then *MYH9*. Measure growth in competition assays over two to three weeks, with empty-vector and non-targeting controls.",
+        "outcomes": "If MYH10 rescues at least half of the growth loss, and *MYH10* deletion deepens *MYH9* dependence, that would show that MYH10 itself sets the dependency. Partial rescue would suggest MYH10 is one of several factors. Rescue below a quarter, or no change after *MYH10* deletion, would suggest that low *MYH10* merely accompanies some other cell state."
+      },
+      {
+        "title": "Degrade MYH9 in tumors in mice",
+        "plan": "Grow MYH10-poor and MYH10-rich cell lines and organoids as tumors in mice, with an inducible degron on MYH9, and measure tumor growth after degradation against untreated tumors, with re-expression of MYH10 as a control. Stain tumor tissue arrays for MYH10 protein to estimate how many patients in each cancer type have MYH10-poor tumors.",
+        "outcomes": "If MYH10-poor tumors regress but MYH10-rich ones do not, and MYH10 re-expression reverses the effect, that would support MYH9 degraders for identifiable patient groups selected by MYH10 level. Slower growth without regression would suggest combinations. No difference between the two kinds of tumor would confine the dependency to culture."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why does knockdown not show what knockout shows?",
+      "a": "One possibility is a threshold: cells may tolerate partial loss of myosin IIA whatever their *MYH10* level, and only near-complete loss exposes the need for the backup. Another is that RNAi scores are noisier for this gene. Titrating MYH9 with an inducible degron in MYH10-poor and MYH10-rich lines would map the dose at which the two diverge and show how completely a drug would need to act."
+    },
+    {
+      "q": "Could a drug that spares myosin IIB be tolerated?",
+      "a": "Inherited *MYH9* variants cause MYH9-related disease and have been linked to kidney disease and deafness [19], so normal tissues that rely on myosin IIA would set the limit. A review has argued that compensation between the isoforms may limit selective inhibition [20]. The data here suggest the same compensation could protect MYH10-rich normal cells while MYH10-poor tumor cells lack it. This hypothesis could be tested in normal cells of the tissues at risk."
+    },
+    {
+      "q": "Does the marker work in tumors rather than cell lines?",
+      "a": "The organoids are a step toward tumors, but all evidence is from cultured models. Tumor RNA and protein cohorts could show how often *MYH10* is low, in which cancers, and whether low levels reflect the tumor cells or the surrounding stroma, which a clinical assay would need to separate."
+    }
+  ],
+  "prior_art": "That low expression of one paralog can predict dependence on the other is established in cancer cell lines [3][7][8], and combinatorial screens map synthetic lethal paralog pairs [4][5][6][7]. De Kegel and Ryan's S4 Table [3] lists *MYH9*–*MYH10* among 238 pairs in which the paralog's RNA is lower in lines that depend on the gene (here, lower *MYH10* where *MYH9* is essential), flagged as possibly copy-number driven. The paper's text does not discuss the pair. In Flister et al.'s combinatorial screen [9], Table S5 calls the double knockout lethal in 9 of 20 cancer lines and Table S9 ranks the pair 36th of 36,647 paralog pairs for predicted synthetic lethality. The preprint's text does not name the pair. Cashman et al. proposed the reverse direction, that p53-deficient cells with reduced *MYH9* might not compensate for MYH10 inhibition [21]. We add that, of all genes, *MYH9* is the dependency most tied to *MYH10* RNA and protein, that the signal follows residual *MYH10* expression rather than 17p loss, and that it replicates in organoids outside DepMap. The signal also appears only with knockout, which matters for what kind of drug could use it.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos CRISPR gene effects, protein-coding expression (log2(TPM + 1)), gene-level relative copy number, inferred growth rates, screen map, common-essential and nonessential control genes, gene table, and model annotations; 1,060 screened lines, one per patient.",
+      "links": [
+        {
+          "label": "depmap.org/portal/data_page",
+          "url": "https://depmap.org/portal/data_page/"
+        }
+      ]
+    },
+    {
+      "name": "ProCan-DepMapSanger proteomics (Gonçalves et al. 2022)",
+      "detail": "Averaged protein matrix (8,498 proteins); MYH10 protein in 356 lines that keep 17p.",
+      "links": [
+        {
+          "label": "figshare 19345397",
+          "url": "https://doi.org/10.6084/m9.figshare.19345397"
+        }
+      ]
+    },
+    {
+      "name": "Cell Model Passports organoid CRISPR screens",
+      "detail": "Fold changes from genome-wide CRISPR screens of 162 cancer organoids (release 2026-07-23), with the model list (2026-10-13) and RNA-seq.",
+      "links": [
+        {
+          "label": "cellmodelpassports.sanger.ac.uk",
+          "url": "https://cellmodelpassports.sanger.ac.uk/downloads"
+        }
+      ]
+    },
+    {
+      "name": "BioGRID ORCS 2.0.19",
+      "detail": "Human knockout screens from other studies; 90 screens of 72 lines covering MYH9 after quality control.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org",
+          "url": "https://orcs.thebiogrid.org/"
+        }
+      ]
+    },
+    {
+      "name": "DEMETER2 v6 (combined RNAi)",
+      "detail": "Gene-level RNAi dependency scores combining the Achilles, DRIVE, and Marcotte screens.",
+      "links": [
+        {
+          "label": "figshare 6025238",
+          "url": "https://doi.org/10.6084/m9.figshare.6025238"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Vicente-Manzanares et al. 2009, Nature Reviews Molecular Cell Biology. “Non-muscle myosin II takes centre stage in cell adhesion and migration.”",
+      "url": "https://doi.org/10.1038/nrm2786"
+    },
+    {
+      "n": 2,
+      "text": "Jin et al. 2021, Journal of Cellular and Molecular Medicine. “Down-regulation of MYH10 driven by chromosome 17p13.1 deletion promotes hepatocellular carcinoma metastasis through activation of the EGFR pathway.”",
+      "url": "https://doi.org/10.1111/jcmm.17036"
+    },
+    {
+      "n": 3,
+      "text": "De Kegel and Ryan 2019, PLoS Genetics. “Paralog buffering contributes to the variable essentiality of genes in cancer cell lines.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1008466"
+    },
+    {
+      "n": 4,
+      "text": "Dede et al. 2020, Genome Biology. “Multiplex enCas12a screens detect functional buffering among paralogs otherwise masked in monogenic Cas9 knockout screens.”",
+      "url": "https://doi.org/10.1186/s13059-020-02173-2"
+    },
+    {
+      "n": 5,
+      "text": "Thompson et al. 2021, Nature Communications. “Combinatorial CRISPR screen identifies fitness effects of gene paralogues.”",
+      "url": "https://doi.org/10.1038/s41467-021-21478-9"
+    },
+    {
+      "n": 6,
+      "text": "Ito et al. 2021, Nature Genetics. “Paralog knockout profiling identifies DUSP4 and DUSP6 as a digenic dependence in MAPK pathway-driven cancers.”",
+      "url": "https://doi.org/10.1038/s41588-021-00967-z"
+    },
+    {
+      "n": 7,
+      "text": "Parrish et al. 2021, Cell Reports. “Discovery of synthetic lethal and tumor suppressor paralog pairs in the human genome.”",
+      "url": "https://doi.org/10.1016/j.celrep.2021.109597"
+    },
+    {
+      "n": 8,
+      "text": "De Kegel et al. 2021, Cell Systems. “Comprehensive prediction of robust synthetic lethality between paralog pairs in cancer cell lines.”",
+      "url": "https://doi.org/10.1016/j.cels.2021.08.006"
+    },
+    {
+      "n": 9,
+      "text": "Flister et al. 2025, Cell Reports. “Genetic mapping and predictive modeling of paralog synthetic lethality.” Preprint: bioRxiv 2024, doi 10.1101/2024.07.16.603642.",
+      "url": "https://doi.org/10.1016/j.celrep.2025.116512"
+    },
+    {
+      "n": 10,
+      "text": "Tsherniak et al. 2017, Cell. “Defining a cancer dependency map.”",
+      "url": "https://doi.org/10.1016/j.cell.2017.06.010"
+    },
+    {
+      "n": 11,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 12,
+      "text": "Gonçalves et al. 2022, Cancer Cell. “Pan-cancer proteomic map of 949 human cell lines.”",
+      "url": "https://doi.org/10.1016/j.ccell.2022.06.010"
+    },
+    {
+      "n": 13,
+      "text": "van der Meer et al. 2019, Nucleic Acids Research. “Cell Model Passports: a hub for clinical, genetic and functional datasets of preclinical cancer models.”",
+      "url": "https://doi.org/10.1093/nar/gky872"
+    },
+    {
+      "n": 14,
+      "text": "Oughtred et al. 2021, Protein Science. “The BioGRID database: a comprehensive biomedical resource of curated protein, genetic, and chemical interactions.”",
+      "url": "https://doi.org/10.1002/pro.3978"
+    },
+    {
+      "n": 15,
+      "text": "McFarland et al. 2018, Nature Communications. “Improved estimation of cancer dependencies from large-scale RNAi screens using model-based normalization and data integration.”",
+      "url": "https://doi.org/10.1038/s41467-018-06916-5"
+    },
+    {
+      "n": 16,
+      "text": "Kenchappa et al. 2025, Cell. “MT-125 inhibits non-muscle myosin IIA and IIB and prolongs survival in glioblastoma.”",
+      "url": "https://doi.org/10.1016/j.cell.2025.05.019"
+    },
+    {
+      "n": 17,
+      "text": "Hoffman et al. 2014, Proceedings of the National Academy of Sciences. “Functional epigenetics approach identifies BRM/SMARCA2 as a critical synthetic lethal target in BRG1-deficient cancers.”",
+      "url": "https://doi.org/10.1073/pnas.1316793111"
+    },
+    {
+      "n": 18,
+      "text": "Venkataramanan et al. 2021, RNA. “DDX3X and DDX3Y are redundant in protein synthesis.”",
+      "url": "https://doi.org/10.1261/rna.078926.121"
+    },
+    {
+      "n": 19,
+      "text": "Pecci et al. 2018, Gene. “MYH9: Structure, functions and role of non-muscle myosin IIA in human disease.”",
+      "url": "https://doi.org/10.1016/j.gene.2018.04.048"
+    },
+    {
+      "n": 20,
+      "text": "Ji et al. 2026, Frontiers in Oncology. “Dual roles of MYH9/NMHC IIA in cancer: molecular mechanisms, immune regulation, and therapeutic targeting potential.”",
+      "url": "https://doi.org/10.3389/fonc.2026.2014746"
+    },
+    {
+      "n": 21,
+      "text": "Cashman et al. 2025, Cell Proliferation. “Genome-wide screening in haploid stem cells reveals synthetic lethality targeting MLH1 and TP53 deficient tumours.”",
+      "url": "https://doi.org/10.1111/cpr.13788"
+    }
+  ],
+  "sketch": "sketches/myh10-myh9.svg"
+}

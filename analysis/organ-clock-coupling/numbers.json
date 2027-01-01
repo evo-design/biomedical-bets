@@ -1,0 +1,107 @@
+{
+ "n_samples_freeze": 17382,
+ "n_tissues": 44,
+ "n_donors": 948,
+ "n_organs": 25,
+ "n_pairs": 632,
+ "donors_per_tissue_min": 152,
+ "donors_per_tissue_max": 803,
+ "donors_per_pair_min": 80,
+ "donors_per_pair_median": 167,
+ "donors_per_pair_max": 645,
+ "T": {
+  "mean_r": 0.115,
+  "median_r": 0.12,
+  "pct_pos": 88.4,
+  "mean_floor": 0.013,
+  "mean_excess": 0.102,
+  "median_clock_r": 0.38,
+  "pct_above_floor": 86.4,
+  "clock_r_min": 0.04,
+  "clock_r_max": 0.69,
+  "mean_over_floor": 8.7,
+  "wilcoxon_p_vs_floor": 4e-80
+ },
+ "TC": {
+  "mean_r": 0.105,
+  "median_r": 0.116,
+  "pct_pos": 86.2,
+  "mean_floor": 0.009,
+  "mean_excess": 0.096,
+  "median_clock_r": 0.33,
+  "pct_above_floor": 84.8
+ },
+ "Rand250": {
+  "mean_r": 0.052,
+  "median_r": 0.056,
+  "pct_pos": 75.2,
+  "mean_floor": 0.004,
+  "mean_excess": 0.048,
+  "median_clock_r": 0.23,
+  "pct_above_floor": 73.3
+ },
+ "Par250": {
+  "mean_r": 0.066,
+  "median_r": 0.07,
+  "pct_pos": 79.4,
+  "mean_floor": 0.008,
+  "mean_excess": 0.058,
+  "median_clock_r": 0.32,
+  "pct_above_floor": 76.4
+ },
+ "TC_retained_pct": 91,
+ "corr_T_TC_pairs": 0.65,
+ "Par250_vs_Rand250_paired_t_p": 0.0002,
+ "Par250_vs_Rand250_wilcoxon_p": 0.0004,
+ "Par250_vs_Rand250_excess": {
+  "mean_excess_Par250": 0.058,
+  "mean_excess_Rand250": 0.048,
+  "paired_t_p": 0.007,
+  "wilcoxon_p": 0.01
+ },
+ "Rand250_over_T_pct": 45,
+ "fast": {
+  "n_pairs": 426,
+  "T_mean_r": 0.122,
+  "TC_mean_r": 0.105,
+  "T_all_same_pairs": 0.117
+ },
+ "slow": {
+  "n_pairs": 197,
+  "T_mean_r": 0.124,
+  "TC_mean_r": 0.112,
+  "T_all_same_pairs": 0.131
+ },
+ "vent": {
+  "n_pairs": 417,
+  "T_mean_r": 0.123,
+  "TC_mean_r": 0.121,
+  "T_all_same_pairs": 0.124
+ },
+ "diffbatch": {
+  "n_pairs": 632,
+  "T_mean_r": 0.114,
+  "TC_mean_r": 0.105,
+  "T_all_same_pairs": 0.115,
+  "pct_shared_donors": 74
+ },
+ "brain": {
+  "n_tissues": 12,
+  "n_pairs": 194,
+  "T_mean_r": 0.091,
+  "T_mean_r_other_pairs": 0.125,
+  "n_pairs_vent": 0
+ },
+ "organ_pair_mean": {
+  "n_organ_pairs": 254,
+  "T_mean_r": 0.124,
+  "TC_mean_r": 0.117
+ },
+ "top_pair_T": {
+  "tissue1": "Spleen",
+  "tissue2": "Whole Blood",
+  "n": 202,
+  "r_T": 0.5,
+  "r_TC": 0.35
+ }
+}

@@ -1,0 +1,247 @@
+{
+  "slug": "dpep1-mouse-lung",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Respiratory",
+  "modality": "Drug targets",
+  "topics": [
+    "Species differences",
+    "Fibroblasts",
+    "Neutrophil adhesion"
+  ],
+  "title": "Human lung may carry far less DPEP1 than mouse lung, where fibroblasts make it, weakening mouse data for LSALT",
+  "short": "DPEP1 sparse in human lung",
+  "card": "Most mouse lung fibroblasts express the neutrophil adhesion enzyme DPEP1, but human ones almost never do. Mouse lung data behind LSALT, a DPEP1-blocking peptide tested against lung injury, may overstate its promise.",
+  "significance": "Human lungs may hold little of the enzyme DPEP1, which is abundant in mouse lungs, so mouse lung experiments may be a poor guide to blocking it in patients. DPEP1 became a drug target when mouse studies showed neutrophils use it to stick to lung vessels, and a peptide blocking it was tested in patients at risk of lung injury. In public data, most mouse lung fibroblasts carry the gene while human ones rarely do, in healthy and scarred lungs alike, with similar gaps in prostate fibroblasts and whole heart. This matters beyond one drug because a target can be plentiful in the mouse organ where it was studied yet scarce in the human one, which mouse efficacy studies cannot reveal. Kidney, where the species match, is the better-founded setting.",
+  "summary": "We propose that adult human lung carries far less DPEP1 than mouse lung, where most fibroblasts express it, so mouse lung studies that support blocking DPEP1 with the LSALT peptide may overstate its relevance to patients. DPEP1 (dipeptidase 1) is a membrane enzyme that, in mice, also serves as an adhesion receptor for neutrophils in the lung and liver [1]. That work led to LSALT peptide, which binds DPEP1 and was tested in a phase 2 trial to prevent lung and kidney injury in patients hospitalized with COVID-19. The trial, with 61 patients, missed its primary endpoint (p=0.86), and its authors note that it was underpowered [2]. Enzyme measurements from 1999 already found dipeptidase activity in human lung to be extremely low compared with rat [3], but no one had compared which cells carry the gene in each species.\n\nIn a single-cell atlas of the mouse lung [4], 95.0% of adult mesenchymal cells (2,049 of 2,157) carried at least one *Dpep1* read, whereas in a human lung atlas [5] none of 2,199 fibroblasts and myofibroblasts from normal lung did (Fig. 1A). An independent study that profiled lungs of both species in one laboratory [6] gave the same split: 82.7% and 89.3% of fibroblasts in two untreated mouse lungs, compared with 0.06% to 0.34% in three normal human lungs. Scarred lungs narrowed the gap without closing it, with 41.9% to 49.5% of mouse fibroblasts positive after bleomycin and 2.6% to 10.7% in five lungs from patients with idiopathic pulmonary fibrosis (IPF) or systemic sclerosis with interstitial lung disease (SSc-ILD). Prostate fibroblasts showed the same pattern, 22.3% in mouse compared with 0.6% in human [7] (Fig. 1B).\n\nWhole-organ RNA agrees. In one laboratory's series of adult hearts [8], median *DPEP1* was 41.4 RPKM in mouse, 4.8 in rat, 0.63 in rhesus macaque, and 0.28 in human (Fig. 1C). In human GTEx tissues [9] and mouse organs from Tabula Muris Senis [10], median lung *DPEP1* was 1.04 TPM in human and 179.3 counts per million in mouse, and heart 0.021 and 83.5. Kidney, the classic site of this enzyme (also called renal dipeptidase), matched at 145.6 and 147.5 (Fig. 1D). The kidney match argues that the lung and heart gaps are not a general difference between the two resources. If human lung has little DPEP1 to block, the kidney, where the sponsor now tests LSALT in injury after cardiac surgery [11], is the better-founded setting. The most direct test would be a matched protein comparison of human and mouse lung.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: the share of lung fibroblasts with DPEP1 reads in healthy and fibrotic mouse and human lungs from two datasets, the share of prostate fibroblasts, lung endothelial cells, and lung plasma cells with DPEP1 reads, DPEP1 RNA in adult hearts of mouse, rat, macaque, and human, and median DPEP1 RNA in lung, heart, and kidney of human and mouse.",
+      "caption": "Mouse lung and heart carry far more *DPEP1* RNA than the human organs, while kidney matches. (A) Lung fibroblasts with at least one *DPEP1* read: open squares, atlases pooled (mouse lung atlas, 2,049 of 2,157 adult mesenchymal cells; human lung atlas, 0 of 2,199 fibroblasts and myofibroblasts); filled circles, single lungs of Tsukui et al. (untreated and bleomycin-treated mice; human normal, IPF, and SSc-ILD lungs), with fibroblasts called per cell from *COL1A2* and *PDGFRA* reads. (B) Prostate fibroblasts (5,058 mouse cells from prostate and urethra dissections and 1,007 human cells), lung endothelial cells (mouse cells sorted away from the fibroblast reporter, 1 of 1,506; human cells from all-cell sorts of normal lungs, 9 of 2,554), and human lung plasma cells (5 of 181). (C) Adult heart RNA in one laboratory's series, one dot per sample and the median as a bar (4 mouse, 4 rat, 11 macaque, and 2 human samples). (D) Median *DPEP1* in human GTEx tissues (578 lung, 432 left ventricle, and 85 kidney cortex samples, TPM) and mouse Tabula Muris Senis organs aged 3 to 18 months (35 lung, 34 heart, and 35 kidney samples, counts per million).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Nearly all adult mouse lung fibroblasts carry *Dpep1* RNA, whereas almost no human lung fibroblasts do, in two independent pairs of datasets.",
+      "body": "In a single-cell atlas of mouse lung development [4], 95.0% of mesenchymal cells from early adult lungs (2,049 of 2,157) had at least one *Dpep1* read. In the human lung atlas of Travaglini et al. [5], 0 of 2,199 fibroblasts and myofibroblasts from normal lung did. The study of Tsukui et al. [6] profiled collagen-producing lung cells of both species in one laboratory with the same library chemistry, which removes most differences between laboratories. In that study, 82.7% and 89.3% of fibroblasts were positive in two untreated mouse lungs (2,949 cells), compared with 0.06%, 0.07%, and 0.34% in three normal human lungs (3,720 cells) (Fig. 1A).",
+      "limitations": "Detection of at least one read depends on sequencing depth and chemistry, which differ between studies. In the mouse atlas, one read also turns up in cells that should not make the gene, such as 15.7% of early adult capillary endothelial cells and 28.6% of type II pneumocytes. Part of the mouse signal may therefore be ambient RNA, although the 95.0% of mesenchymal cells is well above that background. The within-study comparison of Tsukui et al. reduces this problem but includes only two mice and three human donors. Its mouse cells were sorted with a collagen reporter, while its human cells were sorted by removing immune, endothelial, epithelial, and red blood cells. The mouse atlas labels these cells mesenchymal rather than fibroblasts.",
+      "data": "CELLxGENE Discover datasets 047d57f2 (mouse lung atlas) and 8c42cfd0 (human lung atlas, 10x); GEO GSE132771 per-sample count matrices.",
+      "method": "Raw counts were read from each dataset; a cell counts as positive with at least one *DPEP1* (*Dpep1*) count. Atlas cell classes are the authors' labels (primary cells only). In GSE132771, cells with at least 500 counts were called fibroblasts when they had *COL1A2* and *PDGFRA* reads and no *PTPRC*, *PECAM1*, or *EPCAM* read, with no clustering. Fibroblast fractions use the lineage-depleted sorts of human lungs and the collagen reporter-positive sorts of mice."
+    },
+    {
+      "heading": "The gap narrows but persists in scarred lungs, with 2.6% to 10.7% of human fibroblasts positive compared with 41.9% to 49.5% in bleomycin-treated mice.",
+      "body": "LSALT was meant to act in lung injury, so the healthy-lung contrast could in principle vanish once disease induces the gene. In the same study [6], fibroblasts from two bleomycin-treated mouse lungs were 49.5% and 41.9% positive, lower than untreated mice. Fibroblasts from three IPF lungs were 10.7%, 2.7%, and 2.8% positive, and those from two SSc-ILD lungs 2.6% and 5.7%. Human fibrotic fibroblasts thus carry more *DPEP1* than normal ones, but still several times less than fibrotic mouse fibroblasts. In the mouse model the share of positive fibroblasts falls rather than rises (Fig. 1A), although whole-lung DPEP1 RNA and protein rose after bleomycin in another study [18].",
+      "limitations": "Bleomycin fibrosis and acute lung injury in COVID-19 or sepsis differ, and acutely inflamed human lung was not examined. One IPF donor (10.7%) stands apart from the others, so donor variation is wide.",
+      "data": "GEO GSE132771: two bleomycin-treated mouse lungs, three IPF and two SSc-ILD human lungs (lineage-depleted sorts).",
+      "method": "Same per-cell fibroblast rule and detection threshold as above, applied to each sample separately."
+    },
+    {
+      "heading": "Mouse heart and prostate show the same pattern, with adult mouse hearts carrying about 149 times the *DPEP1* RNA of human hearts.",
+      "body": "In the organ series of Cardoso-Moreira et al. [8], in which one laboratory processed all species alike, median adult heart *DPEP1* was 41.4 RPKM in mouse (4 samples), 4.8 in rat (4), 0.63 in rhesus macaque (11), and 0.28 in human (2). Macaque is thus close to human, and the high level is a feature of the two rodents, strongest in mouse (Fig. 1C). In a single-cell study that profiled both species' prostates [7], 22.3% of mouse fibroblasts from prostate and urethra (5,058 cells) carried *Dpep1* reads, compared with 0.6% of human fibroblasts from normal prostate (1,007 cells), a 37-fold difference (Fig. 1B).",
+      "limitations": "Only two adult human hearts are in the series. The GTEx left ventricle samples below support the low human value. Heart fibroblasts were not compared at single-cell level here. The pooled prostate values hide wide spread: mouse samples ranged from 1.8% to 44.5% positive, and 88.4% of the human cells come from one of three donors, with the highest donor value 4.3% (23 cells). Mouse fibroblasts from prostate dissections alone were 30.3% positive.",
+      "data": "ArrayExpress E-MTAB-6798, E-MTAB-6811, E-MTAB-6813, and E-MTAB-6814 (RPKM tables); CELLxGENE Discover datasets 2a262b59 and 574e9f9e (prostate).",
+      "method": "Medians over adult heart samples (mouse P63, rat P112, macaque 3 to 22 years, human young adult and older middle age); rat and macaque genes are the one-to-one Ensembl orthologs of human *DPEP1*. Prostate fibroblasts are the authors' labels, three subtypes in mouse (prostate, urethral, and ductal fibroblasts) and two in human."
+    },
+    {
+      "heading": "Whole-organ RNA shows a 172-fold lung gap and a large heart gap between mouse and human, while kidney matches between the two species.",
+      "body": "Median lung *DPEP1* was 1.04 TPM across 578 GTEx samples [9] and 179.3 counts per million across 35 Tabula Muris Senis lungs [10]. Heart was 0.021 TPM (432 left ventricles), compared with 83.5 (34 mouse hearts). Kidney cortex, the classic site of this enzyme, matched at 145.6 TPM (85 samples) and 147.5 (35 mouse kidneys), a ratio of 1.01 (Fig. 1D). The kidney result works as a built-in control, suggesting that the two resources and units are comparable for this gene and that the lung and heart gaps are organ-specific.",
+      "limitations": "TPM and counts per million are different units from different library methods, so only large ratios are meaningful. The kidney comparison calibrates them for this gene but not exactly. GTEx tissue comes from postmortem donors.",
+      "data": "GTEx v8 gene TPM and sample attributes; Tabula Muris Senis bulk RNA-seq (GEO GSE132040), mice aged 3 to 18 months.",
+      "method": "Medians over all samples of each tissue. Mouse counts per million use each sample's total gene counts, excluding spike-ins and summary rows."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Mouse lung endothelium, where the adhesion function was described, itself carries almost no *Dpep1* RNA, so the RNA gap may not measure what LSALT blocks.",
+      "body": "The mouse work places DPEP1 on lung vessels, where phage homing had also found it [1][12]. Yet in Tsukui et al. [6], only 1 of 1,506 mouse lung endothelial cells sorted away from the fibroblast reporter carried a *Dpep1* read, compared with 9 of 2,554 human endothelial cells, so endothelial RNA is low in both species. Reporter-positive sorts were not used for endothelium, as fibroblast ambient RNA and doublets can contaminate them. The protein on mouse lung vessels may come from neighboring fibroblasts or be needed only in small amounts. The case for a species difference rests on total lung DPEP1 rather than on the cell type named in the mouse work. Whether less human DPEP1 weakens LSALT is untested."
+    },
+    {
+      "heading": "The sponsor states that human lung shows DPEP1 expression similar to mouse, and protein was not compared directly here.",
+      "body": "The trial protocol says that “similar expression patterns have been confirmed in human lung, liver, and kidney” and that an enzyme assay found high dipeptidase activity in human and mouse lung, without showing the data [13]. The Human Protein Atlas did not detect DPEP1 by immunostaining in human lung with two antibodies, while kidney stained strongly [14]. That agrees with the RNA, but neither source compares the two species side by side. A 2023 study states that immunostaining validated DPEP1 in human as well as mouse arteries [15], although the DPEP1 staining in its figures is of mouse arteries. It therefore remains open whether human vessels carry the protein where RNA is scarce."
+    },
+    {
+      "heading": "Some human fibroblasts and lung cells do express DPEP1, so the difference is organ-specific rather than a universal human loss.",
+      "body": "Human skin dermal sheath fibroblasts express *DPEP1* [16][17], and in the human lung atlas 5 of 181 lung plasma cells (2.8%) carried reads, a higher share than any fibroblast class. A 2026 study reports DPEP1 raised in IPF lung, with endothelium named as the main source [18]. The fibrotic human libraries of Tsukui et al. analyzed here are lineage-depleted sorts, which remove endothelial cells, and their all-cell sorts of the same lungs were not analyzed. Our analysis therefore tests that claim poorly. The claim therefore concerns fibroblasts of lung and prostate, as well as whole-organ lung and heart DPEP1, rather than every human cell."
+    },
+    {
+      "heading": "The phase 2 miss has simpler explanations than a species difference and does not support the hypothesis.",
+      "body": "In the COVID-19 trial, 93.3% of 30 patients given LSALT and 90.3% of 31 given placebo were free of respiratory failure and dialysis at day 28 (p=0.86), and the authors describe the study as underpowered [2]. Only two and three patients, respectively, developed respiratory failure, so the result says nothing about whether DPEP1 is a valid target in human lung. A positive lung trial would weigh against this hypothesis, but the existing trial neither supports nor refutes it."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Matched protein and enzyme measurements",
+        "plan": "Stain matched human and mouse lung, heart, and kidney sections with a DPEP1 antibody validated on knockout mouse tissue, alongside RNA in situ hybridization for *DPEP1*, and measure cilastatin-sensitive dipeptidase activity in fresh lung homogenates of both species, with kidney as the reference organ.",
+        "outcomes": "Human lung protein and activity at a small fraction of mouse, with kidney matched, would confirm the hypothesis at the protein level. Similar protein despite low RNA would point to a stable protein or an RNA-poor source, and comparable activity would argue against the hypothesis."
+      },
+      {
+        "title": "Look in acutely inflamed human lung",
+        "plan": "Measure DPEP1 RNA and protein in lung tissue from patients who died with acute respiratory distress syndrome or sepsis, and in human lung microvascular endothelial cells stimulated with bacterial endotoxin or TNF, with mouse lungs after the same stimulus as comparison.",
+        "outcomes": "No induction in human inflamed lung would extend the hypothesis to the setting LSALT targets. Strong induction on human lung vessels would mean the healthy-lung contrast does not apply in disease, and partial induction would narrow the claim to baseline lung."
+      },
+      {
+        "title": "Test LSALT on human lung tissue",
+        "plan": "Measure neutrophil adhesion and its inhibition by LSALT peptide on human precision-cut lung slices or perfused donor lungs under inflammatory stimulation, compared with mouse lung slices treated the same way.",
+        "outcomes": "Clear LSALT-sensitive adhesion in mouse but little in human tissue would support the translational concern. Comparable inhibition in both would show that small amounts of DPEP1 suffice, and intermediate effects would guide dose and patient selection."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Is the high level a mouse feature or shared by all rodents?",
+      "a": "In the same heart series, rat had 4.8 RPKM, well below mouse at 41.4 but still far above macaque and human [8]. The gain is therefore strongest in mouse and present to a lesser degree in rat. Rabbit and other species were not examined here. Enzyme work had found rat and human tissue profiles similar apart from lung [3], which fits a rodent-specific lung feature."
+    },
+    {
+      "q": "What would this mean for kidney uses of DPEP1 blockade?",
+      "a": "Kidney is the one organ examined where mouse and human *DPEP1* match, so mouse kidney injury models are a closer stand-in for patients than mouse lung models. The sponsor's later trial in kidney injury after cardiac surgery [11] therefore rests on firmer cross-species ground, although that does not show that DPEP1 blockade works."
+    }
+  ],
+  "prior_art": "Kera et al. measured membrane dipeptidase activity in rat and human tissues in 1999 and found the human profile similar to rat except for extremely low activity in lung [3]. That work anticipated the tissue-level difference without identifying cells. Single-cell studies list *Dpep1* among mouse fibroblast markers in several organs, including heart [15][19], and in human skin *DPEP1* was found in dermal sheath fibroblasts but in under 1% of other fibroblasts [16]. We add the cell-resolved species contrast in lung fibroblasts in health and fibrosis, the same gap in prostate fibroblasts and whole hearts, the matching kidney, and the consequence for the lung rationale of LSALT peptide.",
+  "data": [
+    {
+      "name": "CELLxGENE Discover",
+      "detail": "Mouse lung development atlas (047d57f2), human lung atlas of Travaglini et al. (8c42cfd0), and mouse and human prostate (2a262b59, 574e9f9e), raw counts as served by the Census release of December 15, 2023.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE132771 (Tsukui et al. 2020)",
+      "detail": "Per-sample count matrices of 17 lung samples: two untreated and two bleomycin-treated mice (fibroblast reporter positive), two mouse sorts away from the reporter, and human normal, IPF, and SSc-ILD lungs.",
+      "links": [
+        {
+          "label": "GSE132771",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132771"
+        }
+      ]
+    },
+    {
+      "name": "Cardoso-Moreira et al. 2019 organ series",
+      "detail": "RPKM tables of mouse, rat, rhesus macaque, and human organ development (ArrayExpress E-MTAB-6798, E-MTAB-6811, E-MTAB-6813, and E-MTAB-6814).",
+      "links": [
+        {
+          "label": "ebi.ac.uk/biostudies",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6814"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 and Tabula Muris Senis bulk",
+      "detail": "GTEx gene TPM of 578 lung, 432 left ventricle, and 85 kidney cortex samples; Tabula Muris Senis bulk counts of mouse lung, heart, and kidney aged 3 to 18 months (GEO GSE132040).",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/"
+        },
+        {
+          "label": "GSE132040",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Choudhury et al. 2019, Cell. “Dipeptidase-1 is an adhesion receptor for neutrophil recruitment in lungs and liver.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.07.017"
+    },
+    {
+      "n": 2,
+      "text": "Somayaji et al. 2024, BMJ Open. “Multicentre, randomised, double-blind, placebo-controlled, proof of concept study of LSALT peptide as prevention of acute respiratory distress syndrome and acute kidney injury in patients infected with SARS-CoV-2 (COVID-19).”",
+      "url": "https://doi.org/10.1136/bmjopen-2023-076142"
+    },
+    {
+      "n": 3,
+      "text": "Kera et al. 1999, Comparative Biochemistry and Physiology B. “Rat and human membrane dipeptidase: tissue distribution and developmental changes.”",
+      "url": "https://doi.org/10.1016/s0305-0491(99)00039-5"
+    },
+    {
+      "n": 4,
+      "text": "Zepp et al. 2021, Science. “Genomic, epigenomic, and biophysical cues controlling the emergence of the lung alveolus.”",
+      "url": "https://doi.org/10.1126/science.abc3172"
+    },
+    {
+      "n": 5,
+      "text": "Travaglini et al. 2020, Nature. “A molecular cell atlas of the human lung from single-cell RNA sequencing.”",
+      "url": "https://doi.org/10.1038/s41586-020-2922-4"
+    },
+    {
+      "n": 6,
+      "text": "Tsukui et al. 2020, Nature Communications. “Collagen-producing lung cell atlas identifies multiple subsets with distinct localization and relevance to fibrosis.”",
+      "url": "https://doi.org/10.1038/s41467-020-15647-5"
+    },
+    {
+      "n": 7,
+      "text": "Joseph et al. 2021, Journal of Pathology. “Single-cell analysis of mouse and human prostate reveals novel fibroblasts with specialized distribution and microenvironment interactions.”",
+      "url": "https://doi.org/10.1002/path.5751"
+    },
+    {
+      "n": 8,
+      "text": "Cardoso-Moreira et al. 2019, Nature. “Gene expression across mammalian organ development.”",
+      "url": "https://doi.org/10.1038/s41586-019-1338-5"
+    },
+    {
+      "n": 9,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 10,
+      "text": "Schaum et al. 2020, Nature. “Ageing hallmarks exhibit organ-specific temporal signatures.”",
+      "url": "https://doi.org/10.1038/s41586-020-2499-y"
+    },
+    {
+      "n": 11,
+      "text": "ClinicalTrials.gov record NCT05879432, LSALT peptide in acute kidney injury after cardiac surgery.",
+      "url": "https://clinicaltrials.gov/study/NCT05879432"
+    },
+    {
+      "n": 12,
+      "text": "Rajotte and Ruoslahti 1999, Journal of Biological Chemistry. “Membrane dipeptidase is the receptor for a lung-targeting peptide identified by in vivo phage display.”",
+      "url": "https://doi.org/10.1074/jbc.274.17.11593"
+    },
+    {
+      "n": 13,
+      "text": "ClinicalTrials.gov record NCT04402957, LSALT peptide in COVID-19; study protocol document.",
+      "url": "https://clinicaltrials.gov/study/NCT04402957"
+    },
+    {
+      "n": 14,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.” DPEP1 tissue page of the Human Protein Atlas.",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 15,
+      "text": "van Kuijk et al. 2023, Cardiovascular Research. “Human and murine fibroblast single-cell transcriptomics reveals fibroblast clusters are differentially affected by ageing and serum cholesterol.”",
+      "url": "https://doi.org/10.1093/cvr/cvad016"
+    },
+    {
+      "n": 16,
+      "text": "Ahlers et al. 2022, Frontiers in Genetics. “Single-cell RNA profiling of human skin reveals age-related loss of dermal sheath cells and their contribution to a juvenile phenotype.”",
+      "url": "https://doi.org/10.3389/fgene.2021.797747"
+    },
+    {
+      "n": 17,
+      "text": "Steele et al. 2025, Nature Immunology. “A single-cell and spatial genomics atlas of human skin fibroblasts reveals shared disease-related fibroblast subtypes across tissues.”",
+      "url": "https://doi.org/10.1038/s41590-025-02267-8"
+    },
+    {
+      "n": 18,
+      "text": "Zhou et al. 2026, Journal of Thoracic Disease. “DPEP1 promotes pulmonary fibrosis by regulating arachidonic acid metabolism.”",
+      "url": "https://doi.org/10.21037/jtd-2026-1666"
+    },
+    {
+      "n": 19,
+      "text": "Lanzer et al. 2024, Basic Research in Cardiology. “Single-cell transcriptomics reveal distinctive patterns of fibroblast activation in heart failure with preserved ejection fraction.”",
+      "url": "https://doi.org/10.1007/s00395-024-01074-w"
+    }
+  ],
+  "sketch": "sketches/dpep1-mouse-lung.svg"
+}

@@ -1,0 +1,173 @@
+{
+ "slug": "mhc-cancer-outliers",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Oncology",
+ "modality": "Data quality",
+ "topics": [
+  "Comparative oncology",
+  "MHC class I",
+  "Influential data"
+ ],
+ "title": "MHC class I gene number may lose its significant link to cancer mortality in mammals with two rodents restored",
+ "short": "MHC genes and cancer",
+ "card": "A reported link between more MHC class I genes and lower cancer mortality in mammals may rest on excluding two rodents. Restoring them nearly halves the slope and removes its statistical significance.",
+ "significance": "Evidence that mammals with more of one family of immune genes die less often of cancer may rest on setting aside two rodents. A 2025 study of zoo animals linked more MHC class I genes, which let cells show protein fragments to killer immune cells, to lower cancer mortality after excluding the naked mole-rat and the Patagonian mara, both with few such genes and very little cancer. Restoring them nearly halves the association and removes its statistical significance, and no other species has this effect. This matters because comparing species is a main way to learn which defenses against cancer have evolved. The result rests on two animals, one with an unconfirmed gene count, so better genomes and necropsies for them would be the most direct test.",
+ "summary": "We propose that the published association between the number of MHC class I genes and cancer mortality across mammals may not be statistically significant once the two species set aside by its authors, the naked mole-rat and the Patagonian mara, are included. MHC class I molecules present peptides from inside a cell to cytotoxic T cells, so a larger gene family could plausibly help the immune system find tumors. Vincze and colleagues reported that species with more genes have lower cancer mortality (slope −0.51 on the logit scale per unit of log gene number, P = 0.0004, 106 species) [1]. They counted MHC class I genes in mammal genomes annotated with the TOGA pipeline (Tool to infer Orthologs from Genome Alignments) [2] for 127 species with cancer mortality estimated from zoo records [3]. They described the naked mole-rat and the mara as outliers whose inclusion altered model fits considerably, and reported no estimate that included them.\n\nWe refit the authors' model on their public data and phylogeny and reproduced the published fit. The model is a regression that allows for shared ancestry among species (phylogenetic generalized least squares with Pagel's lambda [4]) and gives more weight to species with more animals of known cause of death. With both rodents included, the slope fell to −0.27 (P = 0.09, 108 species). For the incidence of cancer mortality, an age-corrected measure, the slope fell from −0.47 (P = 0.007) to −0.08 (P = 0.69) (Fig. 1A, D). Adding body mass and adult life expectancy left P = 0.11. Both species are needed for the loss of significance. When each of the 108 species was left out in turn, only dropping the mara (P = 0.005) or the naked mole-rat (P = 0.03) brought P below 0.05. The other 106 drops gave P from 0.052 to 0.16 (Fig. 1B). A genome-wide proxy for assembly duplication, a common worry for gene counts, does not explain the association. Assemblies that place more genes on two or more loci report more MHC class I genes (Spearman ρ = 0.40, 126 species), yet adding that share as a covariate left the published slope at −0.50 (P = 0.0005) (Fig. 1C, D). The share can also count real paralogs, so it is an imperfect proxy.\n\nThe association weakens without disappearing. The slope stays negative, and adding the naked mole-rat alone keeps P = 0.005. Its low count is confirmed both by an earlier study of its genome, which found three MHC class I genes, one of them a pseudogene [5], and by the RefSeq annotation of a 2025 long-read assembly, with two protein-coding class I genes. Most of the change comes from the mara, which has the lowest cancer mortality of the 108 species (0.45%, against a median of 6.1%) and a fragmented assembly (contig N50 of 28 kb) with 19% of genes on two or more loci. Setting aside the six species in the fit whose assemblies exceed a 15% duplication share, the mara among them, gives P = 0.005 with the naked mole-rat included. A fit without phylogenetic correlation keeps P = 0.0016 with both rodents. A long-read mara genome and more necropsies of both species would be the most direct test of whether the size of this gene family tracks cancer mortality across mammals.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Four-panel figure: logit cancer mortality against MHC class I gene number with fitted lines without and with the naked mole-rat and the mara; P values for the MHC slope after leaving out each species, below 0.05 only when one of the two rodents is left out of the 108-species fit; the duplicated-gene share of all 126 assemblies against MHC class I gene number, with the mara above a 15% filter; and slope estimates with intervals and P values across models without and with the two rodents.",
+   "caption": "Restoring two rodents removes the significance of the published association between MHC class I gene number and cancer mortality, and no other species has this effect. (A) Logit cancer mortality against MHC class I gene number for 108 mammals, with generalized least squares fits without the two rodents (solid, 106 species, slope −0.51) and with them (dashed, 108 species, slope −0.27); the naked mole-rat is violet and the Patagonian mara magenta. (B) P value for the MHC slope after leaving out each species in turn, from the 108-species fit (gray, with violet and magenta marking the fits without the naked mole-rat and without the mara) and from the published 106-species fit (light blue); dashed line, P = 0.05. (C) Share of genes with two or more orthologous loci in each of 126 TOGA assemblies, against MHC class I gene number; open circles, the 19 species with zero or missing cancer mortality, which are outside the fits; dashed line, the 15% filter, which 7 assemblies exceed, 6 of them in the fits. (D) MHC slope with approximate 95% intervals (±1.96 standard errors) and P values, without (dark gray) and with (magenta) both rodents, for the published model, a maximum likelihood fit, phylogenetic signal (Pagel's lambda) fixed at 0 or 1, added covariates, the duplication filter, and incidence of cancer mortality as the outcome; fits use 106 and 108 species except with the duplication covariate (105 and 107), the duplication filter (101 and 102), and incidence of cancer mortality (100 and 102). The bottom two rows add one rodent at a time (107 species).",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "With the naked mole-rat and the mara restored, the slope of cancer mortality on MHC class I gene number nearly halves and loses significance.",
+   "body": "The authors' model, fitted to the 106 species they used, reproduced the published estimate: slope −0.511 (standard error 0.139), P = 0.00038, Pagel's lambda 0.55 [1]. Fitting the same model to all 108 species gave −0.266 (standard error 0.155), P = 0.090, lambda 0.59, a slope 48% smaller. By maximum likelihood the values were −0.271 and P = 0.079. In the paper's covariate model, which adds log body mass and log adult life expectancy, the slope went from −0.503 (P = 0.0005) to −0.257 (P = 0.11) when the two species were restored (Fig. 1A, D).",
+   "limitations": "The slope stays negative, and its 95% interval with both species runs from −0.57 to 0.04, so the data remain compatible with a weaker association. The authors set the two species aside openly and gave biological reasons.",
+   "data": "Vincze et al. 2025 source data and phylogeny (authors' repository, commit 2c8a5c5)",
+   "method": "Outcome, the logit of cancer mortality (cancer deaths among animals with a known cause of death); predictor, the log of MHC class I gene number plus 1; generalized least squares with a Pagel's lambda correlation, fitted by restricted maximum likelihood unless noted, with residual variance proportional to 1/log of the number of animals with a known cause of death, as in the published code. Species with zero cancer mortality are left out, as in the paper."
+  },
+  {
+   "heading": "For the age-corrected incidence of cancer mortality, restoring the two species shrinks the slope by 83% to near zero.",
+   "body": "The incidence of cancer mortality at 90% of adult longevity corrects for the ages at which animals die [1][3]. Without the two rodents, its slope on MHC class I gene number was −0.474 (P = 0.0068, 100 species), as published [1]. With both, it was −0.080 (P = 0.69, 102 species), 83% smaller, with a 95% interval from −0.47 to 0.31 (Fig. 1D).",
+   "limitations": "Fewer species have this measure, and the interval with both rodents is wide, so the data do not exclude a moderate association.",
+   "data": "Vincze et al. 2025 source data and phylogeny (authors' repository, commit 2c8a5c5)",
+   "method": "The model of the first item with the logit of incidence of cancer mortality as the outcome; species with zero incidence are left out."
+  },
+  {
+   "heading": "No other species changes the result, since dropping any one of the other 106 from the full set leaves P above 0.05.",
+   "body": "Of the 108 refits that each left out one species, only two brought P below 0.05, those without the mara (slope −0.413, P = 0.0049) and without the naked mole-rat (slope −0.336, P = 0.031). The other 106 refits gave P from 0.052, without the oldfield mouse (*Peromyscus polionotus*), to 0.16. In the published 106-species fit, the largest P after any single-species drop was 0.0011 (Fig. 1B).",
+   "limitations": "Leave-one-out refits show where the fit is sensitive but cannot tell which data are right. A true biological exception and a counting error would look the same here.",
+   "data": "Vincze et al. 2025 source data and phylogeny (authors' repository, commit 2c8a5c5)",
+   "method": "Each refit re-estimates Pagel's lambda by restricted maximum likelihood with one species removed, giving 108 refits of the full set and 106 of the published set."
+  },
+  {
+   "heading": "The share of genes on two or more loci in each assembly tracks MHC class I gene number but does not explain the association.",
+   "body": "Assembly errors can duplicate genes falsely, which would inflate counts in a gene family. For each of the 126 TOGA assemblies named in the source data [2], we computed the share of human genes with two or more orthologous loci (median 7.2%). This share correlated with MHC class I gene number (Spearman ρ = 0.40, P = 4.7 × 10⁻⁶), yet adding its logarithm to the published model left the slope at −0.501 (P = 0.00048, 105 species), and in the full set at −0.254 (P = 0.092, 107 species) (Fig. 1C, D).",
+   "limitations": "The share is not a pure measure of assembly errors. It can also count real paralogs, and it is higher in primates, the mammals closest to the human reference (median 13.2%, against 6.5% in the others). It does not correlate with contig N50 (Spearman ρ = 0.03), although the 7 assemblies above 15% all have contig N50 of 59 kb or less. Among the 105 other mammals it still correlated with MHC class I gene number (ρ = 0.32). A genome-wide measure also cannot detect errors confined to the MHC region, which is hard to assemble. Counts from long-read assemblies would be the most direct test.",
+   "data": "Vincze et al. 2025 source data and phylogeny (authors' repository, commit 2c8a5c5); TOGA human hg38 orthology classifications and gene-loss summaries for 126 assemblies",
+   "method": "Duplication share is the fraction of human genes, among those not called missing or partly missing by TOGA, with two or more orthologous loci in the assembly; it enters the published model as a log10 covariate. One species without an assembly in the source data drops out."
+  }
+ ],
+ "against": [
+  {
+   "heading": "Most of the change comes from the mara, whose fragmented assembly fails a duplication filter",
+   "body": "The mara has the lowest cancer mortality of the 108 species (0.45%, from 445 animals with a known cause of death, against a median of 6.1%) and three MHC class I genes. Its assembly has a contig N50 of 28 kb and places 19% of genes on two or more loci, compared with a median of 7.2%. Setting aside the six species in the fit whose assemblies exceed a 15% duplication share, the mara among them, leaves the association significant with the naked mole-rat included (slope −0.416, P = 0.0054, 102 species; Fig. 1C, D). The mara's count has not been checked in another assembly. The naked mole-rat assembly used is also fragmented (contig N50 of 48 kb), but it passes the filter, and its low count is confirmed by a long-read assembly."
+  },
+  {
+   "heading": "The naked mole-rat alone does not remove the association, and its low MHC class I gene count is confirmed",
+   "body": "Adding only the naked mole-rat to the published set gives a slope of −0.413 (P = 0.0049, 107 species). Its count is not an assembly artifact, since a comparison of its genome with those of human and mouse found three MHC class I genes, two of them protein-coding [5], and the RefSeq annotation of a 2025 long-read assembly has two protein-coding class I genes on one scaffold. The species lacks canonical natural killer cells [5] and resists cancer through mechanisms outside the immune system, such as high-molecular-mass hyaluronan [6], so its exclusion has a biological rationale."
+  },
+  {
+   "heading": "Without phylogenetic correlation in the model, the association survives with both rodents included",
+   "body": "The result depends on how much shared ancestry the model allows. With Pagel's lambda fixed at 0, the slope with both rodents is −0.473 (P = 0.0016). With lambda fixed at 1, it is −0.266 (P = 0.16), and the published set itself gives P = 0.020 (Fig. 1D). The lambda estimated from the data (0.59 with both rodents) lies between, so the loss of significance depends on the estimated value."
+  },
+  {
+   "heading": "Other evidence links MHC class I genes to cancer in mammals without relying on these two species",
+   "body": "The same paper relates selection on MHC class I sequences, measured in 28 species that do not include the naked mole-rat or the mara, to cancer mortality [1]. A scan of gene copy number against a separate table of cancer prevalence found that larger aggregate copy number of the MHC class I peptide-loading complex and of TAP complex binding genes went with lower malignancy rates [7]. A weaker gene-number slope would not affect these lines of evidence."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Recount the mara's MHC class I genes",
+    "plan": "Sequence the mara with long reads, or assemble its MHC region from existing reads, count class I genes with the same annotation approach, and refit the published model with the corrected count and both rodents included.",
+    "outcomes": "A count near three on clean single loci would make the weaker full-sample estimate the better one. A clearly higher count would move the full-sample slope back toward the published value, and an uncertain count would argue for reporting fits with and without the mara."
+   },
+   {
+    "title": "Add necropsies for both rodents",
+    "plan": "Gather further zoo and laboratory necropsy records for the mara and the naked mole-rat, and for other species with few MHC class I genes, such as the southern three-banded armadillo, which has one, and then refit with all species included.",
+    "outcomes": "If other species with few genes often die of cancer, the two rodents would stand out as exceptions worth explaining. If those species also rarely die of cancer, the association would weaken further, and higher estimates for the two rodents would reduce their influence."
+   },
+   {
+    "title": "Count MHC genes in long-read genomes",
+    "plan": "For mammals with both a TOGA annotation and a long-read assembly, compare MHC class I counts, estimate how often fragmented assemblies overcount or undercount the family, and refit the published model with counts from the better assembly.",
+    "outcomes": "Close agreement would support the counts as used. Differences tied to assembly quality would call for a corrected analysis, whose slope with all species included would be the most direct test of the association."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Why might the naked mole-rat and the mara have few MHC class I genes and little cancer?",
+   "a": "For the naked mole-rat, the authors suggest that tumor defenses outside the immune system may have relaxed selection on MHC class I genes [1]. Its cells make high-molecular-mass hyaluronan, which protects against tumors [6]. Little is known about cancer resistance in the mara, so its very low cancer mortality rests on zoo records alone and remains unexplained."
+  },
+  {
+   "q": "Should comparative cancer studies report fits with and without excluded species?",
+   "a": "Excluding a species on biological grounds can be reasonable, as for the naked mole-rat. Showing both fits lets others judge how much a conclusion depends on a few species. Here the two fits differ in significance, and leave-one-out refits show that no third species has a similar effect."
+  }
+ ],
+ "prior_art": "Vincze and colleagues identified the naked mole-rat and the mara as outliers with few MHC class I genes and low cancer mortality, wrote that including them altered model fits considerably, and proposed defenses outside the immune system for the naked mole-rat, without reporting estimates with both species included [1]. In the paper's peer review file, the authors answered a concern about assembling the MHC region by correlating MHC class I gene number with 686 non-immune gene families [1]. An earlier study counted three MHC class I genes in the naked mole-rat [5]. We add the size of the change for each outcome with both species restored, the finding that only these two species have this effect, and a test showing that a genome-wide measure of assembly duplication does not explain the association.",
+ "data": [
+  {
+   "name": "Vincze et al. 2025 source data and phylogeny",
+   "detail": "MHC class I gene family size, cancer mortality, incidence of cancer mortality, numbers of animals with a known cause of death, body mass, and adult life expectancy for 127 species, with the authors' phylogeny and analysis code; 108 species have nonzero cancer mortality and a gene count.",
+   "links": [
+    {
+     "label": "github.com/OrsolyaVincze/VinczeEtalNatComm_MHC-cancer",
+     "url": "https://github.com/OrsolyaVincze/VinczeEtalNatComm_MHC-cancer"
+    }
+   ]
+  },
+  {
+   "name": "TOGA, human hg38 reference",
+   "detail": "Orthology classifications and gene-loss summaries for the 126 assemblies named in the source data, and the overview table for contig N50.",
+   "links": [
+    {
+     "label": "genome.senckenberg.de/download/TOGA",
+     "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"
+    }
+   ]
+  },
+  {
+   "name": "NCBI RefSeq naked mole-rat annotation",
+   "detail": "Gene annotation of the 2025 long-read assembly GCF_053883595.1, searched for MHC class I genes.",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/datasets/genome/GCF_053883595.1",
+     "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053883595.1/"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Vincze et al. 2025, Nature Communications. “Immunological surveillance against cancer across mammals.”",
+   "url": "https://doi.org/10.1038/s41467-025-65286-x"
+  },
+  {
+   "n": 2,
+   "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+   "url": "https://doi.org/10.1126/science.abn3107"
+  },
+  {
+   "n": 3,
+   "text": "Vincze et al. 2022, Nature. “Cancer risk across mammals.”",
+   "url": "https://doi.org/10.1038/s41586-021-04224-5"
+  },
+  {
+   "n": 4,
+   "text": "Pagel 1999, Nature. “Inferring the historical patterns of biological evolution.”",
+   "url": "https://doi.org/10.1038/44766"
+  },
+  {
+   "n": 5,
+   "text": "Hilton et al. 2019, PLOS Biology. “Single-cell transcriptomics of the naked mole-rat reveals unexpected features of mammalian immunity.”",
+   "url": "https://doi.org/10.1371/journal.pbio.3000528"
+  },
+  {
+   "n": 6,
+   "text": "Tian et al. 2013, Nature. “High-molecular-mass hyaluronan mediates the cancer resistance of the naked mole rat.”",
+   "url": "https://doi.org/10.1038/nature12234"
+  },
+  {
+   "n": 7,
+   "text": "Matthews et al. 2025, Molecular Biology and Evolution. “Variable gene copy number in cancer-related pathways is associated with cancer prevalence across mammals.”",
+   "url": "https://doi.org/10.1093/molbev/msaf056"
+  }
+ ],
+ "sketch": "sketches/mhc-cancer-outliers.svg"
+}

@@ -1,0 +1,33 @@
+number	field	source	note
+95	summary; figures[0].caption; evidence[0].body; evidence[3].body	parameter	95% bootstrap intervals (2.5th to 97.5th percentiles)
+97	evidence[2].method	parameter	upper percentile of the bootstrap interval (97.5th; the checker reads the integer part)
+2.5	evidence[2].method	parameter	lower percentile of the bootstrap interval
+2,000	figures[0].caption; evidence[0].method; evidence[2].method; evidence[3].method	parameter	bootstrap resamples (n_boot in numbers.json)
+263	evidence[0].method; evidence[2].method	parameter	random seed (seed in numbers.json)
+28	evidence[3].method	parameter	size of the fixed immediate-early gene list in 01_scores.py (asserted there)
+14	evidence[3].method	parameter	size of the fixed secreted-factor list in 01_scores.py
+12	summary; followups[1].a	[2]	Goel et al. analysed NeoPalAna samples after 12 weeks of palbociclib
+4	summary; figures[0].caption	[3]	NeoPalAna anastrozole lead-in of 4 weeks (cycle 0), Ma et al. abstract ("four weeks" in summary, "4 weeks" in caption)
+2	summary; figures[0].caption; evidence[1].body; evidence[1].limitations	[3]	C1D15 biopsy two weeks after palbociclib start (cycle 1 day 15)
+3	summary; figures[0].caption	[3]	surgery 3 to 5 weeks after palbociclib exposure, Ma et al. abstract
+5	summary; figures[0].caption	[3]	surgery 3 to 5 weeks after palbociclib exposure, Ma et al. abstract
+10	summary; figures[0].caption	[3]	later patients received 10 to 12 more days of palbociclib (cycle 5) immediately before surgery, Ma et al. abstract
+12	summary; figures[0].caption	[3]	later patients received 10 to 12 more days of palbociclib (cycle 5), Ma et al. abstract
+2	summary; evidence[0].limitations; figures[0].caption	[5]	POETIC: two weeks of an aromatase inhibitor before surgery
+21	summary; figures[1].caption; evidence[2].body; data[3]	identifier	MCF7 condition in GSE295260 (palbociclib 21 days) [1]
+18	figures[1].caption; data[3]	identifier	MCF7 condition in GSE295260 (palbociclib plus fulvestrant 18 days) [1]
+14	figures[1].caption; data[3]	identifier	MCF7 condition in GSE295260 (doxorubicin 14 days) [1]
+3	figures[1].caption; evidence[2].limitations	identifier	3 palbociclib-treated MCF7 replicates in GSE295260 (also counted in 01_scores.py, results/mcf7.tsv)
+4	figures[1].caption; evidence[2].limitations	identifier	4 cycling MCF7 replicates in GSE295260 (also counted in 01_scores.py, results/mcf7.tsv)
+1	summary; figures[0].alt; figures[0].caption; data[2]	identifier	C1D1 and C1D15 sample names (cycle 1 day 1, day 15)
+15	summary; figures[0].caption; figures[1].caption; data[2]	identifier	C1D15 sample name
+4	modality; summary	identifier	CDK4/6 and CDK4 gene names
+6	modality; summary	identifier	CDK4/6 and CDK6 gene names
+6	evidence[0].body; evidence[3].body	identifier	IL6 gene name
+1	evidence[3].body	identifier	IL1B gene name
+2025.1	evidence[0].data; data[4]	identifier	MSigDB release v2025.1
+4	evidence[2].data	identifier	HGNC complete set monthly archive date, 4 December 2026
+105777	evidence[0].data; data[0]	identifier	GEO accession GSE105777
+76728	evidence[0].data; data[1]	identifier	GEO accession GSE76728
+93204	evidence[1].data; data[2]	identifier	GEO accession GSE93204
+295260	evidence[2].data; data[3]	identifier	GEO accession GSE295260

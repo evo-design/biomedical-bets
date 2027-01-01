@@ -1,0 +1,164 @@
+{
+ "abundance": {
+  "gene_auc_median": 0.252,
+  "genes_expressed": 18355,
+  "pct_genes_below_0.3": 59,
+  "rank": {
+   "ACTB": 29,
+   "CD55": 1193,
+   "CLIC5": 1848,
+   "CLU": 55,
+   "FN1": 3,
+   "GAPDH": 2082,
+   "HBEGF": 6933,
+   "HPRT1": 12746,
+   "PPIA": 4858,
+   "PRG4": 14,
+   "RPLP0": 4834
+  },
+  "top100_auc_median": 0.831,
+  "top100_mito": 12,
+  "top100_share_P": 0.00025,
+  "top100_share_auc": 0.88,
+  "top100_share_good_pct": 19.2,
+  "top100_share_non_pct": 7.0,
+  "top_n": 100
+ },
+ "composition": {
+  "adjusted_both": 0.677,
+  "adjusted_both_P": 0.09,
+  "adjusted_frac": 0.707,
+  "adjusted_frac_P": 0.047,
+  "adjusted_loglib": 0.737,
+  "adjusted_loglib_P": 0.023,
+  "frac_pre": 0.929,
+  "frac_pre_P": 3.6e-05,
+  "loglib_pre": 0.838,
+  "loglib_pre_P": 0.0011,
+  "match": 45,
+  "match_n": 45,
+  "nonshared_frac_max_pct": 87,
+  "nonshared_frac_median_pct": 59,
+  "nonshared_frac_min_pct": 35,
+  "rrna_share_of_nonshared_pct": 77,
+  "spearman_lining_frac": 0.442,
+  "spearman_lining_frac_good": -0.344,
+  "spearman_lining_frac_non": 0.378,
+  "spearman_lining_loglib": 0.625,
+  "spearman_lining_loglib_good": 0.377,
+  "spearman_lining_loglib_non": 0.282
+ },
+ "external": {
+  "GSE21537": {
+   "biopsies": 62,
+   "housekeeping_P": 0.077,
+   "housekeeping_auc": 0.687,
+   "housekeeping_genes": 4,
+   "housekeeping_n_good": 18,
+   "housekeeping_n_non": 14,
+   "lining_P": 0.75,
+   "lining_auc": 0.536,
+   "lining_ci_hi": 0.739,
+   "lining_ci_lo": 0.332,
+   "lining_genes": 5,
+   "lining_n_good": 18,
+   "lining_n_non": 14,
+   "week": 16
+  },
+  "GSE47726": {
+   "biopsies": 11,
+   "housekeeping_P": 0.78,
+   "housekeeping_auc": 0.417,
+   "housekeeping_genes": 5,
+   "housekeeping_n_good": 8,
+   "housekeeping_n_non": 3,
+   "lining_P": 0.085,
+   "lining_auc": 0.875,
+   "lining_ci_hi": 1.0,
+   "lining_ci_lo": 0.657,
+   "lining_genes": 4,
+   "lining_n_good": 8,
+   "lining_n_non": 3,
+   "week": 20
+  }
+ },
+ "gse198520": {
+  "biopsies_both": 90,
+  "by_drug": {
+   "Certolizumab": {
+    "auc": 0.988,
+    "n_good": 10,
+    "n_non": 8
+   },
+   "Etanercept": {
+    "auc": 0.889,
+    "n_good": 9,
+    "n_non": 6
+   }
+  },
+  "deposited_genes": 19187,
+  "genes_in_score": 5,
+  "housekeeping_pre": 0.797,
+  "housekeeping_pre_P": 0.0042,
+  "leave_one_out_max": 0.942,
+  "leave_one_out_min": 0.861,
+  "lining_minus_housekeeping_pre": 0.688,
+  "lining_post": 0.635,
+  "lining_pre": 0.902,
+  "lining_pre_P": 0.0001,
+  "lining_pre_rank_within_pre": 0.908,
+  "n_good": 19,
+  "n_non": 14,
+  "ncbi_ids": 39376,
+  "patients": 46,
+  "patients_both": 45,
+  "single_gene_pre": {
+   "ACTB": 0.925,
+   "CD55": 0.944,
+   "CLIC5": 0.673,
+   "CLU": 0.94,
+   "FN1": 0.929,
+   "GAPDH": 0.906,
+   "HBEGF": 0.733,
+   "HPRT1": 0.278,
+   "PPIA": 0.402,
+   "PRG4": 0.88,
+   "RPLP0": 0.846
+  },
+  "weeks": 12
+ },
+ "ncbi_table": {
+  "shared_genes": 18064,
+  "shared_post": 0.91,
+  "shared_pre": 0.641,
+  "whole_post": 0.65,
+  "whole_pre": 0.553
+ },
+ "panels": {
+  "expressed": {
+   "draws": 5000,
+   "ge": 295,
+   "genes": 17314,
+   "median": 0.478,
+   "pct": 5.9
+  },
+  "shared": {
+   "draws": 5000,
+   "ge": 260,
+   "genes": 18064,
+   "median": 0.462,
+   "pct": 5.2
+  }
+ },
+ "rna_integrity": {
+  "P": 0.15,
+  "auc": 0.679,
+  "median_good": 5.9,
+  "median_non": 3.05,
+  "n": 24,
+  "n_good": 14,
+  "n_non": 10,
+  "spearman_lining": 0.532,
+  "spearman_top100": 0.622
+ }
+}

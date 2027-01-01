@@ -1,0 +1,26 @@
+number	field	source	note
+71.3	prior_art	[8]	Hu et al. 2026 Results (GTEx RNA-seq): "Most caTAAs showed detectable mRNA expression in at least one normal tissue, with 71.3% (62/87) expressed in more than five normal tissues"
+87	prior_art	[8]	Hu et al. 2026: 87 clinically actionable tumor-associated antigens that reached clinical evaluation as antibody-based cancer therapies
+0.75	figures[0].caption	parameter	B-lineage share of acute lymphocytic leukemia deaths (common.py BALL_SHARE)
+1.0	figures[0].caption; evidence[1].method	parameter	assumed retention for chronic lymphocytic leukemia and B-cell acute lymphocytic leukemia (common.py SITES, lit:1.0)
+0.95	figures[0].caption; evidence[1].method	parameter	assumed retention for myeloma (common.py SITES, lit:0.95)
+0.2	figures[1].caption	parameter	purity colour-bin edge (09_fig2.py)
+0.35	figures[1].caption	parameter	purity colour-bin edge (09_fig2.py)
+0.5	figures[1].caption; evidence[2].body; evidence[2].method	parameter	purity colour-bin edge and the purity cut for purer tumors (numbers.json diagnostics.purity_cut)
+0.65	figures[1].caption	parameter	purity colour-bin edge (09_fig2.py)
+0.8	figures[1].caption	parameter	purity colour-bin edge (09_fig2.py)
+7	evidence[1].method	parameter	tumor positivity threshold, log2 EB++ (sensitivity; common.py TUMOUR_THRS)
+8	figures[0].caption; evidence[1].method; evidence[2].method	parameter	tumor positivity threshold, log2 EB++ (common.py TUMOUR_THR)
+9	evidence[1].method	parameter	tumor positivity threshold, log2 EB++ (sensitivity; common.py TUMOUR_THRS)
+17	evidence[2].body	[19]	Aggarwal et al. 2018 abstract: "The overall incidence of t-SCNC detection was 17%"; also the source of the 0.83 factor (common.py NEPC_FACTOR)
+337	evidence[3].body	[14]	Kerper et al. 2026 abstract: 90 of 337 cases (26.7%) CLDN18.2-positive (moderate or strong membranous staining in at least 75% of tumor cells)
+99	evidence[3].body	[15]	Akgüner et al. 2026 abstract: candidate proportion 40.4% (40/99) at the 75% threshold
+26.7	evidence[3].body; figures[0].caption	[14]	Kerper et al. 2026 abstract (also numbers.json census.cldn18_ihc)
+40.4	evidence[3].body; figures[0].caption	[15]	Akgüner et al. 2026 abstract (also numbers.json census.cldn18_ihc)
+25	terms.levels[0].outcomes	parameter	coverage threshold for the first proposed test (a quarter of deaths)
+1095	followups[0].a	[20]	Sayar et al. 2026 abstract: "a total of 1,095 patient samples from three mCRPC cohorts" (also equals the TCGA BRCA count in numbers.json by coincidence)
+171	followups[0].a	[20]	Sayar et al. 2026 Results: AR+/NE- tumors, n = 171
+145	followups[0].a	[20]	Sayar et al. 2026 Results: "145 of 171 (84.8%) tumors showed coexpression of KLK2 and STEAP1"
+10	followups[0].a	[20]	Sayar et al. 2026 Results: "10 of 171 (5.8%) were positive for KLK2 alone"
+18	data[2]	identifier	HGNC download date (18 December 2026)
+2018	summary; prior_art; references	identifier	year the patent was granted (US 9,932,405 B2, 3 April 2018)

@@ -1,0 +1,129 @@
+{
+  "slug": "c3orf85-hdl",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Metabolism",
+  "modality": "Gene function",
+  "topics": ["Human genetics", "HDL cholesterol", "Colocalization"],
+
+  "title": "The 3q13 HDL and apoA-I locus may act through enterocyte gene *C3orf85* or adjacent *LINC00488* rather than *MORC1*",
+  "short": "C3orf85 and HDL cholesterol",
+  "card": "A chromosome 3 locus for HDL cholesterol may act in the gut through *C3orf85* or the RNA gene *LINC00488* rather than neighboring *MORC1*. Its likely causal variants match their intestinal expression signals.",
+
+  "significance": "The common variants on chromosome 3 that raise HDL cholesterol and its main protein, apoA-I, may act in the gut lining through an unstudied gene, *C3orf85*, or the RNA gene beside it, *LINC00488*, rather than through *MORC1*, the neighboring gene that a recent study named the locus after. In public data, the same variants lower *C3orf85* and *LINC00488* activity in intestinal tissue, while *MORC1*'s expression signals barely overlap them. *C3orf85* is made mainly by enterocytes, the cells that absorb dietary fat, whereas *MORC1*, a gene of immune and germ cells, is nearly silent there. If the reassignment holds, the intestine, which supplies part of the body's HDL, gains a candidate regulator of unknown function. Gene knockouts in human intestinal organoids could test it within months.",
+
+  "summary": "We propose that the 3q13 locus for HDL cholesterol and apolipoprotein A-I (apoA-I) may act through the enterocyte gene *C3orf85*, or through the long non-coding RNA *LINC00488* 26 kb downstream of it, rather than through the neighboring gene *MORC1*. HDL particles form when apoA-I collects cholesterol and phospholipid from cells. The liver makes most of them, but in mice intestinal ABCA1 supplies about 30% of plasma HDL [1]. The 3q13 signal appears in large lipid genome-wide association studies (GWAS) [2]. The largest study of apoA-IV, an apolipoprotein of the intestine, named its lead variant at the locus, rs73216700, after the nearest gene, *MORC1*, and reported that blood lipid traits share a genetic signal with apoA-IV there [3]. The likely causal variants, however, lie inside *C3orf85*, which encodes a predicted 90-residue protein with a signal peptide and no known function [4].\n\nIn Open Targets Platform release 26.12 [5], 48 of the 49 credible sets for HDL and apoA-I traits led by a variant near *C3orf85* (23 trait definitions from 10 publications, most of them analyses of UK Biobank) rank *C3orf85* first by locus-to-gene score [6], with scores from 0.43 to 0.71 and *MORC1* second in every one. The remaining set ranks *MORC1* first (Fig. 1F). We compared each set with all 1,545 molecular trait credible sets in the region by summing, over shared variants, the product of their posterior inclusion probabilities. This colocalization posterior (CLPP) estimates the chance that both signals come from the same variant; the method's authors used 0.01 as the threshold for a shared variant [7]. Only three genes shared any credible variant with the lipid sets. The best match for *C3orf85* was an exon-level expression signal (eQTL) in transverse colon from GTEx [8] (CLPP 0.046), the best for *LINC00488* an eQTL in villus enterocytes from a single-cell study of the intestine [9] (0.033), and *MORC1* reached 0.00076, in brain (Fig. 1A, C). The platform's colocalization values [10], computed from the same fine-mapped probabilities, agree. Its H4, the posterior probability of one shared causal variant given a signal in both, is 0.97 to 0.98 for *C3orf85* and *LINC00488* in all 48 sets and 0.46 for *MORC1* in the one set where it was tested (Fig. 1D). At rs73216700, which also leads the credible set from the largest HDL study [2], the A allele raised HDL or apoA-I in all 41 sets that include it and report an effect on their level. It also lowered *C3orf85* exon and *LINC00488* expression (Fig. 1E).\n\n*C3orf85* is an enterocyte gene. In the Human Protein Atlas [11], enterocytes carry 963 normalized counts per million (nCPM) of its RNA, 7.4 times the next cell type, whereas *MORC1* is nearly absent from them (0.7 nCPM) (Fig. 1B). The apoA-IV study adds an independent, exploratory observation: the same A allele raised plasma apoA-IV, made by enterocytes [12], by 0.035 standard deviations per allele [3]. The evidence is statistical and has two weak points. The *C3orf85* match rests on one exon-level eQTL measured in colon, and *LINC00488* matches almost as well, so the effector could be either transcript or a regulatory element they share. Knocking out each gene in human small-intestinal organoids and measuring apoA-I, apoA-IV, and nascent HDL output would show whether the gut sets HDL levels through this locus.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a map of the 3q13 region with fine-mapped HDL cholesterol variants inside C3orf85 and MORC1 brain eQTL variants spread across MORC1, a zoom showing the HDL, C3orf85 colon exon eQTL, and LINC00488 enterocyte eQTL variants on the same positions; C3orf85 RNA by cell type, highest in enterocytes; maximum CLPP and colocalization H4 for C3orf85, LINC00488, and MORC1; effects of the rs73216700 A allele on lipid traits and on the two eQTLs; and locus-to-gene scores of C3orf85 and MORC1 in 48 credible sets.",
+      "caption": "The likely causal HDL variants at 3q13 lie in *C3orf85* and match intestinal expression signals of *C3orf85* and *LINC00488*, while the best *MORC1* expression signal lies mostly elsewhere. (A) Top, genes of the region and fine-mapped variants (stalk height, posterior inclusion probability, PIP) of the HDL cholesterol credible set with the highest CLPP (Graham et al., 1,320,016 people) and of the best *MORC1* eQTL credible set (CommonMind, prefrontal cortex; PIP × 4). The gray band marks the zoom below. Bottom, the same HDL set, the *C3orf85* exon eQTL credible set from GTEx transverse colon, and the *LINC00488* eQTL credible set from villus enterocytes; the blue band is the measured exon (chr3:109,148,253 to 109,148,361), and the dotted line marks rs73216700, the lead variant of the largest HDL study and of the apoA-IV study, which this HDL set does not include. (B) *C3orf85* RNA in the eight highest of 148 somatic cell types in the Human Protein Atlas, and *MORC1* RNA in enterocytes. (C) Highest CLPP between any of each gene's eQTL credible sets and any of the 48 HDL and apoA-I sets; dashed line, 0.01. (D) Open Targets COLOC H4 for each lipid set and each gene (the highest over that gene's QTL credible sets), with 48, 48, and 1 sets tested; dashed line, 0.8. (E) Effect of the rs73216700 A allele on the lipid trait of the 44 sets that report it, in each study's reported units (filled, HDL or apoA-I levels; open, phospholipid share of medium HDL), and on the *C3orf85* exon and *LINC00488* eQTLs (units of normalized expression). (F) Locus-to-gene scores of *C3orf85* and *MORC1* in each of the 48 sets.",
+      "after": 2
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "Forty-eight of 49 HDL and apoA-I credible sets at the locus rank *C3orf85* first by locus-to-gene score, with *MORC1* second in every one.",
+      "body": "Of 1,865 credible sets that overlap *C3orf85* and 500 kb on either side in Open Targets [5], 53 GWAS sets rank *C3orf85* first by the locus-to-gene model [6]. Forty-eight of them are HDL or apoA-I traits: 23 trait definitions, from HDL cholesterol and apoA-I concentration to cholesterol, phospholipid, and particle counts of HDL subclasses, reported in 10 publications. *C3orf85* scores from 0.43 to 0.71 (median 0.60) and *MORC1*, second in all 48, from 0.10 to 0.20 (median 0.16) (Fig. 1F). The largest study, a multi-ancestry meta-analysis of 1,654,960 people [2], gives *C3orf85* 0.53. Of the 49 HDL or apoA-I sets led by a variant within 50 kb of *C3orf85*, the one not among these 48 ranks *MORC1* first and does not contain rs73216700. *LINC00488* received no locus-to-gene score in any set, because the model scored only protein-coding genes in this window. The eight variants of the HDL set used in Fig. 1A span 3.7 kb inside *C3orf85*, which begins 118 bp from the start of *MORC1* and runs the other way.",
+      "limitations": "The locus-to-gene model weighs distance and other features and does not test function. Most of the 48 sets come from UK Biobank participants analyzed for related traits, so they are not 48 independent replications.",
+      "data": "Open Targets Platform 26.12: credible_set, study, l2g_prediction, target",
+      "method": "Credible sets were kept if their locus overlapped *C3orf85* ± 500 kb (GRCh38) and their top-scoring gene was *C3orf85*. Trait names were matched to HDL or apoA-I (UK Biobank \"Apolipoprotein A\" is apoA-I), excluding apoA-IV, apoB, LDL, and triglyceride traits; the 5 other sets, for plasma proteins and total lipoprotein particle concentration, were dropped."
+    },
+    {
+      "heading": "Only *C3orf85* and *LINC00488* expression signals share the lipid sets' likely causal variants.",
+      "body": "We paired each of the 48 lipid sets with each of the 1,545 molecular trait credible sets in the window (expression, splicing, and transcript-usage QTLs from bulk and single-cell studies of 22 genes) and summed the products of posterior inclusion probabilities over shared variants [7]. Only *C3orf85*, *LINC00488*, and *MORC1* shared any credible variant. *C3orf85* reached a maximum CLPP of 0.046, through an exon-level eQTL in GTEx transverse colon [8] that exceeded 0.01 with all 48 sets. *LINC00488* reached 0.033, through an eQTL in villus enterocytes from the IBDverse single-cell study distributed by the eQTL Catalogue [9], and *MORC1* 0.00076, through a prefrontal cortex eQTL that shared variants with one set (Fig. 1C). The platform's precomputed colocalization [10] has results for only these three genes in these sets. It gives H4 from 0.97 to 0.98 for *C3orf85* and 0.97 for *LINC00488* in all 48 sets, and 0.46 for *MORC1* (Fig. 1D).",
+      "limitations": "Only 1 of 10 *C3orf85* QTL credible sets in the window matches the lipid signal. The next best, from colonocytes, reaches a CLPP of 0.0035. The *C3orf85* sets from enterocyte stem and progenitor cells share no variants with the lipid signal, and neither does a GTEx liver exon eQTL of *C3orf85*. The ratio of *C3orf85* to *LINC00488* CLPP is 1.4, too small to choose between them, and an exon-level signal could reflect splicing without a change in protein.",
+      "data": "Open Targets Platform 26.12: credible_set_variant, colocalization; QTL credible sets from GTEx release 10 and the eQTL Catalogue (IBDverse, CommonMind)",
+      "method": "CLPP is the sum over variants present in both credible sets of the product of their posterior inclusion probabilities, as in eCAVIAR. H4 values are the platform's colocalization results for the same pairs. They come from its method based on the same posterior inclusion probabilities (H3 and H4 sum to 1 in every pair), so they confirm the overlap but are not an independent test. Our CLPP values agreed with the platform's own for all 102 pairs it tested."
+    },
+    {
+      "heading": "The HDL-raising allele lowers *C3orf85* exon and *LINC00488* expression.",
+      "body": "At the shared variant with the largest PIP product in each set's best *C3orf85* pair, the allele that raised the lipid trait lowered the *C3orf85* exon signal in 45 of 48 sets. The three exceptions were all the phospholipid share of medium HDL, a ratio lowered by the HDL-raising allele, so all 45 absolute HDL and apoA-I measures go the same way. For *LINC00488*, the count was 44 of 48. Of the other four, three are the phospholipid-share sets and one reports no GWAS effect at its top shared variant. The variant rs73216700 (G>A), lead of the credible set from the largest HDL study [2], lies in 46 of the 48 sets. Of the 44 that report its effect, the A allele raised the trait in all 41 that measure an HDL or apoA-I level and lowered it in the 3 phospholipid-share sets. The A allele lowered the *C3orf85* exon eQTL by 0.18 and the *LINC00488* eQTL by 0.54 units of normalized expression (Fig. 1E).",
+      "limitations": "A direction is not a mechanism. Lower *C3orf85* exon expression could mean less protein or a change in isoform, and the two eQTLs were measured in different tissues and studies.",
+      "data": "Open Targets Platform 26.12: credible_set_variant (reported effect sizes)",
+      "method": "Effects are those reported for the alternative allele of each variant. Direction was scored as the sign of the product of the GWAS and eQTL effects at the shared variant with the largest PIP product."
+    },
+    {
+      "heading": "*C3orf85* is made mainly by enterocytes, and the same allele raises apoA-IV, an enterocyte apolipoprotein.",
+      "body": "In the Human Protein Atlas single-cell data [11], *C3orf85* RNA is highest in enterocytes (963 nCPM), followed by absorptive cells of the epididymal efferent ducts (130) and colonocytes (108), with a tissue specificity index (tau) of 0.95 across 148 somatic cell types. *MORC1* is highest in innate lymphoid cells (212 nCPM) and thymocytes (130), is also expressed in early spermatids (103), and has 0.7 nCPM in enterocytes (Fig. 1B). In a GWAS of plasma apoA-IV in 59,176 people [3], the A allele of rs73216700 raised apoA-IV by 0.035 standard deviations (P = 3.96 × 10⁻¹⁰); apoA-IV is made by enterocytes and rises with fat absorption [12]. The allele that raises HDL cholesterol and apoA-I therefore also raises a protein made in the gut. This exploratory observation fits an intestinal site.",
+      "limitations": "RNA levels across cell types do not show where the protein acts. Hepatocytes, which make most plasma HDL, also carry *C3orf85* RNA at a lower level (Fig. 1B). ApoA-IV can travel on HDL, so the shared allele could act in another tissue and change both. The apoA-IV association was reported under the label *MORC1*, without a gene analysis.",
+      "data": "Human Protein Atlas 26.0 single-cell type table; Koller et al. 2026, Table 2",
+      "method": "Tau was computed on log2(nCPM + 1) over somatic cell types, excluding germ-cell types. The apoA-IV effect allele was taken as allele 1 of the published table, whose frequency (0.426) matches the A allele in European samples."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The case against *MORC1* rests on its low expression in the tissues sampled, which may not include the tissue where it acts.",
+      "body": "*C3orf85* begins 118 bp from the start of *MORC1* and runs the other way, so the likely causal variants lie close to both genes' starts. *MORC1* is expressed mainly in innate lymphoid cells, thymocytes, and germ cells, which few expression studies sample. A variant that changes *MORC1* in such cells, or in a stimulated state, would leave no trace in the data used here. The locus-to-gene scores weigh distance among other features and come mostly from UK Biobank analyses, so they add little independent weight. Such an effect in unsampled cells could undo the reassignment entirely."
+    },
+    {
+      "heading": "The *C3orf85* match rests on one exon-level signal in colon, with small colocalization probabilities throughout.",
+      "body": "Only 1 of 10 *C3orf85* QTL credible sets in the window matches the lipid signal, and it is an exon-level eQTL in transverse colon with a CLPP of 0.046. The sets from enterocyte stem and progenitor cells, and a liver exon eQTL, share no variants with it. An exon-level signal could reflect splicing without any change in protein. *LINC00488* matches almost as well, so the effector could be either transcript, a regulatory element they share, or a gene not measured here."
+    },
+    {
+      "heading": "The intestinal site is not established, since hepatocytes also carry *C3orf85* RNA and apoA-IV can travel on HDL.",
+      "body": "The liver makes most plasma HDL, and hepatocytes express *C3orf85* at a lower level than enterocytes. ApoA-IV can travel on HDL particles, so an allele that raised HDL by acting in the liver could also raise plasma apoA-IV, without any change in the gut. The apoA-IV agreement is exploratory, and its effect is small (0.035 standard deviations per allele) [3]. The case for the gut therefore rests mainly on where the RNA is highest, and that does not show where the protein acts."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Extend colocalization to gut tissues",
+        "plan": "Test colocalization of the HDL and apoA-I credible sets with *C3orf85* and *LINC00488* expression and splicing in GTEx small intestine and colon, and in any further intestinal QTL data, using the same CLPP and H4 measures. Look in plasma protein QTL data for a C3orf85 signal at rs73216700 and record its direction.",
+        "outcomes": "A small-intestine signal that shares the lipid variant, with the same direction, would strengthen the gut assignment. Signals split evenly between the two transcripts would favor a shared regulatory element, and no match beyond the one colon exon eQTL would leave the assignment resting on thin data."
+      },
+      {
+        "title": "Knock out each transcript in organoids",
+        "plan": "Knock out *C3orf85* and, separately, *LINC00488* in human small-intestinal organoid monolayers, beside non-targeting controls, and measure basolateral secretion of apoA-I and apoA-IV and the formation of nascent HDL particles. In organoid lines from donors of known rs73216700 genotype, measure allele-specific expression of both transcripts.",
+        "outcomes": "A change in apoA-I secretion or nascent HDL after one knockout, in the direction the genetics implies (lower expression, more HDL), with less of that transcript from the A allele, would assign the locus to that transcript. Effects from both knockouts would point to a shared element, and no change in any output or allelic expression would place the locus in another tissue or gene."
+      },
+      {
+        "title": "Find the variant and test mice",
+        "plan": "Edit rs73216700 and nearby credible variants between alleles in organoids to find which variant changes the transcript and HDL output. Locate the C3orf85 protein in enterocytes, including whether it is secreted or retained, and identify its binding partners. If mice carry a counterpart of the gene, delete it in intestinal epithelium and measure plasma HDL and apoA-I on normal and fat-rich diets.",
+        "outcomes": "One edited variant that changes the transcript and HDL output, with altered plasma HDL in mice lacking the gene in the gut, would establish an intestinal regulator of HDL. An effect in organoids but not in mice would point to compensation by the liver or a species difference, and no effect of any edited variant would point back to another tissue."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Which of the two transcripts is the effector?",
+      "a": "The data cannot yet say. The *C3orf85* match is slightly stronger (CLPP 0.046 against 0.033; H4 0.98 against 0.97), but it comes from colon, whereas the *LINC00488* match comes from small-intestinal enterocytes, the cells that make apoA-I and apoA-IV. Within that single-cell study, the *C3orf85* signals of enterocyte progenitors do not match the lipid variants. Allele-specific expression in enteroids, and CRISPR interference aimed at each promoter, would separate a protein effect from an RNA or enhancer effect."
+    },
+    {
+      "q": "What could a small enterocyte protein do for HDL?",
+      "a": "Nothing is known about C3orf85 protein. UniProt predicts a 90-residue protein whose first 20 residues form a signal peptide [4], so it may be secreted or membrane-bound. A precedent exists: C1orf115, another uncharacterized protein most abundant in the small intestine, induces ABCA1 and cholesterol efflux in enterocytes [13], and intestinal ABCA1 supplies about 30% of plasma HDL in mice [1]. Measuring ABCA1 expression and cholesterol efflux in *C3orf85*-knockout enteroids would test a similar route."
+    }
+  ],
+
+  "prior_art": "The largest apoA-IV GWAS reported the lead variant, labeled it *MORC1* by nearest gene, found that lipid traits colocalize with apoA-IV at that locus, and noted in passing that *C3orf85* reached genome-wide significance for apoA-IV in an earlier proteomic study [3][14]. It made no gene assignment. The GWAS Catalog maps an apoA-I association of rs73216700 to *C3orf85* [15], and Open Targets lists the locus-to-gene and colocalization values used here [5], but neither is an analysis of the locus. A related finding is that another uncharacterized enterocyte gene, *C1orf115*, can shape cholesterol efflux [13]. We add the assignment of the HDL and apoA-I signal to *C3orf85* or *LINC00488*, in place of the *MORC1* label, based on colocalization, allele direction, and cell-type expression, together with the agreement with apoA-IV.",
+
+  "data": [
+    {"name": "Open Targets Platform release 26.12", "detail": "Credible sets, fine-mapped variants with posterior inclusion probabilities and reported effects, locus-to-gene scores, study metadata, and precomputed colocalization for the 3q13 region (1,865 credible sets overlapping C3orf85 ± 500 kb).", "links": [{"label": "platform.opentargets.org", "url": "https://platform.opentargets.org/downloads"}]},
+    {"name": "Human Protein Atlas 26.0", "detail": "Single-cell type RNA table (nCPM in 155 cell types, 148 of them somatic).", "links": [{"label": "proteinatlas.org", "url": "https://www.proteinatlas.org/about/download"}]}
+  ],
+
+  "references": [
+    {"n": 1, "text": "Brunham et al. 2006, Journal of Clinical Investigation. “Intestinal ABCA1 directly contributes to HDL biogenesis in vivo.”", "url": "https://doi.org/10.1172/JCI27352"},
+    {"n": 2, "text": "Graham et al. 2021, Nature. “The power of genetic diversity in genome-wide association studies of lipids.”", "url": "https://doi.org/10.1038/s41586-021-04064-3"},
+    {"n": 3, "text": "Koller et al. 2026, Genome Biology. “Genetic architecture and cross-platform validation of apolipoprotein A-IV concentrations.”", "url": "https://doi.org/10.1186/s13059-026-04196-7"},
+    {"n": 4, "text": "The UniProt Consortium 2025, Nucleic Acids Research. “UniProt: the Universal Protein Knowledgebase in 2025.” Entry A0A1B0GTC6 (C3orf85), accessed 25 December 2026.", "url": "https://doi.org/10.1093/nar/gkae1010"},
+    {"n": 5, "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”", "url": "https://doi.org/10.1093/nar/gkae1128"},
+    {"n": 6, "text": "Mountjoy et al. 2021, Nature Genetics. “An open approach to systematically prioritize causal variants and genes at all published human GWAS trait-associated loci.”", "url": "https://doi.org/10.1038/s41588-021-00945-5"},
+    {"n": 7, "text": "Hormozdiari et al. 2016, American Journal of Human Genetics. “Colocalization of GWAS and eQTL signals detects target genes.”", "url": "https://doi.org/10.1016/j.ajhg.2016.10.003"},
+    {"n": 8, "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”", "url": "https://doi.org/10.1126/science.aaz1776"},
+    {"n": 9, "text": "Kerimov et al. 2021, Nature Genetics. “A compendium of uniformly processed human gene expression and splicing quantitative trait loci.”", "url": "https://doi.org/10.1038/s41588-021-00924-w"},
+    {"n": 10, "text": "Giambartolomei et al. 2014, PLoS Genetics. “Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.”", "url": "https://doi.org/10.1371/journal.pgen.1004383"},
+    {"n": 11, "text": "Karlsson et al. 2021, Science Advances. “A single-cell type transcriptomics map of human tissues.”", "url": "https://doi.org/10.1126/sciadv.abh2169"},
+    {"n": 12, "text": "Green et al. 1980, Journal of Clinical Investigation. “Human apolipoprotein A-IV. Intestinal origin and distribution in plasma.”", "url": "https://doi.org/10.1172/JCI109745"},
+    {"n": 13, "text": "Kang et al. 2025, Cellular and Molecular Life Sciences. “C1orf115 interacts with clathrin adaptors to undergo endocytosis and induces ABCA1 to promote enteric cholesterol efflux.”", "url": "https://doi.org/10.1007/s00018-025-05590-3"},
+    {"n": 14, "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”", "url": "https://doi.org/10.1038/s41586-023-06592-6"},
+    {"n": 15, "text": "Cerezo et al. 2025, Nucleic Acids Research. “The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity.” Associations of rs73216700 accessed 25 December 2026.", "url": "https://doi.org/10.1093/nar/gkae1070"}
+  ],
+
+  "sketch": "sketches/c3orf85-hdl.svg"
+}

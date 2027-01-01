@@ -1,0 +1,30 @@
+number	field	source	note
+13	summary; significance; evidence[3].body	[7]	Muruganantham and Veerabathiran 2025, Abstract: "Thirteen eligible studies"
+2,082	summary; figures[0].caption; evidence[3].body; evidence[3].method	[7]	Muruganantham and Veerabathiran 2025, Abstract: "comprising 2082 cases and 2684 controls"; also META2025 in common.py
+2,684	summary; evidence[3].body; evidence[3].method	[7]	Muruganantham and Veerabathiran 2025, Abstract: 2684 controls
+0.81	summary; figures[0].caption; evidence[3].body	[7]	Muruganantham and Veerabathiran 2025, Results: allelic model OR 0.81
+0.64	summary; figures[0].caption; evidence[3].body	[7]	Muruganantham and Veerabathiran 2025, Results: lower 95% bound of the allelic OR
+1.02	summary; figures[0].caption; evidence[3].body	[7]	Muruganantham and Veerabathiran 2025, Results: upper 95% bound of the allelic OR
+0.08	evidence[3].body	[7]	Muruganantham and Veerabathiran 2025, Results: P = 0.08 for the allelic model
+79	summary; evidence[3].body	[7]	Muruganantham and Veerabathiran 2025, Results: I2 = 79% for the allelic model
+1.62	summary	[7]	Muruganantham and Veerabathiran 2025, Results: homozygous model OR 1.62 (0.98-2.68)
+1.5	summary; prior_art	[5]	Allara et al. 2024, Abstract: 1,492,717 participants across four cohorts
+80	summary; figures[0].caption; evidence[3].body; evidence[3].method; terms.experiment	parameter	target power (POWER_TARGET = 0.8 in common.py)
+0.05	figures[0].caption; evidence[3].method	parameter	two-sided alpha (ALPHA in common.py)
+2	evidence[3].method	parameter	alleles per person in the allelic test
+300	evidence[2].body; evidence[2].method	parameter	floating-point floor: Pan-UK Biobank P values below 1e-300 are reported as P < 10^-300 (neglog10p 398 and 875 in numbers.json)
+1000	evidence[2].body; evidence[1].body	parameter	P < 10^-3 threshold (biobank_outcomes_p_lt_1e3 in numbers.json)
+10,000	terms.experiment; terms.lose	parameter	minimum number of people prescribed oral iron in the confirmatory cohort (above the 8,500 cases needed at the meta-analysis control ratio)
+0.90	terms.win	parameter	lower edge of the winning per-allele OR range
+0.98	terms.win; terms.lose	parameter	upper edge of the winning range and the losing threshold
+0.95	terms.lose	parameter	the losing CI must exclude 0.95
+1	terms.win	parameter	null odds ratio
+37462936	evidence[1].method; data[1]	identifier	rs855791 GRCh37 position (B37 in common.py)
+37066896	evidence[1].method	identifier	rs855791 GRCh38 position (B38 in common.py)
+3002400	evidence[2].data	identifier	All of Us lab phenotype code, serum iron (AOU_TRAITS)
+3000963	evidence[2].data	identifier	All of Us lab phenotype code, haemoglobin (AOU_TRAITS)
+3023599	evidence[2].data	identifier	All of Us lab phenotype code, MCV (AOU_TRAITS)
+3001122	evidence[2].data	identifier	All of Us lab phenotype code, ferritin (AOU_TRAITS)
+30020	evidence[2].data	identifier	UK Biobank field, haemoglobin (PANUKB_FILES)
+30040	evidence[2].data	identifier	UK Biobank field, MCV (PANUKB_FILES)
+25	data[0]	identifier	date of retrieval (25 December 2026; file times of data/tmprss6-oral-iron/dl)

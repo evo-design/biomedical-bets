@@ -1,0 +1,272 @@
+{
+  "slug": "spp1-aortic-aneurysm",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cardiovascular",
+  "modality": "Drug safety",
+  "topics": [
+    "Human genetics",
+    "Species differences",
+    "Colocalization"
+  ],
+  "title": "Alleles raising *SPP1* expression may lower aortic aneurysm risk, the reverse of angiotensin II mouse models",
+  "short": "SPP1 alleles and aortic aneurysm",
+  "card": "The allele that lowers expression of *SPP1*, the osteopontin gene, raises human aortic aneurysm risk in two independent cohorts, whereas osteopontin loss protects mice given angiotensin II. Blocking osteopontin might backfire.",
+  "significance": "People who inherit variants that raise expression of *SPP1*, the gene for the protein osteopontin, may be less likely to develop an abdominal aortic aneurysm, a bulge in the body's main artery that can rupture. In mice given the hormone angiotensin II, the usual aneurysm model, removing or blocking osteopontin instead reduces aneurysms, and a 2026 study proposed it as a drug target. Inherited variants act as a lifelong natural experiment, and in large cohorts from the United States and Finland they suggest the opposite effect. The standard animal model would then have steered a drug proposal the wrong way, a mistake that animal testing alone cannot catch. If so, osteopontin blockers should not enter aneurysm trials on mouse evidence alone.",
+  "summary": "We propose that inherited variants that raise expression of *SPP1*, the gene for the secreted protein osteopontin, may lower the risk of abdominal aortic aneurysm in people. This is the reverse of the angiotensin II mouse models, from which osteopontin has been put forward as a drug target for the disease. In apolipoprotein E-deficient mice infused with angiotensin II, deleting osteopontin reduced aneurysm formation [1]. In the same model, an antibody against its thrombin-cleaved fragment suppressed aneurysms, and its authors offered that fragment as “a new therapeutic target to prevent AAA expansion” [2]. In 2026, an osteopontin inhibitor attenuated angiotensin II-induced aneurysms in mice, and its authors called the pathway “a potential therapeutic target” for a disease that has no drug treatment [3]. *SPP1* is among the most strongly induced genes in human aneurysm walls [3], and osteopontin is higher in the blood of patients [4]. Such observations fit a role in the disease but cannot show whether osteopontin drives aneurysms or responds to them. Inherited variation in its gene can address that question, because the variants are fixed at conception and cannot be caused by the disease.\n\nIn Open Targets [5], 73 *SPP1* expression signals (37 of whole genes and 36 of single exons or transcripts) from 10 studies of monocytes, macrophages, fat, tibial artery, liver, and other tissues colocalize with abdominal aortic aneurysm in the Million Veteran Program (MVP; 16,289 cases) [6], each with a posterior probability of a shared variant of 0.95 or more. In all 73, the allele that raises *SPP1* lowers risk. The same holds for MVP's two broader aneurysm codes. At rs1471401, which lies in the fine-mapped MVP signal and leads the FinnGen one, the G allele lowered *SPP1* RNA in 51 of 54 eQTL Catalogue [7] expression traits with p below 10⁻⁴, the three exceptions all from whole blood (Fig. 1C). It raised aneurysm risk in MVP, with an odds ratio of 1.07 per allele (p = 3.3 × 10⁻⁹; Fig. 1D). FinnGen [8], which took no part in MVP or in the discovery stage of the largest aneurysm meta-analysis, gave an odds ratio of 1.09 (4,439 cases, p = 4.6 × 10⁻⁴). In a colocalization test [9] of FinnGen with *SPP1* expression, the best posterior probability of a shared variant was 0.798, compared with 0.04 for two distinct variants. All 48 expression traits above 0.5 pointed the same way (Fig. 1A, B). UK Biobank, with 1,306 cases [10], showed the same direction without significance (odds ratio 1.04, p = 0.38). In the AAAgen meta-analysis [11], which includes MVP, the G allele raised risk in 15 of its 17 cohort analyses (p = 3.7 × 10⁻¹²).\n\nTwo parts of the evidence are less certain. Studies of osteopontin genetics and bone density disagree. Genetically higher osteopontin predicted higher bone density in one Mendelian randomization study [12] and lower bone density in another [13]. The direction for circulating protein is therefore unresolved, and this bet concerns *SPP1* expression. The mouse results are not uniform either. Deleting *Spp1* in myeloid cells worsened aortic dilatation in a model of hypertension-associated dissection [14]. The contrast therefore holds for the angiotensin II aneurysm models on which the drug proposals rest. If the human direction is right, osteopontin blockade would be expected to add to aneurysm risk rather than reduce it. A mouse model that reproduces the human direction would then be needed before such drugs move toward patients. Replication in further cohorts outside MVP, and editing rs1471401 in human macrophages and aortic cells to confirm that it acts on *SPP1*, would be the most direct tests.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: aneurysm association and SPP1 expression association along chromosome 4 peaking at the same variant; per-variant z scores showing that variants raising SPP1 in artery tend to lower aneurysm risk; the effect of the G allele on SPP1 expression across eQTL Catalogue traits, almost all negative; and odds ratios for aneurysm per G allele in MVP, FinnGen, UK Biobank, their combination, and AAAgen, all above 1.",
+      "caption": "The allele at rs1471401 that lowers *SPP1* expression raises abdominal aortic aneurysm risk. (A) Association with aneurysm in FinnGen R12 (4,439 cases) and with *SPP1* RNA in GTEx v10 tibial artery (689 donors) across chromosome 4 from 87.70 to 88.25 Mb, on 2,157 shared variants; rs1471401 is magenta. (B) For each variant, the z score for *SPP1* RNA in tibial artery against the z score for aneurysm in FinnGen, both for the allele that raises *SPP1*. (C) Effect of the G allele on *SPP1* RNA in 173 expression traits from 148 eQTL Catalogue datasets; the dotted line marks p = 10⁻⁴, and colored points are the 54 traits below it, 51 of them negative (the three positive ones are from whole blood). (D) Odds ratio for aneurysm per G allele with 95% confidence interval. Blue, cohorts independent of MVP; lavender, MVP and the AAAgen meta-analysis, which includes MVP and UK Biobank; the diamond is an exploratory fixed-effect combination of FinnGen and UK Biobank.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Every *SPP1* expression signal that colocalizes with aortic aneurysm in MVP has the *SPP1*-raising allele lowering risk.",
+      "body": "Open Targets [5] tests each fine-mapped expression signal against each fine-mapped disease signal for a shared causal variant. At this locus, 73 *SPP1* expression signals colocalize with abdominal aortic aneurysm in MVP's European-ancestry analysis (PheCode 442.11; 16,289 cases and 427,111 controls) [6], with posterior probabilities from 0.95 to 0.98. They come from 10 studies and comprise 38 macrophage signals, 18 monocyte signals, among them those of Quach and colleagues [15], and 17 from other cells and tissues, including 11 from six GTEx [16] tissues such as tibial artery. Of the 73, 37 measure whole genes and 36 measure single exons or transcripts, mostly in the same samples, so the count overstates the number of independent datasets. In all 73, and in the 146 matching pairs for MVP's broader codes for any aneurysm and aortic aneurysm, the allele that raises *SPP1* lowers risk, with no pair the other way. The only plasma osteopontin signal in the set, from the UK Biobank Olink study, has the same sign in all three. In MVP the G allele of rs1471401 raises aneurysm risk with an odds ratio of 1.07 (1.05 to 1.10; p = 3.3 × 10⁻⁹).",
+      "limitations": "The three MVP codes are nested, and the expression signals share one locus, so these are many views of one association rather than independent tests. Splicing signals at the locus mostly carry the opposite sign (50 of 52), as do 8 of 12 transcript-usage signals. The sign of these signals depends on which splice junction or transcript each one measures, and this was not resolved.",
+      "data": "Open Targets Platform 26.12 (study, credible set, credible set variant, and colocalization tables)",
+      "method": "Colocalization rows between any *SPP1* QTL credible set and any aneurysm GWAS credible set were kept at a posterior probability of a shared variant (H4) of 0.8 or more. The sign is the platform's average sign of the ratio of the two effects over colocalizing variants, negative when the expression-raising allele lowers risk."
+    },
+    {
+      "heading": "The G allele of rs1471401 lowers *SPP1* RNA in monocytes, macrophages, arteries, and most other tissues tested.",
+      "body": "The eQTL Catalogue [7] has 171 bulk gene-level datasets, all of RNA except one of plasma protein aptamers, and rs1471401 was measured for 173 *SPP1* expression traits in 148 of them, all RNA. Of the 54 traits with p below 10⁻⁴, 51 show lower *SPP1* with each G allele. The strongest effects are in monocytes [15], down to an effect size of −1.11 (p = 6.1 × 10⁻⁴⁵). The arterial effects are smaller, −0.25 in GTEx v10 tibial artery (p = 6.5 × 10⁻¹³) and −0.20 in aorta (p = 1.9 × 10⁻⁶) [16]. The three exceptions are whole blood datasets from two cohorts, the larger with an effect size of +0.26 (p = 2.0 × 10⁻⁴¹). GTEx whole blood, however, agrees with the other tissues (−0.19, p = 1.2 × 10⁻⁹). The G allele is the common one, at a frequency of 0.681 in FinnGen.",
+      "limitations": "The variant lies 122 kb upstream of *SPP1* and near the bone matrix gene *MEPE*, and the G allele also lowers *MEPE* RNA in 7 of 8 traits with p below 10⁻⁴ and *IBSP* RNA in all 16, nearly all of them in macrophages. Bone and the aneurysm wall's own cells are barely represented in eQTL resources, so an effect on another gene in those tissues cannot be excluded. Whole blood gives opposite directions in different cohorts, for reasons not resolved here.",
+      "data": "eQTL Catalogue release 8, all 171 bulk gene-level datasets, window chr4:87.70 to 88.25 Mb (GRCh38)",
+      "method": "Effects are per G allele (GRCh38 4:87,853,188 A>G) on normalized expression as reported by each dataset. Gene-level, microarray probe, and other traits for *SPP1* were counted separately, and the threshold of 10⁻⁴ was applied to each trait's own p value."
+    },
+    {
+      "heading": "FinnGen, outside MVP and the AAAgen discovery analysis, shows the same direction and a near-threshold colocalization with *SPP1* expression.",
+      "body": "In FinnGen release 12 [8] (4,439 abdominal aortic aneurysm cases and 463,106 controls), the G allele raised risk with an odds ratio of 1.09 (1.04 to 1.14; p = 4.6 × 10⁻⁴), and rs1471401 was the lead variant of the window. We tested each available *SPP1* expression trait against FinnGen with the coloc method [9]. The best posterior probability of one shared variant was 0.798 (GTEx lymphoblastoid cells [16]), compared with 0.04 for two distinct variants, and tibial artery gave 0.796. All 48 traits above 0.5, from 11 studies, had the *SPP1*-raising allele lowering risk. Expression of the neighboring genes colocalized less widely, *MEPE* in 4 traits and *IBSP* in 1, all of them macrophages from one study (best values 0.78 and 0.60), and *DMP1* in none (best 0.06).",
+      "limitations": "The FinnGen association is modest, and no trait reached the usual 0.8 colocalization threshold. Fewer cases mean less certainty about which variant is causal.",
+      "data": "FinnGen R12 I9_ABAORTANEUR summary statistics; eQTL Catalogue release 8 (all 171 bulk gene-level datasets)",
+      "method": "Approximate Bayes factor colocalization with the coloc default priors (10⁻⁴ for each trait and 10⁻⁵ for both), prior effect standard deviations of 0.15 for expression and 0.2 for the log odds ratio, and variants matched on GRCh38 position and alleles. The direction is the sign of the product of the two effects at the variant with the highest shared posterior."
+    },
+    {
+      "heading": "UK Biobank and the AAAgen meta-analysis show the same direction, and an exploratory combination of FinnGen with UK Biobank gives an odds ratio of 1.07.",
+      "body": "In Pan-UK Biobank [10] (European ancestry; 1,306 cases), the G allele gave an odds ratio of 1.04 (0.96 to 1.13; p = 0.38). An exploratory combination with FinnGen gives 1.07 (1.03 to 1.12; p = 5.0 × 10⁻⁴), with no sign of disagreement between the two (Cochran's Q 0.90). In the public AAAgen summary statistics [11], the G allele raised risk with an odds ratio of 1.06 (p = 3.7 × 10⁻¹²), and it did so in 15 of its 17 cohort analyses. In their supplementary gene-prioritization tables, the AAAgen authors named *SPP1* as the prioritized gene at this locus (lead variant rs899040) without discussing the direction [11].",
+      "limitations": "UK Biobank has too few cases to confirm the FinnGen effect on its own. AAAgen includes MVP, which contributed about 45% of its cases [11], and UK Biobank, so it is not an independent check.",
+      "data": "Pan-UKB phecode 442.11 (European ancestry); AAAgen meta-analysis summary statistics (GRCh37)",
+      "method": "All effects were aligned to the G allele (GRCh37 4:88,774,340; in AAAgen the effect allele is A, so the sign was flipped). FinnGen and UK Biobank were combined by fixed-effect inverse-variance weighting."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Studies of genetically higher circulating osteopontin disagree on its direction for bone density",
+      "body": "Mendelian randomization with UK Biobank Olink protein data found that higher osteopontin goes with higher bone density [12]. A second study found lower bone density with SomaScan instruments and a nonsignificant estimate in the same direction with Olink instruments [13], so the disagreement is not simply one of assay. The aneurysm evidence here rests on *SPP1* RNA. It is not established whether the blood protein that a drug would lower follows the RNA in the same direction."
+    },
+    {
+      "heading": "The mouse side is not uniform, so the contrast holds only for angiotensin II aneurysm models",
+      "body": "In a mouse model of hypertension-associated aortic dissection, “Myeloid Spp1 deficiency aggravated aortic dilatation and wall disruption” [14], which agrees with the human direction. The protective effect of osteopontin loss or inhibition comes from angiotensin II infusion in apolipoprotein E-deficient or NOR-1-transgenic mice [1][3]. Mouse results may differ by model, cell type, and timing rather than by species."
+    },
+    {
+      "heading": "One locus near the bone matrix genes *MEPE* and *IBSP* carries all the genetic evidence",
+      "body": "rs1471401 lies 122 kb upstream of *SPP1*, and FinnGen lists *MEPE* as its nearest gene. In macrophages, the G allele also lowers *MEPE* and *IBSP* RNA. In one study, these colocalized with aneurysm in FinnGen in a few conditions (best posterior probabilities 0.78 and 0.60), so the variant may act on more than one gene of the cluster. *SPP1* colocalized in 48 traits from 11 studies, however, and Open Targets reports no colocalization with aneurysm for any of the 41 *MEPE* and 61 *IBSP* QTL credible sets it holds. No eQTL resource covers bone or aortic smooth muscle cells well. An effect through another gene in those cells would leave the human genetics intact but remove the link to osteopontin."
+    },
+    {
+      "heading": "Earlier human studies found no genetic association and higher osteopontin in patients",
+      "body": "A candidate-gene study of five *SPP1* variants in 4,227 people found no association with aortic diameter or aneurysm growth, and serum osteopontin was higher in patients with aneurysms [4]. Blood levels could rise because of the disease, a problem genetic evidence avoids. The genetic null does not exclude a small effect, and one of about 7% higher odds per allele, as found here, could escape a study of that size."
+    },
+    {
+      "heading": "No osteopontin drug is in aneurysm trials, and blocking it systemically may be hard",
+      "body": "The proposals rest on mouse work [2][3]. The only anti-osteopontin antibody tested in patients, ASK8007, was well tolerated but ineffective in rheumatoid arthritis [17], and osteopontin turns over quickly, which makes full neutralization in blood difficult [18]. The consequence is therefore a caution for future programs rather than a problem for a current one."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Replicate in further cohorts",
+        "plan": "Test rs1471401 and colocalize *SPP1* expression with abdominal aortic aneurysm in large cohorts outside MVP and FinnGen, such as Biobank Japan, the Estonian Biobank, and later FinnGen releases, aligning every effect to the G allele.",
+        "outcomes": "Odds ratios above 1 with colocalization above 0.8 would make the human direction firm. Effects near 1 with tight intervals would leave the evidence resting on MVP alone, and odds ratios below 1 would argue against it."
+      },
+      {
+        "title": "Edit the variant in human cells",
+        "plan": "Use base editing or CRISPR interference at rs1471401 in human macrophages and aortic smooth muscle cells, measure *SPP1*, *MEPE*, and *IBSP* RNA and secreted osteopontin, and test matrix degradation and smooth muscle survival in co-culture.",
+        "outcomes": "A G-allele-specific drop in *SPP1* and osteopontin, with no change in *MEPE*, would tie the risk to osteopontin. Changes in *MEPE* alone would move the bet to that gene, and no expression change would point to tissues not tested."
+      },
+      {
+        "title": "Measure the protein by genotype",
+        "plan": "Quantify plasma and aortic osteopontin by targeted mass spectrometry, which avoids antibody and aptamer epitopes, in people genotyped at rs1471401, including aneurysm surgery samples.",
+        "outcomes": "Lower osteopontin with each G allele would extend the direction from RNA to the drug's target. No difference would leave the effect at the RNA or tissue level, and higher protein would contradict the RNA data."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would mice and people point in opposite directions?",
+      "a": "Angiotensin II infusion produces an acute, inflammatory injury over weeks, while human aneurysms grow over decades. Osteopontin draws inflammatory cells, which could worsen acute injury. It also binds matrix and supports scarring, and in a dissection model, osteopontin-rich macrophages stabilized the aortic wall [14]. Which role dominates may depend on the stage of disease."
+    },
+    {
+      "q": "Does the same direction hold in bone?",
+      "a": "Possibly. Genetically higher osteopontin has been linked to higher bone density in one Mendelian randomization study [12], although another found the opposite sign [13]. Osteopontin-deficient mice resist bone loss after ovariectomy [19] yet have more fragile bones [20]. If bone and the aorta both follow this direction, a systemic blocker could carry skeletal and aortic risks together."
+    }
+  ],
+  "prior_art": "Osteopontin loss or blockade protects mice in angiotensin II aneurysm models [1][2][3], and a candidate-gene study of *SPP1* variants found no association with human aneurysm [4]. The AAAgen meta-analysis named *SPP1* as the prioritized gene at this locus without a direction [11], and Mendelian randomization has linked genetically higher osteopontin to higher bone density [12], with the opposite sign in another study [13]. We add the protective direction for aneurysm, its agreement in FinnGen, and its contrast with the mouse models behind the proposals to inhibit osteopontin.",
+  "data": [
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "Study, credible set, credible set variant, and colocalization tables for SPP1 QTLs and aneurysm GWAS, including MVP PheCodes 442, 442.1, and 442.11.",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/downloads"
+        }
+      ]
+    },
+    {
+      "name": "eQTL Catalogue release 8",
+      "detail": "Summary statistics for the SPP1 window (chr4:87.70 to 88.25 Mb) from all 171 bulk gene-level datasets.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/eqtl",
+          "url": "https://www.ebi.ac.uk/eqtl/"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen release 12",
+      "detail": "Abdominal aortic aneurysm (I9_ABAORTANEUR) summary statistics for the same window.",
+      "links": [
+        {
+          "label": "finngen.fi",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Pan-UK Biobank",
+      "detail": "Phecode 442.11 (abdominal aortic aneurysm) summary statistics, European ancestry.",
+      "links": [
+        {
+          "label": "pan.ukbb.broadinstitute.org",
+          "url": "https://pan.ukbb.broadinstitute.org/"
+        }
+      ]
+    },
+    {
+      "name": "AAAgen meta-analysis",
+      "detail": "Public summary statistics of the abdominal aortic aneurysm meta-analysis (GRCh37), window around the locus.",
+      "links": [
+        {
+          "label": "csg.sph.umich.edu",
+          "url": "https://csg.sph.umich.edu/willer/public/AAAgen2023/"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl",
+      "detail": "Gene coordinates on GRCh38.",
+      "links": [
+        {
+          "label": "ensembl.org",
+          "url": "https://www.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/spp1-aortic-aneurysm.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Bruemmer et al. 2003, Journal of Clinical Investigation. “Angiotensin II-accelerated atherosclerosis and aneurysm formation is attenuated in osteopontin-deficient mice.”",
+      "url": "https://doi.org/10.1172/JCI18141"
+    },
+    {
+      "n": 2,
+      "text": "Liu et al. 2021, Frontiers in Cell and Developmental Biology. “Osteopontin N-terminal function in an abdominal aortic aneurysm from apolipoprotein E-deficient mice.”",
+      "url": "https://doi.org/10.3389/fcell.2021.681790"
+    },
+    {
+      "n": 3,
+      "text": "Vázquez-Sufuentes et al. 2026, Translational Research. “The NOR-1/SPP1/OPN axis as a driver of abdominal aortic aneurysm.”",
+      "url": "https://doi.org/10.1016/j.trsl.2026.09.017"
+    },
+    {
+      "n": 4,
+      "text": "Golledge et al. 2007, Arteriosclerosis, Thrombosis, and Vascular Biology. “Association between osteopontin and human abdominal aortic aneurysm.”",
+      "url": "https://doi.org/10.1161/01.ATV.0000255560.49503.4e"
+    },
+    {
+      "n": 5,
+      "text": "Buniello et al. 2024, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 6,
+      "text": "Verma et al. 2024, Science. “Diversity and scale: genetic architecture of 2068 traits in the VA Million Veteran Program.”",
+      "url": "https://doi.org/10.1126/science.adj1182"
+    },
+    {
+      "n": 7,
+      "text": "Kerimov et al. 2021, Nature Genetics. “A compendium of uniformly processed human gene expression and splicing quantitative trait loci.”",
+      "url": "https://doi.org/10.1038/s41588-021-00924-w"
+    },
+    {
+      "n": 8,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 9,
+      "text": "Giambartolomei et al. 2014, PLOS Genetics. “Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1004383"
+    },
+    {
+      "n": 10,
+      "text": "Karczewski et al. 2024, medRxiv. “Pan-UK Biobank GWAS improves discovery, analysis of genetic architecture, and resolution into ancestry-enriched effects.”",
+      "url": "https://doi.org/10.1101/2024.03.13.24303864"
+    },
+    {
+      "n": 11,
+      "text": "Roychowdhury et al. 2023, Nature Genetics. “Genome-wide association meta-analysis identifies risk loci for abdominal aortic aneurysm and highlights PCSK9 as a therapeutic target.”",
+      "url": "https://doi.org/10.1038/s41588-023-01510-y"
+    },
+    {
+      "n": 12,
+      "text": "Michaëlsson et al. 2025, eBioMedicine. “Cardio-metabolic-related plasma proteins reveal biological links between cardiovascular diseases and fragility fractures: a cohort and Mendelian randomisation investigation.”",
+      "url": "https://doi.org/10.1016/j.ebiom.2025.105580"
+    },
+    {
+      "n": 13,
+      "text": "Lv et al. 2026, Endocrine Connections. “Exploring causal associations between the plasma proteome and bone mineral density: a Mendelian randomization study.”",
+      "url": "https://doi.org/10.1530/EC-25-0180"
+    },
+    {
+      "n": 14,
+      "text": "Zhao et al. 2026, BMC Medicine. “SPP1-high fibrogenic macrophages mediate protective fibrotic remodeling and promote vascular stability in hypertension-associated aortic dissection.”",
+      "url": "https://doi.org/10.1186/s12916-026-04798-9"
+    },
+    {
+      "n": 15,
+      "text": "Quach et al. 2016, Cell. “Genetic adaptation and Neandertal admixture shaped the immune system of human populations.”",
+      "url": "https://doi.org/10.1016/j.cell.2016.09.024"
+    },
+    {
+      "n": 16,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 17,
+      "text": "Boumans et al. 2012, Annals of the Rheumatic Diseases. “Safety, tolerability, pharmacokinetics, pharmacodynamics and efficacy of the monoclonal antibody ASK8007 blocking osteopontin in patients with rheumatoid arthritis: a randomised, placebo controlled, proof-of-concept study.”",
+      "url": "https://doi.org/10.1136/annrheumdis-2011-200298"
+    },
+    {
+      "n": 18,
+      "text": "Farrokhi et al. 2018, Scientific Reports. “Assessing the feasibility of neutralizing osteopontin with various therapeutic antibody modalities.”",
+      "url": "https://doi.org/10.1038/s41598-018-26187-w"
+    },
+    {
+      "n": 19,
+      "text": "Yoshitake et al. 1999, Proceedings of the National Academy of Sciences. “Osteopontin-deficient mice are resistant to ovariectomy-induced bone resorption.”",
+      "url": "https://doi.org/10.1073/pnas.96.14.8156"
+    },
+    {
+      "n": 20,
+      "text": "Thurner et al. 2010, Bone. “Osteopontin deficiency increases bone fragility but preserves bone mass.”",
+      "url": "https://doi.org/10.1016/j.bone.2010.02.014"
+    }
+  ]
+}

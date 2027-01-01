@@ -1,0 +1,290 @@
+{
+  "slug": "safe-antigen-calibration",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug safety",
+  "topics": [
+    "On-target, off-tumor toxicity",
+    "Single-cell RNA",
+    "Target safety"
+  ],
+  "title": "An antigen tolerated in patients may outscore some documented toxicity sites in healthy-tissue single-cell RNA",
+  "short": "Calibrating single-cell safety flags",
+  "card": "Counting RNA-positive healthy cells may misjudge T-cell target risk. LAGE-1, targeted without organ harm, outscores several documented toxicity sites, though how many, and which, depends on one donor and the data release.",
+  "significance": "Counting the healthy cells that carry a target's RNA may not separate tolerated T-cell targets from harmful ones, and the result can depend on one donor or data release. In 17.8 million healthy adult cells from a 2023 release, LAGE-1, an antigen attacked by engineered T cells without reported organ damage, reached a larger share of one cell type than three or four other targets did at sites of documented harm. That peak came from one donor. The firmest case is the tongue, linked to a myeloma drug's taste changes, although a skin study in the 2025 release lifted that drug's skin site above LAGE-1's peak. Two brain sites are disputed. RNA in healthy cells, or its absence, should prompt protein measurements before a target is cleared or dropped.",
+  "summary": "We propose that the share of cells carrying a target's RNA in single-cell data from healthy tissue may not rank on-target, off-tumor risk (harm to healthy cells that carry the target) for T-cell therapies. An antigen targeted by engineered T cells without such harm can score higher than sites where other targets caused harm in patients. Both sides of the comparison rest on single donors or datasets, and one toxicity site moved from below to above the tolerated antigen between two releases of the same data collection. Single-cell data from healthy tissue are used to screen targets. One study regarded organs with fewer than 1% target-positive cells as low risk [1], and a target-discovery pipeline used targets already tested in humans as references for the most off-tumor expression a target can tolerate [2]. A study that compared the single-cell expression of five CAR-T targets in blood cancers with toxicity rates pooled across their trials found no significant correlation [3]. No one has run a two-sided test at the level of cell types that asks whether documented toxicity sites score above the normal cell types in which tolerated antigens are found.\n\nWe pooled 17.8 million cells from healthy adults in 226 CZ CELLxGENE Discover datasets, in the versions published in late 2023 (mostly those distributed with the December 2023 CELLxGENE Census release [4]). Separately, we used the single-cell clusters of the Human Protein Atlas (HPA) [5]. For ten documented toxicity sites, among them CEA in colon epithelium [6], CAIX in bile ducts [7], and GPRC5D in tongue keratinocytes [8], we took the Wilson 95% lower bound of the share of site cells with at least one RNA count. We compared it with the highest bound reached in any eligible cell type by *MAGEA4*, *CTAG1B*, and *CTAG2*. These encode MAGE-A4, NY-ESO-1, and LAGE-1, cancer-testis antigens (proteins made by some tumors and otherwise mainly in testis) targeted in patients by engineered T-cell receptors without reported on-target, off-tumor toxicity. Afamitresgene autoleucel targets MAGE-A4 [9], and letetresgene autoleucel a peptide shared by NY-ESO-1 and LAGE-1a [10]. The highest was *CTAG2* (LAGE-1) in splenic dendritic cells, with RNA in 244 of 1,523 cells (16.0%). Four of the ten sites fell at or below it (Fig. 1B): CAIX in bile ducts, BCMA and MAGE-A12 in brain neurons, and GPRC5D in tongue keratinocytes. In the tongue, 8 of 3,667 keratinocytes (0.22%) carried RNA, although the GPRC5D-directed bispecific antibody talquetamab changed taste in 63% and 57% of patients at its two recommended doses [8]. HPA gave three misses of nine evaluable sites, the same apart from CAIX (Fig. 1C). The two collections share data at the tongue site and at the threshold, however, so this is not an independent replication. Lowering the threshold to catch GPRC5D's tongue cells would flag 111 of 3,071 tolerated-antigen cell types (Fig. 1D), or 18 with the later cell labels described below. In the other direction, *WT1*, whose T-cell receptor therapy spared tissues with physiological WT1 [11], was in 78.8% of podocytes, more than at the lowest of the six recovered toxicity sites.\n\nThe tolerated antigen's peak rests on one person. All 244 *CTAG2*-positive dendritic cells came from one of six donors in a study of tissue preservation [12], and this donor carried *CTAG2* RNA in 7.3% of spleen, 6.5% of lung, and 1.4% of esophagus cells. The other donors of that study had none in spleen or lung, and one had 5.0% in esophagus (Fig. 2A). The HPA threshold also came from esophagus cells of that study. Dropping the donor or the study, requiring a second donor or a second dataset, or excluding blood cells lowered the threshold from a lower bound of 14.3% to between 2.3% and 8.5%. GPRC5D, BCMA, and MAGE-A12 stayed below every version (Fig. 2B). The GPRC5D result also depends on the data release. In the November 2025 release, which relabels the tongue cells and adds datasets, *GPRC5D* RNA was in 264 of 12,323 tongue stratified squamous epithelial cells (2.1%; lower bound 1.9%), still below every threshold. But a newly added skin study of 20 donors put it in 602 of 1,629 suprabasal keratinocytes (37.0%; lower bound 34.6%), above all of them (Fig. 1B). These later values are set against the thresholds from the 2023 files, which we did not recompute on the later release. In that release's skin, tongue, and mucosa, the tolerated antigens reached a lower bound of at most 2.1%. The GPRC5D site as defined in the main analysis, which includes skin, would thus be recovered in the later release. If the site is split by tissue, an exploratory step, the tongue site behind the taste changes still misses. The same skin study detected *GPRC5D* in 7.4% of its other cells as well.\n\nThe evidence is thinnest at the missed sites. BCMA was seen on basal ganglia neurons of a patient with parkinsonism after BCMA-directed CAR-T cells [13], but a study of 63 normal adult brains found no BCMA protein [14]. The MAGE-A12 explanation of a fatal neurotoxicity rests on RNA assays and a stain that recognizes several MAGE-A proteins [15]. The tongue cells come from one study [16]. In the 2023 files that study had three donors, with all eight positive cells from one of them, and in the 2025 release it had five donors, four with positive cells. HPA's tongue data come from the same study. If the claim holds, a single-cell RNA signal in healthy tissue, high or low, is a reason to measure protein in the flagged cells. Screens should also report how many donors and datasets carry each signal and which data release they used.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic contrasting RNA-positive cells for CTAG2 in spleen dendritic cells and GPRC5D in tongue keratinocytes; lower bounds for ten toxicity sites against the CTAG2 maximum in CELLxGENE and in the Human Protein Atlas, with four and three sites below it and two later-release values for GPRC5D, labeled tongue and skin, one on each side; a step plot of toxicity sites flagged against tolerated-antigen cell types flagged; and a grid of which sites miss under four definitions.",
+      "caption": "In the late-2023 CELLxGENE files, a tolerated antigen reaches a larger share of cells in one healthy cell type than four of ten documented toxicity sites do. (A) The comparison, drawn schematically: the share of cells with at least one RNA count in the cell type where a tolerated antigen peaks, against a cell type where another target caused toxicity. (B) Wilson 95% lower bound of the share of cells with target RNA at each site's best assigned cell type in pooled healthy adult CELLxGENE data, log scale (magenta, at or below the threshold; blue, above). Dashed line, the highest lower bound reached by *MAGEA4*, *CTAG1B*, or *CTAG2* in any eligible cell type (*CTAG2* in splenic dendritic cells, 14.3%); open square, *WT1* in podocytes; open diamonds (exploratory), *GPRC5D* in the Census release of November 2025, in tongue stratified squamous epithelial cells (magenta, labeled tongue) and in skin suprabasal keratinocytes from a study added after the 2023 release (blue, labeled skin), set against the 2023 threshold, which was not recomputed for that release. (C) The same in Human Protein Atlas single-cell clusters (threshold, *CTAG2* in esophageal submucosal glandular cells, 6.0%); open circle, CAIX in a bile-duct cluster smaller than the 200-cell minimum (exploratory); triangle, no positive cells in any of 67 neuron clusters. (D) Exploratory: toxicity sites flagged against tolerated-antigen cell types flagged (plus one, log scale) as the threshold is lowered to each site's lower bound, out of 3,071 CELLxGENE contexts and 2,042 Human Protein Atlas clusters. (E) Sites missed (magenta), recovered (light blue), or not evaluable (open) with adulthood judged per cell-type group or per cell in CELLxGENE, and in the Human Protein Atlas by share of cells or by normalized expression (nCPM).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Two-panel figure: CTAG2-positive cells per donor in spleen dendritic cells and in spleen, lung, and esophagus, with one donor far above the rest; and the tolerated-antigen threshold under six rules, all lying above the lower bounds of GPRC5D, BCMA, and MAGE-A12.",
+      "caption": "The *CTAG2* maximum comes from one donor, but in the 2023 files three sites stay below every alternative threshold. (A) Cells with *CTAG2* RNA per donor in splenic dendritic cells (the threshold cell type) and in all cells of spleen, lung, and esophageal epithelium from the tissue-preservation study. Filled, the donor who supplied all 244 positive dendritic cells. (B) Threshold (Wilson 95% lower bound, log scale) with all donors; without that donor; without that study; set by the second-highest donor among donors with at least 50 cells in a cell type; from cell types outside blood; and set by the second-highest dataset among datasets with at least 50 cells. The rules without the donor, without the study, and by second donor are exploratory. Vertical lines, site lower bounds in the 2023 files from Fig. 1B (magenta, the four sites missed with all donors; light blue, the six recovered sites); in the 2025 release, *GPRC5D* reaches 1.9% in tongue epithelium, below every rule, and 34.6% in skin, above every rule.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In the 2023 files, four of ten documented toxicity sites carry their target in a smaller share of cells than CTAG2 reaches in splenic dendritic cells.",
+      "body": "Each site was scored by its best assigned cell type: *CEACAM5* in large-intestine epithelial cells (2,465 of 2,832 cells) [6], *CA9* in liver cholangiocytes (142 of 2,591) [7], *ERBB2* in respiratory goblet cells of lung (492 of 762) [17], *MAGEA12* and *TNFRSF17* in cortical neurons (63 of 1,061,454 and 84 of 10,168) [15][13], *PSCA* in bladder urothelial cells (4,098 of 4,151) [18], *MLANA* and *PMEL* in melanocytes of skin and eye (1,636 of 2,020 and 19,288 of 22,518) [19], *CLDN18* in foveolar cells of the esophagogastric junction (1,968 of 2,114) [20], and *GPRC5D* in tongue keratinocytes (8 of 3,667) [8]. Relative to the *CTAG2* threshold, a lower bound of 14.3%, the six recovered sites had lower bounds of 61.1% or more, while *CA9* (4.67%), *TNFRSF17* (0.67%), *GPRC5D* (0.11%), and *MAGEA12* (0.0046%) fell below. The same four missed when each cell's own development stage defined adulthood. *CTAG2* was detected in 338 of its 1,135 eligible cell types. The other two tolerated antigens peaked lower, *MAGEA4* at 2.2% of eye stromal cells and *CTAG1B* at 0.21% of cortical neurons. Without the two brain sites, whose clinical attribution is disputed, two of eight sites missed. With the cell labels and datasets of the November 2025 Census release, and the thresholds from the 2023 files, *GPRC5D* in tongue epithelium stayed below every threshold (264 of 12,323 stratified squamous epithelial cells and 298 of 16,263 basal cells; lower bounds 1.9% and 1.6%). But a skin study added after the 2023 release put it in 602 of 1,629 suprabasal keratinocytes (lower bound 34.6%), so the *GPRC5D* site as defined in the main analysis, which includes skin, no longer missed.",
+      "limitations": "The panel is small and was chosen from published case reports and trials, so it shows that misses occur but not how often. The cell types assigned to each site are one choice among several, and another could move a site across the threshold. Detection of any RNA depends on sequencing depth and gene length as well as expression. Labels and datasets change between releases. We queried the later release only for *GPRC5D* and the tolerated antigens in skin, tongue, and mucosa, where the tolerated antigens reached a lower bound of at most 2.1%, and did not recompute the thresholds on it. *CTAG1B* is probably undercounted, because its two gene copies are identical and pipelines that keep only uniquely assigned reads drop most of its RNA ([a separate bet on this site](https://bets.evodesign.org/bets/nyeso1-atlas-blindspot/)). A fuller count could only raise the threshold.",
+      "data": "CZ CELLxGENE Discover, 333 human datasets as published in late 2023 (mostly the source files of the Census 2023-12-15 release; each file is listed with its URL in the analysis folder); Census 2025-11-08 tissue groups, and its counts of *GPRC5D* and the tolerated antigens in skin, tongue, and mucosa; Cell Ontology 2026-11-13; Uberon 2026-11-05",
+      "method": "Primary-data cells with counts from tissue of healthy donors, adult (18 years or older, or an adult stage term) for every cell of a dataset's cell-type group; raw counts, with a dataset counted for a gene only if its feature list included the gene. Cell types are Cell Ontology terms by CELLxGENE tissue group; eligible cell types have at least 200 cells and exclude germ cells, trophoblast, thymic epithelium, testis, placenta, and embryo. Share of cells with at least one count and its Wilson 95% lower bound; a site misses when its best lower bound is at or below the tolerated-antigen maximum. Later-release values (exploratory) use the same rules without author labels, which that release lacks, and are compared with the thresholds from the 2023 files."
+    },
+    {
+      "heading": "Human Protein Atlas (HPA) clusters give three of the same misses against a lower CTAG2 threshold.",
+      "body": "In 1,214 single-cell clusters from 36 tissues in HPA v26 [5], the highest tolerated-antigen cluster was *CTAG2* in esophageal submucosal glandular cells (33 of 397 cells, 8.3%; lower bound 6.0%). *MAGEA12* (no positive cells in any of 67 neuron clusters), *TNFRSF17* (33 of 3,248 inhibitory neurons), and *GPRC5D* (11 of 237 suprabasal keratinocytes of tongue) fell below it, while the six other evaluable sites had RNA in 68.9% to 98.3% of cells. Ranking clusters by normalized expression instead (threshold 31.5 nCPM) gave the same three misses. *CA9* had no bile-duct cluster of 200 cells. Its largest site cluster, 19 of 73 cells, would have cleared the threshold. Without the two brain sites, one of seven evaluable sites missed.",
+      "limitations": "The two collections are not independent where it matters. HPA esophagus data come from the same preservation study as the CELLxGENE threshold [12], and its tongue data from Tabula Sapiens, the source of the CELLxGENE tongue keratinocytes [16].",
+      "data": "Human Protein Atlas v26 single-cell read counts per cell and cluster annotations",
+      "method": "Per-cell read counts of the target genes; share of cells with at least one read per cluster and its Wilson 95% lower bound; clusters of at least 200 cells; testis, placenta, epididymis, germ-cell, trophoblast, and thymic epithelial clusters ineligible for the threshold; site clusters matched by tissue and cell-type names."
+    },
+    {
+      "heading": "The CTAG2 maximum comes from one donor, yet in the 2023 files three sites stay below every alternative threshold.",
+      "body": "All 244 positive cells in the threshold cell type came from one donor of the tissue-preservation study [12], and the other five donors contributed 392 dendritic cells with none (Fig. 2A). That donor carried *CTAG2* RNA in 2,970 of 40,411 spleen cells, in each of 15 splenic immune cell types with at least 500 cells (2.3% to 21.6%), and in 887 of 13,563 lung and 125 of 8,860 esophagus cells. Other donors had none in 53,845 spleen and 43,456 lung cells, and in esophagus one other donor had 716 of 14,307 cells and another 1 of 23,159. Recomputing the threshold without that donor (*CTAG2* in basal epithelial cells of esophagus, 30 of 464), without the study (skin fibroblasts, 101 of 3,550), from the second-highest donor (naive CD8 T cells of blood, where two donors of the Asian Immune Diversity Atlas had 17 of 106 and 18 of 137 cells) [21], from cell types outside blood, or from the second-highest dataset gave lower bounds of 2.3% to 8.5%. *GPRC5D*, *TNFRSF17*, and *MAGEA12* missed under all five. *CA9* (4.67%) missed only under the second-donor rule. In the November 2025 release, *GPRC5D* in tongue epithelium (lower bound 1.9%) was still below all five, while its skin site (34.6%) was above all of them.",
+      "limitations": "We do not know why one donor carries *CTAG2* RNA across immune and lung cells. An inherited or epigenetic trait, an unrecorded condition, and a processing artifact are all possible. The preservation study did not measure *CTAG1B* or *MAGEA4*, so co-expression of these paralogs cannot be checked there.",
+      "data": "CZ CELLxGENE Discover datasets of the tissue-preservation study (spleen, lung, esophagus) and all other healthy adult datasets",
+      "method": "Donor and study from CELLxGENE metadata. Second-donor rule: for each eligible tolerated-antigen cell type, the second-highest per-donor lower bound among donors with at least 50 cells, maximized over cell types. Second-dataset rule: the same with datasets. Blood rule: Cell Ontology descendants of hematopoietic cell excluded. The donor, study, and second-donor rules are exploratory."
+    },
+    {
+      "heading": "Lowering the threshold to catch the missed sites would flag many tolerated-antigen cell types.",
+      "body": "With the threshold set at each missed site's lower bound, the CELLxGENE calibration would flag 7 tolerated-antigen cell types for *CA9*, 41 for *TNFRSF17*, 111 for *GPRC5D* (18 at the lower bound of its tongue cells in the later release), and 342 for *MAGEA12*, of 3,071 eligible cell types across the three tolerated antigens (Fig. 1D). The six recovered sites flagged none. In HPA the costs were 2 clusters for *GPRC5D*, 20 for *TNFRSF17*, and all 2,042 for *MAGEA12*, which had no positive cells.",
+      "limitations": "Flagged tolerated-antigen cell types are counted without weighting by clinical importance, and a flag for a cancer-testis antigen is not evidence of harm. In HPA, catching *GPRC5D* would cost little.",
+      "data": "As in the first two lines of evidence",
+      "method": "For each site, the number of eligible tolerated-antigen cell types or clusters whose Wilson lower bound is at or above the site's lower bound. This count is exploratory."
+    },
+    {
+      "heading": "A tolerated antigen can also score as high as recovered toxicity sites.",
+      "body": "*WT1*, the target of a T-cell receptor therapy that prevented leukemia relapse without toxicity to tissues with physiological WT1 [11], had RNA in 816 of 1,036 podocytes (78.8%, 6 datasets; lower bound 76.2%), above *ERBB2* in lung goblet cells (lower bound 61.1%), the lowest recovered site. In HPA, 603 of 689 podocytes (87.5%) carried *WT1* RNA. A high share therefore does not reliably rule a target out, and a low share does not reliably clear it.",
+      "limitations": "*WT1* was a stress test kept out of the threshold. T-cell receptors recognize processed peptide on HLA molecules, so RNA in podocytes need not make them targets.",
+      "data": "As in the first two lines of evidence",
+      "method": "Same statistic for *WT1* in kidney podocytes in both collections."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The tolerated antigen's peak lies in splenic dendritic cells of one donor, and losing these cells would go unnoticed even if T cells caused it.",
+      "body": "All 244 *CTAG2*-positive cells in the threshold cell type came from one of six donors, and without that donor or its study the threshold fell from a lower bound of 14.3% to between 2.3% and 8.5%. LAGE-1 counts as tolerated because no organ damage was reported. Yet killing some splenic dendritic cells would not show up as organ damage, and a trait seen in one donor of six may not have been present in any trial patient. The comparison may thus set a clinically silent cell type against organs where harm is visible."
+    },
+    {
+      "heading": "The firmest miss, GPRC5D in the tongue, may reflect cells that the data do not capture rather than a failure of RNA counting.",
+      "body": "GPRC5D is associated with hard-keratinized structures [22], which tissue dissociation may capture poorly. The tongue cells also come from one study, with all eight positive cells from one donor in the 2023 files. In the 2025 release the tongue share was 2.1%, and a new skin study put *GPRC5D* in 37.0% of suprabasal keratinocytes, so the GPRC5D site as defined in the main analysis, which includes skin, is recovered. Splitting that site by tissue is an exploratory step. Better sampling of the right cells could remove this miss."
+    },
+    {
+      "heading": "Both brain sites are disputed, and once they and the single donor are set aside, essentially only the tongue site misses.",
+      "body": "BCMA on basal ganglia neurons rests on one patient with parkinsonism, and a study of 63 normal adult brains found no BCMA protein [14]. The MAGE-A12 explanation of a fatal neurotoxicity rests on RNA assays and a stain that recognizes several MAGE-A proteins [15]. Without the brain sites, two of eight sites miss in CELLxGENE and one of seven in HPA. Under the thresholds that drop the single donor, *CA9* in bile ducts clears in all but one version. The general claim then rests on one site from one study."
+    },
+    {
+      "heading": "The panel is small and hand-picked, and the two collections share data at the sites that drive the result.",
+      "body": "The ten toxicity sites and three tolerated antigens were chosen from published case reports and trials, so the analysis shows that misses can occur but not how often. HPA's esophagus data come from the same preservation study as the CELLxGENE threshold [12], and its tongue data from Tabula Sapiens [16], so the HPA result is not a replication. Detecting any RNA also depends on sequencing depth and gene length. A larger panel fixed in advance might show that RNA screens perform better than this test suggests."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Recompute thresholds on the later release",
+        "plan": "Recompute the tolerated-antigen thresholds on the November 2025 release, requiring at least two donors and two datasets, and re-score all ten toxicity sites, with each site also split by tissue as a stated variant. Report the donors, datasets, and release behind every value.",
+        "outcomes": "Three or more of the ten sites at or below a donor-replicated threshold would show the overlap does not rest on one donor. A single miss at the tongue would narrow the claim to thinly sampled sites. No misses would suggest that a donor-replicated RNA threshold can rank risk, which the larger panel would then test."
+      },
+      {
+        "title": "Extend the calibration to every target",
+        "plan": "Extend the calibration to every target with a published clinical outcome, at least 30 documented toxicity sites and 30 antigens targeted without organ toxicity, using a threshold that at least two donors must reach, in each of two successive data releases, and report the overlap. In parallel, stain GPRC5D in tongue filiform papillae, nail, and hair follicles, the cells the pooled data barely sample.",
+        "outcomes": "A quarter or more of toxicity sites at or below the donor-replicated tolerated maximum in both releases would show that no RNA-share threshold separates the groups. At least 90% above it would mean a calibrated threshold could clear targets on RNA alone. Shares in between would support RNA as a flag that needs protein checks."
+      },
+      {
+        "title": "Calibrate on protein and register predictions",
+        "plan": "For the larger panel, measure target protein by quantitative staining or mass spectrometry in the flagged cell types and at every toxicity site, and compare how well protein, RNA share, and RNA level each separate toxicity sites from tolerated ones. Register predictions for targets entering trials and compare them with the toxicities later reported.",
+        "outcomes": "Protein that separates the two groups where RNA does not would make protein measurement a required step in target screening. Partial separation would point to combining protein with donor-replicated RNA. No separation by either would suggest that access, presentation, or T-cell potency, more than expression, drives on-target, off-tumor harm."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "What does this mean for RNA flags such as DLL3 in brain oligodendrocyte precursors?",
+      "a": "A flag of that kind is a reason to measure protein, and its RNA level alone neither confirms nor dismisses it. In our pooled data, *DLL3* in adult brain oligodendrocyte precursors lies above the *CTAG2* maximum and below every recovered toxicity site. Unlike the *CTAG2* peak, it recurs across more than a hundred datasets, which makes it a firmer reason to stain those cells for the protein. Comparisons anchored to a target with known toxicity, such as the share of *ERBB2* RNA made as the d16HER2 variant in heart and in tumors, avoid this calibration problem because they ask whether a new drug's margin differs from a known one."
+    },
+    {
+      "q": "Does CTAG2 RNA in some people's immune cells matter for therapies aimed at LAGE-1?",
+      "a": "It may. Besides the donor who set the maximum, two donors of an Asian immune cohort carried *CTAG2* RNA in 16.0% and 13.1% of their naive CD8 T cells [21]. Lete-cel recognizes a peptide shared by NY-ESO-1 and LAGE-1a, and cytopenias were among its most common adverse events in 18 treated patients [10], although cytopenias also follow the chemotherapy given before infusion. No one has tested whether such people's blood cells present the LAGE-1a peptide, and a test would show whether *CTAG2* RNA in blood deserves a look before treatment."
+    },
+    {
+      "q": "Why might GPRC5D's toxicity sites score so low?",
+      "a": "GPRC5D is expressed in differentiating cells that make hard keratin, in the hair shaft, the nail, and the filiform papillae of the tongue [22], structures that dissociated single-cell samples rarely capture. The pooled adult data held one hair-follicle cell type, 3,294 keratinocytes from one dataset whose gene list lacks *GPRC5D*, and the tongue keratinocytes came from three donors in one study. In the November 2025 release, a study of arm and facial skin from 20 donors found *GPRC5D* RNA in 37.0% of suprabasal keratinocytes and in 7.4% of its other cells, possibly from hair-follicle cells or RNA released from them. A site can thus be missed because the right cells were never sampled, which no threshold can correct."
+    }
+  ],
+  "prior_art": "Single-cell data from healthy tissue have flagged CD19 on brain mural cells [23] and mapped off-tumor expression of CAR-T targets [24][1], and their use for target safety has been discussed [25]. The closest result is a study that compared the single-cell expression of five CAR-T targets in blood cancers with toxicity rates pooled across their trials (blood-cell toxicity, neurotoxicity, and cytokine release syndrome) and found no significant correlation [3]; it did not score organ-specific toxicity sites or antigens tolerated in patients. Target-discovery methods use targets tested in humans, or regarded as safe, as references [2][26]. We add a two-sided calibration at the level of cell types, with named tolerated antigens and documented toxicity sites scored by the same statistic in two collections, the cost of lowering the threshold, and the findings that the tolerated antigen's peak rests on one donor and that a toxicity site can cross the threshold between data releases.",
+  "data": [
+    {
+      "name": "CZ CELLxGENE Discover",
+      "detail": "Raw counts of 15 genes in 333 human datasets as published in late 2023 (mostly the source files of the Census 2023-12-15 release, the rest other public versions of 2023, each listed with its URL in the analysis folder; tissue groups from the Census 2025-11-08 release); 17.8 million healthy adult cells in 226 datasets. For a sensitivity analysis, counts of *GPRC5D* and the tolerated antigens in skin, tongue, and mucosa from the Census 2025-11-08 release.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        },
+        {
+          "label": "CELLxGENE Census",
+          "url": "https://chanzuckerberg.github.io/cellxgene-census/"
+        }
+      ]
+    },
+    {
+      "name": "Human Protein Atlas v26, single-cell data",
+      "detail": "Per-cell read counts and cluster annotations; 1,214 clusters in 36 tissues.",
+      "links": [
+        {
+          "label": "v26.proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/about/download"
+        }
+      ]
+    },
+    {
+      "name": "Cell Ontology and Uberon",
+      "detail": "Releases of 2026-11-13 and 2026-11-05, for cell classes and tissue groups.",
+      "links": [
+        {
+          "label": "obofoundry.org",
+          "url": "https://obofoundry.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Wen et al. 2022, Frontiers in Immunology. “Single-cell RNA-Seq reveals the potential risk of anti-mesothelin CAR T Cell therapy toxicity to different organs in humans.”",
+      "url": "https://doi.org/10.3389/fimmu.2022.807915"
+    },
+    {
+      "n": 2,
+      "text": "Testa et al. 2025, Genome Medicine. “SCAN-ACT: adoptive T cell therapy target discovery through single-cell transcriptomics.”",
+      "url": "https://doi.org/10.1186/s13073-025-01514-9"
+    },
+    {
+      "n": 3,
+      "text": "Thomas et al. 2025, Computers in Biology and Medicine. “The role of single cell transcriptomics for efficacy and toxicity profiling of chimeric antigen receptor (CAR) T cell therapies.”",
+      "url": "https://doi.org/10.1016/j.compbiomed.2025.110332"
+    },
+    {
+      "n": 4,
+      "text": "CZI Cell Science Program et al. 2025, Nucleic Acids Research. “CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data.”",
+      "url": "https://doi.org/10.1093/nar/gkae1142"
+    },
+    {
+      "n": 5,
+      "text": "Karlsson et al. 2021, Science Advances. “A single–cell type transcriptomics map of human tissues.”",
+      "url": "https://doi.org/10.1126/sciadv.abh2169"
+    },
+    {
+      "n": 6,
+      "text": "Parkhurst et al. 2011, Molecular Therapy. “T Cells Targeting Carcinoembryonic Antigen Can Mediate Regression of Metastatic Colorectal Cancer but Induce Severe Transient Colitis.”",
+      "url": "https://doi.org/10.1038/mt.2010.272"
+    },
+    {
+      "n": 7,
+      "text": "Lamers et al. 2013, Molecular Therapy. “Treatment of Metastatic Renal Cell Carcinoma With CAIX CAR-engineered T cells: Clinical Evaluation and Management of On-target Toxicity.”",
+      "url": "https://doi.org/10.1038/mt.2013.17"
+    },
+    {
+      "n": 8,
+      "text": "Chari et al. 2022, New England Journal of Medicine. “Talquetamab, a T-Cell–Redirecting GPRC5D Bispecific Antibody for Multiple Myeloma.”",
+      "url": "https://doi.org/10.1056/NEJMoa2204591"
+    },
+    {
+      "n": 9,
+      "text": "D'Angelo et al. 2024, The Lancet. “Afamitresgene autoleucel for advanced synovial sarcoma and myxoid round cell liposarcoma (SPEARHEAD-1): an international, open-label, phase 2 trial.”",
+      "url": "https://doi.org/10.1016/S0140-6736(24)00319-2"
+    },
+    {
+      "n": 10,
+      "text": "Altan et al. 2025, Clinical Cancer Research. “Safety and Tolerability of Letetresgene Autoleucel (GSK3377794): Pilot Studies in Patients with Advanced Non–Small Cell Lung Cancer.”",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-24-1591"
+    },
+    {
+      "n": 11,
+      "text": "Chapuis et al. 2019, Nature Medicine. “T cell receptor gene therapy targeting WT1 prevents acute myeloid leukemia relapse post-transplant.”",
+      "url": "https://doi.org/10.1038/s41591-019-0472-9"
+    },
+    {
+      "n": 12,
+      "text": "Madissoon et al. 2020, Genome Biology. “scRNA-seq assessment of the human lung, spleen, and esophagus tissue stability after cold preservation.”",
+      "url": "https://doi.org/10.1186/s13059-019-1906-x"
+    },
+    {
+      "n": 13,
+      "text": "Van Oekelen et al. 2021, Nature Medicine. “Neurocognitive and hypokinetic movement disorder with features of parkinsonism after BCMA-targeting CAR-T cell therapy.”",
+      "url": "https://doi.org/10.1038/s41591-021-01564-7"
+    },
+    {
+      "n": 14,
+      "text": "Marella et al. 2022, Journal of Histochemistry & Cytochemistry. “Comprehensive BCMA Expression Profiling in Adult Normal Human Brain Suggests a Low Risk of On-target Neurotoxicity in BCMA-targeting Multiple Myeloma Therapy.”",
+      "url": "https://doi.org/10.1369/00221554221079579"
+    },
+    {
+      "n": 15,
+      "text": "Morgan et al. 2013, Journal of Immunotherapy. “Cancer Regression and Neurological Toxicity Following Anti-MAGE-A3 TCR Gene Therapy.”",
+      "url": "https://doi.org/10.1097/CJI.0b013e3182829903"
+    },
+    {
+      "n": 16,
+      "text": "Tabula Sapiens Consortium 2022, Science. “The Tabula Sapiens: A multiple-organ, single-cell transcriptomic atlas of humans.”",
+      "url": "https://doi.org/10.1126/science.abl4896"
+    },
+    {
+      "n": 17,
+      "text": "Morgan et al. 2010, Molecular Therapy. “Case Report of a Serious Adverse Event Following the Administration of T Cells Transduced With a Chimeric Antigen Receptor Recognizing ERBB2.”",
+      "url": "https://doi.org/10.1038/mt.2010.24"
+    },
+    {
+      "n": 18,
+      "text": "Dorff et al. 2024, Nature Medicine. “PSCA-CAR T cell therapy in metastatic castration-resistant prostate cancer: a phase 1 trial.”",
+      "url": "https://doi.org/10.1038/s41591-024-02979-8"
+    },
+    {
+      "n": 19,
+      "text": "Johnson et al. 2009, Blood. “Gene therapy with human and mouse T-cell receptors mediates cancer regression and targets normal tissues expressing cognate antigen.”",
+      "url": "https://doi.org/10.1182/blood-2009-03-211714"
+    },
+    {
+      "n": 20,
+      "text": "Qi et al. 2022, Nature Medicine. “Claudin18.2-specific CAR T cells in gastrointestinal cancers: phase 1 trial interim results.”",
+      "url": "https://doi.org/10.1038/s41591-022-01800-8"
+    },
+    {
+      "n": 21,
+      "text": "Kock et al. 2025, Cell. “Asian diversity in human immune cells.”",
+      "url": "https://doi.org/10.1016/j.cell.2025.02.017"
+    },
+    {
+      "n": 22,
+      "text": "Inoue et al. 2004, Journal of Investigative Dermatology. “The RAIG Family Member, GPRC5D, Is Associated with Hard-Keratinized Structures.”",
+      "url": "https://doi.org/10.1046/j.0022-202x.2004.12628.x"
+    },
+    {
+      "n": 23,
+      "text": "Parker et al. 2020, Cell. “Single-Cell Analyses Identify Brain Mural Cells Expressing CD19 as Potential Off-Tumor Targets for CAR-T Immunotherapies.”",
+      "url": "https://doi.org/10.1016/j.cell.2020.08.022"
+    },
+    {
+      "n": 24,
+      "text": "Zhang et al. 2021, Frontiers in Immunology. “Single-Cell Analysis of Target Antigens of CAR-T Reveals a Potential Landscape of “On-Target, Off-Tumor Toxicity”.”",
+      "url": "https://doi.org/10.3389/fimmu.2021.799206"
+    },
+    {
+      "n": 25,
+      "text": "Lareau et al. 2021, Cancer Cell. “Charting the tumor antigen maps drawn by single-cell genomics.”",
+      "url": "https://doi.org/10.1016/j.ccell.2021.11.005"
+    },
+    {
+      "n": 26,
+      "text": "Li et al. 2024, Cell Reports Methods. “Quantifying tumor specificity using Bayesian probabilistic modeling for drug and immunotherapeutic target discovery.”",
+      "url": "https://doi.org/10.1016/j.crmeth.2024.100900"
+    }
+  ],
+  "sketch": "sketches/safe-antigen-calibration.svg"
+}

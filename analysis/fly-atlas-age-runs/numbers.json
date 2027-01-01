@@ -1,0 +1,229 @@
+{
+ "cells": {
+  "body": {
+   "afca_30_70": 179679,
+   "all_nuclei": 276273,
+   "day5_fca": 96594
+  },
+  "head": {
+   "afca_30_70": 189670,
+   "all_nuclei": 289981,
+   "day5_fca": 100311
+  }
+ },
+ "design": {
+  "age_step_days": 20,
+  "ages_days": [
+   5,
+   30,
+   50,
+   70
+  ],
+  "each_group_one_run": true,
+  "groups_per_run": [
+   3
+  ],
+  "libraries_per_group": [
+   6
+  ],
+  "libraries_per_run": [
+   18
+  ],
+  "n_groups": 12,
+  "n_libraries": 72,
+  "n_runs": 4,
+  "run_map": {
+   "body_female_30": 2,
+   "body_female_50": 3,
+   "body_female_70": 4,
+   "body_male_30": 1,
+   "body_male_50": 2,
+   "body_male_70": 4,
+   "head_female_30": 1,
+   "head_female_50": 3,
+   "head_female_70": 4,
+   "head_male_30": 1,
+   "head_male_50": 2,
+   "head_male_70": 3
+  },
+  "runs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shared_runs": {
+   "body": [
+    {
+     "groups": [
+      "female_30",
+      "male_50"
+     ],
+     "run": 2
+    },
+    {
+     "groups": [
+      "female_70",
+      "male_70"
+     ],
+     "run": 4
+    }
+   ],
+   "head": [
+    {
+     "groups": [
+      "female_30",
+      "male_30"
+     ],
+     "run": 1
+    },
+    {
+     "groups": [
+      "female_50",
+      "male_70"
+     ],
+     "run": 3
+    }
+   ]
+  }
+ },
+ "identity_max_abs_diff": 1.23634e-14,
+ "identity_n_cell_types": 19,
+ "models": {
+  "cns_neuron": {
+   "fdr05_A": 4976,
+   "fdr05_B": 4259,
+   "n_genes": 9318,
+   "n_libraries": 36,
+   "rho": 0.611368,
+   "rho_2dp": 0.61,
+   "rho_3dp": 0.611
+  },
+  "df_A": 33,
+  "df_B": 30,
+  "ensheathing_glia": {
+   "fdr05_A": 976,
+   "fdr05_B": 443,
+   "n_genes": 5335,
+   "n_libraries": 36,
+   "rho": 0.413194,
+   "rho_2dp": 0.41,
+   "rho_3dp": 0.413
+  },
+  "glia": {
+   "fdr05_A": 2973,
+   "fdr05_B": 2359,
+   "n_genes": 9352,
+   "n_libraries": 36,
+   "rho": 0.334271,
+   "rho_2dp": 0.33,
+   "rho_3dp": 0.334
+  },
+  "n_cell_types": 19,
+  "n_cell_types_body": 12,
+  "n_cell_types_head": 7,
+  "rho_median_2dp": 0.32,
+  "rho_range_2dp": [
+   0.04,
+   0.61
+  ]
+ },
+ "qc": {
+  "body_female_30": {
+   "median_counts_0dp": 1126.0,
+   "nuclei": 29404,
+   "run": 2
+  },
+  "body_female_50": {
+   "median_counts_0dp": 980.0,
+   "nuclei": 21757,
+   "run": 3
+  },
+  "body_female_70": {
+   "median_counts_0dp": 1296.0,
+   "nuclei": 37879,
+   "run": 4
+  },
+  "body_male_30": {
+   "median_counts_0dp": 936.0,
+   "nuclei": 55092,
+   "run": 1
+  },
+  "body_male_50": {
+   "median_counts_0dp": 983.0,
+   "nuclei": 23463,
+   "run": 2
+  },
+  "body_male_70": {
+   "median_counts_0dp": 996.0,
+   "nuclei": 12084,
+   "run": 4
+  },
+  "head_female_30": {
+   "median_counts_0dp": 1017.0,
+   "nuclei": 36318,
+   "run": 1
+  },
+  "head_female_50": {
+   "median_counts_0dp": 915.0,
+   "nuclei": 24715,
+   "run": 3
+  },
+  "head_female_70": {
+   "median_counts_0dp": 1473.0,
+   "nuclei": 35413,
+   "run": 4
+  },
+  "head_male_30": {
+   "median_counts_0dp": 994.0,
+   "nuclei": 25490,
+   "run": 1
+  },
+  "head_male_50": {
+   "median_counts_0dp": 1256.0,
+   "nuclei": 48860,
+   "run": 2
+  },
+  "head_male_70": {
+   "median_counts_0dp": 1305.0,
+   "nuclei": 18874,
+   "run": 3
+  }
+ },
+ "rox": {
+  "glia_rox1_tA_1dp": -0.2,
+  "glia_rox1_tB_1dp": -8.1,
+  "glia_rox2_fdrA_3dp": 0.011,
+  "glia_rox2_tA_2dp": 3.33,
+  "max_abs_rox1_tA_1dp": 3.3,
+  "max_abs_rox1_tB_0dp": 35.0,
+  "max_abs_rox1_tB_1dp": 34.9,
+  "max_abs_rox1_tB_cell": "body fat cell",
+  "n_rox1_fdrA_05": 5,
+  "n_rox1_fdrB_05": 10,
+  "n_rox1_types": 19,
+  "neuron_rox1_tA_1dp": 0.6,
+  "neuron_rox1_tB_1dp": -11.4
+ },
+ "sex_contrast": {
+  "body": {
+   "min_age_counts": {
+    "30": 1,
+    "50": 8,
+    "70": 2
+   },
+   "n_min_at_same_run": 2,
+   "n_types": 11,
+   "same_run_age": 70
+  },
+  "head": {
+   "min_age_counts": {
+    "30": 4,
+    "70": 2
+   },
+   "n_min_at_same_run": 4,
+   "n_types": 6,
+   "same_run_age": 30
+  }
+ }
+}

@@ -1,0 +1,229 @@
+{
+  "slug": "znf638-ncoa5-dr5",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "Gene function",
+    "Co-essentiality",
+    "Apoptosis"
+  ],
+  "title": "SAFB partners ZNF638 and NCOA5 may restrain DR5–caspase-8 apoptosis, unlike core HUSH subunits TASOR and MPP8",
+  "short": "ZNF638, NCOA5, and DR5",
+  "card": "ZNF638 and NCOA5 may restrain DR5–caspase-8 apoptosis in cancer cells, as their CRISPR dependency profiles resemble those of the known brake c-FLIP. TRAIL-receptor cancer drugs aim to trigger that pathway.",
+  "significance": "Two little-studied nuclear proteins, ZNF638 and NCOA5, may keep cancer cells alive by holding back the cell's own death receptor, DR5. Across about 1,200 cancer cell lines, the lines hurt most by losing either gene tend to be those hurt most by losing c-FLIP, the known brake on DR5 signaling, and helped most by losing DR5 or caspase-8. Among some 17,000 genes, only TRAIL, the ligand of DR5, shows the same pattern, and knocking down *ZNF638* raises DR5 RNA in leukemia cells. ZNF638 also works with HUSH, a gene-silencing complex, yet its core subunits TASOR and MPP8 show no such link. If confirmed, the pair would join c-FLIP as a gatekeeper of death-receptor apoptosis, a pathway that TRAIL-receptor drugs aim to trigger in cancer.",
+  "summary": "We propose that ZNF638 and NCOA5, two nuclear proteins that bind the RNA-binding protein SAFB [1], may keep cells alive by restraining apoptosis through death receptor 5 (DR5, encoded by *TNFRSF10B*) and caspase-8. Activated DR5 recruits the adaptor FADD and caspase-8, which starts apoptosis. The protein c-FLIP (encoded by *CFLAR*), a catalytically inactive relative of caspase-8, limits this step [2] (Fig. 1A). In DepMap CRISPR screens of 1,178 cancer cell lines (release 24Q4) [3][4], *ZNF638* and *NCOA5* were each other's closest fitness partner (r = 0.504). Both tracked *CFLAR* (0.426 and 0.372, second for each) and ran opposite to *TNFRSF10B* (−0.271 and −0.252) and *CASP8* (−0.232 and −0.209), which were the two most negative partners of each gene among 17,915 (Fig. 1B, C). The lines hurt most by losing either gene thus tend to be those hurt most by losing c-FLIP and helped most by losing DR5 or caspase-8. This is the signature of cells held back from death-receptor apoptosis. Removing lineage means left these ranks unchanged, and the pattern was stronger in 134 brain and nerve-tissue lines, where *ZNF638* tracked *CFLAR* at 0.631 and opposed *TNFRSF10B* at −0.411 (Fig. 1D).\n\nThe pattern is rare. For each of 17,201 genes scored in at least 90% of lines, we asked whether DR5 and caspase-8 were among its five most negative partners and c-FLIP among its ten most positive. This count is exploratory, and its cut-offs match the pair's own ranks. Only *ZNF638*, *NCOA5*, and *TNFSF10*, which encodes TRAIL, the ligand of DR5, met all three conditions (Fig. 1E). ZNF638 also recruits the HUSH (human silencing hub) complex to silence retroviral DNA [5], but the core HUSH subunits *TASOR* and *MPHOSPH8* (MPP8) showed no such pattern. DR5 ranked 13,188 and 11,788 among their negative partners. A separate experiment supports the link. A genome-wide Perturb-seq screen of K562 leukemia cells knocked down each expressed gene in turn and read out RNA in single cells [6]. Knocking down *ZNF638* raised *TNFRSF10B* RNA (z = 0.452), placing it in the top 0.8% of 10,672 knockdowns (Fig. 1F).\n\nThe evidence has limits. In a genetic-interaction map of HAP1 cells [7][8], *NCOA5* was again the closest partner of *ZNF638* (0.514). However, the *ZNF638* profile resembled those of the HUSH subunits *PPHLN1* (0.429) and *TASOR* (0.382) and showed no death-receptor pattern, with *CFLAR*, *TNFRSF10B*, and *CASP8* at 0.05 to 0.11 (Fig. 2A). *PPHLN1* partly shares the DepMap pattern, so the separation holds for the core subunits only. In cancer cell line proteomics [9], ZNF638 and NCOA5 levels rose and fell together (0.455) and both ran opposite to caspase-8 protein (−0.441 and −0.463), while DR5 protein showed no relation (Fig. 2B, C). In glioblastoma cells, ZNF638 knockdown triggers an antiviral response to double-stranded RNA without slowing the A172 line [10], which DepMap scores as weakly dependent. In K562 cells it also raised the stress genes *ATF4* and *DDIT3*, so DR5 may rise as part of a general stress response. Neither gene is strongly essential on average (median knockout effect −0.200 for *ZNF638*). The claim therefore concerns a dependency and leaves the mechanism open. In cancer cell lines, losing ZNF638 or NCOA5 may cause death through DR5 and caspase-8 that c-FLIP opposes, and a rescue experiment can test this directly.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Schematic of TRAIL, DR5, caspase-8, and c-FLIP with ZNF638 and NCOA5 proposed to restrain DR5; ranked co-dependency curves for ZNF638 and NCOA5 with NCOA5 or ZNF638 and CFLAR at the top and CASP8 and TNFRSF10B at the bottom; a heat map of ten genes against c-FLIP, DR5, and caspase-8 in all and CNS lines; a log-scale scatter of DR5 and caspase-8 ranks for every gene with ZNF638, NCOA5, and TNFSF10 in the corner; and a histogram of TNFRSF10B RNA changes across knockdowns with ZNF638 in the upper tail.",
+      "caption": "Across DepMap, *ZNF638* and *NCOA5* knockout effects track c-FLIP and oppose DR5 and caspase-8, a pattern shared only by TRAIL and absent from core HUSH subunits. (A) TRAIL activates DR5, which recruits caspase-8 to start apoptosis; c-FLIP limits caspase-8 activation [2]. The dashed link is the proposal tested here; ZNF638 also recruits HUSH [5]. (B, C) Pearson correlation of every gene's knockout effects with those of *ZNF638* (B) and *NCOA5* (C) across 1,178 cell lines, ranked from most positive to most negative among 17,915 genes. (D) Correlations of ten genes with knockout of *CFLAR* (c-FLIP), *TNFRSF10B* (DR5), and *CASP8* (caspase-8) in all lines and in 134 brain and nerve-tissue (CNS) lines. (E) For each of 17,201 genes, the rank of DR5 (horizontal) and caspase-8 (vertical) among its most negative partners; the dashed box marks the five most negative partners; *ZNF638* and *NCOA5* share a point (exploratory; the cut-offs match the pair's own ranks). (F) Change in *TNFRSF10B* RNA after each of 10,672 gene knockdowns in K562 cells (z relative to non-targeting cells), with lines marking the *ZNF638* and *NCOA5* knockdowns (exploratory); the vertical axis is logarithmic.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Ranked HAP1 genetic-interaction profile correlations with ZNF638, with NCOA5, PPHLN1, and TASOR at the top and CASP8, TNFRSF10B, and CFLAR near zero; and lollipop plots comparing correlations of ZNF638 and NCOA5 with each other and with c-FLIP, DR5, and caspase-8 in DepMap all lines, DepMap CNS lines, HAP1, and proteomics.",
+      "caption": "The ZNF638–NCOA5 partnership recurs in HAP1 genetic interactions and proteomics, but the HAP1 profile shows no death-receptor pattern. (A) Pearson correlation of each HAP1 library gene's genetic-interaction profile across knockouts of 222 query genes with that of *ZNF638*, ranked among 17,711 genes [7]. (B, C) Correlations of *ZNF638* (B) and *NCOA5* (C) with each other and with c-FLIP, DR5, and caspase-8: knockout effects in DepMap (1,178 lines and 134 CNS lines), HAP1 interaction profiles, and lineage-adjusted protein levels in 378 cell line samples [9]. c-FLIP protein was measured in too few samples (36) to show.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Across 1,178 cancer cell lines, DR5 and caspase-8 are the two most negative fitness partners of both *ZNF638* and *NCOA5*, and c-FLIP is the second most positive.",
+      "body": "In DepMap 24Q4 Chronos scores [3][4], *ZNF638* and *NCOA5* were each other's top partner (r = 0.504). For *ZNF638*, *CFLAR* followed at 0.426, and *TNFRSF10B* (−0.271) and *CASP8* (−0.232) were the two most negative of 17,915 genes; for *NCOA5* the values were 0.372, −0.252, and −0.209. After each gene's lineage mean was removed, the ranks were the same (for *ZNF638*: 0.396, −0.263, −0.221; for *NCOA5*: 0.371, −0.268, −0.211). In 134 CNS lines, *ZNF638* gave 0.631 with *CFLAR*, −0.411 with *TNFRSF10B*, and −0.371 with *CASP8*, and *NCOA5* gave 0.546 and −0.379 (with *CASP8* weaker, −0.211). Lines with more *CASP8* RNA also depended more on *ZNF638* (r = −0.221) and *NCOA5* (−0.208) across 1,103 lines with RNA data.",
+      "limitations": "Co-dependency across cell lines is correlational. A shared growth or stress state could link these genes without a direct pathway. All screens come from one consortium.",
+      "data": "DepMap Public 24Q4: CRISPRGeneEffect, Model, OmicsExpressionProteinCodingGenesTPMLogp1",
+      "method": "Pearson correlation of knockout effects across lines (pairwise complete), ranked among all other genes. Lineage adjustment subtracts each lineage's mean (least squares on lineage indicators). CNS lines are those annotated as brain or peripheral nervous system."
+    },
+    {
+      "heading": "Among 17,201 genes, only TRAIL shares the full pattern with the pair, and core HUSH subunits and the SAFB paralogs lack it.",
+      "body": "DR5 ranked among the five most negative partners of 8 genes and caspase-8 among those of 4. Only 3 genes had both, and all 3 also had c-FLIP among their ten most positive partners. These were *ZNF638*, *NCOA5*, and *TNFSF10* (TRAIL). In the 134 CNS lines, only *ZNF638* met all three conditions. For the HUSH subunits *TASOR* and *MPHOSPH8*, DR5 ranked 13,188 and 11,788 among negative partners and caspase-8 12,147 and 3,847; for *MORC2*, DR5 ranked 7,147. *SAFB* and *SAFB2* also lacked the pattern (DR5 at 17,054 and 8,029). The HUSH subunit *PPHLN1* partly shares it (DR5 29, caspase-8 189, c-FLIP 14).",
+      "limitations": "This count is exploratory, and the cut-offs of five and ten partners match the pair's own ranks. TRAIL is a borderline case. With pairwise-complete correlations over all 17,915 genes, as in Fig. 1B to D, caspase-8 ranks sixth among its negative partners. Loss of HUSH itself can cause cell death that is partly caspase-dependent [11], so the contrast with HUSH concerns this co-dependency pattern only.",
+      "data": "DepMap Public 24Q4 (CRISPRGeneEffect, Model)",
+      "method": "Genes scored in at least 90% of lines, missing values set to the gene's mean. For each gene, the rank of DR5 and caspase-8 among its most negative partners and of c-FLIP among its most positive; *TNFRSF10B*, *CASP8*, *CFLAR*, and *FADD* themselves were left out of the count."
+    },
+    {
+      "heading": "Knocking down *ZNF638* in K562 cells raises *TNFRSF10B* RNA, along with stress genes.",
+      "body": "In the genome-wide Perturb-seq screen of Replogle and colleagues [6], *ZNF638* knockdown (51 cells; its own RNA at z = −0.781) raised *TNFRSF10B* RNA to z = 0.452. This rise ranked 88th among 10,672 gene knockdowns (top 0.8%), and within the *ZNF638* knockdown *TNFRSF10B* was the 43rd most increased of 8,248 measured genes. The same knockdown raised *ISG15* (0.365), *ATF4* (0.317), and *DDIT3* (0.243) and left *CASP8* (−0.024) and *CFLAR* (−0.105) close to unchanged. *NCOA5* knockdown lowered its own RNA only to z = −0.315 and did not change *TNFRSF10B* (−0.006).",
+      "limitations": "One cell line, one knockdown, and 51 cells. The rise in interferon and stress genes suggests that DR5 may increase as part of a general stress response to ZNF638 loss. The *NCOA5* knockdown was too weak to test.",
+      "data": "Replogle et al. 2022 K562 genome-wide CRISPRi Perturb-seq, pseudobulk expression z-normalized to non-targeting cells",
+      "method": "The *TNFRSF10B* z-score after *ZNF638* knockdown was ranked among its z-scores after all 10,672 gene knockdowns, which leave out the *TNFRSF10B* knockdown itself and the 585 non-targeting control profiles. The analysis is exploratory."
+    },
+    {
+      "heading": "In HAP1 genetic interactions the pair recurs without the death-receptor pattern; in proteomics both proteins run opposite to caspase-8.",
+      "body": "Across HAP1 screens of 222 query genes [7][8], the interaction profile of *ZNF638* was closest to those of *NCOA5* (0.514), *PPHLN1* (0.429), and, in seventh place, *TASOR* (0.382), while *CFLAR* (0.055), *TNFRSF10B* (0.112), and *CASP8* (0.115) were unremarkable. In proteomics of 378 samples from 375 cell lines [9], after removing lineage means, ZNF638 co-varied with NCOA5 (0.455), SLTM (0.700), SAFB (0.647), and MPP8 (0.483), and ZNF638 and NCOA5 both ran opposite to caspase-8 (−0.441 and −0.463) but not DR5 (−0.075 and −0.006).",
+      "limitations": "HAP1 is a single near-haploid line. If it does not signal through DR5 at rest, the pattern would not appear there. Protein co-variation is not dependency, and c-FLIP protein was measured in only 36 samples.",
+      "data": "BioGRID ORCS release 2.0.19 (qGI scores for the 222 HAP1 query genes of Billmann et al. 2026, one screen record per query gene); CCLE proteomics (Nusinow et al. 2020)",
+      "method": "Pearson correlation of qGI profiles across the 222 query genes, with genes listed twice in a screen left out. Proteins: lineage means removed by least squares, then pairwise-complete Pearson correlation, with both samples of the three lines profiled twice kept."
+    }
+  ],
+  "against": [
+    {
+      "heading": "DR5 may rise as part of a general stress response to ZNF638 loss, without the pair holding DR5 back.",
+      "body": "In K562 cells, *ZNF638* knockdown raised *ISG15*, *ATF4*, and *DDIT3* along with *TNFRSF10B* [6], and in glioblastoma cells it set off an antiviral response to double-stranded RNA [10]. ZNF638 helps silence retroviral DNA [5] and retrotransposons [12], so its loss could release nucleic acids that trigger interferon and stress signaling. DR5 and caspase-8 death are common end points of such signaling. In that case the dependency is real, but DR5 is a downstream effector of a broad response, and the pair would be far less specific gatekeepers than c-FLIP."
+    },
+    {
+      "heading": "The contrast with HUSH is weaker than it looks, since the pair binds HUSH and one HUSH subunit shares part of the pattern.",
+      "body": "ZNF638 recruits HUSH [5], through TASOR according to a 2026 preprint [12], and in HAP1 cells its interaction profile resembles those of *PPHLN1* and *TASOR* more than any death-receptor gene. *PPHLN1* partly shares the DepMap pattern (DR5 29th, c-FLIP 14th), and loss of HUSH itself causes partly caspase-dependent death [11]. The absence of the pattern for *TASOR* and *MPHOSPH8* may therefore reflect differences in how strongly their knockouts act in DepMap screens rather than a separate pathway."
+    },
+    {
+      "heading": "Outside DepMap fitness screens, the evidence linking the pair to DR5 is weak.",
+      "body": "HAP1 genetic interactions show no death-receptor pattern (*TNFRSF10B* 0.112, *CASP8* 0.115) [7]. In cell line proteomics, both proteins run opposite to caspase-8 but not to DR5 protein (−0.075 and −0.006) [9]. The DR5 rise in K562 rests on 51 cells in one line, and the *NCOA5* knockdown there was too weak to test. In A172 glioblastoma cells, ZNF638 knockdown did not slow growth [10]. No experiment has yet asked whether removing DR5 or caspase-8 rescues cells that lose either gene."
+    },
+    {
+      "heading": "The DepMap signal is modest, and the rarity count uses cut-offs matched to the pair's own ranks.",
+      "body": "The correlations with *TNFRSF10B* are −0.271 and −0.252, so most variation in dependency on the pair is unexplained by DR5, and neither gene is strongly essential on average (median effect −0.200 for *ZNF638*). Only three genes met the rule of DR5 and caspase-8 in the bottom five and c-FLIP in the top ten, but the rule matches the pair's own ranks. The count therefore shows how unusual the pair is without testing the pattern independently. All screens come from one consortium, so a shared growth or stress state across those lines could produce the pattern."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check other screens and stress controls",
+        "plan": "Test the death-receptor pattern of *ZNF638* and *NCOA5* in the Sanger Project Score screens and the DEMETER2 RNAi screens, with lineage controlled. Ask whether the lines most dependent on either gene respond more to TRAIL or DR5 agonists in public drug-response screens. In the K562 Perturb-seq data, compare the *TNFRSF10B* rise after *ZNF638* knockdown with knockdowns that raise *ATF4* and *DDIT3* as much.",
+        "outcomes": "A pattern that recurs in another consortium's screens, with dependent lines more sensitive to DR5 activation, would support a specific link worth testing in the lab. A DR5 rise no larger than after stress-matched knockdowns would favor a general stress route, and no pattern outside DepMap would suggest a feature of one screen set."
+      },
+      {
+        "title": "Rescue knockouts by removing DR5",
+        "plan": "In two cancer cell lines that depend on *ZNF638* in DepMap and grow better without *TNFRSF10B*, knock out *ZNF638* or *NCOA5*, alone and together with *TNFRSF10B* or *CASP8*, and measure growth, DR5 on the cell surface, and cleavage of caspase-8 and caspase-3, compared with non-targeting controls.",
+        "outcomes": "In both lines, more surface DR5 and caspase-8 cleavage, with at least half of the growth deficit restored by removing DR5 or caspase-8, would show that the pair restrains death-receptor apoptosis. Rescue between a fifth and a half would leave DR5 as part of the cause, and less than a fifth would point elsewhere, such as the antiviral response."
+      },
+      {
+        "title": "Find how the pair holds back DR5",
+        "plan": "In a panel of dependent lines from several lineages, including brain and nerve-tissue lines, deplete ZNF638 or NCOA5 acutely and measure *TNFRSF10B* transcription and RNA stability, c-FLIP protein, and binding of ZNF638, NCOA5, and SAFB at the *TNFRSF10B* gene or its RNA. Test whether extra c-FLIP or loss of TASOR changes the effect of removing DR5.",
+        "outcomes": "A DR5 rise through transcription or RNA stability, with the proteins bound at *TNFRSF10B* and rescue by c-FLIP, would give the pair a direct role in the pathway. A rise without binding would suggest an indirect route through stress, and a pattern seen only in brain lines would narrow it to that lineage."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How might ZNF638 and NCOA5 hold back DR5?",
+      "a": "The data do not say. ZNF638 binds SAFB and helps silence retroelements with HUSH [1][5][12], and its loss sets off an antiviral response to double-stranded RNA in glioblastoma cells [10]. In K562 cells its knockdown raised interferon and stress genes along with *TNFRSF10B*. One possibility is that unsilenced RNA triggers stress signals that raise DR5. Another is that the pair acts on DR5 or caspase-8 more directly. Measuring DR5 RNA and protein after knockout, with and without blocking the antiviral sensors, would separate the two."
+    },
+    {
+      "q": "Would cells low in ZNF638 or NCOA5 respond better to drugs that activate DR5?",
+      "a": "If the pair restrains DR5 signaling, cells with less of either protein should be more sensitive to TRAIL or DR5 agonists, which have so far shown limited activity in patients [2]. Partial knockdown of *ZNF638* followed by a TRAIL dose-response in lines that resist TRAIL would test this prediction directly."
+    }
+  ],
+  "prior_art": "The physical association is known. SAFB1 pulls down NCOA5 and ZNF638 independently of RNA [1], and hu.MAP 3.0 lists predicted complexes that group ZNF638 and NCOA5 with SLTM and with the HUSH subunit PPHLN1 [13]. ZNF638 recruits HUSH to unintegrated retroviral DNA [5], and two 2026 preprints describe a SAFB–ZNF638 complex that recruits HUSH through TASOR [12] and a need for ZNF638 in HUSH–MORC2 heterochromatin on neural genes [14]. The pair is therefore not separate from HUSH as a complex, and the contrast here concerns the death-receptor dependency. A DepMap co-dependency has revealed a caspase-8-dependent vulnerability before, in VPS37A, which acts through MAP3K7, NF-κB, and c-FLIP [15]. We found no report linking ZNF638 or NCOA5 to DR5, caspase-8, or c-FLIP. We add that link, its specificity among all genes, its absence from core HUSH subunits, and the DR5 rise after *ZNF638* knockdown.",
+  "data": [
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos gene effects, model table, and RNA for 1,178 cancer cell lines.",
+      "links": [
+        {
+          "label": "plus.figshare.com (24Q4)",
+          "url": "https://plus.figshare.com/articles/dataset/DepMap_24Q4_Public/27993248"
+        }
+      ]
+    },
+    {
+      "name": "BioGRID ORCS 2.0.19 (Billmann et al. 2026 HAP1 screens)",
+      "detail": "qGI scores for 222 HAP1 query genes, one screen record per query gene.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org",
+          "url": "https://orcs.thebiogrid.org/"
+        }
+      ]
+    },
+    {
+      "name": "Replogle et al. 2022 Perturb-seq",
+      "detail": "K562 genome-wide CRISPRi screen, pseudobulk expression z-normalized to non-targeting cells (11,258 profiles: 10,673 gene knockdowns and 585 non-targeting controls).",
+      "links": [
+        {
+          "label": "plus.figshare.com 20029387",
+          "url": "https://plus.figshare.com/articles/dataset/_/20029387"
+        }
+      ]
+    },
+    {
+      "name": "CCLE proteomics (Nusinow et al. 2020)",
+      "detail": "Normalized protein quantification for 378 cell line samples.",
+      "links": [
+        {
+          "label": "gygi.hms.harvard.edu",
+          "url": "https://gygi.hms.harvard.edu/publications/ccle.html"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Ilık et al. 2024, Nature. “Autonomous transposons tune their sequences to ensure somatic suppression.”",
+      "url": "https://doi.org/10.1038/s41586-024-07081-0"
+    },
+    {
+      "n": 2,
+      "text": "von Karstedt, Montinaro and Walczak 2017, Nature Reviews Cancer. “Exploring the TRAILs less travelled: TRAIL in cancer biology and therapy.”",
+      "url": "https://doi.org/10.1038/nrc.2017.28"
+    },
+    {
+      "n": 3,
+      "text": "Tsherniak et al. 2017, Cell. “Defining a cancer dependency map.”",
+      "url": "https://doi.org/10.1016/j.cell.2017.06.010"
+    },
+    {
+      "n": 4,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 5,
+      "text": "Zhu et al. 2018, Nature. “NP220 mediates silencing of unintegrated retroviral DNA.”",
+      "url": "https://doi.org/10.1038/s41586-018-0750-6"
+    },
+    {
+      "n": 6,
+      "text": "Replogle et al. 2022, Cell. “Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.”",
+      "url": "https://doi.org/10.1016/j.cell.2022.05.013"
+    },
+    {
+      "n": 7,
+      "text": "Billmann et al. 2026, Cell. “Global genetic interaction network of a human cell maps conserved principles and informs functional interpretation of gene co-essentiality profiles.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.03.044"
+    },
+    {
+      "n": 8,
+      "text": "Oughtred et al. 2021, Protein Science. “The BioGRID database: a comprehensive biomedical resource of curated protein, genetic, and chemical interactions.”",
+      "url": "https://doi.org/10.1002/pro.3978"
+    },
+    {
+      "n": 9,
+      "text": "Nusinow et al. 2020, Cell. “Quantitative proteomics of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.12.023"
+    },
+    {
+      "n": 10,
+      "text": "Seetharam et al. 2025, Journal of Clinical Investigation. “Activating antiviral immune responses potentiates immune checkpoint inhibition in glioblastoma models.”",
+      "url": "https://doi.org/10.1172/JCI183745"
+    },
+    {
+      "n": 11,
+      "text": "Lehner 2025, Annual Review of Biochemistry. “Silencing by the HUSH epigenetic transcriptional repressor complex.”",
+      "url": "https://doi.org/10.1146/annurev-biochem-020425-045352"
+    },
+    {
+      "n": 12,
+      "text": "Metali et al. 2026, bioRxiv (preprint). “The MSON complex couples non-self RNA recognition to HUSH-mediated recruitment and heterochromatin formation.”",
+      "url": "https://doi.org/10.64898/2026.12.08.772238"
+    },
+    {
+      "n": 13,
+      "text": "Fischer et al. 2025, Molecular Systems Biology. “hu.MAP3.0: atlas of human protein complexes by integration of >25,000 proteomic experiments.”",
+      "url": "https://doi.org/10.1038/s44320-025-00121-5"
+    },
+    {
+      "n": 14,
+      "text": "Ong et al. 2026, bioRxiv (preprint). “ZNF638 protects long neural genes from passenger retroelements.”",
+      "url": "https://doi.org/10.64898/2026.12.01.770484"
+    },
+    {
+      "n": 15,
+      "text": "Hattori et al. 2026, Cancer Gene Therapy. “VPS37A loss creates CASP8-dependent vulnerability via the MAP3K7–NF-κB–CFLAR axis.”",
+      "url": "https://doi.org/10.1038/s41417-026-01054-3"
+    }
+  ],
+  "sketch": "sketches/znf638-ncoa5-dr5.svg"
+}

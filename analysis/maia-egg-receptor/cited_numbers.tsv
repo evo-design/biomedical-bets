@@ -1,0 +1,17 @@
+number	field	source	note
+1	summary; evidence[0].body; evidence[0].method; evidence[3].body; evidence[4].body; against[2].body; figures[0].caption	parameter	expression threshold of 1 FPKM, RPKM, TPM, or counts per million; 1 μg/ml antibody in the hamster test is from Vondrakova et al. 2022 [1]
+0.01	figures[0].caption; figures[1].caption	parameter	offset added before plotting on a log scale
+2	evidence[0].method	parameter	log2(FPKM + 1), the deposited GSE107746 transform
+90	figures[1].caption	parameter	ultrafast bootstrap support shown at 90 or more
+1,000	figures[1].caption; evidence[3].method	parameter	IQ-TREE ultrafast bootstrap replicates
+0.2	figures[1].caption	parameter	scale bar length in substitutions per site
+14	figures[1].caption; evidence[4].body	parameter	immunogen of the monoclonal antibody MAB3126 named in [1]: FCRL3 residues 14 to 569, the range given on the supplier's datasheet (not stated in [1])
+569	figures[1].caption; evidence[4].body	parameter	immunogen of the monoclonal antibody MAB3126: FCRL3 residues 14 to 569 (supplier's datasheet)
+3	evidence[4].body; against[3].body	[1]	sperm incubated 3 hours with the antibody before eggs were added (Vondrakova et al. 2022 [1]); also three egg and three reference pools in GDS3256 (n_pools in numbers.json)
+116	evidence[3].data; data[5]	identifier	Ensembl release 116
+20	terms.levels[1].plan	parameter	at least 20 donated mature eggs in the proposed RT-qPCR experiment
+10	evidence[4].method	parameter	gap open penalty 10 (also 10 + 10 follicular-fluid samples in numbers.json)
+0.5	evidence[4].method	parameter	gap extend penalty 0.5
+185	summary	identifier	UniProt entry version of Q96P31 (last annotation update November 4, 2026), accessed December 29, 2026
+3126	evidence[4].body	identifier	catalog number of the monoclonal antibody (MAB3126) named in the methods of Vondrakova et al. 2022 [1]
+5,962	evidence[2].body	[18]	proteins detected in the granulosa cell proteome (Beschta et al. 2021 [18], Results); the supplementary proteinGroups sheet has 5,962 rows, 9 of them decoy or contaminant entries

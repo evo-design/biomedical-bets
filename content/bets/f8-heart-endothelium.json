@@ -1,0 +1,233 @@
+{
+  "slug": "f8-heart-endothelium",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Hematology",
+  "modality": "Gene function",
+  "topics": [
+    "Species differences",
+    "Coagulation",
+    "Endothelium"
+  ],
+  "title": "Human heart and skeletal-muscle endothelium may express factor VIII mRNA where mouse endothelium does not",
+  "short": "Factor VIII in heart vessels",
+  "card": "Most endothelial cells of human heart and skeletal muscle carry mRNA for the clotting protein factor VIII, while mouse ones almost never do. Mouse maps of its production may miss human sources.",
+  "significance": "The cells lining blood vessels in the human heart and skeletal muscle may switch on the gene for the clotting protein factor VIII, while the same cells in mice almost never do. Public single-cell atlases show this contrast, and rat hearts resemble human ones. Mouse studies concluded that factor VIII comes almost entirely from liver vessels. This conclusion shapes how its production and release are studied and how therapies that make it in vessel-lining cells are designed. If human heart and muscle vessels do make it, the standard laboratory mouse would give an incomplete map of where a major blood protein is made in people, missing sources outside the liver. Standard hemophilia models are unaffected, because patients and knockout mice lack working factor VIII in every cell.",
+  "summary": "We propose that endothelial cells of human heart and skeletal muscle express the factor VIII gene (*F8*), whereas the matching mouse endothelial cells do not. Mouse genetics showed that endothelial cells are the principal and possibly exclusive source of plasma factor VIII [1], and reporter mice place it in liver sinusoidal endothelium [2]. In mice, *F8* RNA is found in lymphatic endothelium and, among blood-vessel endothelium, only in liver sinusoids, kidney glomeruli, and some lymph node venules, not in capillaries [3]. A 2026 study of liver sinusoidal endothelial subsets noted that human lung endothelium carries *F8* transcripts where mouse lung endothelium does not [4]. Cultured human endothelial cells from lung, heart, intestine, and skin secrete factor VIII [5][6], and a single-cell study of human hearts with hypertrophic cardiomyopathy listed *F8* among genes specific to endothelial cells [7]. A side-by-side comparison of the two species in heart and skeletal muscle in vivo had not been reported.\n\nIn the Tabula Sapiens atlas [8], 96.2% of heart and 79.5% of skeletal-muscle endothelial cells had at least one *F8* read, compared with 1.1% and 1.4% in Tabula Muris Senis [9]. In that mouse atlas, liver endothelium, the known mouse source, was 67.0% positive (Fig. 1A). Independent data agree. In a muscle aging atlas that profiled both species [10], 62.1% of human intercostal muscle endothelial cells (8,618 cells from 12 donors) were positive, compared with 0.2% of mouse hindlimb muscle endothelial cells (43,276 cells). In sham-operated mice from a heart injury study [11], 2.5% of heart endothelial cells were positive, while liver and kidney endothelial cells from sham-operated mice in the same study were 87.4% and 54.8% positive (Fig. 1B). Ribosome-bound RNA purified from mouse endothelium carried *F8* at 0.14 units in heart, compared with 21.19 in liver [12] (Fig. 1C).\n\nIn one laboratory's series of adult hearts [13], whole-heart *F8* was 13.1 RPKM (reads per kilobase per million mapped reads) in human and 0.74 in mouse, but 10.9 in rat and 2.86 in rhesus macaque (Fig. 1D). The low level thus appears to be a feature of the mouse rather than of rodents in general. If human heart and muscle endothelium make factor VIII, mouse maps that place production almost entirely in the liver would understate human sources outside it. This would fit the continued factor VIII production in a patient who received a liver from a donor with hemophilia [14]. Hemophilia models are not affected, since patients and knockout mice lack working factor VIII in every cell. The difference matters for studies of where factor VIII is made and stored and for therapies that rely on endothelial production. Matched protein staining of human and mouse heart and muscle would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: the share of endothelial cells with F8 reads in heart, skeletal muscle, liver, and kidney of human and mouse atlases, the same share in independent muscle, lung, and mouse heart, liver, and kidney datasets, F8 in mouse endothelial ribosome-bound RNA across five organs, and F8 in adult hearts of mouse, rat, macaque, and human.",
+      "caption": "Human heart and skeletal-muscle endothelium carries *F8* RNA that the mouse cells lack, while mouse liver and kidney endothelium carry it. (A) Endothelial cells with at least one *F8* read in Tabula Sapiens (10x 3' v3; 2,557 heart cells from one donor and 4,594 muscle cells from three donors) and Tabula Muris Senis (10x; 3,293 heart cells from 11 mice and 6,894 limb muscle cells from 16 mice); liver and kidney (677 and 95 human cells from two donors and one; 675 and 542 mouse cells from 12 and 14 mice) show that the method detects mouse *F8* where it is made. (B) Independent datasets: human intercostal against mouse hindlimb muscle (8,618 and 43,276 endothelial cells), human against adult mouse lung (16,164 and 7,095 cells; this contrast was reported in 2026), and heart, liver, and kidney endothelium of sham-operated mice from one study (4,518, 854, and 961 cells from three, three, and two mice). (C) *F8* in endothelial ribosome-bound RNA of mouse organs (mean of three replicates, deposited normalized values). (D) Adult heart RNA in one laboratory's series, one dot per sample and the median as a bar (4 mouse, 4 rat, 11 macaque, and 2 human samples).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In paired human and mouse atlases, 96.2% of human heart and 79.5% of human skeletal-muscle endothelial cells carry *F8* reads, compared with 1.1% and 1.4% in mouse.",
+      "body": "Tabula Sapiens [8] and Tabula Muris Senis [9] profiled many organs of each species with droplet methods. With Tabula Sapiens restricted to one chemistry (10x 3' v3), 2,460 of 2,557 heart endothelial cells and 3,654 of 4,594 muscle endothelial cells had at least one *F8* read, compared with 37 of 3,293 and 96 of 6,894 in mouse. In the same mouse atlas, 67.0% of liver and 23.2% of kidney endothelial cells were positive, so the low mouse values in heart and muscle are not a failure to detect the transcript (Fig. 1A).",
+      "limitations": "The human heart cells come from one donor and the muscle cells from three. Detection depends on sequencing depth and chemistry, which differ between the two atlases. Median counts per endothelial cell were similar in heart (4,648 human and 4,162 mouse) and about twofold higher in human muscle (7,120 against 3,240). At least 93% of mouse heart and muscle endothelial cells carried *PECAM1* reads, and no mouse exceeded 4.0% *F8*-positive endothelial cells, compared with 77.7% or more for every human donor. The organ comparison is exploratory. Fat and trachea also differ sharply in these atlases (78.1% against 1.4% and 60.9% against 1.0%), but independent data weaken the fat contrast and are lacking for trachea, so the claim is limited to heart and muscle.",
+      "data": "CELLxGENE Discover: Tabula Sapiens all cells (53d208b0) and Tabula Muris Senis 10x all cells (48b37086), Census release of December 15, 2023.",
+      "method": "Raw counts were read for every cell; a cell is positive with at least one *F8* count. Blood endothelial cells are the authors' cell types whose label names endothelium, capillary, vein endothelial, or artery cells, excluding lymphatic endothelium. Organs map to the atlases' tissue labels (heart: cardiac atrium and ventricle; muscle: abdominal and pelvic muscles and one donor's sample labeled only as muscle tissue in human, limb muscle in mouse)."
+    },
+    {
+      "heading": "In independent datasets, 62.1% of human against 0.2% of mouse muscle endothelial cells carry *F8* reads, and only 2.5% of mouse heart endothelial cells do.",
+      "body": "A muscle aging atlas [10] profiled endothelial cells of human intercostal muscle (8,618 cells, 12 donors), of which 62.1% carried *F8* reads, and mouse hindlimb muscle (43,276 endothelial cells, 8 mice), of which 0.2% did. Per donor, 24.5% to 87.0% of human cells were positive, compared with 0.1% to 0.3% per mouse. In sham-operated mice from a study of heart injury [11], 112 of 4,518 heart endothelial cells (2.5%) were positive, while liver and kidney endothelial cells from sham-operated mice in the same study were 87.4% and 54.8% positive, which shows that the mouse transcript is detectable in this dataset (Fig. 1B). Across the four mouse heart and muscle measurements, no more than 2.5% of endothelial cells carried the transcript, compared with 62% to 96% in the three human ones.",
+      "limitations": "The human muscle is intercostal and the mouse muscle hindlimb. In the mouse muscle dataset no cell type with at least 50 cells exceeded 2.9% *F8* detection, so that dataset lacks its own positive control. The mouse muscle value with a positive control is the atlas value above.",
+      "data": "CELLxGENE Discover: human skeletal muscle aging atlas endothelium (f854421b) and mouse muscle (bedee313); mouse heart, liver, and kidney after heart injury (7b6bab5a, sham arm).",
+      "method": "Same detection rule; blood endothelial cells are the authors' endothelial cell types excluding lymphatic endothelium, and in the heart injury study only cells from sham-operated mice (labeled normal) are used."
+    },
+    {
+      "heading": "Endothelial ribosome-bound RNA and whole-heart RNA confirm low mouse heart *F8*, while rat heart matches human, so the low level appears specific to the mouse.",
+      "body": "In mice whose endothelial ribosomes were tagged and purified [12], ribosome-bound *F8* in heart endothelium was 0.14 units (mean of three replicates), compared with 5.5 in kidney and 21.19 in liver, about 151-fold lower than liver (Fig. 1C). In the organ series of Cardoso-Moreira et al. [13], median adult heart *F8* was 13.1 RPKM in human (2 samples) and 0.74 in mouse (4), an 18-fold difference, but 10.9 in rat and 2.86 in rhesus macaque (Fig. 1D). Among these four species the mouse is the outlier, not rodents as a group.",
+      "limitations": "Only two adult human hearts are in the bulk series. Whole-heart RNA includes cardiomyocytes and other cells, so it supports but does not prove an endothelial source. The ribosome-bound values are the deposited normalized units, comparable only within that study.",
+      "data": "GEO GSE138629 (endothelial translating ribosome affinity purification); ArrayExpress E-MTAB-6798, E-MTAB-6811, E-MTAB-6813, and E-MTAB-6814 (RPKM tables).",
+      "method": "Ribosome-bound values are means of the three endothelial replicates per organ. Bulk medians are over adult heart samples (mouse P63, rat P112, macaque 3 to 22 years, human one young adult and one older middle-aged); rat and macaque genes are the one-to-one Ensembl orthologs of human *F8*."
+    },
+    {
+      "heading": "The published lung contrast replicates in an independent pair of atlases, with mouse lymphatic endothelium as a positive control.",
+      "body": "Severeid et al. reported in 2026 that human lung endothelium carries *F8* transcripts where mouse lung endothelium does not [4], and we treat that part as known. In the human lung atlas of Travaglini et al. [15], 23.5% of 16,164 endothelial cells were positive, compared with 0.7% of 7,095 endothelial cells in adult mice from a lung development atlas [16]. Lymphatic endothelium in that mouse atlas was 23.7% positive (Fig. 1B). Heart and skeletal muscle thus extend a species difference already seen in lung.",
+      "limitations": "The mouse lung atlas has one adult sample. Human lung endothelium is less often positive than heart or muscle endothelium.",
+      "data": "CELLxGENE Discover: human lung atlas (8c42cfd0) and mouse lung development atlas (047d57f2, early adult stage), Census release of December 15, 2023.",
+      "method": "Same detection rule and endothelial classes as above."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The contrast is in mRNA, and factor VIII protein in heart and muscle endothelium has not been compared between the species.",
+      "body": "No study has stained human and mouse heart or muscle endothelium for factor VIII side by side. Cultured human lung microvascular endothelial cells made barely detectable factor VIII in one study [17], although cultured cells from heart and other beds secreted it in another [5], so RNA in fresh tissue may not translate into secreted protein. Whether human heart and muscle endothelium contribute measurably to plasma factor VIII is untested."
+    },
+    {
+      "heading": "Standard hemophilia A models are unaffected, because patients and knockout mice lack working factor VIII in every cell.",
+      "body": "A species difference in where factor VIII is made does not change models in which the gene is absent everywhere, so the practical reach of this claim is narrower than it first appears. It matters for studies of factor VIII production, storage, and release, for liver transplantation, and for gene or cell therapies that make factor VIII in endothelium, where mouse results may understate expression outside the liver in people."
+    },
+    {
+      "heading": "Fat endothelium shows only a weak contrast in single-nucleus data, so the pattern does not extend to every vascular bed.",
+      "body": "In a single-nucleus atlas of white adipose tissue that profiled both species [18], 19.2% to 22.0% of human endothelial nuclei in two depots carried *F8* reads, compared with 5.6% to 17.0% of mouse nuclei in three depots. The atlas comparison of whole cells gives a far larger gap in fat (78.1% against 1.4%), but the independent data do not confirm it, and trachea (60.9% against 1.0% in the atlases) has no independent dataset. The claim is therefore limited to heart and skeletal muscle."
+    },
+    {
+      "heading": "Rat heart carries as much *F8* RNA as human heart, so the difference may be specific to mice rather than a general feature of laboratory animals.",
+      "body": "Whole-heart *F8* was 10.9 RPKM in rat, compared with 13.1 in human and 0.74 in mouse [13]. If rat endothelium resembles human endothelium, rat models may capture the human pattern that mouse models miss, but no single-cell data from rat heart or muscle were examined here."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Matched staining of heart and muscle",
+        "plan": "Stain matched human and mouse heart and skeletal-muscle sections by RNA in situ hybridization for *F8* together with an endothelial marker, and by factor VIII immunostaining with an antibody validated on knockout tissue, using liver and lung sections of both species as positive and published references.",
+        "outcomes": "*F8* RNA and protein in most human but few mouse heart and muscle capillaries would support the claim at tissue level. RNA without protein would point to limits on translation or secretion, and similar staining in both species would argue against it."
+      },
+      {
+        "title": "Secretion from fresh endothelial cells",
+        "plan": "Isolate microvascular endothelial cells from human and mouse heart and skeletal muscle, and measure factor VIII antigen and activity released at rest and after stimulation that releases endothelial storage granules.",
+        "outcomes": "Stimulated release from human but not mouse cells would show that the RNA difference yields functional protein. Low release from both would limit the claim to RNA, and release from both would point to differences in amount rather than presence."
+      },
+      {
+        "title": "Measure output from the human heart",
+        "plan": "In patients undergoing cardiac catheterization for other reasons, compare factor VIII activity and antigen in coronary sinus blood with arterial blood, adjusting for von Willebrand factor, and repeat in rats, whose hearts carry *F8* RNA.",
+        "outcomes": "A consistent rise across the coronary circulation would show net cardiac release in people. No gradient would mean any cardiac production is small relative to plasma levels, and a variable gradient would call for larger studies."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "When did mouse heart and muscle endothelium lose *F8* expression?",
+      "a": "Rat heart carries about as much *F8* RNA as human heart, and macaque somewhat less [13], so heart expression may have been lost on the mouse lineage after it split from rats. Other mouse species and other rodents were not examined here, and single-cell data from rat endothelium would show whether rat heart RNA comes from endothelium."
+    },
+    {
+      "q": "Could endothelium outside the liver keep factor VIII levels up in people with liver disease?",
+      "a": "A patient who received a liver from a donor with hemophilia kept producing factor VIII [14], which shows that sources outside the liver can make factor VIII in people. Heart and muscle endothelium, given their total area, are candidates for such sources, and mouse studies would not reveal them."
+    }
+  ],
+  "prior_art": "Severeid et al. noted in 2026 that human lung endothelium carries *F8* transcripts where mouse lung endothelium does not [4], and an accompanying commentary discussed factor VIII from human endothelial cells of several vascular beds and species differences in kidney and liver [19]. Mouse studies had shown *F8* in lymphatic but not capillary endothelium [3]. Cultured human endothelial cells from heart and other beds were known to secrete factor VIII [5], and a single-cell study of human hearts with hypertrophic cardiomyopathy had listed *F8* among genes specific to endothelial cells [7]. We add the in vivo human-mouse contrast for heart and skeletal-muscle endothelium across three datasets with liver and kidney controls, and the finding that rat heart matches human, which suggests the difference is specific to the mouse.",
+  "data": [
+    {
+      "name": "CELLxGENE Discover",
+      "detail": "Tabula Sapiens (53d208b0), Tabula Muris Senis 10x (48b37086), human lung atlas (8c42cfd0), and mouse lung development atlas (047d57f2) from the Census release of December 15, 2023; muscle aging atlas endothelium and mouse muscle (f854421b, bedee313), mouse heart injury study (7b6bab5a), and white adipose vascular nuclei (cda48edf, e2529f66) as published dataset versions.",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE138629",
+      "detail": "Endothelial ribosome-bound RNA and whole-tissue lysate of mouse brain, heart, kidney, liver, and lung (three replicates each).",
+      "links": [
+        {
+          "label": "GSE138629",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138629"
+        }
+      ]
+    },
+    {
+      "name": "Cardoso-Moreira et al. 2019 organ series",
+      "detail": "RPKM tables of mouse, rat, rhesus macaque, and human organ development (ArrayExpress E-MTAB-6798, E-MTAB-6811, E-MTAB-6813, and E-MTAB-6814).",
+      "links": [
+        {
+          "label": "ebi.ac.uk/biostudies",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6814"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Fahs et al. 2014, Blood. “A conditional knockout mouse model reveals endothelial cells as the principal and possibly exclusive source of plasma factor VIII.”",
+      "url": "https://doi.org/10.1182/blood-2014-02-555151"
+    },
+    {
+      "n": 2,
+      "text": "Hayakawa et al. 2021, Scientific Reports. “Characterization and visualization of murine coagulation factor VIII-producing cells in vivo.”",
+      "url": "https://doi.org/10.1038/s41598-021-94307-0"
+    },
+    {
+      "n": 3,
+      "text": "Pan et al. 2016, Blood. “Patterns of expression of factor VIII and von Willebrand factor by endothelial cell subsets in vivo.”",
+      "url": "https://doi.org/10.1182/blood-2015-12-684688"
+    },
+    {
+      "n": 4,
+      "text": "Severeid et al. 2026, Blood Advances. “Factor VIII originates primarily from anatomically distinct subsets of liver sinusoidal endothelial cells.”",
+      "url": "https://doi.org/10.1182/bloodadvances.2025017672"
+    },
+    {
+      "n": 5,
+      "text": "Shahani et al. 2010, Blood. “Activation of human endothelial cells from specific vascular beds induces the release of a FVIII storage pool.”",
+      "url": "https://doi.org/10.1182/blood-2009-07-232546"
+    },
+    {
+      "n": 6,
+      "text": "Jacquemin et al. 2006, Blood. “FVIII production by human lung microvascular endothelial cells.”",
+      "url": "https://doi.org/10.1182/blood-2005-11-4571"
+    },
+    {
+      "n": 7,
+      "text": "Tian et al. 2025, European Journal of Medical Research. “Endothelial-specific genes TMTC1, RPS6KA2, and F8 are downregulated in hypertrophic cardiomyopathy.”",
+      "url": "https://doi.org/10.1186/s40001-025-03670-5"
+    },
+    {
+      "n": 8,
+      "text": "Tabula Sapiens Consortium 2022, Science. “The Tabula Sapiens: a multiple-organ, single-cell transcriptomic atlas of humans.”",
+      "url": "https://doi.org/10.1126/science.abl4896"
+    },
+    {
+      "n": 9,
+      "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”",
+      "url": "https://doi.org/10.1038/s41586-020-2496-1"
+    },
+    {
+      "n": 10,
+      "text": "Kedlian et al. 2024, Nature Aging. “Human skeletal muscle aging atlas.”",
+      "url": "https://doi.org/10.1038/s43587-024-00613-3"
+    },
+    {
+      "n": 11,
+      "text": "Cortada et al. 2024, Communications Biology. “Cross-species single-cell RNA-seq analysis reveals disparate and conserved cardiac and extracardiac inflammatory responses upon heart injury.”",
+      "url": "https://doi.org/10.1038/s42003-024-07315-x"
+    },
+    {
+      "n": 12,
+      "text": "Cleuren et al. 2019, Proceedings of the National Academy of Sciences. “The in vivo endothelial cell translatome is highly heterogeneous across vascular beds.”",
+      "url": "https://doi.org/10.1073/pnas.1912409116"
+    },
+    {
+      "n": 13,
+      "text": "Cardoso-Moreira et al. 2019, Nature. “Gene expression across mammalian organ development.”",
+      "url": "https://doi.org/10.1038/s41586-019-1338-5"
+    },
+    {
+      "n": 14,
+      "text": "Madeira et al. 2009, Blood. “Extrahepatic factor VIII production in transplant recipient of hemophilia donor liver.”",
+      "url": "https://doi.org/10.1182/blood-2009-02-206979"
+    },
+    {
+      "n": 15,
+      "text": "Travaglini et al. 2020, Nature. “A molecular cell atlas of the human lung from single-cell RNA sequencing.”",
+      "url": "https://doi.org/10.1038/s41586-020-2922-4"
+    },
+    {
+      "n": 16,
+      "text": "Zepp et al. 2021, Science. “Genomic, epigenomic, and biophysical cues controlling the emergence of the lung alveolus.”",
+      "url": "https://doi.org/10.1126/science.abc3172"
+    },
+    {
+      "n": 17,
+      "text": "Hough et al. 2022, Journal of Thrombosis and Haemostasis. “Heterogeneity and reciprocity of FVIII and VWF expression, and the response to shear stress in cultured human endothelial cells.”",
+      "url": "https://doi.org/10.1111/jth.15841"
+    },
+    {
+      "n": 18,
+      "text": "Emont et al. 2022, Nature. “A single-cell atlas of human and mouse white adipose tissue.”",
+      "url": "https://doi.org/10.1038/s41586-022-04518-2"
+    },
+    {
+      "n": 19,
+      "text": "Pratt 2026, Blood Advances. “Investigative reporting on factor VIII whereabouts.”",
+      "url": "https://doi.org/10.1182/bloodadvances.2026019727"
+    }
+  ],
+  "sketch": "sketches/f8-heart-endothelium.svg"
+}

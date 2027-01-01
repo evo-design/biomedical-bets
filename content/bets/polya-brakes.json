@@ -1,0 +1,318 @@
+{
+  "slug": "polya-brakes",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Rare disease",
+  "modality": "RNA therapy",
+  "topics": [
+    "Polyadenylation",
+    "Cardiomyopathy",
+    "Antisense"
+  ],
+  "title": "Hidden last exons missed by splicing screens may be antisense targets in haploinsufficient genes such as *PKP2*",
+  "short": "Hidden last exons",
+  "card": "Hidden last exons, missed by screens for destroyed messages, may be antisense targets in genes that cause disease at half dose. The first candidate is *PKP2*, a heart muscle disease gene.",
+  "significance": "Searches for drugs that raise protein from the healthy copy of a gene may miss a class of targets, namely messages that end early at a hidden last exon. Hundreds of genes cause disease when one of their two copies is lost. Antisense drugs can help the remaining copy make more protein. But their targets are found by looking for wasteful messages destroyed by the cell, and these early-ending messages survive. Tissue taken after death also exaggerates how common they are, so the real list is short. If the idea holds, target searches should add this class and measure it in living tissue, starting with *PKP2* in an inherited heart muscle disease, where the expected gain is modest.",
+  "summary": "We propose that hidden last exons, which end transcripts early inside an intron, are antisense targets in haploinsufficient genes that screens based on nonsense-mediated decay (NMD) cannot detect. We also propose that the one in *PKP2* intron 1 is the first worth testing. Antisense drugs already raise protein from a healthy gene copy by blocking splicing events that trigger NMD [1][2]. These events are predicted from a premature stop codon upstream of an exon junction and confirmed by NMD inhibition [1]. Transcripts that use a hidden last exon are polyadenylated inside the intron [3] and, lacking a downstream exon junction, can escape NMD [4]. Oligonucleotides have redirected such processing to full-length mRNA in single genes [5][6]. In 428 haploinsufficient genes curated by ClinGen [7][8], one-sided junctions in GTEx marked 107 such exons in 76 genes (Fig. 1A, B). When NMD was inhibited, usage of one-sided last exons in these genes rose little, if at all, whereas poison exons rose clearly (Fig. 1C), including in the 72 genes in which both kinds could be measured. A screen built on NMD would therefore miss most of them.\n\nThe cost of a hidden last exon to a gene has to be measured in living tissue, because post-mortem GTEx samples overstated usage by a median of 1.57-fold in heart and 2.07-fold in brain compared with surgical samples (Fig. 1D). Of the events measurable in living tissue, 13 in 13 autosomal genes took at least 10% of transcripts in one or more cohorts. In surgical left ventricle, the *PKP2* exon takes 14.2% of transcripts pooled over four studies (Fig. 1E). That value depends heavily on one study of oligo-dT-selected libraries from dilated cardiomyopathy, which supplied 72.4% of the reads (86.2% of those entering the exon). The other three studies give 7.1% pooled, and eight healthy hearts give 4.6%. Redirecting every such transcript would therefore raise output from the healthy copy by at most 5% to 17%, a modest gain whose size is the main uncertainty. Oligonucleotides tested in stem-cell-derived cardiomyocytes from a *PKP2* carrier, with the exon's share of nascent RNA measured, would test the claim most directly.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six panels: a schematic of an alternative last exon and an antisense oligonucleotide, histograms of junction read ratios, NMD-inhibition responses, a scatter of GTEx against living-tissue usage, and bar charts of PKP2 and NIPBL last-exon usage with values from single studies.",
+      "caption": "One-sided alternative last exons in haploinsufficient genes escape NMD, and post-mortem tissue overstates their use. (A) Some transcripts splice from exon k into a last exon inside intron k and end at its poly(A) site; an antisense oligonucleotide (ASO) on the acceptor or poly(A) signal should return them to exon k+1. (B) Ratio of entry to exit junction reads in GTEx for annotated last-exon acceptors (blue, n = 309) and poison-exon acceptors (magenta, n = 246) with an entry junction from the canonical donor in at least 20 GTEx samples; the dashed line marks the one-sided threshold of 10. (C) Change in usage on NMD inhibition, median over the seven experiments that passed the positive control, for one-sided last exons (n = 418) and poison exons (n = 276); black lines mark the median and interquartile range, and diamonds are SR-protein poison exons. (D) Usage in GTEx against living tissue in heart and brain for one-sided last exons with at least 5% GTEx usage, before the Alu and post-mortem filters and outside annotated poison-exon acceptors (blue), and poison exons of the same genes (magenta); values below 0.1%, including zero, are drawn at 0.1%. (E) *PKP2* intron 1 last-exon usage in GTEx heart (gray), pooled over living heart tissue, healthy hearts of one study, and stem-cell-derived cardiomyocytes (blue), and in single studies with at least 50 reads (circles). (F) The same for *NIPBL* intron 11 in temporal lobe resected for epilepsy, stem-cell-derived neurons, and stem-cell-derived cardiomyocytes.",
+      "after": 1
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Annotated truncated isoforms of haploinsufficient genes end at mapped poly(A) sites.",
+      "body": "Of 428 genes with a ClinGen haploinsufficiency score of 3 and a canonical protein-coding transcript in GENCODE v44 [9], 282 have at least one other annotated isoform that ends inside a canonical intron, 1,285 isoforms in all. A PolyASite 2.0 cluster [10] lies within 200 nt of 39.1% of these ends, compared with 9.81% of random intronic positions in the same genes, and PolyA_DB v3 [11] gives 29.6% against 3.57%. In 189 genes, at least one such isoform has a mapped poly(A) site. The poly(A) signal hexamer was not informative, because AATAAA or ATTAAA occurs within 3 kb downstream of 85.8% of random intronic positions. As a calibration point, three annotated isoforms of *KCNH2* end 21 to 29 nt from a PolyASite cluster in intron 9. A morpholino against the downstream elements of this site raised the full-length Kv11.1a isoform [5].",
+      "limitations": "Both databases pool 3′-end data from many cell types and samples [10][11], so a mapped site does not show that it is used in the tissue that a disease affects. Annotation is also incomplete, which is why the junction census below was needed.",
+      "data": "GENCODE v44; ClinGen dosage sensitivity curations (GRCh38); PolyASite 2.0 (GRCh38); PolyA_DB v3 (lifted to hg38)",
+      "method": "Truncating isoforms were annotated transcripts with a complete 3′ end, other than the canonical one, that end at least 20 nt inside a canonical intron with at least 25% of the coding sequence downstream, and whose last exon lies within that intron or begins in the upstream canonical exon and reads into it. Their upstream exons, and the donor that splices into an intronic last exon, were not required to be canonical. A site was counted if it lay within 200 nt of the annotated end on the same strand. The background was 24,515 random positions in eligible introns of the same genes."
+    },
+    {
+      "heading": "One-sided junctions identify 107 alternative last exons in 76 haploinsufficient genes.",
+      "body": "In GTEx v8 junction reads [12], retrieved through Snaptron [13] from the recount3 compilation [14], a last exon should receive reads from the upstream exon and send none onward. On annotated exons, this rule held for 44.7% of alternative last exons, compared with 4.9% of poison exons (internal exons that trigger NMD). We required one-sided entry, a mapped poly(A) site, at least 5% usage in one tissue, an acceptor outside Alu elements, and no sign of post-mortem ischemia or RNA degradation in the tissue with the highest usage. These filters left 107 events in 76 genes. Of these, 62 match annotated last exons and 45 are unannotated; 92 are supported by both poly(A) databases. Forty-three of the 76 genes (56.6%) have no annotated poison exon.",
+      "limitations": "The census cannot see intronic polyadenylation without a new splice junction, which includes the *KCNH2* event. Only 86 of 140 annotated last exons with mapped poly(A) sites passed the junction filters, so the list is incomplete. For 52 of the 107 events, the highest-usage tissue had too few well-covered samples for the correlation tests, so only the quartile tests of the post-mortem filter applied. For 13 events, a mapped poly(A) site lies less than 100 nt past the acceptor, which would make an unusually short last exon. In 6 events, the last exon takes more than 80% of transcripts in the highest-usage tissue, so the canonical isoform is the minor one there.",
+      "data": "GTEx v8 junctions via Snaptron gtexv2, with sample ischemic time and RNA integrity; PolyASite 2.0; PolyA_DB v3; RepeatMasker (hg38)",
+      "method": "Exit reads were counted from donors between the last-exon acceptor and 50 nt past its poly(A) site, and one-sided meant at least ten times more entry than exit reads; the poly(A) site had to lie within 5 kb downstream, and the acceptor at least 500 nt from the canonical acceptor. Usage was entry reads over entry plus canonical intron reads, pooled per tissue, with testis and cultured cells excluded. The post-mortem filter was evaluated in each event's highest-usage GTEx tissue, and events were removed if usage in the lowest-ischemia or highest-RNA-integrity quartile fell below half the tissue value or rested on fewer than 100 reads, or if per-sample usage correlated with ischemic time (rho above 0.3) or RNA integrity (rho below -0.3) at p below 0.001. Correlations were computed only when at least 20 samples in that tissue had 10 or more reads."
+    },
+    {
+      "heading": "Alternative last exons respond little to NMD inhibition, whereas poison exons in the same genes rise.",
+      "body": "We assembled 12 paired experiments (49 runs) in which NMD was inhibited by knockdown of UPF1 or SMG6 and SMG7 or by translation inhibitors. Seven passed a positive control that required SR-protein poison exons [15] to rise at least 2-fold. In these experiments, the SR-protein poison exons rose by a median of 3.92-fold. The 418 measurable one-sided last exons in 147 genes changed by a median of 0.98-fold, and 6.9% rose at least 2-fold. Annotated poison exons in haploinsufficient genes (276 events) rose by a median of 1.45-fold, and 32.6% rose at least 2-fold (p = 3.4 × 10⁻²⁵). In the 72 genes in which both kinds of event could be measured, the gene-level median was 0.94-fold for last exons and 1.57-fold for poison exons, and the poison exon rose more in 88.9% of these genes (p = 1.1 × 10⁻¹¹). Requiring at least 100 reads per arm widened the gap (0.96-fold for 265 last exons against 1.83-fold for 212 poison exons), and using all 12 experiments gave 0.96-fold against 1.25-fold. Most last exons (77.5%) had fewer than 5 inclusion reads in every experiment. Requiring at least 5 inclusion reads per experiment left 94 last exons at 1.15-fold, 30.9% of them rising at least 2-fold, against 183 poison exons at 2.93-fold and 61.2% (p = 4.0 × 10⁻⁹). Most of these events would therefore be missed by a screen that requires a premature stop codon upstream of an exon junction and confirms candidates by NMD inhibition [1].",
+      "limitations": "The experiments used HeLa, HEK293, stem cells, and blood progenitors, in which many haploinsufficient genes are expressed at low levels. The two lead events were measured with few reads in these cells.",
+      "data": "Snaptron srav3h: DRP000622, SRP045065, SRP063462, SRP074494, SRP083135, SRP090916, SRP107780, SRP120604, SRP135716 (SRP129007 excluded because its counts duplicate SRP120604)",
+      "method": "The last-exon set comprised all one-sided junctions with a canonical acceptor, a mapped poly(A) site, and an acceptor outside Alu elements, without the usage and post-mortem filters; the 6 such junctions whose acceptor starts an annotated poison exon were left out, so the two classes share no junction. Usage was (inclusion + 0.5) / (inclusion + canonical + 1) with reads pooled per arm, and events needed at least 20 reads in each arm. Each event's change was the median log2 ratio over measurable experiments, and classes were compared with a two-sided Mann-Whitney test; within genes, gene-level medians were compared with a two-sided Wilcoxon signed-rank test."
+    },
+    {
+      "heading": "Post-mortem tissue overstates how often alternative last exons are used.",
+      "body": "GTEx tissue is collected after death, and both ischemia [16] and RNA degradation [17] distort transcript measurements. Partial fragmentation of post-mortem RNA biases reads toward the 3′ end [18], which lies close to the junction of a short isoform and far from the canonical junction. Compared with surgical left ventricle, GTEx left ventricle showed a median of 1.57-fold higher usage for last exons and 1.02-fold for poison exons in the same genes (p = 1.3 × 10⁻¹²). Compared with temporal lobe (cortex and hippocampus) resected for epilepsy, GTEx cortex showed 2.07-fold and 1.10-fold (p = 1.2 × 10⁻¹³). Using one value per gene, in the 28 and 30 genes with both kinds, gave 1.59- against 1.03-fold (p = 1.8 × 10⁻⁵) and 1.88- against 1.11-fold (p = 1.0 × 10⁻⁷). Limiting both kinds to events whose mean usage over the two sources was at least 1% gave 1.73 against 1.11 and 2.55 against 1.16. The excess grew with the length of mRNA downstream of the canonical junction in heart (Spearman rho = 0.29, p = 0.0010) and in brain (rho = 0.21, p = 0.022), as a 3′ bias predicts. *NIPBL* is the extreme case, at 46.8% in GTEx cortex (68.6% in frontal cortex) and 6.4% in resected temporal lobe. Of the 103 census events measurable in living tissue, 23 in 22 genes reached 10% usage in at least one cohort, 13 of them on autosomes.",
+      "limitations": "The living cohorts differ from GTEx in disease state, brain region, and library preparation, and stem-cell-derived cells are immature. The comparison sets the direction of the bias but not an exact correction for each event.",
+      "data": "GTEx v8 via Snaptron gtexv2; living tissue and cells via Snaptron srav3h (surgical left ventricle, 500 runs; resected temporal lobe, 54 runs; stem-cell-derived cardiomyocytes, 167 runs; stem-cell-derived neurons, 248 runs)",
+      "method": "The comparison used the 143 one-sided last exons with at least 5% usage in a GTEx tissue, before the Alu and post-mortem filters and leaving out 6 whose acceptor starts an annotated poison exon, and annotated poison exons of the same genes. Usage was pooled within each cohort and required at least 50 reads on both sides. GTEx left ventricle was compared with surgical left ventricle and GTEx cortex with resected temporal lobe. Each event's ratio was (GTEx usage + 0.01) / (living usage + 0.01), and ratios for last exons and poison exons were compared with a two-sided Mann-Whitney test; gene-level medians were compared within genes with a two-sided Wilcoxon signed-rank test."
+    },
+    {
+      "heading": "A *PKP2* last exon in the heart is the strongest lead, and a *NIPBL* last exon is a second.",
+      "body": "Truncating *PKP2* variants cause arrhythmogenic right ventricular cardiomyopathy [19] and lower plakophilin-2 protein in the heart [20]. An annotated last exon in *PKP2* intron 1 received 32,766 entry reads in GTEx, 76 times its exit reads, and its poly(A) site 509 nt downstream was seen by seven PolyASite protocols. A transcript that uses it would encode 79 of 837 residues. It passed the census post-mortem filter in whole blood, its highest-usage GTEx tissue, where only 2 samples had at least 10 reads and no correlation could be computed. In GTEx left ventricle its usage was 25.3% and rose with ischemic time (rho = 0.575), falling to 21.2% in the lowest-ischemia quartile.\n\nIn surgical left ventricle, pooled over four studies and 500 runs, usage was 14.2% (10,653 of 75,109 reads). One study of hearts with dilated cardiomyopathy (384 runs, oligo-dT-selected libraries) supplied 72.4% of these reads and 86.2% of those entering the exon, and gave a usage of 16.9%. The other three studies gave 5.8%, 15.6%, and 54.1% (7.1% pooled). Usage was lower in healthy than in diseased hearts in both studies that included healthy hearts: 4.6% in eight healthy hearts against 6.1% in hypertrophic cardiomyopathy, and 40.4% in non-failing against 55.1% in dilated hearts (SRP151309 values rest on 99 and 283 reads). In stem-cell-derived cardiomyocytes, usage was 10.5%. *NIPBL* haploinsufficiency causes Cornelia de Lange syndrome [21], and a loss of about 30% of the mouse transcript causes defects in several organs [22]. Its intron 11 last exon is used by 6.4% of transcripts in resected temporal lobe (1.6% and 8.0% in the two studies with enough reads), 9.5% in stem-cell-derived neurons, and 19.3% in stem-cell-derived cardiomyocytes (Fig. 1F).",
+      "limitations": "If every last-exon transcript were redirected, output from one allele would rise 1.17-fold for *PKP2* at the pooled ventricular usage, 1.08-fold without the oligo-dT-selected study (whose libraries may share the 3′ bias that inflates GTEx values), and 1.07- to 1.24-fold for *NIPBL*. These ceilings assume that the short and full-length mRNAs are equally stable, and no data come from arrhythmogenic cardiomyopathy itself. A short *SCN5A* transcript made by intronic polyadenylation in heart encodes a protein fragment with a function of its own [23], so the 79-residue *PKP2* product may also have one.",
+      "data": "GTEx v8 and Snaptron srav3h junctions with run annotations from the Sequence Read Archive; PolyASite 2.0; PolyA_DB v3; GENCODE v44 (*PKP2*-204, *NIPBL*-204 and -206)",
+      "method": "The truncated reading frame was translated from the canonical coding sequence of exons 1 to k followed by the last-exon sequence. Ceilings were 1 / (1 - u), where u is pooled usage in living tissue. Leave-one-study-out values pool the remaining studies, and disease groups and library selection come from the run annotations in the Sequence Read Archive."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Even at face value, redirecting every *PKP2* short transcript would lift a heterozygous heart only from half of normal to about 54% to 58%.",
+      "body": "At the pooled ventricular usage the ceiling is 1.17-fold of the healthy allele, 1.08-fold without the largest study, and about 1.05-fold in healthy hearts, assuming every short transcript is redirected and the two mRNAs are equally stable. No one knows whether a few percent more plakophilin-2 would change the course of arrhythmogenic cardiomyopathy, and AAV gene therapy that restores the protein outright has already worked in mice [24]. The first lead may therefore be real but too small to matter."
+    },
+    {
+      "heading": "The *PKP2* usage estimate rests on one study whose library type carries the same 3′ bias that inflated post-mortem values.",
+      "body": "One study of dilated hearts with oligo-dT-selected libraries supplied 72.4% of the reads, and 86.2% of those entering the exon. The other three studies give 7.1% pooled, and eight healthy hearts give 4.6%, close to the 5% threshold used to call an event at all. Usage was lower in healthy than in diseased hearts in both studies that had them, and no arrhythmogenic cardiomyopathy tissue was measured. In GTEx heart, usage rose with ischemic time. The true usage in the hearts of patients could be a third of the pooled estimate."
+    },
+    {
+      "heading": "It is untested whether blocking the hidden exon yields full-length mRNA, or whether the short product has a role of its own.",
+      "body": "Steady-state reads do not show what share of transcription the short isoform takes. An oligonucleotide over the exon's splice site might also simply let the intronic poly(A) site act on unspliced RNA. The 79-residue *PKP2* product could have a function that redirection would remove, as a short *SCN5A* fragment in heart does [23]. The evidence that these exons escape NMD comes from HeLa, HEK293, stem cells, and blood progenitors, in which the two lead events had few reads."
+    },
+    {
+      "heading": "Oligonucleotides reach heart muscle poorly, and the census misses part of the class it describes.",
+      "body": "Systemically given oligonucleotides concentrate in liver and kidney [25], so a heart target would need a conjugate or another chemistry not yet in use for this purpose. The junction census cannot see intronic polyadenylation without a new splice junction, including the *KCNH2* precedent. Only 86 of 140 annotated last exons with mapped poly(A) sites passed its filters. The list of targets is therefore incomplete, and its strongest entries are small effects in tissues that are hard to reach."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure last-exon usage in more living hearts",
+        "plan": "Quantify use of the *PKP2* intron 1 last exon in other RNA-seq and long-read data from surgical heart tissue, preferring libraries not selected by oligo-dT, and in any samples from arrhythmogenic cardiomyopathy. Measure the same event in stem-cell-derived cardiomyocytes from several donors, the cells planned for the oligonucleotide test.",
+        "outcomes": "Usage near the pooled 14.2% in independent living hearts would keep the ceiling near a 1.17-fold gain. Usage near the 4.6% of healthy hearts would cap the gain at about 5% and point to *NIPBL* instead. Usage near zero in cardiomyocytes would mean the planned cell model cannot test the idea."
+      },
+      {
+        "title": "Redirect *PKP2* transcripts in cardiomyocytes",
+        "plan": "Treat stem-cell-derived cardiomyocytes from at least two donors, one carrying a heterozygous truncating *PKP2* variant, with tiled antisense oligonucleotides against the 3′ splice site and the poly(A) signal of the intron 1 last exon. Measure last-exon and full-length *PKP2* mRNA by isoform-specific qPCR or long-read sequencing, the last exon's share of nascent transcription by metabolic labeling, and plakophilin-2 protein.",
+        "outcomes": "Last-exon usage cut by at least half, with full-length mRNA rising by at least 80% of the predicted amount and protein rising with it, would show the exon acts as a brake that oligonucleotides can release. A smaller rise would suggest the two mRNAs differ in stability. No rise, or no last-exon share of nascent RNA, would count against the target."
+      },
+      {
+        "title": "Test function in engineered heart tissue",
+        "plan": "Apply the best oligonucleotide over several weeks to engineered heart tissue made from cardiomyocytes of several *PKP2* carriers, and measure plakophilin-2 at cell junctions, contraction, conduction, and arrhythmic events against a mismatched control oligonucleotide. Test separately whether removing the 79-residue *PKP2* product has effects of its own.",
+        "outcomes": "Better junctions and conduction with a protein gain near the predicted ceiling would justify studies of delivery to the heart in animals. A protein gain without functional change would suggest that a 5% to 17% gain is too small for this disease. Harm from removing the short product would argue against the approach in *PKP2*."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How much protein could this add?",
+      "a": "If every transcript that ends at the *PKP2* last exon were redirected, output from the healthy allele would rise 1.17-fold at the pooled usage in surgical ventricle and 1.08-fold without its largest study, moving a heterozygous heart from half of normal to between about 54% and 58%. The estimate rests on steady-state reads from mostly diseased hearts. If the short mRNA decays faster than the full-length one, it takes a larger share of transcription than it appears to, and the gain would be larger. The nascent-RNA arm of the experiment would measure this."
+    },
+    {
+      "q": "Why not replace *PKP2* with gene therapy instead?",
+      "a": "Restoring PKP2 with AAV was therapeutic in a mouse model [24]. An oligonucleotide would raise output from the patient's own gene under its normal regulation and could be dosed and stopped. Its weakness is delivery, because systemically given oligonucleotides reach their highest concentrations in liver and kidney [25], so a conjugate or another chemistry would likely be needed to reach heart muscle."
+    },
+    {
+      "q": "Which other genes are worth testing?",
+      "a": "Besides *PKP2* and *NIPBL*, autosomal genes with a census event used by at least 10% of transcripts in at least one living-tissue cohort include *RFX3* and *ANKRD17*, and *LMX1B* and *SATB2* reach it only on reads from a few heart samples. Genes on the X chromosome need a different argument, because males have no healthy copy and in females X inactivation silences the healthy copy in part of the cells. Composite intronic polyadenylation, which the junction census cannot see, would need 3′-end sequencing of the relevant tissue."
+    }
+  ],
+  "prior_art": "A morpholino against the downstream elements of the *KCNH2* intron 9 poly(A) site raised full-length Kv11.1a in HEK293 cells carrying a shortened *KCNH2* gene [5]. The paper's discussion suggests the approach for other genes, and two patents from the same group claim oligonucleotides that inhibit the intron 9 poly(A) signal of *KCNH2* [26][27]. Oligonucleotides on a poly(A) signal can shift site choice [28], and oligonucleotides that block a 5′ splice site can instead activate an intronic poly(A) site and turn receptor tyrosine kinases into soluble decoys [29]. Oligonucleotides against a cryptic 3′ splice site restore *STMN2* after TDP-43 loss [6], and intronic polyadenylation after *SCN5A* exon 2 in heart yields a short transcript that encodes a functional protein fragment [23]. A 2026 study, whose split-read imbalance metric resembles our one-sided junction rule, blocked intronic poly(A) sites to push NMD-escaping isoforms into decay, the opposite direction [4]. We did not find a survey of alternative last exons in haploinsufficient genes as upregulation targets, a test of their NMD insensitivity against poison exons, a correction for post-mortem bias, or antisense work on the *PKP2* or *NIPBL* events.",
+  "data": [
+    {
+      "name": "ClinGen dosage sensitivity curations",
+      "detail": "430 genes with haploinsufficiency score 3 (GRCh38 list), 428 with a canonical protein-coding transcript.",
+      "links": [
+        {
+          "label": "clinicalgenome.org",
+          "url": "https://dosage.clinicalgenome.org/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44",
+      "detail": "All annotated transcripts; Ensembl canonical transcripts, truncating 3′-end isoforms, and NMD-annotated poison exons.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        }
+      ]
+    },
+    {
+      "name": "PolyASite 2.0 and PolyA_DB v3",
+      "detail": "Mapped cleavage and polyadenylation sites; PolyA_DB lifted from hg19 to hg38 with UCSC liftOver.",
+      "links": [
+        {
+          "label": "polyasite.unibas.ch",
+          "url": "https://polyasite.unibas.ch/"
+        },
+        {
+          "label": "PolyA_DB",
+          "url": "https://exon.apps.wistar.org/PolyA_DB/v3/"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8 junctions (via Snaptron gtexv2)",
+      "detail": "Split reads with tissue, ischemic time, and RNA integrity annotations.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "Sequence Read Archive junctions (via Snaptron srav3h)",
+      "detail": "Twelve paired NMD-inhibition experiments (49 runs) and living-tissue cohorts: surgical left ventricle, temporal lobe resected for epilepsy, stem-cell-derived cardiomyocytes, and stem-cell-derived neurons, with disease and library annotations.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/polya-brakes.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Lim et al. 2020, Nature Communications. “Antisense oligonucleotide modulation of non-productive alternative splicing upregulates gene expression.”",
+      "url": "https://doi.org/10.1038/s41467-020-17093-9"
+    },
+    {
+      "n": 2,
+      "text": "Han et al. 2020, Science Translational Medicine. “Antisense oligonucleotides increase *Scn1a* expression and reduce seizures and SUDEP incidence in a mouse model of Dravet syndrome.”",
+      "url": "https://doi.org/10.1126/scitranslmed.aaz6100"
+    },
+    {
+      "n": 3,
+      "text": "Tian et al. 2007, Genome Research. “Widespread mRNA polyadenylation events in introns indicate dynamic interplay between polyadenylation and splicing.”",
+      "url": "https://doi.org/10.1101/gr.5532707"
+    },
+    {
+      "n": 4,
+      "text": "Vlasenok et al. 2026, NAR Genomics and Bioinformatics. “Novel examples of NMD escape through alternative intronic polyadenylation.”",
+      "url": "https://doi.org/10.1093/nargab/lqag052"
+    },
+    {
+      "n": 5,
+      "text": "Gong et al. 2014, Journal of Molecular and Cellular Cardiology. “Upregulation of functional Kv11.1 isoform expression by inhibition of intronic polyadenylation with antisense morpholino oligonucleotides.”",
+      "url": "https://doi.org/10.1016/j.yjmcc.2014.08.007"
+    },
+    {
+      "n": 6,
+      "text": "Baughn et al. 2023, Science. “Mechanism of *STMN2* cryptic splice-polyadenylation and its correction for TDP-43 proteinopathies.”",
+      "url": "https://doi.org/10.1126/science.abq5622"
+    },
+    {
+      "n": 7,
+      "text": "Rehm et al. 2015, New England Journal of Medicine. “ClinGen, the Clinical Genome Resource.”",
+      "url": "https://doi.org/10.1056/NEJMsr1406261"
+    },
+    {
+      "n": 8,
+      "text": "Riggs et al. 2012, Clinical Genetics. “Towards an evidence-based process for the clinical interpretation of copy number variation.”",
+      "url": "https://doi.org/10.1111/j.1399-0004.2011.01818.x"
+    },
+    {
+      "n": 9,
+      "text": "Frankish et al. 2023, Nucleic Acids Research. “GENCODE: reference annotation for the human and mouse genomes in 2023.”",
+      "url": "https://doi.org/10.1093/nar/gkac1071"
+    },
+    {
+      "n": 10,
+      "text": "Herrmann et al. 2020, Nucleic Acids Research. “PolyASite 2.0: a consolidated atlas of polyadenylation sites from 3′ end sequencing.”",
+      "url": "https://doi.org/10.1093/nar/gkz918"
+    },
+    {
+      "n": 11,
+      "text": "Wang et al. 2018, Nucleic Acids Research. “PolyA_DB 3 catalogs cleavage and polyadenylation sites identified by deep sequencing in multiple genomes.”",
+      "url": "https://doi.org/10.1093/nar/gkx1000"
+    },
+    {
+      "n": 12,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 13,
+      "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 14,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 15,
+      "text": "Lareau et al. 2007, Nature. “Unproductive splicing of SR genes associated with highly conserved and ultraconserved DNA elements.”",
+      "url": "https://doi.org/10.1038/nature05676"
+    },
+    {
+      "n": 16,
+      "text": "Ferreira et al. 2018, Nature Communications. “The effects of death and post-mortem cold ischemia on human tissue transcriptomes.”",
+      "url": "https://doi.org/10.1038/s41467-017-02772-x"
+    },
+    {
+      "n": 17,
+      "text": "Gallego Romero et al. 2014, BMC Biology. “RNA-seq: impact of RNA degradation on transcript quantification.”",
+      "url": "https://doi.org/10.1186/1741-7007-12-42"
+    },
+    {
+      "n": 18,
+      "text": "Feng et al. 2015, Nature Communications. “mRIN for direct assessment of genome-wide and gene-specific mRNA integrity from large-scale RNA-sequencing data.”",
+      "url": "https://doi.org/10.1038/ncomms8816"
+    },
+    {
+      "n": 19,
+      "text": "Gerull et al. 2004, Nature Genetics. “Mutations in the desmosomal protein plakophilin-2 are common in arrhythmogenic right ventricular cardiomyopathy.”",
+      "url": "https://doi.org/10.1038/ng1461"
+    },
+    {
+      "n": 20,
+      "text": "Rasmussen et al. 2014, Circulation: Cardiovascular Genetics. “Truncating plakophilin-2 mutations in arrhythmogenic cardiomyopathy are associated with protein haploinsufficiency in both myocardium and epidermis.”",
+      "url": "https://doi.org/10.1161/circgenetics.113.000338"
+    },
+    {
+      "n": 21,
+      "text": "Krantz et al. 2004, Nature Genetics. “Cornelia de Lange syndrome is caused by mutations in *NIPBL*, the human homolog of *Drosophila melanogaster Nipped-B*.”",
+      "url": "https://doi.org/10.1038/ng1364"
+    },
+    {
+      "n": 22,
+      "text": "Kawauchi et al. 2009, PLoS Genetics. “Multiple organ system defects and transcriptional dysregulation in the *Nipbl*+/− mouse, a model of Cornelia de Lange syndrome.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1000650"
+    },
+    {
+      "n": 23,
+      "text": "Witmer et al. 2026, Circulation Research. “Short *SCN5A* transcript yields a NaV1.5 fragment influencing cardiac metabolism.”",
+      "url": "https://doi.org/10.1161/circresaha.125.326973"
+    },
+    {
+      "n": 24,
+      "text": "Kyriakopoulou et al. 2023, Nature Cardiovascular Research. “Therapeutic efficacy of AAV-mediated restoration of PKP2 in arrhythmogenic cardiomyopathy.”",
+      "url": "https://doi.org/10.1038/s44161-023-00378-9"
+    },
+    {
+      "n": 25,
+      "text": "Geary et al. 2015, Advanced Drug Delivery Reviews. “Pharmacokinetics, biodistribution and cell uptake of antisense oligonucleotides.”",
+      "url": "https://doi.org/10.1016/j.addr.2015.01.008"
+    },
+    {
+      "n": 26,
+      "text": "Zhou, Gong and Stump 2016, US Patent 9,434,947 B2. “Modulation of KCNH2 isoform expression by oligonucleotides as a therapeutic approach for long QT syndrome.”",
+      "url": "https://patents.google.com/patent/US9434947B2/en"
+    },
+    {
+      "n": 27,
+      "text": "Zhou, Gong and Stump 2018, US Patent 9,957,508 B2. “Modulation of KCNH2 isoform expression by oligonucleotides as a therapeutic approach for long QT syndrome.”",
+      "url": "https://patents.google.com/patent/US9957508B2/en"
+    },
+    {
+      "n": 28,
+      "text": "Vickers et al. 2001, Nucleic Acids Research. “Fully modified 2′ MOE oligonucleotides redirect polyadenylation.”",
+      "url": "https://doi.org/10.1093/nar/29.6.1293"
+    },
+    {
+      "n": 29,
+      "text": "Vorlová et al. 2011, Molecular Cell. “Induction of antagonistic soluble decoy receptor tyrosine kinases by intronic polyA activation.”",
+      "url": "https://doi.org/10.1016/j.molcel.2011.08.009"
+    }
+  ]
+}

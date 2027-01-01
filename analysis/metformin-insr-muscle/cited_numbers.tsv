@@ -1,0 +1,43 @@
+number	field	source	note
+2,000	summary; figures[0].caption; data[3]; evidence[3].body	[4]	label: peak plasma levels for 500, 1000, 1500 and 2000 mg once-daily extended-release doses
+500	summary; figures[0].caption; data[3]; evidence[3].body	[4]	label doses (500 to 2,000 mg)
+1000	evidence[3].body	[4]	label quote
+1500	evidence[3].body	[4]	label quote
+2000	evidence[3].body	[4]	label quote
+1	evidence[3].body	[4]	same label, immediate-release tablets: steady-state plasma levels "generally <1 μg/mL"
+1	evidence[2].body	[9]	GSE224900 titration began at 1 g/day (Methods, Trial design: "began at 1 g/day working up to a dose of 2 g/day")
+146	summary	[10]	METMYD abstract: "One-hundred and forty-six patients were randomized"
+165	figures[0].caption; evidence[3].body	[5]	Kulkarni 2018: "18 μM ± 6 at 165 mins after metformin ingestion"
+18	figures[0].caption; evidence[3].body	[5]	same quote (18 ± 6 µM)
+6	figures[0].caption; evidence[3].body; summary; evidence[0].body	[5]	18 ± 6 µM; MILES periods of 6 weeks
+1,700	summary; evidence[0].body; evidence[1].body	[5]; [7]	MILES and MASTERS dose, mg/day
+70	evidence[0].body	[5]	MILES participants about 70 years old
+14	evidence[0].body; summary; evidence[1].body; figures[1].caption	[5]; [7]	14 MILES participants (also in numbers.json); MASTERS 14 weeks of training
+65	evidence[1].body	[7]	MASTERS enrolled adults aged 65 and over
+60	evidence[2].body	[9]	GSE224900 trial in adults over 60
+1.5	followups[0].a	[3]	METMYD 500 mg three times daily [3]
+2	summary; evidence[2].body; figures[1].caption	[9]	2 g/day; 2-week run-in (titration began at 1 g/day, Methods, Trial design)
+5	evidence[2].body	[9]	5 days of bed rest
+3,000	terms.levels[1].plan	[2]	METFORMYO allows up to 3,000 mg/day
+25	summary; evidence[3].body; figures[0].caption	[1]	25 mM in DM1 precursor cells
+10	summary; evidence[3].body; figures[0].caption	[1]; [11]	10 mM 'slight effect' [1]; about 10 µM plasma in SCA8 mice [11]
+0.05	evidence[0].body; evidence[1].body; evidence[2].body; summary	parameter	precision rule (CI half-width) and the +0.05 reading in the decision rules
+0.10	summary; evidence[1].body; evidence[2].body; terms.levels; figures[0].caption	parameter	decision-rule threshold for ruling out a meaningful rise
+20	evidence[0].method; evidence[1].method; evidence[2].body	parameter	minimum denominator reads (MASTERS primary, GSE224900 exploratory); library filter skip minimum; run filter expected count
+0.001	evidence[0].method	parameter	binomial p threshold of the library filter
+2%	evidence[0].body	parameter	run filter threshold (zero fraction > 0.02)
+24	evidence[1].body; evidence[2].body	parameter	junction sequence length (24 nt)
+12	evidence[1].body; evidence[1].method	parameter	12 nt on each side; 12 junction sequences (3 junctions x 2 events x 2 orientations)
+8	evidence[2].body	parameter	8 to 16 nt from each exon
+16	evidence[2].body	parameter	8 to 16 nt from each exon
+11	title; card; summary	identifier	INSR exon 11
+1	summary	identifier	myotonic dystrophy type 1
+3	summary; significance; figures[1].caption	identifier	phase 3; Subject 3
+8	summary	identifier	spinocerebellar ataxia type 8 (SCA8)
+129.16	evidence[3].body; evidence[3].method	parameter	molecular weight of metformin free base (also in numbers.json)
+18%	summary; against[1].body	[1]	INSR exon 11 inclusion in DM1 mesodermal precursor cells rose from 18% to 34% with 25 mM metformin (also in numbers.json as exposure.cells_psi_25mm)
+34%	summary; against[1].body	[1]	same result (18% to 34%)
+0.16	summary; figures[0].caption; evidence[0].body; against[2].body; against[3].body; followups[1].a	[1]	shift in cells at 25 mM, 0.34 - 0.18 (also in numbers.json as exposure.cells_shift_25mm)
+15	summary; against[0].body	[1]	15 patients with type 2 diabetes in the metformin-sitagliptin blood lymphocyte study (NCT01349387)
+2.1	summary	[1]	stable metformin dose of 2.1 to 3 g/day in that study
+3	summary	[1]	upper end of the 2.1 to 3 g/day metformin dose in that study

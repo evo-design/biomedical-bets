@@ -1,0 +1,288 @@
+{
+  "slug": "mammal-carried-missense",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Diagnostics",
+  "topics": [
+    "Variant interpretation",
+    "RNA splicing",
+    "Comparative genomics"
+  ],
+  "title": "Calling variants benign because other mammals carry the residue may miss ones that break splicing",
+  "short": "Mammal-carried missense variants",
+  "card": "Missense variants matching another mammal's normal residue, counted as benign evidence in genetic testing, more often spare the protein, but pathogenic ones are about twice as often splice-acting. AlphaMissense captures both signals.",
+  "significance": "A human missense variant that matches another mammal's normal amino acid may be more likely to spare the protein and, if it does cause disease, more likely to act by disrupting RNA splicing. In ClinVar, such variants scored as normal in assays of *TP53*, *MSH2*, and *PTEN* more often than other variants of the same class. Among pathogenic variants in 3,369 genes, they were about twice as often reported or predicted to alter splicing. AlphaMissense captures both patterns. The result would be interesting because genetic testing can count an amino acid seen in other mammals as strong evidence that a variant is harmless. That evidence applies only to the protein, so splicing needs its own check, and counting it alongside AlphaMissense counts one signal twice.",
+  "summary": "Clinical guidelines say that an amino acid present in multiple non-human mammals, in an otherwise well-conserved region, can be considered strong evidence for a benign interpretation [1]. We call this evidence carriage. To learn what it tracks, we used ClinVar variants, saturation mutagenesis maps (lab assays that score thousands of amino acid changes in one protein), and orthologs from 62 annotated proteomes of 59 mammal species. These data support both halves of the hypothesis. AlphaMissense [2], a variant effect predictor built on protein structure, alignments of related proteins, and variation in humans and primates, already captures both.\n\nIn *TP53*, *MSH2*, *MLH1*, and *PTEN*, carriage tracks ClinVar class: another mammal carries the alternate amino acid for 124 of 468 benign or likely benign missense variants, compared with 5 of 804 pathogenic or likely pathogenic ones (Fig. 1A). Within the pathogenic, conflicting, and uncertain classes, carried variants scored on the wild-type side of five saturation mutagenesis maps [3][4][5][6][7] more often than other variants of the same class, 88.5% compared with 65.1% of rows, a Mantel-Haenszel odds ratio of 3.6 (95% CI 2.8 to 4.6) (Fig. 1B). The effect appeared in *TP53* (4.0), *MSH2* (10.0), and *PTEN* (24.2, with a wide interval), but not in *MLH1*, whose abundance map scores benign and pathogenic variants almost alike. It held among variants of uncertain significance alone (2.2) and after stratifying by how variable the site is among mammals and by how conservative the substitution is (BLOSUM62 score; 2.0), so carriage captures more than site variability or a conservative change.\n\nIf carriage marks changes the protein tolerates, the carried variants that are nonetheless pathogenic should often act some other way. Across 3,369 genes taken from cancer gene lists and from recurrent missense mutations in tumors, 339 of 26,369 pathogenic or likely pathogenic missense variants were carried by another mammal. Submitters to ClinVar stated aberrant splicing for 13 of them (3.8%), compared with 452 of the 26,030 others (1.7%), an odds ratio of 2.2 (95% CI 1.1 to 4.1) within genes (Fig. 2A). SpliceAI [8], a deep learning predictor of splicing that never sees ClinVar, agreed. In the same genes, 42 of 334 carried variants reached a splice-altering score of 0.2, compared with 745 of 10,497 others (odds ratio 1.9, 95% CI 1.3 to 2.7). Carried pathogenic variants also lay within 2 nt of an exon junction more often (1.6), whereas carried benign variants lay there less often (0.64). *BRCA1* D1818G shows the pattern. Glycine is the normal residue at this position in 11 whale and dolphin species, AlphaMissense calls the variant likely benign (0.08), and RNA analysis reported to ClinVar shows altered splicing, an effect that protein-based variant effect predictors miss [9].\n\nOverall, carriage adds no clear signal to AlphaMissense. With AlphaMissense class added to the strata, carried variants were no more often wild-type-like (odds ratio 1.21, 95% CI 0.91 to 1.60) or, in an exploratory analysis, splice-acting (stated splicing 0.70, SpliceAI 0.73) (Figs. 1B and 2B). The likely benign call of AlphaMissense alone predicted wild-type-like scores more strongly than carriage did (4.9). Among pathogenic variants, 70.1% of carried ones are likely benign by AlphaMissense, compared with 7.6% of the others, so carriage behaves as a stand-in for a benign protein prediction. The practical point is about how such evidence is used. An amino acid seen in other mammals, or a benign AlphaMissense score, is evidence only about the protein. Splicing should therefore be ruled out by prediction or RNA testing before either counts toward a benign classification, as splicing guidance already advises in general terms [10]. Testing the carried pathogenic variants that have no RNA data would show how many more act through splicing.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Two panels: bars showing that far more benign than pathogenic ClinVar variants in TP53, MSH2, MLH1, and PTEN are carried by another mammal, and a forest plot of odds ratios for a wild-type-like assay score that falls to about 1 once AlphaMissense class is taken into account.",
+      "caption": "In *TP53*, *MSH2*, *MLH1*, and *PTEN*, variants carried by another mammal are mostly benign in ClinVar and, within ClinVar classes, score wild-type-like more often, a signal that AlphaMissense class accounts for. (A) Share of ClinVar missense variants (one per protein change) whose alternate amino acid is the residue of at least one of 59 non-human mammal species, by ClinVar class. (B) Mantel-Haenszel odds ratios (95% CI) for a wild-type-like score in five saturation mutagenesis maps, carried against non-carried variants of the pathogenic, conflicting, and uncertain classes, with strata gene, map, and class: all rows, each gene, and uncertain variants only (blue); with further strata for site identity among mammals and BLOSUM62 class, or for AlphaMissense class (violet); and AlphaMissense likely benign status in place of carriage (pink). The *PTEN* interval extends to 427.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Two panels: bars showing that carried pathogenic variants more often have stated splicing effects, high SpliceAI scores, and exon-edge positions, and a forest plot in which these odds ratios fall to about 1 once AlphaMissense class is taken into account.",
+      "caption": "Pathogenic missense variants carried by another mammal more often have splicing effects reported or predicted, a pattern that disappears within AlphaMissense classes. (A) Share of ClinVar pathogenic or likely pathogenic missense variants in the 3,369 genes with aberrant splicing stated by a submitter, a SpliceAI delta score of 0.2 or more (variants in the 186 genes with a carried pathogenic variant and a score), or a position within 2 nt of an internal exon junction, for carried and non-carried variants (counts above bars). (B) Mantel-Haenszel odds ratios (95% CI), carried against non-carried, with strata gene: pathogenic variants (blue), benign variants as a control (gray; SpliceAI on the 1,489 carried and 1,486 non-carried benign variants scored in a random sample of 1,500 each), and pathogenic variants with strata gene and AlphaMissense class (violet; exploratory).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Carriage by another mammal tracks ClinVar class in *TP53*, *MSH2*, *MLH1*, and *PTEN*.",
+      "body": "Of 7,918 ClinVar missense variants in the four genes, a non-human mammal carries the alternate amino acid for 124 of 468 benign or likely benign variants (26.5%), 357 of 2,048 conflicting variants (17.4%), 518 of 4,598 variants of uncertain significance (11.3%), and 5 of 804 pathogenic or likely pathogenic variants (0.6%) (Fig. 1A), an odds ratio of 57.6 for benign against pathogenic. The five carried pathogenic variants are *TP53* S269I, *PTEN* D310G, *MSH2* D660G and I774V, and *MLH1* A281V. Of the 1,004 carried variants, 351 are carried by a single species and 401 by species from two or more major groups, such as rodents and bats.",
+      "limitations": "ClinVar classifications can themselves draw on cross-species conservation [1], so part of this contrast is circular. It shows that carriage agrees with expert classification, but not that carriage is independent evidence.",
+      "data": "ClinVar variant_summary (weekly release of December 15, 2026); NCBI RefSeq and GenBank annotated proteomes of 58 mammal species and the bowhead whale protein set (bowhead-whale.org); MANE v1.5.",
+      "method": "Single-nucleotide missense variants on GRCh38, one row per protein change, with the reference residue matching the MANE Select protein. Orthologs are reciprocal best DIAMOND hits to the human MANE Select protein, aligned globally with BLOSUM62. A species carries a variant when its ortholog has the alternate residue inside a 15-residue window at least 50% identical to human and all of its proteomes with a call there agree. Two-sided Fisher exact test."
+    },
+    {
+      "heading": "Within ClinVar classes, carried variants score wild-type-like in saturation mutagenesis maps more often.",
+      "body": "The five maps cover *TP53* in human cells under nutlin-3 [3] and in yeast transactivation assays [4], *MSH2* [5], *PTEN* [6], and *MLH1* abundance [7]. Across them, 703 of 794 carried rows scored on the wild-type side, compared with 4,060 of 6,240 other rows, an odds ratio of 3.61 (95% CI 2.84 to 4.60) over 14 strata of gene, map, and class (Fig. 1B). By gene, the odds ratio was 3.98 (2.97 to 5.33) for *TP53*, 10.0 (3.24 to 31.0) for *MSH2*, 24.2 (1.37 to 427) for *PTEN*, and 1.18 (0.69 to 2.01) for *MLH1*. Variants of uncertain significance alone gave 2.16 (1.61 to 2.90), and further strata for site identity among mammals and BLOSUM62 class gave 2.03 (1.55 to 2.66). With one *TP53* map at a time, the overall odds ratio was 4.86 with the yeast map and 2.54 with the human-cell map.",
+      "limitations": "The wild-type-like call uses the midpoint between the median scores of a gene's benign and pathogenic variants in a map, which is not a calibrated threshold, and *TP53* variants enter once per map. The *MLH1* map is uninformative (medians −0.12 and −0.14), and for *TP53* variants of uncertain significance the human-cell map shows no effect (1.02), so the *TP53* result in that class rests on the yeast map.",
+      "data": "MaveDB score sets urn:mavedb:00000068-b-1, 00001234-0-1, 00000050-a-1, 00000054-a-1, and 00001218-a-1.",
+      "method": "Mantel-Haenszel odds ratios with 95% confidence intervals (statsmodels), dropping strata without carried, non-carried, wild-type-like, or damaging rows. Site identity is the share of mammal species with the human residue (0.8 or less, above 0.8 up to 0.95, or above 0.95); BLOSUM62 class is mild (1 or more) or severe."
+    },
+    {
+      "heading": "Carried pathogenic variants more often have splicing stated by a submitter and lie at exon edges.",
+      "body": "Across 3,369 genes from cancer gene lists and tumor mutation hotspots, 339 of 26,369 pathogenic or likely pathogenic missense variants with calls in at least 20 mammal species were carried. Submitters stated aberrant splicing for 13 of them (3.8%) and for 452 of 26,030 others (1.7%), an odds ratio of 2.17 (95% CI 1.15 to 4.10) within genes (Fig. 2A). Carried variants lay within 2 nt of an internal exon junction more often, 32 of 339 compared with 1,681 of 26,030 (1.59, 1.07 to 2.38), whereas carried benign variants were less often at exon edges than other benign variants (0.64, 0.55 to 0.75). The 13 include *BRCA1* D1818G, *PTEN* D310G, *DYSF* R1849K, *WRN* S707G, and *ATM* A2622V, each with RNA analysis cited by a submitter.",
+      "limitations": "Submitter text varies in quality. For 4 of the 13, the only flagged sentence is a generic one, that variants disrupting a consensus splice site are a common cause of aberrant splicing. Of the other nine, seven cite RNA evidence from the submitter's own analysis or a published study, one cites a SpliceAI prediction, and one reports inconclusive splicing. A mild missense change may also reach a pathogenic classification partly because splicing evidence exists.",
+      "data": "ClinVar variant_summary and submission_summary (December 15, 2026); MANE v1.5 RefSeq mRNA and Ensembl GTF; cancerhotspots.org v2, TCGA MC3 public calls, and the OncoKB cancer gene list (downloaded December 26, 2026).",
+      "method": "Missense SNVs on the MANE Select RefSeq transcript, with the codon checked against the mRNA; the three index variants of the hypothesis, the carried pathogenic *MSH2* D660G and I774V and *MLH1* A281V, are excluded. The 3,369 genes are the OncoKB cancer genes, the cancerhotspots.org genes with a hotspot that matches the MANE protein, and genes with a missense hotspot in TCGA MC3 calls (a residue mutated in at least 5 patients, Benjamini-Hochberg q below 0.01 against a uniform spread over the protein), restricted to MANE genes, plus one control gene; the hotspot rule also admits many genes that are not known cancer genes. A flag counts when a submitter sentence reports abnormal, aberrant, altered, or defective splicing, exon skipping, or a splicing defect and is not negated. Exon-edge distance is measured in coding coordinates from MANE Select CDS segments, from the last base of an exon or the first base of the next, so within 2 nt covers the three coding bases on either side of an internal junction. Mantel-Haenszel odds ratios with strata gene."
+    },
+    {
+      "heading": "SpliceAI, which is blind to ClinVar, also scores carried pathogenic variants as splice-altering more often.",
+      "body": "SpliceAI [8] scored every pathogenic variant in the 190 genes with a carried pathogenic variant. Of those scored, 42 of 334 carried variants (12.6%) and 745 of 10,497 others (7.1%) reached a delta score of 0.2, an odds ratio of 1.88 (95% CI 1.29 to 2.72) within genes (Fig. 2A). At a threshold of 0.5 the odds ratio was 2.36 (1.49 to 3.74). Ten of the 13 carried variants with stated splicing scored 0.2 or more. *BRCA1* D1818G, carried by 11 whale and dolphin species, scored 0.39.",
+      "limitations": "SpliceAI scores are predictions. In a random sample of 1,500 carried and 1,500 non-carried benign variants from the same genes (1,489 and 1,486 scored), carriage did not raise the rate of high scores (0.87, 0.50 to 1.50), which is consistent with the hypothesis, but the intervals of the two classes overlap.",
+      "data": "SpliceAI 1.3.1 with its GRCh38 annotation and the UCSC hg38 genome; ClinVar GRCh38 coordinates.",
+      "method": "Maximum of the four delta scores within 50 nt, for the variant's own gene; 48 of 13,854 variants received no score. Mantel-Haenszel odds ratios with strata gene."
+    }
+  ],
+  "against": [
+    {
+      "heading": "AlphaMissense class accounts for both signals overall, so carriage adds little to a standard predictor",
+      "body": "With AlphaMissense class added to the strata, the map odds ratio fell from 3.61 to 1.21 (95% CI 0.91 to 1.60), and in exploratory analyses stated splicing fell to 0.70 (0.30 to 1.61), SpliceAI to 0.73 (0.44 to 1.21), and exon edge to 0.95. AlphaMissense likely benign status alone predicted wild-type-like scores (4.88) and stated splicing (6.31) more strongly than carriage. Among pathogenic variants called likely benign, carried ones were, if anything, less often splice-acting (stated splicing 0.35, 0.12 to 1.09; exon edge 0.45, 0.22 to 0.91). Among the 51 carried map rows not called likely benign, carriage still predicted wild-type-like scores (5.03, 2.33 to 10.90), though not among uncertain variants there (1.56, 0.61 to 3.99). Both analyses are exploratory."
+    },
+    {
+      "heading": "Splicing explains only a minority of carried pathogenic variants, and specificity to pathogenic variants is not shown",
+      "body": "Only 3.8% of carried pathogenic variants have stated splicing and 12.6% reach a SpliceAI score of 0.2. Most carried pathogenic variants must therefore act some other way, for instance because compensating differences elsewhere in the other species' protein make the residue tolerable there [11]. Carried benign variants were not more often SpliceAI-high (0.87), but the confidence intervals of the benign and pathogenic estimates overlap. In addition, 4 of the 13 stated-splicing flags rest only on a generic sentence that reports no measurement."
+    },
+    {
+      "heading": "A residue that is normal in another mammal can still damage the human protein",
+      "body": "In a yeast assay, most tested substitutions that at least one MTHFR ortholog carries impaired the human enzyme, although those from recently diverged sequences did not [12]. In one analysis, only 73% of ClinVar missense variants also seen in mouse, pig, goat, or cow were benign or likely benign, compared with 90% of those seen in primates [13]. This led later work to rely on primate variation [14]. Here *PTEN* D310G, carried by the Jamaican fruit bat, scores as loss of function in the *PTEN* map (−1.92, with a midpoint of −1.09). Carriage works as a signal across many variants and cannot classify any single variant on its own."
+    },
+    {
+      "heading": "Related species and shared ClinVar evidence make the counts less independent than they look",
+      "body": "Each variant counts once however many species carry it, but carried variants are not independent events: *BRCA1* D1818G is shared by 11 whale and dolphin species that inherited it together. Of the 1,004 carried variants in the four genes, 351 rest on a single species, where one gene-model error would create a false call. ClinVar classifications partly rest on the same saturation maps and on conservation, which can strengthen the association between carriage and wild-type-like scores within a class."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure splicing of the carried pathogenic variants",
+        "plan": "Test the carried pathogenic or likely pathogenic missense variants that have no RNA data in minigene assays or in patient RNA, starting with those that SpliceAI scores at 0.2 or more, and compare them with matched non-carried pathogenic variants from the same genes.",
+        "outcomes": "Aberrant splicing in a clearly larger share of carried than non-carried variants would confirm that carriage flags splice-acting pathogenic variants. A small excess would leave splicing as one route among several. No difference would point instead to compensation within the protein or to classification errors."
+      },
+      {
+        "title": "Test carriage in new maps alongside AlphaMissense",
+        "plan": "In saturation mutagenesis maps released after this analysis, compare wild-type-like rates of carried and non-carried ClinVar variants within ClinVar classes, with and without AlphaMissense class as a stratum, using the same species set.",
+        "outcomes": "If the effect is strong before adjustment for AlphaMissense and near 1 after it, that would confirm that carriage is a proxy for the predictor. If carriage keeps an effect within AlphaMissense classes, it would be worth adding to classifiers. No effect before adjustment would limit the result to the genes tested here."
+      },
+      {
+        "title": "Recheck benign calls that relied on species evidence",
+        "plan": "Find ClinVar benign or likely benign missense classifications whose submitters cite residues in other species, and score them with SpliceAI and, where possible, RNA data.",
+        "outcomes": "Splice-altering variants among them would show that the cross-species rule has misclassified variants in practice and that splicing should be checked before it is applied. Few or none would suggest that current practice already guards against this case."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How can a residue that is normal in a whale cause disease in people through splicing?",
+      "a": "Splicing depends on the nucleotide sequence of the exon. A human variant can change an exonic splicing enhancer or create a cryptic splice site in the human exon, while the whale encodes the same amino acid within a different stretch of sequence. In *CFTR* exon 12, combining the synonymous differences of the mouse exon with human missense changes caused exon skipping, so whether an exon splices correctly depends on the whole set of changes a lineage carries [15]."
+    },
+    {
+      "q": "Does this mean the cross-species rule for benign variants is wrong?",
+      "a": "Not for the protein. Carried variants scored wild-type-like in 88.5% of map rows, compared with 65.1% for other variants. The rule can fail when the variant acts through RNA, which protein-level evidence cannot rule out. Because AlphaMissense already encodes the same information, counting carriage and a benign AlphaMissense score as separate evidence would count one signal twice."
+    }
+  ],
+  "prior_art": "The ACMG/AMP guidelines say that an amino acid present in multiple non-human mammals, in an otherwise well-conserved region, can be considered strong evidence for a benign interpretation [1], and the ClinGen splicing recommendations ask that protein and splicing effects be weighed separately [10]. For single genes, the *MSH2* map showed that nearly all substitutions seen in orthologs, 99.3% (1,627 of 1,639), score as functional, without stratifying by ClinVar class [5]. Cross-species alignments predicted *TP53* activity in yeast transactivation assays [16], and pathogenic mismatch repair variants were shown rarely to match residues of other vertebrates [17]. Limits of mammal evidence, and a shift toward primate evidence, have been described [13][14]. For splicing, 57% of missense variants that SpliceAI predicts to alter splicing had benign or neutral AlphaMissense and REVEL scores [18]. *BRCA1* D1818G has been described as a splice-acting variant that protein-based variant effect predictors misjudge [9], and an evolution-based predictor was noted to miss splice-disrupting effects unless the residue is also constrained [19]. For *TP53*, germline pathogenic variants showed no sign of originating as normal residues of other vertebrates [20]. At p53 residues linked to lifespan, changing the human residue to that of the shortest- or longest-lived species mostly gave benign, likely benign, or uncertain ClinVar classifications [21]. Carriers of exonic variants that protein-based assays had rated mild, but that disrupt splicing, develop Li-Fraumeni cancers early [22]. We add the test within ClinVar classes across the saturation maps of three genes, the link between carriage and splicing among pathogenic variants in 3,369 genes, and the finding that AlphaMissense class accounts for both.",
+  "data": [
+    {
+      "name": "ClinVar (NCBI)",
+      "detail": "variant_summary and submission_summary tables, weekly release of December 15, 2026.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/clinvar",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/"
+        }
+      ]
+    },
+    {
+      "name": "Mammal proteomes (NCBI) and the bowhead whale protein set",
+      "detail": "Annotated protein sets and gene annotation of 61 NCBI assemblies (58 species) and the bowhead whale set; accessions in the analysis folder.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/datasets",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/"
+        },
+        {
+          "label": "bowhead-whale.org",
+          "url": "http://www.bowhead-whale.org/downloads/"
+        }
+      ]
+    },
+    {
+      "name": "MANE v1.5",
+      "detail": "Human MANE Select proteins, transcripts, and exon structure.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/refseq/MANE",
+          "url": "https://www.ncbi.nlm.nih.gov/refseq/MANE/"
+        }
+      ]
+    },
+    {
+      "name": "MaveDB",
+      "detail": "Saturation mutagenesis score sets for TP53 (two), MSH2, MLH1, and PTEN.",
+      "links": [
+        {
+          "label": "mavedb.org",
+          "url": "https://www.mavedb.org/"
+        }
+      ]
+    },
+    {
+      "name": "AlphaMissense",
+      "detail": "Scores and classes for every possible missense SNV on hg38.",
+      "links": [
+        {
+          "label": "zenodo.org/records/8208688",
+          "url": "https://zenodo.org/records/8208688"
+        }
+      ]
+    },
+    {
+      "name": "SpliceAI 1.3.1",
+      "detail": "Splice-altering delta scores, run on 13,854 ClinVar variants (48 could not be scored) with its GRCh38 annotation on the UCSC hg38 genome.",
+      "links": [
+        {
+          "label": "github.com/Illumina/SpliceAI",
+          "url": "https://github.com/Illumina/SpliceAI"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Richards et al. 2015, Genetics in Medicine. “Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology.”",
+      "url": "https://doi.org/10.1038/gim.2015.30"
+    },
+    {
+      "n": 2,
+      "text": "Cheng et al. 2023, Science. “Accurate proteome-wide missense variant effect prediction with AlphaMissense.”",
+      "url": "https://doi.org/10.1126/science.adg7492"
+    },
+    {
+      "n": 3,
+      "text": "Giacomelli et al. 2018, Nature Genetics. “Mutational processes shape the landscape of TP53 mutations in human cancer.”",
+      "url": "https://doi.org/10.1038/s41588-018-0204-y"
+    },
+    {
+      "n": 4,
+      "text": "Kato et al. 2003, Proceedings of the National Academy of Sciences. “Understanding the function–structure and function–mutation relationships of p53 tumor suppressor protein by high-resolution missense mutation analysis.”",
+      "url": "https://doi.org/10.1073/pnas.1431692100"
+    },
+    {
+      "n": 5,
+      "text": "Jia et al. 2021, American Journal of Human Genetics. “Massively parallel functional testing of MSH2 missense variants conferring Lynch syndrome risk.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2020.12.003"
+    },
+    {
+      "n": 6,
+      "text": "Mighell et al. 2018, American Journal of Human Genetics. “A saturation mutagenesis approach to understanding PTEN lipid phosphatase activity and genotype-phenotype relationships.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2018.03.018"
+    },
+    {
+      "n": 7,
+      "text": "Larsen-Ledet et al. 2024, bioRxiv. “Disentangling the mutational effects on protein stability and interaction of human MLH1.”",
+      "url": "https://doi.org/10.1101/2024.07.28.605491"
+    },
+    {
+      "n": 8,
+      "text": "Jaganathan et al. 2019, Cell. “Predicting splicing from primary sequence with deep learning.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.015"
+    },
+    {
+      "n": 9,
+      "text": "Livesey and Marsh 2026, Nature Communications. “Why variant effect predictors and multiplexed assays agree and disagree.”",
+      "url": "https://doi.org/10.1038/s41467-026-77211-x"
+    },
+    {
+      "n": 10,
+      "text": "Walker et al. 2023, American Journal of Human Genetics. “Using the ACMG/AMP framework to capture evidence related to predicted and observed impact on splicing: recommendations from the ClinGen SVI Splicing Subgroup.”",
+      "url": "https://doi.org/10.1016/j.ajhg.2023.06.002"
+    },
+    {
+      "n": 11,
+      "text": "Jordan et al. 2015, Nature. “Identification of cis-suppression of human disease mutations by comparative genomics.”",
+      "url": "https://doi.org/10.1038/nature14497"
+    },
+    {
+      "n": 12,
+      "text": "Marini et al. 2010, PLoS Genetics. “The use of orthologous sequences to predict the impact of amino acid substitutions on protein function.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1000968"
+    },
+    {
+      "n": 13,
+      "text": "Sundaram et al. 2018, Nature Genetics. “Predicting the clinical impact of human mutation with deep neural networks.”",
+      "url": "https://doi.org/10.1038/s41588-018-0167-z"
+    },
+    {
+      "n": 14,
+      "text": "Gao et al. 2023, Science. “The landscape of tolerated genetic variation in humans and primates.”",
+      "url": "https://doi.org/10.1126/science.abn8197"
+    },
+    {
+      "n": 15,
+      "text": "Pagani et al. 2005, Proceedings of the National Academy of Sciences. “Synonymous mutations in CFTR exon 12 affect splicing and are not neutral in evolution.”",
+      "url": "https://doi.org/10.1073/pnas.0502288102"
+    },
+    {
+      "n": 16,
+      "text": "Mathe et al. 2006, Nucleic Acids Research. “Computational approaches for predicting the biological effect of p53 missense mutations: a comparison of three sequence analysis based methods.”",
+      "url": "https://doi.org/10.1093/nar/gkj518"
+    },
+    {
+      "n": 17,
+      "text": "Lei et al. 2024, Human Genomics. “Evolutionary origin of germline pathogenic variants in human DNA mismatch repair genes.”",
+      "url": "https://doi.org/10.1186/s40246-024-00573-0"
+    },
+    {
+      "n": 18,
+      "text": "Rintari et al. 2026, medRxiv. “Investigating the pathogenicity of missense spliceogenic variants using whole-genome sequencing, RNA-sequencing, and proteomics data from population and clinical research cohorts.”",
+      "url": "https://doi.org/10.64898/2026.10.09.26365070"
+    },
+    {
+      "n": 19,
+      "text": "Bora et al. 2026, Genome Medicine. “Combining MAVEs and computational predictors improves variant classification across ancestries in hereditary cancer genes.”",
+      "url": "https://doi.org/10.1186/s13073-026-01799-4"
+    },
+    {
+      "n": 20,
+      "text": "Kou et al. 2023, NAR Cancer. “TP53 germline pathogenic variants in modern humans were likely originated during recent human history.”",
+      "url": "https://doi.org/10.1093/narcan/zcad025"
+    },
+    {
+      "n": 21,
+      "text": "Osbourne and Thayer 2025, PLOS Computational Biology. “Structural and mechanistic diversity in p53-mediated regulation of organismal longevity across taxonomical orders.”",
+      "url": "https://doi.org/10.1371/journal.pcbi.1012382"
+    },
+    {
+      "n": 22,
+      "text": "Schönegger et al. 2026, European Journal of Human Genetics. “Tumor patterns and cancer risk in carriers of TP53 exonic germline variants that alter mRNA splicing.”",
+      "url": "https://doi.org/10.1038/s41431-026-02061-6"
+    }
+  ],
+  "sketch": "sketches/mammal-carried-missense.svg"
+}

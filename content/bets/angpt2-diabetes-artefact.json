@@ -1,0 +1,207 @@
+{
+  "slug": "angpt2-diabetes-artefact",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Metabolism",
+  "modality": "Drug targets",
+  "topics": [
+    "Human genetics",
+    "Proteomics",
+    "Type 2 diabetes"
+  ],
+  "title": "Apparent genetic support for blocking angiopoietin-2 in type 2 diabetes may be a *PPP1R3B*-locus artifact",
+  "short": "A misplaced diabetes signal",
+  "card": "The supporting variant lies 2.8 Mb from *ANGPT2* and tracks 61 other proteins, while variants beside *ANGPT2* barely change diabetes risk. In mice, blocking angiopoietin-2 made blood sugar control worse.",
+  "significance": "Some genetic data seem to say that blocking angiopoietin-2, a blood-vessel growth factor, would protect against type 2 diabetes, but they may be pointing at the wrong gene. The signal comes from a DNA variant 2.8 million DNA letters from the angiopoietin-2 gene, beside *PPP1R3B*, a gene that controls how the liver stores sugar as glycogen. A widely used target database counts it as a variant of the angiopoietin-2 gene because its documented distance cut-off is five times wider than the protein study's own. The same variant tracks 61 other blood proteins, while variants right beside the angiopoietin-2 gene, some of which change its level more, barely change diabetes risk. In mice, blocking angiopoietin-2 made blood sugar control worse. Target screens should check such distance labels against known multi-protein hubs.",
+  "summary": "We propose that the apparent genetic case for inhibiting angiopoietin-2 (ANGPT2) in type 2 diabetes may be an artifact of the *PPP1R3B* locus on chromosome 8p23.1, a pleiotropic region whose variants affect many traits, rather than evidence about ANGPT2 itself. Drug-target genetics prefers cis instruments, variants at the gene that encodes the protein, because they are the least likely to act through other pathways. In the UK Biobank Pharma Proteomics Project (UKB-PPP) Olink study of 33,966 people of European ancestry [1], Open Targets [2] lists 13 credible sets (groups of variants likely to contain one causal variant) for plasma ANGPT2, and 6 of them are not flagged trans. One of the six is led by rs4841133 (Fig. 1A). Its G allele lowers plasma ANGPT2 (about −0.11 SD per allele, P = 3.8 × 10⁻¹⁷) and, in FinnGen release 12 (82,878 cases and 403,489 controls) [3], lowers type 2 diabetes risk (−0.056 log odds per allele, P = 2.0 × 10⁻¹¹). The two signals colocalize, with a posterior probability of a shared causal variant (H4) of 0.995 [4] (Fig. 1B). Taken at face value, this is the kind of cis evidence used to support a drug target, in this case ANGPT2, which the approved eye antibody faricimab blocks (together with VEGF-A) [5]. No published study draws this conclusion, but a screen that pairs database cis labels with colocalization would.\n\nThree observations place the signal at the *PPP1R3B* locus. First, rs4841133 lies 2.76 Mb from the *ANGPT2* transcription start site and 175 kb from that of *PPP1R3B*. It counts as cis because Open Targets, by a documented convention, calls a QTL trans only beyond 5 Mb, whereas UKB-PPP counts as cis only associations within 1 Mb of the gene [1] (Fig. 1A). Both are reasonable conventions; they disagree for variants 1 to 5 Mb away. In European genomes rs4841133 is a near-perfect proxy (r² = 0.986) for rs4841132, whose A allele raises *PPP1R3B* expression and liver glycogen and is associated with components of the metabolic syndrome [6]. Second, rs4841133 lies in the credible sets of 62 UKB-PPP proteins, 61 of them encoded on other chromosomes, and in 1,298 genome-wide association credible sets (Fig. 1C), in line with a 2026 report that the locus changes the levels of many plasma proteins [7].\n\nThird, four ANGPT2 sets led by variants within 141 kb of the gene barely change diabetes risk, although the strongest, rs1968586, moves ANGPT2 about 1.4 times as much as rs4841133 does (about −0.16 SD per T allele, P = 1.2 × 10⁻⁸⁹). Their pooled Wald ratio (the diabetes effect divided by the ANGPT2 effect) is −0.032 log odds per SD of ANGPT2 (standard error 0.027, P = 0.22), compared with +0.49 (standard error 0.07) for rs4841133, a difference of z = 6.7 (P = 1.8 × 10⁻¹¹; Fig. 1D, E). If the rs4841133 effect ran through ANGPT2, rs1968586 would lower diabetes log odds by about 0.08. Instead, it raises them slightly (+0.012, P = 0.044).\n\nThe diabetes association itself holds. It replicates in UK Biobank participants of European ancestry (−0.042 log odds, P = 0.019), and the G allele lowers HbA1c (P = 2.0 × 10⁻⁷) [8]. The question is which gene the variant acts through. Mouse data also argue against taking the genetic evidence at face value. Neutralizing angiopoietin-2 in mice on a high-fat diet impaired glucose tolerance [9], and deleting *Angpt2* from fat cells caused insulin resistance [10] or, in females, obesity with impaired glucose tolerance [11]. If the claim is right, ANGPT2 instruments within 1 Mb of the gene will not predict type 2 diabetes in larger cohorts or on other protein assays, and screens that pair Open Targets cis labels with colocalization should flag leads beyond 1 Mb or at known multi-protein hubs such as *PPP1R3B*. Four caveats apply. The heterogeneity test is exploratory. The gene-proximal estimate is null rather than reversed, so it argues against an effect as large as rs4841133 implies but does not rule out a small effect of ANGPT2. The ANGPT2 effect sizes are approximated from P values and allele frequencies, so the ratios are approximate. Reverse causation, with blood sugar raising ANGPT2, was not tested.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: ANGPT2 association strength along chromosome 8 with the 1 Mb and 5 Mb cis windows; FinnGen type 2 diabetes associations around rs4841133; association strength for the 62 UK Biobank proteins whose credible sets contain rs4841133; diabetes effect against ANGPT2 effect for each ANGPT2 credible-set lead; and Wald ratios for each lead with the pooled gene-proximal estimate.",
+      "caption": "The ANGPT2 signal that tracks type 2 diabetes sits at *PPP1R3B*, and ANGPT2's own instruments do not reproduce it. (A) Lead variants of the six ANGPT2 credible sets that Open Targets does not flag as trans (UKB-PPP Olink, 33,966 people), by position and −log10 P for ANGPT2. The shaded band is the UKB-PPP cis window (gene ± 1 Mb); the Open Targets window (5 Mb from the transcription start site) spans the whole plot. rs4841133 (magenta) lies 2.76 Mb from the *ANGPT2* transcription start site. (B) FinnGen release 12 type 2 diabetes associations for 11,044 variants within 500 kb of rs4841133. Magenta, the five members of the ANGPT2 credible set, which hold the regional peak (colocalization H4 = 0.995). (C) The 62 UKB-PPP proteins whose credible sets contain rs4841133, ranked by the P value of their lead variant. ANGPT2 (magenta), ranked 23rd, is the only one not flagged trans. (D) FinnGen type 2 diabetes log odds (95% CI) against ANGPT2 effect for each credible-set lead, oriented to the ANGPT2-raising allele. Dashed line, the slope implied by rs4841133 (+0.49); solid line, the inverse-variance fit to the four gene-proximal leads with P ≤ 1 × 10⁻⁸ (−0.032). ANGPT2 effects are approximate marginal effects computed from P values and allele frequencies. Open circle, a fifth set (rs966561, P = 1.1 × 10⁻⁸) left out by that threshold. (E) Wald ratios (95% CI) per lead, and the pooled gene-proximal estimate (diamond; P = 0.22, Cochran's Q P = 0.41). The comparison of rs4841133 with the gene-proximal estimate (D, E) is exploratory.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The variant behind the ANGPT2 signal sits at *PPP1R3B*, 2.76 Mb from *ANGPT2*, and is cis only under a 5 Mb rule.",
+      "body": "Of the 13 Open Targets credible sets for plasma ANGPT2 in UKB-PPP [1][2], 7 are on other chromosomes and flagged trans. Five of the remaining six are led by variants 30 to 234 kb from the *ANGPT2* transcription start site. The sixth is led by rs4841133, 2.76 Mb away and 175 kb from the *PPP1R3B* transcription start site (Fig. 1A). Its five members carry similar posterior probabilities, from 0.26 for rs4841133 to 0.12, and include rs4841132 (0.22). In 1000 Genomes Europeans the two variants have r² = 0.986 (D′ = 1). The A allele of rs4841132 raises *PPP1R3B* expression and hepatic glycogen and is associated with metabolic syndrome traits [6]. UKB-PPP defines cis as within 1 Mb of the gene [1], so under the source study's own definition this association is trans.",
+      "limitations": "Distance labels are conventions, and a regulatory element can act megabases away. Distance alone would not make the label unreliable. The other lines of evidence do.",
+      "data": "Open Targets Platform 26.09 (UKB-PPP ANGPT2 credible sets); Ensembl REST, GRCh38; 1000 Genomes phase 3 EUR LD.",
+      "method": "Credible sets, members, and log Bayes factors from the Open Targets GraphQL API. Distances are from each lead to the gene's transcription start site (both genes are on the minus strand, so the gene end). Pairwise LD from the Ensembl REST LD endpoint."
+    },
+    {
+      "heading": "rs4841133 colocalizes with type 2 diabetes in FinnGen and replicates in UK Biobank.",
+      "body": "In FinnGen release 12 (82,878 cases, 403,489 controls) [3], the rs4841133 G allele (frequency 0.86) changes type 2 diabetes risk by −0.056 log odds (standard error 0.0083, P = 2.0 × 10⁻¹¹) and is the strongest of 11,044 variants within 500 kb (Fig. 1B). Colocalization with the ANGPT2 credible set gives H4 = 0.995 (H3 = 0.005), and 0.990 to 0.995 under a smaller shared-variant prior or a stricter treatment of variants outside the set [4]. In Pan-UK Biobank participants of European ancestry (22,768 cases, 396,181 controls) the same allele gives −0.042 log odds (P = 0.019) and lowers HbA1c by 0.022 SD (P = 2.0 × 10⁻⁷) [8].",
+      "limitations": "Colocalization shows only that the two traits share a variant; it cannot say whether one causes the other or which gene the variant acts through. The ANGPT2 side uses only the five credible-set members Open Targets reports, and the FinnGen window holds a second, weaker diabetes peak 0.3 Mb away (P = 9.7 × 10⁻⁹) that a single-causal-variant model does not separate.",
+      "data": "FinnGen R12 endpoint T2D; Pan-UK Biobank (2020 release) phecode 250.2 and HbA1c (field 30750); Open Targets 26.09.",
+      "method": "Single-causal-variant colocalization (coloc) with priors p1 = p2 = 1 × 10⁻⁴ and p12 = 1 × 10⁻⁵ (sensitivity 5 × 10⁻⁶). Diabetes log Bayes factors are Wakefield approximate Bayes factors (prior effect SD 0.2) from FinnGen betas over rs4841133 ± 500 kb. ANGPT2 log Bayes factors are the fine-mapping values for the five set members, with every other variant set to 0 or to the smallest member value minus 10."
+    },
+    {
+      "heading": "rs4841133 is fine-mapped for 61 other UKB-PPP proteins and 1,298 genome-wide association credible sets.",
+      "body": "Open Targets lists 1,366 credible sets containing rs4841133. They include 62 UKB-PPP protein sets, one per protein. ANGPT2 ranks 23rd by lead P value, and the other 61 proteins are encoded on other chromosomes and flagged trans (Fig. 1C). There are also liver expression or splicing sets for 3 nearby genes, including the antisense transcript *PPP1R3B-DT*, and 1,298 genome-wide association credible sets (1,293 from the GWAS Catalog, 5 from FinnGen). A 2026 study of liver protein secretion described the *PPP1R3B-DT* locus as acting in trans on many plasma proteins [7].",
+      "limitations": "Credible-set membership counts overlapping signals that need not be independent effects. Many of the 1,298 association sets are correlated lipid and metabolite traits, and some are circulating-protein studies that can repeat proteins already counted among the UKB-PPP sets.",
+      "data": "Open Targets Platform 26.09 (variant 8_9326154_A_G, all credible sets); GTEx v10 liver QTLs as listed there.",
+      "method": "All credible sets containing the variant were read from the GraphQL API in three pages and deduplicated by study-locus identifier. Proteins were counted from UKB-PPP pQTL studies, and genes from expression and splicing QTL studies."
+    },
+    {
+      "heading": "ANGPT2 instruments beside the gene, two of them stronger than rs4841133, barely move diabetes risk.",
+      "body": "For the four gene-proximal ANGPT2 sets with lead P ≤ 1 × 10⁻⁸, FinnGen type 2 diabetes effects at the leads are near zero: rs1968586 +0.012 (P = 0.044), rs2959812 −0.003 (P = 0.68), rs55633437 +0.004 (P = 0.75), and rs73184454 +0.001 (P = 0.93). The pooled Wald ratio is −0.032 log odds per SD of ANGPT2 (standard error 0.027, P = 0.22), with no heterogeneity among the four (Cochran's Q = 2.9, P = 0.41). The rs4841133 ratio is +0.49 (standard error 0.07), and the difference gives z = 6.7 (P = 1.8 × 10⁻¹¹; Fig. 1D, E). Under the rs4841133 ratio, rs1968586 would shift diabetes log odds by −0.08. Adding a fifth set (rs966561, P = 1.1 × 10⁻⁸) changes little (pooled −0.026, P = 0.31; z = 6.7).",
+      "limitations": "The difference test is exploratory and treats the two estimates as independent, and the Wald standard errors ignore the error in the ANGPT2 effects. The fine-mapped betas Open Targets reports are shrunk toward zero by different amounts in different sets, so the ratios instead use marginal effects approximated from P values and allele frequencies. The four gene-proximal leads lie within 0.2 Mb of one another and are pooled as independent.",
+      "data": "Open Targets Platform 26.09 (UKB-PPP ANGPT2 lead betas); FinnGen R12 endpoint T2D.",
+      "method": "Wald ratio = FinnGen beta / ANGPT2 beta at each lead, with standard error FinnGen se / |ANGPT2 beta|. The ANGPT2 beta is an approximate marginal effect, z / √(2f(1 − f)N), from the lead's P value, its gnomAD non-Finnish European allele frequency f, and N = 33,966, with the sign of the Open Targets estimate. Fixed-effect inverse-variance pooling with Cochran's Q, and a two-sided z-test for the difference between the rs4841133 ratio and the pooled value."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The gene-proximal instruments show no effect on diabetes, but they cannot exclude a small one.",
+      "body": "The pooled Wald ratio for the four sets beside *ANGPT2* is −0.032 log odds per SD (standard error 0.027, P = 0.22). This rules out an effect as large as rs4841133 implies, but its interval still allows a small effect of ANGPT2 in either direction. The claim is therefore that the apparent genetic support is an artifact, not that ANGPT2 has no role in type 2 diabetes. A larger cohort could still find a modest effect through the proximal variants."
+    },
+    {
+      "heading": "Plasma ANGPT2 on one platform may be a poor stand-in for the protein's activity, which weakens the proximal comparison.",
+      "body": "All ANGPT2 effects come from a single Olink assay in plasma. If some gene-proximal variants change how the assay's antibodies bind, or change circulating ANGPT2 without changing its action in vessel walls, fat, or liver, they would be weak instruments, and their null result on diabetes would say less about the protein. The comparison has not been repeated on another protein platform. Such assay effects could weaken the strongest line of evidence, though they would not restore the *PPP1R3B* variant as a cis instrument."
+    },
+    {
+      "heading": "The test that separates the two kinds of instrument is exploratory and uses approximate effect sizes.",
+      "body": "The difference test (z = 6.7) is exploratory and treats the two Wald ratios as independent. The ANGPT2 effect sizes are approximated from P values and allele frequencies, so both ratios are approximate in size, and the ANGPT2 side of the colocalization uses only the five credible-set members reported. The gap between the two ratios is large enough that these issues are unlikely to reverse it, but its precision may be overstated."
+    },
+    {
+      "heading": "How the *PPP1R3B* variant moves ANGPT2 has not been traced, so part of its effect could still run through the protein.",
+      "body": "A regulatory element can act megabases away, so distance alone does not exclude a direct effect on *ANGPT2*; the case for an artifact rests on the 61 other proteins and the proximal null. Reverse causation was not tested. The G allele lowers HbA1c, and if lower blood sugar lowers ANGPT2, the protein would be a downstream marker. That would still remove the target support, but by a different route from the one proposed. A partial contribution of ANGPT2 within the locus's wider effects cannot be ruled out."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Test gene-proximal instruments in larger data",
+        "plan": "Test ANGPT2 instruments within 1 Mb of the gene, from UKB-PPP and from a second protein assay such as an aptamer platform, against type 2 diabetes in a multi-ancestry meta-analysis larger than FinnGen, and compare the pooled Wald ratio with that of rs4841133. In the same data, condition the ANGPT2 association at rs4841133 on the *PPP1R3B*-region diabetes and glycemic signals.",
+        "outcomes": "A gene-proximal ratio near zero, with an upper 95% limit below half the rs4841133 ratio on both assays, would place the diabetes signal away from ANGPT2. A positive pooled ratio (P < 0.05) on a second assay with an interval that includes the rs4841133 ratio would show ANGPT2 itself carries risk, and a small positive ratio would leave room for a minor ANGPT2 effect."
+      },
+      {
+        "title": "Trace the variant's route in cells",
+        "plan": "In liver and endothelial cell models, silence the regulatory region around rs4841133 with CRISPRi or swap its alleles by base editing, and measure *PPP1R3B* and *ANGPT2* RNA, glycogen, and secreted ANGPT2. In parallel, silence *PPP1R3B* directly and measure ANGPT2, with non-targeting guides and unedited cells as controls.",
+        "outcomes": "Allele or enhancer effects on *PPP1R3B*, with ANGPT2 changing only when *PPP1R3B* or glycogen changes, would place the route at *PPP1R3B*. A direct effect on *ANGPT2* without any change in *PPP1R3B* would keep a long-range role for ANGPT2, and no effect on either in these cells would leave the route open to other tissues."
+      },
+      {
+        "title": "Correct cis labels and rerun target screens",
+        "plan": "With the maintainers of Open Targets, add a flag to pQTLs labeled cis that lie between 1 and 5 Mb from their gene or sit at known multi-protein hubs such as *PPP1R3B*. Rerun a drug-target screen that pairs cis labels with disease colocalization, with and without flagged instruments, and test each flagged lead against gene-proximal instruments as done here for ANGPT2.",
+        "outcomes": "Flagged leads whose gene-proximal instruments do not reproduce the disease effect would show the label misleads screens, making the flag a standard filter. Leads that hold up with gene-proximal instruments would show distance alone is not disqualifying, and a screen whose results barely change would make ANGPT2 an isolated case."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does blood sugar raise ANGPT2, rather than the other way around?",
+      "a": "The G allele lowers HbA1c as well as ANGPT2, so lower glycemia could explain a lower ANGPT2 level. Mendelian randomization of glycemic traits on plasma ANGPT2, using instruments outside the *PPP1R3B* region, would test that direction. A positive result would mean that diabetes biology moves ANGPT2, which would explain the colocalization without any effect of ANGPT2 on diabetes."
+    },
+    {
+      "q": "How many other Open Targets 'cis' pQTLs are distal hub variants like this one?",
+      "a": "Any UKB-PPP credible set that Open Targets does not flag as trans but whose lead lies 1 to 5 Mb from the gene can be checked the same way, by counting other proteins whose sets contain the lead. Sets that hit dozens of proteins are poor cis instruments, and a list of them would let target screens exclude them up front."
+    }
+  ],
+  "prior_art": "A 2026 study of liver protein secretion reported that variants at *PPP1R3B* change the levels of many plasma proteins. Its Extended Data Fig. 8b plots the trans effects of the *PPP1R3B-DT* locus on many plasma proteins, but its text does not name ANGPT2, which appears only in a supplementary list of several hundred proteins affected by variants at glycogen-storage loci [7]. The A allele of rs4841132 is known to raise liver glycogen and metabolic syndrome traits [6]. UKB-PPP itself defines associations beyond 1 Mb as trans [1]. Mouse studies already argued against a metabolic benefit of blocking angiopoietin-2 [9][10][11]. The colocalization and the cis label are public database rows. We combine them and show that ANGPT2's gene-proximal instruments do not reproduce the diabetes effect, which suggests that the apparent drug-target support may be a locus artifact.",
+  "data": [
+    {
+      "name": "FinnGen release 12",
+      "detail": "Type 2 diabetes summary statistics (endpoint T2D, 82,878 cases, 403,489 controls), read by remote tabix for rs4841133 ± 500 kb and the ANGPT2 region.",
+      "links": [
+        {
+          "label": "finngen.fi/en/access_results",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Pan-UK Biobank",
+      "detail": "Phecode 250.2 (type 2 diabetes) and HbA1c (field 30750, rank-normalized) flat files, European-ancestry columns, at rs4841133.",
+      "links": [
+        {
+          "label": "pan.ukbb.broadinstitute.org",
+          "url": "https://pan.ukbb.broadinstitute.org/"
+        }
+      ]
+    },
+    {
+      "name": "Open Targets Platform 26.09",
+      "detail": "All credible sets of the UKB-PPP ANGPT2 study (with member log Bayes factors) and all credible sets containing rs4841133, from the GraphQL API. The platform documentation defines trans QTLs by the 5 Mb rule.",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/variant/8_9326154_A_G"
+        },
+        {
+          "label": "Credible-set documentation",
+          "url": "https://platform-docs.opentargets.org/credible-set"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl REST (GRCh38)",
+      "detail": "Gene coordinates of *ANGPT2* and *PPP1R3B*, and pairwise LD of rs4841133 with rs4841132 in 1000 Genomes phase 3 Europeans.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Sun et al. 2023, Nature. “Plasma proteomic associations with genetics and health in the UK Biobank.”",
+      "url": "https://doi.org/10.1038/s41586-023-06592-6"
+    },
+    {
+      "n": 2,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 3,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 4,
+      "text": "Giambartolomei et al. 2014, PLoS Genetics. “Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1004383"
+    },
+    {
+      "n": 5,
+      "text": "Heier et al. 2022, The Lancet. “Efficacy, durability, and safety of intravitreal faricimab up to every 16 weeks for neovascular age-related macular degeneration (TENAYA and LUCERNE).”",
+      "url": "https://doi.org/10.1016/S0140-6736(22)00010-1"
+    },
+    {
+      "n": 6,
+      "text": "Kahali et al. 2021, Journal of Clinical Endocrinology and Metabolism. “A noncoding variant near PPP1R3B promotes liver glycogen storage and MetS, but protects against myocardial infarction.”",
+      "url": "https://doi.org/10.1210/clinem/dgaa855"
+    },
+    {
+      "n": 7,
+      "text": "Weger et al. 2026, Nature Metabolism. “Feeding-regulated glycogen metabolism drives rhythmic liver protein secretion.” Extended Data Fig. 8b.",
+      "url": "https://doi.org/10.1038/s42255-026-01453-8"
+    },
+    {
+      "n": 8,
+      "text": "Karczewski et al. 2025, Nature Genetics. “Pan-UK Biobank genome-wide association analyses enhance discovery and resolution of ancestry-enriched effects.”",
+      "url": "https://doi.org/10.1038/s41588-025-02335-7"
+    },
+    {
+      "n": 9,
+      "text": "An et al. 2017, eLife. “Angiopoietin-2 in white adipose tissue improves metabolic homeostasis through enhanced angiogenesis.”",
+      "url": "https://doi.org/10.7554/eLife.24071"
+    },
+    {
+      "n": 10,
+      "text": "Bae et al. 2020, Nature Communications. “Angiopoietin-2–integrin α5β1 signaling enhances vascular fatty acid transport and prevents ectopic lipid-induced insulin resistance.”",
+      "url": "https://doi.org/10.1038/s41467-020-16795-4"
+    },
+    {
+      "n": 11,
+      "text": "Ni et al. 2022, Molecular Metabolism. “Selective adipocyte loss of Angiopoietin-2 prompts female-specific obesity and metabolic syndrome.”",
+      "url": "https://doi.org/10.1016/j.molmet.2022.101588"
+    }
+  ],
+  "sketch": "sketches/angpt2-diabetes-artefact.svg"
+}

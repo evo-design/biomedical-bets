@@ -1,0 +1,31 @@
+number	field	source	note
+1.8	evidence[4].body	[2]	Allen et al. 2023 Methods: "The RIN values ranged from 1.8 to 9.0 with an average RIN of 5.8."
+9.0	evidence[4].body	[2]	Allen et al. 2023 Methods (same sentence)
+5.8	evidence[4].body	[2]	Allen et al. 2023 Methods (same sentence)
+95	figures[0].caption; evidence[0].body; evidence[0].method; evidence[1].body	parameter	confidence level of Hedges g intervals and the middle 95% of the permutation null (2.5th to 97.5th percentiles)
+1000	figures[0].caption; evidence[1].body	parameter	label permutations per series (03_meta.py NPERM); also numbers.json perm_*.n_perm
+20	figures[0].caption	parameter	exon-GC bins for Fig. 1B (03_meta.py, pd.qcut 20)
+100	title-free text; summary; card; figures; evidence; terms	parameter	top 100 most significant reduced or increased genes
+16	figures[0].caption; evidence[0].method	identifier	chromosome 16 (GC-rich set; common.py GC_RICH_CHR)
+17	figures[0].caption; evidence[0].method	identifier	chromosome 17
+19	figures[0].caption; evidence[0].method	identifier	chromosome 19
+22	figures[0].caption; evidence[0].method	identifier	chromosome 22
+4	figures[0].caption; evidence[0].method	identifier	chromosome 4 (GC-poor set; common.py AT_RICH_CHR); also "first four digits"
+5	figures[0].caption; evidence[0].method	identifier	chromosome 5; also "five GC-rich chromosomes"
+13	figures[0].caption; evidence[0].method	identifier	chromosome 13
+18	figures[0].caption; evidence[0].method	identifier	chromosome 18
+15	figures[1].caption	parameter	genes in the interferon score (common.py IFN)
+8	evidence[3].method	parameter	genes in the steroid-response score (common.py STEROID)
+11	evidence[3].method	parameter	genes in the granule-protein score (common.py GRANULE)
+2	evidence[0].method	parameter	mean log2 CPM threshold for the GC score genes (common.py chr_gc_score min_mean)
+1	evidence[1].method	parameter	mean log2 CPM threshold for per-gene models (02_series.py)
+0.05	summary; figures[1].caption; evidence[2].body; evidence[3].method	parameter	FDR and per-series P thresholds
+40	terms.win	parameter	share of the 100 most reduced genes in the GC-richest fifth required in the proposed experiment
+-0.2	terms.win	parameter	within-chromosome correlation threshold in the proposed experiment
+0.1	terms.lose	parameter	within-chromosome correlation threshold in the proposed experiment
+-0.1	terms.lose	parameter	within-chromosome correlation threshold in the proposed experiment
+0.3	followups[2].a	parameter	approximate edge of the GSE293224 permutation range (numbers.json perm_GSE293224 null_q025 -0.30, null_q975 0.31)
+1.5	evidence[1].method	identifier	MANE Select release 1.5
+2	figures[1].caption	identifier	Figure 2
+1	figures[0].caption	identifier	Figure 1
+9	data[0].detail	GEO GSE326777	series matrix: 9 libraries with group=SjS (Sjogren syndrome), not analyzed (34 SLE + 20 HC + 15 RA + 9 SjS = 78)

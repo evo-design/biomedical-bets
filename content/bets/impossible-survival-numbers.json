@@ -1,0 +1,256 @@
+{
+ "slug": "impossible-survival-numbers",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Research data",
+ "modality": "Trial methods",
+ "topics": [
+  "Clinical trials",
+  "Survival analysis",
+  "Meta-research"
+ ],
+ "title": "Simple arithmetic finds impossible figures in about 1% of survival results posted on ClinicalTrials.gov",
+ "short": "Impossible survival numbers",
+ "card": "Arithmetic checks found impossible figures in 1.0% of checkable survival results from cancer trials and 1.2% from other trials. Such figures stand for years in results used by meta-analyses that guide treatment.",
+ "significance": "About 1% of trial results with survival outcomes on ClinicalTrials.gov, in cancer (1.0%) and other conditions (1.2%) alike, print a survival figure that cannot be true as printed, such as a rate no group of the printed size can produce. To estimate what the checks miss, a language model read in full a random sample of records that passed them. It found impossible figures of kinds the rules do not test, putting the true share nearer 2.6% (1.6 to 4.8%). Systematic reviewers and guideline writers draw on these tables, and the confirmed figures had stood a median of at least 3.6 years. The checks use only the deposit's numbers and raised no flag of an impossible figure on 1,536,000 correct simulated tables, so the registry could run them at submission.",
+ "summary": "We propose that about 1% of trial results with survival outcomes posted on ClinicalTrials.gov print a survival figure that cannot be true as printed, in cancer and other conditions alike. We also propose that more records hold impossible figures of kinds not tested by the checks, and that arithmetic checks at deposit would catch the testable kind before posting. Registry staff review submitted results before posting them [1], but survival figures that cannot be true still pass. Yet Kaplan–Meier and Cox output obeys hard rules. An estimate from N patients can take only certain values between 1/N and (N−1)/N [2], never rises over time, and has a standard error of at least √(S(1−S)/N), whatever the censoring. A Cox hazard ratio comparing N patients has a standard error of at least 2/√N on the log scale. A printed figure that breaks one of these rules under the record's own labels cannot be true, whatever the data were.\n\nWe downloaded every record with posted results (81,649 records; data timestamp December 28, 2026) and screened the survival tables of 9,402 cancer records and 2,201 records of other conditions with eight rules of this kind, plus a rule for cells copied between endpoints or arms. The rules were written on a development split of 38% of cancer records (a random 15% plus records read while the rules were written) and 61 records of other conditions. They were then applied unchanged to the remaining, held-out records, of which 4,371 cancer records and 1,187 records of other conditions have checkable survival results. On 1,536,000 correct tables printed from simulated trials, the rules raised no flag of an impossible figure (Fig. 1).\n\nIn the held-out records, 62 checkable cancer records (1.4%) and 37 records of other conditions (3.1%) carried a flag. Each flagged figure was judged twice by a large language model (Claude Opus 5.5), in separate sessions that saw only the record's survival tables and not the rule that raised it, with a third judgment where the two differed (agreement κ = 0.92). A flagged figure was impossible as printed in 44 cancer records (71%, 95% interval 59 to 81%) and 14 records of other conditions (38%, 24 to 54%), and in 9 and 5 more it was possible only if the analyzed group or analysis differed from the printed one. Confirmed impossible figures thus appear in 1.0% (0.8 to 1.3%) of checkable cancer records, 1.2% (0.7 to 2.0%) of checkable records of other conditions, and 1.0% (0.8 to 1.3%) of all checkable records (Fig. 2). In half of the 58 records (29) they were percentages printed under a proportion or probability unit, or the reverse. Others were intervals too narrow for the printed N or medians printed as survival rates. Flags outside cancer are less often confirmed, partly because the rules were written on cancer records and many survival-titled measures outside cancer are not Kaplan–Meier estimates per patient, such as crude percentages or estimates per implant or joint.\n\nThe checks miss more than they catch. To estimate how many records they miss, the same model read in full 200 random cancer records and 60 random records of other conditions that had passed the checks, mixed with flagged records so that no record could be assumed clean (21 of the 22 mixed-in records with confirmed errors were found). It found an impossible figure in 3 cancer records (a median printed in days that fits months, a median printed as a one-year rate, and a hazard ratio labeled as a log hazard ratio) and in 1 record of another condition (an estimate that does not fit its own interval and standard error), none of them a kind tested by the rules. Scaled to the records that passed the checks in each group, this suggests about 83 more records with an impossible figure (23 to 204) and a total of 2.6% (1.6 to 4.8%) of all checkable records, 2.6% (1.4 to 5.3%) in cancer and 2.9% (1.3 to 9.8%) in other conditions. The estimate for other conditions rests on 60 records and is wide.\n\nThe confirmed figures have remained in place for years. The 58 records with a confirmed impossible figure had posted results a median of 5.8 years before the snapshot, and each figure had stood at least since the record's last update, a median of 3.6 years. Of the 58 records, 40 link a journal article. The same arithmetic finds errors where trial results are reused. The US label for atezolizumab prints an IMpower150 hazard ratio of 0.84 with an interval centered on 0.88, the value in the European assessment of the same analysis. The discussion in a European assessment of nivolumab pairs a hazard-ratio interval with too few deaths to produce it, fewer than its own table prints.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "after": 2,
+   "alt": "Three-panel figure: dots marking the attainable Kaplan–Meier estimates for groups of 2 to 12 patients, with gray zones where no estimate can fall; overall and progression-free survival rates printed in one trial record, in which the overall survival curve equals the progression-free curve at 6 and 12 months and then rises; and the share of planted errors flagged in simulated output by error type and arm size.",
+   "caption": "Survival arithmetic constrains printed figures, and the checks catch planted errors without flagging correct output. (A) Attainable Kaplan–Meier estimates (dots) for groups of 2 to 12 patients. Gray zones lie below 100/N and above 100(N−1)/N, where no estimate other than 0 or 100% can fall; ties and censoring add no values. (B) CheckMate 066 record (NCT01721772) [3], a development-split record shown as an illustration: overall survival rates printed in outcome measure 9 (solid), progression-free survival rates in outcome measure 3 (dashed), and overall survival in outcome measure 6 (open circles). In the shaded months (6 and 12) the overall survival cells equal the progression-free cells (4 of 4 estimates, 8 of 8 limits); overall survival then rises by 20.5 points (nivolumab) and 29.3 points (dacarbazine) at 18 months. Measure 6 and the trial report [4] give 72.9% and 42.1% at 12 months. (C) Share of planted errors flagged in 38,400 simulated trials, by error type and size of the affected arm, with Wilson 95% intervals (mostly smaller than the dots). Asterisks mark copies, which count when flagged by the copy rule; a printed N 1 to N/10 (rounded up) patients below the analyzed group, so one patient in arms of 2 to 10, is not an error in the estimates but shows how the checks respond to a mismatched N. Correct output (1,536,000 printed records) raised no flag of an impossible figure."
+  },
+  {
+   "src": "fig2.png",
+   "after": 4,
+   "alt": "Four-panel figure: horizontal bars of flagged held-out records by rule, divided into figures impossible as printed, inconsistent with the printed analysis, and explained, for cancer and for other conditions; dot plots of records per 1,000 with a confirmed figure among flagged records, among unflagged records, and in all records; and horizontal ranges of years each confirmed figure has stood.",
+   "caption": "In cancer and other conditions, flagged records often hold a figure that cannot be true, and such figures stand for years. (A, B) Held-out records flagged by each rule, by the adjudicated category of that rule's flags: impossible as printed (dark), inconsistent with the printed analysis (possible only if the analyzed group or analysis differs from the one printed; mid), or explained or possible (gray), for 62 cancer records (A) and 37 records of other conditions (B). A record flagged by two rules appears in both rows. (C) Records per 1,000 checkable held-out records with a figure impossible as printed (filled) or impossible or inconsistent (open): flagged and confirmed (Wilson 95% intervals), estimated among unflagged records from reading 200 cancer and 60 other records in full (Clopper–Pearson 95% intervals), and in all records. (D) Years each confirmed figure has stood, up to the data timestamp: at least since the record's last update (open) and at most since results were first posted (filled), for 53 cancer and 19 other records with a figure impossible or inconsistent as printed."
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "The checks follow from Kaplan–Meier and Cox arithmetic and raise no false flags on correct output.",
+   "body": "Eight rules test figures that cannot be true for an ordinary Kaplan–Meier estimate or Cox model of the printed groups: a rate outside 1/N to (N−1)/N; for N up to 25, a rate between the attainable values [2]; a rate that rises over time within one curve; an estimate outside its own interval; an interval narrower than the Greenwood floor; a hazard-ratio interval narrower than any Cox fit of the compared groups allows; percentages printed under a proportion unit or the reverse; and a percentage that disagrees with the count beside it. A ninth rule marks identical cells in two endpoints or two arms of different size. Each rule allows for rounding and truncation of the printed digits, and skips cells whose record names another estimator or a subset N.\n\nOn 38,400 simulated two-arm trials printed in 40 ways each (1,536,000 records with 25,841,680 Kaplan–Meier cells, 5,973,160 medians, and 3,036,200 hazard ratios), the eight rules raised no flag, and the copy rule raised 74, where two curves of a small arm coincide or two arms match by chance. Of 47,912 Cox intervals (Wald and profile likelihood, with and without strata), none was flagged. Planted errors were caught at rates that depend on the error and the arm (Fig. 1C): swapped limits and quartered standard errors in every case, unit slips in nearly every case, and a changed digit in 87.2% of arms of 2 to 10 patients but 32.4% of arms of 26 to 100.",
+   "limitations": "The simulation draws exponential times with uniform accrual and three dropout rates; registry analyses can differ in ways it does not cover. A 90% interval labeled 95% is rarely caught in small arms (none in arms of up to 25 patients, 30% in arms of 101 to 500), and a changed digit in a large arm mostly passes.",
+   "data": "Simulated trials (06_simulate.py, seed 20261228); unit tests against statsmodels and Qin et al. 2023 Table 2 (05_tests.py)",
+   "method": "The Greenwood floor: with r at risk at each event time and r at most N times the survival just before it, Greenwood's sum telescopes to at least (1/S − 1)/N, so Var(S) ≥ S(1−S)/N. The rule compares the widest standard error the printed interval allows, over plain, log, log–log, logit, and arcsine intervals and the rounding window, with 0.9√(S(1−S)/(N + z²)), which also admits score and exact intervals for crude proportions. The Cox bound: the information is a sum of D terms p(1−p) ≤ 1/4, so SE(log HR) ≥ 2/√D ≥ 2/√N. Simulated arms held 2 to 500 patients."
+  },
+  {
+   "heading": "Seven in ten flagged cancer records and four in ten flagged records of other conditions hold a survival figure that cannot be true as printed.",
+   "body": "Of 81,649 records with posted results, 9,402 cancer records and 2,201 records of other conditions report a survival-type outcome; 7,240 and 1,241 have checkable cells. The held-out split holds 4,371 checkable cancer records and 1,187 of other conditions. All 255 flags on held-out records were adjudicated. Of 62 flagged cancer records, 44 (71%, 59 to 81%) held a figure impossible as printed, 9 a figure possible only if the analyzed group differed from the printed N, and 9 were explained. Counting both kinds, 53 held such a figure (85%, 75 to 92%). Of 37 flagged records of other conditions, 14 (38%, 24 to 54%) held an impossible figure, 5 an inconsistent one, and 18 were explained. Counting both kinds, 19 did (51%, 36 to 67%). The unit rule was confirmed in 21 of 22 cancer records and 8 of 10 records of other conditions, the Greenwood floor in 17 of 24 and 5 of 10, the range rule in 5 of 7 and 3 of 8, and the Cox bound in 2 of 2 cancer records (Fig. 2A, B). Copies were explained in all 4 records, and monotonicity flags outside cancer in 9 of 10, mostly crude or cumulative percentages, which may rise over time.\n\nThe rate of records with a confirmed impossible figure was 1.0% (0.8 to 1.3%) of checkable cancer records, 1.2% (0.7 to 2.0%) of checkable records of other conditions, and 1.0% (0.8 to 1.3%) of both together. Counting figures inconsistent with the printed analysis, the rates were 1.2% (0.9 to 1.6%), 1.6% (1.0 to 2.5%), and 1.3% (1.0 to 1.6%). Examples include a 1-year survival of 96% for 21 patients, above the largest attainable value of 20/21; a 2-year rate of 5.49% (3.42 to 6.28) for 92 patients, which fits a median in months; and a hazard ratio of 1.01 (0.86 to 1.02) for 714 patients, narrower than any Cox fit allows.",
+   "limitations": "Each flag was judged twice, and disputes a third time, by a language model reading the record's tables; a judgment is not ground truth. The rules were written on cancer records, so flags outside cancer are less often confirmed. Comparisons between separate measures (for example progression-free above overall survival) are counted separately and do not enter the rates. Of 32 cancer records and 10 records of other conditions flagged only by them, 4 and 1 held an impossible figure.",
+   "data": "ClinicalTrials.gov API v2, all records with results (data timestamp December 28, 2026); adjudication tables in results/",
+   "method": "Records enter the cancer frame if a condition term or its MeSH ancestor is Neoplasms; other records with a survival-type outcome form the frame of other conditions. The development split holds a random 15% of the cancer frame (seed 20261228) and every frame record read while the rules were written; the rest is held out. Packets show only the survival tables as printed, without registry number, sponsor, rule, or flag status. Judgments were made by Claude Opus 5.5 (Anthropic), a large language model, in separate sessions, each given the rubric and one batch of packets. Categories: impossible as printed; inconsistent (possible only if the analyzed group or analysis differs from the record's, undocumented); explained or possible. A record's category is the most severe among its flags. Intervals are Wilson 95%."
+  },
+  {
+   "heading": "Independent judgments agree, and reading unflagged records shows that most impossible figures are missed by the checks.",
+   "body": "The two independent judgments of each flagged figure agreed in 95% of 255 figures in 141 records (κ = 0.92, 95% interval 0.86 to 0.97). To estimate misses, the same model read 200 random unflagged cancer records and 60 records of other conditions in full, with 30 flagged records mixed in, and every figure found was judged again without the first call. Of the mixed-in records whose flags had been confirmed, 21 of 22 were found (95%, 77 to 100%). Among unflagged cancer records, 3 of 200 held an impossible figure (1.5%, 0.3 to 4.3%) and 9 an impossible or inconsistent one (4.5%, 2.1 to 8.4%); among records of other conditions, 1 of 60 (1.7%, 0.04 to 8.9%) and 7 (11.7%, 4.8 to 22.6%).\n\nScaled to the 4,278 unflagged checkable cancer records, about 64 records with an impossible figure (13 to 185) went unflagged, compared with 44 flagged. Scaled to the 1,140 of other conditions, about 19 (0.5 to 102) went unflagged, compared with 14. Together, about 83 records (23 to 204) went unflagged, compared with 58 flagged and 5 flagged only by comparisons between measures. The checks therefore catch about 40% (22 to 67%) of records with an impossible figure, 39% in cancer and 41% in other conditions, or 43% counting those 5. The missed impossible figures, in four records, are all of kinds no rule tests, and of the 23 confirmed figures in unflagged records, only 1 falls under a rule.",
+   "limitations": "The miss estimate rests on 4 records, 3 in cancer and 1 in other conditions, so its interval is wide, and for other conditions it rests on 60 records read in full. Open reading found nearly every flagged error, but kinds overlooked by both reading and the rules may remain.",
+   "data": "Open-reading tables (results/open_reading.tsv, open_hidden.tsv) and the kinds of missed figures (open_coverage.tsv)",
+   "method": "Unflagged records were drawn with seed 20261229 from screenable held-out records with no flag of any kind; mixed-in records with seed 20261230. A figure counts as confirmed at the less severe of its two calls, and each confirmed figure in an unflagged record was classed by its kind of error and by the rule, if any, that tests that kind, also by Claude Opus 5.5. Kappa uses three categories with 2,000 bootstrap resamples of records; miss rates use Clopper–Pearson 95% intervals scaled to the unflagged records of each frame. Totals add the flagged and confirmed records, the 5 records (4 in cancer and 1 in other conditions) confirmed among those flagged only by comparisons between measures, and the scaled misses. The total for all conditions adds the two frames' estimates, each scaled to its own unflagged records; its 95% interval inverts the two tails of the distribution of that sum, taking the largest tail probability over every split between frames, and reduces to Clopper–Pearson for one frame."
+  },
+  {
+   "heading": "Confirmed figures have stood for years, and the same arithmetic finds errors in drug labels and regulatory reviews.",
+   "body": "The 58 records with a confirmed impossible figure, 44 in cancer and 14 in other conditions, first posted results a median of 5.8 years before the snapshot (0.3 to 17.5), and each figure had stood at least since the last update, a median of 3.6 years (0.1 to 15.5). Of these records, 35 were updated after results were first posted, and the figure is in the current version. In 20 of the 58 records the figure appears in a primary outcome, and 40 link a journal article. For the 44 cancer records alone, the medians are 5.6 and 3.2 years.\n\nThe arithmetic also applies where trial results are reused. The US label for atezolizumab, in 2018 [5] and in 2026 [6], prints the IMpower150 hazard ratio for arm A against arm C as 0.84 (0.72, 1.08), p = 0.2045. An interval with those limits is centered on 0.877 to 0.887 on the log scale, and the European assessment prints 0.88 (0.72, 1.08), p = 0.2041, for the same comparison [7]. A hazard ratio of 0.84 with that interval would give p of 0.073 to 0.113. The registry record [9] prints the final analysis [8], 0.842 (0.707, 1.002), whose parts agree. In its discussion, a European assessment of nivolumab in Hodgkin lymphoma (S1826) pairs a hazard ratio of 0.47 (0.21, 1.07) with 5 and 12 deaths. An interval that wide needs at least 23 deaths, compared with 17 printed, and the report's own table pairs the same interval with 9 and 17 deaths (26) [10]. A European assessment of sacituzumab govitecan (ASCENT-04) prints a median not reached for a subgroup in which 29 of 50 patients died according to its own Kaplan–Meier figure, which caps survival at 0.42 [11]. Meta-analyses of time-to-event outcomes take hazard ratios and their intervals from such summary reports [12], so an estimate that disagrees with its own interval can pass into pooled results.",
+   "limitations": "Record histories could not be downloaded, so the time a figure has stood is bracketed by the dates of first posting and last update. CheckMate 066 and the label and assessment cases are illustrations and are not counted in any rate.",
+   "data": "Registry snapshot dates; US labels for atezolizumab (2018, 2026); EMA assessment reports for Tecentriq, Opdivo, and Trodelvy; PubMed records of the CheckMate 066 and IMpower150 reports",
+   "method": "Values were read from the registry snapshot and the PDF text layers (pdftotext), except one forest-plot cell of the Trodelvy report, which is an image and was transcribed. The IMpower150 p-values are Wald p-values from the printed interval. The S1826 bound uses the widest standard error the printed interval allows after rounding or truncation and SE(log HR) ≥ 2/√D. The ASCENT-04 cap is the largest Kaplan–Meier value after 29 deaths among 50."
+  }
+ ],
+ "against": [
+  {
+   "heading": "Adjudication is by a language model, and its judgments are not ground truth.",
+   "body": "Each flagged figure was judged twice by Claude Opus 5.5, in separate sessions blind to the rule, and disputes a third time. Agreement was high (κ = 0.92), but two sessions of one model can share errors, trial statisticians might judge some figures differently, and agreement is not accuracy. The record history and the underlying data were not available, so a figure judged impossible under the record's labels could, in principle, reflect labels that are themselves wrong in a way that makes the numbers right. That would still be an error in the record, but of a different kind."
+  },
+  {
+   "heading": "The rules were written on cancer records, and flags outside cancer are less often confirmed.",
+   "body": "In other conditions, only 14 of 37 flagged records (38%, 24 to 54%) held an impossible figure, compared with 44 of 62 in cancer. This is partly because many survival-titled measures outside cancer are not Kaplan–Meier estimates per patient, such as crude percentages or estimates per implant or joint. The rate of confirmed impossible figures there, 1.2% (0.7 to 2.0%), is similar to the cancer rate of 1.0%, but it rests on 14 records, and the estimate of misses rests on 60 records read in full, so the total of 2.9% (1.3 to 9.8%) is wide."
+  },
+  {
+   "heading": "The inconsistent category depends on what records document.",
+   "body": "A figure counts as inconsistent when it is possible only if the analyzed group or analysis differs from the one printed and the record does not say so. Some such figures may be correct analyses with poor documentation rather than wrong numbers. The headline rate counts only figures impossible as printed, and the inconsistent ones are reported separately."
+  },
+  {
+   "heading": "Most impossible figures escape these checks.",
+   "body": "The checks catch about 40% of records with an impossible figure, and the estimate of misses rests on 4 of 260 unflagged records, 3 of 200 in cancer and 1 of 60 in other conditions (23 to 204 missed records in all). The missed kinds, such as medians printed in the wrong unit or as rates, are not tested by any rule, so a deposit check built only on these rules would leave most such errors in place."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Run the checks on new submissions",
+    "plan": "Apply the same rules, unchanged, to trial results with survival outcomes first posted after December 28, 2026, and adjudicate every flag and random samples of 200 unflagged cancer records and 200 unflagged records of other conditions with the same categories, blind to the rule.",
+    "outcomes": "Confirmed-impossible shares of flags near 71% in cancer and 38% in other conditions, with rates near 1% in both, would show that the checks transfer to new deposits and could run at submission. Much lower shares would point to rules fitted to older records."
+   },
+   {
+    "title": "Add checks for the kinds the rules miss",
+    "plan": "Write rules for the missed kinds (medians under rate units or with time units that conflict with the time frame, hazard ratios labeled on the log scale whose intervals are symmetric on the ratio scale, percentages that fit another denominator, and estimates that do not fit their own interval and standard error), and scope rules that set aside survival-titled measures that are crude percentages or estimates per implant or joint. Set them on the development split, and test them on new held-out records and simulated correct output.",
+    "outcomes": "Extended rules that raise no flags on correct output and catch most of the missed kinds would let a deposit check find most impossible figures, where the present rules catch about 40% of them. Fewer explained flags outside cancer would show that the rules carry over to other conditions."
+   },
+   {
+    "title": "Trace confirmed figures into evidence syntheses",
+    "plan": "For each confirmed figure, find meta-analyses, guidelines, and labels that cite the trial, and record whether they carry the impossible figure, a correct one, or none.",
+    "outcomes": "Impossible figures found in pooled estimates would show that registry errors reach the evidence doctors use; their absence would show that journal articles or sponsors' reports supply the numbers instead."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Why are scale slips so common among the confirmed errors?",
+   "a": "The registry lets a submitter choose a unit for each measure, and a table of Kaplan–Meier estimates can be entered as proportions under a percentage unit or the reverse. The unit rule was confirmed in 21 of 22 flagged cancer records and 8 of 10 flagged records of other conditions. A deposit form that checked values against the chosen unit would catch this kind at entry."
+  },
+  {
+   "q": "Are figures missed by the checks less serious?",
+   "a": "Not necessarily. The missed impossible figures in the four unflagged records were a median survival printed in days that fits months, a median printed as a 1-year rate, a hazard ratio labeled as a log hazard ratio, and an estimate that does not fit its own interval and standard error. A meta-analyst or clinician using any of them as printed would misread the trial's result."
+  }
+ ],
+ "prior_art": "Testing whether reported statistics can be true is an established practice. GRIM tests whether a mean is possible for its sample size [13], SPRITE reconstructs samples that fit a reported mean and standard deviation [14], statcheck recomputes p-values from test statistics [15], and ratios have been recomputed from their intervals and p-values across more than 486,000 values in MEDLINE abstracts [16]. For ClinicalTrials.gov results, ctgcheck tests p-values against their own intervals and flags 204 of 9,283 trials [17], and ctgov-audit flags inverted intervals, estimates outside their intervals, and standard deviations no data could produce [18]; neither applies Kaplan–Meier or Cox arithmetic. INSPECT-SR is a checklist for judging whether a randomized trial is trustworthy [19]. The support of the Kaplan–Meier estimator has been derived as mathematics [2], and in 319 trial reports, loss to follow-up in Kaplan–Meier plots disagreed with the text in 47 [20]. None of these tests registry survival tables against Kaplan–Meier attainability, monotonicity, the Greenwood floor, or the Cox information bound, measures how often they fail, or tests the checks on correct output.",
+ "data": [
+  {
+   "name": "ClinicalTrials.gov API v2",
+   "detail": "All 81,649 records with posted results (data timestamp December 28, 2026), screened in a cancer frame of 9,402 records and a frame of 2,201 records of other conditions.",
+   "links": [
+    {
+     "label": "clinicaltrials.gov/data-api",
+     "url": "https://clinicaltrials.gov/data-api/api"
+    }
+   ]
+  },
+  {
+   "name": "US prescribing information for atezolizumab",
+   "detail": "Label PDFs of 2018 and 2026, for the IMpower150 overall survival table.",
+   "links": [
+    {
+     "label": "2018 label (PDF)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/761034s009lbl.pdf"
+    },
+    {
+     "label": "2026 label (PDF)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761034s065lbl.pdf"
+    }
+   ]
+  },
+  {
+   "name": "EMA assessment reports",
+   "detail": "Variation assessment reports for Tecentriq (IMpower150), Opdivo (S1826), and Trodelvy (ASCENT-04).",
+   "links": [
+    {
+     "label": "Tecentriq (PDF)",
+     "url": "https://www.ema.europa.eu/en/documents/variation-report/tecentriq-h-c-004143-ii-0007-g-epar-assessment-report-variation_en.pdf"
+    },
+    {
+     "label": "Opdivo (PDF)",
+     "url": "https://www.ema.europa.eu/en/documents/variation-report/opdivo-vr-0000304938-epar-assessment-report-variation_en.pdf"
+    },
+    {
+     "label": "Trodelvy (PDF)",
+     "url": "https://www.ema.europa.eu/en/documents/variation-report/trodelvy-vr-0000320818-epar-assessment-report-variation_en.pdf"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Zarin et al. 2011, New England Journal of Medicine. “The ClinicalTrials.gov results database: update and key issues.”",
+   "url": "https://doi.org/10.1056/NEJMsa1012065"
+  },
+  {
+   "n": 2,
+   "text": "Qin, Sasinowska, and Leemis 2023, The American Statistician. “The probability mass function of the Kaplan–Meier product–limit estimator.”",
+   "url": "https://doi.org/10.1080/00031305.2022.2070279"
+  },
+  {
+   "n": 3,
+   "text": "ClinicalTrials.gov record NCT01721772 (CheckMate 066), results tables.",
+   "url": "https://clinicaltrials.gov/study/NCT01721772"
+  },
+  {
+   "n": 4,
+   "text": "Robert et al. 2015, New England Journal of Medicine. “Nivolumab in previously untreated melanoma without BRAF mutation.”",
+   "url": "https://doi.org/10.1056/NEJMoa1412082"
+  },
+  {
+   "n": 5,
+   "text": "Genentech. Tecentriq (atezolizumab) prescribing information, 2018 (BLA 761034, supplement 9).",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/761034s009lbl.pdf"
+  },
+  {
+   "n": 6,
+   "text": "Genentech. Tecentriq (atezolizumab) prescribing information, 2026 (BLA 761034, supplement 65).",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761034s065lbl.pdf"
+  },
+  {
+   "n": 7,
+   "text": "European Medicines Agency 2019. Tecentriq assessment report, procedure EMEA/H/C/004143/II/0007/G (EMA/180402/2019).",
+   "url": "https://www.ema.europa.eu/en/documents/variation-report/tecentriq-h-c-004143-ii-0007-g-epar-assessment-report-variation_en.pdf"
+  },
+  {
+   "n": 8,
+   "text": "Socinski et al. 2021, Journal of Thoracic Oncology. “IMpower150 final overall survival analyses for atezolizumab plus bevacizumab and chemotherapy in first-line metastatic nonsquamous NSCLC.”",
+   "url": "https://doi.org/10.1016/j.jtho.2021.07.009"
+  },
+  {
+   "n": 9,
+   "text": "ClinicalTrials.gov record NCT02366143 (IMpower150), results tables.",
+   "url": "https://clinicaltrials.gov/study/NCT02366143"
+  },
+  {
+   "n": 10,
+   "text": "European Medicines Agency 2026. Opdivo assessment report, procedure EMA/VR/0000304938.",
+   "url": "https://www.ema.europa.eu/en/documents/variation-report/opdivo-vr-0000304938-epar-assessment-report-variation_en.pdf"
+  },
+  {
+   "n": 11,
+   "text": "European Medicines Agency 2026. Trodelvy assessment report, procedure EMA/VR/0000320818.",
+   "url": "https://www.ema.europa.eu/en/documents/variation-report/trodelvy-vr-0000320818-epar-assessment-report-variation_en.pdf"
+  },
+  {
+   "n": 12,
+   "text": "Tierney, Burdett, and Fisher 2025, Systematic Reviews. “Practical methods for incorporating summary time-to-event data into meta-analysis: updated guidance.”",
+   "url": "https://doi.org/10.1186/s13643-025-02752-z"
+  },
+  {
+   "n": 13,
+   "text": "Brown and Heathers 2017, Social Psychological and Personality Science. “The GRIM test: a simple technique detects numerous anomalies in the reporting of results in psychology.”",
+   "url": "https://doi.org/10.1177/1948550616673876"
+  },
+  {
+   "n": 14,
+   "text": "Heathers et al. 2018, PeerJ Preprints. “Recovering data from summary statistics: Sample Parameter Reconstruction via Iterative TEchniques (SPRITE).”",
+   "url": "https://doi.org/10.7287/peerj.preprints.26968v1"
+  },
+  {
+   "n": 15,
+   "text": "Nuijten et al. 2016, Behavior Research Methods. “The prevalence of statistical reporting errors in psychology (1985–2013).”",
+   "url": "https://doi.org/10.3758/s13428-015-0664-2"
+  },
+  {
+   "n": 16,
+   "text": "Georgescu and Wren 2018, Bioinformatics. “Algorithmic identification of discrepancies between published ratios and their reported confidence intervals and P-values.”",
+   "url": "https://doi.org/10.1093/bioinformatics/btx811"
+  },
+  {
+   "n": 17,
+   "text": "ctgcheck: p-values against confidence intervals in ClinicalTrials.gov results (software repository).",
+   "url": "https://github.com/elric/ctgcheck"
+  },
+  {
+   "n": 18,
+   "text": "ctgov-audit: arithmetically impossible summary statistics in ClinicalTrials.gov results, version 0.1.0 (software repository).",
+   "url": "https://github.com/munimtechnologies/ctgov-audit"
+  },
+  {
+   "n": 19,
+   "text": "Wilkinson et al. 2026, BMJ. “INSPECT-SR tool for assessing trustworthiness of randomised controlled trials.”",
+   "url": "https://doi.org/10.1136/bmj-2026-100611"
+  },
+  {
+   "n": 20,
+   "text": "Vervölgyi et al. 2011, BMC Medical Research Methodology. “Reporting of loss to follow-up information in randomised controlled trials with time-to-event outcomes: a literature survey.”",
+   "url": "https://doi.org/10.1186/1471-2288-11-130"
+  }
+ ],
+ "sketch": "sketches/impossible-survival-numbers.svg"
+}

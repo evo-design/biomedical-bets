@@ -1,0 +1,19 @@
+number	field	source	note
+238	summary; prior_art	[3]	paralog pairs with lower A2 expression where A1 is essential (De Kegel and Ryan 2019, Results and S4 Table)
+9	summary; prior_art	[9]	cancer lines with a Lethal call for the MYH10_MYH9 double knockout (Flister et al. 2025 Cell Reports Table S5, file mmc6; checked 2026-12-25)
+20	summary; prior_art	[9]	cancer lines in the combinatorial screen (Cell Reports Table S5)
+36	prior_art	[9]	rank of MYH10_MYH9 by SL Probability (0.943) in Cell Reports Table S9 (file mmc10)
+36647	prior_art	[9]	paralog pairs with an SL Probability in Cell Reports Table S9
+95	summary; figures; evidence	parameter	confidence level of intervals
+98	evidence[0].method	parameter	minimum percentage of lines with an effect for a gene to enter the RNA scan (02_depmap.py)
+0.7	evidence[1].method	parameter	hash fraction at or above which a patient is held out (02_depmap.py)
+0.8	figures[0].caption; evidence[1].method; evidence[3].method	parameter	median 17p relative copy number for "retained" (common.py); minimum AUROC for an ORCS screen (03_external.py)
+3	evidence[2].method	parameter	minimum lines per lineage indicator in the protein model (common.py)
+15000	evidence[3].method	parameter	minimum genes in an ORCS screen (03_external.py)
+-0.5	figures[0].caption; evidence[0].body	parameter	usual cutoff for a strong dependency in Chronos gene effect
+1	evidence[0].method; evidence[3].method; figures	parameter	the +1 of log2(TPM + 1)
+1.5	figures[0].caption	parameter	whisker length in interquartile ranges
+100	figures[1].caption	parameter	top of the essentiality percentile scale
+8498	data[1]	identifier	number of proteins in the ProCan averaged matrix (file name)
+2.0	evidence[3].body; evidence[3].data; data[3]	identifier	BioGRID ORCS release 2.0.19
+22	figures[0].caption	identifier	chromosome 22q

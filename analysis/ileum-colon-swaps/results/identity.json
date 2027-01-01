@@ -1,0 +1,358 @@
+{
+ "all_five_rules_patients": 9,
+ "chance_programs": {
+  "expected": 1.149579831932773,
+  "observed": 14,
+  "p": 5.37777937125383e-15,
+  "patients_colon_ileal": 19,
+  "patients_ileum_colonic": 36,
+  "population_patients": 595
+ },
+ "chance_ruleA_any_colon": {
+  "expected": 0.7260504201680672,
+  "observed": 10,
+  "p": 5.063020321932854e-11,
+  "patients_colon_ileal": 18,
+  "patients_ileum_colonic": 24,
+  "population_patients": 595
+ },
+ "chance_ruleA_distal": {
+  "expected": 0.6467486818980668,
+  "observed": 9,
+  "p": 4.927670630864192e-10,
+  "patients_colon_ileal": 16,
+  "patients_ileum_colonic": 23,
+  "population_patients": 569
+ },
+ "chance_ruleB_adjusted": {
+  "expected": 3.623529411764706,
+  "observed": 15,
+  "p": 2.5627279888578904e-07,
+  "patients_colon_ileal": 49,
+  "patients_ileum_colonic": 44,
+  "population_patients": 595
+ },
+ "chance_ruleB_log2cpm": {
+  "expected": 2.042016806722689,
+  "observed": 17,
+  "p": 1.7719132144150738e-14,
+  "patients_colon_ileal": 27,
+  "patients_ileum_colonic": 45,
+  "population_patients": 595
+ },
+ "core_colon_FABP6_range": [
+  10.30724811553955,
+  12.64510440826416
+ ],
+ "core_colon_HOXA13_range": [
+  0.13073201477527618,
+  0.6399479508399963
+ ],
+ "core_colon_SATB2_range": [
+  4.039625644683838,
+  5.563909530639648
+ ],
+ "core_colon_colonic_prog_range": [
+  -0.11650259792804718,
+  -0.0005256941076368093
+ ],
+ "core_colon_ileal_prog_range": [
+  0.9473987817764282,
+  1.0663747787475586
+ ],
+ "core_colon_programs_ileal": 9,
+ "core_colon_regions": {
+  "LeftColon": 1,
+  "Rectum": 6,
+  "Sigmoid": 2
+ },
+ "core_colon_samples_n": 9,
+ "core_colon_typere": {
+  "I": 7,
+  "NonI": 2
+ },
+ "core_disease": {
+  "CD": 3,
+  "UC": 6
+ },
+ "core_flagged_samples": 18,
+ "core_ileum_FABP6_range": [
+  1.243454933166504,
+  3.5405468940734863
+ ],
+ "core_ileum_HOXA13_range": [
+  4.509777545928955,
+  6.0182881355285645
+ ],
+ "core_ileum_colonic_prog_range": [
+  0.5385220646858215,
+  1.08595609664917
+ ],
+ "core_ileum_ileal_prog_range": [
+  -0.07226899266242981,
+  0.060402702540159225
+ ],
+ "core_ileum_programs_colonic": 9,
+ "core_ileum_programs_colonic_hoxa13_high": 9,
+ "core_ileum_samples_n": 9,
+ "core_ileum_typere": {
+  "NonI": 9
+ },
+ "core_patients_with_other_colonic_biopsy": 8,
+ "core_samples_n": 26,
+ "core_samples_sex_match": 26,
+ "grid_core_retained_min": 9,
+ "grid_n": 88,
+ "grid_reciprocal_any_colon_max": 12,
+ "grid_reciprocal_any_colon_min": 9,
+ "healthy_refs": {
+  "cecum_FABP6_median": 2.1625442504882812,
+  "cecum_HOXA13_median": 0.3678022623062134,
+  "cecum_SATB2_median": 7.718111991882324,
+  "ileum": {
+   "FABP6_median": 11.138134956359863,
+   "FABP6_p05": 8.460073471069336,
+   "FABP6_p95": 12.458168029785156,
+   "HOXA13_median": 0.33114370703697205,
+   "HOXA13_p05": 0.0,
+   "HOXA13_p95": 2.1334621906280518,
+   "SATB2_median": 5.52455997467041,
+   "SATB2_p05": 4.398915767669678,
+   "SATB2_p95": 6.2185235023498535,
+   "n": 121
+  },
+  "rectum": {
+   "FABP6_median": 2.23695707321167,
+   "FABP6_p05": 0.6006363511085511,
+   "FABP6_p95": 4.017238092422484,
+   "HOXA13_median": 6.162890911102295,
+   "HOXA13_p05": 5.308779239654541,
+   "HOXA13_p95": 6.638246059417725,
+   "SATB2_median": 8.049321174621582,
+   "SATB2_p05": 7.312607669830323,
+   "SATB2_p95": 8.485201835632324,
+   "n": 225
+  },
+  "rectum_FABP6_median": 2.23695707321167,
+  "rectum_HOXA13_median": 6.162890911102295,
+  "rectum_SATB2_median": 8.049321174621582
+ },
+ "n_biopsies": 2490,
+ "n_colon_labelled": 1818,
+ "n_genes_adjusted": 21941,
+ "n_genes_log2cpm": 39134,
+ "n_ileum_labelled": 672,
+ "n_patients": 1162,
+ "pouch_like_disease": {
+  "CD": 2,
+  "Control": 1,
+  "UC": 1
+ },
+ "pouch_like_patients": 4,
+ "pouch_like_regions": {
+  "Ileum,Rectum": 3,
+  "Rectum": 1
+ },
+ "programs": {
+  "cv_agree": 454,
+  "cv_intermediate": 1,
+  "cv_n": 461,
+  "cv_opposite": [
+   "MSCCR_reGRID_1001_Biopsy_1734",
+   "MSCCR_reGRID_1022_Biopsy_1762",
+   "MSCCR_reGRID_853_Biopsy_1564",
+   "MSCCR_reGRID_1070_Biopsy_1813",
+   "MSCCR_reGRID_645_Biopsy_1243",
+   "MSCCR_reGRID_710_Biopsy_1357"
+  ],
+  "healthy_colon": {
+   "colonic_p05": 0.6569076240062713,
+   "colonic_p95": 1.0887981832027436,
+   "ileal_p05": -0.06258232705295086,
+   "ileal_p95": 0.10895696952939035,
+   "n": 340
+  },
+  "healthy_ileum": {
+   "colonic_p05": -0.0705060139298439,
+   "colonic_p95": 0.10587528347969055,
+   "ileal_p05": 0.5844135880470276,
+   "ileal_p95": 1.0940693616867065,
+   "n": 121
+  },
+  "n_candidate_genes": 15660,
+  "n_genes": 150,
+  "n_train_biopsies": 461,
+  "n_train_patients": 243
+ },
+ "programs_colon_labelled_ileal": 27,
+ "programs_exchange_n": 11,
+ "programs_ileum_labelled_colonic": 40,
+ "programs_ileum_labelled_colonic_hoxa13_high": 27,
+ "programs_ileum_labelled_colonic_hoxa13_low": 13,
+ "programs_ileum_labelled_intermediate": 21,
+ "programs_reciprocal": [
+  "MSCCR_reGRID_1040",
+  "MSCCR_reGRID_1100",
+  "MSCCR_reGRID_1156",
+  "MSCCR_reGRID_1290",
+  "MSCCR_reGRID_1292",
+  "MSCCR_reGRID_1319",
+  "MSCCR_reGRID_1406",
+  "MSCCR_reGRID_1441",
+  "MSCCR_reGRID_1509",
+  "MSCCR_reGRID_1539",
+  "MSCCR_reGRID_1561",
+  "MSCCR_reGRID_1624",
+  "MSCCR_reGRID_1638",
+  "MSCCR_reGRID_79"
+ ],
+ "programs_rotation_n": 3,
+ "programs_rotation_patients": [
+  "MSCCR_reGRID_1292",
+  "MSCCR_reGRID_1624",
+  "MSCCR_reGRID_1638"
+ ],
+ "ruleA_colon_labelled_ileal_n": 27,
+ "ruleA_colon_labelled_ileal_patients": 27,
+ "ruleA_cuts": {
+  "FABP6": 6.687546014785767,
+  "HOXA13": 3.2470173090696335
+ },
+ "ruleA_distal_labelled_ileal_n": 18,
+ "ruleA_ileum_labelled_colonic_n": 26,
+ "ruleA_ileum_labelled_colonic_patients": 26,
+ "ruleA_reciprocal_any_colon": [
+  "MSCCR_reGRID_1040",
+  "MSCCR_reGRID_1156",
+  "MSCCR_reGRID_1290",
+  "MSCCR_reGRID_1319",
+  "MSCCR_reGRID_1406",
+  "MSCCR_reGRID_1441",
+  "MSCCR_reGRID_1509",
+  "MSCCR_reGRID_1539",
+  "MSCCR_reGRID_1561",
+  "MSCCR_reGRID_79"
+ ],
+ "ruleA_reciprocal_distal": [
+  "MSCCR_reGRID_1040",
+  "MSCCR_reGRID_1156",
+  "MSCCR_reGRID_1290",
+  "MSCCR_reGRID_1319",
+  "MSCCR_reGRID_1441",
+  "MSCCR_reGRID_1509",
+  "MSCCR_reGRID_1539",
+  "MSCCR_reGRID_1561",
+  "MSCCR_reGRID_79"
+ ],
+ "ruleA_reciprocal_hoxa13_only": [
+  "MSCCR_reGRID_1040",
+  "MSCCR_reGRID_1100",
+  "MSCCR_reGRID_1156",
+  "MSCCR_reGRID_1290",
+  "MSCCR_reGRID_130",
+  "MSCCR_reGRID_1319",
+  "MSCCR_reGRID_1406",
+  "MSCCR_reGRID_1437",
+  "MSCCR_reGRID_1441",
+  "MSCCR_reGRID_1509",
+  "MSCCR_reGRID_1539",
+  "MSCCR_reGRID_1542",
+  "MSCCR_reGRID_1561",
+  "MSCCR_reGRID_217",
+  "MSCCR_reGRID_376",
+  "MSCCR_reGRID_498",
+  "MSCCR_reGRID_79"
+ ],
+ "ruleB_adjusted": {
+  "colon_labelled_ileal_n": 174,
+  "colon_labelled_ileal_patients": 172,
+  "healthy_ileum_median": 23.373003005981445,
+  "healthy_rectum_median": 6.85620641708374,
+  "ileum_labelled_colonic_ibd_n": 46,
+  "ileum_labelled_colonic_n": 49,
+  "reciprocal_all": [
+   "MSCCR_reGRID_1040",
+   "MSCCR_reGRID_1100",
+   "MSCCR_reGRID_1156",
+   "MSCCR_reGRID_1290",
+   "MSCCR_reGRID_1319",
+   "MSCCR_reGRID_1406",
+   "MSCCR_reGRID_1441",
+   "MSCCR_reGRID_1509",
+   "MSCCR_reGRID_1539",
+   "MSCCR_reGRID_1542",
+   "MSCCR_reGRID_1561",
+   "MSCCR_reGRID_1624",
+   "MSCCR_reGRID_1638",
+   "MSCCR_reGRID_764",
+   "MSCCR_reGRID_79"
+  ],
+  "reciprocal_inflamed_colon": [
+   "MSCCR_reGRID_1040",
+   "MSCCR_reGRID_1100",
+   "MSCCR_reGRID_1156",
+   "MSCCR_reGRID_1290",
+   "MSCCR_reGRID_1319",
+   "MSCCR_reGRID_1509",
+   "MSCCR_reGRID_1539",
+   "MSCCR_reGRID_1542",
+   "MSCCR_reGRID_1561"
+  ],
+  "threshold": 15.114604949951172,
+  "unpaired_colon_ileal_patients": 157
+ },
+ "ruleB_log2cpm": {
+  "colon_labelled_ileal_n": 48,
+  "colon_labelled_ileal_patients": 47,
+  "healthy_ileum_median": 10.010756492614746,
+  "healthy_rectum_median": -5.119477272033691,
+  "ileum_labelled_colonic_ibd_n": 48,
+  "ileum_labelled_colonic_n": 49,
+  "reciprocal_all": [
+   "MSCCR_reGRID_1040",
+   "MSCCR_reGRID_1100",
+   "MSCCR_reGRID_1156",
+   "MSCCR_reGRID_1290",
+   "MSCCR_reGRID_1292",
+   "MSCCR_reGRID_1319",
+   "MSCCR_reGRID_1406",
+   "MSCCR_reGRID_1441",
+   "MSCCR_reGRID_1509",
+   "MSCCR_reGRID_1539",
+   "MSCCR_reGRID_1542",
+   "MSCCR_reGRID_1561",
+   "MSCCR_reGRID_1624",
+   "MSCCR_reGRID_1638",
+   "MSCCR_reGRID_217",
+   "MSCCR_reGRID_764",
+   "MSCCR_reGRID_79"
+  ],
+  "reciprocal_inflamed_colon": [
+   "MSCCR_reGRID_1040",
+   "MSCCR_reGRID_1100",
+   "MSCCR_reGRID_1156",
+   "MSCCR_reGRID_1290",
+   "MSCCR_reGRID_1319",
+   "MSCCR_reGRID_1509",
+   "MSCCR_reGRID_1539",
+   "MSCCR_reGRID_1542",
+   "MSCCR_reGRID_1561"
+  ],
+  "threshold": 2.4456396102905273,
+  "unpaired_colon_ileal_patients": 30
+ },
+ "sex_mismatch_n": 0,
+ "sex_unclear_n": 12,
+ "title_region_disagreements": 0,
+ "title_type_disagreements": 0,
+ "unaffected": {
+  "ileum_vs_colon_max_abs_change": 0.19835948944091797,
+  "ileum_vs_colon_max_gene": "APOB",
+  "ileum_vs_colon_r": 0.999978988813168,
+  "inflamed_vs_noninflamed_colon_max_abs_change": 0.09794282913208008,
+  "inflamed_vs_noninflamed_colon_r": 0.999552102617419,
+  "n_genes": 15118
+ },
+ "union_flagged_patients": 17,
+ "union_sex_consistent": 17
+}

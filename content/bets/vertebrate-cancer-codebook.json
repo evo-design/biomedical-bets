@@ -1,0 +1,172 @@
+{
+  "slug": "vertebrate-cancer-codebook",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Data quality",
+  "topics": [
+    "Comparative oncology",
+    "Data documentation",
+    "Errors in public data"
+  ],
+  "title": "A 327-species cancer table's codebook may misstate its malignancy formulas and omit unclassified tumors",
+  "short": "Cancer table codebook",
+  "card": "A public 327-species cancer table's codebook gives a malignancy formula that misses the table's own value in 184 species, and one reanalysis counted untyped tumors as benign. Reusers may thus miscount malignancy.",
+  "significance": "Scientists who reuse a public table of cancer in 327 species of zoo and aquarium animals may get wrong answers by following its own documentation. The table's codebook, released with a 2025 study of cancer across vertebrates, gives a formula for the share of animals with a malignant tumor that fails to reproduce the table's value for 184 species, and for 61 of them gives more malignant tumors than tumors of any kind. It also never mentions 83 tumors of unrecorded type, and one 2025 reanalysis counted 38 of them as benign. The study's own results use the right columns. The finding would matter beyond this table because reusers rely on a codebook when they cannot check the raw records, so its errors carry into new analyses unnoticed.",
+  "summary": "We propose that the codebook released with a 327-species table of cancer prevalence across vertebrates [1] misstates how two of its malignancy columns were computed and leaves out the neoplasms (tumors) whose type was not recorded. Reusers who follow it can therefore miscount malignancy. Compton et al. collected necropsy records from zoos and aquariums and estimated, for every species with at least 20 records, the share of animals that died with a neoplasm of any kind and with a malignant one [1]. The paper names the species table and its codebook as the key files and says the codebook documents the meaning of each column [1]. The codebook defines malignancy prevalence as MalignancyKnown divided by RecordsWithDenominators, the number of necropsies, and describes MalignancyKnown as the number of malignancies where the sample size is known. It defines the proportion of neoplasms that were malignant (PropMalignant) as MalignancyKnown divided by NeoplasiaWithDenominators, the number of neoplasms found in those necropsies. The paper itself computes prevalence as lesions over necropsies [1], which matches a different column, Malignant.\n\nWe checked both formulas against all 327 rows of the deposited table, at the repository's last commit (4819e09, September 4, 2024); the repository has no issues or pull requests. Malignant divided by the number of necropsies reproduces the deposited malignancy prevalence in 327 of 327 rows, while the codebook formula reproduces 143 and fails in 184 (Fig. 1B). In 61 rows, 32 of them mammals, the codebook formula gives a malignancy prevalence above the species' neoplasia prevalence, which counts every neoplasm, benign, malignant, or untyped, and so cannot be lower (Fig. 1C). The documented PropMalignant formula reproduces 47 of the 233 deposited values (Fig. 1D). The arithmetic suggests what the columns hold. In 232 of 233 rows, PropMalignant and PropBenign sum to 1, and PropMalignant times MalignancyKnown is a whole number. MalignancyKnown therefore appears to count neoplasms of known type from all record sources, including records outside the necropsy denominator, and PropMalignant appears to be the malignant share of those. The Asian elephant row shows the effect (Fig. 1A). Of 22 necropsies, 9 found a neoplasm, 1 malignant, 1 benign, and 7 of unrecorded type. The deposited malignancy prevalence is 4.5%, whereas the codebook formula gives 17 of 22, or 77.3%, higher than the neoplasia prevalence of 40.9%.\n\nThe codebook has no column or note for the 83 neoplasms in 52 species whose type was not recorded, the difference between all neoplasms and the malignant and benign counts. Butler et al. stated in their methods that they derived benign prevalence as the difference between neoplasia and malignancy prevalence [2]. Their deposited benign counts equal neoplasms minus malignancies in all 164 of their species but match the table's Benign column in only 139. Their benign total is therefore 262 rather than 224, with 38 neoplasms of unrecorded type counted as benign in 25 species (Fig. 1E). A Bayesian reanalysis of the same table used the Malignant column [3]. In an exploratory refit of the paper's gestation-adjusted model, the codebook numerator raises the P value for body mass from 0.019 to 0.068, or to 0.049 when the scale of the phylogenetic variance is held at the value fitted with the deposited numerator (Fig. 1F). The errors may well have simple causes. The codebook is identical to an older file in the repository whose name carries the date May 16, 2022, so it may describe an earlier version of the table, or the formulas may simply have been mistyped. If our reading is right, a corrected codebook with a separate count of unclassified neoplasms would prevent these errors. The record-level data behind the table would most directly test what each column holds.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a grid of 22 elephant necropsies with one malignant, one benign, and seven untyped neoplasms beside bars of deposited, neoplasia, and codebook prevalence; scatter plots of the codebook malignancy formula against the deposited malignancy prevalence and against neoplasia prevalence; bars of the share of rows each candidate formula reproduces; stacked bars of malignant, benign, and untyped neoplasms in a reanalysis' species; and mass slopes with intervals under the deposited and codebook numerators.",
+      "caption": "The documented malignancy formulas do not reproduce the deposited table, and neoplasms of unrecorded type go unmentioned. (A) The Asian elephant row. Each square is one of 22 necropsies; bars compare the deposited malignancy prevalence (Malignant / records, 4.5%), the neoplasia prevalence (40.9%), and the codebook formula (MalignancyKnown / records, 77.3%). (B) The codebook formula against the deposited malignancy prevalence for all 327 species (square-root axes); magenta, the 184 rows it does not reproduce; dashed line, equality. (C) The codebook formula against neoplasia prevalence; magenta, the 61 rows in which it exceeds neoplasia prevalence. (D) Rows reproduced by candidate formulas for malignancy prevalence (top two, 327 rows) and for PropMalignant (233 rows with a value); magenta, the codebook's formulas. The last bar counts rows in which PropMalignant and PropBenign sum to 1 and PropMalignant times MalignancyKnown is a whole number. (E) Neoplasms in the 164 species of a 2025 reanalysis [2], by the table's columns and by the reanalysis' deposited counts. (F) Body-mass slope of malignancy prevalence in the paper's gestation-adjusted model (phylogenetic regression, 95% intervals), with the deposited numerator (blue) or the codebook numerator (magenta); exploratory.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The deposited malignancy prevalences follow the Malignant column in every row, and the codebook formula fails in 184 of 327.",
+      "body": "Malignant divided by RecordsWithDenominators matched the deposited MalignancyPrevalence in all 327 rows, whereas the codebook formula, MalignancyKnown divided by the same denominator, matched it in 143. The 143 are rows in which the two counts are equal, 94 of them because both are zero; in the other 184, MalignancyKnown is larger. The failures span 79 mammals and every other class (Fig. 1B). Among them, the codebook value exceeds the deposited one by a median of 4.9 percentage points, at least doubles it in 57 rows, is positive in 39 rows whose deposited value is zero, and in 1 row exceeds 1, at 1.24. The codebook's formulas for neoplasia and benign prevalence reproduce all 327 rows, so the check does confirm columns that are documented correctly. The failures are confined to the malignancy columns and to PropBenign, the complement of PropMalignant. The documented formula for PropBenign, Benign divided by NeoplasiaWithDenominators, reproduces 151 of 233 values.",
+      "limitations": "This is a check of one deposited file against its codebook. It cannot show how the columns were built, only which formulas reproduce them.",
+      "data": "Compton et al. 2025 data release (GitHub zacharycompton/cancerAcrossVertebrates, commit 4819e09, September 4, 2024): species-cancer-prevalence-data.csv and its codebook",
+      "method": "Each formula was computed from the deposited counts and compared with the deposited value at an absolute tolerance of 0.000001; values are printed to nine decimals, and the malignancy counts are unchanged at tolerances 1,000 times tighter or looser."
+    },
+    {
+      "heading": "PropMalignant does not follow its documented formula and behaves like the malignant share of typed neoplasms from all record sources.",
+      "body": "The documented formula, MalignancyKnown divided by NeoplasiaWithDenominators, reproduced 47 of the 233 deposited PropMalignant values; 94 rows have none. Malignant divided by the same neoplasm count reproduced 151, and Malignant divided by malignant plus benign reproduced 178 (Fig. 1D). In 232 of the 233 rows, PropMalignant and PropBenign sum to 1 and PropMalignant times MalignancyKnown is a whole number, and MalignancyKnown never exceeds NeoplasiaFromAllSources. The simplest explanation is that MalignancyKnown counts neoplasms of known type from all sources and PropMalignant is the malignant share of those, drawn from more records than the necropsy denominator in 65 rows. For the Asian elephant, PropMalignant is 0.647, or 11 of 17, from 37 records with 24 neoplasms, while the necropsy subset holds 22 records with 9 neoplasms. Six rows with no neoplasm among their necropsies still carry a PropMalignant value.",
+      "limitations": "The column meanings are inferred from arithmetic. The public record-level file holds 5,342 records, about 30% of the table's 17,536, and its per-species record count matches the table in none of 202 shared species, so it cannot confirm these meanings.",
+      "data": "Compton et al. 2025 data release (commit 4819e09): species table and cleanPath.species-cancer-prevalence-data.csv",
+      "method": "Candidate formulas were compared with PropMalignant at the same tolerance. A product was called a whole number if it lay within 0.000001 of an integer."
+    },
+    {
+      "heading": "Following the codebook breaks the table's own bounds and changes an exploratory refit of the paper's gestation-adjusted model.",
+      "body": "Neoplasia prevalence counts every neoplasm, benign, malignant, or untyped, and the paper notes that it is always at least the malignancy prevalence [1]. Under the codebook formula, malignancy exceeds neoplasia prevalence in 61 rows, 32 mammals, 17 reptiles, 9 birds, and 3 amphibians (Fig. 1C). The other 123 failing rows stay within bounds, so a reuser would have no warning. We refitted the paper's malignancy models with its phylogeny, weights, and method. With the deposited numerator, our refit gives 2.0%, P 0.019, in 140 species, matching the paper's gestation-adjusted result of 1.9% more malignancy per tenfold increase in mass, P 0.02 [1]. With the codebook numerator, the slope is 3.5% with a wider interval, P 0.068. In 93 mammals, P rose from 0.0045 to 0.15 (Fig. 1F). The model with mass alone showed no association with either numerator, P 0.29 and 0.45.",
+      "limitations": "The refit is exploratory. The codebook numerator makes the slope estimate larger and less precise but does not remove it, so the change reflects noise added by the wrong numerator and does not reverse the result. With the deposited numerator the fitted scale of the phylogenetic variance reaches the top of its search range (1000), so the per-species standard errors carry almost no weight. With the codebook numerator, the phylogenetic and sampling variances are of similar size (the former a median of 1.6 times each species' squared standard error in all species and 1.1 times in mammals). Holding the scale at 1000 for both numerators gives a codebook slope of 3.9%, P 0.049, in all species and 2.9%, P 0.30, in mammals.",
+      "data": "Compton et al. 2025 species table and phylogeny (min20Fixed516.nwk), commit 4819e09",
+      "method": "Phylogenetic generalized least squares with Pagel's lambda and per-species standard errors, reimplemented in Python from the authors' pglsSEyPagel function; log10 adult mass and log10 gestation as regressors, as in the paper. Both numerators were fitted to the same species."
+    },
+    {
+      "heading": "The codebook omits 83 neoplasms of unrecorded type, and one 2025 reanalysis counted them as benign.",
+      "body": "In 275 rows, malignant and benign counts add up to all neoplasms among the necropsies. In the other 52 species, 83 neoplasms are neither, up to 9 in one species, and in 25 species they make up at least a quarter of all neoplasms. The codebook has no column or note for them. Butler et al. analyzed benign and malignant tumors in 164 of these species and quantified benign prevalence as the difference between neoplasia and malignancy prevalence [2]. Their deposited malignant counts equal the Malignant column in 164 of 164 species, and their record counts equal the necropsy denominator in 164. Their benign counts equal neoplasms minus malignancies in 164 but match the Benign column in 139. The difference adds 38 neoplasms of unrecorded type to the benign counts of 25 species, 19 of them mammals, raising the benign total by 17%, from 224 to 262 (Fig. 1E).",
+      "limitations": "Butler et al. stated their definition in their methods, and it is reasonable if most untyped neoplasms are benign. No one has tested whether their conclusions about benign tumors change when these neoplasms are left out.",
+      "data": "Butler et al. 2025 deposited species_data.csv (GitHub george-butler/divergent_evo_dynamics, commit 1486611); Compton et al. 2025 species table",
+      "method": "Species were matched by scientific name (164 of 164). Unclassified neoplasms are NeoplasiaWithDenominators minus Malignant minus Benign."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The source study's own prevalence results use the right column and are unaffected",
+      "body": "Every deposited malignancy prevalence follows the Malignant column, and the paper describes prevalence as lesions over necropsies [1], so its prevalence analyses do not depend on the codebook. Its analyses of the proportion of neoplasms that were malignant use PropMalignant, an all-source share of typed neoplasms, which is a defensible choice for a within-tumor proportion. Its statement that only 12% of the common squirrel monkey's tumors were malignant fits the table, 1 of 8. The problem described here concerns reuse."
+    },
+    {
+      "heading": "What each column holds is inferred from arithmetic and has not been confirmed by the data's authors",
+      "body": "The reading that MalignancyKnown counts typed neoplasms from all sources rests on patterns that hold in 232 of 233 rows. The public record-level file covers about 30% of the table's records and matches none of its per-species record counts, so it cannot resolve the question. Another construction could produce the same patterns, although none of the alternative formulas tested here reproduces more rows."
+    },
+    {
+      "heading": "The one reuse that departs from the table states its benign definition openly, and its conclusions have not been retested",
+      "body": "Butler et al. wrote in their methods that benign prevalence was the difference between neoplasia and malignancy prevalence [2], so the choice is visible to anyone who reads them. If most neoplasms of unrecorded type are in fact benign, their counts are closer to the truth than the Benign column. A Bayesian reanalysis used the Malignant column [3], and a gene copy-number study's malignancy rate cannot be traced to a column from its public code [4]. No published conclusion has yet been shown to change."
+    },
+    {
+      "heading": "Many reusers would notice malignancy above neoplasia and fall back on the deposited prevalence",
+      "body": "In 61 rows the codebook formula gives impossible values, a warning sign for anyone who plots the columns together, and the deposited MalignancyPrevalence column is itself correct. The risk is concentrated in reuses that recompute prevalence from counts, combine the malignant share with necropsy-based neoplasm counts, or treat neoplasms minus malignancies as benign. The 123 failing rows that stay within bounds would pass a sanity check."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Trace how published reuses used the columns",
+        "plan": "For every paper that reuses the species table, read its code or methods and record which columns it took for malignancy prevalence, benign counts, and the malignant share, and whether it treated neoplasms of unrecorded type as benign.",
+        "outcomes": "Several reuses following the codebook formula or counting untyped neoplasms as benign would make a published correction urgent. Isolated cases would argue for a codebook note. If no reuse did either, the finding would remain a documentation fix that prevents future errors."
+      },
+      {
+        "title": "Refit the benign-tumor analysis without untyped neoplasms",
+        "plan": "Refit the published bivariate phylogenetic model of benign and malignant tumor counts with the table's Benign column, and with untyped neoplasms split between benign and malignant in proportion to each species' typed neoplasms, keeping the authors' tree, priors, and chain settings.",
+        "outcomes": "Unchanged estimates would show that the published benign-tumor conclusions do not depend on the definition. Weaker or newly significant benign associations would show that they do, and a split between the two alternatives would identify the untyped neoplasms as the main uncertainty."
+      },
+      {
+        "title": "Rebuild each column from the full records",
+        "plan": "With the record-level data behind all 17,536 necropsies, recompute RecordsWithDenominators, MalignancyKnown, Malignant, Benign, and PropMalignant per species, and issue a codebook that gives each formula and a separate count of neoplasms of unrecorded type.",
+        "outcomes": "Columns built as inferred here would confirm the reading and fix the documentation. A different construction would correct our interpretation, although the failed formulas would still need a corrected codebook. Record-level errors would call for a revised table."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which columns should a reuser take today?",
+      "a": "Malignancy prevalence is Malignant divided by RecordsWithDenominators, which reproduces every deposited value. For the malignant share of neoplasms among the necropsies, Malignant divided by malignant plus benign leaves out the unclassified neoplasms, which can be reported separately or handled as a range. PropMalignant is a share computed over typed neoplasms from all record sources and should not be combined with the necropsy-based counts."
+    },
+    {
+      "q": "How uncertain are malignancy rates where many neoplasms are untyped?",
+      "a": "For the Asian elephant, the deposited malignancy prevalence is 4.5%, and if all 7 untyped neoplasms were malignant it would be 36.4%. In 25 species, at least a quarter of neoplasms are untyped, so their malignancy prevalence is a lower bound, and analyses of the malignant share would benefit from reporting bounds for them."
+    },
+    {
+      "q": "Does this affect work on Peto's paradox?",
+      "a": "Not through the paper's own results, which use the right columns. It does affect reanalyses, whose conclusions about body size and malignancy rest on small effects in 93 to 229 species. In our exploratory refit, the wrong numerator raised the P value of the gestation-adjusted mass association from 0.0045 to 0.15 in mammals and from 0.019 to 0.068 in all species (0.049 with the scale of the phylogenetic variance held fixed), so the choice of column alone can change whether a reanalysis reports an association."
+    }
+  ],
+  "prior_art": "As of December 2026, the repository was last changed on September 4, 2024, and has no issues or pull requests. No erratum or published comment addresses these columns. The source paper describes prevalence as lesions over necropsies and names the codebook as the documentation of each column [1]. A Bayesian reanalysis used the Malignant column [3], a gene copy-number study used the proportion of neoplasms identified as malignant without naming the column [4], and a reanalysis of benign and malignant tumors stated its benign definition in its methods [2]. We add a row-by-row test of the documented formulas, an inference of what MalignancyKnown and PropMalignant hold, a count of the neoplasms of unrecorded type, and their effect on one reuse.",
+  "data": [
+    {
+      "name": "Compton et al. 2025 data release",
+      "detail": "Species table (327 species), codebook, public record-level necropsy file, and phylogeny at commit 4819e09 (September 4, 2024); repository history and issue list as of December 27, 2026.",
+      "links": [
+        {
+          "label": "github.com/zacharycompton/cancerAcrossVertebrates",
+          "url": "https://github.com/zacharycompton/cancerAcrossVertebrates"
+        }
+      ]
+    },
+    {
+      "name": "Butler et al. 2025 deposited data",
+      "detail": "species_data.csv with benign and malignant counts for 164 species, commit 1486611.",
+      "links": [
+        {
+          "label": "github.com/george-butler/divergent_evo_dynamics",
+          "url": "https://github.com/george-butler/divergent_evo_dynamics"
+        }
+      ]
+    },
+    {
+      "name": "Dujon et al. 2025 analysis code",
+      "detail": "The Bayesian binomial phylogenetic regression script for mammals, read by hand to identify the column used for malignant counts.",
+      "links": [
+        {
+          "label": "github.com/adujon/PetoVertebrates",
+          "url": "https://github.com/adujon/PetoVertebrates"
+        }
+      ]
+    },
+    {
+      "name": "Matthews et al. 2025 analysis code",
+      "detail": "The cancer phylogenetic regression scripts, read by hand to identify the column used for the malignancy rate.",
+      "links": [
+        {
+          "label": "github.com/sophie-03/gene_cn_lifehistory",
+          "url": "https://github.com/sophie-03/gene_cn_lifehistory"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Compton et al. 2025, Cancer Discovery. “Cancer prevalence across vertebrates.”",
+      "url": "https://doi.org/10.1158/2159-8290.CD-24-0573"
+    },
+    {
+      "n": 2,
+      "text": "Butler et al. 2025, Proceedings of the National Academy of Sciences. “Divergent evolutionary dynamics of benign and malignant tumors.”",
+      "url": "https://doi.org/10.1073/pnas.2519203122"
+    },
+    {
+      "n": 3,
+      "text": "Dujon et al. 2025, Royal Society Open Science. “Towards a more robust comparative oncology: a Bayesian reanalysis of Peto’s paradox and discussion of comparative cancer risk studies in vertebrates.”",
+      "url": "https://doi.org/10.1098/rsos.250840"
+    },
+    {
+      "n": 4,
+      "text": "Matthews et al. 2025, Molecular Biology and Evolution. “Variable gene copy number in cancer-related pathways is associated with cancer prevalence across mammals.”",
+      "url": "https://doi.org/10.1093/molbev/msaf056"
+    }
+  ],
+  "sketch": "sketches/vertebrate-cancer-codebook.svg"
+}

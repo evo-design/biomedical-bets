@@ -1,0 +1,159 @@
+{
+ "deposit": {
+  "records": 16,
+  "donors": 6,
+  "donors_t2d": 3,
+  "donors_ngt": 3,
+  "first_batch": 8,
+  "distinct_file_sha256": 16,
+  "distinct_contents": 15,
+  "distinct_masks": 16,
+  "barcodes": 4992
+ },
+ "duplicate": {
+  "titles": [
+   "Vis3-C",
+   "Vis3-D"
+  ],
+  "label": "T2D",
+  "bytes": 6897213,
+  "umi": 12519541,
+  "spots": 958,
+  "spots_identical": 958,
+  "seq_spots": 702,
+  "seq_spots_identical": 0,
+  "auc_c_mask": 0.815,
+  "auc_d_mask": 0.833
+ },
+ "fit": {
+  "first_own_best": 1,
+  "first_implied_best": 6,
+  "first_block_best": 8,
+  "later_own_best": 8,
+  "later_own_min": 0.763,
+  "later_own_max": 0.982,
+  "genes_same_best": 14,
+  "genes_later_own_best": 8,
+  "image_own_best": 16,
+  "image_own_min": 0.989,
+  "image_own_max": 0.999,
+  "records": {
+   "Vis2-A": {
+    "own": 0.45,
+    "implied": 0.935,
+    "best": 0.935,
+    "best_mask": "Vis2-C",
+    "kind": "other donor"
+   },
+   "Vis2-B": {
+    "own": 0.513,
+    "implied": 0.859,
+    "best": 0.859,
+    "best_mask": "Vis2-D",
+    "kind": "other donor"
+   },
+   "Vis2-C": {
+    "own": 0.811,
+    "implied": 0.871,
+    "best": 0.871,
+    "best_mask": "Vis3-A",
+    "kind": "same donor, other section"
+   },
+   "Vis2-D": {
+    "own": 0.82,
+    "implied": 0.794,
+    "best": 0.822,
+    "best_mask": "Vis3-A",
+    "kind": "same donor, other section"
+   },
+   "Vis3-A": {
+    "own": 0.711,
+    "implied": 0.939,
+    "best": 0.939,
+    "best_mask": "Vis2-A",
+    "kind": "other donor"
+   },
+   "Vis3-B": {
+    "own": 0.498,
+    "implied": 0.802,
+    "best": 0.802,
+    "best_mask": "Vis2-B",
+    "kind": "other donor"
+   },
+   "Vis3-C": {
+    "own": 0.815,
+    "implied": 0.815,
+    "best": 0.833,
+    "best_mask": "Vis3-D",
+    "kind": "own file"
+   },
+   "Vis3-D": {
+    "own": 0.833,
+    "implied": 0.833,
+    "best": 0.833,
+    "best_mask": "Vis3-D",
+    "kind": "own file"
+   }
+  },
+  "cross_own_min": 0.45,
+  "cross_own_max": 0.711,
+  "cross_implied_min": 0.802,
+  "cross_implied_max": 0.939
+ },
+ "labels": {
+  "cross_donor": 4,
+  "cross_labelled_t2d": 2,
+  "cross_labelled_ngt": 2,
+  "same_donor_other_section": 2,
+  "label_wrong": 4,
+  "sections_absent": 1,
+  "implied_matches_key": 16
+ },
+ "sex": {
+  "female": 4,
+  "male": 12,
+  "agree_file": 16,
+  "agree_record": 12,
+  "female_xist_min": 85.1,
+  "female_xist_max": 101.0,
+  "female_y_min": 0.4,
+  "female_y_max": 4.5,
+  "male_xist_min": 0.0,
+  "male_xist_max": 1.0,
+  "male_xist_max_2dp": 1.02,
+  "male_y_min": 158.5,
+  "male_y_max": 348.0,
+  "y_genes": 7
+ },
+ "dates": {
+  "matrices": "2024-04-17",
+  "histology": "2024-04-18",
+  "positions": "2026-06-03",
+  "scalefactors": "2026-06-03",
+  "lowres": "2026-06-03",
+  "series_status": "Public on Aug 31 2024",
+  "series_last_update": "Jun 03 2026",
+  "accessed": "2026-12-27",
+  "days": {
+   "matrices": 17,
+   "histology": 18,
+   "positions": 3,
+   "scalefactors": 3,
+   "lowres": 3,
+   "series_status": 31,
+   "series_last_update": 3,
+   "accessed": 27
+  }
+ },
+ "order": {
+  "files_sorted": true,
+  "titles_sorted": true,
+  "image_matrix_same_name": 16
+ },
+ "zenodo": {
+  "files": 16,
+  "distinct_sizes": 16,
+  "vis3_s3": 1739387755,
+  "vis3_s4": 1766440504
+ }
+}

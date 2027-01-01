@@ -1,0 +1,190 @@
+{
+  "slug": "triploid-embryo-alu",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "Human embryos",
+    "Transposable elements",
+    "Chromatin accessibility"
+  ],
+  "title": "Tripronuclear human embryos may open less distal Alu-rich chromatin than normal embryos at the 8-cell stage",
+  "short": "Alu chromatin in 3PN embryos",
+  "card": "Of distal regions open only in normal embryos, 60.7% overlapped Alu, compared with 30.2% of tripronuclear-only regions. Studies of human genome activation that use these common research stand-ins may understate Alu accessibility.",
+  "significance": "Human embryos with three sets of chromosomes may open fewer Alu-rich stretches of DNA away from gene promoters just as their own genome switches on. These tripronuclear embryos, most often formed when two sperm enter one egg, are discarded in fertility treatment but widely used in research as stand-ins for normal embryos. For some stages or experiments they are the only material. In public chromatin data, this deficit appeared at the 8-cell stage, when genome activation is under way, and was small or absent at the 2-cell stage. This would matter because transposable elements such as Alu are a main focus of research on how the human genome switches on. The usual substitute for normal embryos may therefore be least reliable exactly where those studies look.",
+  "summary": "Tripronuclear (3PN) human embryos may open less distal, Alu-rich chromatin (away from gene promoters) than normally fertilized (2PN) embryos at the 8-cell stage, when the embryo's own genome becomes active. After conventional in vitro fertilization, 3PN zygotes most often carry two paternal genomes, develop less well than 2PN zygotes, and are destined to be discarded in fertility treatment, so they are a source of embryos for research [2]. They have been called the best available material for studying human genome activation [3], and a 2026 review states that research indicates a high degree of similarity between 3PN and 2PN embryos [4]. The differences known so far are general. Transcription is disrupted in most 3PN one-cell embryos [5], 3PN embryos reach the 8-cell stage less often and carry more of the repressive histone mark H3K9me3 [6], and the same review notes systematic biases in chromatin architecture among such model embryos [4]. Wu et al. made a public map of chromatin accessibility in early human embryos by ATAC-seq. They profiled both kinds of embryo and found that accessible regions overlap transposable elements extensively [1]. Whether 3PN embryos open the same classes of elements as 2PN embryos has not been reported from these data.\n\nComparing the published peak calls at the 8-cell stage, we found 6,424 distal accessible regions (more than 5 kb from any transcript start and outside CpG islands) present only in 2PN embryos and 2,910 present only in 3PN embryos. Of the 2PN-only regions, 60.7% overlapped an Alu element, compared with 30.2% of the 3PN-only regions (odds ratio 3.57). The excess held after matching the two sets on GC and CpG content (61.3% against 36.1%; odds ratio 2.81) (Fig. 1B). Weak peaks falling below a threshold do not explain it. At equal peak strength in 2PN embryos, Alu-overlapping regions were missing from 3PN embryos more often (pooled odds ratio 1.78). In the read-density tracks, Alu regions lost more signal in 3PN embryos than matched non-Alu regions (median log2 ratio −0.79 against −0.48) (Fig. 1C, D). In an exploratory comparison at the 2-cell stage, before the major wave of genome activation, the matched peak sets showed no Alu excess (odds ratio 0.93), and the Alu difference in the signal test was about one-eighth of that at the 8-cell stage (−0.04 against −0.31 in log2 ratio). The affected regions stayed partly open in 3PN embryos. Their median normalized signal was 0.32 in 3PN embryos and 0.70 in 2PN embryos, and the 3PN value is about 10 times the signal of random genomic windows (Fig. 1E). The 3PN library was also sequenced 2.2 times more deeply.\n\nTwo exploratory side observations are not findings in their own right. The 2PN-only regions are enriched for the TAATCC core of the motif bound by TPRX1 and TPRX2, regulators of human genome activation [7], but 82.7% of Alu elements at least 250 bp long carry it. A deficit of chrX peaks in 3PN embryos is already present at the 2-cell stage, as expected from the different sex-chromosome complement of triploid embryos (Fig. 1F). Why Alu regions open less is unknown. A doubled paternal genome, which may lead genome activation [8], could contribute, as could slower development and zygotic divisions that partition the parental genomes into cells of mixed ploidy, as shown in cattle zygotes [9]. The data also pool unknown numbers of embryos. If the deficit holds in individual embryos, analyses of transposable elements in human genome activation that rely on 3PN embryos, or pool them with 2PN embryos, may understate Alu accessibility. In the same public series, the zygote and 4-cell stages, as well as a transcription-block experiment at the 8-cell stage, were profiled by ATAC-seq only in 3PN embryos [1]. The most direct tests would be to re-analyze the raw reads per replicate and to profile accessibility in individual karyotyped 8-cell embryos.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of 2PN and 3PN zygotes developing to 8-cell embryos with ATAC-seq peaks; bars of Alu overlap in peaks found only in 2PN or only in 3PN embryos at the 8-cell and 2-cell stages; lines of the share of 2PN peaks missing in 3PN embryos by peak-score decile, higher for Alu peaks; violins of the 3PN to 2PN signal ratio, lower for Alu peaks, by much more at the 8-cell than at the 2-cell stage; boxes of signal at 2PN-only peaks in both embryo types and at random windows; and bars of the chrX share of peaks at both stages.",
+      "caption": "At the 8-cell stage, distal regions open only in 2PN embryos are Alu-rich, and Alu regions lose signal in 3PN embryos; at the 2-cell stage the first is absent and the second much smaller. (A) Design. ATAC-seq peaks of 8-cell embryos from 2PN and 3PN zygotes (replicates pooled) are compared, and distal peaks present in only one embryo type are tested for overlap with Alu elements. (B) Share of 2PN-only and 3PN-only distal peaks overlapping an Alu at the 8-cell stage (6,424 and 2,910 peaks; 2,049 matched pairs) and the 2-cell stage (2,217 and 10,218 peaks; 2,200 matched pairs). Matched sets are paired 1:1 on GC fraction and CpG observed/expected ratio. (C) Share of 8-cell 2PN distal peaks with no overlapping 3PN peak, by decile of MACS score, for peaks with and without an Alu; pooled odds ratio 1.78. (D) Log2 ratio of normalized 3PN to 2PN signal at matched Alu and non-Alu distal regions from the merged peak sets of both embryo types (8-cell, 5,695 pairs; 2-cell, 4,051 pairs); bars, medians; the axis is cut at −4.2 and 3.2, which leaves out 3 of the 19,492 values. (E) Normalized signal at 8-cell 2PN-only distal peaks in 2PN and 3PN embryos, and in 3PN embryos at 6,900 random 1-kb windows placed in proportion to chromosome length; boxes, quartiles; whiskers, 1.5 times the interquartile range; values below 0.003 drawn at 0.003. (F) Share of all peaks on chrX in each library. The 2-cell comparisons in B and D, and panels E and F, are exploratory.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "At the 8-cell stage, distal regions accessible only in 2PN embryos overlap Alu elements far more often than those accessible only in 3PN embryos.",
+      "body": "In the public peak calls [1], the two 8-cell libraries were similar in size (40,426 peaks in 2PN and 39,498 in 3PN embryos) but differed at distal sites, with 14,715 distal peaks in 2PN, compared with 11,624 in 3PN embryos. Of 6,424 distal peaks found only in 2PN embryos, 60.7% overlapped an Alu, compared with 30.2% of 2,910 found only in 3PN embryos (odds ratio 3.57; Fisher p = 1.8 × 10⁻¹⁶⁷). Scoring only the central 300 bp of each peak gave 49.9% against 19.3% (odds ratio 4.16), so differences in peak width do not explain it. Because the two sets differed in GC content, which affects both peak calling and Alu density, we matched them on GC and CpG content. In 2,049 matched pairs the Alu share was 61.3% against 36.1% (odds ratio 2.81; McNemar p = 2.5 × 10⁻⁶⁴), and 51.6% against 24.8% for the central windows. Across all distal peaks of each library, without restricting to peaks found in only one, the Alu share was 59.9% in 2PN and 51.8% in 3PN embryos.",
+      "limitations": "These are peak calls from replicates pooled by the original study, so the comparison inherits its thresholds, treats peaks as the units of its P values, and cannot show variation between embryos. Restricting to peaks found in only one embryo type magnifies a difference that is modest across whole libraries.",
+      "data": "GEO GSE101571 peak calls (hg19), 8-cell 2PN and 3PN; UCSC hg19 RepeatMasker, CpG island, RefSeq, and GENCODE V19 tables.",
+      "method": "A peak is distal if no transcript start of GENCODE V19 comprehensive or RefSeq (188,853 sites) lies within 5 kb of it and it does not overlap a CpG island. A peak is found in only one embryo type if it overlaps no peak of the other type at the same stage. Alu overlap means at least 1 bp shared with a RepeatMasker Alu element. Matching is 1:1 nearest-neighbor without replacement on GC fraction and CpG observed/expected ratio of the central 300 bp (calipers 0.01 and 0.02); unmatched sets are compared by two-sided Fisher exact tests and matched pairs by exact McNemar tests."
+    },
+    {
+      "heading": "The Alu deficit holds at equal peak strength and in the read-density tracks, so it does not come from peak-calling thresholds.",
+      "body": "If 3PN data were simply noisier, weak peaks of every kind would drop out. Instead, within deciles of MACS score of the 2PN distal peaks, Alu-overlapping peaks were missing from 3PN embryos more often than other peaks in 9 of 10 deciles (pooled Cochran–Mantel–Haenszel odds ratio 1.78). In the reverse comparison, 3PN distal peaks overlapping an Alu were less often missing from 2PN embryos (odds ratio 0.29) (Fig. 1C). The read-density tracks give a test that does not depend on which embryo type a peak was called in. We merged the peaks of both 8-cell embryo types into 17,210 distal regions and normalized each track to promoter regions open in both. Alu-overlapping regions had a median log2 ratio of 3PN to 2PN signal of −0.79, compared with −0.48 for matched non-Alu regions (5,695 pairs; difference −0.313; Wilcoxon signed-rank p = 7.4 × 10⁻¹⁴⁹) (Fig. 1D).",
+      "limitations": "In the highest-scoring decile the direction reversed (10.9% of Alu peaks missing against 17.5% of others), so the deficit concerns weaker and mid-strength regions. The odds ratio was also not uniform across deciles (Breslow–Day p = 1.7 × 10⁻¹⁰). The score strata do not adjust for GC or CpG content. The tracks come from the same processing as the peak calls. Matched non-Alu distal regions also lost signal relative to promoters (−0.48, against 0.06 at autosomal promoters), so the Alu-specific loss adds to a broader weakening of distal regions in 3PN embryos, which may be biological or may reflect stronger enrichment of promoters in one library. Matched Alu regions were also wider (median 890 against 718 bp). Matching on width and 2PN signal as well reduced the difference to −0.210 (4,008 pairs; p = 1.3 × 10⁻⁷⁸).",
+      "data": "GEO GSE101571 peak calls and 100-bp RPKM tracks, 8-cell 2PN and 3PN.",
+      "method": "Score strata: deciles of MACS score among one embryo type's distal peaks, with Alu overlap tabulated against absence from the other type and pooled by the Cochran–Mantel–Haenszel estimator. Signal test: overlapping 2PN and 3PN peaks are merged into single regions; mean RPKM over each region in each track, counting only the covered part of each 100-bp bin, divided by the track's median over promoter regions (within 1 kb of a transcript start) that contain peaks of both types; ratio = log2((3PN + 0.05) / (2PN + 0.05)); Alu and non-Alu regions matched 1:1 on GC and CpG content and compared by a paired Wilcoxon signed-rank test; as a check, the matching was repeated with log2 region width and log2 2PN signal added."
+    },
+    {
+      "heading": "The deficit appears with genome activation, since the same comparisons at the 2-cell stage show little or no Alu excess.",
+      "body": "At the 2-cell stage, before the major wave of genome activation, the 3PN library had more peaks than the 2PN library (45,323 against 22,977). Of 2,217 distal peaks found only in 2PN embryos and 10,218 found only in 3PN embryos, 22.6% and 20.9% overlapped an Alu (odds ratio 1.10). After matching, the shares were 22.5% and 23.9% (odds ratio 0.93; McNemar p = 0.30). In the signal test, Alu regions lost slightly more signal than matched non-Alu regions, but the difference was about one-eighth of that at the 8-cell stage (−0.038 against −0.313 in log2 ratio; 4,051 pairs; Wilcoxon signed-rank p = 0.025). With region width and 2PN signal also matched, the 2-cell difference was −0.008 (p = 0.75), compared with −0.210 at the 8-cell stage. Across all distal peaks, the 2-cell Alu share was lower in 2PN embryos (19.4% against 22.7%), the reverse of the 8-cell pattern (Fig. 1B, D).",
+      "limitations": "These 2-cell comparisons are exploratory, and several were not null. Central 300-bp windows gave a small Alu excess after matching (odds ratio 1.31), the score-stratified test gave a pooled odds ratio of 1.42, and the signal test gave the small deficit above, so the stage contrast is one of degree.",
+      "data": "GEO GSE101571 peak calls and 100-bp RPKM tracks, 2-cell 2PN and 3PN.",
+      "method": "Same definitions, matching, and tests as at the 8-cell stage, applied to the 2-cell peak calls and tracks."
+    },
+    {
+      "heading": "In 3PN embryos the affected regions remain partly accessible, and the 3PN library was sequenced more deeply.",
+      "body": "At the 6,424 distal regions found only in 2PN embryos, normalized signal had a median of 0.70 in 2PN and 0.32 in 3PN embryos, compared with 0.031 at random 1-kb windows in the 3PN track. Of these regions, 96.5% exceeded the 90th percentile of the random windows (Fig. 1E). The regions are therefore weaker in 3PN embryos, at a median about 10 times the background. A shallower 3PN library could have yielded fewer peaks, but the 8-cell 3PN libraries had 300.7 million read pairs, compared with 137.1 million for 2PN, and both had the same mixture of 125- and 150-base reads. This argues against a depth or read-length artifact.",
+      "limitations": "The comparison with random windows is exploratory. Partial accessibility in pooled embryos could also mean that some 3PN embryos open these regions fully and others not at all, and pooled data cannot tell the two apart.",
+      "data": "GEO GSE101571 RPKM tracks and series matrices; SRA run table of the study (read pairs and read lengths per run).",
+      "method": "Random windows: 6,900 windows on chr1 to chr22 and chrX, placed in proportion to chromosome length with a fixed seed, kept only if free of N bases, and scored and normalized like the peaks. Read pairs are summed over the runs of both replicates of each embryo type, which were identified by their GEO sample titles."
+    },
+    {
+      "heading": "Motif and chrX differences in the same comparison follow Alu content and sex-chromosome dosage.",
+      "body": "The matched 2PN-only peaks more often carried the TAATCC core of the TPRX1 and TPRX2 motif [7] (49.2% against 30.4%; odds ratio 2.22), but 82.7% of 20,000 sampled Alu elements of at least 250 bp contain it, compared with 20.0% of random 300-bp windows. In 562 matched pairs in which neither peak overlapped an Alu, the enrichment shrank to an odds ratio of 1.43 (McNemar p = 0.011), and a canonical YY1 site was not enriched (odds ratio 1.18). Peaks on chrX made up 2.36% of 2PN and 1.88% of 3PN peaks at the 8-cell stage, but the gap was already present at the 2-cell stage (1.28% against 0.94%) and at 8-cell promoters (median log2 ratio −0.18 on chrX against 0.06 on autosomes). Peaks on chrY were more numerous in 3PN embryos (47 against 36 at the 8-cell stage) (Fig. 1F). A different mix of sex chromosomes in triploid embryos would shift chrX and chrY shares at every stage.",
+      "limitations": "These analyses are exploratory. The motif test cannot separate TPRX binding from Alu sequence, so it does not show which factors open these regions.",
+      "data": "GEO GSE101571 peak calls and RPKM tracks; UCSC hg19 genome and RepeatMasker table.",
+      "method": "Motifs were searched on both strands of the central 300 bp. Alu elements of at least 250 bp were sampled at random with a fixed seed, and random windows were drawn in proportion to chromosome length and kept if free of N bases. Promoter regions are union peaks within 1 kb of a transcript start."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The result comes from one dataset of pooled embryos, and delayed or abnormal development of 3PN embryos, rather than the extra genome itself, could cause it",
+      "body": "Each condition is two pooled libraries from an unknown number of embryos, and no second dataset compares 2PN and 3PN chromatin. Fewer 3PN than 2PN embryos reach the 8-cell stage [6], so a 3PN embryo at that stage may be further behind in genome activation. That delay would produce the same pattern if Alu regions open late. Zygotes with multipolar first divisions can partition the parental genomes into cells of mixed ploidy, as shown in cattle [9], so a pooled 3PN library may mix cells that differ. These alternatives concern the cause. The difference from 2PN embryos at these regions would remain."
+    },
+    {
+      "heading": "Most comparisons rest on processed peak calls, and reads from repetitive Alu sequence are harder to align than others",
+      "body": "Peak calling and normalization were done by the original study [1], and because Alu sequences are repetitive, the share of their reads that align uniquely can differ between libraries of different quality. The signal test reduces the dependence on peak thresholds but uses tracks from the same processing. The two embryo types had the same read lengths, and the deeper 3PN library would be expected to recover more Alu peaks rather than fewer, but a read-level re-analysis with mappability filters has not been done."
+    },
+    {
+      "heading": "The 2-cell control is not perfectly null, so the stage contrast is a matter of degree",
+      "body": "Whole-peak comparisons at the 2-cell stage showed no Alu deficit (matched odds ratio 0.93), and the signal test showed one about one-eighth the size of that at the 8-cell stage (difference −0.038 against −0.313). That deficit disappeared when region width and 2PN signal were also matched (−0.008 against −0.210). Central-window overlap gave a small excess after matching (odds ratio 1.31), and the score-stratified test gave 1.42, compared with 1.78 at the 8-cell stage. The 2-cell libraries also differ more in size (45,323 against 22,977 peaks), which makes their sets of peaks found in only one embryo type less comparable."
+    },
+    {
+      "heading": "Why Alu regions open less is unknown, and the cause need not be the extra genome copy itself",
+      "body": "After conventional fertilization, 3PN embryos usually carry two paternal genomes [2], and human genome activation may begin from the paternal genome [8]. Parental dosage rather than total DNA content could therefore drive the difference. A model in which a fixed maternal supply of activating factors is spread over more DNA is attractive but untested here. Without a known cause, the result supports caution about 3PN data at Alu-rich regions and does not show that any specific published conclusion is wrong."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Re-analyze the raw reads per replicate",
+        "plan": "Realign the public reads of the 8-cell and 2-cell replicates, subsample each library to equal depth, keep uniquely aligned reads, and repeat the Alu comparison per replicate, both with peaks called jointly across embryo types and with read counts at a fixed set of distal regions.",
+        "outcomes": "A deficit at Alu regions in every 3PN replicate at equal depth, absent at the 2-cell stage, would strengthen the observation. A deficit in one replicate only would point to differences between embryos, and one that fades after depth matching or mappability filtering would point to a technical cause."
+      },
+      {
+        "title": "Look in other embryo datasets",
+        "plan": "Search public single-embryo and single-cell data, such as RNA sequencing, that include 3PN and 2PN embryos at the 8-cell stage for lower expression of genes near the affected regions and of Alu-derived transcripts. Estimate each embryo's developmental stage from its expression so that delayed embryos are compared with stage-matched normal ones.",
+        "outcomes": "Lower Alu-linked expression in stage-matched 3PN embryos would extend the result beyond one chromatin dataset. A difference that vanishes after stage matching would favor developmental delay, and no difference would suggest the accessibility deficit has little effect on transcription."
+      },
+      {
+        "title": "Profile individual karyotyped embryos",
+        "plan": "Profile chromatin accessibility in individual donated 2PN and 3PN embryos at the 8-cell stage, infer each embryo's ploidy and parental origin from the same reads, and record developmental timing, so that triploidy, mixed ploidy, parental dosage, and delay can be told apart.",
+        "outcomes": "A deficit in uniformly triploid, normally timed embryos would tie it to the extra genome, while one confined to embryos of mixed ploidy or slow growth would point to those causes instead. In either case, its size per embryo would show how far 3PN data can stand in for 2PN data at Alu regions."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which results could be affected?",
+      "a": "Analyses of transposable elements during human genome activation that use 3PN embryos alone, or pool them with 2PN embryos, could be affected. In the public series analyzed here, the zygote and 4-cell stages were profiled by ATAC-seq only in 3PN embryos, as was an 8-cell experiment that blocked transcription [1]. Elsewhere, 3PN zygotes have been called the best available material for experiments on human genome activation [3]. The deficit found here concerns Alu-rich distal regions at the 8-cell stage."
+    },
+    {
+      "q": "Could parental genome dosage, rather than embryo quality, explain the deficit?",
+      "a": "Possibly. Most 3PN embryos from conventional fertilization carry two paternal genomes and one maternal genome [2], and in embryos made with only paternal or only maternal genomes, the accessible regions at the 8-cell stage differ in the motifs they carry [8]. If the paternal genome opens Alu regions less readily, a paternal excess could lower Alu accessibility. Comparing 3PN embryos of known parental origin would test this."
+    }
+  ],
+  "prior_art": "The data come from Wu et al., who profiled chromatin accessibility in 2PN and 3PN human embryos and reported widespread accessible chromatin over transposable elements [1]. It is already known that 3PN embryos differ from 2PN embryos in general. Transcription is disrupted in most 3PN one-cell embryos [5], 3PN embryos carry more H3K9me3 and reach the 8-cell stage less often [6], and a 2026 review notes systematic biases in chromatin architecture among model embryos while describing 3PN and 2PN embryos as highly similar [4]. A deficit at Alu-rich distal regions has not been reported. We add the 8-cell Alu deficit in matched peak sets and in the read-density tracks, its absence from the whole-peak comparison and a much smaller signal difference at the 2-cell stage, and the finding that the accompanying motif and chrX differences follow Alu content and sex-chromosome dosage.",
+  "data": [
+    {
+      "name": "GEO GSE101571 (Wu et al. 2018)",
+      "detail": "MACS peak calls and 100-bp RPKM tracks for 2-cell and 8-cell embryos from 2PN and 3PN zygotes (hg19; two replicates per condition, pooled by the authors), and the series matrices of both sequencing platforms.",
+      "links": [
+        {
+          "label": "GSE101571",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE101571"
+        }
+      ]
+    },
+    {
+      "name": "SRA run table (SRP112718)",
+      "detail": "Read pairs and read lengths of the 8-cell ATAC-seq runs.",
+      "links": [
+        {
+          "label": "SRP112718",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP112718"
+        }
+      ]
+    },
+    {
+      "name": "UCSC hg19 annotation tables and genome",
+      "detail": "RepeatMasker (1,165,572 Alu elements on chr1 to chr22 and chrX), CpG islands, RefSeq and GENCODE V19 comprehensive genes (188,853 transcript starts), and the hg19 genome sequence.",
+      "links": [
+        {
+          "label": "hgdownload.soe.ucsc.edu",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Wu et al. 2018, Nature. “Chromatin analysis in human early development reveals epigenetic transition during ZGA.”",
+      "url": "https://doi.org/10.1038/s41586-018-0080-8"
+    },
+    {
+      "n": 2,
+      "text": "Mayeur et al. 2025, Journal of Assisted Reproduction and Genetics. “Scoping review on the embryonic developmental potential of tripronuclear zygotes and their use for clinical and research purposes.”",
+      "url": "https://doi.org/10.1007/s10815-025-03467-9"
+    },
+    {
+      "n": 3,
+      "text": "Vuoristo et al. 2022, iScience. “DUX4 is a multifunctional factor priming human embryonic genome activation.”",
+      "url": "https://doi.org/10.1016/j.isci.2022.104137"
+    },
+    {
+      "n": 4,
+      "text": "Ding et al. 2026, Cellular and Molecular Life Sciences. “The multi-omics regulatory landscape of human early embryogenesis.”",
+      "url": "https://doi.org/10.1007/s00018-026-06231-z"
+    },
+    {
+      "n": 5,
+      "text": "Asami et al. 2022, Cell Stem Cell. “Human embryonic genome activation initiates at the one-cell stage.”",
+      "url": "https://doi.org/10.1016/j.stem.2021.11.012"
+    },
+    {
+      "n": 6,
+      "text": "Zhu et al. 2021, Molecular Human Reproduction. “Histone demethylase KDM4A overexpression improved the efficiency of corrected human tripronuclear zygote development.”",
+      "url": "https://doi.org/10.1093/molehr/gaab012"
+    },
+    {
+      "n": 7,
+      "text": "Zou et al. 2022, Science. “Translatome and transcriptome co-profiling reveals a role of TPRXs in human zygotic genome activation.”",
+      "url": "https://doi.org/10.1126/science.abo7923"
+    },
+    {
+      "n": 8,
+      "text": "Yuan et al. 2023, Cell Discovery. “Human zygotic genome activation is initiated from paternal genome.”",
+      "url": "https://doi.org/10.1038/s41421-022-00494-z"
+    },
+    {
+      "n": 9,
+      "text": "De Coster et al. 2022, Genome Biology. “Parental genomes segregate into distinct blastomeres during multipolar zygotic divisions leading to mixoploid and chimeric blastocysts.”",
+      "url": "https://doi.org/10.1186/s13059-022-02763-2"
+    }
+  ],
+  "sketch": "sketches/triploid-embryo-alu.svg"
+}

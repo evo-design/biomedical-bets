@@ -1,0 +1,17 @@
+number	field	source	note
+2.0.19	evidence[0..4].data; data	identifier	BioGRID ORCS release
+2548	evidence[0].data; evidence[4].data	identifier	BioGRID ORCS screen ID, HAP1 wild type (Billmann et al. 2026)
+2840	evidence[1].data	identifier	BioGRID ORCS screen ID, PIGA query screen
+2841	evidence[0].data; evidence[1].data; evidence[4].data	identifier	BioGRID ORCS screen ID, PIGO query screen
+2842	evidence[1].data; evidence[4].data	identifier	BioGRID ORCS screen ID, PIGT query screen
+2728	evidence[3].data	identifier	BioGRID ORCS screen ID, BCL2 query screen
+24Q4	data	identifier	DepMap release name
+10	evidence[0].limitations	identifier	PIGO query allele, 10-bp deletion (Billmann et al. Data S1, Query Description "10bp del")
+3/7	terms.experiment	identifier	caspase-3/7 assay name
+100	summary	[1]	Liu et al. 2021 abstract: "Over 100 kinds of proteins are expressed as glycosylphosphatidylinositol (GPI)-anchored proteins"
+0.3	summary; evidence; figures	parameter	interaction cut-off |qGI| > 0.3 (Billmann et al. 2026; 01_compute.py)
+0.05	summary; evidence; figures	parameter	FDR threshold for a significant interaction (01_compute.py)
+0.1	evidence[1].method	parameter	FDR threshold of the authors' standard interaction call (BioGRID ORCS screen index SIGNIFICANCE_CRITERIA)
+0.6	summary; evidence[2]	parameter	qGI threshold for a strong suppressor of PIGO loss (01_compute.py STRONG)
+0.5	evidence[0].body	[9]	Billmann et al. 2026: positive interactions with suppression score > 0.5 are called genetic suppression (1,843 of 41,881; reproduced in numbers.json s17_n_suppression_gt0p5)
+100,000	evidence[2].body; evidence[2].method	parameter	number of random gene sets (01_compute.py; also numbers.json apop_pigo_random_n)

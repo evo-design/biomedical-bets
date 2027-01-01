@@ -1,0 +1,27 @@
+number	field	source	note
+3	summary	identifier	phase 3 trial of tifcemalimab (NCT06095583 record, "Phase 3")
+2	summary	identifier	phase 2 trial of LY3361237 in lupus (NCT05123586 record, "PHASE2")
+83	summary	[9]	"For most of the 83 enrolled patients" (Perlin et al. 2022, abstract)
+10	summary	[14]	"a genetically modified pig source animal that had 10 individual gene edits" (Griffith et al. 2022, abstract)
+69	summary	[13]	"a gene-edited porcine kidney with 69 genomic edits" (Kawai et al. 2025, abstract)
+69	followups[1].a	[13]	"69 genomic edits ... insertion of seven human transgenes" (Kawai et al. 2025, abstract)
+8	followups[1].a	[13]	"After a T-cell-mediated rejection episode on day 8" (Kawai et al. 2025, abstract)
+1	prior_art	[16]	Table 5, "CGC Genes with dN/dS > 1 as Revealed by Pairwise Comparisons of Cetacean Genomes", TNFRSF14 under orca:dolphin (Tollis et al. 2019)
+1	evidence[2].body	identifier	human chromosome 1
+250	figures[1].caption	parameter	bin width of the RNA coverage plot (04_rna.py BIN)
+7	evidence[2].method	parameter	blastn word size (02_locus.py)
+0.001	evidence[2].method	parameter	blastn E-value cutoff (02_locus.py)
+90	evidence[2].method	parameter	share of the protein an intact copy must cover (03_genome.py)
+30	evidence[2].method	parameter	distance within which two frameshifts summing to a multiple of 3 count as compensated (02_locus.py COMP)
+3	evidence[2].method	parameter	frameshifts compensate when their lengths sum to a multiple of 3
+20	evidence[3].method	parameter	minimum MAPQ for locus and whole-genome alignments (rna_align.sbatch, 04_rna.py)
+40	evidence[3].method	parameter	minimum aligned bases per read (04_rna.py)
+3	evidence[3].method	parameter	maximum mismatches and indels (NM) as a share of aligned bases (04_rna.py)
+3	evidence[3].data	identifier	age of the pig in SRA sample metadata (GSM9244278, 3 months)
+3	data[3]	identifier	age of the pig in SRA sample metadata (GSM9244278, 3 months)
+27	evidence[4].data	identifier	date the NCBI and Ensembl records were read (December 27, 2026)
+27	data[2]	identifier	date the NCBI and Ensembl records were read (December 27, 2026)
+8764	evidence[4].method	identifier	NCBI Gene id of TNFRSF14
+127281	evidence[4].method	identifier	NCBI Gene id of PRXL2B
+40674	evidence[4].method	identifier	NCBI taxonomy id of Mammalia
+91561	evidence[4].method	identifier	NCBI taxonomy id of Cetartiodactyla

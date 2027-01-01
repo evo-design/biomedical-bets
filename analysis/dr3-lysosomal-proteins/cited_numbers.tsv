@@ -1,0 +1,35 @@
+number	field	source	note
+77	summary; figures[0]; evidence[0]; data	identifier	DRB1 amino acid position 77 (mature numbering)
+1000	summary; figures[1]; evidence; data	identifier	name of the 1000 Genomes Project
+3.66	evidence[0].method; data	identifier	IPD-IMGT/HLA release 3.66.0
+01	summary; evidence	identifier	two-field HLA allele name DRB1*03:01
+04	summary	identifier	two-field HLA allele name DRB1*03:04
+8.1	summary	identifier	name of the 8.1 ancestral haplotype
+1	card; significance; summary; figures; evidence; followups; data	identifier	type 1 diabetes; Figure 1; Supplementary Data 1; also the 1 Mb cis window (parameter, 00_extract_regions.py)
+2	summary; evidence[3]	identifier	Figure 2; DR3 dosage range 0 to 2 copies (parameter)
+0	evidence[3].method	parameter	DR3 dosage range 0 to 2 copies
+95	figures[0].caption; evidence[0].body	parameter	confidence level of the published intervals
+99.0	summary; followups[1].a	[4]	Yue et al. 2026 abstract: plasma ADA2 activity 99.0% sensitive in distinguishing DADA2 cases from controls
+99.7	summary; followups[1].a	[4]	Yue et al. 2026 abstract: 99.7% specific in distinguishing DADA2 cases from controls
+28,477,797	evidence[1].method	parameter	extended MHC start, GRCh37 (00_extract_regions.py MHC)
+33,448,354	evidence[1].method	parameter	extended MHC end, GRCh37 (00_extract_regions.py MHC)
+1e-5	evidence[1].body	parameter	pre-set per-protein P threshold for the SomaScan replication test
+1e-3	evidence[1].body	parameter	SNP selection threshold for the z-profile correlation (04_somascan.py)
+1e-6	evidence[1].method	parameter	cis-association threshold (04_somascan.py CIS_P)
+0.5	summary; evidence[1].body; evidence[3].method	parameter	pre-set median z-profile correlation threshold; minimum minor allele frequency 0.5% (03_dr3_tags.py MAF)
+16057	evidence[2].data	identifier	Fenland SomaScan aptamer 16057-6 (IGF2R)
+6077	evidence[2].data	identifier	Fenland SomaScan aptamer 6077-63 (ADA2)
+5646	evidence[2].data	identifier	Fenland SomaScan aptamer 5646-20 (RNASE6)
+16913	evidence[2].data	identifier	Fenland SomaScan aptamer 16913-8 (RNASET2)
+8891	evidence[2].data	identifier	Fenland SomaScan aptamer 8891-7 (CPVL)
+3178	evidence[2].data	identifier	Fenland SomaScan aptamer 3178-5 (CTSC)
+4	evidence[0].data; data[0]	identifier	Supplementary Data 4 (also the count 4 of 5, from numbers.json)
+6	evidence[0].data; data[0]	identifier	Supplementary Data 6
+11	evidence[0].data; data[0]	identifier	Supplementary Data 11 (also the 11 aptamer files, from numbers.json)
+13	evidence[0].data; data[0]	identifier	Supplementary Data 13
+19	evidence[0].data; data[0]	identifier	Supplementary Data 19
+5	summary; evidence	parameter	count of SomaScan proteins (from numbers.json)
+0.05	terms.levels[1].outcomes	parameter	significance level
+3	summary; terms.levels[1].outcomes	parameter	at least three of the four proteins (also the 3 SomaScan cohorts, from numbers.json)
+10,708	summary; evidence[2].body	[12]	Pietzner et al. 2021, Results: proteins measured in plasma samples of 10,708 Fenland participants (the look-up returns rs2187668 results for 9,682, from numbers.json)
+0.1	terms.levels[1].outcomes	parameter	smallest rise (SD) that the proposed study aims to exclude

@@ -1,0 +1,289 @@
+{
+  "slug": "d16her2-heart",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug safety",
+  "topics": [
+    "Splicing",
+    "Cardio-oncology",
+    "HER2"
+  ],
+  "title": "Drugs aimed at d16HER2 may be no more tumor-selective than HER2 drugs, because healthy heart makes it too",
+  "short": "d16HER2 in the heart",
+  "card": "d16HER2, a HER2 variant called tumor-specific, makes up as large a share of HER2 RNA in healthy heart as in HER2-positive tumors, so drugs aimed at it may not spare the heart.",
+  "significance": "Drugs aimed at d16HER2, a form of HER2 that has been described as made only by tumors, may be no safer for the heart than existing HER2 drugs. Healthy heart makes the variant at the same share of its HER2 as HER2-positive tumors do. HER2 drives a common type of breast cancer and some other cancers. Drugs that block it also act on the heart, where HER2 helps muscle cells cope with stress, and some patients lose heart function. Antibodies and vaccines aimed at d16HER2 have been proposed as more selective treatments. If this bet is right, they would need the same heart monitoring and care in choosing patients as HER2 drugs. Their selectivity for tumor over heart would come only from how much HER2 a tumor makes.",
+  "summary": "We propose that drugs aimed at the d16HER2 splice variant of HER2, long described as tumor-specific, would be no more selective for tumors than existing HER2 drugs. Healthy heart makes the variant at the same share of *ERBB2* RNA as HER2-positive breast tumors, which leaves *ERBB2* amplification as the only source of a tumor-to-heart margin. HER2, the receptor encoded by *ERBB2*, protects heart muscle. Mice that lack it in cardiomyocytes develop dilated cardiomyopathy [1], and cardiac dysfunction was a recognized adverse effect in the trastuzumab trials [2]. A splice variant that lacks the 16 amino acids encoded by exon 16, d16HER2, transforms cells and drives metastatic mammary tumors in mice [3][4]. A 2009 study did not detect it in 18 normal tissues, called it tumor-specific, and predicted that drugs aimed at it would have few side effects [5]. Antibodies that recognize it selectively are still being proposed [6]. A supplementary figure of a 2016 study showed d16HER2 at 2% to 10% of *ERBB2* RNA across normal tissues [4], but heart has not been compared with tumors measured the same way.\n\nWe counted the reads that mark d16HER2 in 18,947 GTEx and 11,189 TCGA samples and in heart tissue from living patients and organ donors in the Sequence Read Archive. In breast tumors that were HER2-positive by immunohistochemistry or in situ hybridization, d16HER2 made up 3.2% of *ERBB2* RNA. Atrial appendage removed during heart surgery in two studies gave 3.3%, and non-failing left ventricle 4.1%, neither distinguishable from the tumors (Fig. 1B; Fig. 2C). Post-mortem GTEx heart gave higher shares, 5.2% in atrial appendage and 4.6% in left ventricle. The atrial excess tracked the way donors died: 4.6% in donors kept on a ventilator, compared with 7.9% after slow deaths (Fig. 2A). Failing or hypertrophic left ventricle, almost all from patients with cardiomyopathy, gave 4.7%.\n\nFor a drug that binds only d16HER2, the tumor's advantage over heart is the tumor's excess of *ERBB2* RNA multiplied by the ratio of the tumor's d16HER2 share to the heart's. This share ratio therefore gives the drug's margin over the heart relative to an ordinary HER2 drug, without comparing expression across cohorts. The ratio was 0.96 (95% CI 0.65 to 1.26) for living atrial appendage, 0.78 for non-failing left ventricle, and 0.61 for post-mortem atrial appendage, and it was below 1 for every heart source (Fig. 2D). With expression matched in one pipeline, HER2-positive tumors carried 20.8-fold more *ERBB2* RNA than post-mortem atrial appendage but 11.3-fold more d16HER2 (Fig. 1D, E). Junction-specific digital PCR and a targeted assay for the chymotryptic junction peptide, run on surgical heart and HER2-positive tumors side by side, would test most directly whether the variant's margin over the heart is any larger than that of HER2 itself.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure showing the ERBB2 exon 15 to 17 region and the d16HER2 junction, d16HER2 shares in post-mortem and living heart, aorta, cultured cells, and breast tumors, the heart-versus-tumor comparison under alternative analyses, per-sample d16HER2 RNA levels, tumor-to-heart fold excess for total HER2 and d16HER2, and the distribution of exon skipping across all exons in heart.",
+      "caption": "HER2-positive breast tumors make d16HER2 at no higher a share of *ERBB2* RNA than heart, so their excess of d16HER2 comes from their excess of *ERBB2*. (A) Exon 16 of *ERBB2* encodes 16 residues just outside the membrane; reads that join exon 15 to exon 17 mark d16HER2. (B) Median d16HER2 share with bootstrap 95% CI in post-mortem GTEx tissues (atrial appendage 442 samples, left ventricle 386, aorta 448, breast 393), heart from living patients or organ donors (atrial appendage removed at surgery from 21 patients, non-failing left ventricle from 33 donors and controls, failing or diseased left ventricle from 200 patients), cultured cells (CIs over samples, which can include several conditions from one donor), and TCGA breast tumors by clinical HER2 status (HER2-zero 56, HER2-low 389, HER2-positive 145). The band marks the CI of HER2-positive tumors. (C) Post-mortem GTEx atrial appendage against HER2-positive tumors with a 50-read threshold, other reference junctions, the GTEx consortium's alignment, the quartile with the shortest ischemic time, and donors who died on a ventilator. (D) d16HER2 RNA per sample (*ERBB2* TPM from the Toil recompute times the d16HER2 share), with medians and interquartile boxes (172, 161, 205, 55, 388, 144, and 224 samples). The dashed line is the GTEx atrial appendage median; samples with no d16HER2 reads sit at the bottom. AA, atrial appendage; LV, left ventricle; other amp., *ERBB2*-amplified tumors outside the breast. (E) Fold excess of HER2-positive tumors over GTEx atrial appendage for total *ERBB2* RNA and for d16HER2 under three normalizations, with bootstrap 95% CIs. (F) Cumulative distribution of pooled skip shares in GTEx atrial appendage for 136,890 internal exons of protein-coding genes and for the 13,911 whose skipping is annotated; the line marks *ERBB2* exon 16.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure showing the d16HER2 share in post-mortem GTEx atrial appendage, left ventricle, and aorta by donor death type and by ischemic time, the share in each post-mortem, surgical, and donor heart source against HER2-positive breast tumors, and the ratio of the d16HER2 margin to the total HER2 margin for each heart source.",
+      "caption": "Heart removed from living patients or organ donors makes d16HER2 at the share of HER2-positive tumors, and the higher post-mortem atrial value rises with slow death. (A) Median d16HER2 share with bootstrap 95% CI in GTEx atrial appendage, left ventricle, and aorta by Hardy death type: ventilator cases (Hardy 0), fast deaths (Hardy 1 or 2), and slow deaths (Hardy 3 or 4). The band marks the CI of HER2-positive breast tumors. (B) The same tissues by quartile of ischemic time within each tissue. (C) Each heart source against HER2-positive tumors. Open circles, post-mortem GTEx samples; filled circles, atrial appendage removed during heart surgery (two studies, listed separately), atria and non-failing left ventricle (including interventricular septum in one study) from organ donors and controls, and left ventricle from patients with dilated, ischemic, hypertrophic, or restrictive cardiomyopathy, or myocarditis. (D) Tumor-to-heart margin of a d16HER2-selective drug divided by that of a HER2 drug, estimated without comparing expression across cohorts as the median share in HER2-positive tumors divided by the median share in heart, with bootstrap 95% CIs. The solid line marks equal margins and the dashed line the 1.25 threshold in the terms of this bet (a heart share 0.8 times the tumor share).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Post-mortem (GTEx) heart and aorta make d16HER2 at a higher share of *ERBB2* RNA than HER2-positive breast tumors.",
+      "body": "We counted reads that join exon 15 directly to exon 17, which mark d16HER2, and reads that join exon 16 to either neighbor, in 18,947 GTEx v8 samples and 11,189 TCGA samples, queried through Snaptron [7] from the recount3 alignments [8][9]. Across 47 GTEx tissues, d16HER2 made up a median of 3.9% of *ERBB2* RNA, compared with 2.8% across 29 tumor types, and 21 normal tissues exceeded the highest tumor type. Heart and aorta were among the highest: 5.2% in atrial appendage (95% CI 4.8% to 5.7%; 442 samples), 4.6% in left ventricle (4.1% to 5.1%), and 5.2% in aorta. Among the 34 tissues with at least 100 informative samples, only ovary, cultured fibroblasts, and aorta ranked above atrial appendage.\n\nIn TCGA breast tumors grouped by clinical HER2 status [10], the share was 3.2% in HER2-positive tumors (2.9% to 3.5%; 145 tumors), 2.8% in HER2-low tumors, and 3.1% in HER2-zero tumors, close to the 2.8% of normal breast in GTEx. Atrial appendage exceeded HER2-positive tumors (Mann–Whitney P = 2.8 × 10⁻¹⁷), as did left ventricle (P = 9.9 × 10⁻⁸) and aorta (P = 4.9 × 10⁻¹⁶), and shares computed from reads summed over all samples gave the same order (5.8% in atrial appendage against 3.8% in HER2-positive tumors). The aorta value depends on how the donor died: 4.1% in ventilator cases, compared with 7.8% after fast deaths (Fig. 2A).",
+      "limitations": "Junction reads measure RNA, and nothing here shows the protein. Absolute shares depend on the assay, and quantitative PCR has put d16HER2 at about 9% of *ERBB2* mRNA in breast tumors [3], compared with 3.2% here, so heart and tumors can be compared only within one method. TCGA normal tissue next to tumors gave shares 0.91 times those of the matching GTEx tissue across 13 tumor types, a gap smaller than the excess of post-mortem heart over tumors.",
+      "data": "GTEx v8 and TCGA junction counts from recount3 via Snaptron; TCGA clinical HER2 fields; GENCODE v44 MANE Select",
+      "method": "The share is the number of exon 15 to 17 reads divided by the sum of those reads and the mean of the two exon 16 inclusion junctions. Samples with at least 20 informative reads and GTEx and TCGA groups with at least 20 such samples were used, medians carry bootstrap 95% CIs (2,000 resamples), and TCGA aliquots of the same tumor, and GTEx sequencing runs of the same sample, were summed. HER2-positive was IHC 3+ or a positive in situ hybridization result, HER2-low IHC 1+ (unless the recorded IHC status was positive) or 2+ with a negative in situ result, and HER2-zero IHC 0; 2+ tumors without a negative in situ result and negative tumors with no IHC score were left out of these groups."
+    },
+    {
+      "heading": "Heart removed from living patients or organ donors makes d16HER2 at the share of HER2-positive tumors, and the higher post-mortem atrial value tracks slow death.",
+      "body": "Atrial appendage removed during heart surgery, in two studies from the Sequence Read Archive, had a share of 3.3% (2.6% to 4.9%; 21 patients), or 3.1% and 3.3% in the two studies. This share was indistinguishable from HER2-positive tumors (P = 0.42) and lower than post-mortem GTEx atrial appendage (P = 0.003). Non-failing left ventricle (with interventricular septum in one study) from organ donors and controls in seven studies had 4.1% (2.8% to 4.8%; 33 people; P = 0.099 against the tumors), and atria from 8 donor hearts 5.2%. Shares from reads summed over samples were 3.8% in living atrial appendage and 4.7% in non-failing left ventricle, compared with 3.8% in HER2-positive tumors (Fig. 2C).\n\nLeft ventricle from failing, hypertrophic, or inflamed hearts (dilated, ischemic, hypertrophic, or restrictive cardiomyopathy, or myocarditis; 200 patients from nine studies, 128 of them from one study of dilated cardiomyopathy) had 4.7% (4.2% to 5.3%), the same as post-mortem GTEx left ventricle (P = 0.64). Within GTEx, atrial appendage had 4.6% in donors kept on a ventilator, 5.5% after fast deaths, and 7.9% after slow deaths. The share also rose with ischemic time (Spearman ρ = 0.20; 0.39 in aorta), whereas left ventricle stayed between 4.2% and 5.1% across death types and ischemic-time quartiles (Fig. 2A, B). Part of the post-mortem atrial and aortic values thus reflects changes around death, and living and donor heart is the better comparison for a drug.",
+      "limitations": "The living and donor groups are small, and the CIs of the two larger ones span 2.6% to 4.9%. In non-failing left ventricle only 33 of 94 donors and controls reached 20 informative reads, and at a 10-read threshold the median was 5.2% (44 people). Atrial appendage removed at surgery comes from patients with heart disease.",
+      "data": "Sequence Read Archive (recount3 srav3h) via Snaptron; GTEx v8 sample attributes (Hardy scale, ischemic time)",
+      "method": "Runs from the Sequence Read Archive were summed into biological samples, which were classed by their recorded diagnosis, tissue, and heart region, and the samples of one person in the same group were then summed so that each person counts once (both atrial appendages of 10 surgical patients, both atria and the left ventricle and septum of 8 donor hearts, and left ventricle before and after LVAD support of 16 patients). Sequence Read Archive groups were reported with at least 10 informative samples and single studies with at least 5. Ventilator cases are Hardy scale 0, fast deaths Hardy scale 1 or 2, and slow deaths Hardy scale 3 or 4 (a terminal phase longer than an hour, which GTEx calls intermediate or slow); ischemic-time quartiles are within each tissue. P values are two-sided Mann–Whitney tests."
+    },
+    {
+      "heading": "The heart share does not depend on the aligner, the reference junction, or the read threshold, and no other sequence in the genome can supply the reads.",
+      "body": "The GTEx consortium's own alignment gave 5.7% for atrial appendage, and its per-sample d16HER2 read counts correlated with those of recount3 at ρ = 0.95. The 30- and 50-nucleotide sequences that span the skip and inclusion junctions occur nowhere in the genome, so no processed pseudogene can supply these reads. Other junctions that start at the exon 15 donor or end at the exon 17 acceptor had 131 reads in atrial appendage, compared with 2,662 d16HER2 reads. Post-mortem atrial appendage and left ventricle stayed above HER2-positive tumors with either inclusion junction or the flanking constitutive junctions as the reference and at thresholds of 10, 20, or 50 reads (Fig. 1C), and living atrial appendage gave 3.3% at both 10 and 50 reads.",
+      "limitations": "These checks address measurement only and cannot separate splicing changes around death from real differences between donors and patients. Short reads cannot show which other *ERBB2* variants share a molecule with the exon 15 to 17 junction.",
+      "data": "GTEx portal v8 STAR junction table (17,382 samples); Snaptron gtexv2, tcgav2, and srav3h; UCSC hg38",
+      "method": "Shares were recomputed per sample from the GTEx portal table with the same rules and compared with recount3 by Spearman correlation. Uniqueness was tested by exact search of both strands of hg38 for every 30- and 50-nucleotide sequence spanning the skip and inclusion junctions."
+    },
+    {
+      "heading": "A d16HER2-selective drug would have no larger a tumor-to-heart margin than a HER2 drug, by a measure that needs no comparison of expression across cohorts.",
+      "body": "For a drug that binds only d16HER2, the tumor's advantage over heart is the tumor's excess of total *ERBB2* RNA multiplied by the ratio of the tumor's d16HER2 share to the heart's. That share ratio, HER2-positive tumors over heart, was 0.96 (95% CI 0.65 to 1.26) for living atrial appendage, 0.78 (0.64 to 1.15) for non-failing left ventricle, 0.61 (0.29 to 1.48) for donor atria, 0.68 for failing or diseased left ventricle, and 0.61 (0.55 to 0.70) for post-mortem GTEx atrial appendage, or 0.69 in ventilator cases (Fig. 2D). The point estimate was below 1 for every heart source.\n\nThe UCSC Toil project realigned TCGA and GTEx samples with one pipeline [11][12], so that *ERBB2* expression can also be compared between tumors and post-mortem heart. We multiplied each sample's *ERBB2* TPM by its d16HER2 share (18,350 samples). HER2-positive breast tumors carried 20.8-fold more *ERBB2* RNA than GTEx atrial appendage (95% CI 15.2 to 27.7) but 11.3-fold more d16HER2 (6.9 to 16.0), a ratio of 0.55 (0.39 to 0.67). Scaling by 11 housekeeping genes [13] gave 0.57, and scaling by junction reads per million gave 0.50. For GTEx left ventricle, the TPM ratio was 0.61. The ratio was below 1 in all 153 comparisons of 17 tumor groups with three post-mortem tissues under three normalizations (range 0.39 to 0.83), with a CI wholly below 1 in 133. The tumor excess thus comes from amplification, as a constant share predicts [3]. *ERBB2*-amplified tumors outside the breast had 9.6-fold more *ERBB2* RNA and 5.6-fold more d16HER2 than atrial appendage, whereas 85% of 6,300 tumors without amplification had no more d16HER2 than the 90th percentile of atrial appendage.",
+      "limitations": "The share ratio equals the margin ratio only if the junction share holds for whole transcripts and protein. The isoform-level estimate from the Toil pipeline agreed in direction (6.2% of *ERBB2* in atrial appendage against 4.6% in HER2-positive tumors). The expression-matched ratios use post-mortem heart and vary with normalization, and bulk RNA cannot give antigen density per cell, which matters for antibody–drug conjugates and cell therapies.",
+      "data": "Snaptron gtexv2, tcgav2, and srav3h; UCSC Xena Toil recompute (RSEM gene and transcript TPM, GENCODE v23); TCGA GISTIC2 thresholded copy number (Xena PANCAN hub)",
+      "method": "Share ratios are ratios of group medians, with 95% CIs from 2,000 bootstrap resamples drawn separately for tumors and heart. For the expression comparison, samples were matched between Snaptron and Toil by GTEx sample ID or TCGA barcode, ratios of group medians carry joint bootstrap CIs, amplification was a GISTIC2 call of 2 and tumors without amplification had calls of 0 or 1 (copy-number losses left out), and junction reads per million used each sample's total junction reads."
+    },
+    {
+      "heading": "The same junction counts find known tumor-specific variants absent from normal tissue, while exon 16 skipping behaves like ordinary regulated splicing.",
+      "body": "As positive controls, we counted two junctions known to arise in tumors. The *EGFR* exon 1 to 8 junction of EGFRvIII [14] had at least 2 reads in 31 of 155 glioblastomas and in none of 18,947 GTEx samples, and *MET* exon 14 skipping [15] reached a share of 20% or more in 12 TCGA tumors and in no GTEx sample.\n\nExon 16 skipping instead followed the pattern of regulated alternative splicing. It was the most skipped internal *ERBB2* exon in 112 of 113 groups of GTEx tissues, TCGA tumors and adjacent normal tissue, heart sources, and cell types, the exception being testis. Pooled across GTEx atrial appendage in the consortium's alignment, its share of 6.0% exceeded that of 96.8% of 136,890 internal exons of protein-coding genes and of 92.1% of in-frame exons 30 to 66 nucleotides long, but it was at the 68th percentile of the 13,911 exons whose skipping is annotated (Fig. 1F).",
+      "limitations": "The base rate uses reads pooled over samples, and which exons have annotated skipping depends on how closely each gene has been studied. The two tumor-specific controls are rare, so they test detection in only dozens of tumors.",
+      "data": "Snaptron gtexv2 and tcgav2; GTEx portal v8 STAR junction table (17,382 samples); GENCODE v44 annotation (MANE Select and all transcripts)",
+      "method": "Positive samples had at least 2 reads on the variant junction. For the base rate, each MANE Select internal exon with at least 200 pooled inclusion reads was given a pooled skip share by the formula used for exon 16; skipping counted as annotated when any GENCODE v44 transcript joins the two flanking exons directly."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Heart damage from HER2 drugs comes from blocking HER2 signaling in heart muscle, which a drug that binds only d16HER2 might largely spare.",
+      "body": "Mice that lack HER2 in cardiomyocytes develop dilated cardiomyopathy [1], so the heart risk of HER2 drugs reflects loss of the receptor's protective signaling. A drug that binds only d16HER2 would leave the great majority of heart HER2, which includes exon 16, untouched, and so might not impair that signaling even with an equal antigen ratio. The share arithmetic addresses antigen margin, which matters most for antibody–drug conjugates, vaccines, and cell therapies. It does not address whether blocking the variant harms the heart. These data therefore raise the possibility, but do not show, that such drugs would need the same heart monitoring as HER2 drugs."
+    },
+    {
+      "heading": "The comparison with living heart rests on few samples, and its intervals leave room for a modest gain in selectivity.",
+      "body": "Post-mortem GTEx heart, the largest source, is raised by changes around death, so the most direct comparison uses heart removed from living patients and organ donors. This comparison uses atrial appendage from 21 patients in two studies, all with heart disease, and non-failing left ventricle from 33 donors and controls, the only 33 of 94 that reached 20 informative reads. Their share ratios were 0.96 (95% CI 0.65 to 1.26) and 0.78 (0.64 to 1.15), so a d16HER2 drug with up to about a quarter more margin than a HER2 drug is not excluded. The best estimate is that such a drug is no more selective, but this is not a firm bound."
+    },
+    {
+      "heading": "All of this is junction RNA, and nothing shows that heart makes d16HER2 protein or displays the junction a drug would bind.",
+      "body": "Short reads count the exon 15 to 17 junction but cannot show which other *ERBB2* variants share a molecule with it, and the share ratio equals a drug's margin only if the junction share carries through to whole transcripts and protein. Absolute shares also depend on the assay. Quantitative PCR put d16HER2 at about 9% of *ERBB2* mRNA in breast tumors [3], compared with 3.2% here, and the living-heart samples come from several laboratories and protocols. If translation, protein stability, or display of the junction differ between heart and tumor, the protein margin could differ from the RNA margin in either direction."
+    },
+    {
+      "heading": "Which heart cells make the variant is unknown, and the cardiomyocytes that depend on HER2 may carry less of it than bulk tissue.",
+      "body": "Bulk heart mixes cardiomyocytes, fibroblasts, endothelial cells, and smooth-muscle cells. Cultured cardiac fibroblasts had a share of 4.7% and vascular smooth-muscle cells 4.0%, while cardiomyocytes made from stem cells ranged from 1.8% to 5.3% between studies, and correlations with cell-type markers in heart tissue were weak. If fibroblasts or vessels make much of the variant, cardiomyocytes may present less of it than the tissue share implies, which would lower the heart risk of a d16HER2 conjugate or cell therapy without changing the tissue-level arithmetic."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check the share in more living heart",
+        "plan": "Measure the d16HER2 junction share in further RNA-seq of heart from living patients and beating-heart donors, and of HER2-positive breast tumors, processed through one pipeline. Check public long-read RNA data from heart and breast tumors, where available, for whole transcripts that skip exon 16.",
+        "outcomes": "Heart shares of 0.8 times the tumor share or more in new cohorts would confirm the margin estimate. A clearly lower share in living heart would suggest the post-mortem excess drove the result, and long reads in which exon 16 skipping occurs on unusual transcripts would weaken the link from junction share to protein."
+      },
+      {
+        "title": "Measure RNA and peptide side by side",
+        "plan": "Measure d16HER2 and full-length HER2 in atrial appendage and non-failing left ventricle from living patients or beating-heart donors and in HER2-positive breast tumors, in the same runs, by junction-specific digital PCR and by targeted mass spectrometry of the chymotryptic junction peptide KFPDEEGACQPCPINCTHSPL against its full-length counterpart, with isotope-labeled standards. Use in situ hybridization with a junction probe to find the heart cells that make it.",
+        "outcomes": "A heart share at least 0.8 times the tumor share, with the junction peptide detected in heart by an assay that finds it in tumors, would show that a d16HER2 drug has no larger heart margin than a HER2 drug. A lower share with detectable peptide would give a modest margin, and no peptide in heart despite the RNA would point to selectivity at the protein level."
+      },
+      {
+        "title": "Test selective agents on heart cells",
+        "plan": "Test a d16HER2-selective antibody, and a drug conjugate or CAR T cell built on it, beside trastuzumab-based agents on human stem-cell-derived cardiomyocytes, slices of living human heart, and HER2-positive tumor cells. Measure binding, killing, and cardiomyocyte function under stress across a range of doses.",
+        "outcomes": "Binding and harm to heart cells similar to HER2 drugs at doses that kill tumor cells would call for the same heart monitoring in any trial. A wider window than HER2 drugs would point to protein-level selectivity missed by the RNA, and no binding to heart cells would leave d16HER2 a selective target after all."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does the heart make d16HER2 protein?",
+      "a": "Public proteomics cannot answer this yet. Trypsin and Lys-C cut the junction into a 45-residue peptide that spans the membrane helix, a poor target for standard proteomics, and none of the 6 junction peptides of searchable length (from trypsin, Lys-C, and chymotrypsin) has been observed in GPMDB [16], whereas 6 of 21 peptides from the full-length exon 16 region have. Chymotrypsin gives a 21-residue junction peptide, KFPDEEGACQPCPINCTHSPL, that would suit a targeted assay in heart and tumor tissue."
+    },
+    {
+      "q": "Which cells in the heart make d16HER2?",
+      "a": "Cultured cardiac fibroblasts had a share of 4.7% and vascular smooth-muscle cells 4.0%, while cardiomyocytes made from stem cells ranged from 1.8% to 5.3% between studies. Within GTEx atrial appendage, samples richer in cardiomyocyte or fibroblast transcripts had slightly higher shares, but the correlations were weak (ρ = 0.11 and 0.14), and left ventricle showed no clear trend. In situ hybridization with a junction probe would answer the question most directly. The answer matters because cardiomyocytes are the cells that depend on HER2 [1]."
+    },
+    {
+      "q": "Would a d16HER2 drug have any margin in HER2-low tumors?",
+      "a": "HER2-low breast cancers, which stain weakly for HER2 and lack amplification, now respond to a HER2-directed antibody–drug conjugate [17]. In TCGA, the median HER2-low tumor had 1.8-fold more d16HER2 RNA than post-mortem atrial appendage by TPM and 0.81-fold after housekeeping scaling, and by TPM 61% of HER2-low tumors fell at or below the 90th percentile of atrial appendage. The two normalizations disagree. Because post-mortem atrial tissue has a higher share than living heart, the margin over living heart is probably larger than these figures and close to that of a HER2 drug in the same tumors. In this group, as in HER2-positive tumors, a drug aimed at d16HER2 would gain nothing over a HER2 drug."
+    }
+  ],
+  "prior_art": "Castiglioni and colleagues found d16HER2 at about 9% of *ERBB2* mRNA in 46 breast carcinomas of every HER2 score and proposed that transformation depends on its absolute amount in HER2-overexpressing tumors [3]. Turpin and colleagues measured it at 2% to 10% of *ERBB2* RNA in a panel of normal tissues that included heart. They showed this in a supplementary figure, mentioned it in their Results and Discussion, and proposed a physiological role based on cardiac defects in mice that cannot make it [4]. Crosby and colleagues reported about 10% in breast cancers and in 14 normal breast samples, and their main Fig. 1B shows normal breast at a share at least as high as that of HER2 3+ tumors, with the tumors' excess in absolute amount [18]. Smith and colleagues quantified it in 57 normal lung and 448 lung cancer samples from TCGA [19]. Other studies did not detect it in normal tissues by end-point RT-PCR [5] or in normal epithelium next to tumors by in situ hybridization [20], and isoform analysis of GTEx has shown that *ERBB2* isoforms in general are not tumor-specific [21]. We add a comparison of the heart share with HER2-positive tumors in living, donor, and post-mortem tissue, the margin of a d16HER2-selective drug relative to a HER2 drug, and the consequence for drugs aimed at the d16HER2 junction.",
+  "data": [
+    {
+      "name": "GTEx v8 and TCGA junction counts (recount3, via Snaptron)",
+      "detail": "Exon-exon junction reads for *ERBB2* and four control genes in 18,947 GTEx samples (19,214 sequencing runs) and 11,189 TCGA samples (11,348 aliquots), with GTEx ischemic time, RNA integrity, and Hardy scale and TCGA clinical HER2 fields.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "Sequence Read Archive (recount3 srav3h, via Snaptron)",
+      "detail": "Junction reads from 2,458 runs in 1,036 samples (994 once the samples of one person in one heart group are summed): atrial appendage removed during heart surgery, atria and non-failing left ventricle from organ donors and controls, left ventricle from patients with cardiomyopathy, cultured cardiac fibroblasts, vascular smooth-muscle and endothelial cells, and stem-cell-derived cardiomyocytes.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "GTEx portal v8 junction table",
+      "detail": "Junction read counts from the GTEx consortium's own STAR alignment for 17,382 samples, used as an independent alignment and for the genome-wide exon-skip base rate.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    },
+    {
+      "name": "UCSC Xena Toil recompute and TCGA PANCAN hub",
+      "detail": "RSEM gene and transcript TPM for TCGA and GTEx samples processed with one pipeline (GENCODE v23), and GISTIC2 thresholded *ERBB2* copy number for TCGA tumors.",
+      "links": [
+        {
+          "label": "xenabrowser.net",
+          "url": "https://xenabrowser.net/datapages/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44, UCSC hg38, UniProt P04626, and GPMDB",
+      "detail": "MANE Select exon coordinates, the genome sequence for the uniqueness search, HER2 isoform sequences, and peptide observation counts.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        },
+        {
+          "label": "uniprot.org/uniprotkb/P04626",
+          "url": "https://www.uniprot.org/uniprotkb/P04626/entry"
+        },
+        {
+          "label": "thegpm.org",
+          "url": "https://www.thegpm.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Crone et al. 2002, Nature Medicine. “ErbB2 is essential in the prevention of dilated cardiomyopathy.”",
+      "url": "https://doi.org/10.1038/nm0502-459"
+    },
+    {
+      "n": 2,
+      "text": "Seidman et al. 2002, Journal of Clinical Oncology. “Cardiac dysfunction in the trastuzumab clinical trials experience.”",
+      "url": "https://doi.org/10.1200/JCO.2002.20.5.1215"
+    },
+    {
+      "n": 3,
+      "text": "Castiglioni et al. 2006, Endocrine-Related Cancer. “Role of exon-16-deleted HER2 in breast carcinomas.”",
+      "url": "https://doi.org/10.1677/erc.1.01047"
+    },
+    {
+      "n": 4,
+      "text": "Turpin et al. 2016, Oncogene. “The ErbB2ΔEx16 splice variant is a major oncogenic driver in breast cancer that promotes a pro-metastatic tumor microenvironment.”",
+      "url": "https://doi.org/10.1038/onc.2016.129"
+    },
+    {
+      "n": 5,
+      "text": "Mitra et al. 2009, Molecular Cancer Therapeutics. “An oncogenic isoform of HER2 associated with locally disseminated breast cancer and trastuzumab resistance.”",
+      "url": "https://doi.org/10.1158/1535-7163.MCT-09-0295"
+    },
+    {
+      "n": 6,
+      "text": "Choi et al. 2025, International Journal of Molecular Sciences. “Alternative splicing-mediated resistance to antibody-based therapies: mechanisms and emerging therapeutic strategies.”",
+      "url": "https://doi.org/10.3390/ijms262411918"
+    },
+    {
+      "n": 7,
+      "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 8,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 9,
+      "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 10,
+      "text": "Wolff et al. 2018, Journal of Clinical Oncology. “Human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists clinical practice guideline focused update.”",
+      "url": "https://doi.org/10.1200/JCO.2018.77.8738"
+    },
+    {
+      "n": 11,
+      "text": "Vivian et al. 2017, Nature Biotechnology. “Toil enables reproducible, open source, big biomedical data analyses.”",
+      "url": "https://doi.org/10.1038/nbt.3772"
+    },
+    {
+      "n": 12,
+      "text": "Goldman et al. 2020, Nature Biotechnology. “Visualizing and interpreting cancer genomics data via the Xena platform.”",
+      "url": "https://doi.org/10.1038/s41587-020-0546-8"
+    },
+    {
+      "n": 13,
+      "text": "Eisenberg and Levanon 2013, Trends in Genetics. “Human housekeeping genes, revisited.”",
+      "url": "https://doi.org/10.1016/j.tig.2013.05.010"
+    },
+    {
+      "n": 14,
+      "text": "Brennan et al. 2013, Cell. “The somatic genomic landscape of glioblastoma.”",
+      "url": "https://doi.org/10.1016/j.cell.2013.09.034"
+    },
+    {
+      "n": 15,
+      "text": "Frampton et al. 2015, Cancer Discovery. “Activation of MET via diverse exon 14 splicing alterations occurs in multiple tumor types and confers clinical sensitivity to MET inhibitors.”",
+      "url": "https://doi.org/10.1158/2159-8290.CD-15-0285"
+    },
+    {
+      "n": 16,
+      "text": "Craig et al. 2004, Journal of Proteome Research. “Open source system for analyzing, validating, and storing protein identification data.”",
+      "url": "https://doi.org/10.1021/pr049882h"
+    },
+    {
+      "n": 17,
+      "text": "Modi et al. 2022, New England Journal of Medicine. “Trastuzumab deruxtecan in previously treated HER2-low advanced breast cancer.”",
+      "url": "https://doi.org/10.1056/NEJMoa2203690"
+    },
+    {
+      "n": 18,
+      "text": "Crosby et al. 2020, Clinical Cancer Research. “Stimulation of oncogene-specific tumor-infiltrating T cells through combined vaccine and αPD-1 enable sustained antitumor responses against established HER2 breast cancer.”",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-20-0389"
+    },
+    {
+      "n": 19,
+      "text": "Smith et al. 2020, Proceedings of the National Academy of Sciences of the USA. “An ErbB2 splice variant lacking exon 16 drives lung carcinoma.”",
+      "url": "https://doi.org/10.1073/pnas.2007474117"
+    },
+    {
+      "n": 20,
+      "text": "Volpi et al. 2019, Scientific Reports. “The landscape of d16HER2 splice variant expression across HER2-positive cancers.”",
+      "url": "https://doi.org/10.1038/s41598-019-40310-5"
+    },
+    {
+      "n": 21,
+      "text": "Bogetofte Barnkob et al. 2022, Immunotherapy Advances. “Target isoforms are an overlooked challenge and opportunity in chimeric antigen receptor cell therapy.”",
+      "url": "https://doi.org/10.1093/immadv/ltac009"
+    }
+  ],
+  "sketch": "sketches/d16her2-heart.svg"
+}

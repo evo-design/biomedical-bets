@@ -1,0 +1,251 @@
+{
+ "slug": "burden-linkage-artefacts",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Research data",
+ "modality": "Data quality",
+ "topics": [
+  "Rare-variant burden tests",
+  "Linkage disequilibrium",
+  "HLA"
+ ],
+ "title": "FinnGen loss-of-function signals for *PLEKHH2*, *C2*, and *VARS1* may be artifacts of linked *ABCG8* and HLA alleles",
+ "short": "Borrowed burden signals",
+ "card": "FinnGen ties *PLEKHH2*, *C2*, and *VARS1* loss to gallstones, type 1 diabetes, and lichen sclerosus. Each rests on one rare variant that may reflect stronger nearby *ABCG8* or HLA alleles.",
+ "significance": "Three gene-level results from FinnGen, a large genetic study of Finns, may say nothing about the genes they name. Each links people who carry a broken copy of a gene with a disease: *PLEKHH2* with fewer gallstones, *C2* with less type 1 diabetes, and *VARS1* with more lichen sclerosus. In each case the broken copies are a single rare variant inherited together with a more strongly associated allele nearby, in the cholesterol transporter gene *ABCG8* or the immune system's HLA genes. That neighboring allele appears to account for the signal. Such results are used to choose and judge drug targets, and C2 is the target of an antibody in clinical development. Until the linked alleles are ruled out, these three results should not count as evidence about the genes.",
+ "summary": "We propose that three gene-level associations reported by FinnGen may be linkage artifacts. They link loss-of-function variants in *PLEKHH2* to fewer gallstones, in *C2* to less type 1 diabetes, and in *VARS1* to more lichen sclerosus, and each may reflect stronger nearby alleles in *ABCG8* or the HLA class II region rather than loss of the named gene. FinnGen, a genetic study of Finnish biobank participants [1], publishes gene burden tests that pool predicted loss-of-function variants in each gene and test them against 2,466 disease endpoints. Such results are used as evidence of what a gene does and of what blocking it might do. In release 12, carriers had fewer gallstones with *PLEKHH2* loss (odds ratio 0.688, P = 3.3 × 10⁻¹³), less type 1 diabetes with *C2* loss (0.167, P = 2.8 × 10⁻¹⁴), and more lichen sclerosus with *VARS1* loss (3.45, P = 2.1 × 10⁻⁸). Each of these burden tests holds a single variant, carried by 1.1% of Finns for *PLEKHH2* and *C2* and by 0.27% for *VARS1*. A rare allele is inherited together with its neighbors on a stretch of chromosome, so it can pick up the association of a stronger allele nearby. This problem is well known [2][3][4]. In UK Biobank, 37% of the top variants behind significant burden results failed filters for such tagging [2].\n\nWe tested each variant against its neighbors with FinnGen's public single-variant results and its reference panel of linkage between variants (Fig. 1). The *PLEKHH2* variant is linked to a rare *ABCG8* variant, rs55726838 (r² 0.73), that is more strongly associated with gallstones (association z score −9.64 against −7.28). Conditioning on rs55726838, which removes its contribution statistically, left the *PLEKHH2* variant with a z of 1.80, whereas the reverse left rs55726838 at −6.57. FinnGen's fine-mapping, used in the primary test, places the top variants of 9 of the region's 10 credible sets in *ABCG5* or *ABCG8* and the tenth 5.9 kb from *ABCG5* (Fig. 2A).\n\nThe *C2* variant is the 28-bp deletion that causes type I C2 deficiency. In 1992 and 1993 the deletion was traced to the HLA-B18, DR2 haplotype carrying DQB1*06:02 [5][6], the class II type (DR15-DQ6) that protects strongly against type 1 diabetes [7]. Conditioning on rs3135388, a variant used to tag DR15 [8], reduced the deletion's z from −7.50 to −1.44. The deletion also shares DR15's other signature, a higher risk of multiple sclerosis (odds ratio 1.79, against 2.28 for the tag) (Fig. 2C). The *VARS1* variant lies on the haplotype of the main lichen sclerosus signal in the MHC (the region holding the HLA genes). A meta-analysis that included FinnGen traced that signal to HLA-DRB1*12:01 [9]. Conditioning on the FinnGen lead, rs145057460 (panel r² 0.11, D′ 0.95), took the *VARS1* variant's z from 5.61 to between −0.04 and 1.90. The higher value uses r² capped at 0.050, the most that FinnGen's allele frequencies allow. Conversely, a causal *VARS1* variant could explain a z of only 1.26 to 1.89 at the lead, whose observed z is 16.78. Only the *PLEKHH2* fine-mapping test is a primary test. The *C2* and *VARS1* cases rest on conditioning analyses, which are exploratory. All the analyses are approximate because they use summary statistics and an external reference panel.\n\nThe gene-level signals do not reappear outside Finland. In UK Biobank exomes, where the burden tests pool 95 and 80 variants, loss of *PLEKHH2* showed no association with gallstones (P = 0.22, in the opposite direction) and loss of *VARS1* none with atrophic skin disorders, which include lichen sclerosus (P = 0.67) [10] (Fig. 2B). Loss of *C2* was associated with less type 1 diabetes there as well (P = 0.012), but the haplotype that carries the deletion is found in over 90% of people with C2 deficiency [5], so that result may reflect the same haplotype. Others have proposed *PLEKHH2* as a gallstone gene [11] and *VARS1* as a lichen sclerosus gene [12] from common-variant data at these loci. An antibody that lowers circulating C2 by up to 99% is in clinical development [13]. These rows could therefore be taken as support for target choices. If they are linkage artifacts, they carry no information about the genes. The same check may be needed elsewhere, since 3,088 of the 3,665 genes with loss-of-function burden results in this FinnGen release have a single variant in the test. The most direct test of each case would be a joint analysis of FinnGen's individual-level data with the linked alleles, or a burden test of other loss-of-function alleles in these genes.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Six-panel figure: a schematic of a rare loss-of-function allele inherited with a stronger allele at a neighboring locus; association plots around the PLEKHH2, C2, and VARS1 variants colored by linkage with each, in which the strongest signals belong to ABCG8 and HLA class II variants; and paired arrows showing that conditioning on the linked variant removes the PLEKHH2, C2, and VARS1 signals but not the reverse, while the DHPS variant and a real ABCG8 stop variant keep their signals.",
+   "caption": "Each FinnGen loss-of-function signal is accounted for by a stronger linked allele. (A) A rare loss-of-function allele (cross) inherited on the same haplotype as an allele with an effect at a neighboring locus (dot) picks up that allele's association in a burden test. (B to D) FinnGen release 12 single-variant association (|z|) with gallstones around the *PLEKHH2* variant (B), with type 1 diabetes around the *C2* 28-bp deletion (C), and with lichen sclerosus around the *VARS1* variant (D), colored by r² with the rare variant (SISu v4.2 reference panel); crosses, the rare variants; triangles, the linked variant in the first row for each gene in (E) and (F). (E) |z| of each rare variant alone (filled) and after approximate conditioning on the linked variant named after the vertical bar (open circles); for *VARS1*, whose panel r² exceeds the most that FinnGen's allele frequencies allow, the open diamond gives the conditional |z| with r² capped at that maximum (0.050). (F) The reverse: |z| of the linked variant alone and after conditioning on the rare variant. Magenta, the three variants of this bet; gray, the *DHPS* variant and *ABCG8* p.Trp361Ter, a stop-gain variant in the gallstone gene itself, each conditioned on the linked variant that best explains it. Dashed lines, |z| = 1.96. All conditioning comparisons are exploratory; the primary test is the fine-mapping in Fig. 2A.",
+   "after": 3
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Three-panel figure: fine-mapping posterior probabilities along the PLEKHH2 and ABCG5/ABCG8 region, with the credible sets clustered at ABCG5/ABCG8 and the PLEKHH2 variant near zero; gene burden z in FinnGen and UK Biobank for four genes, large in FinnGen and near zero in UK Biobank except for C2; and odds ratios of the C2 deletion and the DR15 tag for type 1 diabetes and multiple sclerosis, lower for the first and higher for the second.",
+   "caption": "Fine-mapping, a second biobank, and the shape of the C2 associations agree with linkage. (A) SuSiE posterior inclusion probability for gallstones in FinnGen release 12 along the *PLEKHH2* and *ABCG5*/*ABCG8* region; blue, members of the 10 credible sets of the fine-mapped region, with the top variant of each circled; cross, the *PLEKHH2* variant (4.4 × 10⁻¹¹, in no credible set). (B) Gene burden z for loss-of-function variants in FinnGen (one variant per gene; *DHPS* in dark gray) and in UK Biobank exomes (Genebass pLoF burden: 95, 41, 80, and 29 variants), for gallstones, type 1 diabetes, atrophic skin disorders including lichen sclerosus, and disorders of lipoprotein metabolism; dashed lines, z = ±1.96. (C) FinnGen odds ratios with 95% CIs for the *C2* deletion and for the minor allele of rs3135388, a tag of DR15, for type 1 diabetes and multiple sclerosis. The test in (A) is the primary test; the comparison in (C) is exploratory.",
+   "after": 4
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Each of the three FinnGen gene-level results is a test of a single rare variant.",
+   "body": "FinnGen's release 12 gene burden results pool each gene's rare predicted loss-of-function variants. For *PLEKHH2* with gallstones (49,834 cases), the test holds one variant, 2:43679639:G:A, at a frequency of 0.56%, with an odds ratio of 0.688 (P = 3.3 × 10⁻¹³). For *C2* with type 1 diabetes (4,721 cases) it holds the 28-bp deletion at 6:31934288, at 0.57%, with an odds ratio of 0.167 (P = 2.8 × 10⁻¹⁴). For *VARS1* with lichen sclerosus (3,788 cases) it holds 6:31779781:G:A, at 0.14%, with an odds ratio of 3.45 (P = 2.1 × 10⁻⁸). A fourth row, *DHPS* with familial hypercholesterolemia (odds ratio 16.6, P = 1.1 × 10⁻³⁸), is also a single variant. Most tests in this release hold a single variant (3,088 of the 3,665 genes with loss-of-function burden results). Each of the three variants lies within about 1 Mb of a locus with far stronger associations with the same disease, *ABCG5* and *ABCG8* for gallstones and the HLA class II genes for type 1 diabetes and lichen sclerosus (Fig. 1B to D).",
+   "limitations": "A single-variant test can still be correct, but it cannot distinguish the variant from others inherited with it. The *C2* deletion is a proven loss-of-function allele [5], so the question is whether loss of *C2* or its haplotype explains the association.",
+   "data": "FinnGen release 12 gene-level loss-of-function burden results and mask definitions; release 12 endpoint manifest",
+   "method": "Rows were read from the public burden file for the four genes (FinnGen still names *VARS1* by its old symbol, *VARS*); odds ratios are exp(beta) and P values come from FinnGen's reported −log₁₀ P. Mask composition comes from FinnGen's list of variants per gene."
+  },
+  {
+   "heading": "The *PLEKHH2* variant's gallstone signal comes from the *ABCG8* locus.",
+   "body": "The *PLEKHH2* variant (z −7.28 for gallstones) is linked to rs55726838, a rare *ABCG8* variant (r² 0.73, D′ 0.97) with a stronger association (z −9.64). Treating rs55726838 as the cause reproduces the *PLEKHH2* signal (expected z −8.22). Conditioning on it leaves the *PLEKHH2* variant at 1.80 (P = 0.072), whereas conditioning rs55726838 on the *PLEKHH2* variant leaves rs55726838 at −6.57 (Fig. 1E, F). FinnGen's SuSiE fine-mapping [14] of the region (chromosome 2, 36.6 to 45.8 Mb) gives the *PLEKHH2* variant a posterior inclusion probability of 4.4 × 10⁻¹¹ and places it in no credible set. The top variants of 9 of the region's 10 credible sets lie in *ABCG5* or *ABCG8*, and the tenth lies 5.9 kb from *ABCG5*, in the neighboring gene *DYNC2LI1* (Fig. 2A). rs55726838 is in no credible set either (posterior inclusion probability 3.4 × 10⁻¹⁰), so the fine-mapping points to the *ABCG5*/*ABCG8* locus rather than to that variant. This is the primary test. Its positive control, the known gallstone variant *ABCG8* p.Asp19His, was recovered with a posterior probability of 0.78. As a check that conditioning does not erase every rare variant near *ABCG8*, the stop-gain *ABCG8* p.Trp361Ter (posterior probability 0.99) kept a z of −4.01 after conditioning on the linked variant that best explains it.",
+   "limitations": "Conditioning the *PLEKHH2* variant on the strongest linked common *ABCG8* variant left it at −2.14 (−2.77 with r² capped at the most that FinnGen's allele frequencies allow), so most of the explanation comes from the rare *ABCG8* variant rather than the common signal. The conditioning is exploratory, and summary-statistic conditioning with an external panel is approximate. The fine-mapping result depends on the rule. A stricter version that also required r² of at least 0.1 with the lead of a credible set scores it inconclusive, because the *PLEKHH2* variant has r² below 0.03 with the top variant of every credible set, rare or common. The fine-mapped region used all 10 of SuSiE's effects, so further signals may be missing.",
+   "data": "FinnGen release 12 gallstone (K11_CHOLELITH) summary statistics and SuSiE fine-mapping; FinnGen LD server, SISu v4.2 panel",
+   "method": "z(L | X) = (z_L − r z_X) / √(1 − r²), with r² from the LD server (variants with r² of at least 0.01 within 1 Mb) and the sign of r inferred from allele frequencies, since for a rare variant and a more common one only one sign can reach the observed r². The fine-mapping test called an artifact when the *PLEKHH2* variant was in no credible set, or had a posterior probability below 0.2, while the top credible-set variant lay within 250 kb of *ABCG5* or *ABCG8*."
+  },
+  {
+   "heading": "The *C2* deletion's protection from type 1 diabetes follows the DR15 haplotype that carries it.",
+   "body": "The 28-bp *C2* deletion causes type I C2 deficiency, and the haplotype that carries it, HLA-A25, B18, DR2, is found in over 90% of people with the deficiency [5]. In a later study, 21 of 24 deficient haplotypes were HLA-B18, DR2, and the haplotype homozygotes described were also homozygous for DQB1*06:02 [6], the DR15-DQ6 type that protects against type 1 diabetes [7]. FinnGen does not fine-map the MHC (no fine-mapped rows for type 1 diabetes or lichen sclerosus in chromosome 6 from 28 to 34 Mb), so we used conditioning. The minor allele of rs3135388, a tag of DR15 [8], had an odds ratio of 0.246 for type 1 diabetes and was linked to the deletion with D′ 0.80. Conditioning on it reduced the deletion's z from −7.50 to −1.44. Conditioning on rs142820929, a rare *BTNL2* variant of the same haplotype (r² 0.81), reduced it to −0.68, while rs142820929 kept a z of −2.82 when conditioned on the deletion. The deletion's other associations match DR15: in FinnGen it raises the risk of multiple sclerosis (odds ratio 1.79, P = 5.1 × 10⁻⁵ in the burden test), as the DR15 tag does there (2.28), in line with DR15's known effect on multiple sclerosis [8] (Fig. 2C).",
+   "limitations": "Conditioning on the single most strongly associated linked variant, a common class II variant with r² 0.012, left the deletion at −2.93, so no single common variant captures the whole haplotype. C2 deficiency has real immune effects [6], and these data cannot exclude a small effect of *C2* loss on type 1 diabetes. This analysis is exploratory.",
+   "data": "FinnGen release 12 type 1 diabetes (T1D) and multiple sclerosis (G6_MS) summary statistics and gene burden results; FinnGen LD server, SISu v4.2 panel",
+   "method": "Conditioning as in the previous item, for every linked variant with r² of at least 0.01 within 1 Mb of the deletion. The DR15 tag was chosen from the published haplotype; the rare same-haplotype variant is the one that best explains the deletion. Odds ratios for rs3135388 refer to its minor allele (A, frequency 14%)."
+  },
+  {
+   "heading": "The *VARS1* variant's lichen sclerosus signal largely reflects the HLA class II signal through linkage.",
+   "body": "The *VARS1* variant (z 5.61) is linked to the lead lichen sclerosus variant in FinnGen, rs145057460 near *HLA-DQA1* (z 16.78, r² 0.11, D′ 0.95). The panel r² values with the lead and with rs112457525 (0.11 and 0.12) are larger than FinnGen's allele frequencies allow for these pairs (at most 0.050), so each result is given with the panel r² and, in parentheses, with r² capped at that maximum. If the class II variant were the only cause, the *VARS1* variant would be expected at z 5.65 (3.76), compared with 5.61 observed. If the *VARS1* variant were the cause, the lead would be expected at 1.89 (1.26), far below 16.78. Conditioning on the lead took the *VARS1* variant to −0.04 (1.90). Conditioning on rs112457525 took it to −0.27 (1.89). That variant is the MHC lead of a lichen sclerosus meta-analysis of UK Biobank, FinnGen, and the Trøndelag Health Study that tied the signal to HLA-DRB1*12:01 (odds ratio 2.54 in women, P = 8.3 × 10⁻⁶³) [9]. That study does not mention *VARS1*. The *VARS1* row's other FinnGen associations are with psoriasis (odds ratio 1.96) and other HLA-associated skin disease, as expected of an MHC haplotype.",
+   "limitations": "The class II lead and the *VARS1* variant differ about twentyfold in frequency, so their r² is low even though D′ is near 1, and the conditioning depends on the sign of linkage inferred from allele frequencies. This analysis is exploratory.",
+   "data": "FinnGen release 12 lichen sclerosus (L12_LICHENSCLERATROPH) summary statistics and gene burden results; FinnGen LD server, SISu v4.2 panel",
+   "method": "Conditioning and expected z as in the second item. The expected z of one variant under the hypothesis that the other is the only cause is r times the other's z."
+  },
+  {
+   "heading": "In UK Biobank exomes, loss of *PLEKHH2* or *VARS1* shows no effect on the same diseases.",
+   "body": "Genebass reports gene burden tests of predicted loss-of-function variants in UK Biobank exomes [10], where the tests pool many variants rather than one. *PLEKHH2* loss (95 variants) showed no association with gallstones (P = 0.22, beta +0.0087, opposite in direction to FinnGen), and *VARS1* loss (80 variants) none with atrophic skin disorders, the first-occurrence category that includes lichen sclerosus (P = 0.67). *C2* loss (41 variants) was associated with less insulin-dependent diabetes (P = 0.012), in the same direction as in FinnGen. *DHPS* loss (29 variants) showed no association with disorders of lipoprotein metabolism (P = 0.84) (Fig. 2B).",
+   "limitations": "The UK Biobank categories are broader than the FinnGen endpoints (atrophic skin disorders rather than lichen sclerosus), which would dilute a real effect. The *C2* result is not independent evidence, because the deletion behind the FinnGen row is the usual cause of C2 deficiency [5] and may dominate the UK Biobank test as well. For *PLEKHH2*, a Genebass test that allows variant effects in either direction (SKAT-O) gave P = 0.046.",
+   "data": "Genebass (UK Biobank exomes), pLoF burden results for first-occurrence fields 131674 (K80), 130706 (E10), 131822 (L90), and 130814 (E78)",
+   "method": "Burden P and beta were parsed from the Genebass API (pLoF results across phenotypes for each gene); signed z was recovered from P and the sign of beta."
+  }
+ ],
+
+ "against": [
+  {
+   "heading": "The *C2* and *VARS1* cases rest on approximate, exploratory conditioning that rare variants make fragile.",
+   "body": "Conditioning on summary statistics with an external reference panel is approximate, and linkage between a rare variant and its neighbors is hard to estimate well from a panel. For *VARS1*, r² with the lead is only 0.11, and the result depends on the sign of linkage inferred from allele frequencies. That r² is also larger than FinnGen's allele frequencies allow (at most 0.050). At that cap, conditioning leaves the *VARS1* variant at z 1.90 rather than −0.04, so the lead explains most, but perhaps not all, of its signal. If the panel misjudges the linkage, the conditioned z scores could be wrong in either direction. Only the *PLEKHH2* fine-mapping test is a primary test, so two of the three cases still need a joint analysis of individual-level data."
+  },
+  {
+   "heading": "A smaller real effect of *C2* loss on type 1 diabetes remains possible, and UK Biobank points the same way.",
+   "body": "No single common variant captures the deletion's haplotype; conditioning on the strongest one left the deletion at −2.93. C2 deficiency has real immune effects [6]. In UK Biobank, a burden test pooling 41 *C2* variants was also associated with less insulin-dependent diabetes (P = 0.012). If that result came partly from loss-of-function alleles not carried on DR15, it would be independent support for the gene. Whether the deletion dominates the UK Biobank test is not known, so the *C2* case is the least settled of the three."
+  },
+  {
+   "heading": "For *PLEKHH2*, the case depends on which of two linked rare variants is causal, and these data resolve this only partly.",
+   "body": "The *PLEKHH2* variant and rs55726838 are linked at r² 0.73 and differ modestly in strength (z −7.28 against −9.64). Conditioning on the common *ABCG8* signal left the *PLEKHH2* variant at −2.14, and a stricter fine-mapping rule scores it inconclusive. An untyped variant on the haplotype could mislead both analyses [15]. Still, the two conditionings are asymmetric (1.80 against −6.57), and the fine-mapping places neither variant in a credible set but all 10 credible sets in or next to *ABCG5* and *ABCG8*. Both results favor *ABCG8*, so the uncertainty weakens confidence rather than reversing the result."
+  },
+  {
+   "heading": "The UK Biobank nulls say little against the genes, because the outcomes are broader and the tests pool different variants.",
+   "body": "In UK Biobank, *VARS1* was tested against atrophic skin disorders rather than lichen sclerosus, which would dilute a real effect, and both burden tests pool many predicted loss-of-function variants of uncertain effect. P values of 0.22 and 0.67 do not exclude modest effects. The case for artifacts therefore rests on the FinnGen linkage analyses, not on failed replication. Even if the case holds, it shows only that these rows carry no information about the genes, not that the genes play no part in these diseases [11][12]."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Test other loss-of-function alleles",
+    "plan": "In exome-sequenced cohorts outside Finland, such as UK Biobank and All of Us, test loss-of-function alleles of *PLEKHH2*, *C2*, and *VARS1* other than the FinnGen variants against gallstones, type 1 diabetes, and lichen sclerosus or the nearest available endpoint, and repeat the *C2* test with adjustment for imputed DR15 alleles.",
+    "outcomes": "The linkage explanation would be supported if other loss-of-function alleles show no association and the *C2* association disappears with DR15 adjustment. Other alleles reproducing an association with P below 0.001 would point to a real effect of the gene. With too few carriers or broad endpoints, the joint analysis in FinnGen would have to decide."
+   },
+   {
+    "title": "Fit joint models in FinnGen",
+    "plan": "In FinnGen's individual-level data, fit each loss-of-function variant jointly with its linked alleles (rs55726838 and the *ABCG5* and *ABCG8* credible-set variants for *PLEKHH2*; imputed *HLA-DRB1* and *HLA-DQB1* alleles for *C2* and *VARS1*), and compare carriers of the loss-of-function variant with and without the linked allele.",
+    "outcomes": "If each variant falls below |z| = 2 once its linked alleles are included, and carriers without the linked allele show no change in risk, that would show that the rows carry no information about the genes. A variant that keeps an association with P below 0.001 after adjustment would point to a real gene effect, and mixed results would separate the three cases."
+   },
+   {
+    "title": "Add a linkage check to burden results",
+    "plan": "For every FinnGen gene-level result that rests on a single variant, condition the variant on the strongest nearby single-variant association using public summary statistics, and flag rows that fall below significance. Confirm a random sample of flagged and unflagged rows with joint models in individual-level data, and work with FinnGen to publish the flag beside its burden results.",
+    "outcomes": "If joint models confirm many flagged rows, a linkage check would be needed before burden results inform target choice. Few flags, or flags that individual-level data do not confirm, would confine the problem to these three rows. Rows that stay significant would gain weight as evidence about their genes."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "What about the strongest FinnGen row, *DHPS* with familial hypercholesterolemia?",
+   "a": "It is unresolved and left out of this bet. The *DHPS* variant (odds ratio 16.6) shares its signal exactly with a variant in *HOOK2*, about 100 kb away, with the same frequency and the same z (13.01). The signal therefore marks a rare haplotype rather than *DHPS* itself. No other typed variant within 1 Mb explains it (the best leaves z 6.00). *LDLR*, the main familial hypercholesterolemia gene, lies 1.6 Mb away, beyond the reach of the linkage queries used here. We therefore did not test whether an *LDLR* deletion with a similar association (z 14.0) accounts for it. An untyped variant on the haplotype may be responsible, a situation that is known to mislead fine-mapping [15]."
+  },
+  {
+   "q": "What would this change for C2 as a drug target?",
+   "a": "Read at face value, the FinnGen row says that people who lack one copy of C2 have a sixth of the usual risk of type 1 diabetes, which would be human-genetic support for lowering C2. If the row reflects the DR15 haplotype, it says nothing either way. That matters because an antibody that lowers circulating C2 by up to 99% has completed a phase 1 trial [13], and inherited C2 deficiency has been seen with lupus-like disease and severe infections [6]."
+  },
+  {
+   "q": "How many other gene-level rows could be affected?",
+   "a": "Most of FinnGen's gene burden tests hold one variant (3,088 of the 3,665 genes with results), so each is a single-variant result with a gene's name on it. In a cross-biobank study of LDL cholesterol, only 4.3% of significant rare single variants and 6.9% of aggregate tests remained independent after conditioning on nearby variants [3]. A screen that conditions every significant single-variant burden row on its linked variants, with the public LD server used here, would flag the rows that need individual-level checks."
+  }
+ ],
+ "prior_art": "Rare-variant burden associations are known to pick up signal from linked variants. In UK Biobank, 414 of 1,130 top burden variants failed filters for tagging other causal variants, and about half of significant burden results were dominated by one variant [2]. Conditional analyses across biobanks [3] and studies of confounding in rare-variant tests [4] reach similar conclusions. For *C2*, the link between the 28-bp deletion and the HLA-B18, DR2 haplotype carrying DQB1*06:02 was published in 1992 and 1993 [5][6], and DR15-DQ6 protection from type 1 diabetes is well known [7]. The *C2* explanation can therefore be derived from those papers, although none states it for this result. None of these sources discusses the FinnGen rows for *PLEKHH2*, *C2*, *VARS1*, or *DHPS*, and other studies have treated *PLEKHH2* and *VARS1* as candidate genes for gallstones and lichen sclerosus [11][12]. We add gene-by-gene evidence that these three rows are explained by linked *ABCG8* and HLA class II alleles.",
+ "data": [
+  {
+   "name": "FinnGen release 12 gene burden results",
+   "detail": "Gene-level loss-of-function burden results (9,027,551 gene-endpoint rows over 2,466 endpoints) and the variants in each gene's test.",
+   "links": [
+    {
+     "label": "finngen.fi/en/access_results",
+     "url": "https://www.finngen.fi/en/access_results"
+    }
+   ]
+  },
+  {
+   "name": "FinnGen release 12 summary statistics and fine-mapping",
+   "detail": "Single-variant results within 1 Mb of each variant for gallstones, type 1 diabetes, lichen sclerosus, familial hypercholesterolemia, and multiple sclerosis (MHC only), and SuSiE fine-mapping for gallstones and familial hypercholesterolemia, read from the public bucket by remote tabix.",
+   "links": [
+    {
+     "label": "storage.googleapis.com/finngen-public-data-r12",
+     "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/finngen_R12_manifest.tsv"
+    }
+   ]
+  },
+  {
+   "name": "FinnGen LD server (SISu v4.2 panel)",
+   "detail": "r² and D′ between each variant and every variant with r² of at least 0.01 within 1 Mb.",
+   "links": [
+    {
+     "label": "api.finngen.fi",
+     "url": "https://api.finngen.fi/"
+    }
+   ]
+  },
+  {
+   "name": "Genebass (UK Biobank exomes)",
+   "detail": "Gene-level pLoF burden results for *PLEKHH2*, *C2*, *VARS1*, and *DHPS*.",
+   "links": [
+    {
+     "label": "genebass.org",
+     "url": "https://genebass.org/"
+    }
+   ]
+  },
+  {
+   "name": "GENCODE v44",
+   "detail": "Gene coordinates for the locus maps.",
+   "links": [
+    {
+     "label": "gencodegenes.org",
+     "url": "https://www.gencodegenes.org/human/release_44.html"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+   "url": "https://doi.org/10.1038/s41586-022-05473-8"
+  },
+  {
+   "n": 2,
+   "text": "Barton et al. 2021, Nature Genetics. “Whole-exome imputation within UK Biobank powers rare coding variant association and fine-mapping analyses.”",
+   "url": "https://doi.org/10.1038/s41588-021-00892-1"
+  },
+  {
+   "n": 3,
+   "text": "Wright et al. 2026, preprint. “Federated cross-biobank conditional analysis identifies LDL-C lowering effects of DNAJC13 haploinsufficiency and LDLR regulation.”",
+   "url": "https://doi.org/10.64898/2026.02.03.702791"
+  },
+  {
+   "n": 4,
+   "text": "Hanson et al. 2026, Nature Communications. “Evaluating confounding in rare variant genome wide association studies.”",
+   "url": "https://doi.org/10.1038/s41467-026-73776-9"
+  },
+  {
+   "n": 5,
+   "text": "Johnson et al. 1992, Journal of Biological Chemistry. “Type I human complement C2 deficiency. A 28-base pair gene deletion causes skipping of exon 6 during RNA splicing.”",
+   "url": "https://doi.org/10.1016/S0021-9258(19)50430-6"
+  },
+  {
+   "n": 6,
+   "text": "Truedsson et al. 1993, Journal of Immunology. “Characterization of type I complement C2 deficiency MHC haplotypes. Strong conservation of the complotype/HLA-B-region and absence of disease association due to linked class II genes.”",
+   "url": "https://doi.org/10.4049/jimmunol.151.10.5856"
+  },
+  {
+   "n": 7,
+   "text": "Thomas et al. 2021, Diabetologia. “DR15-DQ6 remains dominantly protective against type 1 diabetes throughout the first five decades of life.”",
+   "url": "https://doi.org/10.1007/s00125-021-05513-4"
+  },
+  {
+   "n": 8,
+   "text": "de Boer et al. 2024, Acta Neuropathologica. “Disentangling the heterogeneity of multiple sclerosis through identification of independent neuropathological dimensions.”",
+   "url": "https://doi.org/10.1007/s00401-024-02742-w"
+  },
+  {
+   "n": 9,
+   "text": "Dand et al. 2026, British Journal of Dermatology. “Genome-wide meta-analysis in lichen sclerosus identifies 14 genomic risk loci.”",
+   "url": "https://doi.org/10.1093/bjd/ljag088"
+  },
+  {
+   "n": 10,
+   "text": "Karczewski et al. 2022, Cell Genomics. “Systematic single-variant and gene-based association testing of thousands of phenotypes in 394,841 UK Biobank exomes.”",
+   "url": "https://doi.org/10.1016/j.xgen.2022.100168"
+  },
+  {
+   "n": 11,
+   "text": "Liu et al. 2025, Clinical and Translational Gastroenterology. “Whole transcriptome-wide analysis combined with summary data-based Mendelian randomization identifies high-risk genes for cholelithiasis incidence.”",
+   "url": "https://doi.org/10.14309/ctg.0000000000000800"
+  },
+  {
+   "n": 12,
+   "text": "Chen et al. 2026, Frontiers in Immunology. “Integrating genomic structural equation modeling and experimental validation to unravel the genetic basis of male genital lichen sclerosus.”",
+   "url": "https://doi.org/10.3389/fimmu.2026.1857945"
+  },
+  {
+   "n": 13,
+   "text": "Van de Walle et al. 2025, Nature Communications. “Randomized phase I trial outcomes show safe and sustainable inhibition of classical and lectin complement pathways by empasiprubart.”",
+   "url": "https://doi.org/10.1038/s41467-025-62925-1"
+  },
+  {
+   "n": 14,
+   "text": "Wang et al. 2020, Journal of the Royal Statistical Society Series B. “A simple new approach to variable selection in regression, with application to genetic fine mapping.”",
+   "url": "https://doi.org/10.1111/rssb.12388"
+  },
+  {
+   "n": 15,
+   "text": "Weinstock 2026, preprint. “Excluded causal variants produce false discoveries in genetic fine-mapping.”",
+   "url": "https://doi.org/10.64898/2026.11.09.26367644"
+  }
+ ],
+ "sketch": "sketches/burden-linkage-artefacts.svg"
+}

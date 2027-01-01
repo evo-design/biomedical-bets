@@ -1,0 +1,286 @@
+{
+  "slug": "alzheimer-twin-arrays",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Neurology",
+  "modality": "Data quality",
+  "topics": [
+    "Alzheimer's disease",
+    "Biomarkers",
+    "Meta-research"
+  ],
+  "title": "More than ten external validations of Alzheimer gene panels may be re-tests on copies of the training arrays",
+  "short": "Copied validation arrays",
+  "card": "Thirteen Alzheimer biomarker papers validate gene panels on a public brain data set that is almost entirely a copy of their training data, a check that random-label panels also pass.",
+  "significance": "In at least 13 Alzheimer's disease studies, the evidence that a gene panel works in an independent group of brains may come from a test that cannot tell a working panel from a failing one. The training and external data share 227 identical brain profiles, so the test mostly re-scores samples the model has seen, and panels built from random labels pass it. The four panels we refitted look sound, because their logistic-regression accuracy changes little without the copies. The finding changes how much weight these validations should carry for reviewers, meta-analysts, and anyone choosing which candidate diagnostic genes or drug targets to pursue. Each panel still needs a test in brains it has not seen. Checking for identical samples before calling a public data set independent would prevent this.",
+  "summary": "We propose that at least 13 published Alzheimer's disease biomarker studies report an external or independent validation that is a re-test on copies of their own training data, and that such a validation cannot tell a panel that generalizes from one that does not. Many studies select genes that separate Alzheimer's from control brains in GSE33000, a public set of 624 prefrontal cortex microarrays [1], and then confirm them in GSE44770, a set of 230 prefrontal cortex arrays [2]. Both series come from the Harvard Brain Tissue Resource Center and were deposited for two different analyses of one brain collection [3][4], and each record notes that 227 samples are reused in the other [1][2]. Wu et al. reported in 2026 that 227 of 230 GSE44770 profiles exactly match GSE33000 and that counting GSE44770 as an independent replication would overstate reproducibility [5]. We repeated their check on today's files: each of the 227 arrays is identical to a GSE33000 array over 38,734 probes, with the same diagnosis, sex, and age, and the 3 arrays without a copy are all controls (Fig. 1A, B).\n\nNo one had measured how often the shared arrays have entered the literature as independent evidence. We add this count and the random-label test below. Among the 78 Europe PMC records that mention GSE44770, we found 13 papers that test a model or gene set derived in GSE33000, alone or pooled with other series, on GSE44770 and call it external, independent, or test validation [6–18], 6 that use the two series as separate validation cohorts, and 9 that pool them as separate data sets. One paper set GSE44770 aside because it comes from the same sample collection as GSE33000 [19] (Fig. 1C). The papers were classed once, by a large language model (Claude Opus 5.5, Anthropic) reading their methods and results. A second reading of the 13 in the first group, by another session of the same model not blinded to the first, agreed in every case. A validation of this kind carries almost no independent information. With the copies removed, GSE44770 keeps 3 control arrays and no Alzheimer's cases, so no accuracy can be computed. In the main test, 20-gene signatures chosen on GSE33000 with shuffled diagnoses reached a median area under the curve (AUC) of 0.720 on GSE44770 when the copies were in training, compared with 0.505 when they were not (Fig. 1D, E).\n\nThe panels are probably not false. Refitting the gene lists of four of these papers without the copies changed logistic-regression AUCs on GSE44770 by 0.03 or less, while random forests and gradient boosting scored copies of their own training arrays perfectly (Fig. 2). The claim is therefore about evidence. These validations do not show that a panel works in brains it has not seen, so that question remains open for each of them. The depositors declared the overlap, so it has an innocent history, but the two series have different titles, sizes, and release dates and are easy to mistake for two cohorts. The most direct measure of how much published support survives would be a blinded re-reading of the 28 papers and a re-test of their panels in a prefrontal cortex cohort with no shared donors.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure showing the two GEO series with 227 identical arrays, a scatter of best against next-best correlation for each GSE44770 array, counts of papers by how they used GSE44770, and the AUC distributions of random-label signatures with and without the copied arrays in training.",
+      "caption": "GSE44770 is a copy of GSE33000 for 227 of its 230 arrays, papers use it as an independent test of GSE33000 models, and that test passes signatures chosen on random labels. (A) The two GEO series: 227 GSE44770 arrays (magenta) are identical to GSE33000 arrays; GSE33000 also holds 157 Huntington's disease arrays and further Alzheimer's and control arrays (gray). (B) For each GSE44770 array, the best correlation with any GSE33000 array against the next-best, over 38,734 probes; filled points, the 227 arrays with an identical copy (largest absolute difference 0; small vertical jitter added); open circles, the 3 arrays without a copy, all controls; dashed line, best equals next-best. (C) Papers that use GSE44770 together with GSE33000, classed from their text by a large language model (Claude Opus 5.5); every quoted passage was found verbatim in the current full text or abstract. In the top bar, the light segment marks 2 papers whose GSE33000 training follows from the methods without being stated. (D) Main random-label test: Alzheimer's and control labels shuffled across the 467 GSE33000 arrays, with each copy in GSE44770 taking the label of its twin; top 20 genes by Welch t, penalized logistic regression, AUC on GSE44770 in 200 permutations, trained with the twins (magenta; median 0.720) or with the 227 twins removed (blue; median 0.505). Dotted line, chance. (E) Medians and interquartile ranges of the same test for signatures of 5, 20, and 50 genes; filled, twins in training; open, twins removed.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure comparing AUCs on GSE44770 for refitted published gene lists trained with and without copied arrays, for arrays whose twin was or was not in training, and for a real-label pipeline with and without the copies.",
+      "caption": "Published gene lists keep most of their accuracy on GSE44770 without the copies, but tree ensembles score copies of their training arrays perfectly. (A) AUC on GSE44770 of four published gene lists [6–9] refitted on GSE33000 with logistic regression (LR) and with the model class each paper used (GB, gradient boosting; RF, random forest; SVM, support-vector machine with a radial kernel). Filled, trained on all 467 Alzheimer's and control arrays; open, trained on the 240 arrays without a copy in GSE44770; tick, median of 50 random training sets of 240 arrays. (B) Medians over 30 random 70% training splits of the AUC on GSE44770 arrays whose twin was in the training split (filled) and on the rest, whose twin was held out or which have no twin (open). (C) Real-label pipeline (top genes by Welch t, penalized logistic regression) trained with the twins (filled) or without them (open). The size-matched training sets in (A) and the splits in (B) are exploratory analyses.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In today's GEO files, 227 of the 230 GSE44770 arrays are identical to GSE33000 arrays, as both records state.",
+      "body": "We downloaded both series matrices from GEO and compared every GSE44770 array with every GSE33000 array over the 38,734 probes measured in both. For 227 arrays the best match is identical, with a largest absolute difference of 0 and a correlation of 1. Each is the mutual best match of its copy, and diagnosis, sex, and age agree in 227 of 227 pairs (129 Alzheimer's and 98 control brains). The next-best match has a median correlation of 0.69 (maximum 0.91), so the copies stand far apart from merely similar brains (Fig. 1B). The 3 arrays without a copy, with best correlations of 0.71, 0.66, and 0.58, are controls. Wu et al. reported the same 227 exact matches over the same probes, as well as the low best correlations of the other 3 arrays [5]. We add the comparison of diagnosis, sex, and age.\n\nGSE44770 became public in April 2013 with a network study of late-onset Alzheimer's disease that profiled three brain regions [4]. GSE33000, which also holds 157 Huntington's disease arrays, became public in July 2014 with a study of dysregulation shared by the two diseases [3]. Both records, last updated in November 2026, carry the design notes “227 Samples are reused in GSE44770” and “227 Samples are reused in GSE33000” [1][2]. The most likely cause is the ordinary one: one set of processed arrays served two analyses of one collection and was deposited with each, as the notes say.",
+      "limitations": "GEO holds no donor identifiers for these brains, so identity rests on identical values and matching metadata. Exact identity shows that one processed array was deposited twice; it cannot rule out further donor overlap with arrays that are not identical, such as other brain regions profiled from the same collection.",
+      "data": "GEO series matrices GSE33000 (624 arrays) and GSE44770 (230 arrays), platform GPL4372; downloaded December 24, 2026, both records last updated November 11, 2026",
+      "method": "Pearson correlation of each GSE44770 array with each GSE33000 array over probes without missing values; an array counts as a copy when its best match differs from it by less than 0.000001 at every probe. Diagnosis, sex, and age were compared from the sample characteristics of each pair."
+    },
+    {
+      "heading": "Thirteen papers test a model or gene set derived in GSE33000, in three of them pooled with other series, on GSE44770 and call it external, independent, or test validation.",
+      "body": "The papers were classed once from their methods and results by a large language model (Claude Opus 5.5, Anthropic). A second, non-independent reading of the methods of all 13 papers in the first class, by another session of the same model, agreed with each. Each of the 40 quoted passages that support the classes was found verbatim in the current full text or abstract. Of the 13 papers, 11 state outright that the model or genes came from GSE33000, for example “The GSE33000 dataset was used as the training group, and the GSE44770 dataset was used as the test group” [11]. Another paper built a five-gene model of m7G-related Alzheimer's subtypes from the GSE33000 Alzheimer's arrays and evaluated it “using an external AD dataset (GSE44770)” [6]. In the other 2, the GSE33000 derivation follows from the methods [16][17]; one of them trained on three batch-corrected series, of which GSE33000 is one [17]. One paper reports a “GSE33000-to-GSE44770 transfer” among its external-transfer results [14]. Another 6 papers use GSE33000 and GSE44770 as two separate validation cohorts, one of them describing this in its title as “multicenter external validation” [20]. A further 9 pool or meta-analyze the two as separate data sets. One of these pooling studies noted that, without donor identifiers, “some donor samples may be represented twice” [21]. The 28 papers span 2018 to 2026, and 9 appeared from 2025 on.",
+      "limitations": "Classes rest on the papers' text as read by a language model. The second reading, by the same model, was not blinded and covered only the 13 papers of the first class; the classes of the other papers rest on a single reading. Two assignments are inferences from the methods [16][17]. Three papers derive their genes from pooled series that include GSE33000 (three batch-corrected series [17], four series in a paper read from its abstract only [18], and six brain and three neuron data sets [15]), so for them the copies are only part of the training data. The papers' analyses were not re-run. Papers that do not name GSE44770 in text indexed by Europe PMC were not found.",
+      "data": "Europe PMC search for GSE44770 (78 records, 72 with PubMed Central full text; December 24, 2026); full-text XML from PubMed Central and abstracts from Europe PMC, downloaded December 24–25, 2026",
+      "method": "Papers were read and classed by a large language model (Claude Opus 5.5, Anthropic). Classes: a model or gene set derived in GSE33000, alone or pooled with other series, and tested on GSE44770 as validation; derived elsewhere and validated on both series as separate cohorts; both pooled or meta-analyzed as separate data sets; GSE44770 set aside for overlap. Quotes were checked by exact string match against each full text with its reference list removed."
+    },
+    {
+      "heading": "A validation on GSE44770 passes signatures chosen on random labels, but only when the copies are in the training data.",
+      "body": "In the main test, the diagnoses of the 467 GSE33000 Alzheimer's and control arrays were shuffled 200 times; each GSE44770 copy took the shuffled label of its twin, and the 3 arrays without a copy were labeled at random. A common pipeline then chose the top genes by t statistic, fitted a penalized logistic regression, and scored GSE44770. With 20 genes, the median AUC was 0.720 (interquartile range 0.686–0.747) with the copies in training, and 96.5% of permutations exceeded an AUC of 0.65. With the 227 twins removed from training, leaving 240 arrays, the median was 0.505 (0.477–0.526), close to chance (Fig. 1D). With 5 and 50 genes, the medians were 0.657 against 0.502 and 0.785 against 0.503 (Fig. 1E). The same pipeline with the real diagnoses gave AUCs of 0.965 with the copies and 0.953 without (Fig. 2C).",
+      "limitations": "The pipeline emulates a common design; no single paper's pipeline was re-run. The test shows that a GSE44770 validation cannot detect a signature that fails to generalize; it does not show that any published signature fails to generalize.",
+      "data": "GSE33000 and GSE44770 series matrices, one probe per gene",
+      "method": "One probe per gene, chosen by mean level in GSE33000 without labels. Top 5, 20, or 50 genes by absolute Welch t on the training arrays, standardized, logistic regression with an L2 penalty (C = 1); AUC on all 230 GSE44770 arrays; 200 permutations with a fixed seed. The primary test required a median above 0.55 with the twins in training and no higher than 0.60 without them."
+    },
+    {
+      "heading": "Published gene lists keep most of their accuracy without the copies, but tree ensembles score copied arrays perfectly.",
+      "body": "We refitted the gene lists of four of the 13 papers [6–9] on all 467 GSE33000 arrays and on the 240 without a copy in GSE44770, with logistic regression and with each paper's model class. Logistic-regression AUCs on GSE44770 fell by 0.001 to 0.026 (Fig. 2A); the five necroptosis genes, for example, gave 0.958 with the copies and 0.955 without [7]. Tree ensembles fell further. A random forest on five m7G-related genes went from 1.000 to 0.868 [6], and gradient boosting on the necroptosis genes from 0.999 to 0.935. A radial-kernel support-vector machine fell by 0.026, as logistic regression did. Random training sets of the same size, which still contain copies, gave medians of 0.966 and 0.976, so most of the drop does not come from the smaller training set. In 30 random 70% training splits, the same tree ensembles scored GSE44770 arrays whose twin was in training at a median AUC of 1.000, compared with 0.901 and 0.954 for the arrays whose twin was held out or which have none (Fig. 2B). A perfect score on GSE44770 from such a model therefore reflects memorized copies more than generalization.",
+      "limitations": "The papers' own pipelines were not re-run, and our refits do not reproduce the GSE44770 AUC reported by the necroptosis paper (0.925) [7]. The m7G paper's AUC of 0.968 scores a classifier of two Alzheimer's subtypes [6], so it cannot be compared with our refit of its genes for Alzheimer's against control. The inflation in any one paper is therefore unknown. The 240 arrays without a copy hold 181 Alzheimer's and 59 control brains, a different balance from the full set.",
+      "data": "GSE33000 and GSE44770 series matrices; gene lists from four papers [6–9]",
+      "method": "Gene lists and model classes were read from the papers by the same language model, and each gene list was checked against the paper's text by exact string match. Every refit separates Alzheimer's from control brains, including that of the m7G genes, which the paper used to separate Alzheimer's subtypes. Models: logistic regression (C = 1), random forest (500 trees), gradient boosting, and a radial-kernel support-vector machine, all with default settings and standardized genes; 50 size-matched random training sets and 30 random 70% splits per model."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The panels themselves probably work, so the practical cost of these re-tests may be small.",
+      "body": "The Alzheimer signal in prefrontal cortex is strong. Refitting four papers' gene lists without the copies changed logistic-regression AUCs on GSE44770 by 0.03 or less, and the common pipeline with real diagnoses still reached 0.953 without the copies. The claim concerns the weight of the evidence, not the truth of the panels. Many of these papers may offer other support, such as further cohorts or laboratory tests, that was not assessed here."
+    },
+    {
+      "heading": "A very high AUC on GSE44770 is not wholly uninformative, because real-label signatures score well above random-label ones.",
+      "body": "With the copies in training, random-label 20-gene signatures reached a median AUC of 0.720 (interquartile range 0.686–0.747), while the same pipeline with real diagnoses reached 0.965. A reader comparing a linear model's reported AUC with that null could partly tell a strong panel from an empty one, so the test fails mainly at ordinary pass bars such as 0.65 rather than for every result. For tree ensembles (random forests and gradient boosting), which score copied arrays perfectly, the test carries close to no information."
+    },
+    {
+      "heading": "The count of 13 papers rests mainly on a single reading by a language model, and two of the assignments are inferred from the methods.",
+      "body": "Both readings were made by a large language model (Claude Opus 5.5). The second agreed on all 13 but was not independent of the first and did not cover the papers in the other two classes. In 2 of the 13 the derivation in GSE33000 follows from the methods rather than being stated [16][17]. Three papers derived their genes from several pooled series that include GSE33000 [15][17][18], so their tests are only partly re-tests. The title's “more than ten” survives if the two inferred assignments are dropped, but not if the pooled papers are dropped as well. The exact count and the classes of the other papers could shift under a blinded reading of all of them."
+    },
+    {
+      "heading": "The refits do not reproduce the papers' reported AUCs, so the inflation in any single paper is unknown.",
+      "body": "The random-label test and the refits use a common pipeline, not any paper's own. The refit of the necroptosis gene list did not reproduce that paper's GSE44770 AUC of 0.925 [7], and the m7G paper's 0.968 measures the separation of two Alzheimer's subtypes rather than of Alzheimer's from control [6]. The papers' own feature selection, normalization, or batch handling could leak more or less than ours. The arrays without a copy also hold 181 Alzheimer's and 59 control brains, a different balance from the full set. The evidence shows that the design is weak, not how much any published number is inflated."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Re-read the papers blind",
+        "plan": "An independent reader who has not seen this analysis re-classifies the 28 papers from their methods sections, recording for each which arrays the model or gene set was derived on and how GSE44770 is described. In parallel, an independent script repeats the identity check on freshly downloaded GEO files.",
+        "outcomes": "At least 10 confirmed re-test validations, with at least 220 of the 230 GSE44770 arrays again identical, would confirm the count. A smaller confirmed count would narrow the claim but keep the random-label result. Arrays that are no longer identical, for example because GEO replaced a series with separately processed data, would call for redoing the whole analysis."
+      },
+      {
+        "title": "Re-test the panels in unseen brains",
+        "plan": "Apply the gene lists and, where code is available, the full pipelines of the 13 papers to prefrontal cortex expression data from donors with no link to the Harvard Brain Tissue Resource Center collection. Train each model on GSE33000 alone, fix it, and score it once on the new data, reporting AUCs beside those the papers published.",
+        "outcomes": "AUCs close to our refits would show that the panels generalize and only their evidence was mislabeled. Large drops for flexible models but not logistic regression would show how much the copies inflated those papers. Near-chance AUCs for most panels would mean much of the published support for these genes does not survive."
+      },
+      {
+        "title": "Recheck the pooled and paired uses",
+        "plan": "Recompute the analyses of the 9 papers that pool GSE33000 and GSE44770 and the 6 that use them as separate validation cohorts, with the 227 copies removed, and report how each paper's main result changes. Send the findings to the journals and to GEO, with a request to flag the overlap on both records.",
+        "outcomes": "If pooled and paired results shift once the copies are removed, the overlap affects more than the 13 validations and corrections are due. If they hold, the problem is confined to the re-test validations. Flags on the GEO records would show whether the fix reaches future readers."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Do the other regional series from the same brains share donors with GSE33000?",
+      "a": "GSE44770 is one of three regional series deposited together, with visual cortex and cerebellum arrays described as coming from the same brain collection [2][4], and two of the 13 papers also tested GSE33000-derived models on those regions as external data [10][17]. Arrays from another region cannot be identical copies, but they may come from the same donors. Matching age, sex, post-mortem interval, pH, and RNA integrity between the series would show how many brains are shared."
+    },
+    {
+      "q": "Would simple checks against raw files find other problems in public expression series?",
+      "a": "In GSE76885, a systemic sclerosis (SSc) skin series, the sample header defines the deposited values as log2 of the skin biopsy (Cy3) over the reference RNA (Cy5) [22]. In 12 raw scanner files from the series, the deposited values correlate with raw log2(Cy3/Cy5) at r −0.97 to −0.99. Epidermal genes such as keratins read +4.5 to +5.3 in the raw ratio and −4.5 to −5.5 in the deposited values, and all 194 samples have a negative median epidermal value. The deposited values therefore run reference over sample, the reverse of the header. Analyses of other two-color SSc skin series of this design multiply such data by −1 to obtain log2(Cy3/Cy5) [23]. A plausible cause is a slip in the header. The record, last updated in October 2026, still carries it. An analysis that trusts the header would get the direction of change of every gene in SSc skin backward; whether any published analysis did so was not checked."
+    },
+    {
+      "q": "What would an identity check before calling a public series independent cost?",
+      "a": "The check takes minutes. Correlating every test sample with every training sample flags pairs that are identical or far closer than any two different donors, as tools for hidden duplicates already do [24]. Reviewers could ask for it whenever two public series share a platform, a tissue source, or a depositor. For the papers already published, the weight of their validations changes, since they confirm a panel within one collection of brains."
+    }
+  ],
+  "prior_art": "The overlap is documented. Both GEO records state that 227 samples are reused [1][2]. Wu et al. 2026, in a reanalysis of *CYBB* expression, presented as a main result that 227 of 230 GSE44770 profiles exactly match GSE33000 and that counting GSE44770 as an independent replication would overstate reproducibility [5]. A 2026 study excluded GSE44770 for this reason [19]. None of these named or counted the papers that used the pair. Hidden duplicates across public expression series are known in general, as is the accuracy they add when copies appear in both training and test data [24][25]. Wang and colleagues showed that with such copies on both sides even randomly chosen gene sets validate well [25], and a 2026 preprint measured the same effect for reused DNA methylation arrays in epigenetic clocks [26]. We add the count of published Alzheimer's validations that are re-tests, a random-label test showing that this particular design cannot tell a working panel from a failing one, and refits showing that the underlying signals mostly survive.",
+  "data": [
+    {
+      "name": "GEO series GSE33000 and GSE44770",
+      "detail": "Series matrices of 624 and 230 prefrontal cortex arrays (platform GPL4372) with sample characteristics and record notes, downloaded December 24, 2026, and the GPL4372 annotation file for gene symbols.",
+      "links": [
+        {
+          "label": "GSE33000",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE33000"
+        },
+        {
+          "label": "GSE44770",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE44770"
+        }
+      ]
+    },
+    {
+      "name": "Europe PMC and PubMed Central",
+      "detail": "Search for GSE44770 (78 records) and the full texts or abstracts of the 29 papers that use GSE44770 together with GSE33000 or set it aside.",
+      "links": [
+        {
+          "label": "europepmc.org",
+          "url": "https://europepmc.org/"
+        },
+        {
+          "label": "NCBI E-utilities",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK25501/"
+        }
+      ]
+    },
+    {
+      "name": "GEO series GSE76885",
+      "detail": "Series matrix of 194 two-color skin arrays (platform GPL6480) and the GPL6480 annotation file, one full sample record, and 13 raw scanner files.",
+      "links": [
+        {
+          "label": "GSE76885",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76885"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Gene Expression Omnibus series GSE33000, “Gene expression profiles of human prefrontal cortex brain tissues”; public 31 July 2014, last updated 11 November 2026 (overall design).",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE33000"
+    },
+    {
+      "n": 2,
+      "text": "Gene Expression Omnibus series GSE44770, “Multi-tissue gene expression profiles of human brain (PFC)”, a subseries of GSE44772; public 25 April 2013, last updated 11 November 2026 (overall design).",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE44770"
+    },
+    {
+      "n": 3,
+      "text": "Narayanan et al. 2014, Molecular Systems Biology. “Common dysregulation network in the human prefrontal cortex underlies two neurodegenerative diseases.”",
+      "url": "https://doi.org/10.15252/msb.20145304"
+    },
+    {
+      "n": 4,
+      "text": "Zhang et al. 2013, Cell. “Integrated systems approach identifies genetic nodes and networks in late-onset Alzheimer's disease.”",
+      "url": "https://doi.org/10.1016/j.cell.2013.03.030"
+    },
+    {
+      "n": 5,
+      "text": "Wu et al. 2026, Biomedicines. “Cellular, cohort and regional context of CYBB expression in Alzheimer disease: a profile-audited reanalysis of human brain transcriptomic datasets.”",
+      "url": "https://doi.org/10.3390/biomedicines14122869"
+    },
+    {
+      "n": 6,
+      "text": "Ma et al. 2023, Frontiers in Aging Neuroscience. “Identification and prediction of m7G-related Alzheimer's disease subtypes: insights from immune infiltration and machine learning models.”",
+      "url": "https://doi.org/10.3389/fnagi.2023.1161068"
+    },
+    {
+      "n": 7,
+      "text": "Wei et al. 2023, Frontiers in Aging Neuroscience. “Uncovering the Achilles heel of genetic heterogeneity: machine learning-based classification and immunological properties of necroptosis clusters in Alzheimer's disease.”",
+      "url": "https://doi.org/10.3389/fnagi.2023.1249682"
+    },
+    {
+      "n": 8,
+      "text": "An et al. 2024, Frontiers in Immunology. “Identification of crosstalk genes and immune characteristics between Alzheimer's disease and atherosclerosis.”",
+      "url": "https://doi.org/10.3389/fimmu.2024.1443464"
+    },
+    {
+      "n": 9,
+      "text": "Tan et al. 2024, Aging. “Identification of the m6A/m5C/m1A methylation modification genes in Alzheimer's disease based on bioinformatic analysis.”",
+      "url": "https://doi.org/10.18632/aging.206146"
+    },
+    {
+      "n": 10,
+      "text": "Ma et al. 2023, Frontiers in Genetics. “Multi-omics analysis revealed the role of CCT2 in the induction of autophagy in Alzheimer's disease.”",
+      "url": "https://doi.org/10.3389/fgene.2022.967730"
+    },
+    {
+      "n": 11,
+      "text": "Chen et al. 2022, Frontiers in Aging Neuroscience. “Potential mechanism underlying exercise upregulated circulating blood exosome miR-215-5p to prevent necroptosis of neuronal cells and a model for early diagnosis of Alzheimer's disease.”",
+      "url": "https://doi.org/10.3389/fnagi.2022.860364"
+    },
+    {
+      "n": 12,
+      "text": "He et al. 2022, Frontiers in Aging Neuroscience. “Discovery and validation of ferroptosis-related molecular patterns and immune characteristics in Alzheimer's disease.”",
+      "url": "https://doi.org/10.3389/fnagi.2022.1056312"
+    },
+    {
+      "n": 13,
+      "text": "Liu et al. 2022, International Journal of Medical Sciences. “Identification of immune cells and key genes associated with Alzheimer's disease.”",
+      "url": "https://doi.org/10.7150/ijms.66422"
+    },
+    {
+      "n": 14,
+      "text": "Ren et al. 2026, Frontiers in Neuroscience. “A deep-learning microglial response score integrates single-cell and spatial transcriptomics for Alzheimer's disease stratification.”",
+      "url": "https://doi.org/10.3389/fnins.2026.1935678"
+    },
+    {
+      "n": 15,
+      "text": "Dong et al. 2025, Scientific Reports. “Mapping key mitochondrial genes in Alzheimer's disease through human tissue and iPSC derived neurons.”",
+      "url": "https://doi.org/10.1038/s41598-025-27019-4"
+    },
+    {
+      "n": 16,
+      "text": "Lin et al. 2022, Cells. “Identification of biomarkers related to M2 macrophage infiltration in Alzheimer's disease.”",
+      "url": "https://doi.org/10.3390/cells11152365"
+    },
+    {
+      "n": 17,
+      "text": "Ma et al. 2022, Frontiers in Aging Neuroscience. “Identification and immune characteristics of molecular subtypes related to protein glycosylation in Alzheimer's disease.”",
+      "url": "https://doi.org/10.3389/fnagi.2022.968190"
+    },
+    {
+      "n": 18,
+      "text": "Du et al. 2025, Journal of Molecular Neuroscience. “Precision prediction of Alzheimer's disease: integrating mitochondrial energy metabolism and immunological insights.”",
+      "url": "https://doi.org/10.1007/s12031-024-02291-7"
+    },
+    {
+      "n": 19,
+      "text": "Zhang et al. 2026, Journal of Molecular Neuroscience. “A lipoylation–PDH–TCA transcriptional deficit in the Alzheimer's disease cortex: donor-level multi-cohort evidence with neuronal-composition, disease-specificity and matched-null controls.”",
+      "url": "https://doi.org/10.1007/s12031-026-02598-7"
+    },
+    {
+      "n": 20,
+      "text": "Wang et al. 2026, Journal of Alzheimer's Disease. “A parsimonious three-gene mitochondrial classifier from frontal cortex for Alzheimer's disease: nested cross-validation and multicenter external validation.”",
+      "url": "https://doi.org/10.1177/13872877261487424"
+    },
+    {
+      "n": 21,
+      "text": "Finney et al. 2022, Computational and Structural Biotechnology Journal. “Artificial intelligence-driven meta-analysis of brain gene expression identifies novel gene candidates and a role for mitochondria in Alzheimer's disease.”",
+      "url": "https://doi.org/10.1016/j.csbj.2022.12.018"
+    },
+    {
+      "n": 22,
+      "text": "Gene Expression Omnibus series GSE76885 (systemic sclerosis skin, two-colour arrays), sample records (VALUE definition and channel annotation); series last updated 16 October 2026.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76885"
+    },
+    {
+      "n": 23,
+      "text": "Taroni et al. 2017, Genome Medicine. “A novel multi-network approach reveals tissue-specific cellular modulators of fibrosis in systemic sclerosis.”",
+      "url": "https://doi.org/10.1186/s13073-017-0417-1"
+    },
+    {
+      "n": 24,
+      "text": "Waldron et al. 2016, Journal of the National Cancer Institute. “The Doppelgänger effect: hidden duplicates in databases of transcriptome profiles.”",
+      "url": "https://doi.org/10.1093/jnci/djw146"
+    },
+    {
+      "n": 25,
+      "text": "Wang, Choy and Goh 2022, iScience. “Doppelgänger spotting in biomedical gene expression data.”",
+      "url": "https://doi.org/10.1016/j.isci.2022.104788"
+    },
+    {
+      "n": 26,
+      "text": "Charradi and Wang 2026, Research Square (preprint). “Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy.”",
+      "url": "https://doi.org/10.21203/rs.3.rs-11898022/v1"
+    }
+  ],
+  "sketch": "sketches/alzheimer-twin-arrays.svg"
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "cpt1b-human-knockouts",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cardiovascular",
+  "modality": "Drug targets",
+  "topics": [
+    "Human genetics",
+    "Species differences",
+    "Fatty acid oxidation"
+  ],
+  "title": "Two people homozygous for *CPT1B* loss-of-function variants suggest humans may survive without it, unlike mice",
+  "short": "Human CPT1B knockouts",
+  "card": "Two people lacking *CPT1B*, the main fat-burning enzyme of heart and muscle, suggest humans may survive its loss, unlike mice. Mouse data may overstate the risk of blocking it to regenerate hearts.",
+  "significance": "Humans may survive without CPT1B, the enzyme that lets heart and skeletal muscle burn fat, even though mice lacking it die before birth. In gnomAD, a public catalog of human genetic variation, two people each carry two broken copies of the gene, from two different variants that should abolish the protein in heart and muscle. A gene whose loss kills mice is usually treated as a risky drug target, so people living without it suggest that the mouse result may overstate the danger. That matters because blocking CPT1B in heart muscle lets injured mouse hearts regenerate. Whether these two people have healthy hearts is unknown, and mice lacking the gene only in heart and muscle die young with enlarged hearts, so the safety of long-term blocking remains open.",
+  "summary": "We propose that people may survive the complete loss of *CPT1B*, the heart and muscle form of carnitine palmitoyltransferase 1, although mice lacking it die as embryos. CPT1B controls the entry of long-chain fatty acids into the mitochondria of heart and skeletal muscle, where they are burned for energy. Embryos homozygous for a *Cpt1b* knockout were lost before embryonic day 9.5 to 11.5, and the authors took this lethality as consistent with the scarcity of human cases [1]. Mice lacking *Cpt1b* only in heart and skeletal muscle began to die at 15 weeks of age, with hearts four times the normal size, and half or more had died by 25 weeks [2]. Mice with one working copy developed heart failure under pressure overload [3]. Yet deleting *Cpt1b* in heart muscle cells let mouse hearts regenerate after injury [4], and perhexiline, which blocks CPT1, has long been used to treat angina [5]. Blocking CPT1B therefore remains of therapeutic interest. Human CPT1B deficiency has been described as poorly understood [1], and it was unknown whether people tolerate complete loss.\n\nIn gnomAD v4.1 [6], 132 high-confidence loss-of-function variants in *CPT1B* pass quality filters, and two of them each have one homozygous carrier (Fig. 1B). One, c.970+1G>A, breaks the splice donor of coding exon 8 of 18 (51 alleles). The other, p.Gly275Ter, is a stop codon in exon 7 (7 alleles). Both are called on the main transcript without warning flags and lie 1,265 and 1,412 coding bases upstream of the last exon junction, so the mutant RNA should be degraded. Exon 8 is 85 bases long, so skipping it would shift the reading frame, and the splicing predictor SpliceAI scores the splice variant at 1.00, its maximum. Both variants lie in exons used by most *CPT1B* transcripts in heart and skeletal muscle. The pext score [7], the share of the gene's expression that comes from transcripts containing them, is highest of 49 tissues in the left ventricle (0.84), the atrium (0.82), and skeletal muscle (0.81) (Fig. 1C). In Genebass, a resource of burden tests on 394,841 UK Biobank exomes [8], people with one broken copy showed no association with cardiomyopathy (p = 0.58), heart failure (p = 0.58), or any other of the 4,527 phenotypes with a *CPT1B* result at exome-wide significance (Fig. 1D).\n\nTwo people whose health is unknown cannot show that losing CPT1B is harmless. They suggest something narrower, that the embryonic death of *Cpt1b*-null mice does not carry over to humans. The mouse result that matters most for drug safety, the enlarged and failing hearts of mice lacking *Cpt1b* in heart and muscle [2], is untested in these two people. Genes & Health, an exome study of British South Asians enriched for autozygosity (long identical stretches of DNA inherited from both parents), found no homozygote among 49 carriers of one broken copy in 44,028 exomes [9], but only 0.50 to 1.24 were expected (Fig. 1E), so that absence says little. The most direct test of whether lifelong absence of CPT1B is compatible with a healthy heart would be echocardiography and exercise testing of people homozygous for *CPT1B* loss-of-function variants, found through biobanks with linked records.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a table of what losing Cpt1b does in mice, from embryonic death to viable regenerating hearts, beside two people in gnomAD lacking CPT1B; a lollipop plot of loss-of-function variants along the CPT1B coding sequence with the two homozygous variants in exons 7 and 8 highlighted; pext scores across tissues, highest in heart and skeletal muscle; a quantile plot of UK Biobank burden tests on the diagonal with cardiomyopathy and heart failure near the origin; and the number of homozygotes expected in Genes & Health rising with the inbreeding coefficient to about one.",
+      "caption": "Two people in gnomAD are homozygous for different *CPT1B* loss-of-function variants, whereas mice lacking *Cpt1b* die. (A) Outcomes of losing *Cpt1b* in mice [1][2][3][4] and *CPT1B* in people; dark pink, death; light pink, heart failure under stress; blue, viable; violet, the two people. (B) Allele counts in gnomAD v4.1 of the 132 high-confidence loss-of-function variants that pass quality filters, along the 18 coding exons of the MANE Select transcript (ENST00000312108); violet, the two variants with a homozygous carrier (one each). Splice-site variants are drawn at the edge of their exon. (C) pext, the share of a gene's expression in a tissue that comes from transcripts containing a site, for exons 7 and 8, which hold the two variants and have identical values, in 49 GTEx tissues; violet, left ventricle, atrium, and skeletal muscle; dashed line, the mean across tissues given by gnomAD (0.52). (D) Observed against expected p values of the loss-of-function burden test for 4,527 UK Biobank phenotypes (Genebass, 42 variants); blue, first occurrence of cardiomyopathy (I42) and heart failure (I50); dashed line, p = 2.5 × 10⁻⁶. (E) Homozygotes expected among 44,028 Genes & Health exomes given 49 heterozygous carriers [9], by inbreeding coefficient; shaded, an assumed range of 0.02 to 0.05. None were observed.",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "gnomAD v4.1 holds two people homozygous for two different *CPT1B* loss-of-function variants, and both variants pass every quality check.",
+      "body": "Of the 151 high-confidence loss-of-function variants that gnomAD v4.1 lists in *CPT1B*, 132 pass quality filters, and only two carry a homozygote [6]. The splice variant c.970+1G>A (rs776580440) is carried on 49 exome and 2 genome alleles, among 729,469 exomes and 76,177 genomes at the site, with one homozygote in the exomes. The stop variant c.823G>T, p.Gly275Ter (rs1423058127), is carried on 7 exome alleles, again with one homozygote. Both are high-confidence calls on the MANE Select transcript with no LOFTEE filter or flag, and the exome call set that holds each homozygote has no filter at the site. Heterozygote allele balance looks like that of true variants, with 46 of 47 and 5 of 5 heterozygotes between 0.35 and 0.65. The stop variant also appears once as a homozygote in gnomAD v2.1 exomes, where gnomAD's manual review of homozygous loss-of-function variants classed it as a true loss-of-function variant.",
+      "limitations": "There is one homozygote per variant, and the v2.1 and v4.1 stop homozygotes are probably the same person, because v4.1 exomes include the v2.1 exomes. gnomAD has not curated the splice variant by hand. gnomAD releases no health data, and the carriers' ages are not public.",
+      "data": "gnomAD v4.1 and v2.1 (GraphQL API, December 2026); MANE Select transcript ENST00000312108 (NM_152246).",
+      "method": "High-confidence variants are LOFTEE high-confidence stop-gain, frameshift, and essential splice variants; quality filters pass when at least one call set has the variant with no filter. Each variant with a homozygote was checked for a high-confidence call on MANE Select, no LOFTEE flag, no filter in the call set holding the homozygote, and position outside the last coding exon and the last 50 coding bases of the penultimate exon."
+    },
+    {
+      "heading": "Both variants should abolish CPT1B in heart and skeletal muscle, the tissues where mice show the gene's effects.",
+      "body": "The stop codon falls at coding base 823 of 2,316, in exon 7 of 18, 1,412 coding bases before the last exon junction. The splice variant disrupts the donor of exon 8, 1,265 bases before that junction. Both should therefore trigger nonsense-mediated decay. Exon 8 is 85 bases long, not a multiple of 3, so skipping it would shift the reading frame, and SpliceAI gives the splice variant a maximum delta score of 1.00 (Pangolin, −0.87). The two variants lie in exons 7 and 8, which have identical pext scores [7]. The pext score is the share of the gene's expression that comes from transcripts containing a site. The scores average 0.52 across 49 GTEx tissues, about the same as every other region of the gene. The left ventricle (0.84), the atrium (0.82), and skeletal muscle (0.81) rank highest, followed by testis (0.77); the lowest is tibial artery (0.36). In the heart, most *CPT1B* RNA therefore carries the exons these variants break (Fig. 1C).",
+      "limitations": "A pext below 1 means some heart and muscle transcripts lack these exons and could escape the variants. The splice variant could leave some normal splicing through a nearby donor. Neither variant has been tested in cells.",
+      "data": "gnomAD v4.1 transcript models and pext (GRCh38, GTEx tissues); SpliceAI and Pangolin scores as served by gnomAD.",
+      "method": "Coding positions and exon lengths come from the MANE Select coding exons. pext is read for the gnomAD regions of exons 7 and 8, which hold the two variants and have identical values in every tissue."
+    },
+    {
+      "heading": "Carrying one broken copy is common enough to test in UK Biobank, where it shows no association with cardiomyopathy or heart failure and no other exome-wide association.",
+      "body": "gnomAD observes 57 loss-of-function variants in *CPT1B* where 92.7 are expected, an observed to expected ratio of 0.62 (90% interval 0.50 to 0.77), a modest depletion. In Genebass, the loss-of-function burden of 42 variants in 394,841 UK Biobank exomes [8] gave p = 0.58 for cardiomyopathy and p = 0.58 for heart failure (first occurrence, ICD-10 I42 and I50). Across the 4,527 phenotypes with a *CPT1B* result in Genebass, 199 tests gave p below 0.05 where 226 were expected by chance. The smallest p value, 7.9 × 10⁻⁶ for a hospital procedure code (OPCS-4 Y53.6, approach to an organ under video control), did not reach 2.5 × 10⁻⁶, a common exome-wide threshold for gene tests, or the stricter 6.7 × 10⁻⁷ used by Genebass for burden tests [8] (Fig. 1D).",
+      "limitations": "Heterozygotes say nothing direct about complete loss, and mice with one copy also look normal until their hearts are stressed [3]. UK Biobank participants are older adults who volunteered, so severe early effects would be missed. Genebass gives no carrier or case counts, and with rare carriers and an uncommon diagnosis such as cardiomyopathy, the burden test could miss a moderate rise in risk.",
+      "data": "gnomAD v4.1 constraint; Genebass (UK Biobank 394,841 exomes), pLoF burden test results for *CPT1B* (ENSG00000205560).",
+      "method": "Constraint is gnomAD's observed and expected count of loss-of-function variants on MANE Select, with its 90% interval. Genebass p values are from the burden test of the pLoF mask; the two cardiac phenotypes are UK Biobank first-occurrence fields 131338 and 131354. The SKAT test of the same mask gave no stronger signal (smallest p 7.9 × 10⁻⁵)."
+    },
+    {
+      "heading": "The lethal mouse result rests on one germline knockout line, and a second large exome catalog also lists people without *CPT1B*.",
+      "body": "Embryos homozygous for a germline *Cpt1b* knockout were lost before embryonic day 9.5 to 11.5. Heterozygous pups from heterozygous parents reached 63% of the expected number, and after a 6-hour cold challenge 52% of heterozygous mice developed fatal hypothermia, compared with 21% of wild-type mice [1]. The International Mouse Phenotyping Consortium has no *Cpt1b* experiments (0 records), so no second whole-body null has been phenotyped there. A supplementary table of the Genes & Health exome study marks *CPT1B* knockouts as present in gnomAD v4 and in the Regeneron Genetics Center million-exome catalog [9][10], without discussion or counts. Neither source compares the human carriers with the mouse lethality.",
+      "limitations": "The presence of knockouts in the second catalog cannot be checked variant by variant, and it may include some of the same people as gnomAD. The mouse knockout construct was not re-examined here.",
+      "data": "IMPC Solr experiment core (December 2026); Kim et al. 2026, Supplementary Tables 14 and 16.",
+      "method": "IMPC records were counted for gene symbol *Cpt1b*. Genes & Health counts are read from the published supplementary tables."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Nothing is known about the two people's hearts, and the mouse deaths that matter most for drugs happen after birth",
+      "body": "Mice lacking *Cpt1b* in heart and skeletal muscle developed normally but began to die at 15 weeks of age, with hearts four times the size of controls, and half or more had died by 25 weeks. The authors concluded that prolonged CPT1B inhibition poses severe cardiac risk [2]. Mice with one copy failed under pressure overload [3] and tolerated cold poorly [1], and loss in germ cells impaired sperm motility [11]. Surviving long enough to enter a cohort does not exclude cardiomyopathy, exercise intolerance, cold intolerance, or infertility in the two homozygous people."
+    },
+    {
+      "heading": "Two carriers, one per variant, are a thin basis, and neither variant has been tested in cells",
+      "body": "Each variant has a single homozygote, gnomAD has not curated the splice variant by hand, and a nearby cryptic donor could leave some normal *CPT1B* RNA. The pext scores of 0.84 and 0.81 in heart and muscle also leave a minority of transcripts without the broken exons. If either person keeps some CPT1B activity, the human evidence would rest on one person. The carriers' ages are also unknown, so they may not all be adults."
+    },
+    {
+      "heading": "Lifelong loss may be compensated in ways that adult drug inhibition is not, and CPT1 blockers are already used",
+      "body": "A person born without CPT1B may adapt during development, for instance through the liver form CPT1A, in ways that a drug started in adulthood would not allow. Perhexiline, which blocks CPT1, has long been used to treat angina [5], so tolerance of CPT1 inhibition in adults is not new. The evidence from the two people concerns mainly lifelong absence and development, where the mouse embryos die, rather than the cardiac risk of a drug given to adults."
+    },
+    {
+      "heading": "Genes & Health, a cohort in which many people have related parents, found no *CPT1B* homozygote among 44,028 exomes",
+      "body": "Among 44,028 exomes, the study found 49 people with one broken copy of *CPT1B* and none with two [9]. This is expected at its allele frequency. With inbreeding coefficients of 0.02 to 0.05, a range above the cohort's average share of the genome in runs of homozygosity (1.8%) [9], 0.50 to 1.24 homozygotes would be expected, and none would be seen by chance in 29% to 60% of such cohorts (Fig. 1E). The absence neither supports nor contradicts survival, but it means no independent, vetted homozygote is yet available."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Find more people without CPT1B",
+        "plan": "Search exome and genome biobanks with linked health records, such as UK Biobank, All of Us, Genes & Health, and FinnGen, for people with two *CPT1B* loss-of-function alleles, including compound heterozygotes, and read their heart imaging, electrocardiograms, creatine kinase, and fertility records.",
+        "outcomes": "Several homozygotes with normal hearts would make lifelong absence look tolerable. Cardiomyopathy or heart failure in most of them would echo the heart and muscle knockout mice and argue against long-term blocking, and mixed results would call for direct examination."
+      },
+      {
+        "title": "Test the variants in human heart cells",
+        "plan": "Introduce each variant homozygously into human stem cells, derive heart muscle cells, and measure *CPT1B* RNA splicing, CPT1B protein, palmitate oxidation, CPT1A levels, and contraction under metabolic stress.",
+        "outcomes": "No CPT1B protein with preserved contraction would confirm both variants as complete knockouts tolerated by human heart cells. Residual protein would weaken the human evidence, and failure under stress would suggest that the carriers' hearts need examination."
+      },
+      {
+        "title": "Examine homozygous carriers",
+        "plan": "With consent through a biobank recall, perform echocardiography or cardiac MRI, exercise testing, and fasting and cold tolerance tests in confirmed homozygotes and in matched relatives with one or no broken copy.",
+        "outcomes": "Normal heart size and function would remove the embryonic lethality as an argument against CPT1B inhibitors and narrow the remaining concern to stress conditions. Enlarged hearts or poor exercise capacity would show that the mouse cardiac risk applies to people."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would mice and people differ?",
+      "a": "The reason is unknown. Human tissues might compensate through CPT1A, the embryo's dependence on fatty acid oxidation might differ between species, or features of the single mouse knockout line might add to its effect [1]. Deleting *Cpt1b* only in mouse heart muscle cells gave viable mice whose hearts regenerated after injury [4], so the embryonic deaths may come from other tissues or from development itself."
+    },
+    {
+      "q": "Would this make CPT1B inhibitors safe?",
+      "a": "No. It removes one argument against them, the embryonic death of null mice, and suggests that lifelong absence of the protein is survivable. The heart enlargement and failure seen in mice lacking *Cpt1b* in heart and muscle [2], and in stressed mice with one copy [3], remain untested in people, and fertility is a further question [11]."
+    },
+    {
+      "q": "How often do genes that are lethal in mice have human knockouts?",
+      "a": "Often enough that each case needs checking. In a Pakistani cohort with frequent consanguinity, 40 of the 1,317 genes with homozygous loss-of-function carriers had been associated with embryonic or perinatal lethality in mice [13], and a study of British Pakistani adults found 52 genes with a lethal mouse phenotype among its human knockouts [14]. Such carriers are increasingly used to judge drug targets, although many predicted loss-of-function variants turn out to be errors on close review [12]."
+    }
+  ],
+  "prior_art": "Ji et al. described the embryonic death of *Cpt1b*-null mice and took it as consistent with the scarcity of human cases [1]. Comparing human homozygous loss-of-function carriers with mouse knockout lethality is an established approach, and studies of consanguineous cohorts found dozens of mouse-lethal genes among human knockouts without naming *CPT1B* [13][14]. A supplementary table of a 2026 exome study marks *CPT1B* knockouts as present in gnomAD v4 and a second large exome catalog, without discussion [9]. We add the vetting of the two gnomAD homozygotes from two independent variants, the tissue-level support for loss in heart and muscle, and the contrast with the lethal mouse knockouts and what it means for CPT1B inhibition.",
+  "data": [
+    {
+      "name": "gnomAD v4.1 and v2.1",
+      "detail": "CPT1B loss-of-function variants, homozygote counts, constraint, pext, transcript model, and the two variants' quality metrics and in silico scores, through the public API.",
+      "links": [
+        {
+          "label": "gnomad.broadinstitute.org",
+          "url": "https://gnomad.broadinstitute.org/gene/ENSG00000205560?dataset=gnomad_r4"
+        }
+      ]
+    },
+    {
+      "name": "Genebass",
+      "detail": "CPT1B loss-of-function burden tests across 4,527 UK Biobank exome phenotypes.",
+      "links": [
+        {
+          "label": "genebass.org",
+          "url": "https://app.genebass.org/gene/ENSG00000205560"
+        }
+      ]
+    },
+    {
+      "name": "Genes & Health exome study",
+      "detail": "Supplementary Tables 14 and 16 of Kim et al. 2026: CPT1B carrier counts and knockout presence in other catalogs.",
+      "links": [
+        {
+          "label": "doi.org",
+          "url": "https://doi.org/10.1038/s41588-026-02553-7"
+        }
+      ]
+    },
+    {
+      "name": "IMPC",
+      "detail": "Number of IMPC experiments recorded for Cpt1b.",
+      "links": [
+        {
+          "label": "mousephenotype.org",
+          "url": "https://www.mousephenotype.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Ji et al. 2008, Molecular Genetics and Metabolism. “Homozygous carnitine palmitoyltransferase 1b (muscle isoform) deficiency is lethal in the mouse.”",
+      "url": "https://doi.org/10.1016/j.ymgme.2007.10.006"
+    },
+    {
+      "n": 2,
+      "text": "Haynie et al. 2014, Diabetes, Obesity and Metabolism. “Inhibition of carnitine palymitoyltransferase1b induces cardiac hypertrophy and mortality in mice.”",
+      "url": "https://doi.org/10.1111/dom.12248"
+    },
+    {
+      "n": 3,
+      "text": "He et al. 2012, Circulation. “Carnitine palmitoyltransferase-1b deficiency aggravates pressure overload-induced cardiac hypertrophy caused by lipotoxicity.”",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.111.075978"
+    },
+    {
+      "n": 4,
+      "text": "Li et al. 2023, Nature. “Inhibition of fatty acid oxidation enables heart regeneration in adult mice.”",
+      "url": "https://doi.org/10.1038/s41586-023-06585-5"
+    },
+    {
+      "n": 5,
+      "text": "Ashrafian et al. 2007, Cardiovascular Drug Reviews. “Perhexiline.”",
+      "url": "https://doi.org/10.1111/j.1527-3466.2007.00006.x"
+    },
+    {
+      "n": 6,
+      "text": "Karczewski et al. 2020, Nature. “The mutational constraint spectrum quantified from variation in 141,456 humans.”",
+      "url": "https://doi.org/10.1038/s41586-020-2308-7"
+    },
+    {
+      "n": 7,
+      "text": "Cummings et al. 2020, Nature. “Transcript expression-aware annotation improves rare variant interpretation.”",
+      "url": "https://doi.org/10.1038/s41586-020-2329-2"
+    },
+    {
+      "n": 8,
+      "text": "Karczewski et al. 2022, Cell Genomics. “Systematic single-variant and gene-based association testing of thousands of phenotypes in 394,841 UK Biobank exomes.”",
+      "url": "https://doi.org/10.1016/j.xgen.2022.100168"
+    },
+    {
+      "n": 9,
+      "text": "Kim et al. 2026, Nature Genetics. “Exome sequencing and analysis of 44,028 British South Asians enriched for high autozygosity.”",
+      "url": "https://doi.org/10.1038/s41588-026-02553-7"
+    },
+    {
+      "n": 10,
+      "text": "Sun et al. 2024, Nature. “A deep catalogue of protein-coding variation in 983,578 individuals.”",
+      "url": "https://doi.org/10.1038/s41586-024-07556-0"
+    },
+    {
+      "n": 11,
+      "text": "Zhi et al. 2025, Nature Communications. “The TEX44-CPT1B axis regulates mitochondrial sheath assembly and fatty acid oxidation in sperm.”",
+      "url": "https://doi.org/10.1038/s41467-025-63280-x"
+    },
+    {
+      "n": 12,
+      "text": "Minikel et al. 2020, Nature. “Evaluating drug targets through human loss-of-function genetic variation.”",
+      "url": "https://doi.org/10.1038/s41586-020-2267-z"
+    },
+    {
+      "n": 13,
+      "text": "Saleheen et al. 2017, Nature. “Human knockouts and phenotypic analysis in a cohort with a high rate of consanguinity.”",
+      "url": "https://doi.org/10.1038/nature22034"
+    },
+    {
+      "n": 14,
+      "text": "Narasimhan et al. 2016, Science. “Health and population effects of rare gene knockouts in adult humans with related parents.”",
+      "url": "https://doi.org/10.1126/science.aac8624"
+    }
+  ],
+  "sketch": "sketches/cpt1b-human-knockouts.svg"
+}

@@ -1,0 +1,24 @@
+number	field	source	note
+2171	summary	[1]	paired plasma and CSF samples from 2,171 people (Farinas et al. 2025, Results)
+191	summary	[2]	barrier samples 191 plasma proteins (Zhou et al. 2026, abstract)
+92	summary	[2]	permits 92 into the brain parenchyma (Zhou et al. 2026, abstract); also computed from Table S3
+743	evidence[0].body; prior_art	[3]	743 participants with both CSF and plasma (Western et al. 2026, Results)
+0.18	evidence[0].body	[3]	mean r for proteins with cross-fluid pQTLs (Western et al. 2026, Results, Fig. 2B)
+0.033	evidence[0].body	[3]	mean r for proteins with no pQTL (Western et al. 2026, Results, Fig. 2B)
+0.7	summary; evidence	parameter	threshold for strongly coupled assays (r above 0.7), as in Farinas et al.
+0.3	evidence[1].body	parameter	Stanford r bin edge
+0.25	evidence[0].body; evidence[1].body; figures	parameter	pQTL strength bin edge
+0.05	evidence[0].body; figures	parameter	pQTL strength bin edge
+0.1	figures[0].caption	parameter	pQTL strength bin edge
+0.5	figures[0].caption; figures[1].caption	parameter	bin edge; half of the correlation; AUC of no separation
+0.01	evidence[1].body	parameter	negative-control threshold on the absolute genetic term
+2000	evidence[0].method; evidence[2].method	parameter	bootstrap resamples
+1	evidence	parameter	identity in the decomposition formula and in correlation bounds
+0.70	terms.levels[1].outcomes	parameter	AUC threshold for weak separation in the second test level
+0.75	terms.levels[1].outcomes	parameter	AUC threshold for clear separation in the second test level
+0.55	terms.levels[1].outcomes	parameter	lower confidence bound threshold in the second test level
+0.8	terms.levels[1].outcomes	parameter	correlation threshold for persistent coupling on a second platform
+2	evidence; data	identifier	Supplementary Table 2 of Farinas et al.
+3	evidence; data	identifier	Supplementary Table 3 of Farinas et al.; Table S3 of Zhou et al.
+29	evidence; data	identifier	Supplementary Table 29 of Puerta et al.
+9	evidence; data	identifier	Supplementary Table 9 of Suhre et al.

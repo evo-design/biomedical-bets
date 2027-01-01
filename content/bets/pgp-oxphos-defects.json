@@ -1,0 +1,284 @@
+{
+  "slug": "pgp-oxphos-defects",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug targets",
+  "topics": [
+    "Genetic interactions",
+    "Mitochondria",
+    "Metabolite repair"
+  ],
+  "title": "Human cells with genetic defects in complex I, ATP synthase, or coenzyme Q may depend on the repair enzyme PGP",
+  "short": "PGP and respiration defects",
+  "card": "Cells with genetic defects in mitochondrial energy production may need PGP, which clears glycolytic by-products. Blocking PGP could then selectively harm tumors carrying such defects, including some oncocytic thyroid cancers.",
+  "significance": "Cells with a genetic defect in their mitochondrial energy machinery may rely on PGP, an enzyme that destroys harmful by-products of sugar breakdown. Drugs that block this machinery were known to hurt PGP-deficient cells, and public knockout screens suggest that mutations, the form these defects take in tumors and patients, do too. In the same screens, losing PFKP, one of three forms of a glycolytic enzyme, hurt cells with complex I or ATP synthase defects, while losing the other two forms did not. If the PGP link holds, blocking PGP could selectively harm tumors whose mutations disable complex I, ATP synthase, or coenzyme Q synthesis, such as some oncocytic thyroid cancers. PGP could also modify mitochondrial disease severity. The evidence comes from cultured cells, and the mechanism is unresolved.",
+  "summary": "We propose that loss of the metabolite-repair enzyme PGP (phosphoglycolate phosphatase) may harm human cells that carry a genetic defect in complex I, ATP synthase, or coenzyme Q (CoQ) synthesis, as well as cells whose mitochondrial translation is blocked. Complex I, ATP synthase, and CoQ are parts of the oxidative phosphorylation (OXPHOS) system that makes most of a cell's ATP. PGP removes 4-phosphoerythronate and 2-phospho-L-lactate, side products of glycolysis that would otherwise block the pentose phosphate pathway and glycolysis itself [1] (Fig. 1A). The drug form of this interaction is published. To and colleagues listed PGP, as a regulator of glycolysis, among the genes whose loss worsens the growth of K562 leukemia cells under mitochondrial inhibitors [2]. Brenner and colleagues found that complex I, III, or V inhibitors cause energy stress in PGP-knockout fibrosarcoma cells but not in PGP wild-type cells, which they attribute to a glycolytic block that leaves the cells dependent on OXPHOS [3]. No one had reported whether mutations, the form these lesions take in patients and tumors, have the same effect.\n\nBillmann and colleagues knocked out 222 query genes, one at a time, in the near-haploid human cell line HAP1 and screened each knockout line with a genome-wide CRISPR library [4]. For every second gene, they scored whether the double mutant grew better or worse than predicted from the two single mutants (the quantitative genetic interaction score, qGI). The scores are public in the BioGRID ORCS database [5]. Ten query genes are related to OXPHOS: they build complex I or ATP synthase, make CoQ, or maintain mitochondrial DNA and RNA. PGP knockout was a negative interactor (the double mutant grew worse than predicted) in 8 of these 10 query lines, compared with 17 of 190 lines lacking a non-mitochondrial gene (one-sided Fisher P = 7.5 × 10⁻⁷; Fig. 1B, C). The eight span complex I, ATP synthase, CoQ synthesis, and mitochondrial RNA processing. The paper does not discuss PGP. PGP is a frequent interactor with a costly knockout, but no other gene among 17,687 reached 8 of 10, and genes with a similar interaction rate reached a median of 1 (Fig. 1D, E). In an independent HEK293 screen, chloramphenicol, which blocks mitochondrial translation, deepened the cost of losing PGP (Fig. 2A, B) [6].\n\nThe interaction has clear limits. Knockouts that disturb mitochondrial DNA maintenance or transfer RNA modification, and drugs that deplete or stop transcribing mitochondrial DNA, left PGP loss neutral. So did activators of the mitochondrial protease ClpP, under which PGP guides were slightly but not significantly enriched (Fig. 2C). In another study, a drug that depletes mitochondrial iron made PGP loss protective [7]. PGP-inactive mouse cells also grow normally in low oxygen [8], a condition that shifts cells toward glycolysis. Any mechanism therefore has to explain why these cells tolerate hypoxia but not genetic OXPHOS defects. The pattern comes from an exploratory analysis of one map from one laboratory, and the mechanism has not been tested. An isogenic experiment would be the most direct test: knock out PGP in matched cells with and without a complex I, ATP synthase, or CoQ defect, and rescue with active or catalytically dead PGP.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of glycolysis with PGP and of the mitochondrial complexes hit by the query knockouts; PGP interaction scores across 222 HAP1 query knockouts with eight of ten OXPHOS-related queries below the threshold; the share of OXPHOS-related and non-mitochondrial queries with a negative interaction for PGP, GOT1, and PFKP; a genome-wide scatter in which PGP alone reaches eight OXPHOS-related queries; and the distribution of OXPHOS-related interactions among genes matched to PGP.",
+      "caption": "PGP knockout aggravates genetic OXPHOS defects in the HAP1 genetic interaction map, more consistently than any other gene. (A) PGP clears side products of glycolysis; the query knockouts with which it interacts hit complex I (I), CoQ synthesis (Q), ATP synthase (V), and mitochondrial RNA processing (R). (B) *PGP* qGI in each query knockout: 190 non-mitochondrial, 22 other mitochondrial, and 10 OXPHOS-related queries (current symbols ATP5PF and ATP5MG for ATP5J and ATP5L). Filled magenta and outlined gray points are negative calls (qGI < −0.3 and FDR < 0.1, dashed line); open magenta points are not called. The grouping of the ten OXPHOS-related queries is exploratory. (C) Share of OXPHOS-related and non-mitochondrial query knockouts with a negative call for *PGP* (8 of 10 against 17 of 190; one-sided Fisher P = 7.5 × 10⁻⁷) and for two published aggravators of respiratory-chain block, *GOT1* (7 of 10 against 8 of 190) and *PFKP* (6 of 10 against 26 of 190). (D) For each of 17,687 genes scored in all 200 of these queries, the share of non-mitochondrial queries with a negative call against the number of OXPHOS-related queries with one (jittered); the shaded band marks genes within a factor of 1.5 of the PGP rate. (E) Number of OXPHOS-related negative calls among the 432 genes in that band and among 569 genes whose knockout cost in non-mitochondrial backgrounds is within 0.25 of PGP's (median log2 fold change relative to the median gene, −1.25 for *PGP*).",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: HEK293 gene scores with and without chloramphenicol, with PGP falling below the diagonal; the distribution of chloramphenicol-specific scores with PGP in the far left tail; PGP percentiles across 14 drug screens grouped by lesion type; and PGP, GOT1, and PFKP gene effects in complex I-low and other cancer cell lines.",
+      "caption": "PGP loss aggravates drug lesions of the respiratory chain and of mitochondrial translation but not every mitochondrial lesion. (A) Gene scores (MAGeCK beta) in HEK293 cells after 15 days with vehicle or low-dose chloramphenicol; mitochondrial ribosome genes in violet; *GOT1* and *PFKP*, two published aggravators of respiratory-chain inhibition [2], in blue. (B) Chloramphenicol minus vehicle score for 19,112 genes and for 82 mitochondrial ribosome genes, which shift upward as expected when the drug masks their loss (one-sided Mann–Whitney P = 1.5 × 10⁻²¹); *PGP* is at the 0.25th percentile. (C) *PGP* percentile among genes in each screen (lower means more depleted under the lesion; log scale; dashed lines at the 25th and 75th percentiles), from K562 [2], NALM-6 [10][11], RKO [12], and HEK293 [6] screens; I, III, and V mark the complex a drug inhibits (antimycin plus oligomycin, III and V). (D) Gene effects (Chronos) in 89 DepMap lines in the lowest 15% of a lineage-centered complex I protein score and in 503 other lines; bars show medians and interquartile ranges. The *PFKP* results in A, B, and D are exploratory.",
+      "after": 3
+    },
+    {
+      "src": "fig3.png",
+      "alt": "Four-panel figure: a genome-wide scatter of interaction scores with the two complex I knockouts in which PFKP lies far below zero and PFKL and PFKM sit in the central cloud; the scores of the three phosphofructokinase isoforms across all query knockouts, with OXPHOS-related queries marked; the three isoforms' scores in K562 drug screens; and their gene effects in complex I-low and other cancer cell lines.",
+      "caption": "The calibrator *PFKP* keeps its published isoform selectivity when complex I is lost genetically. (A) qGI of 17,687 genes with the *FOXRED1* and *NDUFA2* knockouts in HAP1 cells, with *PGP* marked for reference; *PFKP* ranks 6th in both and *GOT1* 1st, while *PFKL* and *PFKM* sit near zero (dashed lines at −0.3). (B) qGI of each isoform with the 222 query knockouts: gray points are the 212 queries outside the ten OXPHOS-related ones (outlined when called), and magenta points the OXPHOS-related queries, filled when called (qGI < −0.3 and FDR < 0.1). *PFKP* is called with both complex I queries, all three ATP synthase queries, and *FASTKD3*; an interaction of phosphofructokinase-1 with ATP synthase had been reported in HeLa cells [22]. (C) Drug-modifier scores (dZ) of the isoforms in K562 screens with piericidin, metformin, antimycin, oligomycin, and antimycin plus oligomycin [2]; the dashed line marks the source's hit threshold (−2.4). (D) Gene effects of the isoforms in the 89 complex I-low and 503 other cancer cell lines of Fig. 2D; bars show medians and interquartile ranges. The isoform comparison extends the *PFKP* results in Fig. 1C and is exploratory."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "PGP knockout is a negative genetic interactor in 8 of 10 OXPHOS-related HAP1 knockout lines and in 17 of 190 unrelated ones.",
+      "body": "In the Billmann map [4], read from the BioGRID ORCS files [5], PGP was called negative (qGI below −0.3 at a false discovery rate, FDR, below 0.1, the authors' standard threshold) with the complex I subunit gene *NDUFA2* (qGI −0.70) and assembly-factor gene *FOXRED1* (−0.87), the ATP synthase genes *ATP5PF* (−1.39), *ATP5MG* (−1.12), and *ATPAF2* (−0.56), the CoQ synthesis genes *COQ7* (−0.67) and *COQ9* (−0.33), and *FASTKD3* (−0.79), which processes mitochondrial RNA. It was not called with *MPV17* (+0.15), which maintains mitochondrial DNA, or *NSUN3* (−0.13, FDR 0.65), which modifies a mitochondrial transfer RNA. Compared with 17 calls in 190 non-mitochondrial queries, the one-sided P is 7.5 × 10⁻⁷. Two published aggravators of respiratory-chain inhibition [2] behave the same way: *GOT1* was called in 7 of 10 OXPHOS-related queries against 8 of 190 (P = 3 × 10⁻⁷), and *PFKP* in 6 of 10 against 26 of 190 (P = 0.0014). The pattern does not extend to the 22 other mitochondrial queries (2 of 22, P = 0.61). The calibrator *PFKP* also keeps the isoform selectivity found by To and colleagues with drugs. Under OXPHOS inhibitors, cells lacking *PFKP* grew worse, while loss of the other phosphofructokinase-1 isoforms, *PFKL* and *PFKM*, was tolerated [2] (Fig. 3C). In the map, *PFKP* ranked 6th of 17,687 genes in both complex I queries (qGI −1.53 with *NDUFA2* and −1.25 with *FOXRED1*), below its lowest score in the 190 non-mitochondrial queries (−0.93). *PFKL* and *PFKM* were called in none of the ten OXPHOS-related queries, although *PFKM* is the most abundant of the three transcripts in HAP1 cells and *PFKP* makes up only 31% of the three (Fig. 3A, B).\n\nThe interaction is visible in raw fitness. PGP knockout alone slows HAP1 growth (median log2 fold change −1.25 relative to the median gene across non-mitochondrial backgrounds), and in the eight called OXPHOS-related backgrounds the value fell to between −1.58 and −3.06. As an exploratory check that the query lines carry a respiratory defect, we asked whether complex I genes themselves cost less to lose in each background, the masking expected when the complex is already impaired. They did in 8 of the 10 OXPHOS-related lines (one-sided P < 0.01), and PGP was a negative interactor in 7 of those 8, all but *MPV17*. Defining the query set by MitoCarta3.0 pathways [9] instead (OXPHOS, CoQ metabolism, and the mitochondrial DNA and gene-expression pathways) swaps *MPV17* for the complex I assembly factor *TMEM126A* and again gives 8 of 10. PGP did not interact with *TMEM126A* (qGI 0.04), whose knockout showed no complex I masking (P = 0.51). Leaving out PGP's own query screen gives 17 of 189 (P = 7.8 × 10⁻⁷).",
+      "limitations": "This is one map from one laboratory in one near-haploid cell line, and the grouping of the ten queries is exploratory. Only ten OXPHOS-related queries exist, and two show nothing. The Fisher test treats the query screens as interchangeable, whereas OXPHOS-related screens call more genes (79 to 539 negative calls per screen, median 332, against a median of 179), so its P is nominal. The comparison with every other gene in the next section allows for this.",
+      "data": "BioGRID ORCS 2.0.19: 222 HAP1 query screens of Billmann et al. 2026; MitoCarta3.0; DepMap Public 24Q4 RNA expression (HAP1)",
+      "method": "qGI (score 1), FDR (score 2), and log2 fold change (score 3) were read per query screen and matched by Entrez ID. Queries were classed as mitochondrial when the Entrez ID of the query gene, taken from the screen record, is in MitoCarta3.0: 32 queries, the 10 OXPHOS-related and 22 others. The ten OXPHOS-related queries form a curated list drawn from these 32; *TMEM126A*, a complex I assembly factor that fits the same description, is among the 22 others, and the MitoCarta3.0 pathway definition in the body includes it. P values are one-sided Fisher (hypergeometric) tests of OXPHOS-related against non-mitochondrial calls. The masking check compares the qGI of MitoCarta3.0 complex I subunits and assembly factors with all other genes in each query screen (one-sided Mann–Whitney). Ranks are among all library genes scored in a query, lowest qGI first."
+    },
+    {
+      "heading": "No other gene in the map interacts with as many OXPHOS-related knockouts, including genes that interact as often or cost as much to lose.",
+      "body": "PGP interacts with many genes. It was called negative in 8.9% of non-mitochondrial queries, at the 99th percentile of genes, and has some call in 18% of all 222. The OXPHOS-related backgrounds are also sicker, with a median of 332 negative calls per query, compared with 179 for non-mitochondrial queries, so a frequent interactor could pick up OXPHOS calls by chance. Comparing PGP with every other gene controls for both. Among 17,687 genes scored in all 200 queries, PGP is the only one called in 8 or more of the 10 OXPHOS-related queries, and it ranks 3rd by the one-sided P, after *GOT1* and *HADHA*. *PFKP* ranks 52nd.\n\nAmong the 432 genes whose non-mitochondrial call rate lies within a factor of 1.5 of PGP's (6.0% to 13.4%), the median number of OXPHOS-related calls is 1, and only 3 genes, PGP included, reach 6 or more. Among the 569 genes whose knockout cost in non-mitochondrial backgrounds lies within 0.25 of PGP's, the median is 0 (Fig. 1D, E).",
+      "limitations": "These comparisons rule out frequency and knockout cost as simple explanations, but not a stronger 'sick with sick' effect peculiar to PGP. They say nothing about mechanism.",
+      "data": "BioGRID ORCS 2.0.19: Billmann et al. 2026 HAP1 query screens",
+      "method": "For each gene with a qGI in all 10 OXPHOS-related and 190 non-mitochondrial queries, we counted negative calls in each set and computed the one-sided Fisher P. Knockout cost is the median log2 fold change minus the screen median across non-mitochondrial queries."
+    },
+    {
+      "heading": "In an independent HEK293 screen, blocking mitochondrial translation with chloramphenicol deepens the cost of losing PGP.",
+      "body": "Monteuuis and colleagues screened HEK293 cells genome-wide for 15 days under low-dose chloramphenicol, actinonin, or both, against a vehicle arm [6]. The screen behaves as expected for an OXPHOS lesion. The 82 mitochondrial ribosome genes scored higher under chloramphenicol than other genes (one-sided Mann–Whitney P = 1.5 × 10⁻²¹), as expected when the drug already removes what their loss would remove. PGP's chloramphenicol-minus-vehicle score was −0.285, at the 0.25th percentile of 19,112 genes. With actinonin plus chloramphenicol it was at the 0.6th percentile and with actinonin alone at the 23rd. The absolute scores show aggravation rather than masking. PGP knockout was mildly depleted with vehicle (beta −0.251) and more so with chloramphenicol (−0.536, 4.7th percentile). Of two published aggravators of respiratory-chain inhibition [2], *PFKP* moved the same way (−0.63 to −1.32; 0.02nd percentile), while *GOT1* did not (19th percentile). In the K562 chloramphenicol screen, PGP had a differential z score (dZ) of −1.93 (0.07th percentile), short of the source's hit threshold [2].",
+      "limitations": "This is one screen. One of the two calibrator genes, *GOT1*, did not behave as expected, and chloramphenicol has effects beyond the mitochondrial ribosome.",
+      "data": "GEO GSE261899 (MAGeCK MLE gene summary, Monteuuis et al. 2025); MitoCarta3.0; BioGRID ORCS screen 1368 (To et al. 2019)",
+      "method": "The drug-specific score is the treatment beta minus the vehicle beta; percentiles are among all genes with both values. One cell with a spreadsheet-converted value was set to missing."
+    },
+    {
+      "heading": "The published drug-lesion form reproduces, but lesions of mitochondrial DNA and ClpP activation leave PGP loss neutral, and iron depletion makes it protective.",
+      "body": "In the K562 screens of To and colleagues [2], PGP had dZ scores of −2.84 under piericidin, a complex I inhibitor (the only one past the source's −2.4 hit threshold), −2.34 under metformin, −1.52 under antimycin, and −1.45 under oligomycin. In a NALM-6 screen with the complex I inhibitor mubritinib [10], PGP scored −2.31 (0.17th percentile; FDR 0.48). Other lesions give different results. In NALM-6 screens with the ClpP activators ONC201 and ONC212 [11], PGP knockout was enriched rather than depleted (percentiles 94.0 and 93.8), though it was not a hit in either screen. *CLPP* itself scored in the top 1%. Garciaz and colleagues found that PGP loss protected cells against ironomycin, which depletes mitochondrial iron [7]. Ethidium bromide, which depletes mitochondrial DNA, gave a dZ of +0.68 [2], and the mitochondrial transcription inhibitor IMT1 gave a log2 fold change of −0.23 (P = 0.26) in RKO cells [12] (Fig. 2C).",
+      "limitations": "The screens differ in cell line, dose, duration, and scoring, so their percentiles are not calibrated against each other. The drug results are context for the genetic claim, and the boundary they draw is empirical.",
+      "data": "BioGRID ORCS 2.0.19: K562 screens 1364 and 1367 to 1372 (To et al. 2019), NALM-6 screens 2002 (Baccelli et al. 2019), 1365 and 1366 (Jacques et al. 2020), RKO screen 2573 (Mennuni et al. 2022)",
+      "method": "Scores as deposited (dZ, RANKS, or log2 fold change). Percentiles are among all genes, or among genes with a nonzero score for the RANKS screens of ONC201 and ONC212."
+    },
+    {
+      "heading": "Cancer cell lines with low complex I protein lean slightly more on PGP, but this test is weakly calibrated.",
+      "body": "We scored 592 cancer cell lines with CRISPR data [13] by the mean z score of 36 complex I subunits in ProCan proteomics [14], centered within lineage. PGP was more essential in the 89 lines in the lowest 15% than in the other 503 (one-sided P = 0.029; mean Chronos gene effect −0.15 against −0.08). The positive control passed, since complex I genes themselves were less essential in these lines (P = 0.0062). The calibrator *GOT1* was not more essential (P = 0.45). *PFKP*, an exploratory calibrator, was (P = 0.0026), whereas *PFKL* (P = 0.82) and *PFKM* (P = 0.84) were not (Fig. 3D). Across all genes, 4.6% reach P < 0.05 in this direction, and PGP ranks 474th of 17,916 (Fig. 2D).",
+      "limitations": "The effect is small and correlational, and the main calibrator failed. Whether tumors that lose complex I without a mutation depend on PGP is therefore not established, and the claim here rests on the genetic and translation-block results.",
+      "data": "DepMap Public 24Q4 CRISPR gene effects and models; ProCan-DepMapSanger averaged protein matrix (Gonçalves et al. 2022); MitoCarta3.0 complex I subunits",
+      "method": "z scores per protein across lines; lines with at least 10 measured complex I subunits; lineages with fewer than 5 lines pooled. Gene effects were ranked across lines and centered within lineage, and groups were compared by one-sided Mann–Whitney tests."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The pattern comes from one interaction map in one near-haploid cell line, and the grouping of the ten queries is exploratory.",
+      "body": "All of the genetic evidence comes from the HAP1 map of one laboratory [4]. The grouping of OXPHOS-related queries is exploratory, there are only ten of them, and two show nothing. The comparisons with frequency- and cost-matched genes rule out simple artifacts, but not a “sick with sick” effect peculiar to PGP in sickly backgrounds. Until an isogenic experiment or a second genetic map shows the same thing, the finding rests on an exploratory analysis of one dataset."
+    },
+    {
+      "heading": "Several mitochondrial lesions leave PGP loss neutral or protective, and hypoxia does not hurt PGP-inactive cells.",
+      "body": "Lesions of mitochondrial DNA maintenance and transcription and ClpP activators left PGP loss neutral, and a drug that depletes mitochondrial iron made it protective [7]. PGP-inactive mouse cells grow normally in low oxygen [8], although hypoxia should push them toward glycolysis much as respiratory defects do. No mechanism yet explains why some OXPHOS lesions sensitize cells and others do not. It therefore remains open whether the interaction reflects respiration at all or some feature of the particular HAP1 knockout lines."
+    },
+    {
+      "heading": "In cancer cell lines with low complex I protein, the dependence on PGP is weak and poorly calibrated.",
+      "body": "Lines in the lowest 15% for complex I protein leaned only slightly more on PGP (P = 0.029), PGP ranked 474th of 17,916 genes for this contrast, and the calibrator *GOT1* failed. The HEK293 translation-block result is a single screen in which *GOT1* also failed to behave as expected [6]. The available data therefore do not show that tumors with OXPHOS defects need PGP, the step on which any therapeutic use depends."
+    },
+    {
+      "heading": "PGP is needed by normal cells, and the only inhibitor also hits the ferroptosis suppressor FSP1.",
+      "body": "PGP knockout alone slows HAP1 growth, and loss of Pgp activity is lethal in mouse embryos [8], so a systemic inhibitor could harm normal tissues. The only tool compound also inhibits FSP1 [16][3], which would confound any test of PGP itself. The clearest candidates, oncocytic thyroid carcinomas with complex I mutations [15], are a small group, and the window between harming those tumors and harming normal cells is unknown."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Look up *PGP* in other public screens",
+        "plan": "Look up *PGP* in the published CRISPR screen of complex I-mutant Hürthle carcinoma cells [21] and in other public CRISPR screens of cells carrying OXPHOS gene mutations, scoring it against calibrator genes and genes with a similar knockout cost, as in the HEK293 analysis.",
+        "outcomes": "Depletion of *PGP* guides in complex I-mutant cells would extend the genetic form beyond one map and one cell line. Depletion in some screens only would point to context, such as cell line or growth medium. No depletion in the Hürthle cells would weigh against PGP mattering in oncocytic tumors, though it would not refute the HAP1 result."
+      },
+      {
+        "title": "Test isogenic OXPHOS mutants with rescue",
+        "plan": "In HAP1 or HEK293 cells, make *NDUFA2*-, *ATP5PF*-, and *COQ7*-knockout derivatives next to the parental line, knock out *PGP* with two guides in each, and run a 14-day competitive growth assay with rescue by wild-type or catalytically dead PGP. Measure 4-phosphoerythronate, 2-phospho-L-lactate, and glycerol-3-phosphate.",
+        "outcomes": "If PGP loss slows mutant lines at least twice as much as the parental line in two or more lesion classes, and wild-type but not dead PGP removes the excess, the interaction would be established and tied to PGP's activity. Rescue by dead PGP would point to a non-catalytic role, and slowing no more than 1.5-fold would confine the result to the screens."
+      },
+      {
+        "title": "Test patient-relevant cells and tumors",
+        "plan": "Deplete *PGP* in complex I-mutant oncocytic thyroid cancer cells, in culture and as xenografts, and in fibroblasts from patients with complex I, ATP synthase, or CoQ defects, beside matched controls and with active or dead PGP rescue. Measure growth, ATP, glycolytic and pentose phosphate flux by isotope tracing, and the side products PGP removes.",
+        "outcomes": "Slower growth and energy stress in mutant cells only, reversed by active PGP, would make PGP a candidate target in tumors with these mutations and a possible modifier in patient cells. Effects in culture but not in xenografts would suggest the tumor environment, such as low oxygen, rescues the cells, and no effect would confine the interaction to engineered lines."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which tumors would be candidates for a PGP inhibitor?",
+      "a": "Oncocytic (Hürthle cell) thyroid carcinomas often carry mitochondrial DNA mutations that disable complex I [15], so cell lines from these tumors are the natural first test. Only a tool inhibitor of PGP exists, and it also inhibits the ferroptosis suppressor FSP1 [16][3], so a cleaner compound would be needed before any study in animals."
+    },
+    {
+      "q": "What links PGP to respiration?",
+      "a": "Brenner and colleagues propose that PGP loss blocks glycolysis and forces cells onto OXPHOS [3]. PGP also acts as a glycerol-3-phosphate phosphatase [17], the exit step of a glycerol shunt that helps cells regenerate NAD+ when the respiratory chain fails [18][19]. Rescue with catalytically dead PGP and measurement of its substrates would separate these. Results in low oxygen conflict: PGP-inactive mouse cells grow normally in hypoxia [8], whereas blocking glycerol-3-phosphate phosphatase slowed cell proliferation under hypoxia in another study [19]."
+    },
+    {
+      "q": "Could PGP modify mitochondrial disease?",
+      "a": "If the genetic interaction holds in patients' cells, variants that lower PGP activity could worsen OXPHOS disorders. An engineered algal enzyme that runs the glycerol-3-phosphate and glycerol shunts supports the growth of cells under respiratory-chain inhibition and of patient fibroblasts with mitochondrial dysfunction [20], but endogenous PGP has not been studied in patient cohorts. Loss of Pgp activity is lethal in mouse embryos [8], so complete loss is unlikely to be seen in patients."
+    }
+  ],
+  "prior_art": "To and colleagues listed PGP, as a regulator of glycolysis, among the genes whose loss aggravates the toxicity of mitochondrial inhibitors in K562 leukemia cells [2], where loss of *PFKP* did the same and loss of the other phosphofructokinase-1 isoforms was tolerated. Brenner and colleagues showed that complex I, III, or V inhibitors cause energy stress in PGP-knockout cells, which they attribute to a glycolytic block, and proposed that highly glycolytic cells may respond particularly well to PGP inhibition [3]. Collard and colleagues had identified PGP as the enzyme that destroys toxic glycolytic side products [1]. The HAP1 values used here are public [4][5], but the paper does not discuss PGP. We add the genetic form, in which knockout of complex I, ATP synthase, or CoQ genes sensitizes cells to PGP loss, its specificity across the map, and the HEK293 translation-block result, together with the limits set by lesions where PGP loss is neutral or protective [7]. The isoform-selective interaction of *PFKP* with genetic complex I loss (Fig. 3) is also new, but two other models do not show it: a CRISPR screen of complex I-mutant Hürthle carcinoma cells did not deplete phosphofructokinase genes, which the authors attribute to redundant paralogs [21], and an RNA interference screen in HeLa cells treated with a phosphofructokinase-1 inhibitor found ATP synthase subunits but no other respiratory-chain complex [22].",
+  "data": [
+    {
+      "name": "BioGRID ORCS 2.0.19",
+      "detail": "222 HAP1 query-knockout screens of Billmann et al. 2026 (qGI, FDR, log2 fold change); K562 screens of To et al. 2019; NALM-6 screens of Baccelli et al. 2019 and Jacques et al. 2020; RKO screen of Mennuni et al. 2022.",
+      "links": [
+        {
+          "label": "orcs.thebiogrid.org",
+          "url": "https://orcs.thebiogrid.org/"
+        }
+      ]
+    },
+    {
+      "name": "GEO GSE261899 (Monteuuis et al. 2025)",
+      "detail": "MAGeCK MLE gene summary of genome-wide HEK293 screens with vehicle, chloramphenicol, actinonin, or both (19,112 genes).",
+      "links": [
+        {
+          "label": "GSE261899",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261899"
+        }
+      ]
+    },
+    {
+      "name": "MitoCarta3.0",
+      "detail": "Inventory of 1,136 human mitochondrial genes and their pathways, used to class query genes and to define control gene sets.",
+      "links": [
+        {
+          "label": "broadinstitute.org/mitocarta",
+          "url": "https://www.broadinstitute.org/mitocarta"
+        }
+      ]
+    },
+    {
+      "name": "DepMap Public 24Q4 and ProCan-DepMapSanger proteomics",
+      "detail": "Chronos CRISPR gene effects, model annotations, and RNA expression; averaged protein matrix (8,498 proteins) for 592 lines with both.",
+      "links": [
+        {
+          "label": "depmap.org/portal/data_page",
+          "url": "https://depmap.org/portal/data_page/"
+        },
+        {
+          "label": "figshare 19345397",
+          "url": "https://doi.org/10.6084/m9.figshare.19345397"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Collard et al. 2016, Nature Chemical Biology. “A conserved phosphatase destroys toxic glycolytic side products in mammals and yeast.”",
+      "url": "https://doi.org/10.1038/nchembio.2104"
+    },
+    {
+      "n": 2,
+      "text": "To et al. 2019, Cell. “A compendium of genetic modifiers of mitochondrial dysfunction reveals intra-organelle buffering.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.10.032"
+    },
+    {
+      "n": 3,
+      "text": "Brenner et al. 2026, Science Advances. “Metabolic rewiring driven by phosphoglycolate phosphatase deletion inhibits ferroptosis.”",
+      "url": "https://doi.org/10.1126/sciadv.aeb2368"
+    },
+    {
+      "n": 4,
+      "text": "Billmann et al. 2026, Cell. “Global genetic interaction network of a human cell maps conserved principles and informs functional interpretation of gene co-essentiality profiles.”",
+      "url": "https://doi.org/10.1016/j.cell.2026.03.044"
+    },
+    {
+      "n": 5,
+      "text": "Oughtred et al. 2021, Protein Science. “The BioGRID database: a comprehensive biomedical resource of curated protein, genetic, and chemical interactions.”",
+      "url": "https://doi.org/10.1002/pro.3978"
+    },
+    {
+      "n": 6,
+      "text": "Monteuuis et al. 2025, Nature Communications. “Vacuolar-type H+-ATPase-mediated extra-organellar buffering resolves mitochondrial dysfunction.”",
+      "url": "https://doi.org/10.1038/s41467-025-66656-1"
+    },
+    {
+      "n": 7,
+      "text": "Garciaz et al. 2022, Cancer Discovery. “Pharmacologic reduction of mitochondrial iron triggers a noncanonical BAX/BAK-dependent cell death.”",
+      "url": "https://doi.org/10.1158/2159-8290.CD-21-0522"
+    },
+    {
+      "n": 8,
+      "text": "Segerer et al. 2016, Scientific Reports. “An essential developmental function for murine phosphoglycolate phosphatase in safeguarding cell proliferation.”",
+      "url": "https://doi.org/10.1038/srep35160"
+    },
+    {
+      "n": 9,
+      "text": "Rath et al. 2021, Nucleic Acids Research. “MitoCarta3.0: an updated mitochondrial proteome now with sub-organelle localization and pathway annotations.”",
+      "url": "https://doi.org/10.1093/nar/gkaa1011"
+    },
+    {
+      "n": 10,
+      "text": "Baccelli et al. 2019, Cancer Cell. “Mubritinib targets the electron transport chain complex I and reveals the landscape of OXPHOS dependency in acute myeloid leukemia.”",
+      "url": "https://doi.org/10.1016/j.ccell.2019.06.003"
+    },
+    {
+      "n": 11,
+      "text": "Jacques et al. 2020, Genetics. “Imipridone anticancer compounds ectopically activate the ClpP protease and represent a new scaffold for antibiotic development.”",
+      "url": "https://doi.org/10.1534/genetics.119.302851"
+    },
+    {
+      "n": 12,
+      "text": "Mennuni et al. 2022, EMBO Reports. “Metabolic resistance to the inhibition of mitochondrial transcription revealed by CRISPR-Cas9 screen.”",
+      "url": "https://doi.org/10.15252/embr.202153054"
+    },
+    {
+      "n": 13,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 14,
+      "text": "Gonçalves et al. 2022, Cancer Cell. “Pan-cancer proteomic map of 949 human cell lines.”",
+      "url": "https://doi.org/10.1016/j.ccell.2022.06.010"
+    },
+    {
+      "n": 15,
+      "text": "Gopal et al. 2018, Cancer Cell. “Widespread chromosomal losses and mitochondrial DNA alterations as genetic drivers in Hürthle cell carcinoma.”",
+      "url": "https://doi.org/10.1016/j.ccell.2018.06.013"
+    },
+    {
+      "n": 16,
+      "text": "Jeanclos et al. 2022, Nature Communications. “Glycolytic flux control by drugging phosphoglycolate phosphatase.”",
+      "url": "https://doi.org/10.1038/s41467-022-34228-2"
+    },
+    {
+      "n": 17,
+      "text": "Mugabo et al. 2016, Proceedings of the National Academy of Sciences USA. “Identification of a mammalian glycerol-3-phosphate phosphatase: role in metabolism and signaling in pancreatic β-cells and hepatocytes.”",
+      "url": "https://doi.org/10.1073/pnas.1514375113"
+    },
+    {
+      "n": 18,
+      "text": "Liu et al. 2021, Cell Metabolism. “Glycerol-3-phosphate biosynthesis regenerates cytosolic NAD+ to alleviate mitochondrial disease.”",
+      "url": "https://doi.org/10.1016/j.cmet.2021.06.013"
+    },
+    {
+      "n": 19,
+      "text": "Zhai et al. 2025, Nature Cell Biology. “AMPK-regulated glycerol excretion maintains metabolic crosstalk between reductive and energetic stress.”",
+      "url": "https://doi.org/10.1038/s41556-024-01549-x"
+    },
+    {
+      "n": 20,
+      "text": "Pan et al. 2026, Nature Metabolism. “A genetically encoded bifunctional enzyme mitigates redox imbalance and lipotoxicity.”",
+      "url": "https://doi.org/10.1038/s42255-025-01450-3"
+    },
+    {
+      "n": 21,
+      "text": "Frank et al. 2023, Cancer Discovery. “Mitochondrial-encoded complex I impairment induces a targetable dependency on aerobic fermentation in Hürthle cell carcinoma of the thyroid.”",
+      "url": "https://doi.org/10.1158/2159-8290.CD-22-0982"
+    },
+    {
+      "n": 22,
+      "text": "Kobayashi et al. 2023, Cancer Science. “RNAi screening reveals a synthetic chemical–genetic interaction between ATP synthase and PFK1 in cancer cells.”",
+      "url": "https://doi.org/10.1111/cas.15713"
+    }
+  ],
+  "sketch": "sketches/pgp-oxphos-defects.svg"
+}

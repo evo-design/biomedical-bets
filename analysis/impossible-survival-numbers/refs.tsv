@@ -1,0 +1,24 @@
+# References for content/bets/impossible-survival-numbers.json, in order of first citation ([1] to [20]).
+# Columns: key, DOI, words that must appear in the CrossRef title. Check: python3 shared/bibcheck.py analysis/impossible-survival-numbers/refs.tsv
+# References without a DOI (registry records, drug labels, regulatory reports, software repositories) are listed as
+# comments with the URL and how each value used was read.
+zarin2011	10.1056/NEJMsa1012065	ClinicalTrials.gov Results Database
+qin2023	10.1080/00031305.2022.2070279	Kaplan–Meier Product–Limit Estimator
+# [3] nct01721772	https://clinicaltrials.gov/study/NCT01721772	registry snapshot (API v2, data timestamp 2026-12-28); outcome measures 3, 6, and 9 read by 10_cases.py
+robert2015	10.1056/NEJMoa1412082	Nivolumab in Previously Untreated Melanoma
+# [5] fdalabel2018	https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/761034s009lbl.pdf	downloaded by fetch_data.sh; IMpower150 table read from the text layer by 10_cases.py (page in results/cases.json)
+# [6] fdalabel2026	https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761034s065lbl.pdf	downloaded by fetch_data.sh; read by 10_cases.py
+# [7] ema2019	https://www.ema.europa.eu/en/documents/variation-report/tecentriq-h-c-004143-ii-0007-g-epar-assessment-report-variation_en.pdf	EMA/180402/2019; downloaded by fetch_data.sh; Table 17 read by 10_cases.py
+socinski2021	10.1016/j.jtho.2021.07.009	IMpower150 Final Overall Survival
+# [9] nct02366143	https://clinicaltrials.gov/study/NCT02366143	registry snapshot; outcome measure 3 analysis read by 10_cases.py
+# [10] ema_opdivo	https://www.ema.europa.eu/en/documents/variation-report/opdivo-vr-0000304938-epar-assessment-report-variation_en.pdf	EMA/VR/0000304938; downloaded by fetch_data.sh; discussion (p. 71) and Tables 16 and 35 read by 10_cases.py
+# [11] ema_trodelvy	https://www.ema.europa.eu/en/documents/variation-report/trodelvy-vr-0000320818-epar-assessment-report-variation_en.pdf	EMA/VR/0000320818; downloaded by fetch_data.sh; Figure 39 read from the text layer, Figure 38 transcribed (cases_transcribed.tsv)
+tierney2025	10.1186/s13643-025-02752-z	summary time-to-event data into meta-analysis
+brown2017	10.1177/1948550616673876	The GRIM Test
+heathers2018	10.7287/peerj.preprints.26968v1	SPRITE
+nuijten2016	10.3758/s13428-015-0664-2	prevalence of statistical reporting errors
+georgescu2018	10.1093/bioinformatics/btx811	discrepancies between published ratios
+# [17] ctgcheck	https://github.com/elric/ctgcheck	README read December 28, 2026: p-values against the estimate and interval of the same analysis in ClinicalTrials.gov results; 204 of 9,283 trials flagged; no survival-estimate checks
+# [18] ctgovaudit	https://github.com/munimtechnologies/ctgov-audit	README read December 28, 2026: version 0.1.0 dated 2026-10-14; inverted intervals, estimates outside their intervals, negative or impossible standard deviations; no counts yet; no survival-estimate checks
+wilkinson2026	10.1136/bmj-2026-100611	INSPECT-SR
+vervolgyi2011	10.1186/1471-2288-11-130	loss to follow-up information

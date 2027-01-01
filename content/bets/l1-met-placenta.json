@@ -1,0 +1,271 @@
+{
+  "slug": "l1-met-placenta",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Drug safety",
+  "topics": [
+    "Transposable elements",
+    "Placenta",
+    "Target safety"
+  ],
+  "title": "The placenta may make L1-MET, a supposedly tumor-only antisense drug target that test animals cannot make",
+  "short": "L1-MET in placenta",
+  "card": "Antisense cancer drugs against L1-MET assume healthy tissues lack it, yet 33 of 59 well-covered placentas made it at tumor-like levels. Species used in pregnancy safety tests cannot make it.",
+  "significance": "The placenta may make L1-MET, an RNA described as absent from healthy tissue and therefore chosen as a tumor-only drug target. Antisense drugs designed to destroy L1-MET rely on that absence to spare normal cells. Yet in public sequencing data, normal placental villi make it at levels similar to tumors, while most adult organs do not. A drug reaching the placenta during pregnancy would find its target there, and standard animal testing could not reveal the consequences. The macaque monkeys, mice, and rats used to judge drug risks in pregnancy cannot make L1-MET, so effects that act through it could only be studied in human placental cells and tissue. Other cancer targets made from primate-specific transposons may share this blind spot.",
+  "summary": "Antisense drugs aimed at L1-MET assume that healthy tissues do not make it, and we propose that this premise fails in the placenta. Normal placental villi make this RNA at tumor-like levels, and the species used for reproductive safety testing lack the element that produces it. Animal studies therefore could not reveal any placental effect that acts through L1-MET. L1-MET is a form of *MET* RNA that starts inside a LINE-1 retrotransposon (an L1PA2 copy) in *MET* intron 2, from the element's antisense promoter, once that promoter loses DNA methylation [1][2][3]. It has been found in bladder and aggressive breast cancers [1][4], and antisense gapmers against it kill cancer cells [5], with their selectivity attributed to its absence from normal tissues [5][6]. Placental L1-MET has been noted only in passing: one of the first two L1-MET cDNAs came from a placental library, and placenta was named, with data not shown, as the one normal tissue that expressed it [1]. No one had measured how much L1-MET the placenta makes, or whether adult organs lack it once sequencing depth is taken into account.\n\nCounting the L1-MET splice junction in public RNA-seq at matched sequencing depth, we found it in 21.5% of well-covered tumors but in only 2 of 19,010 adult GTEx samples. If every sample spliced it at the median share of positive tumors, 2,108.5 positives were expected, or 452.9 if only 21.5% did (Fig. 1B). Of 62 well-covered sequencing runs of normal placental tissue from 14 studies, 36 were positive (33 of 59 placentas), in 7 studies. Chorionic villi spliced L1-MET at a tumor-like share, and maternal tissue was nearly negative (Fig. 1B,C). The gapmers' target is L1-MET exon 2, which lies inside *MET* intron 2, so every placental L1-MET molecule carries it. It is also present in nascent *MET* pre-mRNA, which the gapmers cannot tell apart from L1-MET [5]. Adult tissues splice it into 3.2% of *MET* mRNA, compared with 13.5% in villi, where almost all of it comes from the L1 promoter (Fig. 2). Macaques, mice, and rats lack the L1PA2, and macaques also lack the exon's splice donor (Fig. 1A). Measuring L1-MET in villous trophoblast and treating trophoblast organoids with a gapmer would show whether the drugs act on the placenta at all.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of the L1-MET transcript starting inside an L1PA2 element in MET intron 2, L1-MET prevalence in well-covered tumors, adult tissues, and placenta, pooled L1-MET share by tumor and placental group, placental retroelement control junctions, and the placental prevalence of matched random tumor junctions.",
+      "caption": "L1-MET is spliced in normal placenta at a tumor-like share but almost never in adult tissues. (A) Schematic of the *MET* 5′ region (not drawn to scale). The L1PA2 in intron 2 lies on the strand opposite *MET*; its antisense promoter starts L1-MET, whose first junction (J1, chr7:116724165-116724771) joins the L1 to L1-MET exon 2, which splices to *MET* exon 3 (J2). L1-MET exon 2 is exactly the gapmer target region (SEQ ID NO:1) of US 12,454,692 B2. The same exon is also spliced at a low level from *MET* exon 2 (dashed). The canonical exon 2 to 3 junction is the depth reference. The species row shows whether the L1PA2 is present at the orthologous site (UCSC net alignments) and the macaque splice donor of the target exon. (B) Share of well-covered samples (at least 41 exon 2 to 3 reads, giving 90% power to detect J1 at the median tumor share of 8.75%) with at least 2 J1 reads, with Wilson 95% intervals; counts at right. Three placentas contribute two runs each; the placenta row counts each once, the other placental rows count runs, and the first-trimester row excludes the 5 decidua runs. Of the 168 well-covered GTEx samples, 127 are cultured fibroblasts. (C) Pooled J1 / (J1 + exon 2 to 3) reads over all runs of each group. At the tumor share, 147.5 J1 reads were expected in all maternal samples (5 observed), 65.4 in endometrial stroma (0 observed), and 150.9 in the immortalized trophoblast line HTR-8/SVneo (0 observed). Adult epithelium: the highest pooled share among 11 SRA studies of non-cancer tissue or primary cells (nasal cells of healthy adults). (D) Placenta-restricted retroelement-driven junctions in 365 deep placental tissue runs and in the GTEx tissue where each is most frequent; EGFRvIII is a tumor-restricted negative control (0 of 365 placental runs, 32 of 157 deep glioblastomas). (E) Placental prevalence of 4,989 random unannotated junctions on chromosomes 1, 2, and 10 to 20, matched to J1 on TCGA sample count and rarity in GTEx and scored in the same 730 placental tissue runs as J1 (vertical line, 20.5% of runs at this lower average depth); 13 were as frequent as J1. Counts are on a log scale.",
+      "after": 1
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Two bar charts of the share of MET exon 2 to 3 reads that include the gapmer target exon, split into reads from the L1PA2 promoter and from canonical MET exons: tumors, placental villi, decidua, endometrial stroma, adjacent normal tissue, GTEx and fibroblasts, and each of 30 GTEx tissues.",
+      "caption": "The gapmer target exon is in ordinary *MET* mRNA of every adult tissue at low levels, and the L1-MET form adds a large part in tumors and placental villi and, on few reads, in testis and bladder. Target-exon share = reads leaving L1-MET exon 2 for *MET* exon 3 (J2) / (J2 + canonical exon 2 to 3 reads), pooled over each group. Bars are split by where the reads entering the exon start: inside the L1PA2 (L1-MET, magenta) or at canonical *MET* exon 1 or 2 (gray). (A) TCGA primary tumors (9.3%), placental villi (13.5%), decidua, decidualized endometrial stroma, TCGA adjacent normal tissue, all GTEx samples (3.2%), and GTEx cultured fibroblasts (1.1%), the cell type of the patent's MRC5 normal control. (B) The 30 GTEx tissues with at least 500 exon 2 to 3 reads (1.1% to 5.6%). Smaller L1-MET parts appear in decidua, TCGA adjacent normal tissue, and several GTEx tissues, the largest in transverse colon (1.12%). Among the 24 tissues with fewer reads (not shown), testis and bladder had target-exon shares of 20.8% and 17.9%, with L1-MET parts of 14.2% and 14.9%, from 17 and 10 reads entering the exon from the L1 (156 and 119 exon 2 to 3 reads over 410 and 21 samples).",
+      "after": 2
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "L1-MET is common in carcinomas and nearly absent from adult tissues once sequencing depth is taken into account.",
+      "body": "L1-MET makes up a minority of *MET* RNA, so a sample without L1-MET reads is informative only if it has enough *MET* reads. We used the canonical *MET* exon 2 to 3 junction as the depth reference in Snaptron junction tables built from recount3 [7][8]. In TCGA primary tumors with L1-MET, the median share of J1 among J1 plus exon 2 to 3 reads was 8.75% (663 tumors with at least 20 exon 2 to 3 reads). At that share, 41 exon 2 to 3 reads give a 90% chance of seeing at least 2 J1 reads. J1 was present in 1,262 of 10,150 primary tumors and in 383 of 1,783 well-covered ones (21.5%), led by esophageal (62.5% of 128), lung squamous (60.0% of 65), head and neck (50.0% of 96), and stomach carcinomas (47.2% of 246) (Fig. 1B). None of 108 well-covered TCGA adjacent normal samples was positive.\n\nIn GTEx v8 [9], only 168 of 19,010 samples were well covered, 127 of them cultured fibroblasts, and none was positive. Summing the detection probability over every GTEx sample, 2,108.5 positives were expected if every adult sample spliced J1 at the median share of positive tumors, or 452.9 if only 21.5% did, as among well-covered tumors. Only 2 were seen (one bladder and one vagina sample). In lung alone, 107.3 were expected and 0 seen. Across 12 combinations of read threshold, tumor share, and depth reference, the observed-to-expected ratio stayed at or below 0.0348 (power changes only which samples count as well covered).",
+      "limitations": "Few adult tissue samples are well covered, so the GTEx result rests on the pooled expectation, which assumes that L1-MET would make up the same share of *MET* RNA as in tumors. Trace expression is not excluded: RT-PCR of pooled-tissue cDNA panels has detected L1-MET in normal lung, pancreas, and liver [10], a study of hepatocellular carcinoma found no significant difference in L1-MET between tumors and non-tumor liver [11], and it has been found in histologically normal urothelium of tumor-bearing bladders [1][12].",
+      "data": "Snaptron junction tables (recount3): tcgav2 (TCGA) and gtexv2 (GTEx v8, K562 cell-line samples excluded); GENCODE v44.",
+      "method": "J1 = chr7:116724165-116724771 (GRCh38, plus strand), positive at 2 or more reads. Tumor share = median J1 / (J1 + exon 2 to 3) among positive primary tumors with at least 20 exon 2 to 3 reads. A sample is well covered when the Poisson probability of at least 2 J1 reads at that share is at least 0.9; expected positives are the sum of this probability over samples. Sensitivity settings: 2, 3, or 5 reads; power 0.8, 0.9, or 0.95; full or quarter tumor share; exon 2 to 3 or exon 1 to 2 as reference."
+    },
+    {
+      "heading": "Normal placental tissue splices L1-MET at a tumor-like share, in several independent studies and on the fetal side.",
+      "body": "A large language model labeled 276 candidate SRA studies from their metadata, blind to the junction counts, and we kept 730 runs of normal placental tissue from 34 studies; cell lines, cultured cells, and explants were analyzed separately. Of 62 well-covered placental runs from 14 studies, 36 were positive (58.1%; 95% interval 45.7% to 69.5%), in 7 studies. Counting each placenta once, 33 of 59 were positive (55.9%; 33.3% to 70.4% when studies were resampled), and leaving out any one study kept the run-level prevalence at or above 55.4%. Positives were common in first-trimester villous or whole placenta (17 of 32), at term (15 of 20 runs; 14 of 19 placentas), and in chorionic villi (23 of 39 runs), whereas 0 of 5 well-covered decidua samples were positive (Fig. 1B). Runs from pregnancies recorded as uncomplicated gave 27 of 52 positives (51.9%; 38.7% to 64.9%), 6 of 10 at term. The other 10 runs, all at term, came from pregnancies with maternal HIV or Chagas infection or with unrecorded status in a gestational diabetes study, and 9 were positive. Among positive runs, the median share was 8.2% in placenta and 5.9% in tumors.\n\nPooled over all runs, chorionic villi gave a share of 6.2%, compared with 2.8% for all TCGA tumors and 12.1% for lung squamous carcinoma (Fig. 1C). Maternal samples were nearly negative, with 5 J1 reads where 147.5 were expected at the tumor share, and decidualized endometrial stroma had none where 65.4 were expected. Trophoblast stem cells and trophoblast derived from embryonic stem cells (2.85%) and choriocarcinoma lines (9.6%) made L1-MET, whereas the immortalized trophoblast line HTR-8/SVneo (8 studies) had no J1 reads and 1,574 exon 2 to 3 reads.",
+      "limitations": "Only 62 placental runs are deep enough, and single-cell and sorted placental data had too few *MET* reads, so the cell type within the villi is inferred from cultures and cell lines. Cultured primary trophoblast gave a low pooled share (1.15%), which could reflect loss of expression in culture or a minority source cell. In a pooled-tissue RT-PCR panel, no L1-MET band was seen in the placenta lane, where full-length *MET* was also faint [10].",
+      "data": "Snaptron srav3h (recount3, SRA human) junction tables and sample metadata; study labels in analysis/l1-met-placenta/placenta_study_labels.tsv.",
+      "method": "Candidate studies were found by metadata keywords (placenta, trophoblast, villi, decidua, chorion, amnion) and labeled from their metadata by a large language model (Claude Opus 5.5, Anthropic), blind to the counts; a second session of the same model, labeling separately from the metadata, agreed on the tissue and decidua assignment of every well-covered run. Duplicate runs were removed. Intervals are Wilson 95% intervals. Pooled share = summed J1 / (summed J1 + summed exon 2 to 3) per group; expected J1 = exon 2 to 3 reads × s / (1 − s) at the tumor share s, with a Poisson test for fewer reads. Runs of one placenta (two runs of one library, or one donor sequenced at two centers) were identified from the sample metadata by the same model; a placenta is positive if any of its well-covered runs is, and the study-level bootstrap resamples studies 10,000 times."
+    },
+    {
+      "heading": "The placental signal behaves like genuine L1-MET splicing and unlike contamination, mis-mapping, or genomic DNA.",
+      "body": "Contamination with tumor RNA would bring other tumor junctions along. The glioblastoma junction EGFRvIII was absent from all 365 deep placental runs, and only 13 of 4,989 random unannotated junctions matched to J1 on tumor frequency and rarity in GTEx were as frequent in placental runs as J1 (Fig. 1E). Among a random 300 of these, the 54 with at most 5 positive GTEx samples, which are closest to J1 in tumor restriction, all stayed below 5% of placental runs. J1 has canonical GT-AG splice sites. Its 25 acceptor-side bases occur once in hg38 even allowing one mismatch, and the 50-base junction sequence occurs nowhere in the unspliced genome, so reads that reach into L1-MET exon 2 cannot come from another L1 copy. Placental runs with J1 carried the downstream junction from L1-MET exon 2 to *MET* exon 3 in 90.0% of cases, as tumors did (96.4%).\n\nGenomic DNA cannot produce spliced reads, and none of the 266 other unannotated junctions in *MET* intron 2 (L1-MET isoforms aside) reached 2 reads in any well-covered placental run. J1 appeared in a poly(A)-selected library (two runs of one placenta; a villous run from a second placenta was negative) as well as in rRNA-depleted ones (11 of 14 runs).",
+      "limitations": "Short reads cannot show the full-length transcript. Only three well-covered villous or whole-placenta runs come from poly(A) libraries, and all five well-covered decidua runs are poly(A), so the contrast between villi and decidua is partly confounded with library type. The donor-side 25 bases occur 762 times in hg38 (inside other L1 copies), so only reads that span into exon 2 can be placed. The random-junction null covers 13 chromosomes (4,989 of the 9,007 matched unannotated junctions) because the public Snaptron server slowed.",
+      "data": "Snaptron tcgav2, gtexv2, and srav3h; UCSC hg38 genome and RepeatMasker track; SRA library protocols.",
+      "method": "Matched junctions: a genome-wide Snaptron scan for junctions in 472 to 7,565 TCGA samples (about 0.25 to 4 times J1's 1,891) and in fewer than 306 GTEx samples, excluding J1; placental prevalence = share of the 730 placental tissue runs with 2 or more reads, the rule used for J1 in this comparison. Uniqueness: exact and one-mismatch search of both strands of hg38. Library type was read from the SRA library fields and protocol text by the same large language model (Claude Opus 5.5)."
+    },
+    {
+      "heading": "Known placenta-restricted retroelement transcripts behave the same way in these data.",
+      "body": "To check that the placental runs and the depth rule recover known transposon-derived placental transcripts, we scored eight junctions that start in a retroelement-derived first exon: syncytin-1 (*ERVW-1*) [13], syncytin-2 (*ERVFRD-1*), *ERVV-2*, *ERVH48-1*, the placental exon I.1 of *CYP19A1*, and the LTR-derived exons of *EDNRB*, *MID1*, and *IL2RB*. In 365 deep placental runs, all eight were more frequent than in any GTEx tissue, and six were present in at least half of the runs. *ERVW-1* was in 96.4%, compared with 3.7% in testis, its most frequent GTEx tissue (Fig. 1D). Scored the same way, L1-MET was in 36.7% of deep placental runs, 12.54% of deep TCGA tumors, and at most 4.8% of any GTEx tissue (bladder).",
+      "limitations": "These controls show that the placental data detect placental retroelement transcripts, but they do not show which placental cells make L1-MET. Total junction coverage is a cruder depth measure than *MET* reads.",
+      "data": "Snaptron srav3h, gtexv2, and tcgav2; GENCODE v44 junction coordinates.",
+      "method": "Deep = total junction coverage at least the median of normal placental tissue runs (2,284,811), applied to placenta, GTEx, and TCGA alike; GTEx tissues with at least 20 deep samples were compared. Present = at least 2 junction reads."
+    },
+    {
+      "heading": "Every placental L1-MET molecule carries the patented gapmer target, and the species used for reproductive toxicology cannot make L1-MET.",
+      "body": "The target region claimed for the L1-MET gapmers, SEQ ID NO:1 of US 12,454,692 B2 [6], maps exactly to L1-MET exon 2 (chr7:116724772-116724847), so every J1 read in placenta comes from an RNA that contains the target. The exon is not unique to L1-MET. It lies in *MET* intron 2, so *MET* pre-mRNA carries it, a limitation the gapmers' developers note [5]. In GTEx it is spliced into 3.2% of *MET* mRNA (exon 2 to 3 reads, pooled; 1.1% to 5.6% across 30 tissues), and nearly all of these reads enter it from canonical *MET* exons. The share is 9.3% in TCGA primary tumors and 13.5% in villi, where 91.6% of the reads entering the exon start in the L1 (Fig. 2). The patent states that \"the high selectivity of antisense oligonucleotides of the present invention against the tumour cells is due to the absence of the L1-MET expression in normal tissues\" (column 3) and used non-transformed MRC5 fibroblasts and blood lymphocytes as normal controls (column 16) [6]. Cultured fibroblasts have the lowest target-exon share of the 30 GTEx tissues in Fig. 2B (1.1%). The patent cites Wolff et al. [1] without discussing their placental remark. Its statement may refer to the adult tissues and cells that were tested, which in our data do lack L1-promoter transcription.\n\nIn UCSC whole-genome alignments, the L1PA2 is present at the orthologous site in chimpanzee and gorilla and absent in rhesus and cynomolgus macaques, mouse, and rat (Fig. 1A). An embryo-fetal study in these species therefore could not reveal effects that depend on L1-MET: macaques lack the L1PA2 and carry GG in place of the exon's GT splice donor, and rodents lack the region. The two preferred gapmer sites (SEQ ID NO:4 and 5) are conserved in macaque *MET* intron 2, so effects through *MET* pre-mRNA could still appear in macaques.",
+      "limitations": "Absence of the element from a species is inferred from gaps in whole-genome alignments. Whether a gapmer reaches trophoblast at active concentrations is unknown, and no function of L1-MET in placenta is known: it is thought to be a long non-coding RNA [6], although the first L1-MET cDNAs, one of them placental, made truncated MET proteins when overexpressed in HeLa cells [1].",
+      "data": "US 12,454,692 B2 (USPTO full text); UCSC hg38 net alignments to panTro6, gorGor6, rheMac10, macFas5, mm39, and rn7, and sequence of the orthologous regions; Snaptron tcgav2, gtexv2, and srav3h.",
+      "method": "SEQ ID NO:1 (76 bases) was searched exactly on both strands of hg38. A species lacks the insertion when a net gap covers at least 90% of the L1PA2 interval while the matching gap in that species' genome is shorter than 10% of it. The orthologous exon was found by the best ungapped match of the 76 human bases near the aligned position, and the sites complementary to SEQ ID NO:4 to 14 were searched exactly in it. Target-exon share = J2 / (J2 + exon 2 to 3) pooled per group; reads entering the exon were split by donor (inside the L1PA2, or canonical *MET* exon 1 or 2)."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The gapmers also hit ordinary *MET* RNA, so much of any placental effect would not depend on L1-MET and could show in animals.",
+      "body": "The target exon lies in *MET* intron 2, so every cell that transcribes *MET* carries it in pre-mRNA, which the gapmers cannot tell apart from L1-MET [5]. Adult tissues also splice it into 3.2% of *MET* mRNA. The two preferred gapmer sites are conserved in macaque *MET* intron 2, and mice lacking HGF, the ligand of MET, have impaired placentas [16]. A placental effect through *MET* itself could therefore appear in macaque studies. Animals would miss the extra target made from the L1 promoter, which supplies 91.6% of the reads entering the exon in villi. The blind spot is therefore real but narrower than it first appears."
+    },
+    {
+      "heading": "Nobody knows whether the gapmers reach trophoblast or whether L1-MET does anything there, so the practical risk may be small.",
+      "body": "L1-MET is thought to be a long non-coding RNA [6], and no function for it in the placenta is known, so destroying it there might have no effect. Exposure is uncertain too. A phosphorothioate oligonucleotide entered rat placenta [14], a mouse study found little in placenta [15], and neither used the locked nucleic acid chemistry of these gapmers. Cancer drugs are seldom given during pregnancy, so few people would be exposed. The data show that a premise of the drugs' selectivity is false in one tissue. They do not show that the drugs would cause harm there."
+    },
+    {
+      "heading": "The placental result rests on 62 deep runs, nearly half the positives come from one study, and the cells making L1-MET are unknown.",
+      "body": "One study supplied 17 of the 36 positive runs, although leaving out any one study kept prevalence at or above 55.4%, and the study-resampled interval for placentas ran from 33.3% to 70.4%. Single-cell and sorted placental data had too few *MET* reads, cultured primary trophoblast gave a low share (1.15%), and an RT-PCR panel showed no L1-MET band in placenta [10]. The contrast with maternal decidua is partly confounded with library type. If a minority villous cell makes L1-MET, the exposure that matters could be smaller than tissue shares imply."
+    },
+    {
+      "heading": "Adult tissues are not clearly negative, which weakens the contrast with placenta but adds to doubt about selectivity.",
+      "body": "Only 168 of 19,010 GTEx samples were deep enough to judge, 127 of them cultured fibroblasts, so the adult result rests on a pooled expectation that assumes tumor-like splicing. RT-PCR of pooled-tissue cDNA panels has detected L1-MET in normal lung, pancreas, and liver [10], and it occurs in normal urothelium of tumor-bearing bladders [1][12]. In 11 studies of non-cancer airway, nasal, lung, intestinal, and corneal samples (healthy, diseased, or infected, including one study of rectal biopsies from children with ulcerative colitis; studies classed from their metadata by a large language model), 30 of 290 deep SRA runs carried a few reads, at pooled shares of at most 0.91% over those runs, about a tenth of the median share of positive tumors. Pooled over all its runs, one study of nasal cells from healthy adults reached 2.1%, compared with 2.8% for all tumors and 6.2% for chorionic villi (Fig. 1C). In GTEx testis and bladder, where *MET* exon 2 to 3 reads are few (156 and 119 over 410 and 21 samples), the L1-MET part of the target-exon share was 14.2% and 14.9%, as high as in villi, although it rests on 17 and 10 reads (Fig. 2). Placenta stands out for its level of L1-MET, but it is not the only source."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Confirm the element and placental signal",
+        "plan": "Search macaque, mouse, and rat genome assemblies directly for the L1PA2 copy and the exon's splice donor, rather than relying on alignment gaps, and look for full-length L1-MET in public long-read RNA data from placenta, where available. Count the junction in further placental RNA-seq, split by villi, decidua, and library type.",
+        "outcomes": "If none of the three species has the element and placental data show full-length transcripts, both parts of the claim would be strengthened before any laboratory work. An orthologous copy in macaques would reopen standard toxicology as a test, and a villous signal that disappears once library type is matched would weaken the placental result."
+      },
+      {
+        "title": "Measure placental L1-MET and test a gapmer",
+        "plan": "Measure the L1-MET exon 1 to exon 2 junction by RT-ddPCR, normalized to *MET* exon 2 to 3, in at least 20 normal placentas (first trimester and term, villi and decidua separated) beside an L1-MET-positive tumor line, and localize it by BaseScope in situ hybridization. Treat trophoblast organoids or villous explants with an L1-MET gapmer and measure L1-MET, MET protein, and hCG secretion.",
+        "outcomes": "If L1-MET is found in villous trophoblast of at least half the placentas at 10% or more of the tumor-line level, and gapmers lower it by half or more at tumor-active concentrations, that would show that the drugs can act on the placenta. Placental L1-MET the gapmer does not lower would point to limited uptake, and L1-MET only in decidua or below 10% in most placentas would make the concern small."
+      },
+      {
+        "title": "Measure placental exposure and function",
+        "plan": "Dose a gapmer to pregnant mice or macaques to measure how much reaches trophoblast, since exposure can be measured without the target. Perfuse human term placentas ex vivo at matched concentrations and measure L1-MET knockdown, MET protein, and hormone secretion, and follow syncytial fusion and hCG in treated trophoblast organoids over a week.",
+        "outcomes": "Placental uptake with knockdown and altered trophoblast function would call for excluding pregnancy, or for safety tests in human tissue, in gapmer programs. Knockdown without functional change would point to monitoring rather than exclusion, and little placental uptake would suggest the drugs are unlikely to reach their target during pregnancy."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Would a gapmer reach the placental cells that make L1-MET?",
+      "a": "Villous trophoblast is bathed in maternal blood. In pregnant rats given a phosphorothioate oligonucleotide intravenously, the placenta took up the drug while little reached the fetus [14], whereas a study in mice found little oligonucleotide in placenta [15]. Neither used the locked nucleic acid chemistry of the L1-MET gapmers, so exposure of human trophoblast would have to be measured. The gapmers also bind *MET* pre-mRNA in any cell that transcribes *MET* [5], and mice lacking HGF, the ligand of MET, have impaired placentas with few labyrinthine trophoblast cells [16]. A placental effect could therefore also arise through *MET* itself, a route that does not depend on L1-MET and that macaque studies could detect."
+    },
+    {
+      "q": "How could developers test placental safety when the usual animal species lack the target?",
+      "a": "Human trophoblast organoids, trophoblast stem cells, and villous explants carry the human element, and trophoblast stem cells and stem-cell-derived trophoblast made L1-MET in our data (pooled share 2.85%). These models could test whether silencing L1-MET changes trophoblast survival, fusion, or hormone secretion, which no macaque or rodent study can test for L1-MET."
+    },
+    {
+      "q": "Do other tumor-restricted transposon transcripts share this pattern?",
+      "a": "Lynch-Sutherland et al. found 16 of 129 tumor-enriched transposon-oncogene transcripts enriched in placenta as well [17], much of the placental genome is only partially methylated [18], and many retrotransposon promoters are less methylated in placenta than in adult tissues [19]. The antisense promoter region of L1PA2 elements also drives long non-coding RNAs with placenta-specific expression [20]. Among our random matched junctions, those starting in the antisense 5′ region of an L1 were more often present in at least 5% of placental runs than junctions without a transposon (10 of 85 against 59 of 4,055). Each candidate needs its own test at matched depth."
+    }
+  ],
+  "prior_art": "Wolff et al. sequenced an L1-MET cDNA from a placental library and wrote that L1-MET \"was also not expressed in normal tissues except for placenta (data not shown)\" (Results). In the methylation panel of their main-text Figure 1B, the L1-MET promoter was visibly less methylated in placenta than in the seven other normal tissues, without comment in the text [1]. A second placental L1-MET cDNA appears as a row in a supplementary table of L1 antisense transcripts [21]. RT-PCR of pooled-tissue cDNA panels has detected L1-MET in normal lung, pancreas, and liver, in a panel that showed placenta-specific L1 antisense transcripts of *CLCN5* and *SLCO1A2* but no L1-MET band in placenta [10]. The main finding of Lynch-Sutherland et al. was that some \"tumor-specific\" transposon transcripts are placental, shown for an Alu-driven *LIN28B* transcript, though L1-MET was not among the 16 placental events they listed [17]. Genome-wide, the antisense promoter region of L1PA2 elements drives long non-coding RNAs with placenta-specific expression [20]. We add the measurement at matched depth in placenta (62 deep runs from 14 of 34 studies) and adult tissues, the tumor-like share in villi with near absence from maternal tissue, the fact that every placental L1-MET molecule carries the patented gapmer target, and the absence of the element from toxicology species.",
+  "data": [
+    {
+      "name": "TCGA, GTEx v8, and SRA junctions (Snaptron, recount3)",
+      "detail": "Compilations tcgav2 (10,150 primary tumors), gtexv2 (19,010 samples of 54 tissues), and srav3h (730 normal placental tissue runs from 34 studies, plus placental cell cultures and lines); sample metadata from the Snaptron sample tables.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44",
+      "detail": "Exon and junction coordinates for *MET* and the positive-control genes.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        }
+      ]
+    },
+    {
+      "name": "UCSC hg38 genome, RepeatMasker, and net alignments",
+      "detail": "Splice motifs and uniqueness of the junction flanks, the L1PA2 coordinates and transposon class of matched junctions, presence of the L1PA2 in six other species, and the orthologous target exon in apes and macaques.",
+      "links": [
+        {
+          "label": "genome.ucsc.edu",
+          "url": "https://genome.ucsc.edu/"
+        }
+      ]
+    },
+    {
+      "name": "US 12,454,692 B2",
+      "detail": "Patent text (columns 2, 3, and 16), SEQ ID NO:1 (the gapmer target region), and the gapmer sequences SEQ ID NO:4 to 14.",
+      "links": [
+        {
+          "label": "USPTO full text",
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12454692"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Wolff et al. 2010, PLoS Genetics. “Hypomethylation of a LINE-1 promoter activates an alternate transcript of the MET oncogene in bladders with cancer.”",
+      "url": "https://doi.org/10.1371/journal.pgen.1000917"
+    },
+    {
+      "n": 2,
+      "text": "Speek 2001, Molecular and Cellular Biology. “Antisense promoter of human L1 retrotransposon drives transcription of adjacent cellular genes.”",
+      "url": "https://doi.org/10.1128/MCB.21.6.1973-1985.2001"
+    },
+    {
+      "n": 3,
+      "text": "Weber et al. 2010, Oncogene. “Demethylation of a LINE-1 antisense promoter in the cMet locus impairs Met signalling through induction of illegitimate transcription.”",
+      "url": "https://doi.org/10.1038/onc.2010.227"
+    },
+    {
+      "n": 4,
+      "text": "Miglio et al. 2018, International Journal of Cancer. “The expression of LINE1-MET chimeric transcript identifies a subgroup of aggressive breast cancers.”",
+      "url": "https://doi.org/10.1002/ijc.31831"
+    },
+    {
+      "n": 5,
+      "text": "Miglio et al. 2025, Molecular Therapy Nucleic Acids. “Inhibition of the LINE1-derived MET transcript induces apoptosis and oncoprotein knockdown in cancer cells.”",
+      "url": "https://doi.org/10.1016/j.omtn.2025.102529"
+    },
+    {
+      "n": 6,
+      "text": "Venesio 2025, US Patent 12,454,692 B2. “Antisense oligonucleotide sequences for silencing the human L1-MET transcript in tumors.”",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12454692"
+    },
+    {
+      "n": 7,
+      "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 8,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 9,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 10,
+      "text": "Mätlik et al. 2006, Journal of Biomedicine and Biotechnology. “L1 antisense promoter drives tissue-specific transcription of human genes.”",
+      "url": "https://doi.org/10.1155/JBB/2006/71753"
+    },
+    {
+      "n": 11,
+      "text": "Rashed et al. 2021, Journal of Cancer Research and Clinical Oncology. “MET canonical transcript expression is a predictive biomarker for chemo-sensitivity to MET-inhibitors in hepatocellular carcinoma cell lines.”",
+      "url": "https://doi.org/10.1007/s00432-020-03395-4"
+    },
+    {
+      "n": 12,
+      "text": "Wang et al. 2023, iScience. “Comprehensive identification of onco-exaptation events in bladder cancer cell lines revealed L1PA2-SYT1 as a prognosis-relevant event.”",
+      "url": "https://doi.org/10.1016/j.isci.2023.108482"
+    },
+    {
+      "n": 13,
+      "text": "Mi et al. 2000, Nature. “Syncytin is a captive retroviral envelope protein involved in human placental morphogenesis.”",
+      "url": "https://doi.org/10.1038/35001608"
+    },
+    {
+      "n": 14,
+      "text": "Soucy et al. 2006, Birth Defects Research Part B. “Maternal and fetal distribution of a phosphorothioate oligonucleotide in rats after intravenous infusion.”",
+      "url": "https://doi.org/10.1002/bdrb.20067"
+    },
+    {
+      "n": 15,
+      "text": "Henry et al. 2004, Birth Defects Research Part B. “Effects of human and murine antisense oligonucleotide inhibitors of ICAM-1 on reproductive performance, fetal development, and post-natal development in mice.”",
+      "url": "https://doi.org/10.1002/bdrb.20023"
+    },
+    {
+      "n": 16,
+      "text": "Uehara et al. 1995, Nature. “Placental defect and embryonic lethality in mice lacking hepatocyte growth factor/scatter factor.”",
+      "url": "https://doi.org/10.1038/373702a0"
+    },
+    {
+      "n": 17,
+      "text": "Lynch-Sutherland et al. 2023, Molecular Genetics and Genomics. “The transposable element-derived transcript of LIN28B has a placental origin and is not specific to tumours.”",
+      "url": "https://doi.org/10.1007/s00438-023-02033-1"
+    },
+    {
+      "n": 18,
+      "text": "Schroeder et al. 2013, PNAS. “The human placenta methylome.”",
+      "url": "https://doi.org/10.1073/pnas.1215145110"
+    },
+    {
+      "n": 19,
+      "text": "Macaulay et al. 2011, Mammalian Genome. “Hypomethylation of functional retrotransposon-derived genes in the human placenta.”",
+      "url": "https://doi.org/10.1007/s00335-011-9355-1"
+    },
+    {
+      "n": 20,
+      "text": "Chishima et al. 2018, Genes. “Identification of transposable elements contributing to tissue-specific expression of long non-coding RNAs.”",
+      "url": "https://doi.org/10.3390/genes9010023"
+    },
+    {
+      "n": 21,
+      "text": "Criscione et al. 2016, BMC Genomics. “Genome-wide characterization of human L1 antisense promoter-driven transcripts.”",
+      "url": "https://doi.org/10.1186/s12864-016-2800-5"
+    }
+  ],
+  "sketch": "sketches/l1-met-placenta.svg"
+}

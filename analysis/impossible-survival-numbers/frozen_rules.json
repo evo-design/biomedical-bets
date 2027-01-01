@@ -1,0 +1,56 @@
+{
+ "version": "isn-screen-1.0",
+ "frozen_at": "2026-12-28T17:37:12-0800",
+ "params": {
+  "grid_nmax": 25,
+  "truncation": true,
+  "greenwood_factor": 0.9,
+  "hr_min_groups": 2,
+  "copy_min_cells": 2,
+  "copy_min_events": 10,
+  "secondary_time_tol": 0.03,
+  "km_param_types": [
+   "NUMBER",
+   "MEDIAN",
+   ""
+  ],
+  "exclude_estimator": "cumulative incidence|competing risk|relative surviv|net surviv|conditional surviv|bayes|posterior|credible|weibull|(?<!non)(?<!non-)(?<!semi-)(?<!semi)parametric|cure model|weighted|restricted mean|nelson|aalen|crude incidence",
+  "event_text": "\\b(died|death|deaths|dead|deceased|mortality|incidence)\\b|with (an? )?(events?|progression|relapse|recurrence|disease progression)\\b(?![- ]?free)|who (progressed|relapsed|recurred|had (an? )?(events?|progression|relapse|recurrence))|\\bprogressed\\b|\\brelapsed\\b",
+  "subset_text": "at risk|available data|data available|with data|for whom data (were|was) (collected|available)|assessed for|assessed at|evaluable at|remained|still (on|in) (the )?study|not every (patient|participant|subject)|not all (patients|participants|subjects) had|analy[sz]ed (per|at each|for each) time ?point|number analy[sz]ed (at|per|for) each|number of (patients|participants|subjects)[^.;]{0,80}\\b(who|that|those) (are|were) (still )?(alive|disease[- ]free|event[- ]free|progression[- ]free|free of|at risk|in follow)",
+  "hr_exclude_method": "bayes|posterior|credible|robust|sandwich|bootstrap|weight|iptw|propensity|historical|external control|matched|meta-analy|interaction|frailty",
+  "landmark_text": "landmark",
+  "larger_population_text": "\\bn\\s*=\\s*(\\d+)|\\b(\\d+) (participants|patients|subjects)\\b",
+  "other_population_text": "\\bITT\\b|intent(ion)?[- ]to[- ]treat|all (randomi[sz]ed|treated|enrolled|patients|participants)|full analysis|overall population|entire|pooled|combined|whole",
+  "nr_text": "not reached|not estimable|not been reached|was not reached|not yet reached|could not be (estimated|calculated)|not calculable|insufficient number of|\\bNR\\b|\\bNE\\b|not evaluable|not able to be (estimated|calculated)"
+ },
+ "tiers": {
+  "range": "impossible",
+  "grid": "impossible",
+  "monotone": "impossible",
+  "interval": "impossible",
+  "greenwood": "impossible",
+  "hr_info": "impossible",
+  "unit": "impossible",
+  "fraction": "impossible",
+  "copy": "inconsistent",
+  "monotone_across": "secondary",
+  "median_landmark": "secondary",
+  "pfs_above_os": "secondary"
+ },
+ "sha256": {
+  "rules.py": "2dc2b758c97267bafa3ddd87a123bf4bf24ae9a58414bb9493d96fcae401238e",
+  "common.py": "7e8b4acceeec67da19064ff19f3ba16acbacda7bf4ed1f5273eb90218c61aeee"
+ },
+ "development_summary": {
+  "mode": "development",
+  "rules_version": "isn-screen-1.0",
+  "frozen_at": null,
+  "sha256": {
+   "rules.py": "2dc2b758c97267bafa3ddd87a123bf4bf24ae9a58414bb9493d96fcae401238e",
+   "common.py": "7e8b4acceeec67da19064ff19f3ba16acbacda7bf4ed1f5273eb90218c61aeee"
+  },
+  "records_screened": 3660,
+  "flags": 173
+ },
+ "development_flag_counts_tsv": "frame\tsplit\trecords\tscreenable\trule\trecords_flagged\nprimary\tdevelopment\t3599\t2869\tany_impossible\t59\nprimary\tdevelopment\t3599\t2869\tany_impossible_or_inconsistent\t59\nprimary\tdevelopment\t3599\t2869\tany_secondary\t26\nprimary\tdevelopment\t3599\t2869\trange\t21\nprimary\tdevelopment\t3599\t2869\tgrid\t9\nprimary\tdevelopment\t3599\t2869\tmonotone\t4\nprimary\tdevelopment\t3599\t2869\tinterval\t1\nprimary\tdevelopment\t3599\t2869\tgreenwood\t14\nprimary\tdevelopment\t3599\t2869\thr_info\t4\nprimary\tdevelopment\t3599\t2869\tunit\t17\nprimary\tdevelopment\t3599\t2869\tfraction\t0\nprimary\tdevelopment\t3599\t2869\tcopy\t1\nprimary\tdevelopment\t3599\t2869\tmonotone_across\t2\nprimary\tdevelopment\t3599\t2869\tmedian_landmark\t11\nprimary\tdevelopment\t3599\t2869\tpfs_above_os\t13\nsecondary\tdevelopment\t61\t54\tany_impossible\t0\nsecondary\tdevelopment\t61\t54\tany_impossible_or_inconsistent\t0\nsecondary\tdevelopment\t61\t54\tany_secondary\t1\nsecondary\tdevelopment\t61\t54\trange\t0\nsecondary\tdevelopment\t61\t54\tgrid\t0\nsecondary\tdevelopment\t61\t54\tmonotone\t0\nsecondary\tdevelopment\t61\t54\tinterval\t0\nsecondary\tdevelopment\t61\t54\tgreenwood\t0\nsecondary\tdevelopment\t61\t54\thr_info\t0\nsecondary\tdevelopment\t61\t54\tunit\t0\nsecondary\tdevelopment\t61\t54\tfraction\t0\nsecondary\tdevelopment\t61\t54\tcopy\t0\nsecondary\tdevelopment\t61\t54\tmonotone_across\t0\nsecondary\tdevelopment\t61\t54\tmedian_landmark\t1\nsecondary\tdevelopment\t61\t54\tpfs_above_os\t0\nprimary\tall\t3599\t2869\tany_impossible\t59\nprimary\tall\t3599\t2869\tany_impossible_or_inconsistent\t59\nprimary\tall\t3599\t2869\tany_secondary\t26\nprimary\tall\t3599\t2869\trange\t21\nprimary\tall\t3599\t2869\tgrid\t9\nprimary\tall\t3599\t2869\tmonotone\t4\nprimary\tall\t3599\t2869\tinterval\t1\nprimary\tall\t3599\t2869\tgreenwood\t14\nprimary\tall\t3599\t2869\thr_info\t4\nprimary\tall\t3599\t2869\tunit\t17\nprimary\tall\t3599\t2869\tfraction\t0\nprimary\tall\t3599\t2869\tcopy\t1\nprimary\tall\t3599\t2869\tmonotone_across\t2\nprimary\tall\t3599\t2869\tmedian_landmark\t11\nprimary\tall\t3599\t2869\tpfs_above_os\t13\nsecondary\tall\t61\t54\tany_impossible\t0\nsecondary\tall\t61\t54\tany_impossible_or_inconsistent\t0\nsecondary\tall\t61\t54\tany_secondary\t1\nsecondary\tall\t61\t54\trange\t0\nsecondary\tall\t61\t54\tgrid\t0\nsecondary\tall\t61\t54\tmonotone\t0\nsecondary\tall\t61\t54\tinterval\t0\nsecondary\tall\t61\t54\tgreenwood\t0\nsecondary\tall\t61\t54\thr_info\t0\nsecondary\tall\t61\t54\tunit\t0\nsecondary\tall\t61\t54\tfraction\t0\nsecondary\tall\t61\t54\tcopy\t0\nsecondary\tall\t61\t54\tmonotone_across\t0\nsecondary\tall\t61\t54\tmedian_landmark\t1\nsecondary\tall\t61\t54\tpfs_above_os\t0\n"
+}

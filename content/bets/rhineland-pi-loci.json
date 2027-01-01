@@ -1,0 +1,239 @@
+{
+  "slug": "rhineland-pi-loci",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Research data",
+  "modality": "Data quality",
+  "topics": [
+    "GWAS quality control",
+    "Lipidomics",
+    "Genotyping"
+  ],
+  "title": "Most low-frequency phosphatidylinositol loci in the 2026 Rhineland lipidome GWAS may be genotyping artifacts",
+  "short": "Rhineland PI loci",
+  "card": "Twenty-three variants behind most low-frequency phosphatidylinositol loci of a 2026 lipid study have frequencies unlike gnomAD, and none replicated in two cohorts. Gene and drug-target links drawn from them may be false.",
+  "significance": "Most rare-variant links to blood phosphatidylinositol, a family of membrane lipids, found by a large 2026 study may be genotyping artifacts confined to one cohort. Twenty-three variants carry nearly all of these links. Their frequencies disagree with population references and shift with which participants had each lipid measured, as expected from a genotyping or batch problem. None of those that could be tested replicated in two other cohorts that measured the same lipids. The result would matter beyond lipid biology, because the loci already feed public resources used to rank genes as drug targets, pointing to genes such as *TGFBR1* and *FLG*. If they are artifacts, those gene links should be withdrawn, and other studies whose rare hits pile up in sparsely measured lipids deserve the same checks.",
+  "summary": "Most low-frequency phosphatidylinositol (PI) loci in the 2026 Rhineland lipidome genome-wide association study (GWAS) may be genotyping artifacts. Landstra et al. measured 970 lipid species in 6,096 participants of the Rhineland Study and compared their results with FinnGen and EPIC-Potsdam [1]. The summary statistics deposited by the authors combine the Rhineland Study with EPIC-Potsdam. Both the GWAS Catalog and Open Targets have taken them up, the latter as fine-mapped credible sets (the variants most likely to carry each signal) linked to genes [2][3]. Among these credible sets, 30.1% of those led by a variant with minor allele frequency (MAF) below 0.05 concern PI or lysophosphatidylinositol, compared with 2.0% of those led by common variants (252 of 837 against 87 of 4,386; odds ratio 21.3) (Fig. 1A). Three other lipidome GWAS show no such excess or a smaller one [4][5][6]. Just 23 variants, each contributed by the Rhineland Study alone, lead 247 of the 252 rare PI credible sets, and without them the rare PI share falls to 1.5%.\n\nThe 23 variants behave like genotyping errors. Eleven are 3.5 to 2,200 times as common in the summary statistics as in non-Finnish Europeans of the gnomAD population database, and twelve are rarer, at 0.44 to 0.67 times the gnomAD frequency, while the four rare PI leads contributed by both cohorts match gnomAD (Fig. 1B) [7][8]. In the Canadian Longitudinal Study on Aging (CLSA), 14 of the 15 variants present have gnomAD-like frequencies and 7 of the 11 too-common variants are absent [9]. CLSA and the German Chronic Kidney Disease study (GCKD) measured the same PI species, and 9.7 and 6.3 replications were expected even at half the discovery effect [9][10]. None was seen. The same calculation overstates how well PI loci transfer between these platforms. Of three common PI loci testable in CLSA, only *MBOAT7* replicated, compared with 2.6 expected (Fig. 1D). Within the Rhineland data, the 23 are 1.46 and 1.34 times as frequent among the participants in whom the two most sparsely measured PI species with harmonized summary statistics were quantified. Yet they show no association with those species, and other PI loci show no such shift (Fig. 1E). PI is the lipid class with the fewest measurements per species (median 5,716 participants), which may be why the artifacts appear there (Fig. 2B).\n\nIf the claim holds, the loci should be flagged in public resources. Open Targets 26.12 holds 520 credible sets led by the 23, 355 of them with a top locus-to-gene (L2G) score of at least 0.5, and 1,141 target–disease evidence rows built from them, naming genes such as *TGFBR1* (0.95), *FLG* (0.93), and *ITGA11* (0.65), which the paper reports as a novel locus (Fig. 2D) [1][3]. The GWAS Catalog holds 186 associations at 15 of the variants [2]. Genotype cluster intensities and batch labels for these 23 variants in the Rhineland Study would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure showing the share of PI credible sets by lead-variant frequency in four lipidome studies, allele frequencies of the 23 Rhineland-only variants against gnomAD, their implied sample sizes, their failed replication in CLSA and GCKD beside a replicating MBOAT7 control, and their frequency shift among participants measured for sparse PI species.",
+      "caption": "Twenty-three Rhineland-only variants carry the low-frequency PI loci and behave like genotyping errors. (A) Share of Open Targets credible sets whose trait is PI or lysophosphatidylinositol (LPI), by lead MAF below 0.05 (dark gray) or at least 0.05 (light gray), in the Landstra GWAS with and without the 23 and in three other lipidome GWAS [4][5][6]. (B) MAF in the complete-species summary statistics (7,280 participants) against gnomAD v4.1 non-Finnish Europeans for the 23 (magenta, too common; blue, too rare), the four rare PI leads present in both cohorts (green squares), and 23 MAF-matched rare non-PI leads, at most one per 500 kb (gray); the dashed line is equality and the band 0.67 to 1.5 times gnomAD. (C) Sample size implied by each variant's standard error and frequency, over the reported size (colors as in B). Dashed line, 0.84, expected for a variant from the Rhineland Study only (6,096 of 7,284 participants); dotted line, both cohorts. (D) Replication in CLSA (circles) and GCKD (triangles) for testable variant–species pairs: z expected at half the Landstra effect against z observed in the Landstra direction. The shaded band is |z| below 3.29 (P = 10⁻³); none of the 40 pairs from the 23 leaves it. Of the three common PI leads testable the same way (green), *MBOAT7* reaches z 12.0 to 13.8 and the other two stay inside it. (E) Allele frequency among the 3,966 and 4,294 participants measured for PI 18:0/18:3 and 18:0/22:4, over the frequency in all participants, against the variant's z for those species, for the 23 (colors as in B), 14 other PI loci (green), and the matched controls (gray). Points from both species are shown.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure comparing error signatures of the 23 variants with matched controls, the share of lipid species with a credible set led by one of the 23 by measured sample size, the frequency shift of the 23 in sparse PI, PE, and ether PE species, and the top locus-to-gene scores of the 23 in Open Targets.",
+      "caption": "The 23 variants are not strand or mapping errors, concentrate in sparsely measured species, and feed gene assignments in Open Targets. (A) Share of the 23 (violet) and of the 23 matched controls (gray) with each feature, with Wilson 95% intervals: coding or splice-site (8 against 2), strand-ambiguous (1 against 4), segmental duplication (4 against 3), and any problem region, including sequence near low-complexity repeats and blacklisted or poorly mappable sequence (5 against 4). (B) Share of the 913 Landstra lipid species (model 1) with a credible set led by one of the 23, by the number of participants measured: 5 of 37, 16 of 43, 23 of 85, and 13 of 748; violet bars are species measured in fewer than 6,000. (C) Median absolute frequency shift (the species' participants over all participants, as a fold) for the 23 (violet) and the controls (gray) in the two sparsest PI species and the three sparsest non-PI species with harmonized summary statistics, two phosphatidylethanolamines (PE) and one ether PE (PE-O), measured in 2,210 to 2,398 participants. (D) Highest L2G score among the Open Targets 26.12 credible sets led by each of the 21 variants that have one, labeled with the top gene, for too-common (magenta) and too-rare (blue) variants; dashed line, 0.5.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The excess of low-frequency PI loci is far larger in the Rhineland GWAS than in three other lipidome GWAS and disappears without 23 variants.",
+      "body": "Among Open Targets credible sets from the Landstra GWAS, PI or lysophosphatidylinositol traits account for 30.1% of the sets led by a variant with MAF below 0.05 (252 of 837) and 2.0% of the sets led by common variants (87 of 4,386; odds ratio 21.3, P = 5.2 × 10⁻¹³⁹) [1][3]. The same comparison runs the other way in two lipidome GWAS of people of European ancestry, 1.7% against 6.3% (odds ratio 0.27) [4] and 2.3% against 9.9% (odds ratio 0.22) [5]. The comparison shows a smaller excess in a study of South Asian and British participants, 11.3% against 5.3% (odds ratio 2.29), whose British arm alone had 6 PI sets among only 21 led by rare variants [6]. In the Landstra data, 247 of the 252 rare PI sets are led by 23 variants whose sample sizes show they came from the Rhineland Study only, and the same variants lead 248 non-PI sets. Without them, rare and common leads carry PI about equally often (1.5% against 1.9%; odds ratio 0.76) (Fig. 1A).",
+      "limitations": "Credible sets come from Open Targets and lipid classes from trait names, and the four studies differ in platform, ancestry, and size. The comparison locates the excess but does not by itself show that the loci are false.",
+      "data": "Open Targets Platform 26.12 (credible sets, studies); GWAS Catalog study table, release of December 8, 2026.",
+      "method": "Credible sets of each study were split by the lead variant's MAF (below 0.05 or at least 0.05) and by trait class read from the trait name; PI includes lysophosphatidylinositol. Odds ratios and P values are from two-sided Fisher exact tests. Rare PI leads are Landstra leads with a median MAF below 0.05 across their credible sets that lead at least one PI set; the 23 are those whose implied sample size (next item) is below 0.95 of the reported size."
+    },
+    {
+      "heading": "The 23 variants have allele frequencies unlike gnomAD and CLSA, and their implied sample sizes show that they come from the Rhineland Study alone.",
+      "body": "In the summary statistics of two lipid species measured in 7,280 participants, the 11 too-common variants are 3.5 to 2,200 times as frequent as in gnomAD v4.1 non-Finnish Europeans and the 12 too-rare variants 0.44 to 0.67 times as frequent, while the four rare PI leads contributed by both cohorts lie at 0.91 to 1.17 times (Fig. 1B) [7][8]. The sample size implied by each variant's standard error and frequency is 0.78 to 0.92 of the reported size for the 23, close to the 0.84 expected if only the Rhineland Study contributed, and 1.01 to 1.16 for the four (Fig. 1C). In CLSA, 14 of the 15 variants present have frequencies within 0.67 to 1.5 times gnomAD; 7 of the 11 too-common variants are absent, and the other four have frequencies of 0.12% to 0.60%, compared with 1.95% to 2.85% in the Rhineland summary statistics [9].",
+      "limitations": "gnomAD non-Finnish Europeans are not matched to the German participants, so modest gaps such as those of the too-rare variants could partly reflect ancestry. The two mildest, the *METTL25* and *ITGA11* intronic leads at 0.67 times gnomAD, lie at the edge of the 0.67 to 1.5 range used here to pick gnomAD-like controls. The implied sample size assumes that standard errors and frequencies are reported accurately.",
+      "data": "GWAS Catalog harmonized summary statistics GCST90829960 and GCST90829987 (Landstra), GCST90200332, GCST90200077, GCST90200067, GCST90200080, and GCST90199649 (CLSA); gnomAD v4.1 through the Ensembl VEP REST service.",
+      "method": "Frequencies are the mean alternate-allele frequency in the two complete-species files, compared with gnomAD v4.1 non-Finnish European genome frequencies, or exome frequencies where the genome value is missing or the genome call fails gnomAD's filters. That applies to the *TYRO3* missense variant rs141641556 (0.009% in genomes, 2.6% in exomes), which is therefore too rare (0.44 times) rather than too common. Implied n = 1 / (SE² × 2f(1 − f)), divided by the reported n; 6,096 / (6,096 + 1,188) = 0.84 is expected for a variant from the Rhineland Study only [1]. A ratio of at least 0.95 counts as both cohorts. CLSA frequencies are medians over the five PI files."
+    },
+    {
+      "heading": "In two cohorts that measured the same PI species, none of the 23 replicated, although 9.7 and 6.3 replications were expected.",
+      "body": "We looked up the 23 in CLSA (8,111 to 8,115 participants per species) and GCKD (4,688 to 4,959) for the three PI species measured in all three studies, 16:0/18:2, 18:0/18:1, and 18:0/18:2 [9][10]. In CLSA, 26 variant–species pairs from 10 variants were testable, 9.7 replications were expected even at half the discovery effect, and none was observed. Averaged over variants, the z in the discovery direction was −0.03 (variant means −1.03 to 0.73). In GCKD, 14 pairs from 7 variants gave 6.3 expected and 0 observed (−0.08; variant means −2.19 to 1.47) (Fig. 1D). The same rule overstates replication of known PI loci. Of 9 other PI loci with discovery pairs, 3 were testable in CLSA, where 2.6 replications were expected, and only the *MBOAT7* lead replicated (z 12.7 and 13.8, and 12.0 in GCKD). In either cohort, 3 of the 9 replicated.",
+      "limitations": "CLSA and GCKD measured lipids on Metabolon's untargeted platform, the Rhineland Study on a complex-lipid platform, and species were matched by acyl chains. GCKD reports allele frequencies to two decimals, so its expected z values are approximate. All 10 testable variants are too rare in the Rhineland data; the too-common ones are too rare or absent in CLSA and GCKD to test.",
+      "data": "GWAS Catalog harmonized summary statistics for CLSA (GCST90200332, GCST90200077, GCST90200067) and GCKD (GCST90264268, GCST90264294, GCST90264291); Landstra PI species GCST90830323, GCST90830328, and GCST90830329.",
+      "method": "Discovery pairs have Landstra P < 10⁻⁶. A pair is testable if the replication MAF is at least 0.005 and the z expected at half the Landstra effect, from the replication sample size and allele frequency on a standardized scale, is at least 4; it replicates at P < 10⁻³ with the same sign. Expected replications are the sum over variants of the chance that the pair with the largest expected z exceeds z = 3.29."
+    },
+    {
+      "heading": "Within the Rhineland data, the 23 are more frequent among participants whose sparse PI species were measured, yet show no association with those species.",
+      "body": "The two most sparsely measured PI species with harmonized summary statistics, 18:0/18:3 and 18:0/22:4, were quantified in only 3,966 and 4,294 participants, compared with 7,280 for complete species. The 23 are a median 1.46 and 1.34 times as frequent in those subsets as in all participants, the too-common and the too-rare variants alike. But their median absolute z for the two species is only 1.32 and 0.95, and none reaches 4 (Fig. 1E). Matched controls do not shift, other PI loci stay within 1.14-fold, and the size and direction of each variant's shift track its reported PI effect (Spearman 0.90; 19 of 23 in the same direction). In the three sparsest non-PI species with harmonized summary statistics (2,210 to 2,398 participants), the 23 shift 2.45 to 2.56 times as much as controls (Fig. 2C). Across all 913 species, those measured in fewer than 6,000 participants more often carry a credible set led by one of the 23 (21 of 80 against 36 of 833; odds ratio 7.9, P = 8.6 × 10⁻¹⁰). PI has the lowest median sample size of 16 lipid classes, 5,716 (Fig. 2B).",
+      "limitations": "Subset frequencies are inferred from summary statistics. A variant that truly raised a lipid would also make it detectable more often, though it should then show an effect among the measured participants. Whether the subsets correspond to genotyping or lipid-measurement batches is unknown. The link with sample size is not graded. The sparsest species carry a credible set led by one of the 23 less often (13.5%) than those in the next bin (37.2%), species just above the 6,000 cutoff nearly as often (27.1%), and within PI the 12 species measured in fewer than 6,000 participants carry one less often than the 10 better-measured species (2 against 9).",
+      "data": "GWAS Catalog harmonized summary statistics GCST90830330 and GCST90830334 (sparse PI species), GCST90829960 and GCST90829987 (complete species), and GCST90830262, GCST90830276, and GCST90830246 (sparse PE species); GWAS Catalog study table for sample sizes.",
+      "method": "Shift = allele frequency in a species' file over the mean frequency in the two complete-species files, summarized as the median over variants; non-PI species compare median absolute log ratios of the 23 with those of controls (Mann–Whitney, all P < 0.005). Controls are 23 rare non-PI Landstra leads, one per variant and nearest in MAF, drawn from leads whose summary-statistic frequencies lie within 0.67 to 1.5 times gnomAD, pruned to one per 500-kb window; other PI loci are 14 PI leads, one per 500-kb window. Species below 6,000 participants are compared with the rest by Fisher exact test."
+    },
+    {
+      "heading": "The 23 do not look like strand or mapping errors, are enriched for coding variants, and now feed public gene-to-disease links.",
+      "body": "Compared with the 23 controls, the 23 are not enriched for strand-ambiguous alleles (1 against 4), none fits a strand flip (0 of 23), and they fall about as often in segmental duplications or near low-complexity, blacklisted, or poorly mappable sequence (5 against 4) (Fig. 2A). Coding or splice-site variants are enriched, 8 of 23 compared with 2 of 23 (P = 0.035), consistent with the exome content of the Illumina exome array used to genotype the Rhineland Study [1]. Rare calls on such arrays are the least reliable [11]. The direction of the reported PI effect matches the direction of the frequency error for 16 of the 23 (P = 0.093), including all 11 too-common variants. Open Targets 26.12 holds 520 credible sets led by the 23 (498 from Landstra and 22 from molecular QTL studies), 355 of them with a top L2G score of at least 0.5, and 1,141 target–disease evidence rows on 72 targets [3]. Top L2G genes include *TGFBR1* (0.95), *ZNF429* (0.94), *FLG* (0.93), *EIF2AK1* (0.91), and *NIPAL4* (0.91) (Fig. 2D), and 7 of the variants colocalize strongly with QTLs in 2,342 pairs. The GWAS Catalog holds 186 associations at 15 of the variants, all from Landstra [2].",
+      "limitations": "Array membership and imputation quality of each variant could not be checked. Coding enrichment fits array content but could also arise if some of the variants are real.",
+      "data": "Open Targets Platform 26.12 (credible sets, L2G, evidence, colocalization); GWAS Catalog associations, release of December 8, 2026; UCSC segmental duplications and RepeatMasker, ENCODE blacklist v2, Umap k100 mappability; Ensembl VEP.",
+      "method": "Strand-ambiguous = A/T or C/G alleles; a flip fits when the file frequency is closer to one minus the gnomAD frequency than to the gnomAD frequency. Problem regions: segmental duplications, sequence within 50 bp of a simple or low-complexity repeat, the ENCODE blacklist, or Umap non-unique sequence. Feature P values are one-sided Fisher exact tests; the direction test is a two-sided binomial test. Strong colocalization: H4 at least 0.8 or CLPP at least 0.01."
+    }
+  ],
+  "against": [
+    {
+      "heading": "No cluster plots, intensities, or batch labels were available, so the genotyping mechanism is inferred from summary statistics",
+      "body": "Landstra et al. report a mean imputation quality of 1.0 (range 0.86 to 1.0) for lead variants without supporting variants in linkage disequilibrium, and they note that loci defined by a single variant are more prone to false positives [1]. Imputation quality near 1 is typical of directly genotyped variants, so it would not reveal calling errors, but nothing here shows the errors directly. A frequency difference between participant subsets could in principle also come from relatedness or recruitment differences."
+    },
+    {
+      "heading": "The paper's replication tables could not be read, so some of these associations might have been checked in FinnGen or EPIC-Potsdam",
+      "body": "Landstra et al. replicated 3,479 of 8,567 model 1 associations in EPIC-Potsdam, on the same platform, and report that most associations testable in FinnGen replicated, but 8,652 associations could not be tested in FinnGen for lack of data [1]. The per-association results are in a supplementary file that could not be opened. Because the implied sample sizes show the 23 are missing from the EPIC-Potsdam part of the meta-analysis, they probably were not tested there, but this is not confirmed."
+    },
+    {
+      "heading": "Replication used a different lipid platform, and the variants that could be tested are the too-rare ones with modest frequency gaps",
+      "body": "CLSA and GCKD measured PI species on Metabolon's untargeted platform [9][10], so a platform-specific signal could fail to transfer. Only one of the three common PI loci testable in CLSA replicated there, compared with 2.6 expected. Every testable variant was among the 12 too-rare ones, whose frequencies are 0.44 to 0.67 times gnomAD, a gap that ancestry differences could partly explain. Only 3 of them are coding. The case against these variants rests on the implied sample sizes and the failed replication more than on frequency."
+    },
+    {
+      "heading": "The signature is not specific to phosphatidylinositol, so other sparse lipids may be affected as well",
+      "body": "The 23 also lead 248 non-PI credible sets, and in the three sparsest non-PI species they shift 2.45 to 2.56 times as much as controls. The variants may concentrate in PI because PI species have the fewest measurements. But the same loci attached to phosphatidylethanolamines, monoacylglycerols, and other sparsely measured classes are equally suspect, and the claim says little about PI biology itself."
+    },
+    {
+      "heading": "Common PI loci and the four rare loci seen in both cohorts behave normally, so most Rhineland PI results stand",
+      "body": "Other PI loci show frequency shifts within 1.14-fold, the four both-cohort rare leads, including a *LIPG* missense variant, match gnomAD, and the *MBOAT7* locus replicates strongly. Another Rhineland GWAS, of metabolite missingness in 4,165 Rhineland and 594 NEO participants, shows no frequency problem at its low-frequency leads (0 of 12 differ from gnomAD by more than twofold, against 3 of 65 in GCKD, which reports frequencies to two decimals) [12]. Any error would therefore be specific to the variants and samples of the lipidome analysis."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Read the supplementary data",
+        "plan": "Check the per-association replication file of the Landstra paper for FinnGen and EPIC-Potsdam results at the 23 variants, and look the variants up in the Rhineland missingness GWAS, whose summary statistics give genotype associations with whether each metabolite was measured.",
+        "outcomes": "Untested or failed replication at most of the 23 would strengthen the claim. Replication of several too-common variants in EPIC-Potsdam would argue that some are real, and strong missingness associations would point to a measurement-linked mechanism."
+      },
+      {
+        "title": "Inspect cluster intensities and batches",
+        "plan": "With Rhineland Study data access, plot genotype cluster intensities for the 23 variants and tabulate their genotypes by genotyping batch, array version, and lipid measurement batch, beside the four both-cohort variants and the matched controls.",
+        "outcomes": "Poorly separated clusters or carriers concentrated in one batch would show the error directly. Clean, batch-balanced calls for most of the 23 would weaken the claim and point to a measurement or analysis cause instead."
+      },
+      {
+        "title": "Re-run and correct public records",
+        "plan": "Re-run the associations for the 23 with batch covariates and with missing lipid values left out, re-genotype a sample of carriers by sequencing, and if the signals fall away, ask the GWAS Catalog and Open Targets to flag the affected credible sets.",
+        "outcomes": "Associations that vanish after correction, with sequencing that fails to confirm carriers, would justify removing the loci and their gene links. Partial attenuation would separate the real loci from the false ones."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "How can a genotyping error look like a lipid association?",
+      "a": "If one group of participants, such as a genotyping batch, has miscalled genotypes and also differs in which lipids were measured or how missing values were handled, the variant's frequency and the lipid values differ between groups together. A regression then finds an association with any lipid whose values depend on the group. Sparse species such as PI, with many missing values, are the most exposed."
+    },
+    {
+      "q": "Which gene assignments depend on these loci?",
+      "a": "In Open Targets 26.12, 14 of the 23 variants have a credible set whose top L2G score is at least 0.5, led by *TGFBR1*, *ZNF429*, *FLG*, *EIF2AK1*, and *NIPAL4*. *ITGA11*, which the paper reports as a novel locus, scores 0.65. These links reach target–disease evidence used to rank drug targets."
+    },
+    {
+      "q": "Could other biobank lipid or metabolite studies carry the same problem?",
+      "a": "Any study that meta-analyzes cohorts with different variant coverage can carry single-cohort rare variants, and sparse metabolites are the most exposed. Comparing each rare lead's frequency with gnomAD and its implied sample size with the reported size is a quick screen that needs only summary statistics."
+    }
+  ],
+  "prior_art": "Landstra et al. note that loci defined by a single variant are more prone to false positives, without singling out any locus or lipid class [1]. General methods catch related errors: SNP-chip calls of very rare variants have a low positive predictive value [11], DENTIST detects summary-statistic errors from linkage disequilibrium [13], and low-frequency variants combined with skewed metabolite distributions can produce false-positive metabolite QTLs [14]. We found no report questioning the low-frequency PI loci of this study.",
+  "data": [
+    {
+      "name": "Open Targets Platform 26.12",
+      "detail": "Credible sets, studies, credible-set variants, L2G predictions, GWAS evidence, and colocalization for the Landstra, Cadby, Ottensmann, and Harshfield lipidome GWAS.",
+      "links": [
+        {
+          "label": "platform.opentargets.org",
+          "url": "https://platform.opentargets.org/downloads"
+        }
+      ]
+    },
+    {
+      "name": "GWAS Catalog, release of December 8, 2026",
+      "detail": "Study and association tables, and harmonized summary statistics for 10 Landstra species, 5 CLSA PI species, and 5 GCKD PI species, read by range requests.",
+      "links": [
+        {
+          "label": "ebi.ac.uk/gwas",
+          "url": "https://www.ebi.ac.uk/gwas/"
+        }
+      ]
+    },
+    {
+      "name": "gnomAD v4.1 frequencies (Ensembl VEP REST)",
+      "detail": "Non-Finnish European genome and exome allele frequencies and consequences for the low-frequency Landstra leads.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        }
+      ]
+    },
+    {
+      "name": "Genome region annotations",
+      "detail": "UCSC segmental duplications and RepeatMasker, ENCODE blacklist v2, and Umap k100 mappability, all GRCh38.",
+      "links": [
+        {
+          "label": "genome.ucsc.edu",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Landstra et al. 2026, Nature Communications. “Population-based genome-wide association study of plasma complex lipid species.”",
+      "url": "https://doi.org/10.1038/s41467-026-72542-1"
+    },
+    {
+      "n": 2,
+      "text": "Cerezo et al. 2025, Nucleic Acids Research. “The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity.”",
+      "url": "https://doi.org/10.1093/nar/gkae1070"
+    },
+    {
+      "n": 3,
+      "text": "Buniello et al. 2025, Nucleic Acids Research. “Open Targets Platform: facilitating therapeutic hypotheses building in drug discovery.”",
+      "url": "https://doi.org/10.1093/nar/gkae1128"
+    },
+    {
+      "n": 4,
+      "text": "Cadby et al. 2022, Nature Communications. “Comprehensive genetic analysis of the human lipidome identifies loci associated with lipid homeostasis with links to coronary artery disease.”",
+      "url": "https://doi.org/10.1038/s41467-022-30875-7"
+    },
+    {
+      "n": 5,
+      "text": "Ottensmann et al. 2023, Nature Communications. “Genome-wide association analysis of plasma lipidome identifies 495 genetic associations.”",
+      "url": "https://doi.org/10.1038/s41467-023-42532-8"
+    },
+    {
+      "n": 6,
+      "text": "Harshfield et al. 2021, BMC Medicine. “Genome-wide analysis of blood lipid metabolites in over 5000 South Asians reveals biological insights at cardiometabolic disease loci.”",
+      "url": "https://doi.org/10.1186/s12916-021-02087-1"
+    },
+    {
+      "n": 7,
+      "text": "Chen et al. 2024, Nature. “A genomic mutational constraint map using variation in 76,156 human genomes.”",
+      "url": "https://doi.org/10.1038/s41586-023-06045-0"
+    },
+    {
+      "n": 8,
+      "text": "McLaren et al. 2016, Genome Biology. “The Ensembl Variant Effect Predictor.”",
+      "url": "https://doi.org/10.1186/s13059-016-0974-4"
+    },
+    {
+      "n": 9,
+      "text": "Chen et al. 2023, Nature Genetics. “Genomic atlas of the plasma metabolome prioritizes metabolites implicated in human diseases.”",
+      "url": "https://doi.org/10.1038/s41588-022-01270-1"
+    },
+    {
+      "n": 10,
+      "text": "Schlosser et al. 2023, Nature Genetics. “Genetic studies of paired metabolomes reveal enzymatic and transport processes at the interface of plasma and urine.”",
+      "url": "https://doi.org/10.1038/s41588-023-01409-8"
+    },
+    {
+      "n": 11,
+      "text": "Weedon et al. 2021, BMJ. “Use of SNP chips to detect rare pathogenic variants: retrospective, population based diagnostic evaluation.”",
+      "url": "https://doi.org/10.1136/bmj.n214"
+    },
+    {
+      "n": 12,
+      "text": "Faquih et al. 2026, Genome Biology. “Genome-wide association studies of missing metabolite measures from two population-based studies.”",
+      "url": "https://doi.org/10.1186/s13059-026-04132-9"
+    },
+    {
+      "n": 13,
+      "text": "Chen et al. 2021, Nature Communications. “Improved analyses of GWAS summary statistics by reducing data heterogeneity and errors.”",
+      "url": "https://doi.org/10.1038/s41467-021-27438-7"
+    },
+    {
+      "n": 14,
+      "text": "Lee et al. 2025, Science Advances. “On the analysis of metabolite quantitative trait loci: Impact of different data transformations and study designs.”",
+      "url": "https://doi.org/10.1126/sciadv.adp4532"
+    }
+  ],
+  "sketch": "sketches/rhineland-pi-loci.svg"
+}

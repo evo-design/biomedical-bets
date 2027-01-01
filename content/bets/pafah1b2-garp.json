@@ -1,0 +1,165 @@
+{
+  "slug": "pafah1b2-garp",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Rare disease",
+  "modality": "Drug targets",
+  "topics": ["Genetic interactions", "Neurodegeneration", "Genetic suppression"],
+
+  "title": "*PAFAH1B2* loss may suppress GARP (VPS52) deficiency, making the enzyme a candidate modifier of GARP disorders",
+  "short": "PAFAH1B2 and GARP loss",
+  "card": "Losing the phospholipase gene *PAFAH1B2* may relieve the growth defect of human cells lacking GARP, whose inherited defects cause severe childhood brain disorders. The enzyme would then be a candidate drug target.",
+
+  "significance": "Removing one phospholipase gene, *PAFAH1B2*, may relieve the growth defect of human cells lacking GARP, a complex that returns membrane cargo from endosomes to the Golgi. Inherited GARP defects cause severe brain disorders in children and motor neuron disease in the wobbler mouse. In five public screens of a human cell line, *PAFAH1B2* loss restored most of the growth lost by cells lacking a core GARP subunit and had no comparable effect in 220 knockout lines outside GARP. The leading treatment idea for GARP disorders is to block sphingolipid synthesis. PAFAH1B2 is an enzyme with a tool inhibitor, and mice lacking it are viable, so if the effect holds in neurons, GARP disorders would gain a candidate target outside that pathway. The evidence comes only from dividing cancer-derived cells.",
+
+  "summary": "We propose that loss of *PAFAH1B2*, one of two catalytic subunits of the phospholipase PAFAH Ib, may suppress the cellular defects caused by GARP deficiency, so lowering or inhibiting PAFAH1B2 is a candidate modifier strategy for GARP disorders. So far the evidence is limited to the growth of one human cell line. GARP, a complex of VPS51, VPS52, VPS53, and VPS54, helps vesicles returning from endosomes fuse with the trans-Golgi network; VPS51, VPS52, and VPS53 also belong to the related EARP complex, which serves recycling endosomes [1]. Biallelic *VPS53* mutations cause progressive cerebello-cerebral atrophy type 2 [2], and *VPS51* mutations were found in a child with severe developmental delay, epilepsy, and pontocerebellar abnormalities [1]. In the wobbler mouse, a *Vps54* missense mutation causes motor neuron degeneration [3]. GARP-deficient cells accumulate sphingolipid synthesis intermediates, and blocking the first step of sphingolipid synthesis with myriocin mitigates many of their defects [4] and improved the grip strength, neuropathology, and survival of wobbler mice [5]. PAFAH1B2 and its paralog PAFAH1B3 form the PAFAH Ib complex with LIS1 (PAFAH1B1), a regulator of the motor protein dynein, and the complex shapes membrane tubules on the Golgi and on endosomes [6][7] (Fig. 1A).\n\nBillmann and colleagues knocked out 222 query genes, one at a time, in the haploid human cell line HAP1, screened each knockout line with a genome-wide CRISPR library, and scored, for each library gene, whether the double mutant grew better or worse than expected (the quantitative genetic interaction score, qGI) [8]. They reported cholesterol and sphingolipid synthesis genes as suppressors of GARP loss [8]. A suppressor found with the same approach, *ABHD18* for the Barth syndrome gene *TAFAZZIN*, was confirmed in patient cells and mice [9]. Their deposited tables hold another strong suppressor that the paper does not mention. *PAFAH1B2* knockout scored qGI +1.72 with *VPS52* loss (false discovery rate, FDR, 7.6 × 10⁻¹⁰), 12th of 17,718 genes. It was positive in each of five separate *VPS52* screens (qGI 1.14 to 1.72; Fig. 1C). In the main screen, cells lacking both genes grew about as well as wild-type cells, whereas cells lacking *VPS52* alone grew much worse (Fig. 1B). By the authors' suppression score, computed from their own single-mutant growth values, *PAFAH1B2* loss made up 104% of the *VPS52* growth defect, and the score stayed above the authors' cut-off of 0.5 in all five screens.\n\nThe interaction was narrow. *PAFAH1B2* interacted significantly (FDR < 0.05) in 2 of the 222 screens, those of *VPS52* and *VPS54*, and its score did not rise with how sick the other query knockouts were (Fig. 1D). Its paralog *PAFAH1B3* and *LIS1* showed no positive interaction with *VPS52* (Fig. 1C). Most genes whose loss strongly buffered *VPS52* loss (qGI ≥ 1) also interacted elsewhere (73 of 82; median 10.5 of the 220 other screens). *PAFAH1B2* had the largest effect of the nine that interacted nowhere else (Fig. 1E). With *VPS54*, the effect was partial (qGI +0.524, FDR 0.0075) and made up 28% of the growth defect. That is below the authors' suppression cut-off and below each of the seven *VPS54* suppressors they named (Fig. 2A). VPS52 also belongs to EARP and VPS54 does not [1], so the larger effect with *VPS52* may involve EARP as well. These screens cannot test this, because the EARP-only subunit *VPS50* was not screened. VPS51 and VPS53, the subunits mutated in patients, are also shared, but neither was screened.\n\nThe data come from one cancer-derived cell line grown in rich medium, from one laboratory, and the five *VPS52* screens used the same knockout clone. The same screens show that a growth interaction in these cells can point the wrong way for disease. Knockout of *SPTLC1* or *SPTLC2*, which encode subunits of serine palmitoyltransferase, the enzyme inhibited by myriocin, made GARP-deficient cells sicker in every screen (Fig. 2B), although the drug helps GARP-deficient cells and wobbler mice [4][5]. Knockdown of PAFAH1B2 disrupts the Golgi in cultured cells [10], and its binding to LIS1 offers a route that need not involve its enzyme activity [11]. The most direct test is whether *PAFAH1B2* loss or inhibition restores growth and GARP-dependent sorting in *VPS52*- and *VPS53*-deficient cells outside a pooled screen, and then improves the survival of GARP-deficient neurons.",
+
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Five-panel figure: a schematic of GARP at the Golgi and of the PAFAH Ib complex; bars showing that cells lacking both PAFAH1B2 and VPS52 grow like wild type while cells lacking VPS52 grow poorly; PAFAH1B2 scores positive in five VPS52 screens while its paralog and LIS1 do not; PAFAH1B2 scores across 222 query screens with only VPS52 and VPS54 standing out; and strong VPS52 suppressors plotted by how many other screens they interact in, with PAFAH1B2 at zero.",
+      "caption": "*PAFAH1B2* loss restores the growth of *VPS52*-null HAP1 cells, reproducibly and only with GARP queries. (A) GARP tethers vesicles returning from endosomes at the trans-Golgi network; PAFAH Ib is a phospholipase complex of PAFAH1B2, PAFAH1B3, and LIS1 (PAFAH1B1). (B) Growth relative to wild type (log2) of each single knockout, of the double knockout expected without an interaction (the sum of the single effects), and of the double knockout observed (the expected value plus the qGI score), in the main *VPS52* screen and in the *VPS54* screen; single-knockout values are the authors'. (C) qGI scores of *PAFAH1B2*, *PAFAH1B3*, and *PAFAH1B1* in the five *VPS52* screens (circles) and the *VPS54* screen (squares). (D) *PAFAH1B2* qGI score in each of the 222 query screens against the fitness of the query knockout; only the *VPS52* and *VPS54* scores reach FDR < 0.05, and the most negative score (*TSC22D2*) does not. (E) The 717 genes that interact positively with *VPS52* loss at FDR < 0.05, by qGI score and by the number of the 220 non-GARP screens in which the same gene interacts at FDR < 0.05; blue, the 12 of them that the source paper names as GARP suppressors; the dashed line marks qGI = 1.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Three-panel figure: suppression scores of the cholesterol and sphingolipid suppressors named in the source paper compared with PAFAH1B2 for VPS52 and VPS54; qGI scores of lipid-synthesis genes, with the myriocin target strongly negative; and correlations with GARP genes across cancer cell lines, near zero for PAFAH1B2 and positive for three other VPS52 suppressors.",
+      "caption": "How *PAFAH1B2* compares with the suppressors named in the source paper, and two limits on translation. (A) Suppression score (the share of the sicker single mutant's growth defect that the double mutant recovers; 1 means wild-type growth) of the cholesterol-synthesis (blue) and sphingolipid-related (lilac) suppressors that the source paper shows for each GARP query, and of *PAFAH1B2* in the main screens (filled) and the four other *VPS52* screens (open, exploratory); the dashed line is the authors' cut-off of 0.5. (B) qGI scores in the five *VPS52* screens (circles) and the *VPS54* screen (squares) of the serine palmitoyltransferase subunits *SPTLC1* and *SPTLC2* (the myriocin target), the phosphatidylethanolamine-synthesis genes *ETNK1* and *SELENOI*, and the phosphatidylcholine-synthesis genes *PCYT1A* and *CHKA*; the phospholipid genes are an exploratory comparison. (C) Pearson correlation of CRISPR gene effects across 1,178 DepMap cancer cell lines between each gene and each of *VPS51*, *VPS52*, *VPS53*, and *VPS54*; the other genes are the 11 that rank above *PAFAH1B2* in the main *VPS52* screen, in rank order, included as an exploratory comparison.",
+      "after": 4
+    }
+  ],
+
+  "evidence": [
+    {
+      "heading": "In five replicate screens, PAFAH1B2 knockout restored most or all of the growth lost by VPS52-null cells.",
+      "body": "In the main *VPS52* screen, *PAFAH1B2* had a qGI score of +1.72 (FDR 7.6 × 10⁻¹⁰), 12th of 17,718 genes. The authors screened the same *VPS52*-null clone four more times, and *PAFAH1B2* was positive in each (qGI 1.245, 1.143, 1.448, and 1.346; mean of all five 1.38; FDR between 2.4 × 10⁻¹⁵ and 7.6 × 10⁻¹⁰; rank 6 to 13), with a probability of a positive interaction of 1.0 in the authors' joint model of the five screens. The underlying growth data agree. Within *VPS52*-null cultures, cells carrying *PAFAH1B2* guides became more common over the screen (log2 fold change +0.76 to +1.45), whereas within wild-type cultures they became slightly less common (mean −0.25 across 18 wild-type screens in the same medium). On the authors' fitness scale, the double mutant (+0.058) grew like wild type, compared with −1.417 for *VPS52* loss alone and −1.662 expected without an interaction (Fig. 1B). That is a suppression score of 1.04, 11th of the 106 *VPS52* pairs above the authors' cut-off of 0.5, and the score stayed above 0.5 in all five screens (0.63 to 1.04).",
+      "limitations": "The five *VPS52* screens used one knockout clone (a 14-bp deletion) in one laboratory, so they replicate the screen rather than the genotype. Growth of a dividing cancer-derived line in rich medium is the only readout.",
+      "data": "Billmann et al. 2026 Data S1, S4, S5, and S17; BioGRID ORCS release 2.0.19",
+      "method": "qGI scores, FDRs, and log2 fold changes were read from Data S4; the BioGRID ORCS records [12] matched Data S4 exactly for all 222 screens, which are the authors' non-redundant set. Ranks are by qGI among 17,718 genes (6 symbols listed twice were averaged). The suppression score is (DMF − SMFmin)/|SMFmin|, where DMF, the double-mutant fitness, is the sum of the two single-mutant fitness values and the qGI score, and SMFmin is the lower single-mutant value; as in the source paper, the score is set to zero unless SMFmin is below −0.9 and below DMF. Single-mutant values are the authors' (Data S17), and our scores match all 41,881 rows of their table."
+    },
+    {
+      "heading": "The interaction is confined to GARP queries and does not follow from slow growth.",
+      "body": "Across the 222 query screens, *PAFAH1B2* had two interactions at FDR < 0.05, both positive and both with GARP subunits. The next strongest was with *NGLY1* (+0.456, FDR 0.052), and the only negative one below FDR 0.10 was with *TSC22D2* (−0.494, FDR 0.090). Its scores in the 220 other screens did not track how sick the query knockout was (Spearman ρ = −0.003, P = 0.97), and among the 49 of those queries at least as sick as *VPS54* loss, the highest *PAFAH1B2* score was 0.402 (Fig. 1D). Three other trans-Golgi queries gave nothing significant (*RIC1* +0.253, FDR 0.22; *RGP1* +0.279, FDR 0.40; *ARL1* +0.097, FDR 0.72), nor did the paralog *PAFAH1B3* with *VPS52* (−0.046, FDR 0.70) or *LIS1* (−0.321, FDR 0.59). Such narrowness is uncommon for a strong suppressor. Of the 82 genes with qGI ≥ 1 and FDR < 0.05 in the *VPS52* screen, 73 also interacted in at least one non-GARP screen (median over all 82, 10.5 screens), as did 12 of the 13 cholesterol and sphingolipid genes the paper named for *VPS52* (median 4). *PAFAH1B2* had the highest score of the nine that did not (Fig. 1E), and 4 of the other eight (*TBC1D22A*, *ITCH*, *NDFIP1*, and *HOOK2*) also interacted positively with *VPS54*, as *PAFAH1B2* did.",
+      "limitations": "*VPS51*, *VPS53*, and the EARP subunit *VPS50* were not screened. The authors' tables also hold 72 replicate screens of non-GARP queries outside the 222, and in these *PAFAH1B2* reached FDR < 0.05 once, with a weak positive score in one of four *FASN* screens in minimal medium (+0.457, FDR 0.032). The *VPS52* screen is the most interaction-rich of the 222 (1,637 standard interactions against a median of 342), so a rank of 12 within it is less exceptional than it would be in a typical screen.",
+      "data": "BioGRID ORCS release 2.0.19 (222 HAP1 query screens); Billmann et al. 2026 Data S17",
+      "method": "Significant interactions were counted at FDR < 0.05 in each screen. Query fitness is the authors' single-mutant value for the query gene in the screen's medium. Standard interactions follow the authors' call (qGI above 0.3 or below −0.3, with FDR < 0.1)."
+    },
+    {
+      "heading": "With VPS54 loss the effect is partial and weaker than that of every suppressor the paper names.",
+      "body": "In the single *VPS54* screen, *PAFAH1B2* scored +0.524 (FDR 0.0075), 80th of 17,718 genes. *PAFAH1B2*-knockout cells still became more common within *VPS54*-null cultures (log2 fold change +0.246), but the double mutant reached only −0.709, compared with −0.988 for *VPS54* loss alone and −1.233 expected without an interaction. That is a suppression score of 0.28, below the cut-off. The suppressors that the paper shows for *VPS54* scored between 0.41 and 1.58, and 6 of 7 exceeded 0.5 (Fig. 2A). The same comparison is a positive control for the analysis: 12 of the 13 suppressors the paper shows for *VPS52* were positive at FDR < 0.05, 12 scored above 0.5, and *PAFAH1B2* (1.04) exceeded 10 of them. Because VPS52 belongs to both GARP and EARP whereas VPS54 belongs to GARP only [1], the difference between the two queries may reflect a contribution from EARP. This is untested, because the EARP-only subunit *VPS50* was not screened.",
+      "limitations": "There is one *VPS54* screen, so the partial effect has no replicate. Whether a 28% recovery of growth would matter in neurons is unknown.",
+      "data": "Billmann et al. 2026 Data S4 and S17; BioGRID ORCS release 2.0.19",
+      "method": "Suppression scores are from Data S17 (recomputed as above). The named suppressors are the genes that the source paper's supplementary figure on GARP suppression shows for each query (cholesterol synthesis, and sphingolipid-related genes including *PITPNB*)."
+    },
+    {
+      "heading": "In the same screens, knockout of the myriocin target makes GARP-deficient cells sicker, so a growth interaction need not predict rescue in disease.",
+      "body": "Myriocin inhibits serine palmitoyltransferase, mitigates the defects of GARP-deficient cells [4], and improved wobbler mice [5]. In the HAP1 screens, knockout of either main subunit of the enzyme had the opposite effect: *SPTLC1* scored −1.418 with *VPS52* and −1.533 with *VPS54*, and *SPTLC2* −1.703 and −1.155. Both were negative at FDR < 0.05 in all five *VPS52* screens (Fig. 2B). Complete genetic loss of an enzyme differs from partial inhibition by a drug, but the comparison shows that the sign of a HAP1 interaction can mislead. A second, exploratory pattern involves membrane phospholipids. Knockouts in phosphatidylethanolamine synthesis buffered *VPS52* loss (*ETNK1* +1.193; *SELENOI* +1.46, positive in 5 of 5 screens), and knockouts in phosphatidylcholine synthesis aggravated it (*PCYT1A* −1.221, negative in 5 of 5; *CHKA* −0.649). None of the four reached FDR < 0.05 with *VPS54*.",
+      "limitations": "The phospholipid pattern is exploratory and absent with *VPS54*, so it is a lead rather than a result. Neither pattern tests *PAFAH1B2* itself.",
+      "data": "BioGRID ORCS release 2.0.19; Billmann et al. 2026 Data S4",
+      "method": "qGI scores and FDRs from BioGRID ORCS for the main screens and from Data S4 for the five *VPS52* screens; *SELENOI* is listed under its former symbol *EPT1* in Data S4."
+    },
+    {
+      "heading": "Across cancer cell lines, PAFAH1B2 shows no co-dependency with GARP genes, nor do 6 of the 11 stronger VPS52 suppressors.",
+      "body": "In DepMap CRISPR screens of 1,178 cancer cell lines [13], the gene effect of *PAFAH1B2* did not correlate with that of any GARP subunit (all |r| ≤ 0.055; for *VPS52*, r = −0.055, P = 0.059), and neither did 6 of the 11 genes that rank above it in the main *VPS52* screen, including *SQLE*, the third-strongest (all |r| ≤ 0.083). The other 5, *AP1M1*, *PITPNB*, *ARF1*, *TBC1D23*, and *MSMO1*, each correlated with at least one GARP gene at r = 0.15 to 0.22 (Fig. 2C), so strong suppressors often lack this co-dependency. The most negative genome-wide co-dependency of *PAFAH1B2* was *NDE1* (r = −0.18), which encodes a LIS1-binding protein [14]. This co-dependency, together with the report that *PAFAH1B2* disruption promotes clustering of early endosomes, attributed to competition with dynein for LIS1 [11], raises the possibility that the suppression works through LIS1 rather than through phospholipase activity.",
+      "limitations": "This check is exploratory. DepMap lines have intact GARP, so the absence of a co-dependency is weak evidence either way.",
+      "data": "DepMap Public 24Q4 CRISPR gene effects (Chronos)",
+      "method": "Pearson correlation of gene effects between pairs of genes across lines with both values, and between *PAFAH1B2* and every other gene in the release."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The five strong screens used one *VPS52* knockout clone, and the only independent GARP query gave a partial effect.",
+      "body": "All five *VPS52* screens came from the same clone in one laboratory, so they replicate the screen, not the genotype. A feature peculiar to that clone, such as a second mutation or an adaptation to losing VPS52, could produce a large, reproducible interaction. The one screen of a different GARP subunit, *VPS54*, gave a suppression score of 0.28, below the authors' cut-off and below every *VPS54* suppressor they named. Until new *VPS52* clones and other GARP subunits are tested, much of the effect could be specific to one cell line."
+    },
+    {
+      "heading": "The larger effect with *VPS52* may come from EARP, and the subunits mutated in patients were never screened.",
+      "body": "VPS52 belongs to both GARP and EARP, whereas VPS54 belongs to GARP only [1], so the gap between the two queries could reflect EARP loss. The EARP-only subunit *VPS50* was not screened, nor were *VPS51* and *VPS53*. The *VPS52* screen is also the most interaction-rich of the 222, so a rank of 12 within it is less exceptional than it looks. If the strong suppression depends on losing EARP as well, it may not carry over to *VPS54* defects such as the wobbler mouse, where the effect was partial."
+    },
+    {
+      "heading": "Growth interactions in these cells can point the wrong way for disease, as the myriocin target shows.",
+      "body": "Knockout of *SPTLC1* or *SPTLC2* made GARP-deficient cells sicker in every screen, although inhibiting their enzyme with myriocin helps GARP-deficient cells and wobbler mice [4][5]. Growth of a dividing cancer-derived line in rich medium is the only readout here, and neurons, which do not divide, may respond differently. The same caution applies to *PAFAH1B2*. A positive growth interaction is a reason to test it, not evidence that it would protect neurons."
+    },
+    {
+      "heading": "An enzyme inhibitor may not copy the knockout, and changing PAFAH1B2 levels in neurons could carry its own risks.",
+      "body": "PAFAH1B2 binds LIS1, and its disruption causes early endosomes to cluster in a way attributed to competition with dynein for LIS1 [11], so the suppression may not need enzyme activity at all. The tool inhibitor also blocks PAFAH1B3 [17]. LIS1 and its partner NudE are needed to build the cortex [14], and PAFAH1B2 knockdown disrupts the Golgi in cultured cells [10]. Mice lacking the gene are viable [15], but whether lowering it is safe in neurons that already lack GARP is unknown."
+    }
+  ],
+
+  "terms": {
+    "levels": [
+      {
+        "title": "Confirm the suppression in new clones",
+        "plan": "Knock out *PAFAH1B2* with two independent guides in newly made *VPS52*-null and *VPS54*-null HAP1 clones, not the clone used in the screens, with *PAFAH1B3* knockouts and a non-targeting guide as controls. Measure growth in competition with the parental knockout over several weeks, in replicate cultures.",
+        "outcomes": "Recovery of at least half of the *VPS52* growth defect, absent with *PAFAH1B3*, would show the screen result is not specific to one clone. A smaller recovery would match the partial *VPS54* effect and lower expectations. Recovery below a quarter outside the pooled screen would suggest the screens overstated the effect."
+      },
+      {
+        "title": "Test GARP function in a second line",
+        "plan": "In a second, non-haploid human line lacking *VPS52* or *VPS53*, knock out *PAFAH1B2* with two guides, with *PAFAH1B3* knockouts as controls, and separately treat GARP-deficient cells with P11, an inhibitor of PAFAH1B2 and PAFAH1B3, at doses shown to block its activity. Measure competitive growth, retrograde sorting of the mannose 6-phosphate receptor, and sphingolipid accumulation, with myriocin as a reference.",
+        "outcomes": "Restored growth with improved sorting or lower sphingolipid accumulation, absent with *PAFAH1B3* and partly reproduced by P11, would make PAFAH1B2 a modifier of GARP function. Better growth without better sorting would mark a growth effect of limited relevance to disease. Unchanged or worse sorting and sphingolipid phenotypes would count against the claim."
+      },
+      {
+        "title": "Test neurons and wobbler mice",
+        "plan": "Lower or inhibit PAFAH1B2 in human neurons derived from stem cells lacking *VPS53* or *VPS52*, and measure survival, neurite growth, and GARP sorting. Then cross wobbler mice with *Pafah1b2*-knockout mice, or treat wobbler mice with an inhibitor, and measure grip strength, motor neuron loss, and survival against untreated wobbler mice and myriocin-treated mice, with assessors blind to genotype and treatment.",
+        "outcomes": "Better neuron survival and slower motor decline in wobbler mice, comparable to myriocin, would make PAFAH1B2 a candidate target for GARP disorders. Benefit in neurons but not in mice would point to delivery, dose, or timing. No benefit in neurons would suggest the effect is limited to dividing cells, as the *SPTLC1* and *SPTLC2* screens warn."
+      }
+    ]
+  },
+
+  "followups": [
+    {
+      "q": "Does the effect need PAFAH1B2's enzyme activity?",
+      "a": "PAFAH1B2 binds LIS1, and its loss changes dynein-driven positioning of endosomes [11], so the suppression could come from LIS1 rather than from the phospholipase. Re-expressing wild-type or catalytically dead PAFAH1B2 in cells lacking both *PAFAH1B2* and *VPS52* would show whether an active-site inhibitor can be expected to work, or whether the protein itself must be lowered, for example with an antisense oligonucleotide."
+    },
+    {
+      "q": "Would lowering PAFAH1B2 be tolerated?",
+      "a": "Mice lacking *Pafah1b2* are viable, although the males are infertile [15], and Page and colleagues noted the absence of a neurological phenotype in these mice when they proposed lowering PAFAH1B2 to reduce amyloid-β [16]. The reversible inhibitor P11 blocks PAFAH1B2 with an IC50 of about 40 nM and PAFAH1B3 at about 900 nM [17], and its brain exposure is unknown. Knockdown of PAFAH Ib subunits fragments or disrupts the Golgi in cultured cells [6][10], which GARP-deficient cells might tolerate less well."
+    },
+    {
+      "q": "Which GARP disorders would this apply to?",
+      "a": "The human disorders affect VPS51 and VPS53, which GARP shares with EARP, so their loss may resemble *VPS52* loss, where the effect was strongest, more than *VPS54* loss. The wobbler mouse carries a partial loss of Vps54, the GARP-only subunit, where the screen effect was weaker [5]. Screens of *VPS51*, *VPS53*, and *VPS50* knockouts, followed by tests in patient-derived neurons and wobbler mice, would map how far the effect extends."
+    }
+  ],
+
+  "prior_art": "Billmann and colleagues generated the screens, reported cholesterol and sphingolipid synthesis genes as suppressors of GARP loss, and connected the sphingolipid suppressors to the published rescue of GARP disease models by inhibiting sphingolipid synthesis [8]. The *PAFAH1B2* values appear as rows in their deposited tables and in BioGRID ORCS [12], but the paper's text and figures do not mention *PAFAH1B2*. Inhibiting sphingolipid synthesis is the published strategy for GARP disorders [4][5], and Page and colleagues proposed lowering PAFAH1B2 to reduce amyloid-β in Alzheimer's disease [16]. We add *PAFAH1B2* as a replicated, GARP-specific suppressor outside the cholesterol and sphingolipid pathways, the comparison with the suppressors the paper named, and the proposal to test PAFAH1B2 lowering or inhibition as a modifier of GARP disease.",
+
+  "data": [
+    {
+      "name": "BioGRID ORCS release 2.0.19",
+      "detail": "The 222 HAP1 query-knockout screens of Billmann et al. 2026 (qGI score and FDR for 17,718 genes per screen).",
+      "links": [{"label": "orcs.thebiogrid.org", "url": "https://orcs.thebiogrid.org/"}]
+    },
+    {
+      "name": "Billmann et al. 2026 supplementary data",
+      "detail": "Data S1 (query screens: medium, clone, non-redundant set), Data S4 (qGI scores, FDRs, and log2 fold changes for every screen, including the five VPS52 screens and the wild-type screens), Data S5 (joint model of the VPS52 screens), and Data S17 (single-mutant fitness and suppression scores, 41,881 rows), from the authors' supplement site.",
+      "links": [{"label": "boonelab.ccbr.utoronto.ca", "url": "https://boonelab.ccbr.utoronto.ca/supplement/billmanncostanzo2026/"}]
+    },
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos CRISPR gene effects for 1,178 cancer cell lines and 17,916 genes.",
+      "links": [{"label": "depmap.org/portal/data_page", "url": "https://depmap.org/portal/data_page/"}]
+    }
+  ],
+
+  "references": [
+    {"n": 1, "text": "Gershlick et al. 2019, Human Molecular Genetics. “A neurodevelopmental disorder caused by mutations in the VPS51 subunit of the GARP and EARP complexes.”", "url": "https://doi.org/10.1093/hmg/ddy423"},
+    {"n": 2, "text": "Feinstein et al. 2014, Journal of Medical Genetics. “VPS53 mutations cause progressive cerebello-cerebral atrophy type 2 (PCCA2).”", "url": "https://doi.org/10.1136/jmedgenet-2013-101823"},
+    {"n": 3, "text": "Schmitt-John et al. 2005, Nature Genetics. “Mutation of Vps54 causes motor neuron disease and defective spermiogenesis in the wobbler mouse.”", "url": "https://doi.org/10.1038/ng1661"},
+    {"n": 4, "text": "Fröhlich et al. 2015, eLife. “The GARP complex is required for cellular sphingolipid homeostasis.”", "url": "https://doi.org/10.7554/eLife.08712"},
+    {"n": 5, "text": "Petit et al. 2020, Proceedings of the National Academy of Sciences of the USA. “Inhibition of sphingolipid synthesis improves outcomes and survival in GARP mutant wobbler mice, a model of motor neuron degeneration.”", "url": "https://doi.org/10.1073/pnas.1913956117"},
+    {"n": 6, "text": "Bechler et al. 2010, Journal of Cell Biology. “The phospholipase complex PAFAH Ib regulates the functional organization of the Golgi complex.”", "url": "https://doi.org/10.1083/jcb.200908105"},
+    {"n": 7, "text": "Bechler et al. 2011, Molecular Biology of the Cell. “The phospholipase A2 enzyme complex PAFAH Ib mediates endosomal membrane tubule formation and trafficking.”", "url": "https://doi.org/10.1091/mbc.E09-12-1064"},
+    {"n": 8, "text": "Billmann et al. 2026, Cell. “Global genetic interaction network of a human cell maps conserved principles and informs functional interpretation of gene co-essentiality profiles.”", "url": "https://doi.org/10.1016/j.cell.2026.03.044"},
+    {"n": 9, "text": "Masud et al. 2025, Nature. “Genetic suppression features ABHD18 as a Barth syndrome therapeutic target.”", "url": "https://doi.org/10.1038/s41586-025-09373-5"},
+    {"n": 10, "text": "Bechler and Brown 2013, Biochimica et Biophysica Acta. “PAFAH Ib phospholipase A2 subunits have distinct roles in maintaining Golgi structure and function.”", "url": "https://doi.org/10.1016/j.bbalip.2012.12.004"},
+    {"n": 11, "text": "Wong et al. 2024, Journal of Cell Biology. “Genome-scale requirements for dynein-based transport revealed by a high-content arrayed CRISPR screen.”", "url": "https://doi.org/10.1083/jcb.202306048"},
+    {"n": 12, "text": "Oughtred et al. 2021, Protein Science. “The BioGRID database: A comprehensive biomedical resource of curated protein, genetic, and chemical interactions.”", "url": "https://doi.org/10.1002/pro.3978"},
+    {"n": 13, "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”", "url": "https://doi.org/10.1186/s13059-021-02540-7"},
+    {"n": 14, "text": "Feng et al. 2000, Neuron. “LIS1 regulates CNS lamination by interacting with mNudE, a central component of the centrosome.”", "url": "https://doi.org/10.1016/s0896-6273(00)00145-8"},
+    {"n": 15, "text": "Yan et al. 2003, Proceedings of the National Academy of Sciences of the USA. “Previously uncharacterized roles of platelet-activating factor acetylhydrolase 1b complex in mouse spermatogenesis.”", "url": "https://doi.org/10.1073/pnas.1236145100"},
+    {"n": 16, "text": "Page et al. 2012, Journal of Neuroscience. “Loss of PAFAH1B2 reduces amyloid-β generation by promoting the degradation of amyloid precursor protein C-terminal fragments.”", "url": "https://doi.org/10.1523/JNEUROSCI.2681-12.2012"},
+    {"n": 17, "text": "Chang et al. 2015, ACS Chemical Biology. “Selective inhibitor of platelet-activating factor acetylhydrolases 1b2 and 1b3 that impairs cancer cell survival.”", "url": "https://doi.org/10.1021/cb500893q"}
+  ],
+
+  "sketch": "sketches/pafah1b2-garp.svg"
+}

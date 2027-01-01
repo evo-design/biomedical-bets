@@ -1,0 +1,304 @@
+{
+  "slug": "ramp1-primate-hearts",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cardiovascular",
+  "modality": "Gene function",
+  "topics": [
+    "Species differences",
+    "CGRP receptor",
+    "Cardiomyocytes"
+  ],
+  "title": "Adult primate hearts may carry far more *RAMP1* RNA than mouse and rat hearts, mostly in cardiomyocytes",
+  "short": "RAMP1 in primate hearts",
+  "card": "Human and macaque hearts may carry 10 to 163 times more *RAMP1* RNA than rodent hearts. RAMP1 helps form a migraine-drug target, so rodents may miss its role in human heart muscle.",
+  "significance": "Human and monkey hearts may make more than ten times as much RNA for the receptor subunit RAMP1 as mouse and rat hearts, and in people most of it comes from heart muscle cells. RAMP1 turns the receptor CALCRL into the receptor for CGRP, a signaling peptide targeted by migraine drugs, and forms part of the binding site of some of those drugs. This would mark a large species difference in a drug-targeted pathway. If the protein follows the RNA, mice and rats, the usual laboratory animals, nearly lack a subunit abundant in human heart muscle and cannot show what it does there. Its known partners are scarce in those cells, so its role there is unknown. Rabbit hearts, closer to primate levels, may be better models.",
+  "summary": "We propose that adult human and macaque hearts carry far more *RAMP1* RNA than mouse and rat hearts, 10 to 163 times as much across ten comparisons in four datasets, and that in human hearts most of it comes from cardiomyocytes. RAMP1 is a receptor activity-modifying protein. Paired with the calcitonin receptor-like receptor (CALCRL), it forms the receptor for calcitonin gene-related peptide (CGRP) [1][2]. A single residue of RAMP1 decides how strongly the small-molecule CGRP antagonists called gepants bind, which is why these drugs are much weaker at rat receptors than at human ones [3]. *RAMP1* RNA has been detected in human atrial and ventricular muscle [4], and cultured human cardiomyocytes express CALCRL and RAMP1 [5]. In mice, *RAMP1* RNA was found mainly in brain, lung, and skeletal muscle [6]. A comparison of hormone receptors across mouse, mouse lemur, and human noted that *RAMP1* expression patterns are poorly conserved, without discussing the heart [7]. No study had measured how large the difference is in the heart or which cells carry it.\n\nIn an atlas of organ development in six mammals [8], adult heart *RAMP1* was 266 and 251 RPKM in human and macaque after rescaling across species, 113 in rabbit, and 6.4 and 2.0 in rat and mouse, a 131-fold gap between human and mouse (Fig. 1A). Three other datasets agreed. GTEx left ventricle [9] carried 34 times the rescaled level of Tabula Muris Senis mouse hearts [10] and 163 times that of rat BodyMap hearts [11]. Human heart carried 42 times the mouse level in the primate and rodent survey of Brawand et al. [12], and macaque heart carried 10 and 19 times the rat and mouse levels in the survey of Merkin et al. [13], as reprocessed by Bgee release 16.0 [14] (Fig. 1B). Developing mouse and rat hearts reach 13 to 20 RPKM around birth before falling, so the gap is a feature of the adult heart (Fig. 1C). In the CELLxGENE release of single-cell and single-nucleus data from 14 adult human hearts (486,134 cells and nuclei) [15], cardiomyocytes supplied 78% of all *RAMP1* counts, and ventricular cardiomyocyte nuclei carried 3.6 times more *RAMP1* than the nuclei of any common annotated cell type other than cardiomyocytes. Only natural killer cells, which are rare and were mostly captured as whole cells, carried as much (Fig. 1D). Mouse cardiomyocytes in single-cell data [16] carried less *RAMP1* than human cardiomyocyte nuclei, although the gap per cell was smaller than in bulk (Fig. 1F).\n\nThe function of RAMP1 in human heart muscle is unknown. Human cardiomyocytes carry little *CALCRL* or *CALCR*, the partners that make RAMP1 part of a CGRP or amylin receptor (Fig. 1E), and rat ventricular cardiomyocytes respond to CGRP at picomolar concentrations despite their low *RAMP1* [17]. The claim therefore concerns abundance only, and the function of cardiac RAMP1 is untested. If the claim holds for the protein, studies of the cardiac CGRP system in rodents sample hearts in which this subunit is nearly absent. Human cardiomyocytes, or perhaps rabbit hearts, would then be needed to learn what it does there. Staining human and mouse ventricle for RAMP1 protein, with an antibody validated in both species, would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: adult heart RAMP1 in five mammals, high in human, macaque, and rabbit and low in rat and mouse; fold differences between primate and rodent hearts in ten comparisons from four datasets, all above tenfold; RAMP1 across heart development, with rodent hearts peaking around birth and falling in adults; human heart cell types ranked by RAMP1, with cardiomyocytes near the top; RAMP1, CALCRL, and CALCR in nuclei of human cardiomyocytes, endothelial cells, and fibroblasts; and RAMP1 in human and mouse cardiomyocytes.",
+      "caption": "Adult primate hearts carry far more *RAMP1* RNA than mouse and rat hearts, and in human hearts it comes mostly from cardiomyocytes. (A) Adult heart *RAMP1* in the organ development atlas, in RPKM rescaled so that 7,156 one-to-one orthologs expressed in every adult human, macaque, mouse, and rat sample have the same median across species; dots are samples (human 3, macaque 11, rabbit 6, rat 8, mouse 4) and lines are medians. (B) Ratio of the primate median to the rodent median in ten comparisons from four datasets (magenta, mouse; peach, rat); the dashed line marks tenfold. GTEx left ventricle (432 samples) is compared with Tabula Muris Senis hearts (TMS, 48 mice aged 3 months or more) and rat BodyMap hearts (24 rats aged 6 weeks or more), after rescaling each sample over a common set of one-to-one genes, and for TMS also in TPM. (C) Median heart *RAMP1* (raw RPKM) at each sampled stage; stages are evenly spaced and counted from birth (dashed line), so the axis is not to time scale, and dots are adult stages. (D) Mean *RAMP1* counts per 10,000 (CP10K) in the ten highest of the cell types with at least 1,000 cells in 14 adult human hearts; values pool the cells and nuclei of each type, all cardiomyocytes in this dataset are nuclei, and natural killer (NK) cells were mostly captured as whole cells. (E) *RAMP1*, *CALCRL*, and *CALCR* in nuclei of human ventricular cardiomyocytes, capillary and vein endothelial cells (EC), and fibroblasts. (F) *RAMP1* in human ventricular cardiomyocyte nuclei (125,289) and in mouse cardiomyocytes from plate-based (147 ventricular cells; full-length read counts) and droplet (281 cells) Tabula Muris Senis data, from mice aged 3 months or more."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In an atlas of organ development, adult human and macaque hearts carry more than a hundred times the *RAMP1* of mouse hearts.",
+      "body": "Cardoso-Moreira et al. sequenced the organs of seven species from early development to adulthood [8]. After rescaling every adult heart sample so that 7,156 one-to-one orthologs expressed above 1 RPKM in all human, macaque, mouse, and rat samples have the same median, *RAMP1* was 266 RPKM in human (3 samples), 251 in macaque (11), 113 in rabbit (6), 6.4 in rat (8), and 2.0 in mouse (4) (Fig. 1A). Human hearts carried 131 times the mouse level and 41 times the rat level, and macaque hearts 124 and 39 times. Without rescaling, the medians were 150, 295, 156, 9.2, and 1.8 RPKM. The cardiomyocyte marker *TNNT2* differed far less (human hearts carried 2.0 times the mouse level, and rat hearts 2.8 times the human level), and the ratio of *RAMP1* to *TNNT2* was still 20 to 115 times higher in primate than in rodent hearts.",
+      "limitations": "The atlas has only three adult human hearts, whose raw *RAMP1* ranged from 37.6 to 175.6 RPKM, and the opossum could not be scored because its *RAMP1* has no one-to-one ortholog in the annotation used. Rescaling assumes that most expressed genes do not differ between species.",
+      "data": "Cardoso-Moreira et al. 2019 RPKM tables (ArrayExpress E-MTAB-6814, 6813, 6782, 6811, 6798, 6833); Ensembl 75 one-to-one orthologs.",
+      "method": "Adult stages were teenager and older (human), 3 years and older (macaque), 12 weeks and older (rabbit), postnatal day 63 (mouse), and days 42 and 112 (rat). Each sample was scaled to the mean of the species medians of its normalization genes, and medians were taken over samples."
+    },
+    {
+      "heading": "Three independent datasets, processed in different ways, put primate heart *RAMP1* 10 to 163 times above rodent hearts.",
+      "body": "GTEx left ventricle had a median of 103 TPM of *RAMP1* [9], compared with 6.0 TPM in Tabula Muris Senis bulk hearts [10], a 17-fold gap. Rescaling every sample over a common set of one-to-one genes, which removes differences in what else each library contains, gave 397, compared with 11.6 in mouse (34-fold) and 2.43 in rat BodyMap hearts [11] (163-fold). Relative to the cardiomyocyte marker *TNNT2* within each sample, human ventricle carried 65 times the mouse ratio and 304 times the rat ratio. In the survey of Brawand et al. [12], as processed by Expression Atlas [18], human heart had 84 FPKM, compared with 2 in mouse. In the survey of Merkin et al. [13], as processed by Bgee release 16.0 [14], macaque heart had 40.0 TPM, compared with 2.07 in mouse and 3.94 in rat. Across the ten comparisons in Fig. 1B, the smallest gap was 10-fold.",
+      "limitations": "The Brawand and Merkin surveys have few animals of each species (Merkin et al., 2 mice and 3 rats), and cross-dataset comparisons mix laboratories, library methods, and annotations. The size of the GTEx gap depends on how mouse gene lengths and library content are handled (17-fold in TPM, 34-fold rescaled). The rat BodyMap values, although labeled FPKM, rise with gene length much as read counts do (Spearman rho 0.35 between gene length and their ratio to the atlas rat values). Dividing them by mouse gene lengths before rescaling gave a 170-fold gap rather than 163-fold, and a wider gap relative to *TNNT2*.",
+      "data": "GTEx v8 gene TPM; Tabula Muris Senis bulk counts (GEO GSE132040) with GENCODE vM19; rat BodyMap values labeled FPKM (GEO GSE53960); Expression Atlas E-GEOD-30352; Bgee 16.0 (GSE41637); MGI and Ensembl 116 orthologs.",
+      "method": "Mouse TPM used union-of-exon gene lengths excluding retained-intron transcripts, over protein-coding and long noncoding genes. Rescaled values set each sample's total over human-mouse one-to-one genes (with rat matched by symbol) to one million. Folds are ratios of medians. In the Merkin data, the libraries labeled heart and skeletal muscle from one macaque were exchanged, because the one labeled heart had almost no *TNNT2* and resembled the skeletal muscle libraries, while the other resembled the heart libraries."
+    },
+    {
+      "heading": "In adult human hearts, cardiomyocytes supply most *RAMP1* RNA, and bulk *RAMP1* tracks cardiomyocyte content.",
+      "body": "In single-cell and single-nucleus data from 14 adult human hearts [15], ventricular cardiomyocyte nuclei had 1.45 *RAMP1* counts per 10,000 (CP10K), with 38% of 125,289 nuclei carrying at least one count, and atrial cardiomyocyte nuclei had 1.07 (25%) (Fig. 1D). Together, cardiomyocytes supplied 78% of all *RAMP1* counts in the dataset. Among nuclei only, the highest annotated cell type with 500 or more nuclei, other than cardiomyocytes, was natural killer cells, at a level 3.6 times lower than that of ventricular cardiomyocytes. Endothelial nuclei ranged from 0.14 to 0.24 CP10K. The 30,157 nuclei the authors left unassigned or flagged as doublets had 0.67 CP10K, less than half the ventricular cardiomyocyte level. Every donor's ventricular cardiomyocytes carried *RAMP1*, in 25% to 66% of nuclei. Across 432 GTEx left ventricle samples, *RAMP1* correlated with *TNNT2* (Spearman rho 0.59) far more than with the endothelial marker *CDH5* (0.16).",
+      "limitations": "Natural killer cells, mostly captured as whole cells, had 1.55 CP10K, slightly above cardiomyocytes, but they are rare (3,628 cells). RNA in nuclei may not reflect cytoplasmic RNA or protein, and no stain of RAMP1 protein in human heart muscle was examined here.",
+      "data": "Litviňuková et al. 2020, CELLxGENE Discover dataset d4e69e01 (raw counts, 486,134 cells and nuclei); GTEx v8 left ventricle.",
+      "method": "CP10K is each cell's *RAMP1* count divided by its total count times 10,000, averaged over the cells of a type; cell types are the authors' annotations. Shares of counts sum raw *RAMP1* counts per type."
+    },
+    {
+      "heading": "Mouse and rat hearts make more *RAMP1* before and around birth and then lose it, while primate and rabbit hearts keep it.",
+      "body": "In the development atlas [8], mouse heart *RAMP1* rose to 12.8 RPKM late in gestation and fell to 1.8 in adults, and rat heart *RAMP1* peaked at 20.1 RPKM two weeks after birth before falling to 9.1 to 13.5 in adults. Macaque and rabbit hearts never fell below 138 and 46 RPKM at any sampled stage, and human hearts carried 21 to 176 RPKM from 8 weeks after conception through adulthood, apart from two hearts at 16 weeks (Fig. 1C). The species difference is therefore largest in the adult heart, the state that most animal studies sample.",
+      "limitations": "Stage medians rest on one to six samples. The two human hearts at 16 weeks had a median of 3.6 RPKM, and the earliest human hearts, 4 to 6 weeks after conception, carried 4.7 to 11.7 RPKM, close to fetal rodent levels.",
+      "data": "Cardoso-Moreira et al. 2019 RPKM tables.",
+      "method": "Raw RPKM medians per sampled stage; stages are aligned at birth (newborn in human, day 0 in the other species)."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Human cardiomyocytes carry little of RAMP1's known receptor partners, so the subunit may have no receptor to modify there",
+      "body": "Ventricular cardiomyocyte nuclei had 0.035 CP10K of *CALCRL* and 0.0068 of *CALCR*, compared with 3.9 to 16.1 CP10K of *CALCRL* in endothelial nuclei (Fig. 1E). In bulk, *CALCRL* was higher in mouse than human heart (16.9 against 4.2 TPM; 17.1 against 11.1 rescaled RPKM in the atlas), and a CALCRL antibody did not stain heart muscle in human, rat, or mouse [19]. Without a partner, cardiomyocyte RAMP1 may not form a CGRP or amylin receptor at all."
+    },
+    {
+      "heading": "Rodent heart muscle responds to CGRP despite its low *RAMP1*, so the expression gap may not change what rodent studies show",
+      "body": "Adult rat ventricular cardiomyocytes increased their contraction in response to CGRP with an EC50 of 21 pM and to amylin with an EC50 of 216 pM [17], and a later study also found CGRP responses in these cells [20], so rodent heart muscle has working receptors. In human ventricle, one study found CGRP increased contraction in most trabeculae [4] and another found no effect in non-diseased hearts [21]. The functional meaning of the abundance gap is untested in either direction."
+    },
+    {
+      "heading": "At the level of single cardiomyocytes the gap is smaller and confounded by differences between platforms",
+      "body": "Human ventricular cardiomyocyte nuclei had 1.45 CP10K, compared with 0.31 in mouse ventricular cardiomyocytes captured whole on plates (147 cells) and 0.44 in mouse cardiomyocytes from droplets (281 cells) [16], all from mice aged 3 months or more. The gap is 3.3 to 4.7 times (Fig. 1F). Deeply sequenced mouse plate cells detected *RAMP1* in 52% of cells, more than the 38% of human nuclei. The plate counts are full-length reads rather than molecules. Read counts undercount a short transcript such as *Ramp1* relative to the molecule counts of the other two datasets, so the upper end of that range is likely too high. Nuclei and whole cells capture different RNA, so part of the bulk gap may reflect cell composition, cell size, or RNA capture rather than a per-cell difference."
+    },
+    {
+      "heading": "Every result here is RNA, and the exact size of the gap depends on the dataset and its processing",
+      "body": "No RAMP1 protein was measured in either species. The gap ranged from 10-fold to 163-fold across comparisons, the GTEx and mouse comparison changed from 17-fold to 34-fold with how libraries were scaled, and the atlas includes only three adult human hearts. The gap also depends on processing choices such as the definition of mouse gene length and the source of processed values, so the low end of the range is uncertain."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Check the gap in matched single-nucleus data",
+        "plan": "Compare *RAMP1* in cardiomyocyte nuclei from public single-nucleus RNA-seq of adult mouse, rat, macaque, and human ventricles processed with the same pipeline, and add further public bulk heart data from these species and from rabbit.",
+        "outcomes": "A tenfold or larger gap in platform-matched cardiomyocyte nuclei would show the difference is per cell. A gap only in bulk would point to cell composition, and no gap in matched nuclei would reduce the claim to a bulk observation."
+      },
+      {
+        "title": "Measure RAMP1 protein in ventricles",
+        "plan": "Stain and quantify RAMP1 protein in adult human, macaque, rabbit, mouse, and rat ventricle with an antibody validated on RAMP1-knockout tissue, together with in situ hybridization for *RAMP1* RNA alongside cardiomyocyte and endothelial markers, or measure it by targeted mass spectrometry.",
+        "outcomes": "Abundant cardiomyocyte RAMP1 in primates and rabbit with little in rodents would confirm the claim at the protein level. RNA without protein would suggest translational control or turnover, and similar protein in all species would remove the practical difference."
+      },
+      {
+        "title": "Ask what RAMP1 does in human cardiomyocytes",
+        "plan": "Knock down or delete *RAMP1* in human induced pluripotent stem cell-derived and primary adult cardiomyocytes, map its binding partners at the cell surface by proximity labeling, and test responses to CGRP, adrenomedullin, and amylin, as well as to gepants, and compare the results with rabbit and rodent cardiomyocytes.",
+        "outcomes": "A RAMP1-dependent response or a new receptor partner would give the subunit a job in human heart muscle that rodents lack. No partner and no change in signaling would suggest the RNA has little function there."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could RAMP1 work with other receptors in heart muscle?",
+      "a": "Possibly. A multiplexed screen found that RAMPs interact with many secretin-family G protein-coupled receptors besides CALCRL and the calcitonin receptor [22], so cardiomyocyte RAMP1 could modify another receptor. Proximity labeling in human cardiomyocytes would show which receptors it meets there."
+    },
+    {
+      "q": "Does this change the cardiac safety assessment of CGRP-pathway drugs?",
+      "a": "Not directly. The nonclinical safety program of the CGRP-receptor antibody erenumab used cynomolgus monkeys because of the antibody's species specificity [23], and macaque hearts share the high *RAMP1* of human hearts. The finding matters most for mechanistic studies of cardiac CGRP signaling in rodents, which sample hearts that nearly lack the subunit."
+    },
+    {
+      "q": "Are rabbit hearts a better model for cardiac RAMP1?",
+      "a": "They may be. Adult rabbit hearts carried 113 rescaled RPKM of *RAMP1* in the development atlas, between the primate values of 251 to 266 and the rodent values of 2.0 to 6.4, and they kept it throughout development. Protein measurements would be needed before choosing rabbit hearts for this purpose."
+    }
+  ],
+  "prior_art": "*RAMP1* RNA was detected in human atrial and ventricular trabeculae by RT-PCR [4], cultured human cardiomyocytes express CALCRL and RAMP1 [5], and a Northern blot found mouse *RAMP1* mainly in brain, lung, and skeletal muscle [6]. Species differences in CGRP pharmacology are known, such as the RAMP1 sequence that sets gepant affinity [3] and the species specificity of erenumab that led to its safety testing in monkeys [23], but they concern receptor sequence rather than RAMP1 abundance. Mouse lemur cell atlases noted poorly conserved *RAMP1* expression across species in lung and immune cells without discussing the heart [7][24], and a supplementary table of a 2024 preprint lists *RAMP1* among genes higher in human than mouse cardiomyocytes without discussing it [25]. The size of the gap in four bulk datasets, its restriction to the adult heart, and cardiomyocytes as its main source in humans had not been reported.",
+  "data": [
+    {
+      "name": "Cardoso-Moreira et al. 2019 organ development RNA-seq",
+      "detail": "RPKM tables for human, rhesus macaque, rabbit, mouse, rat, and opossum hearts across development; Ensembl 75 one-to-one orthologs.",
+      "links": [
+        {
+          "label": "ArrayExpress E-MTAB-6814",
+          "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6814"
+        }
+      ]
+    },
+    {
+      "name": "GTEx v8",
+      "detail": "Gene TPM of 432 left ventricle samples.",
+      "links": [
+        {
+          "label": "gtexportal.org",
+          "url": "https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression"
+        }
+      ]
+    },
+    {
+      "name": "Tabula Muris Senis bulk RNA-seq (GEO GSE132040)",
+      "detail": "Gene counts of 48 hearts from mice aged 3 months or more, with GENCODE vM19 gene models.",
+      "links": [
+        {
+          "label": "GSE132040",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040"
+        }
+      ]
+    },
+    {
+      "name": "Rat BodyMap (GEO GSE53960)",
+      "detail": "Per-sample values, labeled FPKM, of 24 hearts from rats aged 6 weeks or more.",
+      "links": [
+        {
+          "label": "GSE53960",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53960"
+        }
+      ]
+    },
+    {
+      "name": "Brawand et al. 2011 and Merkin et al. 2012",
+      "detail": "Heart FPKM from Expression Atlas (E-GEOD-30352) and heart TPM from Bgee 16.0 (GSE41637), read with Ensembl 116 orthologs.",
+      "links": [
+        {
+          "label": "Expression Atlas files (E-GEOD-30352)",
+          "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-30352/"
+        },
+        {
+          "label": "GSE30352",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30352"
+        },
+        {
+          "label": "Bgee",
+          "url": "https://www.bgee.org/"
+        }
+      ]
+    },
+    {
+      "name": "CELLxGENE Discover",
+      "detail": "Raw counts of the adult human heart dataset of Litviňuková et al. (d4e69e01) and the Tabula Muris Senis heart datasets (1efd4700, plate-based; 1fe63353, droplet).",
+      "links": [
+        {
+          "label": "cellxgene.cziscience.com",
+          "url": "https://cellxgene.cziscience.com/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "McLatchie et al. 1998, Nature. “RAMPs regulate the transport and ligand specificity of the calcitonin-receptor-like receptor.”",
+      "url": "https://doi.org/10.1038/30666"
+    },
+    {
+      "n": 2,
+      "text": "Hay et al. 2018, British Journal of Pharmacology. “Update on the pharmacology of calcitonin/CGRP family of peptides: IUPHAR Review 25.”",
+      "url": "https://doi.org/10.1111/bph.14075"
+    },
+    {
+      "n": 3,
+      "text": "Mallee et al. 2002, Journal of Biological Chemistry. “Receptor activity-modifying protein 1 determines the species selectivity of non-peptide CGRP receptor antagonists.”",
+      "url": "https://doi.org/10.1074/jbc.M109661200"
+    },
+    {
+      "n": 4,
+      "text": "Saetrum Opgaard et al. 2000, European Journal of Pharmacology. “Positive inotropy mediated via CGRP receptors in isolated human myocardial trabeculae.”",
+      "url": "https://doi.org/10.1016/S0014-2999(00)00233-8"
+    },
+    {
+      "n": 5,
+      "text": "Clark et al. 2021, Communications Biology. “CGRP, adrenomedullin and adrenomedullin 2 display endogenous GPCR agonist bias in primary human cardiovascular cells.”",
+      "url": "https://doi.org/10.1038/s42003-021-02293-w"
+    },
+    {
+      "n": 6,
+      "text": "Husmann et al. 2000, Molecular and Cellular Endocrinology. “Mouse receptor-activity-modifying proteins 1, -2 and -3: amino acid sequence, expression and function.”",
+      "url": "https://doi.org/10.1016/S0303-7207(00)00212-4"
+    },
+    {
+      "n": 7,
+      "text": "Liu et al. 2024, Nature Communications. “An organism-wide atlas of hormonal signaling based on the mouse lemur single-cell transcriptome.”",
+      "url": "https://doi.org/10.1038/s41467-024-46070-9"
+    },
+    {
+      "n": 8,
+      "text": "Cardoso-Moreira et al. 2019, Nature. “Gene expression across mammalian organ development.”",
+      "url": "https://doi.org/10.1038/s41586-019-1338-5"
+    },
+    {
+      "n": 9,
+      "text": "GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 10,
+      "text": "Schaum et al. 2020, Nature. “Ageing hallmarks exhibit organ-specific temporal signatures.”",
+      "url": "https://doi.org/10.1038/s41586-020-2499-y"
+    },
+    {
+      "n": 11,
+      "text": "Yu et al. 2014, Nature Communications. “A rat RNA-Seq transcriptomic BodyMap across 11 organs and 4 developmental stages.”",
+      "url": "https://doi.org/10.1038/ncomms4230"
+    },
+    {
+      "n": 12,
+      "text": "Brawand et al. 2011, Nature. “The evolution of gene expression levels in mammalian organs.”",
+      "url": "https://doi.org/10.1038/nature10532"
+    },
+    {
+      "n": 13,
+      "text": "Merkin et al. 2012, Science. “Evolutionary dynamics of gene and isoform regulation in mammalian tissues.”",
+      "url": "https://doi.org/10.1126/science.1228186"
+    },
+    {
+      "n": 14,
+      "text": "Bastian et al. 2021, Nucleic Acids Research. “The Bgee suite: integrated curated expression atlas and comparative transcriptomics in animals.”",
+      "url": "https://doi.org/10.1093/nar/gkaa793"
+    },
+    {
+      "n": 15,
+      "text": "Litviňuková et al. 2020, Nature. “Cells of the adult human heart.”",
+      "url": "https://doi.org/10.1038/s41586-020-2797-4"
+    },
+    {
+      "n": 16,
+      "text": "Tabula Muris Consortium 2020, Nature. “A single-cell transcriptomic atlas characterizes ageing tissues in the mouse.”",
+      "url": "https://doi.org/10.1038/s41586-020-2496-1"
+    },
+    {
+      "n": 17,
+      "text": "Bell and McDermott 1995, Regulatory Peptides. “Activity of amylin at CGRP1-preferring receptors coupled to positive contractile response in rat ventricular cardiomyocytes.”",
+      "url": "https://doi.org/10.1016/0167-0115(95)00120-4"
+    },
+    {
+      "n": 18,
+      "text": "Moreno et al. 2022, Nucleic Acids Research. “Expression Atlas update: gene and protein expression in multiple species.”",
+      "url": "https://doi.org/10.1093/nar/gkab1030"
+    },
+    {
+      "n": 19,
+      "text": "Wende et al. 2023, International Journal of Molecular Sciences. “Expression of the calcitonin receptor-like receptor (CALCRL) in normal and neoplastic tissues.”",
+      "url": "https://doi.org/10.3390/ijms24043960"
+    },
+    {
+      "n": 20,
+      "text": "Schlier et al. 2009, European Journal of Cell Biology. “CGRP-α responsiveness of adult rat ventricular cardiomyocytes from normotensive and spontaneously hypertensive rats.”",
+      "url": "https://doi.org/10.1016/j.ejcb.2008.11.001"
+    },
+    {
+      "n": 21,
+      "text": "Du et al. 1994, European Journal of Pharmacology. “Different pharmacological responses of atrium and ventricle: studies with human cardiac tissue.”",
+      "url": "https://doi.org/10.1016/0014-2999(94)90507-X"
+    },
+    {
+      "n": 22,
+      "text": "Lorenzen et al. 2019, Science Advances. “Multiplexed analysis of the secretin-like GPCR-RAMP interactome.”",
+      "url": "https://doi.org/10.1126/sciadv.aaw2778"
+    },
+    {
+      "n": 23,
+      "text": "Bussiere et al. 2019, Regulatory Toxicology and Pharmacology. “Nonclinical safety evaluation of erenumab, a CGRP receptor inhibitor for the prevention of migraine.”",
+      "url": "https://doi.org/10.1016/j.yrtph.2019.05.013"
+    },
+    {
+      "n": 24,
+      "text": "Ezran et al. 2025, Nature. “Mouse lemur cell atlas informs primate genes, physiology and disease.”",
+      "url": "https://doi.org/10.1038/s41586-025-09114-8"
+    },
+    {
+      "n": 25,
+      "text": "Cappa et al. 2024, bioRxiv. “Interpretation of murine models of cardiac disease is enhanced by consideration of divergently expressed human-mouse orthologous genes.”",
+      "url": "https://doi.org/10.1101/2024.06.15.599153"
+    }
+  ],
+  "sketch": "sketches/ramp1-primate-hearts.svg"
+}

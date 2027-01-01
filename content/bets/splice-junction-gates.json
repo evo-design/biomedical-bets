@@ -1,0 +1,299 @@
+{
+  "slug": "splice-junction-gates",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Gene therapy",
+  "topics": [
+    "Splicing",
+    "Transcriptional targeting",
+    "Cancer genomics"
+  ],
+  "title": "A *RAC1* splice junction made by carcinomas and almost never by normal tissue may gate tumor-selective payloads",
+  "short": "RAC1 splice-junction gate",
+  "card": "Many carcinomas use a *RAC1* splice junction that normal tissues almost never make, even where they include the same exon, so an intron copying it may restrict therapy to tumor cells.",
+  "significance": "Many common cancers splice *RAC1* in a way that healthy tissue almost never does. This difference may serve as a switch that turns a therapy on only in tumor cells. Gene and cell therapies for solid tumors need such switches, and most splicing switches built so far respond to splicing-factor mutations found in a minority of cancers. This *RAC1* splice is found in at least a third of deeply sequenced stomach, esophageal, and ovarian tumors and in cancer cell lines, yet almost never in thousands of normal samples, even in tissues that make the related tumor form of *RAC1*. Inflamed bowel is the main exception. If a short synthetic copy keeps that behavior, one switch could restrict toxic or immune-stimulating payloads largely to carcinoma cells across many tumor types.",
+  "summary": "We propose that a splice junction in *RAC1* made by carcinomas and almost never by normal tissues can serve as a tumor-selective gate. The gate would be an intron that lets a therapeutic gene be read correctly only when it is spliced the tumor way. Gating by splicing is established. A CD44 variant intron restricted a prodrug-activating enzyme to cancer cells expressing the CD44R1 variant [1], and later work used synthetic introns [2], a natural cryptic exon [3], a trans-splicing ribozyme [4], and designed splicing elements [5][6] to the same end. The cancer-selective versions have mostly relied on mutations in splicing factors such as SF3B1, carried by a minority of tumors, or on single tumor-associated variants tested in a few cell lines. A gate for common carcinomas needs a junction that many tumors make without such a mutation and that normal tissue does not make even when sequenced as deeply.\n\nThe *RAC1* junction joins a donor inside exon 3b, the exon that defines the tumor-associated isoform RAC1b [7], to an acceptor inside exon 5 (Fig. 1A). In The Cancer Genome Atlas (TCGA), it was detected in 55 of the 102 tumors sequenced deeply enough to see it reliably (54%), all of them stomach, esophageal, or ovarian cancers. Positive tumors came from 23 tumor types in all. Only one sample in the Genotype-Tissue Expression project (GTEx) [8] was sequenced that deeply, so we judged each sample at its own depth. We asked how many positives to expect if every sample used the junction at the median share of deeply sequenced positive tumors. The 19,010 GTEx samples had 1.1% of that number (Fig. 1E), whereas tumors had 65% of the number expected for them. Cancer cell lines made it about as often as tumors [9], and purer tumors carried more of it, so it comes mainly from the cancer cells (Fig. 1F).\n\nNormal tissues do not avoid the junction only by skipping exon 3b. Esophageal mucosa includes exon 3b more often than the average tumor yet makes the junction 18-fold less often per exon 3b transcript (Fig. 1D). In the normal tissues that include exon 3b most, the same internal donor almost always joins exon 4 instead. Across GTEx, 2.2% of its junction reads went to exon 5, compared with 31.9% in tumors, although stomach, colon, cultured fibroblasts, and samples outside GTEx sent more of them to exon 5. The clearest exception was inflamed bowel, which made the junction at a third of the tumor rate overall and at the tumor rate per exon 3b transcript.\n\nIts sequence alone cannot show whether a compact copy of the junction is spliced in tumor cells. SpliceAI [10] and Pangolin [11] learned splice sites from the genome and from normal tissues, while the factors that regulate exon 3b, such as SRSF1, SRSF3, and ESRP1 [12][13], act in trans. The models can, however, predict the off state. In 27 compact constructs, the two ends of the junction scored at most 0.095 by SpliceAI and 0.246 by Pangolin. These scores are below the 0.5 cutoff at which SpliceAI called annotated sites in these genes with 96.5% precision, while the canonical sites of the cassettes stayed at or above 0.64 (Fig. 2). The most direct experiment is to measure junction use from such a construct in carcinoma lines that make the endogenous junction, in normal primary cells, and in inflamed colonic epithelium. Even positive tumors use the junction in about 0.12% of their *RAC1* transcripts, so a practical gate will probably need stronger sites while keeping the canonical competitors dominant.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of RAC1 exons 3 to 6 with the canonical, RAC1b, normal-partner, and neojunction splices; exon 3b inclusion and neojunction use in 14 tumor types and their matched normal tissues; neojunction use per exon 3b transcript against exon 3b inclusion for tumor types and normal tissues; GTEx observed over expected positives for three junctions; and neojunction use in tumors, cancer cell lines, other cell lines, and several normal states.",
+      "caption": "Carcinomas make the *RAC1* neojunction and normal tissues rarely do, even where they include exon 3b. (A) *RAC1* exons 3 to 6 (not to scale). Canonical splicing joins exon 3 to exon 4; RAC1b includes exon 3b. The neojunction joins a donor 16 nt into exon 3b to an acceptor at the 136th nucleotide of exon 5; in normal tissue the same donor joins exon 4 (dashed). (B) Exon 3b inclusion (exon 3 to 3b junction reads over exon 5 to 6 reads, pooled) in TCGA tumors and matched GTEx tissues. (C) Neojunction reads per 10^4 *RAC1* transcripts in the same groups; open circles mark groups with no normal reads (the exon 5 to 6 junction counts the transcripts). (D) Neojunction reads per exon 3b transcript against exon 3b inclusion for TCGA tumor types and GTEx tissues with at least 50 samples; esophageal mucosa includes exon 3b more than the average tumor but rarely makes the neojunction. (E) GTEx positives observed over those expected if every sample used the junction at the median share of positive tumors sequenced deeply enough to detect it, with exact 95% intervals, for EGFRvIII (a tumor-only deletion; 0 observed), the *RAC1* neojunction, and d16HER2 (an exon skip normal tissue makes). (F) Pooled neojunction share with bootstrap 95% intervals in TCGA tumors (9,998); in CCLE lines (1,009), other cell lines, inflamed bowel, fetal tissue, primary cell culture, placenta, and blood and immune cells from SRA; in TCGA adjacent normal tissue (741); and in GTEx (19,010). SRA intervals resample studies.",
+      "after": 3
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Five-panel figure: schematics of the compact RAC1 cassette and minigene; SpliceAI and Pangolin scores for canonical exon ends, exon 3b ends, the neojunction donor and acceptor, mutated neojunction ends, and the strongest new site; score distributions at annotated and unannotated sites in the native genes; and SpliceAI scores by intron length in the cassette.",
+      "caption": "Splice models predict that compact constructs carrying the *RAC1* neojunction stay in the normal configuration (model predictions). (A) The compact cassette keeps *RAC1* exons 3 to 5, the start of exon 6, and intron 5, with introns 3, 3b, and 4 cut to 300, 500, or 800 nt; the minigene keeps 150 nt on each side of the neojunction intron cut to the same lengths. Each was scored in three backbones. (B) SpliceAI and (C) Pangolin scores (maximum over heart, liver, brain, and testis models) at each site class in the native gene and in the 27 compact constructs, at neojunction ends with their GT and AG mutated, and for the strongest unannotated site created anywhere in each insert. In the minigenes, which keep only fragments of exons 3b and 5, the canonical sites score low; the minima given in the text refer to the cassettes. The dashed line marks 0.5. (D) Fraction of annotated splice sites and of other GT and AG positions in the five native genes scoring above each threshold; ticks mark the SpliceAI scores of the native *RAC1* neojunction ends. (E) SpliceAI scores in the cassette by the length of introns 3, 3b, and 4.",
+      "after": 4
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The junction is common in deeply sequenced carcinomas and rare in GTEx once each sample's depth is taken into account.",
+      "body": "We counted junction reads at the *RAC1* locus in 9,998 TCGA tumors (one per patient) and 19,010 GTEx samples [14][15][8]. The junction was called positive with at least 2 reads, and its share was measured against the exon 5 to 6 junction, which counts *RAC1* transcripts. A 2-read call cannot register a share below 2 in the sample's total, so shallowly sequenced positives overstate the share. Among the 53 positive tumors with at least 3,149 exon 5 to 6 reads, deep enough to detect it, the median share was 0.0012, so a sample needed 3,120 exon 5 to 6 reads to have a 90% chance of showing the junction. Of 102 tumors that deep, 55 (54%) were positive: 32 of 48 stomach, 17 of 43 esophageal, and 6 of 11 ovarian cancers. Most tumors were too shallowly sequenced to call individually, but positives appeared in 23 types. Pooled shares were highest in bladder and cervical cancers and lung adenocarcinoma (0.0019, 0.0018, and 0.0016) and lowest among carcinomas in adrenocortical cancer (no junction reads) and kidney and thyroid cancers (0.00003 to 0.00009; Fig. 1C). The junction therefore marks many carcinomas but not all.\n\nOnly one GTEx sample was sequenced that deeply, so we summed each sample's chance of showing 2 reads at that share given its own depth. Only 13 of the 19,010 GTEx samples had 2 or more reads, compared with 1,232.9 expected, for an observed over expected ratio of 0.011 (95% interval 0.0056 to 0.018); the same calculation gave 0.65 for TCGA tumors themselves. Drawing each expected share from all 102 well-powered tumors, positive or not, gave 0.012 (0.0064 to 0.020). The pooled GTEx share was 3.1% of the tumor share. TCGA adjacent normal tissue had 3 positives among 741 samples. The test called EGFRvIII absent from GTEx (0 observed, upper bound 0.00056) and gave d16HER2, which normal tissue makes, a ratio of 1.17.",
+      "limitations": "Individual calls rest on 102 tumors from three cohorts with deep coverage at this locus, and almost no normal sample is that deep, so the normal-tissue comparison rests on expected counts and pooled shares. The 13 GTEx positives came from 13 of 971 donors, and resampling donors gave a similar interval (0.0049 to 0.017); 4 were cultured fibroblasts, and primary tissues alone gave 0.0079 (9 of 18,294 samples, 0.0036 to 0.015). GTEx tissues are mostly from post-mortem donors, so short-lived states such as injury or inflammation are underrepresented (see the fourth line of evidence).",
+      "data": "TCGA (Snaptron tcgav2), GTEx v8 (Snaptron gtexv2), recount3 alignments; GENCODE v44.",
+      "method": "Share is junction reads over junction plus exon 5 to 6 reads. The tumor share is the median share of positive tumors with at least D exon 5 to 6 reads, where D is the smallest depth at which a sample would show 2 reads with a Poisson probability of at least 0.9 at that median (keeping at least 20 positives). Well-powered samples have that probability at the tumor share; expected positives sum it over all samples, with exact Poisson intervals for observed over expected. With the tumor share re-estimated for each read threshold (2, 3, or 5) and power setting (0.8, 0.9, or 0.95), the GTEx ratio was at most 0.011, with at least 58.7 positives expected. With the share divided by 4 it was 0.12 at 2 reads (upper bound 0.21; 105.7 expected), while at 3 and 5 reads too few positives were expected (5.6 and 0.27) to be informative. Leaving out any one tumor type kept the ratio between 0.0089 and 0.013. Exon 4 to 5 was not used as the reference junction because its sequence is identical to the processed pseudogene *RAC1P2* over 38 nt on each side; with it, the ratio was 0.012."
+    },
+    {
+      "heading": "Cancer cells make the junction, and tumors that skip exon 3b do not.",
+      "body": "In the Cancer Cell Line Encyclopedia [9], 47 of 92 lines sequenced as deeply as the well-powered tumors (51%, against 54% of those tumors) carried the junction, and its pooled share (0.00075) matched that of TCGA tumors (0.00078). Lines from solid tumors outside the brain carried it far more often (247 of 737 lines had 2 or more reads) than blood and brain tumor lines (14 of 235). Within tumors, the pooled share rose with purity estimated by ABSOLUTE [16], from 0.00072 below 40% purity (1,436 tumors) to 0.00093 at 70% or more (3,200 tumors), and it was higher in the purest third than in the least pure third in 10 of 14 tumor types with at least 20 junction reads. If stroma made the junction, the trend would have been the opposite. Glioblastomas, lower-grade gliomas, leukemias, and lymphomas, which barely include exon 3b (inclusion 0.0053 against 0.173 in all tumors), had 0 positives among 895.",
+      "limitations": "Cell lines are grown in culture, which can change splicing. The purity trend is modest and does not exclude a small contribution from other cells.",
+      "data": "CCLE RNA-seq in Snaptron srav3h (SRA study SRP186687); TCGA PanCanAtlas ABSOLUTE purity calls.",
+      "method": "CCLE lines are well-powered at the TCGA threshold (3,120 exon 5 to 6 reads). Purity bins and within-type terciles use pooled shares, and terciles were compared in tumor types with at least 60 tumors with purity calls; brain and blood tumor types were excluded from the purity analysis because they lack exon 3b."
+    },
+    {
+      "heading": "Normal tissues that include exon 3b most pair its internal donor with exon 4.",
+      "body": "Across 14 TCGA tumor types compared with matched GTEx tissues (colon and lung each serve two types), tumors included exon 3b a median of 2.2 times as often as normal tissue (0.54 times in esophagus to 4.9 times in lung adenocarcinoma). For 5 types the matched normal tissue had no neojunction reads, and for the other 9 the tumor neojunction share was a median of 9.3 times higher (2.2 to 90 times). The lower 95% bound was above 1 in 11 of the 14 types (Fig. 1B, C). Esophageal mucosa included exon 3b in 0.247 of *RAC1* transcripts, 1.42 times the pooled tumor value, yet made 0.054 times as many neojunctions per exon 3b transcript as tumors (95% interval 0.033 to 0.078; Fig. 1D).\n\nThe donor 16 nt into exon 3b is used in normal tissue, but mostly with exon 4. Across GTEx, 2.2% of the junction reads leaving it went to exon 5, compared with 31.9% in tumors. Skin and esophageal mucosa supplied 66% of the normal reads joining it to exon 4. The four tissues with at least 100 of these reads that include exon 3b most (esophageal mucosa, vagina, minor salivary gland, and thyroid; inclusion 0.13 to 0.25) sent 0.8 to 1.7% to exon 5. Stomach and transverse colon sent more (14% and 21%, against 34% in stomach and 37% in colon cancers), as did cultured fibroblasts (23%) and non-cancer primary samples outside GTEx (18%). The reverse pairing, the exon 4 donor joined to the same exon 5 acceptor, was equally rare in tumors and GTEx (1.5 and 1.4 per 10^5 *RAC1* transcripts). Within tumors the neojunction share correlated only weakly with exon 3b inclusion (Spearman ρ 0.25, 6,431 tumors with at least 200 exon 5 to 6 reads). Normal tissue is also unlikely to make the junction and then destroy its mRNA. The neojunction frame ends 8 nt before the last exon junction, too close for nonsense-mediated decay under the usual 50-nt rule [17], whereas the frame of the exon 4 partner mRNA ends 176 nt before it.",
+      "limitations": "Bulk RNA mixes cell types, so the pairing difference could reflect a cell population that is rare in normal tissue. The factor that sets the pairing is unknown. The pairing difference varies by tissue. Skin, lung, breast, and tibial artery sent only 0.18% to 3.2% of the donor's reads to exon 5, whereas tumors paired it with exon 5 only 1.8 to 2.5 times as often as stomach, transverse colon, or non-cancer primary samples outside GTEx, and cultured fibroblasts sent 23%. In those settings the selectivity rests mostly on lower exon 3b inclusion.",
+      "data": "TCGA and GTEx junction counts (Snaptron); GENCODE v44 and the RAC1b exon 3b (chr7:6,398,662-6,398,718).",
+      "method": "Ratios pool reads within groups; intervals come from 2,000 bootstrap resamples of samples, with the lower bound taken as the smaller of the bootstrap and exact Poisson bounds, and no upper bound when normal tissue had no neojunction reads or resamples of it often had none. Exon 3b inclusion is exon 3 to 3b reads over exon 5 to 6 reads; neither junction sequence is identical to any of nine *RAC1* processed pseudogenes (the exon 5 to 6 junction differs from *RAC1P2* at one base)."
+    },
+    {
+      "heading": "Outside GTEx, normal tissues and cells rarely make the junction, with inflamed bowel the main exception.",
+      "body": "Many junctions thought to be cancer-specific turn up in developmental and other non-cancer samples outside the usual normal references [18]. We therefore labeled 316,449 SRA runs by keyword rules. Few runs reach the depth for individual calls, so we applied the GTEx test to all runs with each label, comparing positives observed with those expected at the tumor share given each run's depth. The ratio was 0.037 for non-cancer primary tissues and cells (141 positive runs against 3,768.7 expected), 0.066 for fetal tissue, 0.052 for primary cell cultures, 0.021 for blood and immune cells, and 0.043 for placenta, compared with 0.65 for TCGA tumors. Among 75 non-cancer primary studies expecting at least 10 positives, the highest ratio in any one study was 0.46. Biopsies of inflamed bowel (Crohn's disease, ulcerative colitis, and celiac disease) were the exception, with 19 positive runs against 140.8 expected (0.13) and a pooled share 0.33 times the tumor value. This matches reports that RAC1b rises in inflamed colon [19][20]. Per exon 3b transcript, inflamed bowel made the junction as often as tumors (0.0041 against 0.0045) and sent 43% of the internal donor's reads to exon 5, so its lower share reflects lower exon 3b inclusion. Inflamed and infected tissues of all kinds, bowel included, gave 0.038. Non-cancer cell lines, including immortalized and stem cell lines, gave 0.17, with a pooled share 0.34 times the tumor value.",
+      "limitations": "Keyword labels are imperfect, even after two rounds of correction. Runs of one study are not independent and most studies are small, so these ratios are imprecise. Inflamed bowel is a direct limit on tumor selectivity. Per exon 3b transcript it matched tumors, so a gate would spare it only if the construct keeps exon 3b under the same control as the endogenous gene.",
+      "data": "SRA human runs in Snaptron srav3h (recount3).",
+      "method": "Runs were labeled from study and sample text (cancer, including named cancer cell lines; non-cancer cell line; CCLE; fetal; inflamed; inflamed bowel; primary culture; immune; placenta). Expected positives sum each run's Poisson probability of showing 2 reads at the TCGA tumor share. Pooled shares carry bootstrap 95% intervals resampling studies (lines within CCLE)."
+    },
+    {
+      "heading": "Splice models predict that compact constructs carrying the junction stay off under normal splicing.",
+      "body": "We first calibrated both models inside five candidate genes (*RAC1*, *TPM1*, *SEPTIN9*, *ACTN1*, and *FAP*). Across their 142 annotated splice sites and 57,715 other GT and AG positions, a SpliceAI score of 0.5 recovered 139 annotated sites with 5 false calls (precision 0.965). Pangolin, taken as the maximum over its four tissue models, recovered 138 with 26 false calls (precision 0.841). In the native *RAC1* gene the neojunction donor and acceptor scored 0.036 and 0.081 by SpliceAI (0.143 and 0.079 by Pangolin), weak but above 99% of the unannotated GT and AG positions in the gene, while the two ends of exon 3b scored 0.42 and 0.48, as an alternative exon should. In 27 compact constructs (9 cassettes and 18 minigenes, in three backbones) the neojunction ends scored at most 0.095 by SpliceAI and 0.246 by Pangolin, while the canonical sites of the cassette stayed at or above 0.64 and 0.79 (Fig. 2B, C, E). Mutating the GT and AG of the neojunction drove both ends to background (SpliceAI below 0.0001, Pangolin at most 0.053).\n\nCompaction itself can create sites. With introns cut to 300 nt, 6 of 9 constructs gained an unannotated site above 0.5, 9 to 10 nt past a joint between the two kept intron ends (up to 0.62 by SpliceAI and 0.72 by Pangolin). With 500 or 800 nt, new sites scored at most 0.37 by SpliceAI, and the only Pangolin scores above 0.5 (0.50 and 0.51, in the 500- and 800-nt cassettes) were at the same position near the truncated end of exon 6 in one backbone. The models therefore favor introns of 500 nt or more, with joints checked for new sites.",
+      "limitations": "These are predictions. Both models were trained on normal splicing and cannot say whether tumor cells will use the junction in a construct, and Pangolin's four tissue models (heart, liver, brain, and testis) do not include the gut or ovarian epithelia from which these carcinomas arise.",
+      "data": "SpliceAI and Pangolin through the proto_tools wrappers; hg38; GENCODE v44.",
+      "method": "SpliceAI scores the acceptor channel at acceptors and the donor channel at donors; Pangolin's splice probability is the maximum over its heart, liver, brain, and testis models. Every scored base had 5,000 nt of context. Calibration used the MANE donors and acceptors of the five genes as positives and their other GT and AG positions, more than 3 nt from any annotated exon end, as negatives."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Even tumors that make the junction use it in about 0.12% of their *RAC1* transcripts, so a gate may switch on too weakly.",
+      "body": "Deeply sequenced positive tumors had a median share of 0.0012, and only about half of the most deeply sequenced tumors were positive at all. A faithful copy of the junction would therefore yield little correctly spliced payload, and strengthening its sites to raise output could also raise use in normal cells, where weak sites are part of what keeps it off. Bulk RNA also cannot say whether every cancer cell in a positive tumor uses the junction or only some. None of this contradicts the selectivity, but it may leave too little dynamic range for a useful switch."
+    },
+    {
+      "heading": "Nothing yet shows that a compact copy of the junction is spliced in tumor cells at all.",
+      "body": "The tumor pairing is presumably set by factors acting in trans, such as SRSF1, SRSF3, and ESRP1 [12][13], and by sequence context that a cassette with shortened introns may lose. SpliceAI [10] and Pangolin [11] learned from normal splicing and can only predict that constructs stay off, and Pangolin's tissue models (heart, liver, brain, and testis) do not include the gut or ovarian epithelia from which these carcinomas arise. Cutting introns to 300 nt also created new splice sites in 6 of 9 constructs. If the regulation depends on the whole gene, the gating claim fails even though the tumor finding stands."
+    },
+    {
+      "heading": "Inflamed bowel makes the junction at the tumor rate per exon 3b transcript, and other healing tissues may too.",
+      "body": "Biopsies from Crohn's disease, ulcerative colitis, and celiac disease had 19 positive runs against 140.8 expected at the tumor share (0.13, against 0.65 for tumors), and per exon 3b transcript they matched tumors (0.0041 against 0.0045). RAC1b rises in inflamed colon [19][20] and with pro-inflammatory cytokines [22] and promotes mucosal repair in mice [20]. GTEx, drawn mostly from post-mortem donors, holds few injured, healing, or inflamed samples. Non-cancer cell lines gave a ratio of 0.17. A gated payload could therefore act in inflamed gut and perhaps in wounds, which matters most for toxic or immune-stimulating cargo."
+    },
+    {
+      "heading": "In stomach and colon the selectivity rests mainly on low exon 3b inclusion in normal tissue rather than on a tumor-specific pairing.",
+      "body": "Stomach and transverse colon sent 14% and 21% of the internal donor's reads to exon 5, compared with 34% and 37% in their cancers, and non-cancer primary samples outside GTEx sent 18%. Tumors therefore pair the donor with exon 5 only 1.8 to 2.5 times as often as these samples. Cultured fibroblasts sent 23%, whereas skin, lung, and breast sent 3.2% or less. Where the pairing is similar, a gate would be selective mainly because normal cells rarely include exon 3b, a state that inflammation can change. Individual tumor calls also come mostly from three deeply sequenced cohorts, and adrenocortical, kidney, and thyroid cancers barely make the junction, so its reach across carcinomas is uncertain."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure the endogenous junction in cells",
+        "plan": "By targeted RNA sequencing, measure the share of *RAC1* transcripts using the junction in stomach, esophageal, and ovarian cancer lines, in primary gastric and colonic epithelial cells, fibroblasts, and T cells, and in colonic organoids with and without inflammatory cytokines. Express it per exon 3b transcript as well, to separate exon 3b inclusion from donor pairing.",
+        "outcomes": "Positive lines tenfold or more above every normal cell type would confirm the cells to use for testing a construct. A cytokine-driven rise in organoids near the tumor level would make inflamed bowel the main limit to design around, and similar use in cultured normal cells would mean the absence seen in GTEx does not carry over to cells in culture."
+      },
+      {
+        "title": "Test a compact reporter cassette",
+        "plan": "Build the compact cassette (exons 3, 3b, 4, and 5, introns cut to 500 to 800 nt) with a reporter fused just after the neojunction acceptor, in the frame only the neojunction produces and before the stop 4 codons downstream. Deliver it to junction-positive and junction-negative cancer lines, the primary cells above, and cytokine-treated colonic organoids, and measure neojunction use by targeted RNA sequencing alongside reporter output.",
+        "outcomes": "A neojunction share in positive lines at least tenfold above every normal primary cell type, cytokine-treated organoids included, with reporter output in the same order, would show that a compact copy keeps the tumor behavior. A margin under threefold in any normal type would point to keeping more native sequence, and no splicing at the neojunction in any cancer line would mean the compact form lacks the tumor control."
+      },
+      {
+        "title": "Gate a payload in tumor models",
+        "plan": "Vary the strength of the junction's splice sites while keeping the canonical sites dominant, and keep versions that raise tumor output without raising normal use. Gate a suicide gene such as HSV-TK with the best one and test killing in patient-derived tumor organoids beside matched normal and inflamed colonic organoids, then in mouse xenografts of junction-positive and junction-negative tumors.",
+        "outcomes": "Killing of junction-positive tumors with little effect on matched normal organoids would make the *RAC1* gate a candidate for carcinoma payloads. Stronger sites that also raise use in normal or inflamed cells would point to pairing the gate with a second switch, and no gain in tumor output without leakage would leave the junction a tumor marker rather than a working gate."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "What makes tumor cells pair the exon 3b donor with exon 5?",
+      "a": "SRSF1 promotes and SRSF3 represses exon 3b inclusion in colorectal cells [12], SRPK1 acts through SRSF1 [21], and ESRP1 raises RAC1b [13]. These factors set how much exon 3b is included, yet esophageal mucosa includes the exon without making the junction, so another factor seems to decide where the internal donor goes. A knockdown screen read out by the compact reporter in a junction-positive line could find it and show whether the gate tracks malignancy itself or an epithelial state that tumors share with some normal cells."
+    },
+    {
+      "q": "Would the gate leak in inflamed bowel?",
+      "a": "Inflamed bowel made the junction at 0.33 times the pooled tumor share, in line with reports that RAC1b rises in colitis [19][20] and that inflammatory cytokines raise it in polarized colorectal cells [22]. Per exon 3b transcript it matched tumors, so the margin there depends on a construct keeping exon 3b under the same control as the endogenous gene. Systemic delivery to patients with inflammatory bowel disease would carry that risk. Local delivery, or a second tumor-selective layer such as a promoter, would reduce it, and cytokine-treated organoids are the place to measure it."
+    },
+    {
+      "q": "How strong does the switch need to be?",
+      "a": "A typical positive tumor uses the junction in about 0.12% of its *RAC1* transcripts, and tumors overall in 0.45% of exon 3b transcripts. A payload that acts catalytically, such as a recombinase or a prodrug-activating enzyme, may work from a small spliced fraction, whereas a toxin would need more. Splice models could guide stepwise strengthening of the two junction sites while checking that the canonical competitors stay dominant, with each variant tested in matched tumor and normal cells."
+    }
+  ],
+  "prior_art": "Splicing-gated expression of therapeutic genes is established. A CD44 variant intron restricted an enzyme that activates a prodrug to cancer cells expressing the CD44R1 variant [1], synthetic introns keyed to SF3B1 mutations drove HSV-TK killing of mutant cells [2], a cryptic UBA1 exon seen in SF3B1-mutant cancers and absent from GTEx gated iCasp9 [3], and a trans-splicing ribozyme replaced the tumor splice variant AIMP2-DX2 with a suicide gene [4]. Designed splicing elements selected for cell type or splicing-factor mutation [5], and a designed 301-nt intron, predicted to splice up to 1.3-fold more in a lung cancer line than in healthy lung, formed one layer of an HSV-TK design [6]. Patent applications claim synthetic introns for cells with SF3B1 mutations (US 2024/0018513) [23] or SRSF2 mutations (US 2025/0346893) [24], and frameshifting cell-specific exons in neural, muscle, and sensory cells (US 2024/0108756) [25]. Pan-cancer catalogs of tumor-specific junctions [26][18] do not mention *RAC1*, and we found no paper or patent naming this junction. We add a natural junction made by many carcinomas without a splicing-factor mutation, its absence from normal tissue at matched depth, the finding that the normal tissues that include exon 3b most pair its internal donor differently, and the prediction that compact copies stay off.",
+  "data": [
+    {
+      "name": "TCGA, GTEx v8, and SRA junction counts (Snaptron, recount3)",
+      "detail": "Junction reads at the *RAC1*, *TPM1*, and *SEPTIN9* loci and at two control junctions for 9,998 TCGA tumors and 741 adjacent normal samples (one per patient), 19,010 GTEx samples, and 316,449 SRA runs, including 1,009 CCLE lines.",
+      "links": [
+        {
+          "label": "snaptron.cs.jhu.edu",
+          "url": "https://snaptron.cs.jhu.edu/"
+        }
+      ]
+    },
+    {
+      "name": "TCGA PanCanAtlas ABSOLUTE purity",
+      "detail": "Purity calls (Taylor et al. 2018) for 8,172 tumors outside the brain and blood that matched the junction data.",
+      "links": [
+        {
+          "label": "gdc.cancer.gov/about-data/publications/pancan-aneuploidy",
+          "url": "https://gdc.cancer.gov/about-data/publications/pancan-aneuploidy"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44 and UCSC hg38",
+      "detail": "MANE exons, the RAC1b exon 3b, nine *RAC1* processed pseudogenes, and construct sequences.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        }
+      ]
+    },
+    {
+      "name": "SpliceAI and Pangolin",
+      "detail": "Predictions for 140 sequences (2.2 Mb): native genes, compact minigenes and cassettes in three backbones, and mutant controls.",
+      "links": [
+        {
+          "label": "github.com/Illumina/SpliceAI",
+          "url": "https://github.com/Illumina/SpliceAI"
+        },
+        {
+          "label": "github.com/tkzeng/Pangolin",
+          "url": "https://github.com/tkzeng/Pangolin"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Hayes et al. 2002, Cancer Gene Therapy. “Alternative splicing as a novel of means of regulating the expression of therapeutic genes.”",
+      "url": "https://doi.org/10.1038/sj.cgt.7700427"
+    },
+    {
+      "n": 2,
+      "text": "North et al. 2022, Nature Biotechnology. “Synthetic introns enable splicing factor mutation-dependent targeting of cancer cells.”",
+      "url": "https://doi.org/10.1038/s41587-022-01224-2"
+    },
+    {
+      "n": 3,
+      "text": "Ling et al. 2022, Nature Communications. “Cell-specific regulation of gene expression using splicing-dependent frameshifting.”",
+      "url": "https://doi.org/10.1038/s41467-022-33523-2"
+    },
+    {
+      "n": 4,
+      "text": "Won and Lee 2012, Journal of Biotechnology. “Selective regression of cancer cells expressing a splicing variant of AIMP2 through targeted RNA replacement by trans-splicing ribozyme.”",
+      "url": "https://doi.org/10.1016/j.jbiotec.2012.01.006"
+    },
+    {
+      "n": 5,
+      "text": "Chen et al. 2025, bioRxiv. “Generative Design of Cell Type-Specific RNA Splicing Elements for Programmable Gene Regulation.”",
+      "url": "https://doi.org/10.1101/2025.11.05.686847"
+    },
+    {
+      "n": 6,
+      "text": "Merchant et al. 2026, bioRxiv. “A high-level programming language for generative biology with Proto.”",
+      "url": "https://doi.org/10.64898/2026.06.22.733870"
+    },
+    {
+      "n": 7,
+      "text": "Jordan et al. 1999, Oncogene. “Cloning of a novel human Rac1b splice variant with increased expression in colorectal tumors.”",
+      "url": "https://doi.org/10.1038/sj.onc.1203233"
+    },
+    {
+      "n": 8,
+      "text": "The GTEx Consortium 2020, Science. “The GTEx Consortium atlas of genetic regulatory effects across human tissues.”",
+      "url": "https://doi.org/10.1126/science.aaz1776"
+    },
+    {
+      "n": 9,
+      "text": "Ghandi et al. 2019, Nature. “Next-generation characterization of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1038/s41586-019-1186-3"
+    },
+    {
+      "n": 10,
+      "text": "Jaganathan et al. 2019, Cell. “Predicting Splicing from Primary Sequence with Deep Learning.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.015"
+    },
+    {
+      "n": 11,
+      "text": "Zeng and Li 2022, Genome Biology. “Predicting RNA splicing from DNA sequence using Pangolin.”",
+      "url": "https://doi.org/10.1186/s13059-022-02664-4"
+    },
+    {
+      "n": 12,
+      "text": "Gonçalves et al. 2009, Human Molecular Genetics. “Antagonistic SR proteins regulate alternative splicing of tumor-related Rac1b downstream of the PI3-kinase and Wnt pathways.”",
+      "url": "https://doi.org/10.1093/hmg/ddp317"
+    },
+    {
+      "n": 13,
+      "text": "Manco et al. 2021, Cancers. “The RNA-Binding Protein ESRP1 Modulates the Expression of RAC1b in Colorectal Cancer Cells.”",
+      "url": "https://doi.org/10.3390/cancers13164092"
+    },
+    {
+      "n": 14,
+      "text": "Wilks et al. 2018, Bioinformatics. “Snaptron: querying splicing patterns across tens of thousands of RNA-seq samples.”",
+      "url": "https://doi.org/10.1093/bioinformatics/btx547"
+    },
+    {
+      "n": 15,
+      "text": "Wilks et al. 2021, Genome Biology. “recount3: summaries and queries for large-scale RNA-seq expression and splicing.”",
+      "url": "https://doi.org/10.1186/s13059-021-02533-6"
+    },
+    {
+      "n": 16,
+      "text": "Taylor et al. 2018, Cancer Cell. “Genomic and Functional Approaches to Understanding Cancer Aneuploidy.”",
+      "url": "https://doi.org/10.1016/j.ccell.2018.03.007"
+    },
+    {
+      "n": 17,
+      "text": "Nagy and Maquat 1998, Trends in Biochemical Sciences. “A rule for termination-codon position within intron-containing genes: when nonsense affects RNA abundance.”",
+      "url": "https://doi.org/10.1016/S0968-0004(98)01208-0"
+    },
+    {
+      "n": 18,
+      "text": "David et al. 2020, NAR Cancer. “Putatively cancer-specific exon–exon junctions are shared across patients and present in developmental and other non-cancer cells.”",
+      "url": "https://doi.org/10.1093/narcan/zcaa001"
+    },
+    {
+      "n": 19,
+      "text": "Matos et al. 2013, Neoplasia. “Ibuprofen Inhibits Colitis-Induced Overexpression of Tumor-Related Rac1b.”",
+      "url": "https://doi.org/10.1593/neo.121890"
+    },
+    {
+      "n": 20,
+      "text": "Kotelevets et al. 2018, Oncogene. “The Rac1 splice form Rac1b favors mouse colonic mucosa regeneration and contributes to intestinal cancer progression.”",
+      "url": "https://doi.org/10.1038/s41388-018-0389-7"
+    },
+    {
+      "n": 21,
+      "text": "Gonçalves et al. 2014, RNA. “Phosphorylation of SRSF1 by SRPK1 regulates alternative splicing of tumor-related Rac1b in colorectal cells.”",
+      "url": "https://doi.org/10.1261/rna.041376.113"
+    },
+    {
+      "n": 22,
+      "text": "Pereira et al. 2022, Cancers. “Pro-Inflammatory Cytokines Trigger the Overexpression of Tumour-Related Splice Variant RAC1B in Polarized Colorectal Cells.”",
+      "url": "https://doi.org/10.3390/cancers14061393"
+    },
+    {
+      "n": 23,
+      "text": "Bradley et al. 2024, US Patent Application 2024/0018513 A1 (Fred Hutchinson Cancer Center and Memorial Sloan Kettering). “Synthetic introns for targeted gene expression.”",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20240018513"
+    },
+    {
+      "n": 24,
+      "text": "Bradley et al. 2025, US Patent Application 2025/0346893 A1 (Fred Hutchinson Cancer Center and Memorial Sloan Kettering; national phase of WO 2023/070134). “Synthetic introns for targeted gene expression.”",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20250346893"
+    },
+    {
+      "n": 25,
+      "text": "Ling and Blackshaw 2024, US Patent Application 2024/0108756 A1 (The Johns Hopkins University). “Compositions and methods for using alternative splicing to control specificity of gene therapy.”",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20240108756"
+    },
+    {
+      "n": 26,
+      "text": "Kahles et al. 2018, Cancer Cell. “Comprehensive Analysis of Alternative Splicing Across Tumors from 8,705 Patients.”",
+      "url": "https://doi.org/10.1016/j.ccell.2018.07.001"
+    }
+  ],
+  "sketch": "sketches/splice-junction-gates.svg"
+}

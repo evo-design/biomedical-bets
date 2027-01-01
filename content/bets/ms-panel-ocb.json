@@ -1,0 +1,166 @@
+{
+ "slug": "ms-panel-ocb",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Neurology",
+ "modality": "Diagnostics",
+ "topics": [
+  "Multiple sclerosis",
+  "Biomarkers",
+  "Proteomics"
+ ],
+ "title": "Non-MS demyelination with oligoclonal bands may outscore MS without them on a published CSF panel for MS",
+ "short": "MS panel tracks bands",
+ "card": "On a published spinal fluid panel for multiple sclerosis (MS), band-positive patients with other demyelinating disease outscored band-negative MS patients in most pairs. The panel may largely read oligoclonal-band status.",
+ "significance": "A spinal fluid test for multiple sclerosis (MS), presented as most useful for patients who lack oligoclonal bands, may largely report whether those bands are present. The bands are antibodies made inside the nervous system. Most people with MS have them, as do some people with other inflammatory demyelinating conditions. In public data from the study that introduced the test, a score built on its proteins ranked band-positive patients with these other conditions above band-negative patients with MS in about three of every four pairs, and the authors' own models showed the same reversal, less strongly. If this holds in other cohorts, the test would tend to repeat the band test's errors in the very cases it is meant to resolve, so validation studies should report those cases separately.",
+ "summary": "We propose that a 22-protein cerebrospinal fluid (CSF) panel recently published for diagnosing multiple sclerosis (MS) [1] largely reflects the antibody response inside the nervous system that oligoclonal bands (OCB) already report. As a result, it ranks OCB-positive patients with non-MS demyelinating events above OCB-negative patients with MS. OCB are bands of immunoglobulin G made within the central nervous system, and in the 2017 McDonald criteria CSF-specific bands can substitute for evidence of dissemination in time [2]. They are absent in a minority of people with MS and present in some conditions that resemble it [1][3], so the hardest diagnostic cases are those in which bands and diagnosis disagree. Bader and colleagues measured the CSF proteome of more than 5,000 donors and built a targeted assay for 22 proteins that, they report, “demonstrates superior performance in OCB-negative MS compared with established clinical markers” and “performs at least equally across all OCB statuses” [1]. They report results for all patients and for OCB-negative patients, but not for the pairing in which band status and diagnosis disagree on both sides (OCB-negative MS against OCB-positive non-MS demyelination).\n\nWe refitted a protein-only score on the 22 panel peptides in the authors' public discovery data (1,512 records) and applied it once to their replication cohort (579 records; Fig. 1A). The area under the receiver operating characteristic curve (AUC, where 0.5 is chance and values below 0.5 mean a reversed ranking) was 0.88 for MS against neurological controls and 0.72 against non-MS demyelinating events. When OCB status agreed with diagnosis, separation was nearly complete (AUC 0.94 for OCB-positive MS against OCB-negative demyelination). When it disagreed on both sides (the discordant pairing), the ranking reversed (AUC 0.24 for 66 OCB-negative MS patients against 40 OCB-positive patients with non-MS demyelination; Fig. 1B, D). The authors' own final models, rebuilt from the per-sample explanations they deposited, reversed too (AUC 0.30 for both; Fig. 1D, E). In exploratory comparisons, the score separated OCB-positive from OCB-negative patients within one diagnosis (AUC 0.89 in MS and 0.86 in non-MS demyelination) better than it separated the two diagnoses (Fig. 1C). An analog of the IgG index, a standard laboratory measure of antibody made in the nervous system, reversed further in the discordant pairing (0.13).\n\nThe panel is more than a stand-in for the band test. A reference model of clinical markers that includes OCB status reverses completely in the discordant pairing (AUC 0.00). When diagnosis was regressed on both the panel score and OCB status, the panel score kept its association (P = 1.5 × 10⁻⁵) while OCB status lost its own (P = 0.33). Among OCB-negative patients the panel kept a weak signal (AUC 0.61, against 0.51 for the clinical model), in line with values the authors deposited but did not discuss (0.655 against 0.563, P = 0.18) [1]. A similar point has been made for another CSF classifier: most of the MS patients missed by an aptamer-based test lacked signs of adaptive immune activation in the nervous system, including OCB [4]. The authors of its original study asked what a classifier dominated by plasma-cell markers adds to the IgG index and OCB [5]. If the reversal holds in other cohorts, the panel would tend to agree with the band test where the band test misleads, and CSF panels for MS should be validated in OCB-discordant pairs. A cohort of band-negative MS and band-positive non-MS demyelination, diagnosed with follow-up at another center, would be the most direct test.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-part figure showing the four replication groups defined by diagnosis and oligoclonal-band status, the refitted panel score in each group, the separation of band status within each diagnosis compared with separation of the diagnoses, the AUC of four scores in five pairings, and the AUC of the discordant pairing under nine model variants and subsets.",
+   "caption": "A score on the published 22-protein CSF panel follows oligoclonal-band status more than diagnosis and reverses when band status and diagnosis disagree. (A) The replication cohort's MS and non-MS demyelination patients by OCB status. The solid arrow marks the concordant pairing (OCB-positive MS against OCB-negative demyelination) and the dashed arrow the discordant pairing (OCB-negative MS against OCB-positive demyelination). (B) Refitted panel score (log-odds of MS) per patient; bars mark medians. (C) Exploratory. AUC with bootstrap 95% interval for the panel score separating OCB-positive from OCB-negative patients within MS (144 and 66) and within non-MS demyelination (40 and 65), and for MS against non-MS demyelination (220 and 109). (D) AUC for MS against non-MS demyelination in five pairings by OCB status, for the refitted panel, the authors' final Stellar model rebuilt from deposited SHAP values, the IgG-index analog log(QIgG/QAlb) computed from the CSF-to-serum quotients of IgG and albumin (exploratory), and a reference model of clinical markers that includes OCB status; the clinical model reaches exactly 1.00 in the concordant and 0.00 in the discordant pairing. (E) AUC for OCB-negative MS against OCB-positive non-MS demyelination for the refitted panel and its variants (a weaker penalty without class weights, training on MS and non-MS demyelination only, leaving out JCHAIN, IGHM, FCRL5, CD27, and SDC1, and also leaving out CTSW, exploratory), for the authors' rebuilt Stellar and Astral models, and in replication records without a link to a discovery donor (11 and 40 patients). Dashed lines mark chance (0.5).",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "In the authors' replication cohort, the panel separates MS from non-MS demyelination only as far as band status agrees with diagnosis.",
+   "body": "A protein-only score refitted on the 22 panel peptides [1] separated MS from neurological controls with an AUC of 0.88 (95% interval 0.85 to 0.91; 220 and 155 patients) and from non-MS demyelinating events with 0.72 (0.67 to 0.78; 220 and 109). Within the four groups defined by diagnosis and OCB status, the AUC was 0.70 when both groups were OCB-positive (144 and 40), 0.61 (0.51 to 0.70) when both were OCB-negative (66 and 65), and 0.94 (0.91 to 0.97) for OCB-positive MS against OCB-negative demyelination. For OCB-negative MS against OCB-positive demyelination it was 0.24 (0.15 to 0.33; 66 and 40). A randomly chosen band-positive patient without MS therefore outscored a randomly chosen band-negative patient with MS in about three of every four pairs (Fig. 1B, D).",
+   "limitations": "The four groups are constructed contrasts and do not estimate error rates in a clinic, where the groups occur at other frequencies. Some patients with non-MS demyelinating events may later meet MS criteria, and all samples come from one center [1].",
+   "data": "Bader et al. 2026 Table S1: sample annotations and Stellar targeted measurements of the 22-peptide panel",
+   "method": "Training used discovery records of MS, non-MS demyelination, other central and peripheral autoimmune disease, and neurological controls with a Stellar run (1,512), excluding the 40 discovery records that a replication record links to. Peptide ratios were log2-transformed after flooring at half the smallest positive training value, imputed with training medians, and standardized; an L2-penalized logistic regression (C = 0.1, class-balanced) of MS against the rest was fitted once and applied to all 579 replication records of these groups. AUCs carry percentile bootstrap 95% intervals (2,000 resamples of each group)."
+  },
+  {
+   "heading": "The authors' own final models reverse in the same pairing.",
+   "body": "The authors deposited, for each replication sample, the SHAP values of their final Stellar model (22 peptides with age and sex) and of their 30-feature discovery-platform (Astral) model [1]. Summing them gives each class's model output up to a constant, and a softmax over the six classes with equal constants gave the probability of MS. The rebuilt probabilities matched the six replication AUCs the authors deposited for each model, differing by at most 0.0131 (Stellar) and 0.0104 (Astral). For OCB-negative MS against OCB-positive non-MS demyelination, the rebuilt Stellar model gave an AUC of 0.30 (0.20 to 0.41) and the Astral model 0.30 (0.21 to 0.40), compared with 0.87 and 0.85 for the concordant pairing. For OCB-negative patients of both diagnoses, the Stellar model gave 0.66 (0.56 to 0.75), as the authors' table records (0.655, against 0.563 for clinical markers, P = 0.18) [1].",
+   "limitations": "The class constants of the authors' models were not deposited, so the rebuilt probabilities are an approximation, checked only against the six deposited AUCs of each model. The models and the replication cohort come from the same study.",
+   "data": "Bader et al. 2026 Table S7: per-sample SHAP values of the final Stellar and Astral models in the replication cohort and the deposited ROC AUC table; Table S1 sample annotations",
+   "method": "For each sample and class, SHAP values over all model features were summed; probabilities were a softmax over the six classes. The check compared rebuilt AUCs with the deposited values of each model for MS against all others, neurological controls, and non-MS demyelination, in all patients and in OCB-negative patients."
+  },
+  {
+   "heading": "Within each diagnosis, the score separates band-positive from band-negative patients better than it separates MS from non-MS demyelination.",
+   "body": "The refitted score separated OCB-positive from OCB-negative patients with an AUC of 0.89 (0.84 to 0.93) within MS and 0.86 (0.77 to 0.92) within non-MS demyelination, compared with 0.72 for MS against non-MS demyelination, differences of 0.17 (0.09 to 0.23) and 0.13 (0.04 to 0.22) (Fig. 1C). The logarithm of the ratio of the IgG and albumin quotients, an analog of the IgG index, behaved the same way in more extreme form, with AUCs of 0.13 for the discordant and 0.94 for the concordant pairing. The reversal did not depend on the immunoglobulin, B-cell, and plasma-cell peptides. Without JCHAIN, IGHM, FCRL5, CD27, and SDC1, the discordant AUC was 0.216, and training only on MS and non-MS demyelination gave 0.32. Removing the protease CTSW as well weakened it to 0.366 (0.260 to 0.478) (Fig. 1E). The within-diagnosis comparison, the IgG-index analog, and the leave-out without CTSW are exploratory.",
+   "limitations": "OCB status is a categorical call, so some band-negative patients may make small amounts of antibody in the nervous system that the panel detects. The leave-out models were refitted on the same training data and are not independent tests.",
+   "data": "Bader et al. 2026 Table S1: Stellar measurements, OCB status, IgG and albumin quotients",
+   "method": "Within-diagnosis AUCs compare OCB-positive with OCB-negative patients of one diagnosis on the same refitted score. Their differences from the AUC for MS against non-MS demyelination use a paired bootstrap over patients, resampled within each diagnosis and band stratum. The IgG-index analog is log2(QIgG) minus log2(QAlb). Leave-out models were refitted with the same settings after dropping the named peptides."
+  },
+  {
+   "heading": "The panel follows band status less closely than clinical markers do and adds to it, so it is a partial proxy.",
+   "body": "A reference model of age, sex, CSF leukocytes, the albumin and IgG quotients, and OCB category, fitted with the same settings, separated the discordant pairing with an AUC of 0.00 and the concordant pairing with 1.00 (Fig. 1D). In OCB-negative patients it reached 0.51, and the panel exceeded it by 0.097 (95% interval −0.051 to 0.241). In an exploratory logistic regression of MS against non-MS demyelination in 315 replication patients with positive or negative bands, the panel score kept its association after OCB status was added (P = 1.5 × 10⁻⁵), and OCB status no longer had one (P = 0.33).",
+   "limitations": "The clinical model's complete reversal follows from OCB status being one of its inputs. The comparison shows that the panel is less bound to bands than clinical markers are, and it leaves open how much of the panel's remaining signal is humoral.",
+   "data": "Bader et al. 2026 Table S1: clinical fields and Stellar measurements",
+   "method": "The clinical model used the same training records, imputation, scaling, and penalty as the panel. The paired difference in AUC was bootstrapped over patients (2,000 resamples). The logistic regression used the standardized panel score and an OCB indicator."
+  },
+  {
+   "heading": "The reversal holds in replication records with no link to a discovery donor.",
+   "body": "In the public table, 55 of the 66 OCB-negative MS records and 33 of the 65 OCB-negative non-MS demyelination records in the replication cohort are re-measurements of discovery donors, whereas no OCB-positive record is linked [1]. The linked donors were excluded from training here. Restricted to unlinked records (11 OCB-negative MS against 40 OCB-positive non-MS demyelination), the discordant AUC was 0.195 (0.082 to 0.339) for the refitted panel and 0.225 (0.102 to 0.364) for the authors' rebuilt Stellar model (Fig. 1E).",
+   "limitations": "Only 11 unlinked OCB-negative MS records remain, so these intervals are wide. Whether the public link field lists every overlap with the discovery cohort is uncertain.",
+   "data": "Bader et al. 2026 Table S1: replication-to-discovery link field (ID_MAIN_RP)",
+   "method": "A replication record counts as linked when its ID_MAIN_RP field names a discovery record. AUCs were recomputed with the same scores after dropping linked records."
+  }
+ ],
+
+ "against": [
+  {
+   "heading": "Some band-positive patients labeled with non-MS demyelination may have early MS, in which case the panel would be right and the label wrong.",
+   "body": "Diagnoses were assigned at one center without the long follow-up that would show who later meets MS criteria. If many of the 40 band-positive non-MS patients went on to MS, part of the reversal would reflect mislabeled cases rather than a panel that misreads them, and the same applies to any band-negative patients wrongly diagnosed with MS. Without several years of follow-up, it is unknown how much of the reversal this explains. It could be a small part or a large one."
+  },
+  {
+   "heading": "Clinicians already know band status, and within band strata the panel does modestly better than clinical markers.",
+   "body": "The discordant pairing matters most if one threshold is applied to everyone. Among band-negative patients, the panel separated MS from non-MS demyelination with an AUC of 0.61, compared with 0.51 for clinical markers. In the mixed set, its score kept its association with diagnosis after band status was added (P = 1.5 × 10⁻⁵). The authors also report gains in band-negative patients against other autoimmune comparators [1]. The four groups are constructed contrasts, not clinic error rates, so the reversal shows what the panel relies on and may overstate the harm in practice."
+  },
+  {
+   "heading": "The contrasts are small, come from one study, and depend partly on an approximate rebuild of the authors' models.",
+   "body": "The discordant pairing has 66 and 40 patients, and 55 of the 66 band-negative MS records are re-measurements of discovery donors. Only 11 unlinked records remain, so those intervals are wide. The refitted score differs from the authors' model, and the rebuild of their models assumes class constants that were not deposited, checked only against six reported AUCs per model. Models, training data, and replication cohort all come from one center, so the reversal has not yet been seen in an independent cohort."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Rescore with the locked model",
+    "plan": "Ask the authors for the locked model with its class constants and rescore their replication cohort exactly in the discordant pairing, using only records with no link to a discovery donor. Where follow-up records allow, drop non-MS patients who later met MS criteria, and repeat the comparison in any other CSF proteome cohort that records OCB status and diagnosis.",
+    "outcomes": "An exact AUC below 0.4 that survives the exclusions would confirm the reversal in the authors' own model and justify a new cohort. An AUC near 0.5 would suggest the rebuilt models overstated it. A reversal that disappears once later MS conversions are removed would point to misdiagnosis rather than a band readout."
+   },
+   {
+    "title": "Test discordant patients at another center",
+    "plan": "In a cohort from another center, measure the 22 panel peptides with the published targeted assay in about 60 OCB-negative patients with MS and 60 OCB-positive patients with non-MS demyelinating or other inflammatory disease, each diagnosed after follow-up, and score them with the authors' locked model. Compare band-positive and band-negative patients within each diagnosis as well.",
+    "outcomes": "An AUC below 0.4 for this pairing, with band status separated better than diagnosis, would show that the panel largely reads bands outside its home center. An AUC between 0.4 and 0.6 would show a partial proxy with some independent signal. An AUC of 0.6 or more, with similar scores in band-positive and band-negative MS, would count against the claim."
+   },
+   {
+    "title": "Run a prospective multicenter diagnostic study",
+    "plan": "Enroll consecutive patients with a first demyelinating event at several centers, measure the panel, OCB, and IgG index in CSF at baseline, and have blinded adjudicators assign diagnoses after at least 2 years of follow-up. Report the panel's performance, and its gain over OCB, separately in band-concordant and band-discordant patients.",
+    "outcomes": "If the panel adds little over OCB in discordant patients, validation standards for CSF panels should require discordant-pair results. A modest gain would mark the panel as a partial complement to bands. Clear added value in band-negative MS would support the authors' reading of their test."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Which proteins carry the band signal?",
+   "a": "The signal is not confined to the immunoglobulin and B-cell peptides. Dropping JCHAIN, IGHM, FCRL5, CD27, and SDC1 left the reversal intact (AUC 0.216), and also dropping the cytotoxic-cell protease CTSW weakened it to 0.366 (an exploratory check). The band-linked signal therefore seems spread across the panel, consistent with the authors' report of more immunoglobulins and B-cell markers in OCB-positive MS [1]."
+  },
+  {
+   "q": "Could band-positive patients with non-MS demyelination simply have early MS?",
+   "a": "Some could. If many later meet MS criteria, the panel would be right and the label wrong, and part of the reversal would disappear. A validation cohort with several years of follow-up would separate the two readings."
+  },
+  {
+   "q": "What would a CSF panel for band-negative MS need?",
+   "a": "It would need to separate band-negative MS from band-negative and band-positive non-MS disease without leaning on markers of antibody production. The authors found that training only on OCB-negative samples did not help their models [1], so the answer may lie in proteins outside the humoral response, selected and tested within OCB-discordant pairs from the start."
+  }
+ ],
+ "prior_art": "Bader and colleagues report that MS CSF carries more immunoglobulins and B-cell markers when OCB-positive, state that their panel performs at least equally across all OCB statuses, and deposited the OCB-negative MS against non-MS demyelination AUCs (0.655 against 0.563 for clinical markers) without discussing them [1]. Ghezzi and colleagues reported the mechanism proposed here for a different, aptamer-based CSF classifier. Most MS patients it classified as non-MS lacked signs of adaptive immune activation in the nervous system, such as a raised IgG index and OCB [4], and the original study of that classifier asked what its plasma-cell markers add to the IgG index and OCB [5]. The search for markers that complement OCB is established [3], and CSF immune signatures differ between MS with and without bands [6]. We add a test of this published panel, and of the authors' own models, in OCB-discordant pairs, and the exploratory finding that it separates band status within a diagnosis better than it separates the diagnoses.",
+ "data": [
+  {
+   "name": "Bader et al. 2026, Table S1 (mmc2)",
+   "detail": "Sample annotations (diagnosis group, OCB status, CSF quotients, replication-to-discovery link) and Stellar targeted measurements of the 29 proteins in the assay, 22 of them in the final panel; 1,512 discovery records for training and 579 replication records for testing. File sha256 7293e6bd…f45f, downloaded December 25, 2026.",
+   "links": [
+    {
+     "label": "doi.org/10.1016/j.cell.2026.01.017",
+     "url": "https://doi.org/10.1016/j.cell.2026.01.017"
+    }
+   ]
+  },
+  {
+   "name": "Bader et al. 2026, Table S7 (mmc8)",
+   "detail": "Per-sample SHAP values of the authors' final Stellar and Astral models in the replication cohort, and their replication ROC AUC table.",
+   "links": [
+    {
+     "label": "doi.org/10.1016/j.cell.2026.01.017",
+     "url": "https://doi.org/10.1016/j.cell.2026.01.017"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Bader et al. 2026, Cell. “Large-scale proteomics across neurological disorders uncovers biomarker panel and targets in multiple sclerosis.”",
+   "url": "https://doi.org/10.1016/j.cell.2026.01.017"
+  },
+  {
+   "n": 2,
+   "text": "Thompson et al. 2018, Lancet Neurology. “Diagnosis of multiple sclerosis: 2017 revisions of the McDonald criteria.”",
+   "url": "https://doi.org/10.1016/S1474-4422(17)30470-2"
+  },
+  {
+   "n": 3,
+   "text": "Probert et al. 2022, Frontiers in Immunology. “Determination of CSF GFAP, CCN5, and vWF levels enhances the diagnostic accuracy of clinically defined MS from non-MS patients with CSF oligoclonal bands.”",
+   "url": "https://doi.org/10.3389/fimmu.2021.811351"
+  },
+  {
+   "n": 4,
+   "text": "Ghezzi et al. 2026, Annals of Neurology. “From diagnosis to disease staging: multisite validation of cerebrospinal fluid molecular tests in multiple sclerosis.”",
+   "url": "https://doi.org/10.1002/ana.78047"
+  },
+  {
+   "n": 5,
+   "text": "Barbour et al. 2017, Annals of Neurology. “Molecular-based diagnosis of multiple sclerosis and its progressive stage.”",
+   "url": "https://doi.org/10.1002/ana.25083"
+  },
+  {
+   "n": 6,
+   "text": "Gaetani et al. 2023, International Journal of Molecular Sciences. “The immune signature of CSF in multiple sclerosis with and without oligoclonal bands: a machine learning approach to proximity extension assay analysis.”",
+   "url": "https://doi.org/10.3390/ijms25010139"
+  }
+ ],
+ "sketch": "sketches/ms-panel-ocb.svg"
+}

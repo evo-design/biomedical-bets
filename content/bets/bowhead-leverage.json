@@ -1,0 +1,252 @@
+{
+  "slug": "bowhead-leverage",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Data quality",
+  "topics": [
+    "Comparative genomics",
+    "Longevity",
+    "Phylogenetic regression"
+  ],
+  "title": "Nearly all hits of a residue-level mammal longevity scan may come from one bowhead–right whale contrast",
+  "short": "Bowhead leverage in longevity scans",
+  "card": "In a 54-mammal scan for longevity-linked residues, a source of candidate longevity genes, 99% of hits are carried by the bowhead or the right whale. Some published bowhead-specific residues are annotation artifacts.",
+  "significance": "A search of 54 mammal proteomes for amino acids linked to long life may find little more than the difference between two whales. The bowhead lives far longer than expected for its size, and its close relative, the right whale, does not. Because the two diverged recently, a phylogenetic regression gives that contrast enormous weight. Leaving out either whale removed 93 to 95% of significant residue states, and some bowhead residues behind the hits, including published ones, are not encoded by its genes. This matters beyond whales because such scans nominate candidate genes for longevity research, and a standard phylogenetic regression can return thousands of apparent longevity residues that rest on one species pair without flagging it.",
+  "summary": "We propose that in a residue-level scan of public mammal proteomes for amino acid states associated with long life, nearly all hits may come from a single contrast, between the long-lived bowhead whale and its close relative, the right whale. Such scans look for residues shared by species that live longer than expected for their body size, while accounting for shared ancestry [1]. The scan here uses phylogenetic generalized least squares (PGLS), a regression that models the similarity of relatives. Phylogenetic regressions are known to be misled by single evolutionary events of large effect [2][3][4], and mixing genome annotations made by different methods inflates the apparent number of lineage-specific genes [5]. The bowhead's 2015 genome and annotation [6] remain the reference for the species. The 2014 bowhead transcriptome study called residues found only in the bowhead putative where few RNA-sequencing reads supported them [7].\n\nWe scanned 54 eutherian proteomes (human, the 2015 bowhead protein set, and NCBI annotations of 52 other species), testing 8,228,543 residue states at human positions against a longevity residual (maximum lifespan adjusted for body mass in AnAge [8]) on the 447-way mammal tree [9][10]. Of 13,938 states with p < 10⁻⁴, 3,086 were long-lived convergent hits, carried by long-lived non-primate species of at least two independent groups. Of these, 3,049 included the bowhead, and 7,079 of 7,137 short-lived convergent hits included the right whale (Fig. 1A). Leaving out the bowhead removed 92.6% of significant states and left 114 long-lived hits, all carried by humans; leaving out the right whale removed 95.2% and left 77 (Fig. 1B). None of the 19 other long-lived species removed more than 292 hits. The two whales lie on very short branches of the tree (0.0045 substitutions per site each), yet their longevity residuals are 0.38 and −0.02. A regression of the residual on an indicator for the bowhead alone gives t = 5.17, compared with 2.96 for humans, the next species (Fig. 1C).\n\nPart of the signal comes from errors in the bowhead's annotation. Of 69 bowhead-carried hits sampled at random and checkable in raw genome sequence, 42 (61%) were encoded in the bowhead's scaffolds and absent from both right whale genomes (2 more were absent from the one right whale genome that covered the site), 13 (19%) were not encoded in the scaffolds, and 12 (17%) were present in right whale genomes too, though the right whale annotation lacked them (Fig. 2A). Residues published as bowhead-specific fail the same check. Three *HDAC2* residues reported as unique to the bowhead [6] come from an intronless copy of the gene that right whales also carry, while the multi-exon gene of both whales has the human residues. *MYT1* S820R, reported as convergent between the bowhead and the African elephant [11], lies at a mis-spliced exon boundary of the bowhead protein model, and the exon itself encodes serine, as in both right whales (Fig. 2B,C). If the hypothesis is right, longevity scans that include the bowhead should report how many hits survive when each species is left out and confirm candidate residues in raw genomes. Rerunning such scans with robust regression [4] or with more independent long-lived lineages would be the most direct test.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "after": 2,
+      "alt": "Four-panel figure: bars showing that nearly all long-lived hits carry the bowhead and nearly all short-lived hits carry the right whale; long-lived hits left after leaving out each of 21 species, low only for the bowhead and the right whale; single-species regression t values with the bowhead highest and the right whale lowest; and a histogram of long-lived hits in 200 permutations.",
+      "caption": "Nearly all hits of a residue-level longevity scan of 54 eutherian proteomes come from the bowhead–right whale contrast. (A) Long-lived convergent hits (3,086) and short-lived convergent hits (7,137) at p < 10⁻⁴, by whether the bowhead (3,049) or the right whale (7,079) carries the residue state. (B) Long-lived hits left when the scan is rerun without one species, for the bowhead, the right whale, and the 19 other species with a longevity residual of at least 0.25, plotted against the residual of the species left out; the dashed line is the full scan. Leaving out humans adds hits (4,455, of which 4,453 carry the bowhead). (C) t of a phylogenetic regression of the longevity residual on an indicator for one species, for each of the 54 species: bowhead 5.17, humans 2.96, right whale −3.82. (D) Long-lived hits in 200 scans of permulated longevity residuals (Brownian motion simulated on the tree, real values assigned by rank); the solid line is the observed scan (3,086; 19% of permutations reach it) and the dashed line the scan without the bowhead (114)."
+    },
+    {
+      "src": "fig2.png",
+      "after": 3,
+      "alt": "Three-panel figure: a stacked bar of 69 sampled bowhead-carried hits split into residues present in the bowhead genome only, present in the bowhead and absent from the one right whale genome that covered the site, also in right whale genomes, and absent from the bowhead scaffolds; HDAC2 alignments showing intronless copies in the bowhead and right whale with H, S, and S at residues 68, 95, and 133, and gene exons with Y and A; and a grid of MYT1 820 and VEGFD 174 residues.",
+      "caption": "Bowhead residues at hits and published bowhead-specific residues in raw genomes. (A) 69 of 80 bowhead-carried long-lived hits sampled at random could be called by tblastn of the human protein window (30 residues on either side) against the bowhead 2015 scaffolds and two right whale genomes (*Eubalaena japonica* and *E. glacialis*): 42 encoded in the bowhead only, 2 encoded in the bowhead and absent from the one right whale genome that covered the site, 12 also in a right whale genome, and 13 absent from the bowhead scaffolds. (B, C) Exploratory checks of published residues chosen for checking. (B) *HDAC2* residues 68, 95, and 133, reported as unique to the bowhead: tblastn alignments of the human protein (residues 40 to 175 shown). The bowhead protein model with H, S, and S matches an intronless copy, a single uninterrupted alignment of residues 1 to 488 (97.7% identity), and the North Atlantic right whale carries the same copy (residues 1 to 389, 97.4%; the Pacific right whale likewise). The exons of the multi-exon gene encode the human Y68 (100%) and A133 (97.9%) in both whales; no exon alignment covered residue 95. (C) *MYT1* 820, reported as a convergent S820R in the bowhead, and *VEGFD* 174, reported as a bowhead-unique R174: residues in the bowhead protein model (projected alignment) and in the raw genomes (best-identity alignment). Shading marks residues that differ from human."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The bowhead carries 99% of long-lived hits and the right whale 99% of short-lived hits.",
+      "body": "The scan tested 8,228,543 residue states at 54 species' human-aligned positions, and 13,938 reached p < 10⁻⁴. Of the 3,086 long-lived convergent hits, 3,049 (98.8%) include the bowhead among their carriers, including all 2,279 hits where the long-lived state differs from the human residue. None of the bowhead-carried hits includes the right whale, and 22% are carried by the bowhead and one other species only. Of the 7,137 short-lived convergent hits, 7,079 (99.2%) include the right whale and 2 include the bowhead. The two directions mirror each other: a residue shared by the bowhead and some long-lived species scores as long-lived, and the right whale's residue at the same position, shared with short-lived species, scores as short-lived (Fig. 1A).",
+      "limitations": "The panel has 20 long-lived species (longevity residual of at least 0.25) and only 7 short-lived ones (at most −0.09), so the hit definitions are uneven. The thresholds and convergence rule are one choice among many, and the counts would shift under others.",
+      "data": "Projected protein alignments of 54 eutherian proteomes (NCBI annotations, the bowhead 2015 protein set, and human MANE proteins); AnAge build 15; UCSC 447-way species tree.",
+      "method": "For each human position with at least 30 valid residues and each state with at least 2 carriers and 2 non-carriers, PGLS of the longevity residual on carrying the state (Brownian motion; two-sided t-test). A residue is valid when no gap lies within 3 residues and at least half of the 7 residues on either side match human, with at least 8 present. Long-lived convergent hit: p < 10⁻⁴, positive slope, and carriers that include long-lived non-primate species from at least 2 origin groups; short-lived hits mirror this with short-lived carriers."
+    },
+    {
+      "heading": "Leaving out the bowhead or the right whale removes 93 to 95% of significant residue states, and no other species comes close.",
+      "body": "Without the bowhead, 1,026 states reach p < 10⁻⁴ (92.6% fewer), and the 114 long-lived hits that remain are all carried by humans and all keep the human residue. Short-lived hits fall from 7,137 to 547. Without the right whale, 667 states remain (95.2% fewer), with 77 long-lived hits (34 of them with the bowhead) and 370 short-lived hits. Without both the bowhead and humans, 2 long-lived hits remain. Among the 19 other species with a longevity residual of at least 0.25, leaving out the tenrec removes the most long-lived hits (292), and leaving out humans adds 1,369 (Fig. 1B).",
+      "limitations": "A leave-out test measures how much the hits depend on one species but cannot tell which hits are false, and real bowhead-specific changes are removed along with artifacts. Leaving out a species also changes which carriers count toward the convergence rule.",
+      "data": "As above.",
+      "method": "Each leave-out run repeats the whole scan with the species removed from the tree, the trait, and the alignments, under the same thresholds and hit definitions."
+    },
+    {
+      "heading": "The pair is so influential because a large longevity difference falls on a very short branch.",
+      "body": "The bowhead and the North Atlantic right whale are absent from the 447-way tree and were placed on the Pacific right whale's tip, each with a terminal branch of 0.0045 substitutions per site, yet their longevity residuals are 0.38 and −0.02. Under Brownian motion, such a difference between close relatives is improbable, so it dominates the fit. A regression of the residual on an indicator for one species gives t = 5.17 for the bowhead and −3.82 for the right whale, the two extremes of the 54 species, with humans next at 2.96 (Fig. 1C). Annotation also adds to the pair's influence. The bowhead has 8.7 times the right whale's rate of residues found in no other species (0.0148 against 0.0017) over positions with at least 40 standard residues, but only 1.8 times (0.0026 against 0.0015) at positions the scan accepts, where it ranks 31st of 54. Polarized by the rorquals, 20,204 differences between the two whales fall on the bowhead and 9,638 on the right whale.",
+      "limitations": "The terminal branches are an approximation, because both species were placed on a relative's tip. The higher bowhead rate of polarized differences may reflect assembly and annotation quality as well as biology.",
+      "data": "As above.",
+      "method": "Single-species leverage: PGLS of the longevity residual on an indicator for each species in turn. Singleton rate: fraction of a species' valid residues that no other species shares, over positions with at least 40 valid species, with any standard residue or the scan's validity rule. Polarized differences: positions where both whales are valid and at least 3 rorquals are valid and identical."
+    },
+    {
+      "heading": "Raw genomes confirm about three fifths of sampled bowhead residues at hits, and the rest are absent from the scaffolds or shared with right whales.",
+      "body": "Of 80 bowhead-carried long-lived hits drawn at random, 69 could be called in the raw bowhead scaffolds. The annotated bowhead residue was encoded there in 56, and in 42 of these (61% of 69) neither right whale genome encoded it, with 2 more absent from the one right whale genome that covered the site. Another 12 (17%) were encoded in a right whale genome as well, although the right whale annotation carried the state in none of the 80. For 13 (19%), the bowhead scaffolds encoded a different residue from the annotation (Fig. 2A). These artifacts add hits, but most sampled hits rest on real bowhead residues. Statistical leverage is therefore the main reason the pair dominates, and annotation errors add to it.",
+      "limitations": "Best-identity alignments can land on paralogs or processed copies, the bowhead calls rest on one 2015 short-read assembly, and no newer bowhead assembly was available to cross-check. A sample of 69 gives proportions with wide uncertainty.",
+      "data": "Bowhead 2015 scaffolds (bowhead-whale.org); *Eubalaena japonica* GCA_004363455.1 and *E. glacialis* GCF_028564815.1 (NCBI).",
+      "method": "tblastn (E < 10⁻³) of the human protein window (site ± 30 residues) against each genome; the residue comes from the highest-identity alignment of at least 20 residues covering the site."
+    },
+    {
+      "heading": "Bowhead-specific residues reported in *HDAC2* and *MYT1* are not encoded by the bowhead's genes.",
+      "body": "The bowhead protein model with the three *HDAC2* residues reported as unique to the bowhead (H68, S95, and S133) [6] matches a single uninterrupted alignment of the whole human protein on one scaffold (residues 1 to 488, 97.7% identity), an intronless copy that both right whales also carry (97.4% and 97.6%, with H, S, and S). The exons of the multi-exon gene encode Y68 (100% identity) and A133 (97.9%) in the bowhead and the right whales, as in humans, and a second bowhead model has Y, F, and A. The *MYT1* S820R substitution reported as convergent with the African elephant [11] comes from a bowhead model that departs from the human sequence just before residue 820. The exon alignment that begins at residue 820 encodes serine in the bowhead and in both right whales (92.9% identity in the bowhead and the North Atlantic right whale, 76.3% in the Pacific right whale). A bowhead-unique R174 in *VEGFD* reported from the transcriptome [7] is encoded in the genome but also in both right whales (Fig. 2B,C).",
+      "limitations": "These published residues were chosen for checking, not sampled at random, so the checks are exploratory. Whether the intronless *HDAC2* copy is expressed was not examined.",
+      "data": "Bowhead 2015 proteins and scaffolds; right whale genomes as above; human MANE proteins.",
+      "method": "tblastn (E < 10⁻⁵) of the full human HDAC2, MYT1, and VEGFD proteins against each genome, listing every alignment that covers a published position; blastp of the same proteins against the bowhead 2015 protein models."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The scan finds no more hits than scans of permuted longevity values often do",
+      "body": "Across 200 scans of permulated longevity residuals, simulated on the tree and assigned the real values by rank, long-lived hits averaged 1,623, and 19% of permutations reached the observed 3,086 (Fig. 1D). Of the permutations, 14% reached the observed 13,938 significant states, and 4% the observed short-lived hits. The long-lived hits and the total of significant states are therefore not distinguishable from what permuted values give, and the bowhead contrast may only shape what false positives look like in this panel. A dedicated method, applied to three genes previously proposed to carry longevity-associated sites in mammals, found the sequence evidence for such sites weak [12]."
+    },
+    {
+      "heading": "How strongly the pair dominates depends on how the two whales are placed on the tree",
+      "body": "Giving each whale the full branch of the tip they share, instead of half, leaves 171 long-lived hits, 131 (77%) of them with the bowhead. With all branch lengths set equal, the scan returns 7,980 long-lived hits, and *Myotis* bats dominate, with 7,514 carried by *Myotis myotis*, compared with 1,448 by the bowhead. The species that controls a scan depends on the tree model as well as on the data."
+    },
+    {
+      "heading": "Most sampled bowhead residues are real, so fixing the annotation would not remove the dominance",
+      "body": "About three fifths of sampled bowhead residues at hits are encoded in the bowhead genome and absent from right whales, and at positions the scan accepts, the bowhead's excess of unique residues is modest. The pair dominates mainly because of statistical leverage from a real longevity contrast, which a better assembly would not change. The published-residue failures involve a few genes chosen for checking."
+    },
+    {
+      "heading": "The result rests on one panel of 54 species, with only seven short-lived species",
+      "body": "The panel uses one annotation per species, a single 2015 annotation for the bowhead, and few short-lived species. Other designs may be less exposed. An earlier residue-level longevity scan across mammals chose its long-lived species without the bowhead [1], and scans over hundreds of projected genomes may dilute any one pair. How common the problem is in published work was not measured."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Report leave-one-out results for existing scans",
+        "plan": "For residue-level longevity scans that include the bowhead, rerun each with every species left out in turn and refit with robust or eigenvector-adjusted phylogenetic regression [3][4].",
+        "outcomes": "Most reported hits vanishing without the bowhead or the right whale would show the problem is general. Partial losses would identify which hits rest on other lineages, and stable results would confine the problem to panels like this one."
+      },
+      {
+        "title": "Confirm bowhead residues in reads and new assemblies",
+        "plan": "Check candidate and published bowhead residues in raw sequencing reads and in a long-read bowhead assembly when one is released, alongside both right whale genomes.",
+        "outcomes": "Residues confirmed and absent from right whales would stand as bowhead-specific candidates for functional work. Residues shared with right whales or missing from reads would be removed, and a high failure rate would argue for rechecking other bowhead-based claims."
+      },
+      {
+        "title": "Scan a larger panel with many long-lived lineages",
+        "plan": "Repeat the scan on protein projections from hundreds of mammal genomes, requiring at least three independent long-lived origins for each state and reporting the influence of every species.",
+        "outcomes": "Hits that survive without any single species and replicate across lineages would be credible longevity candidates. A panel in which a few species still dominate would show that residue-level scans need explicit influence limits."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why does a short branch give one species pair so much weight?",
+      "a": "Under the Brownian-motion model behind PGLS, species that diverged recently are expected to have nearly the same trait. A large difference between them is improbable under the model, so the regression explains it with whatever residues differ between the two, and each of the thousands of positions where the bowhead and the right whale differ can then look associated with longevity."
+    },
+    {
+      "q": "Does this mean bowhead proteins hold no clues to its long life?",
+      "a": "No. Most sampled bowhead residues at hits are real, and some may matter. But a scan with one long-lived lineage beside a short-lived sister cannot tell such residues from the many other differences between the two species. Evidence from independent lineages or experiments is needed for that."
+    },
+    {
+      "q": "Are other longevity analyses exposed in the same way?",
+      "a": "Some comparisons already leave out whole clades to check robustness [13], and a preprint found a longevity association in liver gene expression that depended on one squirrel species [14]. Analyses that include a species with an extreme trait next to a close relative without it, and do not report leave-one-out results, are the most exposed."
+    }
+  ],
+  "prior_art": "Phylogenetic regressions are known to be driven by single, unreplicated evolutionary events [2][3], and remedies include robust regression [4] and eigenvector fixed effects [3]. Mixing annotation methods inflates the apparent number of lineage-specific genes [5], and the 2014 bowhead transcriptome study called its bowhead-unique residues putative where few RNA-sequencing reads supported them [7]. An earlier residue-level longevity scan tested its hit count against species resampling and did not use the bowhead for discovery [1]. Leave-out checks by clade appear in other longevity comparisons [13], a preprint traced a longevity association in liver expression to one species [14], and another proposed tests of dependence on a few clades in a protein-stability analysis [15]. A dedicated method found weak residue-level longevity evidence in three previously proposed genes [12]. We add the bowhead–right whale contrast as the source of nearly all hits in a residue-level scan, the size of that dependence under leave-out tests, and raw-genome checks showing that published bowhead-specific residues in *HDAC2* and *MYT1* are not encoded by the bowhead's genes.",
+  "data": [
+    {
+      "name": "Projected protein alignments of 54 eutherian proteomes",
+      "detail": "Ortholog alignments of NCBI RefSeq and GenBank annotations of 52 species, the bowhead 2015 protein set, and human MANE proteins, built by the analysis code from the public proteomes: reciprocal best DIAMOND hits (keeping pairs that cover at least half of the human protein and have no close in-paralog), one MAFFT alignment per gene, and projection onto human coordinates.",
+      "links": [
+        {
+          "label": "NCBI Genomes FTP",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/"
+        },
+        {
+          "label": "MANE",
+          "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/"
+        }
+      ]
+    },
+    {
+      "name": "Bowhead whale genome (2015)",
+      "detail": "Predicted proteins and genome scaffolds of the bowhead whale genome project.",
+      "links": [
+        {
+          "label": "bowhead-whale.org",
+          "url": "http://www.bowhead-whale.org/downloads/"
+        }
+      ]
+    },
+    {
+      "name": "Right whale genomes",
+      "detail": "*Eubalaena japonica* GCA_004363455.1 (EubJap_v1_BIUU) and *Eubalaena glacialis* GCF_028564815.1 (mEubGla1.1.hap2).",
+      "links": [
+        {
+          "label": "GCA_004363455.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_004363455.1/"
+        },
+        {
+          "label": "GCF_028564815.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_028564815.1/"
+        }
+      ]
+    },
+    {
+      "name": "AnAge and the UCSC 447-way tree",
+      "detail": "AnAge build 15 maximum longevity and adult body mass (1,023 mammals for the allometric fit), using the entries for *Cryptomys damarensis* and *Physeter macrocephalus* (older names of *Fukomys damarensis* and *Physeter catodon*) and, as stand-ins for species without an entry or a recorded maximum longevity, *Acomys cahirinus* for *A. russatus*, *Pongo pygmaeus* for *P. abelii*, and *Spalax ehrenbergi* for *Nannospalax galili*; the 447-way species tree with branch lengths in substitutions per site.",
+      "links": [
+        {
+          "label": "AnAge",
+          "url": "https://genomics.senescence.info/species/"
+        },
+        {
+          "label": "UCSC cactus447way",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/cactus447way/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Farré et al. 2021, Molecular Biology and Evolution. “Comparative analysis of mammal genomes unveils key genomic variability for human life span.”",
+      "url": "https://doi.org/10.1093/molbev/msab219"
+    },
+    {
+      "n": 2,
+      "text": "Uyeda et al. 2018, Systematic Biology. “Rethinking phylogenetic comparative methods.”",
+      "url": "https://doi.org/10.1093/sysbio/syy031"
+    },
+    {
+      "n": 3,
+      "text": "Wang et al. 2026, Evolution Letters. “Characterizing and mitigating confounding by unreplicated evolutionary events in phylogenetic regression.”",
+      "url": "https://doi.org/10.1093/evlett/qrag032"
+    },
+    {
+      "n": 4,
+      "text": "Adams et al. 2024, Systematic Biology. “Robust phylogenetic regression.”",
+      "url": "https://doi.org/10.1093/sysbio/syad070"
+    },
+    {
+      "n": 5,
+      "text": "Weisman et al. 2022, Current Biology. “Mixing genome annotation methods in a comparative analysis inflates the apparent number of lineage-specific genes.”",
+      "url": "https://doi.org/10.1016/j.cub.2022.04.085"
+    },
+    {
+      "n": 6,
+      "text": "Keane et al. 2015, Cell Reports. “Insights into the evolution of longevity from the bowhead whale genome.”",
+      "url": "https://doi.org/10.1016/j.celrep.2014.12.008"
+    },
+    {
+      "n": 7,
+      "text": "Seim et al. 2014, Aging. “The transcriptome of the bowhead whale Balaena mysticetus reveals adaptations of the longest-lived mammal.”",
+      "url": "https://doi.org/10.18632/aging.100699"
+    },
+    {
+      "n": 8,
+      "text": "Tacutu et al. 2018, Nucleic Acids Research. “Human Ageing Genomic Resources: new and updated databases.”",
+      "url": "https://doi.org/10.1093/nar/gkx1042"
+    },
+    {
+      "n": 9,
+      "text": "Zoonomia Consortium 2020, Nature. “A comparative genomics multitool for scientific discovery and conservation.”",
+      "url": "https://doi.org/10.1038/s41586-020-2876-6"
+    },
+    {
+      "n": 10,
+      "text": "Kuderna et al. 2023, Science. “A global catalog of whole-genome diversity from 233 primate species.”",
+      "url": "https://doi.org/10.1126/science.abn7829"
+    },
+    {
+      "n": 11,
+      "text": "Sun et al. 2025, Molecular Biology and Evolution. “A trade-off between body mass and cancer resistance in cetaceans is mediated by cell cycle-related gene evolution.”",
+      "url": "https://doi.org/10.1093/molbev/msaf159"
+    },
+    {
+      "n": 12,
+      "text": "Duchemin et al. 2025, bioRxiv. “Phylogenetic detection of protein sites associated with continuous traits.”",
+      "url": "https://doi.org/10.1101/2025.07.22.665918"
+    },
+    {
+      "n": 13,
+      "text": "Zhang et al. 2026, Nature Communications. “Longer-lived mammals exhibit greater evolutionary conservatism and epigenetic modification at cancer-associated loci.”",
+      "url": "https://doi.org/10.1038/s41467-026-76479-3"
+    },
+    {
+      "n": 14,
+      "text": "Whedbee 2026, Preprints.org. “Comparative liver transcriptomics identifies a leverage-sensitive chromatin-maintenance expression correlate of mammalian longevity.”",
+      "url": "https://doi.org/10.20944/preprints202610.1270.v1"
+    },
+    {
+      "n": 15,
+      "text": "Alegre and Mora Jimenez 2026, bioRxiv. “The choice of structural template can create apparent links between predicted protein stability and longevity in tetrapods.”",
+      "url": "https://doi.org/10.64898/2026.10.12.758602"
+    }
+  ],
+  "sketch": "sketches/bowhead-leverage.svg"
+}

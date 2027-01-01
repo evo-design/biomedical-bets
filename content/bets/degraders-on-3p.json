@@ -1,0 +1,289 @@
+{
+  "slug": "degraders-on-3p",
+  "number": "",
+  "date": "2027-01-01",
+  "status": "Open",
+  "area": "Oncology",
+  "modality": "Protein degraders",
+  "topics": [
+    "Protein degradation",
+    "Copy number",
+    "Cancer genomics"
+  ],
+  "title": "Losing one copy of chromosome arm 3p may blunt degraders that recruit cereblon or VHL",
+  "short": "Degrader ligases on 3p",
+  "card": "Nearly all degrader drugs in trials use cereblon or VHL, both encoded on chromosome arm 3p, and may work less well in tumors that lost a copy, including most squamous lung cancers.",
+  "significance": "Most degraders now in trials may work less well in squamous cancers of the lung, head and neck, and esophagus. Degraders are drugs that remove a disease protein instead of blocking it, and almost all of those in trials rely on one of two cellular proteins, cereblon or VHL, to do so. Both are encoded on a stretch of chromosome 3 that has lost a copy in most of these cancers, and tumors that lose a copy make less of both. If that blunts the drugs, trials in these cancers start at a disadvantage that is rarely measured. Drug makers could build degraders for these tumors on other ligases, or check chromosome 3 before choosing a drug or a dose.",
+  "summary": "We propose that losing one copy of chromosome arm 3p, home to both ligases used by nearly all clinical degraders, blunts these drugs in the squamous cancers where this loss is the rule. Degraders destroy a disease protein by bringing it to an E3 ubiquitin ligase, and nearly all in clinical trials use cereblon (CRBN) or VHL [1][2]. Cells that become resistant to these drugs often lose a core part of the ligase [3], and CRISPR screens tie resistance to regulators that keep the ligase active [4]. In a panel of 56 cell lines, the activity of a CRBN-based degrader tracked *CRBN* copy number and expression [5]. Yet *CRBN* and *VHL* lie 7 Mb apart on the short arm of chromosome 3, which is one of the arms most often lost in carcinomas [6].\n\nIn The Cancer Genome Atlas, 3p was lost in 26.2% of 9,131 tumors and in 89.8% of squamous lung cancers (Fig. 1B). Losing one copy lowered *CRBN* and *VHL* mRNA by about a quarter and their proteins by 10% to 15%, while ligase genes on other arms changed little (Fig. 1C). In the PRISM drug screen [7], whose 24Q2 release covers 6,790 treatments across hundreds of cell lines, the activity of the CRBN-based degrader ARV-825 tracked *CRBN* expression most closely of all treatments. Lines with 3p loss were 1.52-fold more viable after ARV-825, whereas its BET-binding warhead showed neither pattern (Fig. 1D, F). If this holds in patients, degraders for these cancers should use a ligase encoded elsewhere.",
+  "figure": {
+    "src": "fig1.png",
+    "alt": "Six-panel figure showing the positions of CRBN, VHL, and DCAF1 on chromosome arm 3p, the frequency of loss of each degrader ligase arm across tumor types, lower ligase mRNA and protein in 3p-loss samples, the PRISM ranking in which ARV-825 is the treatment most correlated with CRBN expression, a DCAF15 positive control, and lower ARV-825 activity in 3p-loss cell lines.",
+    "caption": "Chromosome 3p loss lowers the two main degrader E3 ligases and the activity of a CRBN-based degrader. (A) A degrader joins a target protein to an E3 ligase receptor, usually CRBN or VHL. *CRBN* (3p26.2), *VHL* (3p25.3), and *DCAF1* (3p21.2) lie on 3p, so a tumor with 3p loss lacks one copy of all three. (B) Percentage of TCGA tumors that have lost the arm carrying each degrader E3 receptor gene (10,460 patients, one tumor each, uncalled arms excluded), pan-cancer and in eight tumor types; the arms carrying *AHR* (7p) and *TRIM21* (11p) are not shown, and *XIAP* lies on the X chromosome. (C) Difference between 3p-loss and 3p-intact samples (log2, with 95% confidence intervals) within tumor type or lineage, for TCGA mRNA (7,745 tumors), CPTAC protein (up to 902 tumors in ten cohorts), DepMap mRNA (1,168 cell lines), and CCLE protein (up to 213 lines). *VHL* estimates exclude clear cell renal samples, and also *VHL*-mutant samples in TCGA, DepMap, and CCLE; genes below the line are encoded off 3p. (D) Lineage-adjusted correlation between viability and *CRBN* mRNA for each of 6,790 PRISM treatments, signed so that positive means more *CRBN*, more killing. The BET degrader ARV-825 ranks first; BET inhibitors and immunomodulatory drugs are marked. (E) The same analysis against *DCAF15* mRNA ranks the three DCAF15-dependent sulfonamides 1st, 2nd, and 19th. (F) Lineage-centered viability (log2 fold change) of 3p-intact and 3p-loss cell lines treated with ARV-825 (456 and 240 lines) or with its BET-binding warhead OTX015."
+  },
+  "evidence": [
+    {
+      "heading": "Three E3 ligase receptors used in degraders are encoded on chromosome arm 3p, which is lost in about a quarter of tumors.",
+      "body": "We examined 17 E3 receptor genes that have been used to build degraders, from cereblon and VHL to newer receptors such as DCAF16 and DCAF1 [1][8][9]. Three of them lie on 3p: *CRBN* at 3p26.2, *VHL* at 3p25.3, and *DCAF1* at 3p21.2. In arm-level copy-number calls for 9,131 TCGA tumors [6], 2,390 (26.2%) had lost 3p, the fifth most frequent loss among 39 arms. Loss was the rule in lung squamous carcinoma (89.8% of 422), clear cell renal carcinoma (85.9% of 383), head and neck squamous carcinoma (68.7% of 454), and esophageal carcinoma (63.7% of 135), and rare in prostate (1.3%) and thyroid (0.4%) cancers. Gene-level calls agreed, and 95.1% of tumors with a loss at *CRBN* also had a loss at *VHL*.\n\nMoving to a ligase on another arm does not always avoid the problem. The arm carrying *DCAF16* (4p) was lost in 46.0% of tumors with 3p loss and in 60.9% of lung squamous carcinomas, and the arms carrying *KLHDC2* (14q) and *FEM1B* (15q) were lost in about a third of 3p-loss tumors. Of the eight arms in Fig. 1B, those carrying *MDM2* (12q, 16.5% of 3p-loss tumors) and *RNF114* (20q, 5.4%) were lost least often.",
+      "limitations": "Arm calls are relative to tumor ploidy, so a near-tetraploid tumor called as 3p loss can still carry two or more copies. Bulk calls do not show what fraction of tumor cells carry the loss.",
+      "data": "TCGA PanCanAtlas arm-level calls (Taylor et al. 2018) and GISTIC2 gene-level calls; GENCODE v44; UCSC hg38 cytobands",
+      "method": "Arm calls of −1 were counted as loss, with one tumor per patient (primary preferred) and uncalled arms excluded. Genes were placed on bands by their GENCODE v44 midpoints and checked against NCBI Gene. Gene-level loss was a GISTIC2 thresholded call of −1 or −2."
+    },
+    {
+      "heading": "One copy of 3p lowers *CRBN* and *VHL* mRNA and protein in tumors and in cell lines.",
+      "body": "Within tumor type, *CRBN* mRNA was 0.46 log2 units lower in 3p-loss than in 3p-intact TCGA tumors (95% CI 0.43 to 0.49; 7,745 tumors), a 27% reduction, and it was lower in all 23 tumor types with enough samples of each kind. *VHL* mRNA, analyzed without clear cell renal carcinoma and without *VHL*-mutant tumors, was 25% lower, and *DCAF1* 24% lower. Receptor genes on other arms changed by between −0.14 and +0.13 log2 units. In DepMap cell lines [10], *CRBN* and *VHL* mRNA were 24% and 22% lower in 3p-loss lines than in 3p-intact lines of the same lineage.\n\nProtein changed in the same direction but by less. In ten CPTAC proteogenomic cohorts [11], CRBN protein was 0.18 log2 units (12%) lower in 3p-loss tumors (95% CI 0.14 to 0.22; P = 1.8 × 10⁻¹⁵) and lower in every cohort. VHL protein, excluding clear cell renal tumors, was 10% lower (P = 0.0008). In CCLE proteomics [12], CRBN protein was 0.23 log2 units lower in 3p-loss lines (95% CI 0.04 to 0.42; 213 lines). DCAF16 and DDB1 protein did not differ with 3p status in either data set. A smaller change in protein than in DNA is expected from the dosage compensation that aneuploid cancer cells show for many proteins [13].",
+      "limitations": "Adjusting for tumor type or lineage cannot remove every confounder, because 3p loss occurs together with other copy-number changes such as 4p loss. VHL protein in CCLE was measured in only 101 lines, and its confidence interval includes zero. In tumors, normal cells dilute the measured reduction.",
+      "data": "TCGA PanCanAtlas EB++ RNA-seq, MC3 mutations, and ABSOLUTE purity; CPTAC pan-cancer data freeze v1.2 (ten cohorts); DepMap 24Q4 expression and copy number; CCLE proteomics (Nusinow et al. 2020)",
+      "method": "Effects are ordinary least squares coefficients of log2 expression on 3p status with tumor type, cohort, or lineage as fixed effects; *VHL* models exclude clear cell renal samples, as well as *VHL*-mutant samples in TCGA, DepMap, and CCLE. DepMap lines were called 3p loss when the median relative copy number of 3p genes was below 0.8 and intact between 0.9 and 1.15; CPTAC tumors were called loss below a median log2 copy ratio of −0.15 and intact above −0.05. As a calibration, the same model fitted to every expressed 3p gene gave a median effect of −0.40 log2 units in TCGA and −0.42 in DepMap."
+    },
+    {
+      "heading": "*VHL* is essential in most cancer cell lines and *CRBN* in almost none.",
+      "body": "In DepMap 24Q4 CRISPR screens of 1,178 lines [14], the median gene effect of *VHL* was −0.75, and 73.3% of lines fell below −0.5, whereas *CRBN* had a median of +0.08 and only 0.1% of lines fell below −0.5. *DCAF16*, *KLHDC2*, *DCAF11*, and *RNF114* were also dispensable. The *VHL* dependency did not differ between 3p-loss and 3p-intact lines (difference 0.001, P = 0.98). The same contrast was noted in an earlier CRISPR release [5]. In a leukemia cell line, resistant clones arose ten times more often under a CRBN-based than under a VHL-based BET degrader, mostly through damage to *CRBN* itself [15].\n\nA tumor cell can therefore lose *CRBN* entirely without slowing its growth in culture, as acquired resistance in cell lines shows [3][15]. One-copy loss of 3p leaves such a cell one step from complete loss. Outside clear cell renal carcinoma, complete loss of *VHL* should be selected against, which leaves one-copy loss as the main risk for VHL-based degraders. In clear cell renal carcinoma, *VHL* is among the most often mutated genes and 3p loss is the most frequent arm-level change [16]. In TCGA, 84.3% of the 274 such tumors with mutation calls had 3p loss and 47.4% carried a *VHL* mutation. We excluded these tumors from all *VHL* dosage estimates.",
+      "limitations": "Dependency in culture does not show how much loss of VHL a tumor tolerates in a patient, and *DCAF1* is not scored in the 24Q4 CRISPR release. Essentiality shows what a tumor can give up under drug pressure but says nothing about how much ligase a degrader needs.",
+      "data": "DepMap 24Q4 CRISPR gene effects (Chronos) and damaging mutations; TCGA MC3 mutations",
+      "method": "Gene effect is the Chronos score, on which 0 means no effect and −1 is the median of common essential genes; dependence was a score below −0.5. The loss-versus-intact comparison for *VHL* used lineage fixed effects and excluded clear cell renal and *VHL*-mutant lines."
+    },
+    {
+      "heading": "Across hundreds of cell lines, the activity of the CRBN-based degrader ARV-825 follows *CRBN* dosage, and the activity of its warhead does not.",
+      "body": "The PRISM Repurposing screen measured the viability of pooled, barcoded cancer cell lines after 5 days at 2.5 µM [7], and its 24Q2 extended release covers 6,790 treatments. Following Słabicki and colleagues [17], we ranked every treatment by how closely its activity, adjusted for lineage, followed ligase mRNA. As a positive control, indisulam and tasisulam, which kill by recruiting RBM39 to DCAF15 [18], ranked first and second against *DCAF15*. Against *CRBN*, the BET degrader ARV-825 [19] ranked first, while 18 other BET inhibitors and six immunomodulatory drugs ranked between 1,058th and 6,012th.\n\nWithin lineage, one standard deviation of *CRBN* mRNA corresponded to 0.33 log2 units lower viability with ARV-825 (95% CI 0.22 to 0.44; 872 lines), and to 0.31 after adjustment for each line's response to six pan-BET inhibitors. Its warhead, OTX015, did not track *CRBN* (−0.03, P = 0.55). Lines with 3p loss were 1.52-fold more viable after ARV-825 than 3p-intact lines of the same lineage (240 and 456 lines), and 1.35-fold more viable after adjustment for BET inhibitor response (P = 3.5 × 10⁻⁶). Viability after ARV-825 fell with *CRBN* mRNA (negative Spearman correlation) in 17 of the 18 lineages with at least 20 lines (P < 0.05 in five). In a model with both genes, *CRBN* kept its association (−0.31), while *VHL* lost its own (−0.002, P = 0.97). The 3p association also held after further adjustment for the number of other arms gained or lost (1.27-fold, P = 4.7 × 10⁻⁴). Among all 39 autosomal arms, 3p loss had the second strongest association with resistance to ARV-825, after 17p loss, and the strongest when copy number was treated as continuous. Both 3p and 17p loss kept their associations when fitted together.",
+      "limitations": "The test uses one compound at one dose, so it cannot give DC50 or maximal degradation. The 2.5 µM dose may also lie in the hook range, where excess degrader saturates ligase and target separately. A third control failed. The DDB1-dependent cyclin K degrader R-CR8 killed 99.3% of lines and did not rank high against *DDB1*. The screen contains no VHL-based degrader, so the VHL half of the bet rests on dosage data alone.",
+      "data": "PRISM Repurposing 24Q2 extended primary screen; DepMap 24Q4 expression and copy number; CCLE proteomics",
+      "method": "Viability is the log2 fold change at 2.5 µM after 5 days. The ranking used Pearson correlations between lineage-demeaned viability and lineage-demeaned mRNA for every treatment measured in at least 200 lines. Effect sizes are least squares coefficients with lineage fixed effects; the BET inhibitor score is the mean z-scored response to six pan-BET inhibitors in the same screen. The BET inhibitors marked in Fig. 1D are every compound in the screen whose main mechanism is BET bromodomain inhibition, and the immunomodulatory drugs are every cereblon-binding immunomodulatory drug or cereblon modulator in it. The aneuploidy score counts the other 37 autosomal arms with relative copy number below 0.8 or above 1.15, and the arm scan refits the 3p loss model for each arm."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The drug-response evidence rests on one CRBN-based degrader at one dose, and no VHL-based degrader was tested.",
+      "body": "ARV-825 is the only broadly cytotoxic CRBN-based degrader in the PRISM screen, which tested one dose of 2.5 µM over 5 days [7]. That dose may lie in the hook range. A single dose also cannot show whether 3p loss shifts potency or the depth of degradation, and the choice of drug or dose would depend on both. A second positive control, R-CR8, failed because it killed nearly every line. For VHL-based degraders there are no response data at all, only a 10% drop in protein. Because most tumors need *VHL*, they cannot escape by losing it entirely."
+    },
+    {
+      "heading": "*CRBN* mRNA accounts for only about a third of the 3p effect on ARV-825, so other genes may carry the rest.",
+      "body": "Adding *CRBN* mRNA to the model shrank the 3p effect on ARV-825 by only 36.1%. Either mRNA is a poor proxy for active ligase, or other genes on 3p, or changes that accompany its loss, contribute. In a scan of all 39 arms, 17p loss was associated with resistance more strongly than 3p loss when each was called as lost or intact, so arm losses that do not include *CRBN* also affect how cells respond. The link to cereblon dosage is supported, but only for part of the signal."
+    },
+    {
+      "heading": "A 10% to 15% drop in ligase protein may be too small to change how these drugs work in patients.",
+      "body": "Protein fell much less than DNA, as dosage compensation predicts [13], and arm calls relative to ploidy mean that some tumors called as 3p loss still carry two or more copies. Degraders act catalytically, so a modest drop in ligase may not matter unless ligase is already limiting. Acquired resistance in cell lines comes from genomic damage to core parts of the ligase [3], which one-copy loss only brings a step closer. The harm in patients may therefore show up as earlier resistance rather than a weaker first response, or not at all."
+    },
+    {
+      "heading": "No patient or animal data link 3p status to degrader response, and cell-line confounders are only partly removed.",
+      "body": "Every response measure comes from cancer cell lines grown for 5 days. Lines with 3p loss differ from intact lines in many ways, including co-loss of 4p and squamous identity. Adjusting for lineage, BET inhibitor response, and the number of other altered arms lowered the 3p effect from 1.52-fold to 1.27-fold without removing it, and some of what remains could still reflect such differences. Whether patients whose tumors lost 3p respond worse to any degrader is untested."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Run full dose curves across cell lines",
+        "plan": "Treat squamous lung, head and neck, and esophageal cancer lines with and without 3p loss, matched for ploidy, with full dose curves of ARV-825, dBET1, the VHL-based MZ1, and their warhead inhibitors. Measure DC50, maximal degradation, and viability, and quantify CRBN and VHL protein in each line.",
+        "outcomes": "Lines with 3p loss needing 1.5-fold or more degrader for the same effect, with no shift for the warheads, would extend the screen result to full dose curves and to VHL. A shift for CRBN-based degraders only would narrow the claim to cereblon. No shift outside the hook range would suggest the screen signal came from the single dose."
+      },
+      {
+        "title": "Edit 3p dosage in matched cell lines",
+        "plan": "Delete one copy of *CRBN*, *VHL*, or 3p in 3p-intact lung, head and neck, and esophageal cancer lines, and restore a copy in 3p-loss lines. Measure DC50, maximal degradation, and viability for at least three CRBN-based and two VHL-based degraders against different targets, with the matching warhead inhibitors and degraders built on a ligase encoded off 3p, such as DCAF16 or KEAP1, as controls.",
+        "outcomes": "Shifts of 1.5-fold or more in both directions for most degraders, with none for the warheads or off-3p degraders, would show that one copy of 3p changes potency. Shifts for some degraders or one ligase only would point to target- or ligase-specific limits. Shifts below 1.3-fold, or only in the hook range, would mean copy number alone matters little in culture."
+      },
+      {
+        "title": "Test 3p status in patient-derived models",
+        "plan": "Treat patient-derived organoids or xenografts from squamous lung, head and neck, and esophageal cancers, with and without 3p loss, with CRBN-based, VHL-based, and off-3p degraders at clinically relevant exposures, measuring target degradation and tumor growth. Where degrader trials in these cancers collect biopsies, relate 3p status and ligase levels to target degradation in patients.",
+        "outcomes": "Weaker degradation and growth control in 3p-loss models, but not with off-3p degraders, would support choosing the ligase or dose by 3p status. A difference in models that does not appear in patient biopsies would point to compensation in tumors. No difference in either would mean 3p loss is not a practical barrier at clinical exposures."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Which ligase should a degrader for squamous lung cancer use?",
+      "a": "In TCGA, 89.8% of lung squamous carcinomas had lost 3p and 60.9% had lost 4p, the arm that carries *DCAF16*. Among the arms in Fig. 1B, 12q (*MDM2*) and 20q (*RNF114*) are the ones least often lost alongside 3p, and 20q is more often gained (29.7% of all tumors) than lost (2.4%). Whether degraders built on either ligase can match the potency of cereblon-based ones is a separate question."
+    },
+    {
+      "q": "Do DCAF1-based degraders avoid the problem?",
+      "a": "DCAF1-based PROTACs were developed in part to work in cells that had become resistant to CRBN-based degraders [9]. *DCAF1* lies at 3p21.2, on the same arm, and in 3p-loss tumors its mRNA was 24% lower and its protein 12% lower. DCAF1 would get around a point mutation or focal deletion of *CRBN*, but it shares the risk that comes with losing the whole arm."
+    },
+    {
+      "q": "Could 3p status guide the choice of drug or dose?",
+      "a": "Arm-level copy number can be read from routine tumor sequencing. If the bet holds, it could help decide between a CRBN- or VHL-based degrader and one built on another ligase, or set a higher dose where loss is common. In prostate (1.3%) and thyroid (0.4%) cancers, 3p loss is rare, so the question mostly concerns squamous cancers, clear cell kidney cancer, and lung adenocarcinoma."
+    }
+  ],
+  "prior_art": "The closest work is a study of 56 cell lines in which the activity of the CRBN-based degrader dBET1 tracked *CRBN* copy number and expression and the activity of the VHL-based MZ1 tracked *VHL* expression [5]. Its authors also noted low *CRBN* expression in squamous lung tumors and warned that this could limit CRBN-based degraders in some cancers. Later work found that *CRBN* expression, protein, and copy number were the strongest predictors of response to a CRBN-based kinase degrader across 869 cell lines [20], and that raising *CRBN* expression made cancer cells more sensitive to a cereblon-based glue degrader [21]. Acquired resistance to BET degraders has been traced to loss of ligase components [3][15], including copy loss of *CRBN* [3] and point mutations in it [15], and in myeloma *CRBN* expression has been linked to sensitivity to ARV-825 [22] and *CRBN* copy loss to pomalidomide resistance [23]. As far as we found, none of these studies tied the shared position of *CRBN*, *VHL*, and *DCAF1* on 3p to how often carcinomas lose that arm. We add that arm-level view, within-tumor-type estimates of the dosage effect on mRNA and protein, and a test in 872 cell lines with a positive control, a warhead control, and checks against *VHL* and against overall aneuploidy.",
+  "data": [
+    {
+      "name": "TCGA PanCanAtlas",
+      "detail": "Arm-level copy-number calls (Taylor et al. 2018) for 10,460 patients, GISTIC2 gene-level calls, EB++ batch-corrected RNA-seq, MC3 mutations, and ABSOLUTE purity across 33 tumor types.",
+      "links": [
+        {
+          "label": "gdc.cancer.gov/about-data/publications/pancanatlas",
+          "url": "https://gdc.cancer.gov/about-data/publications/pancanatlas"
+        }
+      ]
+    },
+    {
+      "name": "CPTAC pan-cancer data freeze v1.2 (LinkedOmicsKB)",
+      "detail": "WES log2 copy ratios, TMT protein abundance, and RNA-seq for 1,013 tumors in ten cohorts.",
+      "links": [
+        {
+          "label": "kb.linkedomics.org",
+          "url": "https://kb.linkedomics.org/"
+        }
+      ]
+    },
+    {
+      "name": "DepMap 24Q4",
+      "detail": "Gene-level relative copy number, expression, Chronos CRISPR gene effects, damaging mutations, and lineage annotations for 1,929 cell line models.",
+      "links": [
+        {
+          "label": "depmap.org/portal/data_page",
+          "url": "https://depmap.org/portal/data_page/"
+        }
+      ]
+    },
+    {
+      "name": "CCLE proteomics (Nusinow et al. 2020)",
+      "detail": "Normalized TMT protein abundance, averaged over replicate profiles; up to 213 lines with a 3p call were used.",
+      "links": [
+        {
+          "label": "gygi.hms.harvard.edu",
+          "url": "https://gygi.hms.harvard.edu/publications/ccle.html"
+        }
+      ]
+    },
+    {
+      "name": "PRISM Repurposing 24Q2",
+      "detail": "Extended primary screen: log2 fold change in viability after 5 days at 2.5 µM for 6,790 treatments in pooled cancer cell lines.",
+      "links": [
+        {
+          "label": "depmap.org/repurposing",
+          "url": "https://depmap.org/repurposing/"
+        }
+      ]
+    },
+    {
+      "name": "GENCODE v44 and UCSC hg38 cytobands",
+      "detail": "Gene coordinates and band boundaries used to place E3 receptor genes on chromosome arms.",
+      "links": [
+        {
+          "label": "gencodegenes.org",
+          "url": "https://www.gencodegenes.org/human/release_44.html"
+        },
+        {
+          "label": "UCSC cytoBand (hg38)",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/cytoBand.txt.gz"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Békés et al. 2022, Nature Reviews Drug Discovery. “PROTAC targeted protein degraders: the past is prologue.”",
+      "url": "https://doi.org/10.1038/s41573-021-00371-6"
+    },
+    {
+      "n": 2,
+      "text": "Chirnomas et al. 2023, Nature Reviews Clinical Oncology. “Protein degraders enter the clinic — a new approach to cancer therapy.”",
+      "url": "https://doi.org/10.1038/s41571-023-00736-3"
+    },
+    {
+      "n": 3,
+      "text": "Zhang et al. 2019, Molecular Cancer Therapeutics. “Acquired resistance to BET-PROTACs (proteolysis-targeting chimeras) caused by genomic alterations in core components of E3 ligase complexes.”",
+      "url": "https://doi.org/10.1158/1535-7163.MCT-18-1129"
+    },
+    {
+      "n": 4,
+      "text": "Mayor-Ruiz et al. 2019, Molecular Cell. “Plasticity of the cullin-RING ligase repertoire shapes sensitivity to ligand-induced protein degradation.”",
+      "url": "https://doi.org/10.1016/j.molcel.2019.07.013"
+    },
+    {
+      "n": 5,
+      "text": "Luo et al. 2022, iScience. “Profiling of diverse tumor types establishes the broad utility of VHL-based ProTaCs and triages candidate ubiquitin ligases.”",
+      "url": "https://doi.org/10.1016/j.isci.2022.103985"
+    },
+    {
+      "n": 6,
+      "text": "Taylor et al. 2018, Cancer Cell. “Genomic and functional approaches to understanding cancer aneuploidy.”",
+      "url": "https://doi.org/10.1016/j.ccell.2018.03.007"
+    },
+    {
+      "n": 7,
+      "text": "Corsello et al. 2020, Nature Cancer. “Discovering the anticancer potential of non-oncology drugs by systematic viability profiling.”",
+      "url": "https://doi.org/10.1038/s43018-019-0018-6"
+    },
+    {
+      "n": 8,
+      "text": "Zhang et al. 2019, Nature Chemical Biology. “Electrophilic PROTACs that degrade nuclear proteins by engaging DCAF16.”",
+      "url": "https://doi.org/10.1038/s41589-019-0279-5"
+    },
+    {
+      "n": 9,
+      "text": "Schröder et al. 2024, Nature Communications. “DCAF1-based PROTACs with activity against clinically validated targets overcoming intrinsic- and acquired-degrader resistance.”",
+      "url": "https://doi.org/10.1038/s41467-023-44237-4"
+    },
+    {
+      "n": 10,
+      "text": "Ghandi et al. 2019, Nature. “Next-generation characterization of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1038/s41586-019-1186-3"
+    },
+    {
+      "n": 11,
+      "text": "Liao et al. 2023, Cell Systems. “A proteogenomics data-driven knowledge base of human cancer.”",
+      "url": "https://doi.org/10.1016/j.cels.2023.07.007"
+    },
+    {
+      "n": 12,
+      "text": "Nusinow et al. 2020, Cell. “Quantitative proteomics of the Cancer Cell Line Encyclopedia.”",
+      "url": "https://doi.org/10.1016/j.cell.2019.12.023"
+    },
+    {
+      "n": 13,
+      "text": "Schukken and Sheltzer 2022, Genome Research. “Extensive protein dosage compensation in aneuploid human cancers.”",
+      "url": "https://doi.org/10.1101/gr.276378.121"
+    },
+    {
+      "n": 14,
+      "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+      "url": "https://doi.org/10.1186/s13059-021-02540-7"
+    },
+    {
+      "n": 15,
+      "text": "Hanzl et al. 2023, Nature Chemical Biology. “Functional E3 ligase hotspots and resistance mechanisms to small-molecule degraders.”",
+      "url": "https://doi.org/10.1038/s41589-022-01177-2"
+    },
+    {
+      "n": 16,
+      "text": "The Cancer Genome Atlas Research Network 2013, Nature. “Comprehensive molecular characterization of clear cell renal cell carcinoma.”",
+      "url": "https://doi.org/10.1038/nature12222"
+    },
+    {
+      "n": 17,
+      "text": "Słabicki et al. 2020, Nature. “The CDK inhibitor CR8 acts as a molecular glue degrader that depletes cyclin K.”",
+      "url": "https://doi.org/10.1038/s41586-020-2374-x"
+    },
+    {
+      "n": 18,
+      "text": "Han et al. 2017, Science. “Anticancer sulfonamides target splicing by inducing RBM39 degradation via recruitment to DCAF15.”",
+      "url": "https://doi.org/10.1126/science.aal3755"
+    },
+    {
+      "n": 19,
+      "text": "Lu et al. 2015, Chemistry & Biology. “Hijacking the E3 ubiquitin ligase cereblon to efficiently target BRD4.”",
+      "url": "https://doi.org/10.1016/j.chembiol.2015.05.009"
+    },
+    {
+      "n": 20,
+      "text": "Umeta et al. 2026, Molecular Biomedicine. “Chemical genetic screens combine target dependence with efficacy: discovery of a MAP3K1 degrader (HBC-8) with anticancer activities.”",
+      "url": "https://doi.org/10.1186/s43556-026-00632-z"
+    },
+    {
+      "n": 21,
+      "text": "Park et al. 2025, Experimental Hematology & Oncology. “High cereblon expression in neuroendocrine cancer confers vulnerability to GSPT1 molecular glue degrader.”",
+      "url": "https://doi.org/10.1186/s40164-025-00674-z"
+    },
+    {
+      "n": 22,
+      "text": "Lim et al. 2019, Haematologica. “Proteolysis targeting chimeric molecules as therapy for multiple myeloma: efficacy, biomarker and drug combinations.”",
+      "url": "https://doi.org/10.3324/haematol.2018.201483"
+    },
+    {
+      "n": 23,
+      "text": "Gooding et al. 2021, Blood. “Multiple cereblon genetic changes are associated with acquired resistance to lenalidomide or pomalidomide in multiple myeloma.”",
+      "url": "https://doi.org/10.1182/blood.2020007081"
+    }
+  ],
+  "sketch": "sketches/degraders-on-3p.svg"
+}

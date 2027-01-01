@@ -1,0 +1,160 @@
+{
+  "slug": "ompenaclid-record",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Trial methods",
+  "topics": [
+    "Trial registries",
+    "Colorectal cancer",
+    "Survival analysis"
+  ],
+  "title": "A failed ompenaclid trial may label two-sided P values one-sided; its survival gap rests on 4 versus 11 deaths",
+  "short": "Ompenaclid trial record",
+  "card": "The posted results of a failed colorectal cancer trial of ompenaclid may label two-sided P values one-sided. Its apparent 12-month survival advantage rests on 4 versus 11 deaths.",
+  "significance": "Two P values in the public results of a failed colorectal cancer trial appear to be described with the wrong sidedness, and its apparent survival advantage rests on very few deaths. The record says a one-sided test of response gave P 1.000, the weakest result a test can return. For these counts a one-sided test gives 0.500. The failed primary endpoint stands either way, but the survival figures (88.5% against 61.3% alive at one year) could be read as a survival benefit worth pursuing. Reconstructed from the record itself, they come from 4 deaths against 11, with only 9 placebo patients still under follow-up at the last of them. The record does not establish a survival benefit, and registries could flag such label mismatches with a simple check.",
+  "summary": "We propose that the posted results of the randomized trial NCT05983367 label two P values as one-sided when both match two-sided tests. We also propose that its 12-month survival difference rests on 4 deaths against 11, too few to establish a survival benefit. Ompenaclid (RGX-202) blocks the creatine transporter SLC6A8, through which colorectal cancer cells import creatine and phosphocreatine for energy as they colonize the liver [1][2]. The trial randomized 76 patients with RAS-mutant metastatic colorectal cancer to ompenaclid or placebo, each with FOLFIRI and bevacizumab. Its primary endpoint was objective response, planned on rates of 35% against 10%, and it was terminated because results did not meet that endpoint [3][4]. Eight of 38 patients responded in each arm. The record gives the primary P as 1.000 and describes it as a \"Mantel-Haenszel one-sided test incorporating stratification factor\" [3].\n\nWithin the two randomization strata, responses were 2 of 27 against 4 of 27 in patients previously given bevacizumab and 6 of 11 against 4 of 11 in those not. Observed minus expected responses were therefore −1 and +1, and the stratified statistic is exactly 0. A one-sided test then gives 0.500, the exact one-sided test 0.618, and the protocol's one-sided Mantel–Haenszel test of the difference in proportions, computed with the Sato variance named in the protocol for its interval, 0.500. Only the two-sided test gives 1.000 (Fig. 1A, B). The progression-free survival (PFS) P of 0.5104, labeled a one-sided log-rank test, likewise matches the two-sided 0.513 implied by the posted hazard ratio of 0.81, compared with a one-sided 0.256 (Fig. 1C). Common statistical software reports these tests as chi-square statistics, whose P values are two-sided. One plausible, innocent cause is default output posted beside a comment copied from the protocol. Another is a later analysis plan that changed the sidedness while the comment kept the protocol's wording. The record, last updated on November 24, 2026, was unchanged on December 25, 2026.\n\nThe survival figures matter more for how the trial may be read. The record posts survival at 9 and 12 months with 90% intervals to four decimals but no test (Fig. 1D). A search of every possible Kaplan–Meier history found exactly one per arm that reproduces each estimate and both limits: 4 deaths on ompenaclid, all before 9 months, and on placebo 10 deaths by 9 months and an eleventh with 9 patients still at risk (Fig. 1E). The record's safety tables list 4 and 11 deaths from any cause, matching the reconstruction (Fig. 1F). Taken at face value, the two 12-month estimates differ with a nominal P of 0.020. As counts of deaths, 4 of 38 against 11 of 38, the difference has a P of 0.082. The last placebo step, from 69.0% to 61.3%, is one death among nine patients after 19 had been censored alive. If the reconstruction holds, the record does not establish a survival benefit. A corrected record or a publication with event times would be the most direct check on both the sidedness and the survival questions.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: response rates by stratum and arm; posted and recomputed P values for response and progression-free survival, where the posted values match the two-sided tests; posted overall-survival landmarks with intervals; the number at risk at each reconstructed death in each arm; and reconstructed deaths beside the deaths listed in the safety tables.",
+      "caption": "The posted tests of NCT05983367 match two-sided calculations, and its survival landmarks rest on 4 and 11 deaths. (A) Objective response by randomization stratum and overall (responders/randomized). Observed minus expected responses on ompenaclid are −1 with prior bevacizumab and +1 without. (B) The posted primary P (magenta), described as one-sided, against the two-sided stratified Cochran–Mantel–Haenszel test (blue) and one-sided versions (green): uncorrected, continuity-corrected, exact conditional, and the Mantel–Haenszel risk difference with the Sato variance. The dotted line marks 0.05. (C) The posted PFS log-rank P, described as one-sided, against the two- and one-sided P implied by the posted hazard ratio of 0.81 (90% interval 0.477 to 1.375). (D) Posted overall survival at 9 and 12 months with 90% intervals (violet, ompenaclid; gray, placebo). (E) Number at risk at each death in the only Kaplan–Meier history per arm that reproduces the posted estimates and interval limits (violet squares, ompenaclid; gray circles, placebo); filled marks are deaths before 9 months, the open mark the death between 9 and 12 months. (F) Deaths in the reconstruction by 12 months and all-cause deaths in the record's adverse-event tables.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The posted primary P of 1.000 matches a two-sided test; every one-sided version gives 0.500 to 0.618.",
+      "body": "Response counts in the two strata (2/27 against 4/27 with prior bevacizumab, 6/11 against 4/11 without) give 8 observed and 8.0 expected responses on ompenaclid, with observed minus expected of −1 and +1, so the Cochran–Mantel–Haenszel statistic is exactly 0. Its one-sided P is 0.500 and its two-sided P 1.000. A continuity correction gives 0.618, and the exact conditional test 0.618 (mid-P 0.500). The protocol's own method is a one-sided Mantel–Haenszel test of the difference in proportions (p. 63) [4]. Computed with the Sato variance that the protocol specifies for the interval of that difference, it gives a difference of 0 and a P of 0.500. No one-sided convention we tried returns 1.000. The posted value is labeled \"Mantel-Haenszel one-sided test\" [3]. The overall difference in response was 0, with a 95% interval of ±18.3 points.",
+      "limitations": "The sidedness does not change the conclusion. The trial failed its primary endpoint under any of these tests. We cannot see the sponsor's statistical output, so the cause of the mismatch is unknown.",
+      "data": "ClinicalTrials.gov API v2 record of NCT05983367 (last update posted November 24, 2026; fetched December 25, 2026); Protocol RGX-202-002 version 2.0",
+      "method": "Stratified Cochran–Mantel–Haenszel statistic without and with continuity correction; exact conditional distribution as the convolution of the two stratum hypergeometric distributions; Mantel–Haenszel risk difference with the Sato variance; Newcombe hybrid score interval for the overall difference."
+    },
+    {
+      "heading": "The posted PFS P of 0.5104 also matches a two-sided test.",
+      "body": "The record reports a stratified hazard ratio for PFS of 0.81 (90% interval 0.477 to 1.375) favoring ompenaclid and a log-rank P of 0.5104, described as \"a one-sided log-rank test\" [3]. Inverting the interval on the log scale gives a two-sided P of 0.513, close to the posted value, and a one-sided P of 0.256. A one-sided log-rank test in the direction of the hazard ratio would be expected near 0.256. Both posted tests therefore show the same pattern: a value that fits a two-sided calculation beside a label that says one-sided. The protocol planned all tests at a one-sided 5% level (p. 62) [4].",
+      "limitations": "The interval inversion uses the Cox model, not the log-rank test, so it approximates the log-rank P. The two-sided values differ by 0.002. Neither PFS value approaches significance.",
+      "data": "ClinicalTrials.gov API v2 record of NCT05983367, PFS analysis",
+      "method": "Standard error of the log hazard ratio from the 90% limits, z = log(HR)/SE, one-sided P = Φ(z) and two-sided P = 2Φ(−|z|)."
+    },
+    {
+      "heading": "Exactly one Kaplan–Meier history per arm reproduces the posted survival landmarks and their intervals.",
+      "body": "The record gives overall survival at 9 and 12 months of 88.5% and 88.5% on ompenaclid and 69.0% and 61.3% on placebo, with 90% intervals printed to four decimals. The intervals are symmetric about the estimates, as plain Greenwood intervals are. We searched every sequence of numbers at risk at successive deaths in 38 patients. One history per arm matched both estimates and all four limits: on ompenaclid, deaths with 37, 36, 35, and 27 at risk, all before 9 months; on placebo, 10 deaths by 9 months, the last with 19 at risk, and an eleventh with 9 at risk (Fig. 1E). The search found the same single histories with a tolerance ten times wider and none with z rounded to 1.645, so the posted limits used the exact normal quantile. On placebo, 19 patients had been censored alive before the eleventh death.",
+      "limitations": "The reconstruction assumes an unstratified Kaplan–Meier estimator with untransformed Greenwood intervals, which the symmetric limits support. It recovers the order of events but not their times, causes of death, or censoring dates.",
+      "data": "ClinicalTrials.gov API v2 record of NCT05983367, overall-survival outcome",
+      "method": "Depth-first search over strictly decreasing risk-set sizes, keeping histories whose estimate and plain Greenwood 90% limits match the posted values to half a unit in the last printed digit; 12-month histories had to extend a matching 9-month history. Tied deaths need no separate search because they give the same estimate and variance as consecutive single deaths."
+    },
+    {
+      "heading": "The record's own mortality counts also give 4 versus 11 deaths, a difference with a P of 0.082.",
+      "body": "The adverse-event module of the record lists all-cause deaths in 4 of 38 patients on ompenaclid and 11 of 38 on placebo, the totals of the reconstruction (Fig. 1F). As counts, the difference has a two-sided Fisher P of 0.082. Most of the 12-month gap already exists at 9 months, with 4 against 10 deaths. Only the step from 69.0% to 61.3% depends on the eleventh death. Treating the two 12-month estimates, taken as the midpoints of their posted intervals, as independent normal estimates gives z of 2.32 and a nominal P of 0.020. That figure would overstate the evidence because the placebo estimate rests on few patients still at risk [5].",
+      "limitations": "The trial was not powered for survival, and 4 against 11 deaths is compatible with a modest benefit as well as with chance. The protocol planned a stratified log-rank test for survival (p. 63), but the record posts none [4]. The safety tables count deaths from the first dose to 30 days after the last dose, not over the whole survival follow-up, so their agreement with the reconstruction supports the totals without proving them.",
+      "data": "ClinicalTrials.gov API v2 record of NCT05983367, adverse-event module",
+      "method": "Fisher exact test on deaths ignoring censoring; naive z statistic from the 12-month estimates taken as the midpoints of the posted 90% intervals (the values the reconstruction reproduces), with standard errors derived from the same limits."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "The mislabeled P values change no conclusion, since the trial failed its primary endpoint under any version of the test.",
+      "body": "One-sided or two-sided, 8 of 38 patients responded in each arm, and the PFS P is far from significance either way (0.256 one-sided). If a later analysis plan switched to two-sided tests, only the comment beside each value would be wrong. The sidedness finding corrects the record's wording and is useful for registry checks, but it is irrelevant to whether ompenaclid works."
+    },
+    {
+      "heading": "Four against eleven deaths is compatible with a real survival benefit, and most of the gap was present by 9 months.",
+      "body": "The Fisher P of 0.082 compares counts and ignores when deaths happened. The stratified log-rank test that the protocol planned is not posted and could be smaller or larger. By 9 months there were already 4 deaths against 10, so only the last placebo step rests on the thin tail. The record does not establish a benefit, but a modest one remains plausible, and the trial was not powered to detect it."
+    },
+    {
+      "heading": "The reconstruction rests on assumptions about the estimator and recovers the order of deaths but not their timing or causes.",
+      "body": "The reconstruction assumes an unstratified Kaplan–Meier estimator with plain Greenwood intervals, which the symmetric limits support, and it cannot recover event times, causes of death, or censoring dates. Nineteen placebo patients were censored alive before the eleventh death, perhaps when the trial stopped. If censoring differed between arms for other reasons, the landmark estimates could be biased in either direction. The match with the safety tables supports the totals of 4 and 11 deaths, not these details."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Ask the sponsor and recheck the record",
+        "plan": "Send the reconstruction to the sponsor and ClinicalTrials.gov and ask which software output produced the posted P values and whether a later analysis plan changed their sidedness. Recheck the record's other posted P values and intervals against stratified and two-sided calculations from the posted counts.",
+        "outcomes": "A statement or relabeling that the values are two-sided would confirm the mismatch, and further mismatches in the record would point to a systematic posting step. A sponsor output with a one-sided method that yields 1.000 and 0.5104 for these data would overturn this interpretation."
+      },
+      {
+        "title": "Recompute from event-level data",
+        "plan": "Recompute the stratified response and PFS tests from the trial's analysis data set in standard software, stating the sidedness of each P value, and run the stratified log-rank test for overall survival with the numbers at risk at 9 and 12 months, for a corrected record or a full publication.",
+        "outcomes": "Event-level data showing 4 and 11 deaths, with the last placebo death among about nine patients at risk, would confirm the reconstruction. A stratified log-rank P near the 0.082 of the death counts would leave survival unresolved, and different deaths or risk sets would change how thin the survival gap looks."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Could patients not previously given bevacizumab be the responders?",
+      "a": "An earlier single-arm study reported responses in 8 of 14 bevacizumab-naive patients with RAS-mutant cancer [6]. In the randomized trial, that stratum gave 6 of 11 responses on ompenaclid against 4 of 11 on placebo, offset by 2 of 27 against 4 of 27 in the other stratum. Zelen's exact test for a difference in odds ratios between the strata gave P 0.537. With 22 patients in the stratum, the randomized data neither support nor exclude a difference."
+    },
+    {
+      "q": "Would a check at deposit catch mismatches like these?",
+      "a": "Some would. A stratified statistic of exactly 0 forces a one-sided P of 0.500, and a posted hazard ratio with its interval implies its P value. A registry could therefore compare the stated sidedness with the value implied. Systematic comparisons of registry results with publications already find frequent discrepancies [7], and reconstruction from published summaries is routine for survival curves [8]."
+    }
+  ],
+  "prior_art": "We know of no publication, abstract, or registry note that discusses these posted results. Earlier reviews mention the trial only by its design. Discrepancies between ClinicalTrials.gov results and journal articles have been catalogued systematically [7], survival data are routinely reconstructed from published Kaplan–Meier curves [8], and caution in reading the tail of a curve with few patients at risk is long established [5]. We add a check of this record, covering the sidedness mismatch in both posted tests and an event-level reconstruction of its survival landmarks matched by the record's own mortality counts.",
+  "data": [
+    {
+      "name": "ClinicalTrials.gov record NCT05983367",
+      "detail": "API v2 record with posted results (last update posted November 24, 2026; fetched December 25, 2026, data timestamp of December 22, 2026): response by stratum, PFS analysis, overall-survival landmarks, and adverse-event deaths.",
+      "links": [
+        {
+          "label": "clinicaltrials.gov/study/NCT05983367",
+          "url": "https://clinicaltrials.gov/study/NCT05983367"
+        }
+      ]
+    },
+    {
+      "name": "Protocol RGX-202-002, version 2.0",
+      "detail": "Protocol with its statistical sections (November 20, 2023), posted with the record: planned tests, sidedness, and sample size.",
+      "links": [
+        {
+          "label": "Protocol PDF",
+          "url": "https://cdn.clinicaltrials.gov/large-docs/67/NCT05983367/Prot_SAP_000.pdf"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Kurth et al. 2021, Science Advances. “Therapeutic targeting of SLC6A8 creatine transporter suppresses colon cancer progression and modulates human creatine levels.”",
+      "url": "https://doi.org/10.1126/sciadv.abi7511"
+    },
+    {
+      "n": 2,
+      "text": "Loo et al. 2015, Cell. “Extracellular metabolic energetics can promote cancer progression.”",
+      "url": "https://doi.org/10.1016/j.cell.2014.12.018"
+    },
+    {
+      "n": 3,
+      "text": "ClinicalTrials.gov NCT05983367. “A randomized phase 2 study of ompenaclid versus placebo in combination with FOLFIRI plus bevacizumab in patients with previously treated RAS mutant advanced or metastatic colorectal cancer” (posted results). Registry record accessed 25 December 2026.",
+      "url": "https://clinicaltrials.gov/study/NCT05983367"
+    },
+    {
+      "n": 4,
+      "text": "Clinical study protocol RGX-202-002, version 2.0, 20 November 2023, posted on ClinicalTrials.gov: sections 9.1.1 (p. 62), 9.3.2.2 and 9.3.3.2 (p. 63), and 9.5 (pp. 66–67).",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/67/NCT05983367/Prot_SAP_000.pdf"
+    },
+    {
+      "n": 5,
+      "text": "Pocock, Clayton, and Altman 2002, The Lancet. “Survival plots of time-to-event outcomes in clinical trials: good practice and pitfalls.”",
+      "url": "https://doi.org/10.1016/S0140-6736(02)08594-X"
+    },
+    {
+      "n": 6,
+      "text": "Hendifar et al. 2024, Annals of Oncology (ESMO Congress abstract and poster 575P). “Phase Ib/II study of ompenaclid (RGX-202-01), a first-in-class oral inhibitor of the creatine transporter SLC6A8, in combination with FOLFIRI and bevacizumab in RAS mutated second-line advanced/metastatic colorectal cancer: updated results.”",
+      "url": "https://doi.org/10.1016/j.annonc.2024.08.644"
+    },
+    {
+      "n": 7,
+      "text": "Hartung et al. 2014, Annals of Internal Medicine. “Reporting discrepancies between the ClinicalTrials.gov results database and peer-reviewed publications.”",
+      "url": "https://doi.org/10.7326/M13-0480"
+    },
+    {
+      "n": 8,
+      "text": "Guyot et al. 2012, BMC Medical Research Methodology. “Enhanced secondary analysis of survival data: reconstructing the data from published Kaplan-Meier survival curves.”",
+      "url": "https://doi.org/10.1186/1471-2288-12-9"
+    }
+  ],
+  "sketch": "sketches/ompenaclid-record.svg"
+}

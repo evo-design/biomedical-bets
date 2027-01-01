@@ -1,0 +1,30 @@
+number	field	source	note
+12	summary	[1]	Ivancevic et al. 2024: "significant and recurrent transcription of LTR10 elements in tumor-specific epithelial cells for 12 of 36 patients (Fig. 2, H to J ...)"
+36	summary	[1]	Ivancevic et al. 2024: "independent cohort of 36 patients" (scRNA-seq, Pelka et al. data)
+87	evidence[4].body	[1]	Ivancevic et al. 2024: LTR10.ATG12 is "formed by two LTR10F elements on chromosome 5, located 87 kb from predicted target genes ATG12 and AP3S1"; our nearest copies lie 87,451 and 88,746 bp from the ATG12 TSS
+127	data[5]	[7]	Roadmap Epigenomics 15-state chromHMM is provided for 127 epigenomes (111 Roadmap plus 16 ENCODE)
+15	data[5]	[7]	Roadmap 15-state chromHMM core-marks model
+95	summary	parameter	95% confidence intervals
+95	evidence[3].body	parameter	95th percentile of matched shuffled intervals defines an H3K27ac-marked copy
+95	figures[0].caption	parameter	95% confidence intervals
+95	figures[1].caption	parameter	95% CIs and the 95th percentile of shuffled intervals
+0.32	figures[0].caption	parameter	dashed line in panel C at a log2 contrast of -0.32 (a 1.25-fold colonocyte excess)
+1.25	figures[0].caption	parameter	dashed line in panel C: a 1.25-fold colonocyte excess (log2 -0.32)
+100	evidence[0].body	parameter	100 GC- and length-matched shuffled sets
+100	evidence[1].method	parameter	subfamilies with at least 100 copies
+100	figures[0].caption	parameter	subfamilies with at least 100 copies
+100	figures[1].caption	parameter	nearest protein-coding gene within 100 kb
+20	evidence[0].body	parameter	the 20 copies with most insertions removed
+20	evidence[4].method	parameter	open copy: at least 20 insertions
+20	figures[0].caption	parameter	open copy: at least 20 insertions
+5	evidence[0].body	parameter	local flanks 5-25 kb from each copy
+25	evidence[0].body	parameter	local flanks 5-25 kb from each copy
+10,000	evidence[0].method	parameter	bootstrap replicates
+5	evidence[0].method	parameter	5 x 5 quality bins
+0.01	figures[0].caption	parameter	pseudocount on the log10 scale of panel E
+1	figures[1].caption	parameter	H3K27ac window: copy +/- 1 kb
+1	evidence[3].method	parameter	H3K27ac window: copy +/- 1 kb
+10	figures[1].caption	parameter	expressed: at least 10 counts per million
+0.5	evidence[3].method	parameter	pseudocount (insertions) in the copy bias
+1	evidence[4].body	parameter	1-Mb bins for the copy-number check
+1.25	terms.levels[0].outcomes	parameter	tumor excess over colonocytes, as a fold (log2 0.32), that would count against the claim in the sorted-cell experiment

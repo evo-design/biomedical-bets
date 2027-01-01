@@ -1,0 +1,223 @@
+{
+  "slug": "mtap-purity",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Oncology",
+  "modality": "Biomarkers",
+  "topics": [
+    "Biomarkers",
+    "Tumor purity",
+    "Synthetic lethality"
+  ],
+  "title": "RNA tests may miss *MTAP* loss in low-purity tumors such as pancreatic cancer, as benign cells supply the RNA",
+  "short": "MTAP RNA and tumor purity",
+  "card": "In tumors that have lost *MTAP*, a marker for PRMT5 and MAT2A drugs, leftover *MTAP* RNA seems to come from benign cells, so a simulated RNA test missed half of pancreatic deletions.",
+  "significance": "Measuring *MTAP* RNA, proposed to select patients for a new class of cancer drugs, may miss many tumors that have lost the gene when the sample holds much normal tissue. The drugs, which act on PRMT5 or MAT2A, target cancers lacking both copies of *MTAP*. Across 21 cancer types in public data, *MTAP* RNA left after such a deletion rose with the share of benign cells and fell to almost nothing in pure tumor. An RNA test simulated on these data lost sensitivity as purity fell, missing about half the deletions in pancreatic cancer. If this holds in clinical samples, RNA could rule patients in but not out at low purity, leaving the call to a protein stain or DNA test. Protein and drug response were not tested.",
+  "summary": "We propose that the *MTAP* RNA left in tumors whose cancer cells have lost both copies of the gene comes from the benign cells mixed into the sample, in most cancer types and not only in glioblastoma. An RNA-based test for *MTAP* loss may then miss deletions in samples that hold much benign tissue (Fig. 1A). *MTAP* lies next to *CDKN2A* on chromosome 9p21 and is often deleted with it. Its loss lets methylthioadenosine (MTA) build up and makes cancer cells depend on the methyltransferase PRMT5 and on MAT2A, the enzyme that makes PRMT5's methyl donor [1][2][3]. This dependence is the basis for MTA-cooperative PRMT5 inhibitors and MAT2A inhibitors now in trials [4][5][6]. Those trials have selected patients by DNA sequencing or by immunohistochemistry (IHC), a protein stain [5][6]. A genomic study of more than 400,000 clinical tumor biopsies, 6,740 of them also profiled by RNA, found that *MTAP* RNA falls with the number of deleted exons and proposed RNA as a possible screening tool for these trials; one sentence of its results adds, without testing it, that residual RNA in deleted tumors may reflect tumor purity and stromal contamination [7]. In glioblastoma, an earlier study showed that the residual MTAP is in stromal, mostly myeloid cells and that *MTAP* RNA tracks a myeloid marker only in deleted tumors [8]. No one had measured whether this holds in other cancers or what it costs an RNA test.\n\nIn 4,200 primary tumors of 21 cancer types from The Cancer Genome Atlas (TCGA) [9], *MTAP* RNA in tumors with a deep (two-copy) deletion fell by 0.321 log2 units more per 10 points of purity than in copy-neutral tumors, in which it was flat (Fig. 1B). The difference held without glioblastoma (−0.324), was negative in 19 of the 21 types (Fig. 1C), and held when a DNA-methylation estimate of leukocyte content [10] stood in for benign content. Of 15,943 expressed genes, none had a steeper deletion-specific purity slope (Fig. 1D). In 515 tumors in which the cancer cells had lost all eight *MTAP* exons (clonal deletions), the residual RNA was a median 11% of the copy-neutral level, rose in a straight line with the non-tumor fraction, and extrapolated to 3.4% at full purity (1.0% without glioblastoma), as expected if benign cells supply nearly all of it (Fig. 1E). In deleted tumors, *MTAP* RNA tracked markers of myeloid cells, leukocytes, fibroblasts, and endothelium, but it tracked them only weakly in copy-neutral tumors (Fig. 1F).\n\nThis residual RNA has a cost for any call made from RNA. We simulated an RNA test on the TCGA data, with a threshold set in each cancer type to flag 5% of undeleted tumors. *MTAP* RNA then detected 100% of clonal deletions in samples above 80% purity but 79.2% at 40% purity or less, with specificity unchanged (Fig. 2A, B). In pancreatic adenocarcinoma, where *MTAP* loss is common [7] and the TCGA samples have a median purity of 0.40, the test found 14 of 30 deletions (Fig. 2C, D), an exploratory result. Interpreting RNA together with a purity estimate raised detection at low purity to 92 of 101 deletions, compared with 84 for the same cross-validated rule without purity. Specificity at low purity fell from 95.7% to 90.4%.\n\nClinical biopsies are often less pure than TCGA samples. In the large clinical series, 17.4% of *MTAP* losses were found in specimens below 20% purity [7], compared with 7 of 515 deletions here (with purity estimated differently), so the loss of sensitivity could be larger in practice. If the bet is right, *MTAP* RNA should rule patients in but not out when purity is low. In those samples, an IHC stain scored on tumor cells, which is more sensitive than sequencing at low tumor content [11], or a DNA test should decide. All of this rests on bulk RNA, and the test was simulated on research data. No clinical assay was run. Protein levels and drug response were not tested, so whether benign-cell MTAP changes how the drugs work is unknown. A comparison of RNA, IHC, and DNA calls on the same low-purity pancreatic and lung biopsies would address the diagnostic question most directly.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Six-panel figure: a schematic of deleted cancer cells mixed with benign cells at high and low purity; a forest plot in which MTAP RNA falls with purity and rises with leukocyte fraction only in deleted tumors, while RPLP0 shows no effect; per-cancer-type estimates, mostly negative; a histogram of the same estimate for 15,378 genes outside chromosome 9p, none as extreme as MTAP; a scatter of residual MTAP RNA rising with the non-tumor fraction; and correlations of MTAP with benign-cell markers, positive in deleted tumors and weak or negative in copy-neutral ones.",
+      "caption": "In tumors that have lost both copies of *MTAP*, the leftover *MTAP* RNA tracks benign-cell content. (A) The idea: deleted cancer cells (open) make no *MTAP* RNA, so a bulk sample's *MTAP* RNA comes from benign cells (filled) and rises as purity falls. (B) Difference between deep-deleted and copy-neutral tumors in the slope of log2 RNA per 10 points of ABSOLUTE purity (top) or of DNA-methylation leukocyte fraction (bottom), with HC3 95% intervals; 4,200 TCGA primary tumors of 21 types (687 deleted) for purity and 4,049 for leukocyte fraction. Rows repeat the *MTAP* fit without glioblastoma (GBM), with confident ABSOLUTE solutions only (called), and at purity of 0.5 or more, and show the co-deleted *CDKN2A* and the housekeeping gene *RPLP0*. (C) The *MTAP* purity estimate within each cancer type with its number of deleted tumors; magenta, at least 20 deletions; intervals are cut at the axis limits; the vertical line is the pooled −0.321. (D) The same estimate for 15,378 expressed genes outside chromosome 9p (log scale), with *MTAP*, *CDKN2A*, and *RPLP0* marked. (E) Residual *MTAP* RNA in 515 tumors with clonal loss of all eight *MTAP* exons, as a fraction of the median of copy-neutral tumors of the same type, against the non-tumor fraction; line, least-squares fit (intercept 0.034); squares and bars, median and interquartile range in purity bins. (F) Within-type correlation of *MTAP* RNA with nine benign-cell markers in deleted (630) and copy-neutral (3,480) tumors outside glioblastoma, and with *AIF1* in glioblastoma (57 deleted, 33 neutral); 95% intervals.",
+      "after": 2
+    },
+    {
+      "src": "fig2.png",
+      "alt": "Four-panel figure: MTAP RNA relative to a 95%-specificity threshold against purity, with missed deletions clustered at low purity; bars of detection by purity bin, lowest at purity of 0.4 or less; detection by cancer type against median purity, with pancreatic cancer far below the others; and pancreatic tumors, in which most deleted tumors with low purity lie above the threshold.",
+      "caption": "A simulated RNA test for *MTAP* deletion on TCGA data loses sensitivity as purity falls, most of all in pancreatic cancer. (A) *MTAP* RNA minus a per-type threshold at the 5th percentile of tumors without a clonal deletion (95% specificity), for 498 clonal deletions (magenta; open, missed) and 4,754 tumors without one (gray) in 15 cancer types with at least 5 deletions; points above the line are called intact, and values beyond the axis range are drawn at its edge. (B) Share of clonal deletions detected by purity bin (number of deletions at the base), using the per-type RNA threshold, a cross-validated rule on RNA alone, or the same rule also using purity, each with the overall specificity fixed at 95%; Wilson 95% intervals. At purity of 40% or less, specificity was 95.0%, 95.7%, and 90.4%, respectively. (C) Detection in each cancer type against the median purity of its deleted tumors; point area scales with the number of deletions; Wilson 95% intervals. (D) Pancreatic adenocarcinoma (exploratory): *MTAP* RNA against purity for 30 clonal deletions and 122 tumors without one; line, the type's threshold.",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Across 21 cancer types, *MTAP* RNA falls with purity only in deep-deleted tumors, and no other expressed gene shows a steeper deletion-specific slope.",
+      "body": "We used TCGA PanCanAtlas primary tumors, one per patient [9], with ABSOLUTE purity [12] and GISTIC2 gene-level calls [13]. Among 4,200 tumors of 21 types (687 deep deletions, 3,513 copy-neutral), *MTAP* RNA was flat with purity in copy-neutral tumors (+0.004 log2 per 10 points) and fell by 0.321 more per 10 points in deleted ones (95% interval −0.376 to −0.265; P = 5.2 × 10⁻³⁰). The estimate was −0.324 (−0.382 to −0.266) without glioblastoma, −0.329 when ABSOLUTE had a confident solution, and −0.400 (−0.511 to −0.289) at purity of 0.5 or more. The co-deleted *CDKN2A* gave −0.204 (−0.283 to −0.126) and the housekeeping gene *RPLP0* +0.024 (−0.008 to +0.057). The estimate was negative in 19 of 21 types and in all 12 types with at least 20 deletions, 11 of them with an interval below 0 (Fig. 1C). As a negative-control distribution, we fitted the same model to every gene with a median log2 RNA of at least 1: of 15,943 genes, *MTAP* had the most negative estimate, and none of the 15,378 genes outside chromosome 9p was as negative (their 1st to 99th percentiles were −0.154 and +0.147; Fig. 1D).",
+      "limitations": "ABSOLUTE purity is inferred from copy number, which also drives the deletion call, so the next two items use measures that do not depend on it. The two types with positive estimates, colon cancer and thymoma, have 5 and 3 deletions.",
+      "data": "TCGA PanCanAtlas: EB++ RNA-seq, GISTIC2 thresholded gene calls, ABSOLUTE purity, TCGA Clinical Data Resource",
+      "method": "Ordinary least squares of log2(EB++ + 1) RNA on cancer-type-by-class intercepts plus class-specific purity slopes (per 10 purity points), HC3 errors; the reported estimate is the deleted minus the copy-neutral slope. Primary tumors (barcode type 01), first sample per patient, GISTIC2 call −2 or 0, types with at least 3 tumors in each class; *CDKN2A* and *RPLP0* were fitted in the same *MTAP*-defined groups. The gene scan used the same design for all genes at once; genes on 9p were set aside using HGNC locations."
+    },
+    {
+      "heading": "In tumors with clonal loss of all eight *MTAP* exons, residual RNA rises in a straight line with the non-tumor fraction and extrapolates to almost nothing at full purity.",
+      "body": "We called a clonal homozygous deletion when ABSOLUTE total copy number was 0 at the centers of all eight *MTAP* coding exons [12], which excludes partial and subclonal losses. In 515 such tumors of 23 types, *MTAP* RNA was a median 11% (interquartile range 6% to 20%) of the median of copy-neutral tumors of the same type, rising from 6% above 80% purity to 19% at 40% or less. A straight-line fit on the non-tumor fraction gave an intercept, the expected residual in a pure tumor, of 3.4% (1.5% to 5.4%) and a slope of 0.28 (0.22 to 0.34); without glioblastoma, 1.0% (−1.3% to 3.2%) and 0.32 (0.26 to 0.38) in 458 tumors (Fig. 1E). All 12 types with at least 15 such deletions had a positive slope with an interval above 0, ranging from 0.16 to 0.78. Pancreatic adenocarcinoma had among the steepest (0.56) and the highest median residual, 38%.",
+      "limitations": "A slope below 1 means that benign cells contribute less *MTAP* RNA per unit of non-tumor fraction than the copy-neutral tumors carry, which may reflect lower RNA content of benign cells. The fit does not identify the cells. ABSOLUTE calls at low purity are less certain.",
+      "data": "TCGA PanCanAtlas ABSOLUTE segment tables (hg19); UCSC RefSeq Curated gene models (*MTAP* NM_002451.4)",
+      "method": "Residual fraction = (2^RNA − 1) divided by the median linear RNA of tumors of the same type with GISTIC2 call 0 and no zero-copy *MTAP* exon; ordinary least squares on 1 − purity with HC3 intervals; ABSOLUTE call status 'called' only."
+    },
+    {
+      "heading": "Two measures of benign content that do not come from copy number give the same answer, and the glioblastoma result is recovered.",
+      "body": "With the DNA-methylation leukocyte fraction of the PanCanAtlas immune study [10] in place of purity, *MTAP* RNA rose with leukocyte content in deleted tumors relative to copy-neutral ones by 0.328 log2 per 10 points (0.249 to 0.408; 4,049 tumors, 19 types), 0.330 without glioblastoma, while *RPLP0* showed −0.013 (−0.057 to 0.031). Within cancer types and outside glioblastoma, *MTAP* RNA correlated with each of nine marker genes for myeloid cells, leukocytes, fibroblasts, and endothelium in 630 deleted tumors (r from 0.29 to 0.43), but only weakly, and in both directions, in 3,480 copy-neutral tumors (r from −0.16 to 0.09; Fig. 1F). As a positive control, in glioblastoma the correlation with the myeloid marker *AIF1* was 0.57 in 57 deleted tumors and −0.35 in 33 intact ones, the pattern reported in that cancer [8]. At a given purity, a higher leukocyte fraction lowered the residual (−0.29 per unit, −0.46 to −0.12; 504 tumors), so leukocytes appear to carry less *MTAP* RNA than the other benign cells.",
+      "limitations": "Marker genes and *MTAP* share the same RNA measurement, and markers of different compartments are correlated, so these data cannot say which benign cells contribute most outside glioblastoma.",
+      "data": "TCGA PanCanAtlas leukocyte fraction from DNA methylation (Thorsson et al. 2018); EB++ RNA-seq",
+      "method": "Leukocyte fraction: the same interaction model with leukocyte fraction (per 10 points) as the slope variable. Markers: Pearson correlation of type-centered log2 RNA, separately in deleted and copy-neutral tumors; Fisher-z intervals with degrees of freedom reduced by the number of types."
+    },
+    {
+      "heading": "In a simulated screen of TCGA tumors, a fixed RNA threshold misses one in five clonal deletions at purity of 40% or less, and about half in pancreatic cancer.",
+      "body": "We simulated an RNA screen in 15 cancer types with at least 5 clonal deletions (498 deletions, 4,754 tumors without one). A threshold at each type's 5th percentile of tumors without a deletion detected 94 of 94 deletions above 80% purity, 146 of 147 at 60% to 80%, 153 of 156 at 40% to 60%, and 80 of 101 at 40% or less (79.2%; 70.3% to 86.0%), with specificity between 94.4% and 95.1% in every bin (Fig. 2A, B). The drop from above 60% purity (240 of 241) was 20.4 points (13.3 to 29.3; Fisher P = 2.5 × 10⁻¹¹). Missed deletions had a median purity of 0.29, compared with 0.61 for detected ones. Of 96 low-purity deletions confirmed by GISTIC2, 78 were detected (81%). Pancreatic adenocarcinoma, with 30 clonal deletions in 152 tumors, contributed most: 14 of 30 detected (47%; 30% to 64%) at 94.3% specificity. Without it, detection at 40% purity or less was 75 of 83 (90%). A cross-validated logistic rule that also used purity detected 92 of 101 low-purity deletions and 23 of 30 in pancreatic cancer, with specificity at low purity falling to 90.4%. The same rule on RNA alone detected 84 at 95.7%, and replacing purity with the nine marker genes detected 83 of 101.",
+      "limitations": "TCGA collected relatively pure resections, and its batch-corrected research RNA values will differ from those of a clinical assay. The pancreatic result is exploratory and rests on 30 deletions. Other cutoffs trade sensitivity and specificity differently but cannot remove the overlap at low purity.",
+      "data": "TCGA PanCanAtlas EB++ RNA-seq, ABSOLUTE purity and segments, GISTIC2 calls",
+      "method": "Positives: ABSOLUTE zero copies at all eight *MTAP* exons; negatives: no zero-copy exon; partial losses excluded; ABSOLUTE call status 'called'. Per-type threshold at the 5th percentile of negatives' log2 RNA. Logistic rules used type-standardized RNA, purity (or a mean z-score of the nine markers), and their product, with 5-fold stratified cross-validation of the logistic fits (seed 0) and a pooled threshold at 95% specificity; the per-type standardization constants came from the full cohort, and the 95% specificity threshold was set on the pooled out-of-fold predictions."
+    }
+  ],
+
+  "against": [
+    {
+      "heading": "Some of the missed deletions at low purity may not be real deletions, which would make the RNA test look worse than it is.",
+      "body": "Deletion calls and purity both come from copy number, and ABSOLUTE calls a two-copy loss less reliably when few cancer cells are present. If some low-purity tumors called deleted still carry *MTAP*, their RNA is correctly high and the test is wrongly charged with a miss. GISTIC2 agreed for most low-purity deletions, and the RNA test detected 78 of those 96 (81%), but GISTIC2 reads the same copy-number data, so this check is not independent. Miscalls could explain part of the drop in sensitivity."
+    },
+    {
+      "heading": "The headline loss depends heavily on pancreatic cancer, an exploratory result based on 30 deletions.",
+      "body": "Pancreatic adenocarcinoma contributed most of the misses. Without it, detection at 40% purity or less was 75 of 83 (90%), and a rule that read RNA against purity detected 92 of 101 low-purity deletions. The cost of residual RNA outside pancreatic cancer may therefore be modest, and a purity-aware call could recover much of it, at a cost in specificity. The pancreatic estimate itself has a wide interval (30% to 64%)."
+    },
+    {
+      "heading": "The test was simulated on research RNA from relatively pure resections, not run as a clinical assay.",
+      "body": "TCGA values are batch-corrected research measurements, and each threshold was set within a cancer type from tumors known to lack a deletion. A clinical RNA assay would have its own calibration, noise, and cutoffs, so its sensitivity at low purity could be better or worse than simulated here. Clinical biopsies are often less pure than TCGA samples [7], which would make the problem larger, but the size of the loss in practice is unmeasured."
+    },
+    {
+      "heading": "Nothing here measures protein or drug response, so the residual RNA may not matter for treatment.",
+      "body": "The analysis uses bulk RNA only. Which benign cells supply the residual outside glioblastoma cannot be resolved, because the marker genes share the same measurement and are correlated with each other. Whether benign-cell MTAP changes how PRMT5 or MAT2A inhibitors work is unknown, although a glioma study suggests surrounding normal cells may influence PRMT5 inhibitor activity [14]. The diagnostic claim does not depend on this, but any claim about treatment would need protein and response data."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Repeat the analysis outside TCGA",
+        "plan": "Repeat the deletion-specific purity analysis and the simulated RNA test in an independent public cohort with DNA, RNA, and protein measured on the same tumors, such as CPTAC. In public single-cell RNA data from tumors with *MTAP* deletions, separate malignant from benign cells by inferred copy number and measure *MTAP* RNA in each.",
+        "outcomes": "A deletion-specific purity slope and lower sensitivity at low purity in the new cohort, with residual *MTAP* RNA found almost only in benign cells, would show the pattern is not peculiar to TCGA. A weaker slope would suggest its size depends on how TCGA samples were collected or processed, and *MTAP* RNA in malignant cells would point to incomplete deletions or wrong calls."
+      },
+      {
+        "title": "Compare RNA, IHC, and DNA calls",
+        "plan": "Collect 60 to 100 archival pancreatic and lung adenocarcinoma specimens with *MTAP* status known from both DNA sequencing and IHC, spanning 10% to 90% tumor content, and run bulk RNA sequencing on the same blocks. Compare RNA calls at a fixed threshold with the IHC and DNA result within purity strata, and use *MTAP* RNA in situ hybridization on a subset to locate the residual signal.",
+        "outcomes": "RNA sensitivity at 40% tumor content or less at least 10 points below that above 60%, at matched specificity, with residual RNA in situ confined to non-malignant cells of IHC-negative tumors, would carry the finding into clinical material. A gap under 5 points would suggest clinical assays escape the problem, and residual RNA in malignant cells would undercut the benign-cell explanation."
+      },
+      {
+        "title": "Validate a purity-aware call prospectively",
+        "plan": "In consecutive biopsies screened for PRMT5 or MAT2A inhibitor trials at several centers and across cancer types, run a clinical *MTAP* RNA assay alongside IHC and DNA sequencing, with purity estimated by a pathologist and from sequencing. Test a purity-aware RNA rule fixed in advance against the RNA call alone, with IHC and DNA agreement as the reference.",
+        "outcomes": "If plain RNA calls miss deletions at low purity and the purity-aware rule recovers most of them at similar specificity, RNA could screen patients in at any purity but rule them out only above a purity cutoff. Little loss in clinical biopsies would make RNA a usable screen as it stands, and a loss the rule cannot repair would leave the call to IHC or DNA."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Does the benign-cell MTAP change how the drugs work?",
+      "a": "In glioblastoma, MTA did not build up in deleted tumors, which the authors attributed to its uptake and breakdown by MTAP-intact cells around the tumor cells [8], and a glioma study suggested that surrounding normal cells may influence the activity of an MTA-cooperative PRMT5 inhibitor [14]. Against this, an on-treatment biopsy from one patient given such an inhibitor showed complete loss of SDMA, the mark PRMT5 makes, in the tumor [5], so the benign cells around the cancer cells did not stop the drug from acting there. Our data show only where the RNA is, and protein was not measured. Relating response to tumor purity in pancreatic cancer trials would test whether benign-cell MTAP matters for the drugs."
+    },
+    {
+      "q": "Could an RNA test correct itself?",
+      "a": "Partly. A rule that read *MTAP* RNA against ABSOLUTE purity raised detection at low purity from 84 to 92 of 101 deletions, compared with the same cross-validated rule without purity, at the cost of more false calls, while a rule based on nine benign-cell marker genes from the same RNA reached only 83. A purity estimate from pathology or from DNA may therefore be needed, which brings back the tests that RNA was meant to replace."
+    },
+    {
+      "q": "Why is pancreatic cancer worst?",
+      "a": "Its deleted tumors had the lowest median purity of the 15 cancer types tested (0.39) and among the steepest rise of residual RNA with benign content, so both the amount and the *MTAP* content of benign tissue may be high. Pancreatic cancer is also among the cancers where *MTAP* loss is most frequent [7], so it is where an RNA screen would cost most and where a stain or a DNA test matters most."
+    }
+  ],
+  "prior_art": "Barekatain et al. showed in glioblastoma that residual MTAP in deleted tumors is in stromal, mostly myeloid cells and that *MTAP* RNA tracks the myeloid marker *AIF1* only in deleted tumors [8]. We recover this as a control. Pavlick et al. compared *MTAP* RNA with deletion status in 6,740 clinical specimens, suggested RNA as a possible screening tool, and stated in one sentence of their results, without testing it, that residual RNA in deleted tumors may reflect purity and stromal contamination [7]. IHC is known to be more sensitive than sequencing at low tumor content [11], and a glioma study proposed that surrounding normal cells may influence PRMT5 inhibitor activity [14]. We add the test across 20 cancer types outside glioblastoma, with measures of benign content that do not depend on copy number, and the cost of that residual RNA for an RNA-based screen, which falls hardest on pancreatic cancer.",
+  "data": [
+    {
+      "name": "TCGA PanCanAtlas (GDC publication page)",
+      "detail": "GISTIC2 thresholded gene calls, ABSOLUTE purity and segment tables, the TCGA Clinical Data Resource, and the DNA-methylation leukocyte fraction; 10,155 patients with primary tumors.",
+      "links": [
+        {
+          "label": "gdc.cancer.gov/about-data/publications/pancanatlas",
+          "url": "https://gdc.cancer.gov/about-data/publications/pancanatlas"
+        }
+      ]
+    },
+    {
+      "name": "TCGA PanCanAtlas EB++ RNA-seq (UCSC Xena)",
+      "detail": "Batch-corrected gene expression, log2(normalized count + 1), for the 15,943 genes with a median of at least 1 in the cohort.",
+      "links": [
+        {
+          "label": "pancanatlas.xenahubs.net",
+          "url": "https://pancanatlas.xenahubs.net"
+        }
+      ]
+    },
+    {
+      "name": "UCSC RefSeq Curated (hg19) and HGNC",
+      "detail": "*MTAP* and *CDKN2A* exon coordinates for exon-level ABSOLUTE calls, and gene locations to set aside chromosome 9p genes.",
+      "links": [
+        {
+          "label": "genome.ucsc.edu",
+          "url": "https://genome.ucsc.edu/"
+        },
+        {
+          "label": "genenames.org",
+          "url": "https://www.genenames.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Kryukov et al. 2016, Science. “MTAP deletion confers enhanced dependency on the PRMT5 arginine methyltransferase in cancer cells.”",
+      "url": "https://doi.org/10.1126/science.aad5214"
+    },
+    {
+      "n": 2,
+      "text": "Mavrakis et al. 2016, Science. “Disordered methionine metabolism in MTAP/CDKN2A-deleted cancers leads to dependence on PRMT5.”",
+      "url": "https://doi.org/10.1126/science.aad5944"
+    },
+    {
+      "n": 3,
+      "text": "Marjon et al. 2016, Cell Reports. “MTAP deletions in cancer create vulnerability to targeting of the MAT2A/PRMT5/RIOK1 axis.”",
+      "url": "https://doi.org/10.1016/j.celrep.2016.03.043"
+    },
+    {
+      "n": 4,
+      "text": "Smith et al. 2022, Journal of Medicinal Chemistry. “Fragment-based discovery of MRTX1719, a synthetic lethal inhibitor of the PRMT5•MTA complex for the treatment of MTAP-deleted cancers.”",
+      "url": "https://doi.org/10.1021/acs.jmedchem.1c01900"
+    },
+    {
+      "n": 5,
+      "text": "Belmontes et al. 2025, Cancer Discovery. “AMG 193, a clinical stage MTA-cooperative PRMT5 inhibitor, drives antitumor activity preclinically and in patients with MTAP-deleted cancers.”",
+      "url": "https://doi.org/10.1158/2159-8290.CD-24-0887"
+    },
+    {
+      "n": 6,
+      "text": "Gounder et al. 2025, Nature Communications. “MAT2A inhibitor AG-270/S095033 in patients with advanced malignancies: a phase I trial.”",
+      "url": "https://doi.org/10.1038/s41467-024-55316-5"
+    },
+    {
+      "n": 7,
+      "text": "Pavlick et al. 2026, JCO Precision Oncology. “Genomics of MTAP loss in >500,000 solid tumor specimens profiled using comprehensive genomic profiling platforms.”",
+      "url": "https://doi.org/10.1200/PO-26-00037"
+    },
+    {
+      "n": 8,
+      "text": "Barekatain et al. 2021, Nature Communications. “Homozygous MTAP deletion in primary human glioblastoma is not associated with elevation of methylthioadenosine.”",
+      "url": "https://doi.org/10.1038/s41467-021-24240-3"
+    },
+    {
+      "n": 9,
+      "text": "Hoadley et al. 2018, Cell. “Cell-of-origin patterns dominate the molecular classification of 10,000 tumors from 33 types of cancer.”",
+      "url": "https://doi.org/10.1016/j.cell.2018.03.022"
+    },
+    {
+      "n": 10,
+      "text": "Thorsson et al. 2018, Immunity. “The immune landscape of cancer.”",
+      "url": "https://doi.org/10.1016/j.immuni.2018.03.023"
+    },
+    {
+      "n": 11,
+      "text": "Laaksonen et al. 2026, Modern Pathology. “A complementary role for immunohistochemistry and next-generation sequencing (NGS) for detection of methylthioadenosine phosphorylase (MTAP) loss in patients with non-small cell lung cancer (NSCLC).”",
+      "url": "https://doi.org/10.1016/j.modpat.2026.101093"
+    },
+    {
+      "n": 12,
+      "text": "Carter et al. 2012, Nature Biotechnology. “Absolute quantification of somatic DNA alterations in human cancer.”",
+      "url": "https://doi.org/10.1038/nbt.2203"
+    },
+    {
+      "n": 13,
+      "text": "Mermel et al. 2011, Genome Biology. “GISTIC2.0 facilitates sensitive and confident localization of the targets of focal somatic copy-number alteration in human cancers.”",
+      "url": "https://doi.org/10.1186/gb-2011-12-4-r41"
+    },
+    {
+      "n": 14,
+      "text": "Wang et al. 2024, Cancer Medicine. “Inhibitory effect of PRMT5/MTA inhibitor on MTAP-deficient glioma may be influenced by surrounding normal cells.”",
+      "url": "https://doi.org/10.1002/cam4.70526"
+    }
+  ],
+  "sketch": "sketches/mtap-purity.svg"
+}

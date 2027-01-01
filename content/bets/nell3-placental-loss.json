@@ -1,0 +1,192 @@
+{
+ "slug": "nell3-placental-loss",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Cell biology",
+ "modality": "Gene function",
+ "topics": [
+  "Gene loss",
+  "Comparative genomics",
+  "Secreted proteins"
+ ],
+ "title": "An ancient TNF-receptor-domain protein kept by marsupials and monotremes may be lost in all placental mammals",
+ "short": "A protein placentals lost",
+ "card": "An ancient, probably secreted protein with TNF-receptor-like domains, kept from lamprey to marsupials, may be lost in every placental mammal, including humans. Restoring it in mice could show what placentals gave up.",
+ "significance": "Vertebrates have carried a probably secreted protein since before lampreys and jawed vertebrates split, and marsupials and monotremes still make it. It appears to be missing or broken in every placental mammal examined, from humans and dogs to elephants and sloths. Its loss would set placentals apart from every other vertebrate lineage checked. The result would be interesting because the usual laboratory models cannot show what the protein does. Mice and humans both lack it, so its role has to be studied in animals that keep it, such as fish, frogs, or opossums, and adding it back to mice would test what placentals gave up. Its fish name, *nell3*, is also misleading, because its domains and sequence set it apart from the NELL proteins.",
+ "summary": "We propose that a protein, probably secreted, found in every vertebrate lineage examined from lamprey to marsupials and monotremes was lost in all placental mammals. Fish and frog gene records name it *nell3*, after the NELL proteins. Unlike NELL1 and NELL2, however, it carries two cysteine-rich domains of the tumor necrosis factor (TNF) receptor family, which overlap a calcium-binding domain like those of epidermal growth factor (EGF). Zebrafish *nell3* was already noted to differ in sequence from the zebrafish NELL2 genes and to be expressed in the embryonic brain and spinal cord [1], but its function is unknown. In placentals it survives only as decayed remnants between the genes *GAD2* and *APBB1IP*, the neighbors it keeps in marsupials, or not at all. The human remnant coincides with a transcribed unitary pseudogene (a disabled gene with no working copy elsewhere in the genome) on chromosome 10, ENSG00000284951, which Ensembl describes as the ortholog of the opossum gene [2][3].\n\nThe opossum protein (954 residues) has reciprocal best hits (matches that return the opossum protein when searched back) in 17 of the 20 other non-placental proteomes, from sea lamprey through sharks, bony fish, frogs, turtles, and birds to the Tasmanian devil and both monotremes. It has no hit at all in 55 placental proteomes (Fig. 1A). In genome sequence, the gene is intact in four marsupials and both monotremes. Of 16 placental genomes spanning the four superorders (the major branches of placental mammals), 9 carry remnants in the *GAD2*–*APBB1IP* interval and 7 show nothing there (Fig. 1B). The human remnant has 15 frameshifts and 9 premature stops, and those of elephant, manatee, and dog are similarly broken (Fig. 1C).\n\nThe losses may not trace to a single event. No frameshift or stop is shared by all six remnants that align well enough to call lesions. Elephant, aardvark, and manatee share a stop, so some decay happened within Afrotheria, and the timing of the first inactivation is unresolved. Genes lost earlier in our ancestry have been studied in animals that keep them, or put back: Ras-dva GTPases, lost stepwise in amniotes and completely in placental mammals, regulate regeneration in frogs and fish [6], and restoring the frog gene *Ag1*, lost in amniotes, sped skin healing in mice [5]. This protein is a candidate for the same approach, and because mice lack it, any effect of adding it back would be a gain that no knockout could reveal.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Three-panel figure: best BLASTP hits of the opossum protein in 76 proteomes, with strong hits in lamprey, fish, amphibians, turtles, birds, monotremes, and marsupials and none in 55 placental mammals; bars of protein coverage in the GAD2–APBB1IP interval of 22 genomes, intact in marsupials and monotremes and remnant or absent in placentals; and a map of the protein's domains above the aligned segments, frameshifts, and stops of nine placental remnants.",
+   "caption": "The protein is found from lamprey to marsupials and monotremes, but placentals keep only remnants. (A) Bit score of the best BLASTP hit of the opossum protein in each of 76 NCBI proteomes, all from RefSeq except the humpback whale (GenBank) (number per group in parentheses; the opossum point is the query matching itself); filled, hit; open, no hit at E ≤ 10⁻⁵. (B) Fraction of the opossum protein covered by tblastn hits (E < 10⁻⁵) in the interval from *GAD2* to *APBB1IP*, plus 300 kb on each side, of 22 genomes (300 kb around each flanking gene in pangolin and koala, where the two lie on different contigs), colored by status: intact (an alignment free of frameshifts and stops over at least 70% of the protein), remnant, or not found. (C) Domains of the opossum protein (blue, TNF receptor cysteine-rich domains; violet, calcium-binding EGF-like domain) and, for the nine placental remnants, tblastn segments (gray), with frameshifts (red ticks) and premature stops (triangles) from protein-to-genome alignment where one was found; the shaded column marks a stop shared by elephant, aardvark, and manatee."
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "The opossum protein has reciprocal best hits from lamprey to monotremes and no hit in 55 placental proteomes.",
+   "body": "Searching 76 NCBI proteomes (all from RefSeq except the humpback whale, from GenBank) with the opossum protein found a hit in 17 of the 20 non-placental species other than the opossum itself. In each, the best hit, searched back against the opossum proteome, returned the opossum protein. Identity ranged from 42.8% in sea lamprey (E = 5.4 × 10⁻¹⁶¹, over 67% of the protein) to 88.5% in the Tasmanian devil, with zebrafish and *Xenopus tropicalis* hits annotated as *nell3*. None of the 55 placental proteomes, which span primates, rodents, carnivores, ungulates, whales, bats, afrotherians, and a sloth, gave any hit at E ≤ 10⁻⁵ (Fig. 1A).",
+   "limitations": "Proteome annotations can miss a divergent or unannotated copy, and three non-placental proteomes (elephant shark, whale shark, and Anna's hummingbird) also lacked a hit, so absence from an annotation alone does not show loss. The genome searches below address this.",
+   "data": "76 NCBI proteomes (55 placental, 21 other vertebrates), from RefSeq except the humpback whale (GenBank); query XP_007504908.2 (opossum LOC103093635)",
+   "method": "BLAST+ blastp [7] at E ≤ 10⁻⁵ with up to 20,000 targets; the best hit per proteome was searched back against the opossum proteome and counted as reciprocal when its best match was the query gene."
+  },
+  {
+   "heading": "In genome sequence, placentals keep only disabled remnants in the conserved *GAD2*–*APBB1IP* interval, across all four superorders.",
+   "body": "*GAD2* and *APBB1IP* lay on the same contig in 20 of 22 genomes. Within that interval, or near the flanking genes where they lay apart, the opossum protein aligned over its full length without frameshifts or stops in all four marsupials. It also aligned without frameshifts or stops in platypus and echidna (the echidna alignment covers 77% of the protein). In placentals, remnants appeared in 9 of 16 genomes, in all four superorders: human, dog, elephant, aardvark, manatee, golden mole, sloth, armadillo, and tamandua. Mouse, rabbit, pig, shrew, pangolin, bat, and tenrec showed nothing (Fig. 1B).",
+   "limitations": "Not found may mean deletion or an assembly gap. In pangolin and koala the two flanking genes lie on different contigs, so each genome was searched 300 kb around each flanking gene; the intact koala gene lies on the contig that carries *GAD2*. No placental genome gave an intact alignment (free of frameshifts and stops over at least 70% of the protein). The three xenarthran remnants were seen only as tblastn segments, which contain 10 or 11 stops each but may run into introns because they are unspliced.",
+   "data": "22 genome assemblies (16 placental, 4 marsupial, 2 monotreme; accessions in the analysis README); human GAD2 and APBB1IP proteins as anchors",
+   "method": "miniprot 0.18 [9] of the opossum protein and anchors on each genome; the interval runs from *GAD2* to *APBB1IP* plus 300 kb on each side, or 300 kb around each flanking gene when they lie on different contigs; tblastn of the opossum protein against that interval, keeping hits at E < 10⁻⁵ and skipping hits that mostly overlap a stronger one."
+  },
+  {
+   "heading": "The human remnant coincides with an annotated transcribed pseudogene and carries 15 frameshifts and 9 stops.",
+   "body": "On human chromosome 10, the opossum protein aligns to bases 26,379,026 to 26,387,360 over 74% of its length at 54% identity, with 15 frameshifts and 9 premature stops. The first tblastn segment covers residues 265 to 354 at 64.8% identity. The alignment spans nearly the same bases as ENSG00000284951 (26,379,034 to 26,387,374), which Ensembl classifies as a transcribed unitary pseudogene and describes as the ortholog of the opossum gene [2]. The elephant remnant carries 10 frameshifts and 6 stops, and the manatee remnant 12 and 8 (Fig. 1C).",
+   "limitations": "Transcription of the human remnant means RNA may still be made, but a reading frame broken this often cannot encode the protein. Whether the RNA has a function of its own is untested.",
+   "data": "UCSC hg38; Ensembl REST record of ENSG00000284951 (accessed December 27, 2026)",
+   "method": "Frameshifts are read from the miniprot alignment and premature stops from its translation, in opossum protein coordinates; stops in tblastn segments are counted over non-redundant segments."
+  },
+  {
+   "heading": "Despite its fish name, the protein has TNF-receptor domains and only weak similarity to NELL1 and NELL2.",
+   "body": "Pfam finds two TNF receptor cysteine-rich domains in the opossum protein (residues 386 to 425, E = 4.9 × 10⁻⁵, and 466 to 502, E = 1.6 × 10⁻⁶) with an overlapping calcium-binding EGF-like domain (427 to 489), and the same two TNF receptor domains in the frog protein. Pairwise alignment to human NELL1 and NELL2 gives only short local hits (best E = 6.8 × 10⁻⁴ and 1.2 × 10⁻⁵), compared with whole-protein hits in turtles and fish. Zebrafish *nell3* sequences were already noted to differ from *nell2a* and *nell2b* [1].",
+   "limitations": "Ensembl Compara pairs zebrafish *nell3* one-to-one with human *NELL1*, a database call at odds with the domain content [3]. Domain calls at these E values are modest, and the protein's fold is not known. Secretion is inferred from its extracellular-type domains and was not tested or predicted here.",
+   "data": "Pfam-A 38.0; NCBI proteins NP_006148.2 (NELL1) and NP_006150.1 (NELL2); Ensembl Compara orthology of ENSDARG00000096932",
+   "method": "hmmscan (HMMER 3.4) against Pfam-A [8] at sequence and domain E ≤ 10⁻³; blastp of the opossum protein against each human NELL protein."
+  }
+ ],
+ "against": [
+  {
+   "heading": "A single loss at the root of placentals is not shown, so the remnants may record several separate losses",
+   "body": "No frameshift or stop is shared by all six placental remnants that align well enough to call lesions. The most widely shared lesion, a stop at residue 840, is found only in elephant, aardvark, and manatee, all afrotherians. The gene could have been inactivated once in the placental ancestor, with lesions accumulating later in each lineage, or several times independently. These data cannot distinguish the two, and the timing of the first inactivation is unresolved."
+  },
+  {
+   "heading": "Without any function known, the consequence of the loss is a guess",
+   "body": "The protein has no characterized function in any species. In zebrafish embryos its RNA was detected only in the brain and spinal cord [1]. Its TNF receptor and EGF-like domains are common building blocks of secreted and cell-surface proteins, so they do not point to a pathway. Placentals known for regenerating tissue, including a spiny mouse and the red deer, also gave no hit, so the loss is not obviously tied to poor regeneration. A loss shared by all placentals could reflect a trait they gave up, a role taken over by another protein, or simple drift after a change in some partner molecule."
+  },
+  {
+   "heading": "Absence from annotations and genomes is hard to prove for every placental",
+   "body": "Seven placental genomes showed nothing in the interval, which could reflect deletion or assembly gaps, and three non-placental proteomes also lacked the protein, showing that annotations miss it. Only 16 placental genomes were searched at the sequence level, so an intact copy in an unsampled lineage, or elsewhere in a genome, cannot be excluded."
+  },
+  {
+   "heading": "An orthology database pairs the fish gene with human *NELL1*, which would make placentals keep it under another name",
+   "body": "Ensembl Compara lists zebrafish *nell3* as a one-to-one ortholog of human *NELL1* [3]. If that call were right, the fish gene would have a living placental counterpart. Our pairwise alignments, domain content, and the remnants in the conserved *GAD2*–*APBB1IP* interval all argue against it. The most direct test would be a phylogeny that includes NELL1, NELL2, and this protein from many vertebrates."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Resolve orthology and timing",
+    "plan": "Build a phylogeny of this protein with NELL1, NELL2, and other TNF receptor domain proteins from lamprey to marsupials. Align the remnant DNA of placentals from all four superorders, together with more genomes from early-branching lineages, to look for a disabling change shared across superorders.",
+    "outcomes": "A disabling change shared across all four superorders would date the loss to the placental ancestor. Changes shared only within superorders would fit separate later losses without excluding one early inactivation, and a clade grouping the fish gene with NELL1 would mean the protein survives in placentals under that name."
+   },
+   {
+    "title": "Find out what the protein does where it exists",
+    "plan": "Map where the gene is expressed in zebrafish, frog, and opossum tissues across development and after injury, and knock it out in zebrafish or *Xenopus* to look for defects in development, regeneration, or immune responses.",
+    "outcomes": "A clear knockout phenotype would give the loss a candidate consequence for placentals. Expression restricted to tissues that placentals reorganized, such as fetal membranes, would point to the placenta itself, and no phenotype would leave the loss unexplained."
+   },
+   {
+    "title": "Restore the protein in mice",
+    "plan": "Express the opossum protein in mice, by transgene or as recombinant protein, and test wound healing, regeneration, and immune challenge, compared with littermates without it.",
+    "outcomes": "Faster healing or another gain of function would suggest what placentals gave up and make the protein a candidate for supplementation. No effect could mean that its partners were lost too, which a search for genes lost alongside it could test, or that its role lies elsewhere."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Why is it called nell3 if it is not a NELL protein?",
+   "a": "Zebrafish and frog gene records place it in the NEL-like family with NELL1 and NELL2, and a zebrafish study treated it as one of three *nel* genes [1]. Its one calcium-binding EGF-like domain resembles the several in each NELL protein. Its distinctive parts, two TNF receptor cysteine-rich domains, are absent from the NELL proteins. In every species that has it, its best match is this protein rather than NELL1 or NELL2, and in placental proteomes, which contain NELL1 and NELL2, it finds no match at E ≤ 10⁻⁵."
+  },
+  {
+   "q": "Has anyone reported losses like this before?",
+   "a": "Genome-wide searches have catalogued genes lost early in mammalian evolution, starting from chicken genes without placental orthologs [4], and such catalogues may list this gene without discussing it. The human remnant is already annotated as a pseudogene orthologous to the opossum gene [2], and restoring a gene lost in amniotes has been tried for *Ag1* [5]. We add the finding that this protein, intact from lamprey to monotremes, is missing or broken across all four placental superorders."
+  }
+ ],
+ "prior_art": "The human remnant is annotated in Ensembl as a transcribed unitary pseudogene orthologous to the opossum gene [2], and zebrafish *nell3* sequences were reported to differ from the NELL2 genes [1]. Genome-wide searches have catalogued genes lost in early mammalian evolution [4]. Studying genes lost in amniotes in fish and frogs, as for the Ras-dva GTPases [6], and restoring one in mice, as for *Ag1* [5], are published strategies. We add the observation that this TNF receptor domain protein, conserved from lamprey to marsupials and monotremes, is missing or survives only as disabled remnants in the conserved *GAD2*–*APBB1IP* interval across all four placental superorders. We also show that its fish name and one database's orthology call misplace it in the NELL family.",
+ "data": [
+  {
+   "name": "NCBI RefSeq and GenBank proteomes",
+   "detail": "Annotated proteins of 76 vertebrates: 55 placental mammals, 2 marsupials, 2 monotremes, and 17 other vertebrates from lamprey to birds (accessions in the analysis README).",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/refseq",
+     "url": "https://www.ncbi.nlm.nih.gov/refseq/"
+    }
+   ]
+  },
+  {
+   "name": "NCBI and UCSC genome assemblies",
+   "detail": "16 placental, 4 marsupial, and 2 monotreme genomes, with human hg38 from UCSC.",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/datasets/genome",
+     "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/"
+    }
+   ]
+  },
+  {
+   "name": "Pfam-A 38.0",
+   "detail": "Profile HMMs for the domain architecture of the opossum and frog proteins and human NELL1 and NELL2.",
+   "links": [
+    {
+     "label": "ebi.ac.uk/interpro",
+     "url": "https://www.ebi.ac.uk/interpro/"
+    }
+   ]
+  },
+  {
+   "name": "Ensembl REST API",
+   "detail": "Gene records of ENSG00000284951, *GAD2*, *APBB1IP*, and *NELL1*, and the Compara orthology of zebrafish *nell3*, accessed December 27, 2026.",
+   "links": [
+    {
+     "label": "rest.ensembl.org",
+     "url": "https://rest.ensembl.org/"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Zhao et al. 2022, Gene Expression Patterns. “Expression analysis of nel during zebrafish embryonic development.”",
+   "url": "https://doi.org/10.1016/j.gep.2022.119258"
+  },
+  {
+   "n": 2,
+   "text": "Ensembl gene record ENSG00000284951 (GRCh38), accessed December 27, 2026.",
+   "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000284951"
+  },
+  {
+   "n": 3,
+   "text": "Dyer et al. 2025, Nucleic Acids Research. “Ensembl 2025.”",
+   "url": "https://doi.org/10.1093/nar/gkae1071"
+  },
+  {
+   "n": 4,
+   "text": "Kuraku and Kuratani 2011, Genome Biology and Evolution. “Genome-wide detection of gene extinction in early mammalian evolution.”",
+   "url": "https://doi.org/10.1093/gbe/evr120"
+  },
+  {
+   "n": 5,
+   "text": "Kosykh et al. 2026, Frontiers in Cell and Developmental Biology. “Restoring Ag1, an ancient regeneration gene lost in amniotes, accelerates skin healing in mice.”",
+   "url": "https://doi.org/10.3389/fcell.2026.1706902"
+  },
+  {
+   "n": 6,
+   "text": "Ivanova et al. 2018, Scientific Reports. “Ras-dva small GTPases lost during evolution of amniotes regulate regeneration in anamniotes.”",
+   "url": "https://doi.org/10.1038/s41598-018-30811-0"
+  },
+  {
+   "n": 7,
+   "text": "Camacho et al. 2009, BMC Bioinformatics. “BLAST+: architecture and applications.”",
+   "url": "https://doi.org/10.1186/1471-2105-10-421"
+  },
+  {
+   "n": 8,
+   "text": "Mistry et al. 2021, Nucleic Acids Research. “Pfam: the protein families database in 2021.”",
+   "url": "https://doi.org/10.1093/nar/gkaa913"
+  },
+  {
+   "n": 9,
+   "text": "Li 2023, Bioinformatics. “Protein-to-genome alignment with miniprot.”",
+   "url": "https://doi.org/10.1093/bioinformatics/btad014"
+  }
+ ],
+ "sketch": "sketches/nell3-placental-loss.svg"
+}

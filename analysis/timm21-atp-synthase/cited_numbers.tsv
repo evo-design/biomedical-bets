@@ -1,0 +1,25 @@
+number	field	source	note
+2.4	summary; evidence[4].body	[6]	survival increase of atp6-T8993G NARP cybrids with TIMM21 overexpression (Aiyar et al. 2014, Results, Fig. 3d)
+0.05	evidence[4].body	[6]	P < 0.05 for the cybrid survival increase (Aiyar et al. 2014, Results)
+1,136	data[3]	[8]	MitoCarta3.0 inventory size (Rath et al. 2021, abstract); one entry has no Entrez ID, so 1,135 are used
+4.8	summary; figures[1].caption; evidence[2].body	[2]	To et al. 2019 buffering threshold, dZ > 4.8 (Results); also the ORCS significance criterion of screens 1364, 1367-1372
+-0.9	evidence[0].body; evidence[0].method	[3]	Billmann et al. 2026 suppression score: sicker single mutant must be below -0.9 (STAR Methods, Suppression score)
+0.5	evidence[0].body	[3]	Billmann et al. 2026 suppression interaction threshold (score > 0.5)
+0.05	summary; figures[0].caption; evidence[0].method; evidence[3].body	parameter	FDR threshold for a significant interaction (02_analysis.py FDR_SIG)
+1	summary; evidence[3].body	parameter	one log2 unit of single-mutant fitness; qGI of at least 1 for strong ATP5MG alleviators (02_analysis.py CLASS_QGI)
+-1	evidence[3].body	parameter	HAP1 single-mutant fitness below -1 (02_analysis.py)
+20	figures[0].caption; evidence[1].body; evidence[1].method; evidence[2].body	parameter	number of fitness-matching bins (02_analysis.py N_BINS)
+500	evidence[1].body; evidence[2].body; evidence[1].method	parameter	nearest-neighbour matching window (02_analysis.py K_NN)
+10,000	figures[0].caption; evidence[1].body	parameter	random query sets (02_analysis.py N_PERM)
+0	evidence[1].method	parameter	random seed (02_analysis.py SEED)
+-0.3	evidence[2].method	parameter	non-essential: median DepMap gene effect above -0.3 (02_analysis.py NONESS_MED)
+-0.5	evidence[2].method; evidence[3].body; data[2]	parameter	DepMap gene effect cutoff for the fraction of lines (02_analysis.py)
+20%	evidence[2].method	parameter	non-essential: below -0.5 in fewer than 20% of lines (02_analysis.py NONESS_FRAC)
+95	figures[1].caption	parameter	percentile floor of the points shown in Fig. 2B (05_fig2.py)
+99	figures[1].caption; evidence[3].body	parameter	percentile cutoff for the joint top genes (02_analysis.py)
+2.0	data[0]; evidence[0].data; evidence[1].data; evidence[2].data; evidence[3].data; evidence[4].data	identifier	BioGRID ORCS release 2.0.19
+24	data[2]; evidence[2].data; evidence[3].data	identifier	DepMap Public 24Q4
+3.0	data[3]; evidence[1].body; evidence[3].body; evidence[1].data; evidence[3].data; evidence[2].method; evidence[3].method; evidence[4].method; figures[0].caption; figures[1].caption	identifier	MitoCarta3.0, MitoPathways3.0
+25	evidence[0].limitations	[3]	rich medium: IMDM with 25 mM glucose and 1 mM pyruvate (Billmann et al. 2026, STAR Methods)
+1	evidence[0].limitations	[3]	rich medium: 1 mM pyruvate (Billmann et al. 2026, STAR Methods)
+10⁻⁷	figures[1].caption	parameter	display floor for P values of 0 in Fig. 2D (05_fig2.py, clip at 1e-7)

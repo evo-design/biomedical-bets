@@ -1,0 +1,229 @@
+{
+  "slug": "dcr3-lifespan",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Aging",
+  "modality": "Gene function",
+  "topics": [
+    "Comparative genomics",
+    "Gene loss",
+    "Lifespan",
+    "TNF superfamily"
+  ],
+  "title": "Long-lived mammals may keep the gene for decoy receptor 3, lost about 19 times, mostly in short-lived lineages",
+  "short": "DcR3 loss and lifespan",
+  "card": "Long-lived mammals may keep the gene for decoy receptor 3, an inflammation brake lost mostly in lineages short-lived for their size. Its absence may limit mice and rats as models of aging.",
+  "significance": "The gene for decoy receptor 3, a protein that mops up signals for inflammation and cell death, has been lost about 19 times in mammals. The losses may cluster in lineages short-lived for their size, while long-lived species keep it. Across 321 species, those without it live about a third shorter than same-sized species that kept it. Mice and rats, the mainstays of aging research, lack it too, and their missing gene has been treated as an obstacle for experiments. The result would be interesting because it ties that known gap in laboratory rodents to lifespan. Long-lived mammals may keep a check on inflammation that standard models lack. The pattern does not show that raising the protein would help people, in whom high blood levels go with worse health.",
+  "summary": "We propose that *TNFRSF6B*, the gene for decoy receptor 3 (DcR3), may be kept by mammals that live long for their size, and that it has been lost about 19 separate times, mostly in lineages that are short-lived for their size. DcR3 is a soluble receptor that binds and neutralizes three ligands of the tumor necrosis factor family, FasL, LIGHT, and TL1A, which trigger cell death and inflammation. The gene is missing from the mouse and rat genomes [1], and a recent review of DcR3 in sepsis attributes its absence in rodents to an evolutionary gene deletion [2]. A survey of gene erosion in 58 mammals listed its loss in mouse, rat, two hamsters, and the prairie vole [3]. The evolutionary rate of the gene also tracks lifespan in Pacific rockfishes [4]. No one had examined whether its presence tracks lifespan across mammals.\n\nWe matched TOGA loss calls [5] for 321 species with maximum lifespan and adult mass from AnAge [6] and fitted a phylogenetic regression on a dated mammal tree [7], with assembly contiguity and each species' genome-wide share of lost genes as covariates. The 69 species that lost the gene had a maximum lifespan 36% shorter than intact species of the same size (95% confidence interval 21% to 49%; t −4.14, P 4.5 × 10⁻⁵). Of them, 57 (83%) live shorter than expected for their mass, compared with 115 of 252 intact species (46%) (Fig. 1A). In a genome-wide scan of 9,363 genes calibrated with 1,000 simulated traits, *TNFRSF6B* ranked 5th for loss with shorter lifespan (empirical q 0.041; Fig. 1C). This direction of the scan is exploratory, and its primary test, loss with longer lifespan, found no gene. The losses form 19 independent events in 10 orders. Several events share the same intact relatives, so they give 12 independent comparisons with intact sister species, and in 10 of the 12 the species with the loss were shorter-lived (sign test P 0.019; Fig. 1D). The association held without rodents (t −3.70), in assemblies with contig N50 of at least 1 Mb, and with female age at maturity or substitution rate as added covariates (Fig. 1B).\n\nWithin rodents the test is weak. Of 47 non-hystricognath rodents, 44 lack the gene, while all 15 hystricognaths, including the guinea pig and the naked mole-rat, keep it. The loss is therefore not rodent-wide. The rodent-only model was not significant (t −1.31, P 0.20). Zoo life expectancy [8] for 95 species, only 4 of them with the loss, pointed the same way without significance (P 0.27). The comparison across species cannot show that DcR3 lengthens life. In people, higher blood DcR3 goes with higher mortality [9] and worse aging [10], and many mice made to express human DcR3 develop a lupus-like disease [11]. If the pattern is real, laboratory mice and rats belong to a lineage that dropped a check on these death and inflammation signals, a check that long-lived mammals kept. That would affect how well they model inflammatory aging. The most direct test would be to restore the gene in mice with its own regulatory DNA and follow age-related inflammation and lifespan.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "after": 2,
+      "alt": "Six panels: lifespan relative to body size for mammals that kept or lost TNFRSF6B, effect estimates with confidence intervals under twelve models, the gene's genome-wide rank among losses that track shorter lifespan, losses against their intact sister species, species called and lost by order, and RefSeq annotation of the gene in intact and lost species.",
+      "caption": "Loss of *TNFRSF6B* goes with shorter lifespan for body size across mammals. (A) Maximum lifespan relative to the body-size expectation (residual of the phylogenetic regression of lifespan on mass, back-transformed) for 252 species with the gene intact and 69 that lost it, colored by order group; bars are medians (1.04 and 0.70). (B) Lifespan of species with the loss relative to intact species of the same size, with 95% confidence intervals, under the primary model and eleven alternatives; gray, rodents only and zoo life expectancy. (C) Exploratory direction of the genome-wide scan: the 40 genes with the smallest P values among 4,324 whose loss tracked shorter lifespan, of 9,363 genes tested; the dashed line is the P value at empirical q 0.05. (D) The 12 independent contrasts formed from the 19 loss events: geometric mean lifespan ratio of the species with the loss (averaged over loss events where a contrast pools several) against that of their intact sister species; larger points mark contrasts with more species that lost the gene. (E) Species called and lost in each of the 10 orders with a loss. (F) Species with NCBI RefSeq annotation, by whether NCBI lists a *TNFRSF6B* gene model and, for species called lost, whether the model is flagged as low quality."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "Species that lost *TNFRSF6B* live about a third shorter for their size than species that kept it.",
+      "body": "Of 321 species with a clear TOGA call, AnAge lifespan and mass, and a tip on the dated tree [5][6][7], 69 lost the gene. With mass, contig N50, and the genome-wide share of lost genes in the model, loss went with a lifespan 0.636 times that of intact species (95% confidence interval 0.513 to 0.789; t −4.14, P 4.5 × 10⁻⁵; Pagel's lambda 0.977). The median lifespan ratio was 0.70 in lost species and 1.04 in intact ones (Fig. 1A). Refitting lambda gave t −4.23 (P 3.1 × 10⁻⁵), and a Brownian motion model gave t −2.72 (P 0.0068).\n\nIn the genome-wide scan of 9,363 genes, 18 had empirical q ≤ 0.05 for loss with shorter lifespan, and *TNFRSF6B* ranked 5th of 4,324 genes in that direction (q 0.041; Fig. 1C). Among the 8,379 genes present in the placental ancestor and not on chromosome Y, its q was 0.047.",
+      "limitations": "The association is across species and says nothing about cause. Maximum lifespan records depend on how many animals were observed. The shorter-lifespan direction of the scan is exploratory. A gene picked near the top of a genome-wide scan tends to have an inflated effect estimate, so the true effect is likely smaller than shown. Scan P values were inflated in both directions compared with the simulated traits (7.9% of genes below 0.05, against 5.0%), so the scan's q values are likely optimistic, although no gene whose loss went with longer lifespan reached the P value of *TNFRSF6B*.",
+      "data": "TOGA human (hg38) reference, gene-level loss classes for 681 assemblies (downloaded December 26, 2026); AnAge build 15; Upham et al. 2019 node-dated DNA-only maximum clade credibility tree; HGNC symbols.",
+      "method": "log10 maximum lifespan ~ log10 adult mass + log10 contig N50 + genome-wide share of lost genes + loss (intact or partly intact = 0, clearly lost = 1), by generalized least squares with Pagel's lambda fixed at the base-model estimate unless refitted. The scan applied the same model to every gene with at least 50 species called, 3 losses, and losses in 2 orders; empirical q values per direction came from 1,000 traits simulated on the tree. Species with several assemblies, including assemblies listed by TOGA under subspecies names, took the most intact call."
+    },
+    {
+      "heading": "The association holds outside rodents, in high-quality assemblies, and with other covariates.",
+      "body": "Without rodents (259 species, 25 losses), t was −3.70 (P 2.6 × 10⁻⁴), and without rodents and lagomorphs (256 species, 23 losses), −3.38 (P 8.5 × 10⁻⁴). Restricted to assemblies with contig N50 of at least 1 Mb (91 species, 22 losses), t was −2.25 (P 0.027). Adding log10 female age at maturity gave t −4.58 (P 6.8 × 10⁻⁶), using only lifespan records from captivity gave t −3.28 (P 0.0012), and adding the log10 root-to-tip substitution distance of each species on a 447-genome mammal tree gave t −3.76 (P 2.3 × 10⁻⁴; 187 species, 40 losses). Leaving out any one order kept P at or below 0.0054 (worst, bats). Counting TOGA's uncertain losses as losses (343 species, 91 losses) weakened the effect to 0.864-fold (P 0.031) (Fig. 1B).",
+      "limitations": "These models reuse the same species and lifespan records, so they test the stability of one association and are not independent replications. The substitution-rate measure covers only 187 of the 321 species.",
+      "data": "As above, with the UCSC hg38 447-way alignment tree (substitution-scaled branch lengths) and AnAge female maturity and record origin.",
+      "method": "The primary model with a species subset or one added covariate; lambda refitted by maximum likelihood for the N50 subset, for the 187 species with a substitution-rate value (with and without that covariate), and for the zoo model. The substitution-rate covariate is log10 of the root-to-tip distance of the species in the 447-way tree, matched by binomial name. The zoo model uses zoo life expectancy and the mean of the female and male zoo body masses in place of AnAge maximum lifespan and adult mass."
+    },
+    {
+      "heading": "The losses are about 19 independent events, and most loss clades are shorter-lived than their intact sister clades.",
+      "body": "Treating each loss as having happened once at the highest tree node whose called descendants all lack the gene gives 19 events in 10 orders (Fig. 1D,E): 27 muroid rodents, every one called except the long-lived blind mole rat; 12 squirrels and dormice; 5 camelids; 5 galagos and lorises; a beaver, a kangaroo rat, and a pocket mouse; 2 moles; 2 shrews; 2 anteaters; and 11 single species, among them the aye-aye, the nine-banded armadillo, the baiji, and the evening bat. Several events have the same intact relatives (moles, shrews, and the solenodon all have only the hedgehog). We therefore pooled events that share their intact sister species and used each species in at most one comparison, which gives 12 independent contrasts. In 10 of the 12, the species with the loss had a lower geometric mean lifespan ratio than their intact sister species (one-sided sign test P 0.019; Wilcoxon signed-rank P 0.0081). Removing any single event left the regression P at or below 0.0020. The most influential event was the evening bat, a short-lived bat whose intact relatives are long-lived.",
+      "limitations": "The event count assumes that the gene was never regained and depends on which species have genomes. Several sister clades are a single species, and the lifespan ratios come from the same regression that they are used to test.",
+      "data": "As above.",
+      "method": "Loss events: for each species called lost, the highest ancestor on the Upham tree whose called descendants (intact, partly intact, or lost) are all lost. Sister clade: the called, non-lost descendants of that node's parent. Events with the same sister species were pooled into one contrast (the loss side is the mean of the event means), and contrasts were formed from the smallest parent clade outward, each dropping sister species already used by a contrast nested inside it (6 contrasts pool events; 3 lose sister species this way). Clade means of the log10 residual from the phylogenetic regression of lifespan on mass; one-sided sign and Wilcoxon signed-rank tests on the 12 contrast differences."
+    },
+    {
+      "heading": "RefSeq gene annotations agree with the loss calls, and hystricognath rodents keep the gene.",
+      "body": "Among species with NCBI RefSeq annotation, 101 of 112 called intact (90%) have a *TNFRSF6B* gene model. Of 34 called lost, only 5 have one (dromedary, alpaca, a galago, the southern tamandua, and the baiji), and all 5 models are flagged as low-quality proteins, meaning that RefSeq had to correct frameshifts or stop codons in the genome to build them (Fig. 1F). The rodent losses do not cover the whole order. All 15 hystricognath rodents called, including the guinea pig, chinchilla, degu, and naked mole-rat, keep the gene, while 44 of the 47 other rodents lack it.",
+      "limitations": "RefSeq and TOGA often annotate the same assemblies, so the two are not independent, and a missing NCBI gene can be an annotation gap. Neither source was checked against raw sequencing reads here, and the low-quality flag was checked only for the models of species called lost.",
+      "data": "NCBI Datasets v2 ortholog lists for *TNFRSF6B* (Gene ID 8771) and *ARL5A* (Gene ID 26225), protein product reports, and E-utilities protein FASTA headers, retrieved December 27, 2026.",
+      "method": "A species counts as RefSeq-annotated if NCBI lists an *ARL5A* ortholog for it, a gene kept across mammals. A *TNFRSF6B* model is low quality if every protein of the gene carries \"LOW QUALITY PROTEIN\" in its FASTA header. Hystricognath families from AnAge."
+    }
+  ],
+  "against": [
+    {
+      "heading": "In people, higher blood DcR3 goes with higher mortality and worse aging, so the useful direction is unknown.",
+      "body": "In a serum proteomic study, lower DcR3 went with longer survival in the offspring of centenarians and their peers, and in an Italian population cohort higher DcR3 went with higher mortality (log hazard ratio 0.36, P 0.004) [9]. In UK Biobank, higher plasma DcR3 was associated with 196 later diseases, all in the harmful direction [10]. Many mice made to express human DcR3 throughout the body develop a lupus-like syndrome after 5 to 6 months of age [11]. None of these studies tests whether keeping the gene matters across species. Together, though, they show that raising DcR3 is not an obvious route to a longer life, and that blood levels in people may track disease rather than protection."
+    },
+    {
+      "heading": "The association is not significant within rodents, where most of the losses are.",
+      "body": "Rodents account for 44 of the 69 losses. Among the 62 rodents alone, the effect had a similar size but a wide interval (t −1.31, P 0.20). Because nearly all non-hystricognath rodents lack the gene, the within-rodent comparison is close to a single contrast between hystricognaths and the rest, which differ in many other ways. Much of the evidence therefore comes from comparisons between orders and from the smaller events outside rodents."
+    },
+    {
+      "heading": "An independent lifespan measure does not confirm the association.",
+      "body": "Life expectancy in zoos [8], matched to 95 species with clear calls, included only 4 species with the loss. The estimate pointed the same way (0.727-fold) but was not significant (t −1.11, P 0.27). Until a lifespan measure collected independently of AnAge maximum lifespan, with more lost species, shows the same effect, the association rests on one type of record."
+    },
+    {
+      "heading": "Losing the gene may follow short generations rather than cause short lives.",
+      "body": "Short-lived mammals breed quickly and their genes change fast, so genes under weak constraint may decay more often in these lineages, whatever their function. The association held with the genome-wide share of lost genes and the substitution distance as covariates (t −3.76 with substitution rate), but these measures are genome-wide and may not capture how much this particular gene was needed. The comparison cannot separate a gene that helps long life from a gene that is simply easier to lose in fast-reproducing lineages."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Replicate in new species and records",
+        "plan": "Test the association in species added to TOGA after this analysis and with survival data from zoos and field studies that include more species with the loss, using the same model and covariates.",
+        "outcomes": "A similar effect in new species and in a second lifespan measure would make the association hard to explain by the current sample. A weaker effect of the same sign would suggest that the estimate here is inflated, and no effect would leave it as a feature of AnAge records."
+      },
+      {
+        "title": "Restore the gene in mice",
+        "plan": "Insert *TNFRSF6B* with its own regulatory DNA from a hystricognath rodent or from humans into the mouse genome at the matching location, and follow age-related inflammation, autoimmunity, and lifespan in both sexes.",
+        "outcomes": "Less age-related inflammation and a longer life would support a protective role. No change would argue that the gene's loss marks fast life histories without shaping them. Autoimmunity or shorter life would point the other way, as forced overexpression did."
+      },
+      {
+        "title": "Ask human genetics",
+        "plan": "Test carriers of rare loss-of-function variants in *TNFRSF6B* in large biobanks for lifespan, parental lifespan, and inflammatory disease, and use variants that set plasma DcR3 levels to estimate their effect on survival.",
+        "outcomes": "Shorter lives or more inflammatory disease in carriers would match the pattern across species. No effect would leave the pattern specific to differences between species, and an effect of higher genetically set DcR3 on mortality would argue against raising it."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would losing a decoy receptor shorten life?",
+      "a": "It is not known. DcR3 mops up FasL, LIGHT, and TL1A, so species without it may run stronger death and inflammatory signaling through these ligands, which could add to tissue damage over time. Short-lived species may also tolerate the loss more easily because they live too briefly for the damage to matter. Experiments that restore the gene in a species lacking it can separate these ideas."
+    },
+    {
+      "q": "Does it matter for research that mice lack the gene?",
+      "a": "DcR3 is studied as a marker and a possible treatment in sepsis, autoimmunity, and cancer. Because mice and rats have no gene of their own, researchers add the human gene, often in one cell type [12], so the native regulation of the protein is never modeled. Hystricognath rodents, such as the guinea pig, keep the gene and may be better models for these questions."
+    }
+  ],
+  "prior_art": "Mouse and rat genomes are well known to lack *TNFRSF6B*, a gap usually raised as a limit on knockout studies [1][2]. A recent review attributes its absence in rodents to an evolutionary gene deletion [2], and studies of DcR3 in mice therefore add the human gene [11][12]. A survey of gene erosion in 58 mammals listed its loss in five muroid rodents [3], and the evolutionary rate of the gene tracks lifespan in Pacific rockfishes [4]. We add the mammal-wide count of about 19 independent losses outside as well as inside rodents, their association with shorter lifespan for body size under phylogenetic control, and the observation that hystricognath rodents keep the gene.",
+  "data": [
+    {
+      "name": "TOGA, human (hg38) reference",
+      "detail": "Gene-level loss classes for 681 mammal assemblies in the public TOGA tables as served on December 26, 2026; the method is described by Kirilenko et al. 2023.",
+      "links": [
+        {
+          "label": "genome.senckenberg.de/download/TOGA",
+          "url": "https://genome.senckenberg.de/download/TOGA/human_hg38_reference/"
+        }
+      ]
+    },
+    {
+      "name": "AnAge build 15",
+      "detail": "Maximum longevity, adult body mass, female maturity, and record origin of mammals (Human Ageing Genomic Resources).",
+      "links": [
+        {
+          "label": "genomics.senescence.info",
+          "url": "https://genomics.senescence.info/species/"
+        }
+      ]
+    },
+    {
+      "name": "Mammal time tree (Upham et al. 2019)",
+      "detail": "Node-dated DNA-only maximum clade credibility tree.",
+      "links": [
+        {
+          "label": "github.com/n8upham/MamPhy_v1",
+          "url": "https://github.com/n8upham/MamPhy_v1"
+        }
+      ]
+    },
+    {
+      "name": "UCSC hg38 447-way alignment tree",
+      "detail": "Substitution-scaled tree of 447 mammal genomes, used for root-to-tip substitution distance.",
+      "links": [
+        {
+          "label": "hgdownload.soe.ucsc.edu",
+          "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/cactus447way/"
+        }
+      ]
+    },
+    {
+      "name": "Zoo life expectancy (Vincze et al. 2022)",
+      "detail": "Species-level life expectancy and body mass from zoo records.",
+      "links": [
+        {
+          "label": "github.com/OrsolyaVincze/VinczeEtal2021Nature",
+          "url": "https://github.com/OrsolyaVincze/VinczeEtal2021Nature"
+        }
+      ]
+    },
+    {
+      "name": "NCBI RefSeq (Datasets v2 and E-utilities)",
+      "detail": "Ortholog lists, protein models, and their quality flags for *TNFRSF6B* and *ARL5A*.",
+      "links": [
+        {
+          "label": "ncbi.nlm.nih.gov/datasets",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/"
+        }
+      ]
+    }
+  ],
+  "sketch": "sketches/dcr3-lifespan.svg",
+  "references": [
+    {
+      "n": 1,
+      "text": "Hsieh and Lin 2017, Journal of Biomedical Science. “Decoy receptor 3: an endogenous immunomodulator in cancer growth and inflammatory reactions.”",
+      "url": "https://doi.org/10.1186/s12929-017-0347-7"
+    },
+    {
+      "n": 2,
+      "text": "Abbas et al. 2025, Frontiers in Immunology. “Mechanistic and therapeutic dimensions of DcR3-mediated immunomodulation in sepsis.”",
+      "url": "https://doi.org/10.3389/fimmu.2025.1750066"
+    },
+    {
+      "n": 3,
+      "text": "Turakhia et al. 2020, Nucleic Acids Research. “A fully-automated method discovers loss of mouse-lethal and human-monogenic disease genes in 58 mammals.”",
+      "url": "https://doi.org/10.1093/nar/gkaa550"
+    },
+    {
+      "n": 4,
+      "text": "Kolora et al. 2021, Science. “Origins and evolution of extreme life span in Pacific Ocean rockfishes.”",
+      "url": "https://doi.org/10.1126/science.abg5332"
+    },
+    {
+      "n": 5,
+      "text": "Kirilenko et al. 2023, Science. “Integrating gene annotation with orthology inference at scale.”",
+      "url": "https://doi.org/10.1126/science.abn3107"
+    },
+    {
+      "n": 6,
+      "text": "Tacutu et al. 2018, Nucleic Acids Research. “Human Ageing Genomic Resources: new and updated databases.”",
+      "url": "https://doi.org/10.1093/nar/gkx1042"
+    },
+    {
+      "n": 7,
+      "text": "Upham et al. 2019, PLOS Biology. “Inferring the mammal tree: species-level sets of phylogenies for questions in ecology, evolution, and conservation.”",
+      "url": "https://doi.org/10.1371/journal.pbio.3000494"
+    },
+    {
+      "n": 8,
+      "text": "Vincze et al. 2022, Nature. “Cancer risk across mammals.”",
+      "url": "https://doi.org/10.1038/s41586-021-04224-5"
+    },
+    {
+      "n": 9,
+      "text": "Sebastiani et al. 2021, Aging Cell. “Protein signatures of centenarians and their offspring suggest centenarians age slower than other humans.”",
+      "url": "https://doi.org/10.1111/acel.13290"
+    },
+    {
+      "n": 10,
+      "text": "Cao et al. 2025, Genome Medicine. “Proteomic landscape of multidimensional aging phenotypes.”",
+      "url": "https://doi.org/10.1186/s13073-025-01558-x"
+    },
+    {
+      "n": 11,
+      "text": "Han et al. 2007, Arthritis & Rheumatism. “Overexpression of human decoy receptor 3 in mice results in a systemic lupus erythematosus-like syndrome.”",
+      "url": "https://doi.org/10.1002/art.22978"
+    },
+    {
+      "n": 12,
+      "text": "Lee et al. 2026, International Journal of Molecular Sciences. “DcR3 suppresses lipopolysaccharide-induced aggresome-like structures in macrophages via inhibition of reactive oxygen species and p38 MAPK.”",
+      "url": "https://doi.org/10.3390/ijms27146433"
+    }
+  ]
+}

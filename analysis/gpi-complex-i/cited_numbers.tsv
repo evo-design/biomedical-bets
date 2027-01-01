@@ -1,0 +1,14 @@
+number	field	source	note
+-2.5	figures[0].caption; evidence[0].method	parameter	protein z-score cutoff for a low call (01_extract.py)
+2.5	evidence[0].body	parameter	protein z-score cutoff for a low call, in standard deviations (01_extract.py)
+80	evidence[0].method; evidence[3].method; data	parameter	minimum percentage of lines in which a protein must be measured (01_extract.py)
+0.6	evidence[0].method	parameter	minimum allele fraction for a loss-of-function call (01_extract.py)
+0.25	evidence[0].method	parameter	relative copy number below which a gene is called deeply deleted (01_extract.py)
+1	evidence[0].method	parameter	RNA-null cutoff in log2(TPM+1) (01_extract.py); also the +1 in log2(TPM+1)
+3	evidence[0].method	parameter	minimum median log2(TPM+1) for a gene to be eligible for an RNA-null call (01_extract.py)
+10	evidence[1].method	parameter	minimum number of lines for a lineage to get its own indicator (02_analysis.py)
+90	evidence[2].body	parameter	minimum percentage of RNAi lines in which a gene must be measured for the genome-wide RNAi rank (02_analysis.py)
+95	evidence[1].body	parameter	confidence level of the interval
+8,498	data	identifier	number of proteins in the name of the ProCan averaged matrix file
+495	prior_art	[4]	Abecunas et al. 2024 analysed DepMap CRISPR data for 495 CCLE lines (Results)
+1.5	terms.levels[1].outcomes	parameter	fold-depletion threshold at or below which the knockout experiment would confine the link to the screens

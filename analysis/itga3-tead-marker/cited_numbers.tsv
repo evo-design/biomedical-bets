@@ -1,0 +1,22 @@
+number	field	source	note
+95	figures; evidence	parameter	confidence level of all intervals
+9013	evidence[1].method	parameter	seed of the donor split (01_extract.py)
+30	summary; evidence; figures	parameter	GI50 ceiling in µM (largest GI50 in the source data) and minimum tumours per TCGA cancer type
+0.5	summary; evidence; figures	parameter	TEAD1 dependency threshold on the gene effect (−0.5); organoid log fold change threshold
+15	figures[0].caption	parameter	lower percentile cut-off of ITGA3 in discovery donors
+85	figures[0].caption	parameter	upper percentile cut-off of ITGA3 in discovery donors
+3	evidence[0].method	parameter	minimum lines per lineage indicator
+9	evidence[1].body	parameter	minimum donors per lineage in the split
+0.33	evidence[1].method	parameter	share of donors held out per lineage
+2,000	evidence[3].method	parameter	bootstrap resamples for prediction gains
+1,000	evidence[0].body	parameter	within-lineage permutations
+40	terms.levels[1].plan	parameter	proposed number of models (40 to 60)
+60	terms.levels[1].plan	parameter	proposed number of models (40 to 60)
+283	summary; evidence[0].body; prior_art; data	[1]	cell lines in the Fig. 1i source data and figure legend of Chapeau et al. (also computed: iag_n_source)
+0.662	evidence[0].body	[1]	Spearman r of the four-gene score with GI50 stated in the Fig. 1i source data (-0.6617); recomputed as iag_rho_fourpub_gi50_all
+10	figures[1].caption	parameter	log10 GI50 in the prediction models
+1	terms.levels[1].outcomes	parameter	odds ratio interval above 1
+263	evidence[0].body	[1]	cell-line count in the main text of Chapeau et al. (Results, Fig. 1i paragraph); the Fig. 1i legend and source data give 283
+22	summary; prior_art	[14]	genes in the YAP/TAZ signature profiled in bulk tumors (AACR 2026 abstract 1028)
+23	prior_art	[14]	cancer cell lines treated with IAG933 or VT107 (AACR 2026 abstract 1028)
+30	prior_art	[14]	patient-derived spheroid cultures treated with IAG933 or VT107 (AACR 2026 abstract 1028); 30 is also the GI50 ceiling parameter above

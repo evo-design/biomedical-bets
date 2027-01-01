@@ -1,0 +1,147 @@
+{
+  "slug": "btbd9-arhgap21",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Neurology",
+  "modality": "Gene function",
+  "topics": ["Restless legs syndrome", "Rho GTPases", "Genetic interactions"],
+  "title": "The restless-legs gene *BTBD9* may act with *ARHGAP21*, its top HAP1 genetic partner, in a Rho GTPase module",
+  "short": "BTBD9 and ARHGAP21",
+  "card": "The restless-legs gene *BTBD9* may work with the Rho-inactivating protein ARHGAP21. *ARHGAP21* is its closest genetic partner in HAP1 cells, and *BTBD9* varies opposite to *RHOA* and its activators.",
+  "significance": "*BTBD9*, a major genetic risk gene for restless legs syndrome, may work with ARHGAP21 in a module that restrains Rho signaling. ARHGAP21 switches off the Rho GTPases that shape the cytoskeleton. In genetic-interaction profiles of a human cell line, *ARHGAP21* is the gene that behaves most like *BTBD9*, and the two also correlate in cancer cell lines set aside for testing and in RNAi screens. *BTBD9* varies opposite to *RHOA* and to the genes that switch RhoA on. BTBD9 is known as a ubiquitin-ligase adaptor linked to sleep, iron stores, and cell migration, but its job in cells is unsettled. The result would be interesting because it would give this disease gene a defined place in cytoskeletal signaling and a short list of partners to test.",
+  "summary": "We propose that *BTBD9*, a gene tied to restless legs syndrome and periodic limb movements in sleep [1], may act with the Rho GTPase-activating protein (RhoGAP) ARHGAP21 in a module that restrains Rho GTPase signaling (Fig. 1A). BTBD9 is a substrate adaptor of the CUL3 ubiquitin ligase. In cancer cells, it targets the protein TNFAIP1 for degradation and limits migration without changing RhoA levels [2]. It also binds the adaptors KCTD10, KCTD13, and TNFAIP1 [3], and a 2026 study tied it to sleep through ubiquitination of the enzyme IMPDH2 in the basal forebrain [4]. Those three adaptors, called BACURDs, direct CUL3 to degrade RhoA [5], and loss of KCTD10 or CUL3 raises cellular F-actin [6]. Genome-wide co-dependency profiling ties ARHGAP21 and ARHGAP35 to the cell-surface proteins KIRREL1, NRP1, and PLXNA1 [7]. No study has described a link between BTBD9 and these RhoGAPs.\n\nWe compared *BTBD9* with every other gene in HAP1 genetic-interaction profiles across 222 query genes [8] and in CRISPR fitness effects of cancer cell lines from DepMap [9]. The DepMap lines were split by patient into 700 discovery and 347 held-out lines and adjusted for lineage and technical covariates. In HAP1, *ARHGAP21* is the top partner of *BTBD9* (correlation 0.450) among 15,353 genes on other chromosomes, and *BTBD9* is the top partner of *ARHGAP21* in return. The next partners of *BTBD9* are the BACURD gene *KCTD10* (0.391), *SPTAN1*, and *MYO9B* (0.377), a myosin with its own RhoGAP domain (Fig. 1B). *ARHGAP21* also ranked first in the discovery lines (0.245) and across all 1,047 adjusted lines (0.229), and the correlation held in the held-out lines (0.182, P = 0.0012) (Fig. 1D). Two exploratory analyses extend the pattern. The most negative HAP1 partners of *BTBD9* are *GNA13*, *ARHGEF12*, *GNA12*, and *ARHGEF11*, which encode the G proteins and exchange factors that switch RhoA on. In every DepMap CRISPR version, *RHOA* itself is the most negative partner of *BTBD9* (−0.290 to −0.311) (Fig. 1B, D). In the HAP1 screens of the actin genes *ACTB* and *ACTG1*, *BTBD9* and *ARHGAP21* both had some of their most negative scores (Fig. 1C).\n\nAll of the evidence is genetic and comes from dividing cancer and haploid cells, and it has limits. Without adjustment, *ARHGAP21* ranks 9th among the DepMap partners of *BTBD9*, and in held-out lines it ranks 66th. In RNAi screens [10], its correlation (0.241) ranks 217th, and *MYO9B* shows no correlation (−0.005). The shared neighbors of the pair are enriched for Rho GTPase-cycle genes and, in HAP1, for Hippo signaling genes. The CDC42, RHOA, and RAC1 cycles are represented by largely the same RhoGAP genes, so the data point to Rho-family signaling in general (Fig. 1E). Because knocking down *BTBD9* left RhoA protein unchanged [2], a shared role is unlikely to involve BTBD9 degrading RhoA. Nothing here tests neurons, sleep, or iron. The most direct test would be to measure active RhoA, CDC42, and RAC1, along with actin structure, in cells lacking *BTBD9*, *ARHGAP21*, or both.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "after": 2,
+      "alt": "Five-panel figure: a diagram linking BTBD9 to the RhoGAPs ARHGAP21, MYO9B, and ARHGAP35 and opposing the GNA12/13, ARHGEF11/12, and RHOA activation chain; bars of the strongest positive and negative HAP1 partners of BTBD9; a scatter of BTBD9 and ARHGAP21 scores across 298 HAP1 screens with the actin-gene screens at the lower left; dots showing BTBD9 correlations with ARHGAP21, MYO9B, and RHOA in six data sets; and bars of Reactome enrichment for Rho GTPase cycles and Hippo signaling.",
+      "caption": "*BTBD9* co-varies with RhoGAP genes and opposite to RhoA and its activators. (A) The genes. Blue lines, positive co-variation in HAP1 genetic-interaction profiles; magenta dashed lines, negative co-variation with the RhoA activation chain (shaded); gray lines, physical association of BTBD9 with the CUL3 ligase and the BACURD adaptors KCTD10 and KCTD13. (B) The six strongest positive and negative HAP1 partners of *BTBD9* among genes on other chromosomes (correlations across 222 query genes); blue, RhoGAP genes; violet, *KCTD10*; magenta, RhoA activators. (C) Scores of *BTBD9* and *ARHGAP21* in each of 298 HAP1 query screens; magenta, the screens of *ACTB* (two) and *ACTG1*. (D) Correlations of *BTBD9* with *ARHGAP21*, *MYO9B*, and *RHOA* in HAP1, 700 discovery and 347 held-out DepMap lines, all 1,047 adjusted lines, 1,178 lines without adjustment, and DEMETER2 RNAi screens (unadjusted); numbers give the rank of *ARHGAP21* among partners of *BTBD9*. *RHOA* is not scored in the HAP1 library. (E) Reactome enrichment of the top 100 shared neighbors of *BTBD9* and *ARHGAP21* (ranked by the weaker of the two correlations, chromosomes 6 and 10 excluded) in HAP1, discovery, and held-out lines; numbers give the genes in each set. The negative partners in B and D and the actin screens in C are exploratory analyses."
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "In HAP1 genetic-interaction profiles, *BTBD9* and *ARHGAP21* are each other's top partner.",
+      "body": "The 2026 HAP1 map scores library genes across 298 query screens [8]. We averaged these to 222 query genes and kept the 17,263 library genes with unique current gene symbols. *ARHGAP21* correlates with *BTBD9* at 0.450 (P = 1.9 × 10⁻¹²), first among 15,353 genes on other chromosomes, and *BTBD9* is first among 15,590 for *ARHGAP21*. The next partners of *BTBD9* are *KCTD10* (0.391), *SPTAN1* (0.387), *MYO9B* (0.377), and *AMOT* (0.375). With *MYO9B* held fixed, the partial correlation of the pair was 0.382. In an exploratory analysis of the 298 single screens, the two genes' scores correlate at 0.447. The *ACTG1* screen and one *ACTB* screen give *BTBD9* its two most negative scores of 298, and the two *ACTB* screens rank 3rd and 7th for *ARHGAP21* (Fig. 1B, C).",
+      "limitations": "HAP1 is one near-haploid cell line, and its profiles span 222 query genes, so a few strong queries can drive a correlation.",
+      "data": "Billmann et al. 2026, Data S8 (HAP1 genetic-interaction matrix, 298 query screens); HGNC (December 18, 2026)",
+      "method": "Repeated screens of a query were averaged and missing scores set to 0. Correlations are Pearson across the 222 queries. Genes were matched to current HGNC protein-coding symbols and limited to those also measured in nearly all DepMap discovery lines, and partners on the query gene's own chromosome were excluded. The partial correlation is first order."
+    },
+    {
+      "heading": "In cancer cell lines, the *BTBD9*–*ARHGAP21* correlation holds in held-out lines and is positive in RNAi screens.",
+      "body": "After adjustment, *ARHGAP21* was the top partner of *BTBD9* in 700 discovery lines (0.245, P = 1.5 × 10⁻¹⁰) and in all 1,047 lines (0.229), and correlated at 0.182 in 347 held-out lines (P = 0.0012). Adding the BACURD genes *TNFAIP1*, *KCTD10*, and *KCTD13* as covariates left the correlation at 0.201 across all 1,047 lines. *MYO9B* ranked second in the discovery and all-line sets (0.237 and 0.212). In DEMETER2 RNAi screens [10], *BTBD9* and *ARHGAP21* correlated at 0.241 across 597 lines, and at 0.218 in the 446 adjusted panel lines with RNAi scores for both genes (Fig. 1D).",
+      "limitations": "Without adjustment, *ARHGAP21* ranks 9th, and in the held-out and RNAi sets it ranks 66th and 217th. It is therefore a consistent partner but the top partner only in HAP1 and in the adjusted discovery and all-line sets.",
+      "data": "DepMap Public 24Q4 (CRISPRGeneEffect, Model, protein-coding expression, inferred model efficacy and growth rate); DEMETER2 combined RNAi dependency scores (McFarland et al. 2018)",
+      "method": "Keeping one line per patient, from lineages with at least 9 patients, gave 1,047 lines. A third of each lineage's patients were held out with a fixed seed. Gene effects were rank-transformed and residualized on lineage and on percentile ranks of screen library, model efficacy, growth rate, the line's median and spread of gene effects and of RNA, a proliferation score, and an epithelial-mesenchymal score. DepMap ranks count partners on other chromosomes among protein-coding genes measured in more than 98% of discovery lines. RNAi ranks count genes on any chromosome measured in at least 100 lines with *BTBD9*. P values use t tests with residual degrees of freedom."
+    },
+    {
+      "heading": "*BTBD9* varies opposite to *RHOA* and to the genes that switch RhoA on (exploratory).",
+      "body": "The four most negative HAP1 partners of *BTBD9* are *GNA13* (−0.472), *ARHGEF12* (−0.444), *GNA12* (−0.405), and *ARHGEF11* (−0.400), which encode the G-protein α subunits Gα12 and Gα13 and the exchange factors through which they activate RhoA. *GNA13* and *ARHGEF12* are also the two most negative partners of *ARHGAP21*. *RHOA* is not scored in the HAP1 library, but in DepMap it is the most negative partner of *BTBD9* in the discovery (−0.311), held-out (−0.301), all-adjusted (−0.307), and unadjusted (−0.290) sets, out of 16,221 genes each time. Without adjustment, the next most negative are *RIC8A* (−0.262), a chaperone of G-protein α subunits, and *DAPK3* (−0.244). *RHOA* is also the second most negative adjusted partner of *ARHGAP21* (−0.282) (Fig. 1B, D).",
+      "limitations": "Negative co-variation is a genetic pattern and does not show that BTBD9 lowers RhoA activity. In RNAi screens *BTBD9* and *RHOA* do not correlate (0.012).",
+      "data": "Billmann et al. 2026, Data S8; DepMap Public 24Q4; DEMETER2",
+      "method": "Ranks from the bottom count the most negative correlations among the same partner sets as in the first two items."
+    },
+    {
+      "heading": "The shared neighbors of *BTBD9* and *ARHGAP21* are enriched for Rho GTPase-cycle genes in all three panels.",
+      "body": "We ranked genes by the weaker of their two correlations. The HAP1 top 100 starts with *AMOT*, *KIRREL1*, *CTNNA1*, *SPTAN1*, and *LATS2*, and it holds 8 genes each of the Reactome CDC42 (P = 4.9 × 10⁻⁶), RHOA, and RAC1 GTPase cycles, 16 of all Rho GTPase cycles, and 4 of 18 Hippo signaling genes (P = 5.7 × 10⁻⁶). The discovery and held-out lists hold 8 and 7 CDC42-cycle genes. The CDC42, RHOA, and RAC1 hits largely overlap (for example *ARHGAP35*, *ARHGAP5*, and *MYO9B* count in all three), so these sets do not single out one GTPase. Seven genes are in all three lists (*ARHGAP35*, *ARHGAP5*, *FRYL*, *LATS2*, *MYO9B*, *PDCD10*, and *SPTBN1*), and three of them are RhoGAP genes. Without adjustment, *MYO9B* and *CUL3* lead the DepMap list (Fig. 1E).",
+      "limitations": "The enrichment is shared across Rho GTPases and extends to Hippo signaling in HAP1, so it does not single out one GTPase.",
+      "data": "Billmann et al. 2026, Data S8; DepMap Public 24Q4; Reactome pathways (December 25, 2026)",
+      "method": "Genes on chromosomes 6 and 10 were excluded. Hypergeometric tests compare each top-100 list with the 14,728 ranked genes; P values are one-sided. Benjamini-Hochberg q values within each panel, across 2,080 pathways, were below 0.05 for the CDC42, RAC1, and all Rho GTPase-cycle sets in all three panels."
+    }
+  ],
+  "against": [
+    {
+      "heading": "Outside HAP1 and the adjusted discovery and all-line sets, *ARHGAP21* is a consistent partner of *BTBD9* but not the top one.",
+      "body": "Without adjustment across 1,178 DepMap lines, *ARHGAP21* ranks 9th among partners of *BTBD9* (0.213). In the 347 held-out lines it ranks 66th, and in RNAi screens its correlation of 0.241 ranks 217th of 16,095. *MYO9B*, the strongest RhoGAP neighbor in CRISPR data, shows no RNAi correlation with *BTBD9* (−0.005). The correlation is positive and of similar size in every cell-line set, but the pair ranks first only in HAP1 and the adjusted discovery and all-line sets."
+    },
+    {
+      "heading": "Knocking down *BTBD9* in cancer cells left RhoA protein and proliferation unchanged.",
+      "body": "In the study that defined CRL3-BTBD9 as a TNFAIP1 ligase, *BTBD9* knockdown promoted migration through TNFAIP1 without changing RhoA protein, and silencing neither *BTBD9* nor *TNFAIP1* affected proliferation [2]. In DepMap, loss of *BTBD9* has a small average effect (mean gene effect −0.127, with 16 of 1,178 lines below −0.5). A shared role with ARHGAP21 would therefore have to work through RhoA activity or other Rho GTPases. Fitness correlations built on small effects can also reflect shared technical structure."
+    },
+    {
+      "heading": "The shared neighborhood spans Rho-family and Hippo signaling broadly and does not single out one GTPase.",
+      "body": "The CDC42, RHOA, and RAC1 GTPase cycles are enriched to the same degree, and the HAP1 list is led by Hippo and cell-junction genes (*AMOT*, *KIRREL1*, *CTNNA1*, *LATS2*). Co-dependency profiling already ties *ARHGAP21* and *ARHGAP35* to *KIRREL1*, *NRP1*, and *PLXNA1*, in a program that a review places within Hippo-pathway mechanotransduction [7]. *BTBD9* may therefore belong to that wider program rather than to a specific Rho pathway."
+    },
+    {
+      "heading": "All of the data come from dividing cells, with nothing on neurons, sleep, or iron.",
+      "body": "The restless-legs association of *BTBD9* points to neurons, iron stores, and sleep [1][4], whereas these screens measure growth of cancer and haploid cells. A Rho role in dividing cells may not operate in neurons, and the sleep mechanism through IMPDH2 [4] is unrelated to these data. Any role of the module in the disease has to be tested in neurons or animal models."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Measure Rho GTPase activity in knockout cells",
+        "plan": "Knock out *BTBD9*, *ARHGAP21*, or both in HAP1 cells and one adherent cancer line, and measure GTP-bound RhoA, CDC42, and RAC1, stress fibers, and F-actin, with matched controls and rescue by the wild-type genes.",
+        "outcomes": "If *BTBD9* loss raises active RhoA or another Rho GTPase, much as *ARHGAP21* loss does, and the double knockout shows no added effect, that would support a shared module. A change in only one GTPase would narrow the module to that GTPase, and no change in deep, well-controlled assays would count against a direct role in Rho signaling."
+      },
+      {
+        "title": "Test the genetic interaction with RhoA activators",
+        "plan": "Combine *BTBD9* loss with loss of *GNA13* or *ARHGEF12* in HAP1 cells and score growth and migration, alongside the same combinations with *ARHGAP21* loss.",
+        "outcomes": "If BTBD9 restrains RhoA, its loss should partly offset loss of the activators, as *ARHGAP21* loss would. Offsetting by only one of the two genes, or an additive effect, would point to separate roles."
+      },
+      {
+        "title": "Look for the module in neurons",
+        "plan": "In human stem cell-derived dopaminergic neurons, delete *BTBD9* or *ARHGAP21* and measure RhoA activity, neurite growth, and growth-cone shape, and check whether the two deletions resemble each other.",
+        "outcomes": "Matching changes in RhoA activity and neurite form after either deletion would support a neuronal role for the module. Changes after only one deletion would weaken the link in neurons, and no change in either would leave the module confined to dividing cells."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "What does a RhoGAP do?",
+      "a": "Rho GTPases such as RhoA, RAC1, and CDC42 are molecular switches that control the actin cytoskeleton, cell shape, and movement. Exchange factors switch them on, and GTPase-activating proteins (RhoGAPs) switch them off. ARHGAP21, ARHGAP35, ARHGAP5, and MYO9B are RhoGAPs, while Gα12 and Gα13 act through the exchange factors ARHGEF11 and ARHGEF12 to switch RhoA on."
+    },
+    {
+      "q": "Why would a restless-legs gene show up in screens of cancer cells?",
+      "a": "Genes that work in the same machinery tend to affect cell growth in the same way across many cell lines, whatever the tissue, so co-variation in screens can point to a gene's cellular job. Whether that job explains the disease has to be tested in neurons."
+    },
+    {
+      "q": "Does BTBD9 bind ARHGAP21?",
+      "a": "No direct contact has been reported, and the two proteins do not co-purify in the BioPlex 3.0 interaction map. BTBD9 binds the BACURD adaptors that direct CUL3 to RhoA [3][5]. That binding offers one route by which BTBD9 could shape Rho signaling without touching ARHGAP21."
+    }
+  ],
+  "prior_art": "A link between BTBD9 and the cytoskeleton has been proposed. CRL3-BTBD9 degrades TNFAIP1 to suppress migration of cancer cells independently of RhoA [2], and CUL3 with BACURD adaptors degrades RhoA [5] and controls actin assembly [6]. A 2026 review states that co-dependency profiling pairs *KIRREL1*, *NRP1*, and *PLXNA1* with *ARHGAP21* and *ARHGAP35* [7], without naming *BTBD9*. The co-variation itself already appears in public tables. The 2021 co-essentiality map places *BTBD9*, *ARHGAP21*, *MYO9B*, and *RHOA* in modules labeled with Hippo and Rho signaling (the smallest has seven genes, including *GNA13*, *ARHGEF12*, and *RIC8A*) [11], and the 2026 HAP1 map clusters *BTBD9* with *ARHGAP21*, *KCTD10*, and *KCTD13* in its supplement [8]. BioPlex records BTBD9 with KCTD13 and the Rho GTPase RND3 [12], and hu.MAP 3.0 groups BTBD9 with BACURD adaptors [13]. No study has reported *ARHGAP21* as the top genetic partner of *BTBD9*. We add the pairing itself, its replication in held-out cell lines and RNAi screens, the opposing pattern with RhoA and its activators, and the actin-screen scores.",
+  "data": [
+    {
+      "name": "Billmann et al. 2026, HAP1 genetic-interaction map (Data S8)",
+      "detail": "Corrected genetic-interaction scores of library genes in 298 query screens (222 query genes), from the supplement served by PubMed Central; 17,263 library genes with unique current HGNC symbols were analyzed.",
+      "links": [{"label": "doi.org/10.1016/j.cell.2026.03.044", "url": "https://doi.org/10.1016/j.cell.2026.03.044"}]
+    },
+    {
+      "name": "DepMap Public 24Q4",
+      "detail": "Chronos gene effects of 1,178 cell lines, model annotations, protein-coding expression, and inferred model efficacy and growth rate; 1,047 lines (one per patient) formed the discovery and held-out sets.",
+      "links": [{"label": "doi.org/10.25452/figshare.plus.27993248", "url": "https://doi.org/10.25452/figshare.plus.27993248"}]
+    },
+    {
+      "name": "DEMETER2 RNAi dependency scores",
+      "detail": "Combined gene-level dependency scores of 712 cell lines from three RNAi screening projects (McFarland et al. 2018).",
+      "links": [{"label": "doi.org/10.6084/m9.figshare.6025238.v6", "url": "https://doi.org/10.6084/m9.figshare.6025238.v6"}]
+    },
+    {
+      "name": "BioPlex 3.0",
+      "detail": "Protein co-purification networks of 293T and HCT116 cells (December 2019 releases).",
+      "links": [{"label": "bioplex.hms.harvard.edu", "url": "https://bioplex.hms.harvard.edu/interactions.php"}]
+    },
+    {
+      "name": "HGNC and Reactome",
+      "detail": "HGNC gene symbols, previous symbols, Entrez IDs, and chromosomes (December 18, 2026); Reactome pathway gene sets (December 25, 2026).",
+      "links": [{"label": "genenames.org", "url": "https://www.genenames.org/download/"},
+                {"label": "reactome.org", "url": "https://reactome.org/download-data"}]
+    }
+  ],
+  "references": [
+    {"n": 1, "text": "Stefansson et al. 2007, New England Journal of Medicine. “A genetic risk factor for periodic limb movements in sleep.”", "url": "https://doi.org/10.1056/NEJMoa072743"},
+    {"n": 2, "text": "Li et al. 2020, Signal Transduction and Targeted Therapy. “The CRL3BTBD9 E3 ubiquitin ligase complex targets TNFAIP1 for degradation to suppress cancer cell migration.”", "url": "https://doi.org/10.1038/s41392-020-0140-z"},
+    {"n": 3, "text": "Padovani et al. 2025, bioRxiv. “Control of myogenesis by the E3 ubiquitin ligase CUL3-BTBD9.”", "url": "https://doi.org/10.1101/2025.05.15.654347"},
+    {"n": 4, "text": "Gao et al. 2026, Cell Communication and Signaling. “BTBD9-driven IMPDH2 ubiquitination governs sleep homeostasis by gating adenosine metabolism in the basal forebrain.”", "url": "https://doi.org/10.1186/s12964-026-03117-2"},
+    {"n": 5, "text": "Chen et al. 2009, Molecular Cell. “Cullin mediates degradation of RhoA through evolutionarily conserved BTB adaptors to control actin cytoskeleton structure and cell movement.”", "url": "https://doi.org/10.1016/j.molcel.2009.09.004"},
+    {"n": 6, "text": "Funk et al. 2022, Cell. “The phenotypic landscape of essential human genes.”", "url": "https://doi.org/10.1016/j.cell.2022.10.017"},
+    {"n": 7, "text": "Hong et al. 2026, Advanced Science. “YAP/TAZ-TEAD as an executor of focal adhesion mechanotransduction suppressed by the Hippo pathway.”", "url": "https://doi.org/10.1002/advs.78240"},
+    {"n": 8, "text": "Billmann et al. 2026, Cell. “Global genetic interaction network of a human cell maps conserved principles and informs functional interpretation of gene co-essentiality profiles.”", "url": "https://doi.org/10.1016/j.cell.2026.03.044"},
+    {"n": 9, "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”", "url": "https://doi.org/10.1186/s13059-021-02540-7"},
+    {"n": 10, "text": "McFarland et al. 2018, Nature Communications. “Improved estimation of cancer dependencies from large-scale RNAi screens using model-based normalization and data integration.”", "url": "https://doi.org/10.1038/s41467-018-06916-5"},
+    {"n": 11, "text": "Wainberg et al. 2021, Nature Genetics. “A genome-wide atlas of co-essential modules assigns function to uncharacterized genes.”", "url": "https://doi.org/10.1038/s41588-021-00840-z"},
+    {"n": 12, "text": "Huttlin et al. 2021, Cell. “Dual proteome-scale networks reveal cell-specific remodeling of the human interactome.”", "url": "https://doi.org/10.1016/j.cell.2021.04.011"},
+    {"n": 13, "text": "Fischer et al. 2025, Molecular Systems Biology. “hu.MAP3.0: atlas of human protein complexes by integration of >25,000 proteomic experiments.”", "url": "https://doi.org/10.1038/s44320-025-00121-5"}
+  ],
+  "sketch": "sketches/btbd9-arhgap21.svg"
+}

@@ -1,0 +1,283 @@
+{
+ "slug": "afg3l2-species-gap",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Cell biology",
+ "modality": "Drug targets",
+ "topics": [
+  "Species differences",
+  "CRISPR screens",
+  "Mitochondria"
+ ],
+ "title": "Human and primate cells may need *AFG3L2* almost universally to grow, while mouse lines depend on it far less",
+ "short": "AFG3L2 species gap",
+ "card": "Knocking out *AFG3L2*, mutated in inherited ataxias, slows 98.6% of human cell lines, while most mouse lines depend on it far less. Mice keep a backup gene, *Afg3l1*, that humans lost.",
+ "significance": "Nearly all human and primate cell lines may grow poorly without the mitochondrial protease AFG3L2, while most mouse lines lose little without it. In public CRISPR screens, 98.6% of human cell lines depend on it. With matched human and mouse libraries, 21 of 23 human lines depend on it, compared with two of six mouse cancer lines, a gap exceeded by only four of 1,268 common-essential genes. Mice keep a backup subunit, Afg3l1, that humans carry only as a pseudogene. This would be interesting because mouse cells routinely stand in for human cells, and here they would understate what losing the gene does. Genetic studies of the protease would then need human cells or mice that also lack *Afg3l1*, as some disease models already do.",
+ "summary": "We propose that human and other primate cells need the mitochondrial protease AFG3L2 almost universally to grow at a normal rate, while mouse cell lines depend on it far less, possibly because mice keep a related backup subunit that humans have lost. AFG3L2 is the core subunit of the m-AAA protease, a quality-control enzyme of the inner mitochondrial membrane, and mutations in *AFG3L2* cause inherited ataxias [1][2]. Mice also make Afg3l1, a related subunit that humans carry only as a pseudogene, which is transcribed but not translated [3]. In mouse fibroblasts, Afg3l1 likely explains why depleting *Afg3l2* alone barely affects processing of the fusion protein OPA1 [4]. Mouse models of m-AAA protease deficiency are now built without *Afg3l1* to mimic the human situation [5][6][7]. Loss of AFG3L2 slows the growth of human cells [8][9], and two groups suggested that the extra subunit compensates in mouse cells [2][8]. The size of the species difference in cell fitness across many cell lines had not been reported.\n\nAcross public CRISPR knockout screens, nearly all human lines depend on *AFG3L2* (Fig. 1A). In DepMap 24Q4, 1,161 of 1,178 human cell lines (98.6%), nearly all from cancers, have a dependency probability of at least 0.5, and the median gene effect is -1.22 on a scale where -1 is the typical common-essential gene [10]. We placed every screen on one scale, 0 for the median nonessential gene and 1 for the median core-essential gene [11]. On this scale, *AFG3L2* scores a median of 0.91 in the 325 lines of the Sanger Project Score data release [12], 1.14 in 23 human screens from five studies that used the Toronto KnockOut (TKO) library [13][14][15][16][17], and 1.52 in monkey Vero E6 cells [17]. In six mouse cancer lines screened with the mouse version of the same library and scored the same way [18], the median is 0.17, and only RenCa (0.56) and B16 (0.52) reach 0.5. Eight further mouse screens used other libraries in six lines (a melanoma line, embryonic stem cells, fibroblasts, pro-B cells, and regulatory T cells). Each line scores 0.41 or less, although one of two screens in JM8 embryonic stem cells scores 0.93. Among 1,268 common-essential genes scored on both platforms, *AFG3L2* has the fifth-largest human-over-mouse gap (Fig. 1B). The typical common-essential gene, by contrast, scores higher in the mouse screens (0.85) than in the human ones (0.78). This rank is exploratory, because *AFG3L2* was one of many genes compared this way.\n\nThe human genome sequence agrees that the backup gene is broken. Aligned to the human *AFG3L1P* locus, mouse Afg3l1 protein matches 87.3% of its length. The strongest matching segment contains an in-frame stop codon, and two overlapping segments lie in different reading frames. As a control, human AFG3L2 aligned to its own gene matches 97.6% (Fig. 1C). The split is not absolute. In a second mouse library, 4T1 and CT26 cells depend on *Afg3l2* moderately (0.62 and 0.52) [19], and a 4T1 screen with a third library called it a hit [20]. Mice lacking *Afg3l2* die 16 days after birth [21], and mouse hematopoietic stem cells depend on it [22]. Afg3l1 therefore does not cover for Afg3l2 in every cell. Human cells lacking *AFG3L2* can be grown [23], so the human requirement is a fitness cost rather than strict lethality. The most direct test would be to knock out *Afg3l2* in mouse cancer lines with and without *Afg3l1*, and to express mouse Afg3l1 in human cells lacking *AFG3L2*. If the split holds, mouse cell lines would be poor stand-ins for human cells in genetic studies of the m-AAA protease.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Three-panel figure: AFG3L2 knockout effects per cell line in DepMap, Sanger Project Score, human TKO screens, and a monkey Vero screen, mostly above 0.5, against mouse mTKO screens, mouse Afg3l1, and other mouse libraries, mostly below 0.5, and a druggable-genome library at 0.52 and 0.62; a scatter of human TKO against mouse mTKO medians for 1,268 common-essential genes with AFG3L2 far above the diagonal; and tblastn matches of mouse Afg3l1 protein to the human AFG3L1P locus, with a stop codon and a frame change, compared with human AFG3L2 on its own gene.",
+   "caption": "Human and monkey cells depend on *AFG3L2* far more than mouse cells do, and the human copy of the backup gene is broken. (A) Knockout effect of *AFG3L2* in each cell line, scaled so that the median nonessential gene scores 0 and the median core-essential gene scores 1 (DepMap and Project Score values are rescaled the same way, so their counts differ from the dependency calls in the text); dashed line, 0.5; black ticks, medians. Blue, human; purple, monkey; mauve, mouse. Open circles show knockout of the mouse paralog *Afg3l1* in the same six mouse cancer lines. Numbers give lines at or above 0.5. (B) Median scaled score of 1,268 common-essential genes in 23 human TKO screens and six mouse mTKO screens, which share library design and scoring; dashed line, equal scores. *AFG3L2* has the fifth-largest human-minus-mouse gap (exploratory). (C) tblastn matches of mouse Afg3l1 protein to the human *AFG3L1P* locus and of human AFG3L2 protein to its own gene, plotted along the protein; light boxes are weaker matches that overlap stronger ones. Percentages give the share of the protein covered.",
+   "after": 2
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Nearly every human cancer line depends on *AFG3L2* in DepMap and in the Sanger Project Score.",
+   "body": "In DepMap 24Q4, 1,161 of 1,178 human cell lines (98.6%), nearly all from cancers, have a dependency probability of at least 0.5, and the median Chronos gene effect is -1.22, stronger than the -1 of the typical common-essential gene [10]. Rescaled with the Hart reference genes, the DepMap median is 0.88, and 95.2% of lines score at least 0.5. The Sanger Project Score used a different guide library and scoring method. Across the release's 325 lines, the median is 0.91, and 91.7% of lines score at or above 0.5. When the lines are scaled with DepMap's own control genes, these values rise to 1.21 and 96.3% [12].",
+   "limitations": "The two collections overlap, because DepMap 24Q4 gene effects also include the Project Score screens, reanalyzed with Chronos. Both are almost entirely cancer lines grown in culture. A fitness dependency means slower growth in a pooled screen, not cell death. Cancer lines may rely on mitochondrial quality control more than normal cells do.",
+   "data": "DepMap Public 24Q4 (CRISPRGeneEffect, CRISPRGeneDependency, Model); Sanger Project Score BAGEL Bayes factors (02a_BayesianFactors)",
+   "method": "A line depends on the gene if its scaled score is at least 0.5. Scaling sets the median nonessential gene (NEGv1) to 0 and the median core-essential gene (CEGv2) to 1 in each line [11]; the second Project Score scaling uses DepMap's Achilles common-essential and nonessential control genes instead."
+  },
+  {
+   "heading": "With the same library design and scoring, human lines need *AFG3L2* and mouse lines largely do not, one of the largest such gaps among essential genes.",
+   "body": "In 23 human TKO screens from five studies, scored with BAGEL [13][14][15][16][17], *AFG3L2* has a median of 1.14, and 21 lines score at least 0.5. The two below are a glioblastoma stem-like line (0.40) and RPE1 retinal cells (0.44). Two screens of HEK293 cells score 1.00 and 1.05. Monkey Vero E6 cells score 1.52 (Bayes factor 28.1) [17]. In the six mouse cancer lines of the mTKO screens [18], *Afg3l2* scores 0.56 in RenCa, 0.52 in B16, 0.19 in 4T1, 0.15 in EMT6, 0.05 in MC38-OVA, and -0.01 in CT26 cells (median 0.17). Among 1,268 DepMap common-essential genes with one-to-one mouse orthologs scored on both platforms, *AFG3L2* has the fifth-largest human-minus-mouse gap, 0.97, behind *DDX46*, *VARS1*, *RMP24*, and *NOP56*. The mouse screens are not weaker overall, since the typical common-essential gene scores 0.85 in them and 0.78 in the human screens.",
+   "limitations": "The six mouse lines are a small sample, and all were screened in one laboratory. Gaps between medians can also reflect differences in guide efficiency between the human and mouse libraries. The ranking is exploratory. When the mouse screens are compared with DepMap and the Project Score, the gap ranks lower (67th of 1,399 and 26th of 1,311 genes), because those platforms differ more from the mouse screens.",
+   "data": "BioGRID ORCS 2.0.19 screens 1259 to 1270 (mouse mTKO), 16, 17, 27 to 29, 141 to 143, 1020 to 1029, 1857, and 2061 to 2064 (human TKO), and 2065 (Vero E6); MGI HOM_MouseHumanSequence report; DepMap inferred common essentials",
+   "method": "Mouse genes were mapped to human genes through MGI homology classes with exactly one gene in each species, and each screen was scaled with the Hart reference genes. A mouse line's score is the mean of its two time points. The gap is the median over human screens (genes scored in at least 80% of them) minus the median over the six mouse lines (genes scored in all six)."
+  },
+  {
+   "heading": "Mouse cells screened with other libraries, cancer and non-cancer alike, depend little on *Afg3l2*, and none needs *Afg3l1* alone.",
+   "body": "Eight further mouse screens in six lines give *Afg3l2* scores of 0.41 in JM8 embryonic stem cells (the mean of two screens, at -0.11 and 0.93), 0.20 in NIH/3T3 fibroblasts, 0.07 in R1 embryonic stem cells, 0.02 in Ba/F3 pro-B cells (two screens, at 0.01 and 0.04), 0.00 in regulatory T cells, and -0.01 in YUMM1.7 melanoma cells (Fig. 1A). Knockout of *Afg3l1* scores 0.03 to 0.24 in the six mTKO lines and -0.15 to 0.26 across all 12 mouse lines in which it was measured, as expected if each paralog can cover for the other. The mouse Afg3l1 and Afg3l2 proteins are 71.6% identical over 772 residues.",
+   "limitations": "These screens differ in library, duration, and scoring (CRISPR score, MAGeCK, and CasTLE), so their scaled values compare less directly with the human screens than the mTKO values do. No screen removed both paralogs together.",
+   "data": "BioGRID ORCS 2.0.19 screens 2488 (YUMM1.7), 81 and 82 (Ba/F3), 578 and 579 (JM8), 345 (NIH/3T3), 2477 (R1), and 1483 (regulatory T cells); NCBI RefSeq NP_473411.2 and NP_081406.1",
+   "method": "Same scaling as above, applied to CRISPR scores (Ba/F3), CasTLE effects (NIH/3T3), log2 fold changes (YUMM1.7, R1, and regulatory T cells), and MAGeCK scores converted to -log10 values (JM8). *Afg3l1*, which has no human one-to-one partner, was scaled with the reference-gene medians of the same screen. Protein identity is from blastp."
+  },
+  {
+   "heading": "The human *AFG3L1P* locus cannot encode the mouse-type subunit.",
+   "body": "Aligned to 50 kb of hg38 around *AFG3L1P* on chromosome 16, mouse Afg3l1 protein matches 87.3% of its length in 14 segments (Fig. 1C). The strongest segment, residues 585 to 718 at 65.0% identity, contains an in-frame stop codon at residue 633. The segments that meet at residues 309 to 312 overlap by 13 nucleotides in the genome but lie in different reading frames (chr16:89,988,874), which marks a frameshift. As a control, human AFG3L2 protein aligned to its own gene on chromosome 18 matches 97.6% of its length. Its 14 segments at 90% identity or more contain no stop, and the few stops fall in weaker overlapping matches at 55.8% to 62.9% identity. This agrees with the report that human *AFG3L1* transcripts are not translated [3].",
+   "limitations": "The alignment does not model introns, so segment ends are approximate. The check covers this locus only and does not search the whole genome for another intact copy, although the human gene annotation lists none.",
+   "data": "UCSC hg38, chr16:89,960,001-90,010,000 and chr18:12,300,001-12,400,000; NCBI RefSeq NP_473411.2 (mouse Afg3l1) and NP_006787.2 (human AFG3L2)",
+   "method": "tblastn from BLAST+ 2.17.0 with an E-value cutoff of 1e-5 and no low-complexity filter. Stops are counted in the translated genome sequence of each segment; a frame change is two segments adjacent on the protein that touch or overlap on the genome (30 nucleotides or less apart) in different reading frames."
+  }
+ ],
+ "against": [
+  {
+   "heading": "In a second mouse library, 4T1 and CT26 cells depend on *Afg3l2* moderately, so the size of the gap depends partly on the library",
+   "body": "In the druggable-genome library of Martin and colleagues, *Afg3l2* scores 0.62 in 4T1 and 0.52 in CT26 cells grown in culture [19], compared with 0.19 and -0.01 for the same lines in the mTKO screens. A 4T1 screen with the GeCKO library also called it a hit [20]. Mouse cancer lines therefore do depend on *Afg3l2* in screens with some libraries. These values are still below the human medians of 0.88 to 1.14, so the claim is that mouse lines depend far less, not that they do not depend at all."
+  },
+  {
+   "heading": "Afg3l1 does not cover for Afg3l2 in every mouse cell, since mice lacking *Afg3l2* die young",
+   "body": "Mice without *Afg3l2* die 16 days after birth with defects in axon development [21], and mouse hematopoietic stem cells depend on *Afg3l2* in the body [22]. Tolerance in cultured mouse lines therefore does not extend to every tissue. The claim concerns the growth of cultured cells, not whole animals. No one has measured whether the tolerant lines make more Afg3l1 than the sensitive tissues do."
+  },
+  {
+   "heading": "The human requirement is a fitness cost rather than lethality, and some human lines tolerate the loss",
+   "body": "Human K562 and HeLa cells lacking *AFG3L2* were generated and propagated, including K562 cells that also lack the transporter gene *SLC25A39* [23]. Two of the 23 human TKO lines, RPE1 and one glioblastoma line, score below 0.5, and 17 of 1,178 DepMap lines have a dependency probability below 0.5. The species difference is a matter of degree. Most human lines are slowed a great deal, and most mouse lines are slowed little."
+  },
+  {
+   "heading": "The redundancy is published, its role in these lines is untested, and a drug would probably hit both subunits",
+   "body": "Afg3l1 is already known to compensate for Afg3l2 in mouse cells and models [4][5][6][7], so the new part is the size of the cell-fitness gap across screens. Afg3l1 levels in the tolerant lines were not measured, and no experiment has removed both paralogs from these lines or rescued human cells with Afg3l1. A small molecule against AFG3L2 would probably also inhibit Afg3l1, which is 70.5% identical to human AFG3L2, so mouse tests of such a drug need not understate its effects."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Remove both paralogs in mouse lines",
+    "plan": "Knock out *Afg3l2* with and without *Afg3l1* in tolerant mouse lines (CT26, MC38, and 4T1) and in the more sensitive RenCa line, and measure growth in competition assays, mitochondrial respiration, and OPA1 processing.",
+    "outcomes": "If losing both genes slows the tolerant lines as much as human lines are slowed by losing *AFG3L2*, redundancy would explain most of the gap. A partial slowdown would leave room for other differences between the species, and no added effect would argue against Afg3l1 as the cause."
+   },
+   {
+    "title": "Test mouse Afg3l1 in human cells",
+    "plan": "Express mouse Afg3l1 in human lines that depend strongly on *AFG3L2*, such as HCT116 and HeLa, then knock out *AFG3L2* and compare growth with cells carrying an empty vector.",
+    "outcomes": "Restored growth would show that the mouse subunit can stand in for AFG3L2 in human cells. Partial rescue would suggest that it covers some functions but not others, and no rescue would suggest that the species gap has another cause."
+   },
+   {
+    "title": "Relate Afg3l1 levels to dependency",
+    "plan": "Measure Afg3l1 mRNA and protein in the screened mouse lines and in primary mouse cells, and compare them with the strength of *Afg3l2* dependency in each.",
+    "outcomes": "Lower Afg3l1 in RenCa and B16, the two most dependent lines, would fit the buffering model. No relation would suggest that the gap reflects something other than the amount of the backup subunit."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Are other human-mouse fitness gaps explained by mouse-only gene copies?",
+   "a": "Four common-essential genes show a larger gap than *AFG3L2* on the same platform: *DDX46*, *VARS1*, *RMP24*, and *NOP56*. Whether any of them has a mouse-specific paralog, or whether their gaps reflect guide efficiency, has not been examined. Comparing large gaps with mouse-only paralogs across the genome would show how often redundancy of this kind makes mouse screens miss human dependencies."
+  },
+  {
+   "q": "Does this matter for drugs that target the m-AAA protease?",
+   "a": "No inhibitor of the m-AAA protease is in clinical testing. A drug that blocked both AFG3L2 and Afg3l1 would act on mouse cells much as on human cells. The main consequence is therefore for genetic studies. Knocking out *Afg3l2* in mouse cells or animals would understate the effect of losing *AFG3L2* in humans unless *Afg3l1* is removed as well."
+  }
+ ],
+ "prior_art": "The parts of the mechanism have been published. Human *AFG3L1* is transcribed but not translated [3]. Afg3l1 likely explains the mild effect of losing Afg3l2 on OPA1 processing in mouse fibroblasts, and human and mouse mitochondria carry different forms of the m-AAA protease [4]. Mouse disease models delete *Afg3l1* to mimic human AFG3L2 deficiency [5][6][7], two groups suggested that Afg3l1 compensates in mouse cells [2][8], and loss of AFG3L2 is known to impair the proliferation of human cells [9]. The screen values used here are public [10][12][13][14][15][16][17][18]. The cell-fitness split across human, monkey, and mouse screens had not been reported. On a matched platform, it is among the largest human-over-mouse gaps of any common-essential gene.",
+ "data": [
+  {
+   "name": "DepMap Public 24Q4",
+   "detail": "Chronos gene effect and dependency probability for 1,178 cell lines, model annotations, Achilles control genes, and inferred common essentials.",
+   "links": [
+    {
+     "label": "figshare 27993248",
+     "url": "https://plus.figshare.com/articles/dataset/DepMap_24Q4_Public/27993248"
+    }
+   ]
+  },
+  {
+   "name": "Sanger Project Score",
+   "detail": "BAGEL Bayes factors for 325 cell lines (essentiality matrices).",
+   "links": [
+    {
+     "label": "cog.sanger.ac.uk",
+     "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+    }
+   ]
+  },
+  {
+   "name": "BioGRID ORCS 2.0.19",
+   "detail": "Published CRISPR screens of 23 human lines with the TKO library, Vero E6 cells, six mouse cancer lines with the mTKO library, eight other mouse screens, and two mouse screens with a druggable-genome library.",
+   "links": [
+    {
+     "label": "orcs.thebiogrid.org",
+     "url": "https://orcs.thebiogrid.org/"
+    }
+   ]
+  },
+  {
+   "name": "MGI homology classes",
+   "detail": "HOM_MouseHumanSequence report, used to map mouse genes to human genes one to one (copy of December 21, 2026).",
+   "links": [
+    {
+     "label": "informatics.jax.org",
+     "url": "https://www.informatics.jax.org/downloads/reports/index.html"
+    }
+   ]
+  },
+  {
+   "name": "Hart reference genes",
+   "detail": "Core-essential (CEGv2) and nonessential (NEGv1) gene lists from the BAGEL repository.",
+   "links": [
+    {
+     "label": "github.com/hart-lab/bagel",
+     "url": "https://github.com/hart-lab/bagel"
+    }
+   ]
+  },
+  {
+   "name": "Genome and proteins",
+   "detail": "UCSC hg38 and NCBI RefSeq proteins NP_473411.2 (mouse Afg3l1), NP_081406.1 (mouse Afg3l2), and NP_006787.2 (human AFG3L2).",
+   "links": [
+    {
+     "label": "hgdownload.soe.ucsc.edu",
+     "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Pierson et al. 2011, PLoS Genetics. “Whole-exome sequencing identifies homozygous AFG3L2 mutations in a spastic ataxia-neuropathy syndrome linked to mitochondrial m-AAA proteases.”",
+   "url": "https://doi.org/10.1371/journal.pgen.1002325"
+  },
+  {
+   "n": 2,
+   "text": "Tulli et al. 2019, Journal of Medical Genetics. “Pathogenic variants in the AFG3L2 proteolytic domain cause SCA28 through haploinsufficiency and proteostatic stress-driven OMA1 activation.”",
+   "url": "https://doi.org/10.1136/jmedgenet-2018-105766"
+  },
+  {
+   "n": 3,
+   "text": "Kremmidiotis et al. 2001, Genomics. “Molecular and functional analyses of the human and mouse genes encoding AFG3L1, a mitochondrial metalloprotease homologous to the human spastic paraplegia protein.”",
+   "url": "https://doi.org/10.1006/geno.2001.6560"
+  },
+  {
+   "n": 4,
+   "text": "Ehses et al. 2009, Journal of Cell Biology. “Regulation of OPA1 processing and mitochondrial fusion by m-AAA protease isoenzymes and OMA1.”",
+   "url": "https://doi.org/10.1083/jcb.200906084"
+  },
+  {
+   "n": 5,
+   "text": "Wang et al. 2016, PLoS Genetics. “The mitochondrial m-AAA protease prevents demyelination and hair greying.”",
+   "url": "https://doi.org/10.1371/journal.pgen.1006463"
+  },
+  {
+   "n": 6,
+   "text": "Murru et al. 2019, Glia. “Astrocyte-specific deletion of the mitochondrial m-AAA protease reveals glial contribution to neurodegeneration.”",
+   "url": "https://doi.org/10.1002/glia.23626"
+  },
+  {
+   "n": 7,
+   "text": "Montoro-Gámez et al. 2023, Brain. “SARM1 deletion delays cerebellar but not spinal cord degeneration in an enhanced mouse model of SPG7 deficiency.”",
+   "url": "https://doi.org/10.1093/brain/awad136"
+  },
+  {
+   "n": 8,
+   "text": "Cesnekova et al. 2018, International Journal of Molecular Sciences. “Loss of mitochondrial AAA proteases AFG3L2 and YME1L impairs mitochondrial structure and respiratory chain biogenesis.”",
+   "url": "https://doi.org/10.3390/ijms19123930"
+  },
+  {
+   "n": 9,
+   "text": "Richter et al. 2015, Journal of Cell Biology. “Quality control of mitochondrial protein synthesis is required for membrane integrity and cell fitness.”",
+   "url": "https://doi.org/10.1083/jcb.201504062"
+  },
+  {
+   "n": 10,
+   "text": "Dempster et al. 2021, Genome Biology. “Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.”",
+   "url": "https://doi.org/10.1186/s13059-021-02540-7"
+  },
+  {
+   "n": 11,
+   "text": "Hart et al. 2017, G3. “Evaluation and design of genome-wide CRISPR/SpCas9 knockout screens.”",
+   "url": "https://doi.org/10.1534/g3.117.041277"
+  },
+  {
+   "n": 12,
+   "text": "Behan et al. 2019, Nature. “Prioritization of cancer therapeutic targets using CRISPR-Cas9 screens.”",
+   "url": "https://doi.org/10.1038/s41586-019-1103-9"
+  },
+  {
+   "n": 13,
+   "text": "Hart et al. 2015, Cell. “High-resolution CRISPR screens reveal fitness genes and genotype-specific cancer liabilities.”",
+   "url": "https://doi.org/10.1016/j.cell.2015.11.015"
+  },
+  {
+   "n": 14,
+   "text": "Steinhart et al. 2017, Nature Medicine. “Genome-wide CRISPR screens reveal a Wnt–FZD5 signaling circuit as a druggable vulnerability of RNF43-mutant pancreatic tumors.”",
+   "url": "https://doi.org/10.1038/nm.4219"
+  },
+  {
+   "n": 15,
+   "text": "MacLeod et al. 2019, Cell Reports. “Genome-wide CRISPR-Cas9 screens expose genetic vulnerabilities and mechanisms of temozolomide sensitivity in glioblastoma stem cells.”",
+   "url": "https://doi.org/10.1016/j.celrep.2019.03.047"
+  },
+  {
+   "n": 16,
+   "text": "Feng et al. 2022, Science Advances. “Genome-wide CRISPR screens using isogenic cells reveal vulnerabilities conferred by loss of tumor suppressors.”",
+   "url": "https://doi.org/10.1126/sciadv.abm6638"
+  },
+  {
+   "n": 17,
+   "text": "Chan et al. 2023, Heliyon. “Survival-based CRISPR genetic screens across a panel of permissive cell lines identify common and cell-specific SARS-CoV-2 host factors.”",
+   "url": "https://doi.org/10.1016/j.heliyon.2022.e12744"
+  },
+  {
+   "n": 18,
+   "text": "Lawson et al. 2020, Nature. “Functional genomic landscape of cancer-intrinsic evasion of killing by T cells.”",
+   "url": "https://doi.org/10.1038/s41586-020-2746-2"
+  },
+  {
+   "n": 19,
+   "text": "Martin et al. 2021, Science. “The adaptive immune system is a major driver of selection for tumor suppressor gene inactivation.”",
+   "url": "https://doi.org/10.1126/science.abg5784"
+  },
+  {
+   "n": 20,
+   "text": "Elkholi et al. 2025, Cancer Research. “Targeting the dependence on PIK3C3-mTORC1 signaling in dormancy-prone breast cancer cells blunts metastasis initiation.”",
+   "url": "https://doi.org/10.1158/0008-5472.can-23-2654"
+  },
+  {
+   "n": 21,
+   "text": "Maltecca et al. 2008, Journal of Neuroscience. “The mitochondrial protease AFG3L2 is essential for axonal development.”",
+   "url": "https://doi.org/10.1523/jneurosci.4677-07.2008"
+  },
+  {
+   "n": 22,
+   "text": "Zhang et al. 2026, Cell Reports. “Afg3l2 couples mitochondrial vitamin B12 trafficking to amino acid metabolism to safeguard hematopoietic stem cell homeostasis.”",
+   "url": "https://doi.org/10.1016/j.celrep.2025.116735"
+  },
+  {
+   "n": 23,
+   "text": "Shi et al. 2024, Molecular Cell. “Dual regulation of SLC25A39 by AFG3L2 and iron controls mitochondrial glutathione homeostasis.”",
+   "url": "https://doi.org/10.1016/j.molcel.2023.12.008"
+  }
+ ],
+ "sketch": "sketches/afg3l2-species-gap.svg"
+}

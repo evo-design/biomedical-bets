@@ -1,0 +1,197 @@
+{
+ "slug": "ldlr-leu164pro",
+ "number": "",
+ "date": "2027-01-01",
+ "area": "Cardiovascular",
+ "modality": "Diagnostics",
+ "topics": [
+  "Variant interpretation",
+  "Familial hypercholesterolemia",
+  "Genome editing screens"
+ ],
+ "title": "*LDLR* Leu164Pro, an uncertain variant with near-normal standard uptake, may be functionally deficient",
+ "short": "LDLR Leu164Pro",
+ "card": "The LDL receptor variant Leu164Pro, of uncertain significance for familial hypercholesterolemia, may be defective despite near-normal uptake in the standard assay. It fails when VLDL competes and in two editing screens.",
+ "significance": "Leu164Pro, a change in the LDL receptor listed by an expert panel as of uncertain significance, may impair the receptor even though it looks nearly normal in the standard cell assay. In a large published map, it lost LDL uptake when excess VLDL, a competing lipoprotein, was added, and two independent genome-editing screens ranked it among the most damaging 8 to 11% of substitutions. If confirmed, this would show that the standard uptake assay, which its authors calibrated as evidence for classifying variants, can miss some defective receptors. Familial hypercholesterolemia raises LDL cholesterol from birth and is treatable, so resolving a variant can change care for whole families. The competition pattern does not separate pathogenic from benign variants in general, so the case rests on this one allele.",
+ "summary": "We propose that Leu164Pro, a missense variant in the LDL receptor gene *LDLR*, may reduce receptor function even though it scores close to normal in the standard LDL uptake assay. The ClinGen familial hypercholesterolemia expert panel classified the variant in 2024 as of uncertain significance. Three independent assays point the same way. In a published map that measured thousands of receptor variants at once in HeLa cells [1], Leu164Pro kept near-normal surface levels and LDL uptake but lost uptake almost completely when excess VLDL (very-low-density lipoprotein, which the receptor also binds) competed. In a base-editing screen in HepG2 liver cells [2] and a prime-editing screen in HCT116 cells [3], it scored among the most damaging 11% and 8% of missense substitutions. The variant lies in the fourth ligand-binding repeat, outside the repeats highlighted by the map’s authors for VLDL-dependent defects.\n\nThe map scores 15,507 missense variants for standard uptake and 6,752 for uptake with VLDL, scaled so that synonymous variants score about 1 and nonsense variants about 0 [1][4]. Its authors calibrated the standard uptake scores as evidence for classifying variants, but not the VLDL readout [1]. Leu164Pro scored 0.81 for uptake, 0.98 for surface abundance, and −0.08 for uptake with VLDL, while the synonymous change at the same codon scored 1.06 with VLDL (Fig. 1B). Of 11 substitutions at residue 164 that kept both uptake and surface scores above 0.75 (here called retained), 3 fell below 0.25 with VLDL, compared with 1 of 63 retained substitutions at the five residues on either side (Fig. 1C). The standard uptake score itself is near the threshold. The lower end of its 95% interval is 0.67, so the standard readout may underestimate the allele's defect.\n\nIn an exploratory check, Leu164Pro also scored as damaging in two screens that edited the endogenous gene. Neither screen added VLDL, so both test the allele but not the competition mechanism. In the HepG2 screen, which sorted cells by uptake of fluorescent LDL [2], Leu164Pro scored −2.56, more damaging than 89% of 620 scored missense substitutions and beyond the median of pathogenic or likely pathogenic variants (−1.73) (Fig. 1D). In the HCT116 screen [3], it scored −2.16, more damaging than 92% of 4,057 substitutions, compared with a pathogenic median of −0.75 (Fig. 1E). Of the 10 uncertain ClinVar variants [5] that are retained in the standard assay but fail with VLDL, 7 were scored by prime editing, and only Leu164Pro fell in the most damaging tenth (Fig. 2B).\n\nThe competition pattern does not classify variants in general. Among retained ClinVar variants, 15 of 120 pathogenic or likely pathogenic and 3 of 16 benign or likely benign scored below 0.25 with VLDL (Fisher p = 0.45), and synonymous variants did so 4 of 241 times, compared with 10 of 222 uncertain variants (one-sided p = 0.064) (Fig. 2A). In the prime-editing screen, retained variants that fail with VLDL scored only slightly lower than the rest (AUC 0.57, against 0.71 for variants that lose standard uptake) (Fig. 2C, D). These data do not reclassify Leu164Pro, but they make it a candidate for direct testing in liver cells.",
+ "figures": [
+  {
+   "src": "fig1.png",
+   "alt": "Five-part figure showing the seven ligand-binding repeats of the LDL receptor with Leu164 in the fourth, Leu164Pro scores near normal for uptake and surface but near zero for uptake with VLDL, uptake-with-VLDL scores at residues 159 to 169, and histograms of two editing screens with Leu164Pro in the damaging tail of each.",
+   "caption": "Leu164Pro keeps near-normal standard uptake and surface levels but loses LDL uptake when VLDL competes, and two editing screens rank it among the most damaging substitutions. Map scores come from a multiplexed assay in HeLa cells [1], scaled so that synonymous variants score about 1 and nonsense variants about 0. (A) The seven ligand-binding repeats of the LDL receptor (LA1 to LA7; UniProt P01130 residue ranges); Leu164 lies in LA4. Shaded repeats are those in which the map’s authors reported VLDL-dependent defects. (B) Scores of Leu164Pro and of the synonymous Leu164 change (Leu164=) in the three readouts, with 95% intervals; dashed lines mark the thresholds (0.75 for uptake and surface, 0.25 for uptake with VLDL). (C) Uptake-with-VLDL scores of substitutions at residues 159 to 169; filled points are retained (standard uptake and surface above 0.75), with residue 164 in magenta, and the dashed line marks 0.25. (D) Base-editing scores of 620 missense substitutions in HepG2 cells [2], with Leu164Pro (magenta) and the median of pathogenic or likely pathogenic (P/LP) variants (dashed). (E) Prime-editing scores of 4,057 missense substitutions in HCT116 cells [3], marked as in D. Lower editing scores mean less LDL uptake; placing Leu164Pro in the two editing screens (D, E) is exploratory.",
+   "after": 2
+  },
+  {
+   "src": "fig2.png",
+   "alt": "Four-part figure showing that the share of retained variants failing with VLDL is similar for pathogenic and benign ClinVar variants, that Leu164Pro alone among seven flagged uncertain variants scores in the damaging tenth of the prime-editing screen, and cumulative score distributions for the competition comparison and a positive control.",
+   "caption": "The competition pattern does not classify variants, but among the uncertain variants it flags, only Leu164Pro scores in the damaging tail of the prime-editing screen. (A) Share of retained variants (standard uptake and surface above 0.75) with an uptake-with-VLDL score below 0.25, by ClinVar class (germline, criteria provided or higher, December 22, 2026), with Wilson 95% intervals and counts. (B) Prime-editing scores [3] of the seven flagged uncertain variants that the screen scored; the shaded region is the most damaging tenth of 4,057 missense substitutions, and the dashed line is the median of pathogenic or likely pathogenic (P/LP) variants. (C) Cumulative distributions of prime-editing scores for retained variants with an uptake-with-VLDL score below 0.25 (n = 90) and the rest (n = 913); AUC is the probability that a variant in the first group scores lower than one in the second. (D) The same comparison for variants that lose standard uptake (below 0.25, n = 589) against those with normal uptake (above 0.75, n = 2,833), as a positive control.",
+   "after": 4
+  }
+ ],
+ "evidence": [
+  {
+   "heading": "Leu164Pro keeps near-normal standard uptake and surface levels but loses LDL uptake when VLDL competes.",
+   "body": "In the multiplexed map [1][4], Leu164Pro scored 0.811 for LDL uptake (standard error 0.072), 0.977 for surface abundance (0.044), and −0.084 for uptake in the presence of excess VLDL (0.084), the level of a nonsense variant (Fig. 1B). The synonymous change at the same codon scored 1.06, 1.13, and 1.06. Allowing for measurement error (1.96 standard errors), surface abundance stayed above 0.75 (at least 0.89) and uptake with VLDL below 0.25 (at most 0.08). But standard uptake could be as low as 0.67, below the 0.75 threshold, so the standard readout itself suggests a partial defect.",
+   "limitations": "All three readouts come from one study in HeLa cells expressing the receptor from a single genomic landing site, and its authors noted that culture conditions may explain VLDL-dependent effects [1]. The competition readout has not been calibrated against known pathogenic and benign variants.",
+   "data": "MaveDB urn:mavedb:00001269-a-1 (LDL uptake), 00001269-b-1 (surface abundance), and 00001269-c-1 (LDL uptake with excess VLDL)",
+   "method": "Score sets were joined on the protein change. Intervals are 1.96 times the standard errors reported in the score sets. A variant counted as retained if its uptake and surface scores were above 0.75, and as failing with VLDL if its uptake-with-VLDL score was below 0.25."
+  },
+  {
+   "heading": "Residue 164 stands out locally, with 3 of 11 retained substitutions failing with VLDL, compared with 1 of 63 at neighboring residues.",
+   "body": "Of 18 substitutions at Leu164 measured in all three readouts, 11 were retained, and three of these, Leu164Gln, Leu164Pro, and Leu164Thr, scored below 0.25 with VLDL (Fig. 1C). At the five residues on either side, 180 substitutions were measured, 63 were retained, and only Thr159Asp scored below 0.25. Across the map, 318 of 4,031 retained missense variants (7.9%) scored below 0.25 with VLDL.",
+   "limitations": "The counts are small, and residue 164 was examined because of Leu164Pro, so the local contrast is descriptive. Three more retained substitutions at Leu164 (Glu, Phe, and Val) score just above the 0.25 cutoff.",
+   "data": "MaveDB LDLR score sets for uptake, surface abundance, and uptake with VLDL",
+   "method": "Flanking residues were positions 159 to 163 and 165 to 169. Counts use missense variants with all three scores (6,564 in the map)."
+  },
+  {
+   "heading": "A base-editing screen in HepG2 liver cells ranks Leu164Pro among the most damaging 11% of missense substitutions.",
+   "body": "Ryu and colleagues edited the endogenous *LDLR* gene in HepG2 cells and sorted them by uptake of fluorescent LDL [2]. Their scores, compiled in a later study’s supplementary table [3], put Leu164Pro at −2.56, more damaging than 89% of 620 scored missense substitutions and beyond the median of 112 pathogenic or likely pathogenic variants (−1.73) (Fig. 1D). The median of all scored missense substitutions was −0.25. This screen adds no VLDL and shares no cells or constructs with the map.",
+   "limitations": "Base editors can change neighboring bases in the same window, so an edit at codon 164 could also alter Trp165. HepG2 cells are a liver cancer line, and each score summarizes cells carrying a mix of edits.",
+   "data": "Table S4 of Zhou et al. 2026 (figshare 10.6084/m9.figshare.32002209), Ryu et al. 2024 BEAN score column",
+   "method": "Lower scores mean less LDL uptake. Percentiles are among missense substitutions with a score, and pathogenic medians use the ClinVar labels given in the table. Placing Leu164Pro in this screen is an exploratory analysis."
+  },
+  {
+   "heading": "A prime-editing screen in HCT116 cells independently places Leu164Pro among the most damaging 8%.",
+   "body": "Zhou and colleagues installed single amino acid changes across the endogenous *LDLR* gene by prime editing in HCT116 cells and measured LDL uptake [3]. Leu164Pro scored −2.16, more damaging than 92% of 4,057 scored missense substitutions and well beyond the median of 536 pathogenic or likely pathogenic variants (−0.75) (Fig. 1E). The median of all scored missense substitutions was −0.29. The study’s table lists Leu164Pro next to its map scores, but the text does not discuss the variant.",
+   "limitations": "The library installs proline with the codon CCC, while the human allele (c.491T>C) changes CTG to CCG, so effects of the exact DNA change are not tested. HCT116 is a colon cancer line that does not model liver lipid handling. The same study’s smaller library covering residues 137 to 219, in which a mean of 6.0% of endogenous alleles were edited, gave a weaker signal for Leu164Pro (−0.97, more damaging than 86% of 1,522 scored missense substitutions).",
+   "data": "Table S4 of Zhou et al. 2026, normalized BEAN score of the full-length (LDLR-FL) library",
+   "method": "Lower scores mean less LDL uptake. Percentiles are among missense substitutions with a score, and pathogenic medians use the ClinVar labels given in the table. Placing Leu164Pro in this screen is an exploratory analysis."
+  },
+  {
+   "heading": "Of seven flagged uncertain ClinVar variants that prime editing scored, only Leu164Pro falls in the most damaging tenth.",
+   "body": "Ten uncertain *LDLR* variants in ClinVar are retained in the standard assay but score below 0.25 with VLDL: Asp47Glu, Ser49Arg, Ala50Gly, Glu51Asp, Thr67Ile, Pro84Leu, Leu164Pro, Lys294Thr, Lys311Thr, and Glu317Lys. Seven were scored by prime editing [3], and the other six scored between −0.68 (Glu317Lys) and 0.97 (Thr67Ile), around the median of all missense substitutions (Fig. 2B). Only Leu164Pro was also scored by base editing. Leu164Pro therefore stands apart from the group it was drawn from.",
+   "limitations": "With seven variants checked, one landing in the most damaging tenth of a single screen is close to what chance would give. The case therefore rests on agreement across both editing screens and the map.",
+   "data": "ClinVar variant summary (December 22, 2026); MaveDB LDLR score sets; Table S4 of Zhou et al. 2026",
+   "method": "Eligible ClinVar records were GRCh38 single-nucleotide missense variants on NM_000527.5 with germline origin and a review status of criteria provided or higher. Labels attach to protein changes, so a change with records in two classes counts in both; Ser49Arg also has a likely benign record from a different nucleotide change. The most damaging tenth is at or below the 10th percentile of the 4,057 prime-editing scores."
+  }
+ ],
+ "against": [
+  {
+   "heading": "The competition pattern does not separate pathogenic from benign variants, so it cannot serve as a classification rule",
+   "body": "Among retained ClinVar variants, 15 of 120 pathogenic or likely pathogenic (12.5%) and 3 of 16 benign or likely benign (18.8%) scored below 0.25 with VLDL (Fisher p = 0.45), and the VLDL score separated the two classes only weakly (AUC 0.63) (Fig. 2A). Synonymous variants met the pattern 4 of 241 times (1.7%), compared with 10 of 222 uncertain variants (4.5%; one-sided p = 0.064), so an excess among uncertain variants is not established. The competition readout has not been calibrated, and these data do not reclassify Leu164Pro."
+  },
+  {
+   "heading": "The editing screens add no VLDL, so they support a defect in Leu164Pro but not one specific to competition",
+   "body": "Both editing screens measured LDL uptake without added VLDL [2][3], and Leu164Pro scored as damaging in both. Together with its borderline standard uptake score (0.67 after allowing for measurement error), this suggests a partial loss of LDL uptake under ordinary conditions, which the standard map readout may underestimate. Across all retained variants, those failing with VLDL scored only slightly lower than the rest in the prime-editing screen (AUC 0.57, one-sided p = 0.018, against 0.71 for variants that lose standard uptake) (Fig. 2C, D). The difference mostly tracks which residues are affected. Residue means alone give an AUC of 0.60, and scores centered on their residue's mean give 0.49, so the competition readout says little about other variants."
+  },
+  {
+   "heading": "All three assays use cancer cell lines, none installs the exact human allele in liver cells, and no carriers have been studied",
+   "body": "The map expresses the receptor in HeLa cells, and its authors cautioned that culture conditions may explain VLDL-dependent effects [1]. Base editing in HepG2 cells may also change Trp165 [2], and prime editing in HCT116 cells installs a different proline codon [3]. No study has measured Leu164Pro in hepatocytes or reported lipid levels in carriers, and the variant was reported in a patient with familial hypercholesterolemia without functional data [6]. Predictions also disagree: AlphaMissense scores it 0.14, in its likely benign range [7], while the expert panel applied computational evidence toward pathogenicity (PP3)."
+  }
+ ],
+ "terms": {
+  "levels": [
+   {
+    "title": "Test Leu164Pro in liver cells with and without VLDL",
+    "plan": "Install c.491T>C precisely in HepG2 cells or stem-cell-derived hepatocytes, alongside wild-type cells, the synonymous Leu164 change, and a known loss-of-function variant. Measure surface receptor, LDL binding, uptake, and degradation with and without excess VLDL, including Cys95Ser, a variant that the map’s authors confirmed as VLDL-dependent [1].",
+    "outcomes": "Reduced uptake without VLDL would confirm a general partial defect and could serve as functional evidence toward pathogenicity. A defect only with VLDL would point back to the competition mechanism, and normal uptake under both conditions would suggest an artifact shared by the screens."
+   },
+   {
+    "title": "Measure LDL cholesterol in carriers",
+    "plan": "Find Leu164Pro carriers through familial hypercholesterolemia registries, the laboratories that reported the variant to ClinVar, and exome-sequenced biobanks, and compare untreated LDL cholesterol with that of non-carrier relatives and of carriers of known pathogenic missense variants.",
+    "outcomes": "LDL cholesterol near that of pathogenic carriers, with the variant tracking high cholesterol in families, would support a damaging allele. Intermediate levels would fit a mild defect, and normal levels in adequately sized families would argue against clinical relevance."
+   },
+   {
+    "title": "Calibrate the competition readout",
+    "plan": "Score the variants that fail with VLDL, including the other nine uncertain ones, in endogenous editing screens run with and without excess VLDL in hepatocyte-like cells, and compare the results with pathogenic and benign variants.",
+    "outcomes": "A competition effect that separates pathogenic from benign variants in liver cells would make it a usable second readout. A general uptake defect in a few alleles would favor targeted retesting, and no separation would confine the claim to Leu164Pro."
+   }
+  ]
+ },
+ "followups": [
+  {
+   "q": "Why might an LDL receptor variant fail only when VLDL competes?",
+   "a": "The receptor binds LDL through apolipoprotein B and VLDL remnants through apolipoprotein E. Deletion studies found that LDL binding needs repeats 3 to 7, while binding of beta-VLDL fell by about 60% only when repeat 5 was deleted [8]. An earlier study had found this repeat necessary for binding both ligands [9]. A change that slightly weakens LDL binding could therefore let VLDL outcompete LDL. The map’s authors proposed that VLDL becomes a better competitor when the second or sixth repeat is deficient [1]. A first-repeat variant that took up beta-VLDL more avidly than LDL was described earlier [10]. For Leu164Pro, the editing screens suggest a defect even without VLDL."
+  },
+  {
+   "q": "What would confirming the defect mean for families?",
+   "a": "Familial hypercholesterolemia is treated with statins and other LDL-lowering drugs, and a pathogenic finding prompts testing of relatives. Leu164Pro was reported in a Turkish patient and deemed pathogenic because it changes a conserved residue [6]. The expert panel, however, classified it in 2024 as of uncertain significance, citing its location in a key functional domain, its rarity, and computational predictions (criteria PM1, PM2, and PP3) [5]. Functional evidence from a validated assay is one of the criteria used to classify such variants, so a liver-cell test of the exact allele would be the most direct route to resolving it."
+  }
+ ],
+ "prior_art": "The general observation is published: the map’s authors reported that several substitutions in the second and sixth ligand-binding repeats “showed LDL uptake that was decreased, but only in the presence of excess VLDL,” confirmed one of them (Cys95Ser) individually, and cautioned that culture conditions in HeLa cells may explain such effects [1]. Repeat-specific binding of LDL and beta-VLDL goes back to deletion studies [8][9], and a first-repeat variant with ligand-specific uptake was described in 2004 [10]. Leu164Pro, called L143P in the older numbering, was reported in a Turkish patient with familial hypercholesterolemia and deemed pathogenic because it alters a conserved residue [6]. In ClinVar the expert panel classified it as of uncertain significance in 2024, and one submitter wrote, “To our knowledge, functional studies have not been reported for this variant” [5]. The scores used here are public in MaveDB [4] and in a supplementary table that lists base-editing [2] and prime-editing [3] results next to the map scores, but none of these sources discusses Leu164Pro or residue 164.",
+ "data": [
+  {
+   "name": "MaveDB LDLR score sets",
+   "detail": "LDL uptake (urn:mavedb:00001269-a-1), surface abundance (urn:mavedb:00001269-b-1), and LDL uptake with excess VLDL (urn:mavedb:00001269-c-1) from the HeLa multiplexed map.",
+   "links": [
+    {
+     "label": "mavedb.org",
+     "url": "https://www.mavedb.org/score-sets/urn:mavedb:00001269-c-1"
+    }
+   ]
+  },
+  {
+   "name": "ClinVar",
+   "detail": "Variant summary downloaded December 22, 2026 (germline *LDLR* missense variants with stated review criteria), and the record for Leu164Pro (VariationID 251252, NM_000527.5:c.491T>C).",
+   "links": [
+    {
+     "label": "ncbi.nlm.nih.gov/clinvar",
+     "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/251252/"
+    }
+   ]
+  },
+  {
+   "name": "Zhou et al. 2026 supplementary tables",
+   "detail": "Table S4 lists, per substitution, the HCT116 prime-editing scores, the HepG2 base-editing scores of Ryu et al. 2024, the map scores, and ClinVar labels.",
+   "links": [
+    {
+     "label": "figshare",
+     "url": "https://doi.org/10.6084/m9.figshare.32002209"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "Tabet et al. 2026, Science. “The functional landscape of coding variation in the familial hypercholesterolemia gene LDLR.”",
+   "url": "https://doi.org/10.1126/science.ady7186"
+  },
+  {
+   "n": 2,
+   "text": "Ryu et al. 2024, Nature Genetics. “Joint genotypic and phenotypic outcome modeling improves base editing variant effect quantification.”",
+   "url": "https://doi.org/10.1038/s41588-024-01726-6"
+  },
+  {
+   "n": 3,
+   "text": "Zhou et al. 2026, Circulation. “LDLR variant classification through activity-normalized prime editing screening.”",
+   "url": "https://doi.org/10.1161/CIRCULATIONAHA.125.078585"
+  },
+  {
+   "n": 4,
+   "text": "Rubin et al. 2025, Genome Biology. “MaveDB 2024: a curated community database with over seven million variant effects from multiplexed functional assays.”",
+   "url": "https://doi.org/10.1186/s13059-025-03476-y"
+  },
+  {
+   "n": 5,
+   "text": "Landrum et al. 2018, Nucleic Acids Research. “ClinVar: improving access to variant interpretations and supporting evidence.”",
+   "url": "https://doi.org/10.1093/nar/gkx1153"
+  },
+  {
+   "n": 6,
+   "text": "Sözen et al. 2005, Atherosclerosis. “The molecular basis of familial hypercholesterolaemia in Turkish patients.”",
+   "url": "https://doi.org/10.1016/j.atherosclerosis.2004.12.042"
+  },
+  {
+   "n": 7,
+   "text": "Cheng et al. 2023, Science. “Accurate proteome-wide missense variant effect prediction with AlphaMissense.”",
+   "url": "https://doi.org/10.1126/science.adg7492"
+  },
+  {
+   "n": 8,
+   "text": "Russell, Brown, and Goldstein 1989, Journal of Biological Chemistry. “Different combinations of cysteine-rich repeats mediate binding of low density lipoprotein receptor to two different proteins.”",
+   "url": "https://doi.org/10.1016/S0021-9258(20)88240-4"
+  },
+  {
+   "n": 9,
+   "text": "Esser et al. 1988, Journal of Biological Chemistry. “Mutational analysis of the ligand binding domain of the low density lipoprotein receptor.”",
+   "url": "https://doi.org/10.1016/S0021-9258(18)37702-0"
+  },
+  {
+   "n": 10,
+   "text": "Iwasaki et al. 2004, Journal of Human Genetics. “The important role for βVLDLs binding at the fourth cysteine of first ligand-binding domain in the low-density lipoprotein receptor.”",
+   "url": "https://doi.org/10.1007/s10038-004-0198-4"
+  }
+ ],
+ "sketch": "sketches/ldlr-leu164pro.svg"
+}

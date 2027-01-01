@@ -1,0 +1,221 @@
+{
+  "slug": "pmis2-frameshift-fathers",
+  "number": "",
+  "date": "2027-01-01",
+  "area": "Cell biology",
+  "modality": "Gene function",
+  "topics": [
+    "Male fertility",
+    "Human knockouts",
+    "Contraception"
+  ],
+  "title": "Men lacking PMIS2 through a common East Asian frameshift may father children, unlike Pmis2-knockout mice",
+  "short": "PMIS2 and male fertility",
+  "card": "A PMIS2 frameshift carried by 23% of East Asian alleles removes both membrane segments, yet homozygous men father children. The sperm protein essential in mice may be a poor male contraceptive target.",
+  "significance": "Men may not need PMIS2, a sperm membrane protein without which male mice are infertile. A frameshift expected to abolish the protein is carried by about 23% of East Asian chromosomes, and about 5% of East Asians carry two copies. In families of the 1000 Genomes Project, men with two copies had children, and in the UK Biobank the frameshift did not lower the number of children men fathered. PMIS2 would be a clear case of a gene that mice need for fertility and men do without, perhaps because the mouse requirement depends on ADAM3, a sperm protein humans have lost. It has been proposed as a male contraceptive target, but blocking it would be unlikely to prevent conception, and its loss would be unlikely to explain male infertility.",
+  "summary": "We propose that PMIS2, a small sperm membrane protein that male mice need for fertility, may be dispensable in men. Mice lacking *Pmis2* make normal-looking sperm that lack the surface protein ADAM3 and cannot pass from the uterus into the oviduct, and the males are infertile [1]. Human *ADAM3* is a pseudogene, and a review of mouse sperm migration genes stated that \"Adam3 and Pmis2 are not conserved in humans\" [2], although the human genome carries *PMIS2* and transcribes it in the testis [3][4]. Its sequence evolves rapidly, suggesting a \"possible species-divergent function\" [5]. Even so, a review of non-hormonal male contraceptive targets listed PMIS2 among the candidates with the lowest potential for off-target effects [6]. Whether men need PMIS2 had not been tested in human genetic data.\n\nA frameshift in *PMIS2*, c.69del (rs144944215, p.Thr24ProfsTer40), is common in East Asians. In gnomAD v4.1 it has an allele frequency of 23.2% in East Asian exomes and 22.3% in East Asian genomes, and 735 East Asians, 363 of them men, are homozygous (Fig. 1B) [7]. The deletion removes one T after a run of seven C in the first exon and is the derived allele, since the ancestral base is T. It shifts the frame at codon 24 and leaves a 62-residue product, 39 residues of it frameshifted, with neither of the protein's two membrane segments (Fig. 1A). The new stop lies 92 nucleotides upstream of the gene's only exon junction, so the mRNA should be degraded. Translation from the first methionine in frame downstream (Met104) could make at most a 47-residue fragment with one membrane segment. Homozygotes occur at Hardy-Weinberg proportions in East Asian exomes (605 observed, 616.3 expected) and genomes (130 and 128.3), which argues against a genotyping artifact.\n\nMen homozygous for the frameshift father children. Among 71 East Asian fathers in the 1000 Genomes 30x trios [8], 3 were homozygous, compared with 5.17 expected (Fig. 1C). Sterility would have left none, whereas if homozygous men fathered children at the usual rate, the chance of finding none would have been only 0.0047. All 4 children of the 3 fathers carry the deletion, as paternity requires. In the Pan-UK Biobank [9], the number of children fathered by East Asian men did not fall with the deletion (−0.013 children per allele, SE 0.050), whereas sterile homozygotes would give −0.30 to −0.35 (Fig. 1D). Among European men, in whom the deletion is rarer, the estimate was 0.0011 (SE 0.0073). These data cannot exclude subfertility, and the trios held fewer homozygous fathers than mothers. If PMIS2 is dispensable in men, it would be a poor male contraceptive target. Semen analysis and fertilization rates in homozygous men would show whether it has any role in human fertility.",
+  "figures": [
+    {
+      "src": "fig1.png",
+      "alt": "Four-panel figure: a diagram of the 150-residue PMIS2 protein and the 62-residue frameshift product without either membrane segment, the deletion's allele frequency by gnomAD ancestry group, observed and expected homozygous parents in 1000 Genomes trios, and the per-allele effect on children fathered in the Pan-UK Biobank beside the effect predicted if homozygous men were sterile.",
+      "caption": "A common East Asian frameshift removes both membrane segments of PMIS2, yet homozygous men father children. (A) Human PMIS2 (150 residues, Ensembl canonical transcript) with its two membrane segments (UniProt), the product of c.69del (23 native and 39 frameshifted residues), and the longest fragment that could start at a downstream methionine in frame. (B) Deletion allele frequency in gnomAD v4.1 exomes and genomes combined, by genetic ancestry group, with the number of homozygotes at the end of each bar. (C) Homozygous parents in the 1000 Genomes 30x trios (bars), the number expected at Hardy-Weinberg proportions from the allele frequency of each parent's population (black lines), and the number expected if homozygous men were sterile (zero, red). Every child of a homozygous father carries the deletion. (D) Change in the number of children fathered per deletion allele in the Pan-UK Biobank (field 2405; point and 95% interval) and the change predicted if homozygous men fathered no children and other men averaged 1.5 to 1.77 children (shaded).",
+      "after": 3
+    }
+  ],
+  "evidence": [
+    {
+      "heading": "The frameshift is common in East Asians, is the derived allele, and occurs at Hardy-Weinberg proportions.",
+      "body": "In gnomAD v4.1 [7], c.69del has an allele frequency of 23.2% in East Asian exomes (5,315 of 22,920 alleles) and 22.3% in East Asian genomes. Exomes and genomes together hold 735 East Asian homozygotes, 363 of them men, so 5.2% of East Asians carry two copies. The deletion is less common elsewhere, at 8.1% in admixed American and 2.6% to 5.8% in the other groups, and across all groups 541 men and 532 women are homozygous (Fig. 1B). East Asian homozygotes match Hardy-Weinberg expectations in exomes (605 observed, 616.3 expected; P = 0.55) and genomes (130 and 128.3; P = 0.85). Among 512 East Asian founders of the 1000 Genomes 30x cohort (samples with neither parent in it), 33 are homozygous, compared with 31.8 expected [8]. Ensembl gives T as the ancestral base, so the deletion is derived. LOFTEE, a tool that flags likely loss-of-function variants, rates it high confidence on both transcripts annotated in gnomAD, with a flag for weak protein-coding conservation (PHYLOCSF_WEAK).",
+      "limitations": "Exome coverage of this site is limited, with 246,994 alleles called, so most East Asian counts come from a minority of gnomAD exomes. The deletion follows a run of seven C, a context in which indel calls can err, although Hardy-Weinberg proportions, agreement of exomes and genomes, and Mendelian transmission in trios argue against miscalling.",
+      "data": "gnomAD v4.1 (exomes and genomes, GraphQL API); 1000 Genomes 30x chr19 genotypes and pedigree; Ensembl variation (rs144944215).",
+      "method": "Joint values sum exome and genome allele counts. Hardy-Weinberg expected homozygotes = n q², with n = allele number / 2, tested by a chi-square test with 1 degree of freedom. Founders are 1000 Genomes samples with neither parent in the cohort."
+    },
+    {
+      "heading": "The frameshift should abolish PMIS2, because it precedes both membrane segments and the only exon junction.",
+      "body": "Translating the Ensembl coding sequences without the deleted T gives the same 62-residue product from both transcripts annotated in gnomAD. The product has 23 native residues followed by 39 frameshifted ones and ends before the first membrane segment (residues 71 to 91 of the 150-residue protein; the second is 130 to 150) (Fig. 1A). The new stop codon lies 92 nucleotides upstream of the junction between the gene's two exons, more than the roughly 50 nucleotides needed for nonsense-mediated decay, so little of the mRNA should be translated. No methionine lies in frame between the frameshift and residue 104, so restarting translation downstream could make at most a 47-residue fragment, 31% of the protein, with only the second membrane segment.",
+      "limitations": "Human PMIS2 protein has not been detected. UniProt gives protein existence level 3, inferred from homology. Whether nonsense-mediated decay acts on this mRNA in testis, and whether any fragment is made, has not been measured.",
+      "data": "Ensembl coding sequences of ENST00000640449 and ENST00000646476 and the PMIS2 gene model; UniProt A0A1W2PS18 transmembrane features.",
+      "method": "The T at c.69 (GRCh38 19:35586328), the last base of codon 23, was removed and the sequence translated to the first stop. The distance to the exon junction is counted from the last base of the new stop codon to the end of exon 1 on the canonical transcript."
+    },
+    {
+      "heading": "East Asian fathers homozygous for the frameshift have children who carry it.",
+      "body": "In the 1000 Genomes 30x cohort, which sequenced 602 trios [8], 3 of 71 East Asian fathers were homozygous for c.69del, compared with 5.17 expected from the allele frequency of each father's population (Fig. 1C). If homozygous men were sterile, none would appear, whereas if they fathered children like other men, the probability of finding none at these frequencies would have been 0.0047. All 4 children of the homozygous East Asian fathers carry the deletion, as paternity requires. Across all populations, 4 of 597 fathers were homozygous, compared with 8.05 expected, and their 5 children all carry the allele.",
+      "limitations": "Three homozygous East Asian fathers is a small number, and the trios were chosen as families with children, so they show only that some homozygous men are fertile. Time to conception and use of assisted reproduction are not known.",
+      "data": "1000 Genomes 30x (NYGC) chr19 genotypes, read by remote tabix; 1000 Genomes 3,202-sample pedigree and population table.",
+      "method": "Expected homozygous parents = sum over parents of q², with q the allele frequency among samples of the parent's population with neither parent in the cohort. P(no homozygous fathers) = product over fathers of (1 − q²)."
+    },
+    {
+      "heading": "In the UK Biobank, the frameshift does not lower the number of children men father, and FinnGen shows no excess male infertility.",
+      "body": "In Pan-UK Biobank summary statistics for field 2405, the number of children fathered [9], the per-allele effect of the deletion in East Asian men was −0.013 children (SE 0.050; allele frequency 20%). If homozygous men fathered no children and other men averaged 1.5 to 1.77, the expected per-allele effect would be −0.30 to −0.35, which the estimate excludes by 5.8 to 6.9 standard errors (Fig. 1D). In European men, the estimate was 0.0011 (SE 0.0073), compared with −0.052 to −0.062 predicted for sterile homozygotes. Read as a recessive effect, its lower 95% bound allows homozygous men at most 0.37 fewer children, 21% of an assumed average of 1.77. In FinnGen R12 [10], the deletion was not associated with male infertility (beta 0.038, SE 0.073, P = 0.60) or female infertility (0.043, SE 0.024).",
+      "limitations": "Number of children is self-reported and depends on choices as well as fertility, and the East Asian sample of the UK Biobank is small. The standard errors are those of the release's mixed model, which imply a smaller residual spread than the raw counts have, so the margins from the sterile prediction may be somewhat overstated. The sterile prediction assumes an additive regression with homozygotes at zero. A modest reduction in fertility would not be detected, and FinnGen has few homozygotes at a frequency of 5.7%.",
+      "data": "Pan-UK Biobank continuous-2405 (both sexes file; asked of men) at GRCh37 19:36077229 CT>C; FinnGen R12 N14_MALEINFERT and N14_FEMALEINFERT at GRCh38 19:35586327 CT>C.",
+      "method": "The sterile prediction is −q × mu, the slope of an additive regression when homozygotes have no children and others average mu. The implied homozygote change is beta / q (q = deletion frequency in the group), and its lower bound uses beta − 1.96 SE."
+    }
+  ],
+  "against": [
+    {
+      "heading": "The trios held fewer homozygous fathers than mothers, and subfertility in men is not excluded.",
+      "body": "Among East Asian trio parents, 3 fathers and 11 mothers were homozygous (Fisher P = 0.046), and across all populations 4 fathers and 14 mothers (P = 0.030). The excess of mothers above expectation (11 against 5.17) is larger than the shortfall of fathers (3 against 5.17), so chance is a plausible explanation, but a partial reduction in male fertility would produce the same pattern. The biobank estimates rule out sterility and a large drop in children fathered, but a modest loss, or a need for assisted reproduction, remains possible."
+    },
+    {
+      "heading": "The mouse knockout is clean, and *CALR3*, a gene of the same mouse sperm pathway, is needed for fertilization in men.",
+      "body": "Disrupting *Pmis2* in mice caused male infertility, with sperm that looked normal but could not enter the oviduct and lacked ADAM3 [1], so the mouse requirement is real. Mice lacking *Calr3*, which encodes a testis chaperone, also make sperm without normal ADAM3 [1]. Yet CALR3 defects disrupt sperm binding to the zona pellucida and cause fertilization failure in men [11]. A gene of this mouse pathway can therefore matter in humans even though they lack ADAM3. PMIS2 could have a smaller human role that population data miss."
+    },
+    {
+      "heading": "Human PMIS2 is barely made, so the finding may show only that a little-used gene is dispensable.",
+      "body": "The Human Protein Atlas finds *PMIS2* RNA only in testis, at 0.7 nTPM, and at 12.6 and 12.3 nCPM in early spermatids and late primary spermatocytes [3][4], and no human PMIS2 protein has been detected. If the human gene was already of little use, its loss would be expected to be harmless. That would make the result less surprising, but the result still undercuts PMIS2 as a contraceptive target."
+    }
+  ],
+  "terms": {
+    "levels": [
+      {
+        "title": "Count homozygous fathers in East Asian cohorts",
+        "plan": "Look up c.69del in East Asian biobanks and family cohorts with reproductive histories, such as BioBank Japan, the Taiwan Biobank, and the China Kadoorie Biobank, and compare number of children, childlessness, and male infertility diagnoses across genotypes in men, with women as a control.",
+        "outcomes": "Homozygous men with as many children and no excess of infertility diagnoses would confirm that PMIS2 is dispensable. A reduction of a tenth or more in homozygous men alone would point to subfertility, and excess childlessness would reopen a human role."
+      },
+      {
+        "title": "Examine sperm of homozygous men",
+        "plan": "Recruit at least 20 homozygous and 20 non-carrier men from East Asian fertility clinics and sperm donor programs, measure semen parameters and PMIS2 RNA in sperm, and compare fertilization rates after conventional IVF, which needs sperm to bind and penetrate the egg coats, with rates after ICSI.",
+        "outcomes": "Normal semen and IVF fertilization rates in homozygous men would settle that men do not need PMIS2. Lower IVF rates with normal ICSI rates would point to a role in reaching or binding the egg, and absent sperm RNA in homozygotes would confirm the allele is null."
+      },
+      {
+        "title": "Test human PMIS2 in knockout mice",
+        "plan": "Express human PMIS2 in *Pmis2*-knockout mice from a sperm-specific promoter and measure ADAM3 on sperm, sperm passage into the oviduct, and litter sizes, alongside mouse *Pmis2* as the rescue control.",
+        "outcomes": "No rescue by the human protein would show that its function has diverged and support a mouse-specific requirement. Full rescue would mean the human protein still works in mice, so men could do without it only because they have lost its partner ADAM3."
+      }
+    ]
+  },
+  "followups": [
+    {
+      "q": "Why would mice need PMIS2 when men do not?",
+      "a": "In mice, sperm lacking PMIS2 also lack ADAM3, and the knockout sperm cannot pass into the oviduct [1]. Human *ADAM3* is a pseudogene [2], so a requirement that depends on ADAM3 could not apply to men. PMIS2 also evolves rapidly between species [5], consistent with a role that differs from one species to the next."
+    },
+    {
+      "q": "Does this rule out PMIS2 as a male contraceptive target?",
+      "a": "A drug that fully blocked PMIS2 would at best reproduce the homozygous state, yet men homozygous for the frameshift father children, and in the UK Biobank carriers fathered as many children as other men. PMIS2 was listed as a target with low off-target risk [6]. Human genetics suggests that blocking it would not prevent conception, so effort may be better spent on sperm proteins whose loss causes infertility in men."
+    },
+    {
+      "q": "Should PMIS2 be included in genetic tests for male infertility?",
+      "a": "If homozygous men are fertile, the frameshift should not be reported as a cause of infertility, which matters because about 5% of East Asians are homozygous and the allele would otherwise flag many men. Rare PMIS2 variants found in infertile men would need the same population check before being called causal."
+    }
+  ],
+  "prior_art": "Yamaguchi et al. showed that male mice lacking *Pmis2* are infertile because their sperm lack ADAM3 and cannot enter the oviduct [1]. Fujihara et al. stated, without human data, that \"Adam3 and Pmis2 are not conserved in humans\" [2], Cormier et al. proposed a \"possible species-divergent function\" from the protein's rapid evolution [5], and Kent et al. listed PMIS2 as a candidate non-hormonal male contraceptive target [6]. The allele frequency of c.69del is public in gnomAD. We add evidence that c.69del is a common, derived null allele at Hardy-Weinberg proportions, the homozygous fathers in sequenced trios, and the absence of any reduction in children fathered by carriers in the UK Biobank.",
+  "data": [
+    {
+      "name": "gnomAD v4.1",
+      "detail": "Allele counts, homozygotes by sex and ancestry group, and LOFTEE annotation of 19-35586327-CT-C (exomes and genomes).",
+      "links": [
+        {
+          "label": "gnomad.broadinstitute.org",
+          "url": "https://gnomad.broadinstitute.org/variant/19-35586327-CT-C?dataset=gnomad_r4"
+        }
+      ]
+    },
+    {
+      "name": "1000 Genomes 30x (NYGC)",
+      "detail": "Genotypes of 3,202 samples, including 602 trios, in a window around the deletion, and the pedigree table.",
+      "links": [
+        {
+          "label": "internationalgenome.org",
+          "url": "https://www.internationalgenome.org/data-portal/data-collection/30x-grch38"
+        }
+      ]
+    },
+    {
+      "name": "Pan-UK Biobank",
+      "detail": "Summary statistics of field 2405 (number of children fathered) by ancestry group.",
+      "links": [
+        {
+          "label": "pan.ukbb.broadinstitute.org",
+          "url": "https://pan.ukbb.broadinstitute.org/"
+        }
+      ]
+    },
+    {
+      "name": "FinnGen R12",
+      "detail": "Summary statistics of male infertility (N14_MALEINFERT) and female infertility (N14_FEMALEINFERT).",
+      "links": [
+        {
+          "label": "finngen.fi",
+          "url": "https://www.finngen.fi/en/access_results"
+        }
+      ]
+    },
+    {
+      "name": "Ensembl, UniProt, and the Human Protein Atlas v26",
+      "detail": "PMIS2 transcripts, coding sequences, and ancestral allele; UniProt A0A1W2PS18 membrane segments and protein existence level; tissue and single cell type RNA.",
+      "links": [
+        {
+          "label": "rest.ensembl.org",
+          "url": "https://rest.ensembl.org/"
+        },
+        {
+          "label": "uniprot.org",
+          "url": "https://www.uniprot.org/uniprotkb/A0A1W2PS18"
+        },
+        {
+          "label": "v26.proteinatlas.org",
+          "url": "https://v26.proteinatlas.org/"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "n": 1,
+      "text": "Yamaguchi et al. 2012, Molecular Biology of the Cell. “Mice expressing aberrant sperm-specific protein PMIS2 produce normal-looking but fertilization-incompetent spermatozoa.”",
+      "url": "https://doi.org/10.1091/mbc.E11-12-1025"
+    },
+    {
+      "n": 2,
+      "text": "Fujihara et al. 2018, Experimental Animals. “Factors controlling sperm migration through the oviduct revealed by gene-modified mouse models.”",
+      "url": "https://doi.org/10.1538/expanim.17-0153"
+    },
+    {
+      "n": 3,
+      "text": "Uhlén et al. 2015, Science. “Tissue-based map of the human proteome.”",
+      "url": "https://doi.org/10.1126/science.1260419"
+    },
+    {
+      "n": 4,
+      "text": "Karlsson et al. 2021, Science Advances. “A single-cell type transcriptomics map of human tissues.”",
+      "url": "https://doi.org/10.1126/sciadv.abh2169"
+    },
+    {
+      "n": 5,
+      "text": "Cormier et al. 2024, International Journal of Molecular Sciences. “SMA20/PMIS2 is a rapidly evolving sperm membrane alloantigen with possible species-divergent function in fertilization.”",
+      "url": "https://doi.org/10.3390/ijms25073652"
+    },
+    {
+      "n": 6,
+      "text": "Kent et al. 2020, Frontiers in Cell and Developmental Biology. “Toward development of the male pill: a decade of potential non-hormonal contraceptive targets.”",
+      "url": "https://doi.org/10.3389/fcell.2020.00061"
+    },
+    {
+      "n": 7,
+      "text": "Karczewski et al. 2020, Nature. “The mutational constraint spectrum quantified from variation in 141,456 humans.”",
+      "url": "https://doi.org/10.1038/s41586-020-2308-7"
+    },
+    {
+      "n": 8,
+      "text": "Byrska-Bishop et al. 2022, Cell. “High-coverage whole-genome sequencing of the expanded 1000 Genomes Project cohort including 602 trios.”",
+      "url": "https://doi.org/10.1016/j.cell.2022.08.004"
+    },
+    {
+      "n": 9,
+      "text": "Karczewski et al. 2024, medRxiv. “Pan-UK Biobank GWAS improves discovery, analysis of genetic architecture, and resolution into ancestry-enriched effects.”",
+      "url": "https://doi.org/10.1101/2024.03.13.24303864"
+    },
+    {
+      "n": 10,
+      "text": "Kurki et al. 2023, Nature. “FinnGen provides genetic insights from a well-phenotyped isolated population.”",
+      "url": "https://doi.org/10.1038/s41586-022-05473-8"
+    },
+    {
+      "n": 11,
+      "text": "Gao et al. 2024, Human Reproduction. “CALR3 defects disrupt sperm-zona pellucida binding in humans: new insights into male factor fertilization failure and relevant clinical therapeutic approaches.”",
+      "url": "https://doi.org/10.1093/humrep/deae205"
+    }
+  ],
+  "sketch": "sketches/pmis2-frameshift-fathers.svg"
+}

@@ -1,0 +1,144 @@
+{
+ "approx_carriers_both_bfp": 587.2148640628155,
+ "caf_pLoF": 0.0007573662893638846,
+ "caf_pLoF_pct": 0.07573662893638847,
+ "exome_wide_hits": [
+  {
+   "analysis_id": "continuous-FFMIadjBMI_female_custom-females--custom",
+   "beta": 0.0173913852052204,
+   "description": "Fat free mass index adjusted for body mass index (FFMIadjBMI) female",
+   "p": 2.94289876446998e-14
+  },
+  {
+   "analysis_id": "continuous-FFMIadjBMI_custom-both_sexes--custom",
+   "beta": 0.00659361283274618,
+   "description": "Fat free mass index adjusted for body mass index (FFMIadjBMI)",
+   "p": 5.40446925901073e-12
+  },
+  {
+   "analysis_id": "continuous-BFPadjBMI_custom-both_sexes--custom",
+   "beta": -0.0066892813581447,
+   "description": "Body fat percentage adjusted for body mass index (BFPadjBMI)",
+   "p": 6.76088312510637e-12
+  },
+  {
+   "analysis_id": "continuous-BFPadjBMI_female_custom-females--custom",
+   "beta": -0.0143248879040791,
+   "description": "Body fat percentage adjusted for body mass index (BFPadjBMI) female",
+   "p": 2.23929416708933e-10
+  },
+  {
+   "analysis_id": "continuous-height_male_custom-males--custom",
+   "beta": -0.0137555346938051,
+   "description": "Standing height male",
+   "p": 4.77910812035631e-08
+  },
+  {
+   "analysis_id": "continuous-AFFMIadjBMI_female_custom-females--custom",
+   "beta": 0.0116648084394138,
+   "description": "Appendicular fat free mass index adjusted for body mass index (AFFMIadjBMI) female",
+   "p": 1.80653683901077e-07
+  },
+  {
+   "analysis_id": "continuous-fat_free_mass_index_female_custom-females--custom",
+   "beta": 0.0116120756796382,
+   "description": "Fat free mass index female",
+   "p": 5.63250378560198e-07
+  }
+ ],
+ "expected_ac_women_ffmi": 318.01204597358026,
+ "keep_gene_burden": true,
+ "kosmicki_s27_header": [
+  "Gene symbol",
+  "Trait Name",
+  "Trait type",
+  "Burden test",
+  "Effect",
+  "P-value"
+ ],
+ "kosmicki_s27_thbs3": [
+  {
+   "effect": -0.0966635,
+   "mask": "M3.001",
+   "p": 4.85535e-12,
+   "trait": "20015_Sitting_height_inst_mean__RINT",
+   "type": "quantitative"
+  },
+  {
+   "effect": -0.0800722,
+   "mask": "M3.01",
+   "p": 8.21877e-16,
+   "trait": "23109_Impedance_of_arm_right_inst_mean__RINT",
+   "type": "quantitative"
+  },
+  {
+   "effect": -0.0735749,
+   "mask": "M3.01",
+   "p": 1.71329e-13,
+   "trait": "23110_Impedance_of_arm_left_inst_mean__RINT",
+   "type": "quantitative"
+  }
+ ],
+ "kosmicki_s4_has_thbs3": true,
+ "kosmicki_s4_n_genes": 207,
+ "lambda_gc_burden_pLoF": 1.7238116775986008,
+ "lambda_gc_burden_synonymous": 1.147515363118147,
+ "n_exome_wide_hits": 7,
+ "n_phenotypes_tested": 4524,
+ "sex_contrast": {
+  "BFPadjBMI": {
+   "beta_female": -0.0143248879040791,
+   "beta_male": -0.00891760292035584,
+   "p_diff": 0.10650143897860478,
+   "ratio": 1.6063608160193223,
+   "z_diff": -1.6141198204443146
+  },
+  "FFMIadjBMI": {
+   "beta_female": 0.0173913852052204,
+   "beta_male": 0.00909673815778503,
+   "p_diff": 0.01368708429012871,
+   "ratio": 1.9118265144673612,
+   "z_diff": 2.465372590011801
+  },
+  "WCadjBMI": {
+   "beta_female": -0.00891045779750248,
+   "beta_male": -0.00636269747596857,
+   "p_diff": 0.4480876012973417,
+   "ratio": 1.4004214142125428,
+   "z_diff": -0.7586071382837942
+  },
+  "height": {
+   "beta_female": -0.00728200973700475,
+   "beta_male": -0.0137555346938051,
+   "p_diff": 0.05392313230681928,
+   "ratio": 0.5293876173555255,
+   "z_diff": 1.927453543647026
+  }
+ },
+ "side_signals": {
+  "G56_upper_limb_mononeuropathy": {
+   "beta": 0.0293848929007251,
+   "description": "Date G56 first reported (mononeuropathies of upper limb)",
+   "n_cases": 18076,
+   "p": 6.10428707608079e-05
+  },
+  "M65_synovitis_tenosynovitis": {
+   "beta": 0.0335999204606252,
+   "description": "Date M65 first reported (synovitis and tenosynovitis)",
+   "n_cases": 14252,
+   "p": 3.58215462834544e-05
+  },
+  "carpal_tunnel_release_opcs_A651": {
+   "beta": 0.0407084178861855,
+   "description": "Operative procedures - main OPCS4",
+   "n_cases": 8858,
+   "p": 3.17859453541347e-05
+  },
+  "carpal_tunnel_surgery_selfreport": {
+   "beta": 0.0628742766257577,
+   "description": "Operation code",
+   "n_cases": 4145,
+   "p": 8.7555865579958e-07
+  }
+ }
+}

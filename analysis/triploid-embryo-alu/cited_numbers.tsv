@@ -1,0 +1,17 @@
+number	field	source	note
+8	all	identifier	8-cell stage
+2	all	identifier	2-cell stage; 2PN; 2x2 table
+4	followups	identifier	4-cell stage
+300	all	parameter	central 300-bp window of each peak; 300-bp random windows; 6,900 random 1-kb windows (300 times the 23 chromosomes, placed in proportion to chromosome length)
+100	all	parameter	100-bp bins of the GEO RPKM tracks
+250	evidence[4].method	parameter	minimum length of sampled Alu elements
+5	all	parameter	distal = no transcript start within 5 kb
+1	all	parameter	1 kb promoter window; 1-kb random windows; at least 1 bp overlap; 1:1 matching
+0.05	evidence[1].method	parameter	pseudocount of the signal ratio
+0.01	evidence[0].method	parameter	GC caliper
+0.02	evidence[0].method	parameter	CpG observed/expected caliper
+10	all	parameter	MACS score deciles; 10 deciles
+90	evidence[3].body	parameter	90th percentile of random windows
+1.5	figures[0].caption	parameter	box-plot whiskers at 1.5 times the interquartile range
+0.003	figures[0].caption	parameter	display floor of panel E (log scale)
+22	all	identifier	chr22
